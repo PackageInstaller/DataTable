@@ -1,0 +1,1677 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGFormationArrayConfig",
+  "count": 11,
+  "rows": {
+    "Default": {
+      "TrackOffsetArray": [
+        [
+          -100.0,
+          -300.0,
+          0.0
+        ],
+        [
+          -100.0,
+          300.0,
+          0.0
+        ],
+        [
+          100.0,
+          300.0,
+          0.0
+        ],
+        [
+          100.0,
+          -300.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [],
+      "InObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        800.0,
+        100.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        100.0,
+        -100.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        -100.0,
+        100.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        -100.0,
+        -100.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "99-10_5p": {
+      "TrackOffsetArray": [
+        [
+          -100.0,
+          -300.0,
+          0.0
+        ],
+        [
+          100.0,
+          -100.0,
+          0.0
+        ],
+        [
+          -30.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          100.0,
+          0.0
+        ],
+        [
+          -100.0,
+          300.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [],
+      "InObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "99-10_5p_new": {
+      "TrackOffsetArray": [
+        [
+          270.0,
+          -220.0,
+          0.0
+        ],
+        [
+          550.0,
+          -50.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          440.0,
+          95.0,
+          0.0
+        ],
+        [
+          160.0,
+          150.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [],
+      "InObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "99-10_5p_high": {
+      "TrackOffsetArray": [
+        [
+          120.0,
+          -300.0,
+          0.0
+        ],
+        [
+          400.0,
+          -145.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          380.0,
+          150.0,
+          0.0
+        ],
+        [
+          150.0,
+          270.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [],
+      "InObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "99-10_4p_forward": {
+      "TrackOffsetArray": [
+        [
+          560.0,
+          -325.0,
+          0.0
+        ],
+        [
+          800.0,
+          110.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          280.0,
+          200.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [],
+      "InObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "99-13_4P": {
+      "TrackOffsetArray": [
+        [
+          300.0,
+          -343.0,
+          0.0
+        ],
+        [
+          0.0,
+          -237.0,
+          0.0
+        ],
+        [
+          148.0,
+          189.0,
+          0.0
+        ],
+        [
+          48.0,
+          457.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [],
+      "InObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "99-13_4p1": {
+      "TrackOffsetArray": [
+        [
+          -400.0,
+          -300.0,
+          0.0
+        ],
+        [
+          -400.0,
+          300.0,
+          0.0
+        ],
+        [
+          -200.0,
+          300.0,
+          0.0
+        ],
+        [
+          -200.0,
+          -300.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [],
+      "InObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        0.0,
+        100.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        0.0,
+        -100.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        -400.0,
+        100.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        -400.0,
+        -100.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "99-13wx": {
+      "TrackOffsetArray": [
+        [
+          -40.0,
+          -200.0,
+          0.0
+        ],
+        [
+          -740.0,
+          -77.0,
+          0.0
+        ],
+        [
+          500.0,
+          0.0,
+          0.0
+        ],
+        [
+          -900.0,
+          360.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [],
+      "InObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "hor-001": {
+      "TrackOffsetArray": [
+        [
+          -100.0,
+          -400.0,
+          0.0
+        ],
+        [
+          -890.0,
+          150.0,
+          0.0
+        ],
+        [
+          -600.0,
+          1450.0,
+          0.0
+        ],
+        [
+          -600.0,
+          -450.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [
+        [
+          -300.0,
+          -400.0,
+          0.0
+        ],
+        [
+          -930.0,
+          150.0,
+          0.0
+        ]
+      ],
+      "InObserverLoc1": [
+        -500.0,
+        50.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        -450.0,
+        -100.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        -350.0,
+        -300.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        -500.0,
+        50.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        -520.0,
+        350.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        -350.0,
+        -300.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        -700.0,
+        -150.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        -600.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        100.0,
+        400.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        -500.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [
+        {
+          "CameraState": "99-13_forward_New",
+          "Observer1Offset": [
+            -50.0,
+            -40.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "99-13_foward_preAir",
+          "Observer1Offset": [
+            -50.0,
+            -100.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "99-13_foward_InAir",
+          "Observer1Offset": [
+            -50.0,
+            -100.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "Boss_Praefectus",
+          "Observer1Offset": [
+            0.0,
+            -70.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          -0.0,
+          0.866025,
+          0.5
+        ],
+        "Translation": [
+          -500.0,
+          -800.0,
+          230.0
+        ],
+        "Scale3D": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          -0.0,
+          0.0,
+          -0.707107,
+          0.707107
+        ],
+        "Translation": [
+          -100.0,
+          -350.0,
+          115.0
+        ],
+        "Scale3D": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          -0.0,
+          0.0,
+          -0.34202,
+          0.939693
+        ],
+        "Translation": [
+          -100.0,
+          -350.0,
+          500.0
+        ],
+        "Scale3D": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "Left_Side": {
+      "TrackOffsetArray": [
+        [
+          -800.0,
+          -850.0,
+          0.0
+        ],
+        [
+          -980.0,
+          -350.0,
+          0.0
+        ],
+        [
+          -600.0,
+          950.0,
+          0.0
+        ],
+        [
+          -600.0,
+          -450.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [
+        [
+          -300.0,
+          -400.0,
+          0.0
+        ],
+        [
+          -930.0,
+          150.0,
+          0.0
+        ]
+      ],
+      "InObserverLoc1": [
+        -1500.0,
+        50.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        -600.0,
+        -100.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        -1350.0,
+        -300.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        -1500.0,
+        50.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        -820.0,
+        80.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        -1350.0,
+        -300.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        -1700.0,
+        -150.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        -1600.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        -1100.0,
+        400.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        -1500.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [
+        {
+          "CameraState": "99-13_forward_New",
+          "Observer1Offset": [
+            -50.0,
+            -40.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "99-13_foward_preAir",
+          "Observer1Offset": [
+            -50.0,
+            -100.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "99-13_foward_InAir",
+          "Observer1Offset": [
+            -50.0,
+            -100.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "Boss_Praefectus",
+          "Observer1Offset": [
+            0.0,
+            -70.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          -1000.0,
+          -1000.0,
+          200.0
+        ],
+        "Scale3D": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          -0.0,
+          0.0,
+          -0.866025,
+          0.5
+        ],
+        "Translation": [
+          -500.0,
+          -500.0,
+          110.0
+        ],
+        "Scale3D": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          -500.0,
+          -500.0,
+          500.0
+        ],
+        "Scale3D": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    },
+    "Right_Side": {
+      "TrackOffsetArray": [
+        [
+          -1100.0,
+          -400.0,
+          0.0
+        ],
+        [
+          -1890.0,
+          150.0,
+          0.0
+        ],
+        [
+          -1600.0,
+          1450.0,
+          0.0
+        ],
+        [
+          -1600.0,
+          -450.0,
+          0.0
+        ]
+      ],
+      "TrackOutOffsetArray": [
+        [
+          -300.0,
+          -400.0,
+          0.0
+        ],
+        [
+          -930.0,
+          150.0,
+          0.0
+        ]
+      ],
+      "InObserverLoc1": [
+        -2500.0,
+        50.0,
+        0.0
+      ],
+      "ObserverLoc1": [
+        -650.0,
+        -100.0,
+        0.0
+      ],
+      "OutObserverLoc1": [
+        -2350.0,
+        -300.0,
+        0.0
+      ],
+      "InObserverLoc2": [
+        -2500.0,
+        50.0,
+        0.0
+      ],
+      "ObserverLoc2": [
+        -620.0,
+        350.0,
+        0.0
+      ],
+      "OutObserverLoc2": [
+        -2350.0,
+        -300.0,
+        0.0
+      ],
+      "SwitchLoc1": [
+        -2700.0,
+        -150.0,
+        0.0
+      ],
+      "OutSwitchLoc1": [
+        -2600.0,
+        0.0,
+        0.0
+      ],
+      "SwitchLoc2": [
+        -1900.0,
+        400.0,
+        0.0
+      ],
+      "OutSwitchLoc2": [
+        -2500.0,
+        0.0,
+        0.0
+      ],
+      "CameraOffsets": [
+        {
+          "CameraState": "99-13_forward_New",
+          "Observer1Offset": [
+            -50.0,
+            -40.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "99-13_foward_preAir",
+          "Observer1Offset": [
+            -50.0,
+            -100.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "99-13_foward_InAir",
+          "Observer1Offset": [
+            -50.0,
+            -100.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "CameraState": "Boss_Praefectus",
+          "Observer1Offset": [
+            0.0,
+            -70.0,
+            0.0
+          ],
+          "Observer2Offset": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "RogueDroneTransformIn": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "RogueDroneTransformOut": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "StoreIndexOffsetMap": {},
+      "ObserverMotorCom": null,
+      "SwitchMotorCom": null
+    }
+  }
+}

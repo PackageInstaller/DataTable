@@ -1,0 +1,38 @@
+{
+  "/Script/Engine.InputSettings": {
+    "bEnableMouseSmoothing": "true",
+    "bEnableFOVScaling": "true",
+    "FOVScale": "0.01111",
+    "DoubleClickTime": "0.2f",
+    "DefaultTouchInterface": "/Engine/MobileResources/HUD/DefaultVirtualJoysticks.DefaultVirtualJoysticks",
+    "bAlwaysShowTouchInterface": "false",
+    "bShowConsoleOnFourFingerTap": "true",
+    "bAltEnterTogglesFullscreen": "true",
+    "bF11TogglesFullscreen": "true",
+    "bRequireCtrlToNavigateAutoComplete": "False",
+    "bEnableGestureRecognizer": "false",
+    "+ConsoleKeys": "Tilde",
+    "TriggerKeyIsConsideredPressed": "0.75",
+    "TriggerKeyIsConsideredReleased": "0.25",
+    "InitialButtonRepeatDelay": "0.2",
+    "ButtonRepeatDelay": "0.1",
+    "+AxisConfig": "(AxisKeyName=\"Mouse2D\",AxisProperties=(DeadZone=0.f,Exponent=1.f,Sensitivity=0.07f))"
+  },
+  "/Script/Engine.PlayerInput": {
+    "+DebugExecBindings": "(Key=Semicolon,Command=\"ToggleDebugCamera\")"
+  },
+  "/Script/Engine.Console": {
+    "HistoryBot": "-1"
+  },
+  "/Script/EngineSettings.ConsoleSettings": {
+    "MaxScrollbackSize": "1024",
+    "+AutoCompleteMapPaths": "Content/Maps",
+    "+ManualAutoCompleteList": "(Command=\"NetProfile Disable\",Desc=\"Stop network profiling.\")",
+    "BackgroundOpacityPercentage": "85.000000",
+    "InputColor": "(R=230,G=230,B=230,A=255)",
+    "HistoryColor": "(R=180,G=180,B=180,A=255)",
+    "AutoCompleteCommandColor": "(B=185,G=109,R=144,A=255)",
+    "AutoCompleteCVarColor": "(B=86,G=158,R=86,A=255)",
+    "AutoCompleteFadedColor": "(R=100,G=100,B=100,A=255)"
+  }
+}

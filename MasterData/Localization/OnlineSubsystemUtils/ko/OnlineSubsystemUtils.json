@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "string_count": 20,
+  "namespaces": {
+    "EPartyReservationResult": {
+      "Accepted": "수락됨",
+      "InvalidReservation": "잘못된 예약 요청입니다.",
+      "DuplicateReservation": "중복 예약 감지됨",
+      "FullGame": "게임 풀",
+      "ReservationNotFound": "예약 없음",
+      "NoResponse": "반응 없음",
+      "DeniedResponse": "연결 불가 상태",
+      "ContainsExistingPlayers": "파티원들이 이미 게임 중입니다.",
+      "BannedResponse": "플레이어 추방됨",
+      "GeneralError": "알 수 없는 오류"
+    },
+    "K2Node": {
+      "FlushLeaderboards": "순위표 비움",
+      "K2Node_LeaderboardFlush_Tooltip": "한 기간 동안의 순위표를 비웁니다.",
+      "LeaderboardFlushCategory": "온라인|순위표"
+    },
+    "NetworkErrors": {
+      "GenericBeaconConnectionFailed": "봉화 연결 실패.",
+      "BeaconSpawnFailureError": "참가 실패, 봉화를 스폰시킬 수 없습니다.",
+      "BeaconSpawnClientWorldPackageNameError": "참가 실패, ClientWorldPackageName 이 이미 있습니다.",
+      "BeaconSpawnExistingActorError": "참가 실패, 봉화 액터가 이미 있습니다.",
+      "BeaconSpawnNetGUIDAckError2": "참가 실패, NetGUIDAck 에 액터가 없습니다.",
+      "BeaconSpawnNetGUIDAckError1": "참가 실패, NetGUIDAck 에 호스트 오브젝트가 없습니다.",
+      "BeaconSpawnUnexpectedError": "참가 실패, 예상치 못한 제어 메시지입니다."
+    }
+  }
+}

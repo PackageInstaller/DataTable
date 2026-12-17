@@ -1,0 +1,163 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Hazuki_Low.BP_Vehicle_Hazuki_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Hazuki_Low_Display.BP_Vehicle_Hazuki_Low_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Butterfly",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yeyue/Prop/SK_Butterfly.SK_Butterfly",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "AdditionalMeshPivot",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/SK_T03_New_Ctrl.SK_T03_New_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/SK_T03_New_Classic.SK_T03_New_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MI_T03_New_Classic_Part.MI_T03_New_Classic_Part",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MI_T03_New_Classic_Main.MI_T03_New_Classic_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MI_T0X_Tyre_03.MI_T0X_Tyre_03"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_Classic.AM_Yeyue_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_Classic.AM_Yeyue_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      -0.000183,
+      -9.120674
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      -0.018097,
+      4.469086
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -48.0,
+    -15.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Hazuki_Low.T_Dynamic_Motor_Hazuki_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Hazuki_Low.T_Dynamic_GachaMotor_S_Hazuki_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -80.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      30.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Yeyue_AllAttack_VFX.LS_Yeyue_AllAttack_VFX"
+}

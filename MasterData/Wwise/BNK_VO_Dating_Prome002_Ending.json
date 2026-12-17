@@ -1,0 +1,138 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1944066266",
+        "@GUID": "{8F871095-3EAB-4DC0-8E0D-891874560C63}",
+        "@Language": "SFX",
+        "@Hash": "2100220502",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\BNK_VO_Dating_Prome002_Ending",
+        "ShortName": "BNK_VO_Dating_Prome002_Ending",
+        "Path": "BNK_VO_Dating_Prome002_Ending.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3409531447",
+              "@Name": "Play_VO_Dating_Prome002_Ending_001_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\Play_VO_Dating_Prome002_Ending_001_Prome",
+              "@GUID": "{7D98D82D-A453-4E8F-8300-75537E0D9DD3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "24475036",
+              "@Name": "Play_VO_Dating_Prome002_Ending_002_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\Play_VO_Dating_Prome002_Ending_002_Prome",
+              "@GUID": "{B544E518-162C-4255-A105-A8A0BC162593}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "555906637",
+              "@Name": "Play_VO_Dating_Prome002_Ending_003_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\Play_VO_Dating_Prome002_Ending_003_Prome",
+              "@GUID": "{0FFE2F5E-4CAB-41B7-8B45-3E20EC2A3CD0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2464601458",
+              "@Name": "Play_VO_Dating_Prome002_Ending_004_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\Play_VO_Dating_Prome002_Ending_004_Prome",
+              "@GUID": "{6FCC2CC9-F4E0-4642-8E11-AE265B535AAA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2189454707",
+              "@Name": "Play_VO_Dating_Prome002_Ending_005_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\Play_VO_Dating_Prome002_Ending_005_Prome",
+              "@GUID": "{A07C2463-D37E-47DE-8F98-E9CA32636D69}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4257308312",
+              "@Name": "Play_VO_Dating_Prome002_Ending_006_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\Play_VO_Dating_Prome002_Ending_006_Prome",
+              "@GUID": "{D8A909EE-5D9B-497F-AEC5-441E99176F5B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2288085449",
+              "@Name": "Play_VO_Dating_Prome002_Ending_007_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\Play_VO_Dating_Prome002_Ending_007_Prome",
+              "@GUID": "{6B906056-8F58-428C-A105-D389AE99BEAE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "106513678",
+              "@Name": "Play_VO_Dating_Prome002_Ending_008_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Prome002_Ending\\Play_VO_Dating_Prome002_Ending_008_Prome",
+              "@GUID": "{CAB62455-69E8-4AE7-8EF0-D8F871FB8B3E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "630777398",
+              "@Name": "VO_Dating_Prome002_Ending_001_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending_001_Prome\\VO_Dating_Prome002_Ending_001_Prome",
+              "@GUID": "{FD01D452-F743-498E-B26A-F243620BF17F}"
+            },
+            {
+              "@Id": "106944269",
+              "@Name": "VO_Dating_Prome002_Ending_002_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending_002_Prome\\VO_Dating_Prome002_Ending_002_Prome",
+              "@GUID": "{F1913C2C-A704-4C8B-995C-88056B7C12F5}"
+            },
+            {
+              "@Id": "3124238428",
+              "@Name": "VO_Dating_Prome002_Ending_003_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending_003_Prome\\VO_Dating_Prome002_Ending_003_Prome",
+              "@GUID": "{3E5C2EB2-E7E4-4D72-A6F2-0CC632F6697E}"
+            },
+            {
+              "@Id": "2206423347",
+              "@Name": "VO_Dating_Prome002_Ending_004_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending_004_Prome\\VO_Dating_Prome002_Ending_004_Prome",
+              "@GUID": "{50ABD752-D88E-4661-A9C6-2865508827B6}"
+            },
+            {
+              "@Id": "2057112626",
+              "@Name": "VO_Dating_Prome002_Ending_005_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending_005_Prome\\VO_Dating_Prome002_Ending_005_Prome",
+              "@GUID": "{AB5EC945-F782-4992-A8BC-B9F79DE202AA}"
+            },
+            {
+              "@Id": "1880699785",
+              "@Name": "VO_Dating_Prome002_Ending_006_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending_006_Prome\\VO_Dating_Prome002_Ending_006_Prome",
+              "@GUID": "{96900941-64C3-4CAD-B61C-2CC17E426741}"
+            },
+            {
+              "@Id": "255709528",
+              "@Name": "VO_Dating_Prome002_Ending_007_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending_007_Prome\\VO_Dating_Prome002_Ending_007_Prome",
+              "@GUID": "{C73AE03E-25A9-47BD-A326-E0DACFAC64F4}"
+            },
+            {
+              "@Id": "673540207",
+              "@Name": "VO_Dating_Prome002_Ending_008_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending\\VO_Dating_Prome002_Ending_008_Prome\\VO_Dating_Prome002_Ending_008_Prome",
+              "@GUID": "{37A16A39-7575-4642-BD53-BF3FAD834E6D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

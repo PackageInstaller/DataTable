@@ -1,0 +1,727 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.AudioAction",
+  "count": 72,
+  "rows": {
+    "Mus_DLG_Sections_01": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sections_01.Play_Mus_DLG_Sections_01"
+      ]
+    },
+    "Mus_DLG_Sections_02": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sections_02.Play_Mus_DLG_Sections_02"
+      ]
+    },
+    "Mus_DLG_Sections_03": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sections_03.Play_Mus_DLG_Sections_03"
+      ]
+    },
+    "Mus_DLG_MS_00_Escape01": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_2_3_Escape01.Play_Mus_DLG_MS_0_2_3_Escape01"
+      ]
+    },
+    "Mus_DLG_MS_00_Escape02": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_3_3_Escape02.Play_Mus_DLG_MS_0_3_3_Escape02"
+      ]
+    },
+    "Mus_DLG_MS_00_NanaFarewell": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_4_2_NanaFarewell.Play_Mus_DLG_MS_0_4_2_NanaFarewell"
+      ]
+    },
+    "Mus_DLG_MS_00_25YearsLater": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_4_2_25YearsLater.Play_Mus_DLG_MS_0_4_2_25YearsLater"
+      ]
+    },
+    "Mus_DLG_MS_00_TangoFight": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_4_1_TangoFight.Play_Mus_DLG_MS_0_4_1_TangoFight"
+      ]
+    },
+    "Mus_DLG_MS_03_MoliereMV": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_3_1_MoliereMV.Play_Mus_DLG_MS_3_3_1_MoliereMV"
+      ]
+    },
+    "Mus_DLG_MS_03_MGSAlert": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_10_2_MGSAlert.Play_Mus_DLG_MS_3_10_2_MGSAlert"
+      ]
+    },
+    "Mus_DLG_MS_03_BusDeparture": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_4_4_BusDeparture.Play_Mus_DLG_MS_3_4_4_BusDeparture"
+      ]
+    },
+    "Mus_DLG_MS_03_MoliereDebut": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_9_1_MoliereDebut.Play_Mus_DLG_MS_3_9_1_MoliereDebut"
+      ]
+    },
+    "Mus_DLG_Mini_Nana_05_Kagura": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_State_Mus_Drama_Mini_Nana_05_Kagura.Set_State_Mus_Drama_Mini_Nana_05_Kagura"
+      ]
+    },
+    "Mus_DLG_UC_300_Theme_Qianzi": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_UC_300_Theme_Qianzi.Play_Mus_DLG_UC_300_Theme_Qianzi"
+      ]
+    },
+    "Mus_DLG_Moliere_102_Zola_Relaxed": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Moliere_102_Zola_Relaxed.Play_Mus_DLG_Moliere_102_Zola_Relaxed"
+      ]
+    },
+    "Mus_DLG_Moliere_101_HackDebut": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Moliere_101_HackDebut.Play_Mus_DLG_Moliere_101_HackDebut"
+      ]
+    },
+    "Mus_DLG_Nana_105_Kagura": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Nana_105_Kagura.Play_Mus_DLG_Nana_105_Kagura"
+      ]
+    },
+    "Mus_DLG_101_1_Adodol_Hurried": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_101_1_Adodol_Hurried.Play_Mus_DLG_101_1_Adodol_Hurried"
+      ]
+    },
+    "Mus_DLG_101_2_Adodol_Whimsical": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_101_2_Adodol_Whimsical.Play_Mus_DLG_101_2_Adodol_Whimsical"
+      ]
+    },
+    "Mus_DLG_Rideon_Ballad": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Ballad.Play_Mus_DLG_Rideon_Ballad"
+      ]
+    },
+    "Mus_DLG_Rideon_Ballad_JP": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Ballad_JP.Play_Mus_DLG_Rideon_Ballad_JP"
+      ]
+    },
+    "Mus_DLG_Rideon_BurningVer_CHN": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_BurningVer_CHN.Play_Mus_DLG_Rideon_BurningVer_CHN"
+      ]
+    },
+    "Mus_DLG_Rideon_BurningVer_JP": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_BurningVer_JP.Play_Mus_DLG_Rideon_BurningVer_JP"
+      ]
+    },
+    "Mus_DLG_Rideon_DailyVer": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_DailyVer.Play_Mus_DLG_Rideon_DailyVer"
+      ]
+    },
+    "Mus_DLG_Rideon_Orchestral": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Orchestral.Play_Mus_DLG_Rideon_Orchestral"
+      ]
+    },
+    "Mus_DLG_Rideon_Emotional": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Emotional.Play_Mus_DLG_Rideon_Emotional"
+      ]
+    },
+    "Mus_DLG_Rideon_Original_JP": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Original_JP.Play_Mus_DLG_Rideon_Original_JP"
+      ]
+    },
+    "Mus_DLG_Rideon_Original_CHN": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Original_CHN.Play_Mus_DLG_Rideon_Original_CHN"
+      ]
+    },
+    "Mus_DLG_MS3_22_3_Moliere_Ending": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_22_1_Moliere_Ending.Play_Mus_DLG_MS_3_22_1_Moliere_Ending"
+      ]
+    },
+    "Mus_DLG_MS3_22_1_Moliere_Memories": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_22_1_Moliere_Memories.Play_Mus_DLG_MS_3_22_1_Moliere_Memories"
+      ]
+    },
+    "Mus_DLG_MS3_22_1_Moliere_Rise": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_22_1_Moliere_Rise.Play_Mus_DLG_MS_3_22_1_Moliere_Rise"
+      ]
+    },
+    "Mus_DLG_MS3_22_1_Moliere_Musicbox": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_22_1_Moliere_Musicbox.Play_Mus_DLG_MS_3_22_1_Moliere_Musicbox"
+      ]
+    },
+    "Mus_DLG_Rideon_Musicbox": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Musicbox.Play_Mus_DLG_Rideon_Musicbox"
+      ]
+    },
+    "Mus_DLG_Mini_Mista_Handdrawn": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Mini_Mista_Handdrawn.Play_Mus_DLG_Mini_Mista_Handdrawn"
+      ]
+    },
+    "Mus_DLG_Rideon_Chorus_JP": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Chorus_JP.Play_Mus_DLG_Rideon_Chorus_JP"
+      ]
+    },
+    "Mus_DLG_Rideon_Chorus_CHN": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Chorus_CHN.Play_Mus_DLG_Rideon_Chorus_CHN"
+      ]
+    },
+    "Mus_DLG_Rideon_Chorus_Inst": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_Chorus_Inst.Play_Mus_DLG_Rideon_Chorus_Inst"
+      ]
+    },
+    "Mus_DLG_Rideon_UC_GuitarSolo": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_UC_GuitarSolo.Play_Mus_DLG_Rideon_UC_GuitarSolo"
+      ]
+    },
+    "Mus_DLG_Rideon_PreChorus_JP": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_PreChorus_JP.Play_Mus_DLG_Rideon_PreChorus_JP"
+      ]
+    },
+    "Mus_DLG_Rideon_PreChorus_CHN": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_PreChorus_CHN.Play_Mus_DLG_Rideon_PreChorus_CHN"
+      ]
+    },
+    "Mus_DLG_RideOn_3_32_CHN": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_RideOn_3_32_CHN.Play_Mus_DLG_RideOn_3_32_CHN"
+      ]
+    },
+    "Mus_DLG_RideOn_3_32_JP": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_RideOn_3_32_JP.Play_Mus_DLG_RideOn_3_32_JP"
+      ]
+    },
+    "Mus_DLG_RideOn_MV_CHN": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_RideOn_MV_CHN.Play_Mus_DLG_RideOn_MV_CHN"
+      ]
+    },
+    "Mus_DLG_RideOn_MV_JP": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_RideOn_MV_JP.Play_Mus_DLG_RideOn_MV_JP"
+      ]
+    },
+    "Mus_DLG_MS000_S02_S1": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS000_S02_S1.Play_Mus_DLG_MS000_S02_S1"
+      ]
+    },
+    "Mus_DLG_MS000_S02_S2": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS000_S02_S2.Play_Mus_DLG_MS000_S02_S2"
+      ]
+    },
+    "Mus_DLG_Rideon_BurningVer_S31_CN": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_BurningVer_S31_CN.Play_Mus_DLG_Rideon_BurningVer_S31_CN"
+      ]
+    },
+    "Mus_DLG_Rideon_BurningVer_S31_JP": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Rideon_BurningVer_S31_JP.Play_Mus_DLG_Rideon_BurningVer_S31_JP"
+      ]
+    },
+    "Mus_DLG_MS_2_6_Battle": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_6_Battle.Play_Mus_DLG_MS_2_6_Battle"
+      ]
+    },
+    "Mus_DLG_MS_2_6_Battle_Ending": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_6_Battle_Ending.Play_Mus_DLG_MS_2_6_Battle_Ending"
+      ]
+    },
+    "Mus_DLG_MS_2_6_Battle_LP1": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_6_Battle_LP1.Play_Mus_DLG_MS_2_6_Battle_LP1"
+      ]
+    },
+    "Mus_DLG_MS_3_30_Battle": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_30_Battle.Play_Mus_DLG_MS_3_30_Battle"
+      ]
+    },
+    "Mus_DLG_MS_3_30_Battle_LP2": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_30_Battle_LP2.Play_Mus_DLG_MS_3_30_Battle_LP2"
+      ]
+    },
+    "Mus_DLG_MS_3_30_Battle_Trans": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_30_Battle_Trans.Play_Mus_DLG_MS_3_30_Battle_Trans"
+      ]
+    },
+    "Mus_DLG_MS_3_30_Battle_Ending": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_30_Battle_Ending.Play_Mus_DLG_MS_3_30_Battle_Ending"
+      ]
+    },
+    "Mus_DLG_MS_3_26": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_26.Play_Mus_DLG_MS_3_26"
+      ]
+    },
+    "Mus_DLG_MS_3_27_2_Part6": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_27_2_Part6.Play_Mus_DLG_MS_3_27_2_Part6"
+      ]
+    },
+    "Mus_DLG_MS_2_1_part4_Song": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_1_part4_Song.Play_Mus_DLG_MS_2_1_part4_Song"
+      ]
+    },
+    "Mus_DLG_Mista_Summer_WithNatsuki": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Mista_Summer_WithNatsuki.Play_Mus_DLG_Mista_Summer_WithNatsuki"
+      ]
+    },
+    "Mus_DLG_MS_2_S4_Priate": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_S4_Priate.Play_Mus_DLG_MS_2_S4_Priate"
+      ]
+    },
+    "Mus_DLG_MS_2_S4_Priate_Female_vo": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_S4_Priate_Female_vo.Play_Mus_DLG_MS_2_S4_Priate_Female_vo"
+      ]
+    },
+    "Mus_DLG_MS_2_S4_Priate_Male_vo": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_S4_Priate_Male_vo.Play_Mus_DLG_MS_2_S4_Priate_Male_vo"
+      ]
+    },
+    "Mus_DLG_MS_2_S5": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_S5.Play_Mus_DLG_MS_2_S5"
+      ]
+    },
+    "Mus_DLG_MS_2_4_CanCan": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_4_CanCan.Play_Mus_DLG_MS_2_4_CanCan"
+      ]
+    },
+    "Mus_DLG_MS_2_4_Metis": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_4_Metis.Play_Mus_DLG_MS_2_4_Metis"
+      ]
+    },
+    "Mus_DLG_MS_2_4_Song": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_4_Song.Play_Mus_DLG_MS_2_4_Song"
+      ]
+    },
+    "Mus_DLG_MS_2_8_SongMMA": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_8_SongMMA.Play_Mus_DLG_MS_2_8_SongMMA"
+      ]
+    },
+    "Mus_DLG_MS_2_4_SongEnding": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_2_4_SongEnding.Play_Mus_DLG_MS_2_4_SongEnding"
+      ]
+    },
+    "Mus_DLG_MS0_0_1_S1": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS0_0_1_S1.Play_Mus_DLG_MS0_0_1_S1"
+      ]
+    },
+    "Mus_DLG_MS0_0_1_S2": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS0_0_1_S2.Play_Mus_DLG_MS0_0_1_S2"
+      ]
+    },
+    "Mus_DLG_MS0_0_1_S3_LP": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS0_0_1_S3_LP.Play_Mus_DLG_MS0_0_1_S3_LP"
+      ]
+    },
+    "Mus_DLG_MS0_0_1_S4": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS0_0_1_S4.Play_Mus_DLG_MS0_0_1_S4"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGMotorRoadTypeResponse",
+  "count": 1,
+  "rows": {
+    "DefaultVehicle": {
+      "TypeNiagaraMap": {
+        "Road": "/Game/SMG/Art/Effect/Vehicle/Common/NS_WheelSmoke_002_loop.NS_WheelSmoke_002_loop",
+        "Water": "/Game/SMG/Art/Effect/Vehicle/Common/NS_WheelSmoke_002_Water.NS_WheelSmoke_002_Water"
+      }
+    }
+  }
+}

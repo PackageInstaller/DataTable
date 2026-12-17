@@ -1,0 +1,125 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2804901376",
+        "@GUID": "{B573490A-EA4C-4CFD-8F04-39C14FF8B58A}",
+        "@Language": "SFX",
+        "@Hash": "629013074",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang002_Ending\\BNK_VO_Dating_Yang002_Ending",
+        "ShortName": "BNK_VO_Dating_Yang002_Ending",
+        "Path": "BNK_VO_Dating_Yang002_Ending.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1175448643",
+              "@Name": "Play_VO_Dating_Yang002_Ending_001_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang002_Ending\\Play_VO_Dating_Yang002_Ending_001_Yang",
+              "@GUID": "{61477A05-559F-4ABF-81E3-4184661AB6C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2345602086",
+              "@Name": "Play_VO_Dating_Yang002_Ending_002_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang002_Ending\\Play_VO_Dating_Yang002_Ending_002_Yang",
+              "@GUID": "{A0AD0D34-864E-4F12-A8BD-6D209B516122}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2317176237",
+              "@Name": "Play_VO_Dating_Yang002_Ending_003_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang002_Ending\\Play_VO_Dating_Yang002_Ending_003_Yang",
+              "@GUID": "{B6E474EF-2E6D-4678-ACD9-B1FBF8FFBDFF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3911787136",
+              "@Name": "Play_VO_Dating_Yang002_Ending_004_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang002_Ending\\Play_VO_Dating_Yang002_Ending_004_Yang",
+              "@GUID": "{E08018FE-6961-4B28-A457-1E660EB176B1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3593388407",
+              "@Name": "Play_VO_Dating_Yang002_Ending_005_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang002_Ending\\Play_VO_Dating_Yang002_Ending_005_Yang",
+              "@GUID": "{388528C5-54F9-4595-BB47-A8F357DDBC18}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2853493082",
+              "@Name": "Play_VO_Dating_Yang002_Ending_006_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang002_Ending\\Play_VO_Dating_Yang002_Ending_006_Yang",
+              "@GUID": "{99CE7F5D-7AA2-470E-900E-2CF8CA21D57E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2572134273",
+              "@Name": "Play_VO_Dating_Yang002_Ending_007_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang002_Ending\\Play_VO_Dating_Yang002_Ending_007_Yang",
+              "@GUID": "{124A74DD-4BF9-4208-A198-27C298455AA0}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3640306326",
+              "@Name": "VO_Dating_Yang002_Ending_001_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending_001_Yang\\VO_Dating_Yang002_Ending_001_Yang",
+              "@GUID": "{0DAE3357-01F2-4022-99B1-C532A54E577F}"
+            },
+            {
+              "@Id": "3166845875",
+              "@Name": "VO_Dating_Yang002_Ending_002_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending_002_Yang\\VO_Dating_Yang002_Ending_002_Yang",
+              "@GUID": "{B9965676-5A2E-47CE-ABB3-4485A0CC8956}"
+            },
+            {
+              "@Id": "2911320748",
+              "@Name": "VO_Dating_Yang002_Ending_003_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending_003_Yang\\VO_Dating_Yang002_Ending_003_Yang",
+              "@GUID": "{C81BE487-9231-4097-8010-5A6321AEFC9F}"
+            },
+            {
+              "@Id": "655981681",
+              "@Name": "VO_Dating_Yang002_Ending_004_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending_004_Yang\\VO_Dating_Yang002_Ending_004_Yang",
+              "@GUID": "{2C3950B8-4112-4065-8441-50CB65634B4D}"
+            },
+            {
+              "@Id": "921088266",
+              "@Name": "VO_Dating_Yang002_Ending_005_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending_005_Yang\\VO_Dating_Yang002_Ending_005_Yang",
+              "@GUID": "{23B28941-0444-4B54-8D18-5FDBAC726223}"
+            },
+            {
+              "@Id": "184919719",
+              "@Name": "VO_Dating_Yang002_Ending_006_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending_006_Yang\\VO_Dating_Yang002_Ending_006_Yang",
+              "@GUID": "{E9C78F45-4C12-4F29-A48E-82E4DEE50A07}"
+            },
+            {
+              "@Id": "455832624",
+              "@Name": "VO_Dating_Yang002_Ending_007_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending\\VO_Dating_Yang002_Ending_007_Yang\\VO_Dating_Yang002_Ending_007_Yang",
+              "@GUID": "{02EE4082-8AE9-4897-8755-DFA6D1940DC4}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

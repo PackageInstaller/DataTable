@@ -1,0 +1,623 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2773268842",
+        "@GUID": "{2D382955-DAEB-4697-B863-B18A4B37DA53}",
+        "@Language": "SFX",
+        "@Hash": "463673421",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana",
+        "ShortName": "SFX_Battle_Character_Nana",
+        "Path": "SFX_Battle_Character_Nana.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3779158663",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_FullAttack",
+              "@GUID": "{5018474C-EBAB-4113-A426-EF3985A3F716}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.640687",
+              "@DurationMax": "2.640687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "639945105",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Nana_MotoSkill.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Nana_MotoSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "484619042",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_GunFire",
+              "@GUID": "{8CF99777-C627-465A-9488-9B55FE4938ED}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.399153",
+              "@DurationMax": "0.418753",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "73862032",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "216369718",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "704085068",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_05.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "792517166",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "870621948",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_04.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_04_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2733967765",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Fast",
+              "@GUID": "{604720A8-3620-4A14-BD1F-3F962CE7EA00}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.541874",
+              "@DurationMax": "0.541874",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "169136558",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill_250C993E.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2709290221",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_01",
+              "@GUID": "{1CCE8103-6E34-4DA2-9F1E-0906D02056D8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.03029",
+              "@DurationMax": "1.03029",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "895476809",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill_1EB444F6.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2709290222",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_02",
+              "@GUID": "{94BCC828-BCEB-4098-A056-BC851E15479C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.901504",
+              "@DurationMax": "0.901504",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748358264",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill_DAB20EB3.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3228795671",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Short",
+              "@GUID": "{7C91CA55-8646-4591-9B0C-5C71E4EC9692}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.541874",
+              "@DurationMax": "0.541874",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "169136558",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill_250C993E.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2323726454",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Fast",
+              "@GUID": "{CFF7B3A9-9AF8-4705-85DF-55C99555876E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.547652",
+              "@DurationMax": "1.547652",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "942437083",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_ChrPlayer_Nana_UltraSkill_Short.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_ChrPlayer_Nana_UltraSkill_Short_34A8EE7B.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4217307412",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_01",
+              "@GUID": "{F5E332CC-1261-41F6-A209-0E95000376D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.432024",
+              "@DurationMax": "2.432024",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "704605147",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_UltraSkill_A2C483BE.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4217307415",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_02",
+              "@GUID": "{C293C8A7-EAAE-443B-9052-64ED5E100C13}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.09075",
+              "@DurationMax": "2.09075",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "378983820",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_ChrPlayer_Nana_UltraSkill_Short.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_ChrPlayer_Nana_UltraSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3366065834",
+              "@Name": "Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Cast\\Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Short",
+              "@GUID": "{09CC7CFC-65A9-41D1-8C81-CA1CEFD7ED62}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.09075",
+              "@DurationMax": "2.09075",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "378983820",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_ChrPlayer_Nana_UltraSkill_Short.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_ChrPlayer_Nana_UltraSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "78049673",
+              "@Name": "Play_SFX_Battle_Character_Foley_Nana_Aim",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Foley\\Play_SFX_Battle_Character_Foley_Nana_Aim",
+              "@GUID": "{12BD8D58-2CCA-46DC-AB32-BF9BC2B39DA6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.521229",
+              "@DurationMax": "1.521229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "480561869",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_AimShow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_AimShow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2114037285",
+              "@Name": "Play_SFX_Battle_Character_Foley_Nana_Reload_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Foley\\Play_SFX_Battle_Character_Foley_Nana_Reload_01",
+              "@GUID": "{621D13E9-4D78-49EE-AB61-DE6188E55513}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.888208",
+              "@DurationMax": "3.888208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "269380498",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Reload_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Reload_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2114037286",
+              "@Name": "Play_SFX_Battle_Character_Foley_Nana_Reload_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Foley\\Play_SFX_Battle_Character_Foley_Nana_Reload_02",
+              "@GUID": "{CCB2850F-6163-4FB3-9F4B-1772EB692B39}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.652563",
+              "@DurationMax": "3.652563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "130771195",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Reload_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Reload_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2114037287",
+              "@Name": "Play_SFX_Battle_Character_Foley_Nana_Reload_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Foley\\Play_SFX_Battle_Character_Foley_Nana_Reload_03",
+              "@GUID": "{6A277A1E-268B-49CA-92A4-A1A5F8CC19AA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.847425",
+              "@DurationMax": "2.847425",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "549014909",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_Fpley_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_Fpley_01_4BD2F818.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2114037280",
+              "@Name": "Play_SFX_Battle_Character_Foley_Nana_Reload_04",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Foley\\Play_SFX_Battle_Character_Foley_Nana_Reload_04",
+              "@GUID": "{0551745E-95E6-416D-9BAA-F521477F94E8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.647667",
+              "@DurationMax": "3.647667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "246337906",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_Fpley_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Weapon_Fpley_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "271759319",
+              "@Name": "Play_SFX_Battle_Character_Foley_Nana_Rideshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Foley\\Play_SFX_Battle_Character_Foley_Nana_Rideshow",
+              "@GUID": "{11A785ED-1F4C-491B-AA37-AD10AADC953F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.455833",
+              "@DurationMax": "3.455833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "435316668",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_Battle_ChrPlayer_Nana_RIDEShow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_Battle_ChrPlayer_Nana_RIDEShow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2268647126",
+              "@Name": "Play_SFX_Battle_Character_Hit_Nana_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Hit\\Play_SFX_Battle_Character_Hit_Nana_GunFire",
+              "@GUID": "{5216B76A-DF45-4BD1-BBBE-AC3A9BAEEBC4}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.644645",
+              "@DurationMax": "1.350785",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "56779802",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "264798529",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "331844186",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "371903089",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "536959598",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "563196975",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "618183958",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01_CF178638.wem"
+                  },
+                  {
+                    "@Id": "696797804",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "856268192",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1027089627",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03_1881B291.wem"
+                  },
+                  {
+                    "@Id": "1050620347",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02_6F3339A7.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1322316004",
+              "@Name": "Play_SFX_Battle_Character_Hit_Nana_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Hit\\Play_SFX_Battle_Character_Hit_Nana_NormalSkill",
+              "@GUID": "{86395848-28D9-482E-9A05-B13DAEA5455C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.251413",
+              "@DurationMax": "1.251413",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "804863005",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Nana\\SFX_ChrPlayer_Nana_Skill_07723261.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "104545517",
+              "@Name": "Play_SFX_Battle_Character_Hit_Nana_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Nana\\Hit\\Play_SFX_Battle_Character_Hit_Nana_UltraSkill",
+              "@GUID": "{F5079A8F-456F-4BCE-8F43-580FE70C5268}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.11525",
+              "@DurationMax": "2.11525",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "343773977",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\Character_Nana_Skill\\SFX_Battle_ChrPlayer_Nana_UltraSkill_Short.wav",
+                  "Path": "SFX\\Character\\Character_Nana_Skill\\SFX_Battle_ChrPlayer_Nana_UltraSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2339489224",
+        "@GUID": "{624E65FF-D480-4EE2-B04A-296BB6F00091}",
+        "@Language": "SFX",
+        "@Hash": "1340657700",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\BNK_VO_Tutorial_AreaPurify",
+        "ShortName": "BNK_VO_Tutorial_AreaPurify",
+        "Path": "BNK_VO_Tutorial_AreaPurify.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1425509771",
+              "@Name": "Play_VO_Tutorial_AreaPurify_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_001_Kyre",
+              "@GUID": "{436B0969-5D86-4F96-BA9F-E7869C4596DC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "120243402",
+              "@Name": "Play_VO_Tutorial_AreaPurify_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_002_Kyre",
+              "@GUID": "{CA7049F2-CCC0-4491-87FB-58CB55F9E257}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2312587029",
+              "@Name": "Play_VO_Tutorial_AreaPurify_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_003_Kyre",
+              "@GUID": "{9FC274B1-4731-4A82-9E7F-D1F4C3D8F26B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3836086252",
+              "@Name": "Play_VO_Tutorial_AreaPurify_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_004_Kyre",
+              "@GUID": "{0FBD2DFD-2B07-440F-8959-890BC89CC549}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3546521839",
+              "@Name": "Play_VO_Tutorial_AreaPurify_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_005_Kyre",
+              "@GUID": "{4636F9B4-0B6A-46CB-8043-5933ED583052}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3133491470",
+              "@Name": "Play_VO_Tutorial_AreaPurify_006_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_006_Kyre",
+              "@GUID": "{42FBD063-3E73-465E-8478-54F4A518290C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2678311913",
+              "@Name": "Play_VO_Tutorial_AreaPurify_007_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_007_Kyre",
+              "@GUID": "{33905E8B-40DD-444B-956C-93E23FCEBC3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3706101632",
+              "@Name": "Play_VO_Tutorial_AreaPurify_008_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_008_Kyre",
+              "@GUID": "{49586016-DBA9-474C-825D-8C955B95578D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1031102291",
+              "@Name": "Play_VO_Tutorial_AreaPurify_009_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_009_Kyre",
+              "@GUID": "{C081039F-F004-44DB-BE2D-F46FCF96480C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2114967749",
+              "@Name": "Play_VO_Tutorial_AreaPurify_010_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaPurify\\Play_VO_Tutorial_AreaPurify_010_Kyre",
+              "@GUID": "{CC4B6CB0-C728-4B17-8806-7E0D1B2F65DA}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "4140513742",
+              "@Name": "VO_Tutorial_AreaPurify_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_001_Kyre\\VO_Tutorial_AreaPurify_001_Kyre",
+              "@GUID": "{515E381F-A4B1-4897-A6E5-E44D4DAD8BD0}"
+            },
+            {
+              "@Id": "258679727",
+              "@Name": "VO_Tutorial_AreaPurify_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_002_Kyre\\VO_Tutorial_AreaPurify_002_Kyre",
+              "@GUID": "{4CAC3C9D-5D53-49CC-A07A-8E5E6FE01258}"
+            },
+            {
+              "@Id": "4100777644",
+              "@Name": "VO_Tutorial_AreaPurify_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_003_Kyre\\VO_Tutorial_AreaPurify_003_Kyre",
+              "@GUID": "{BC6559B6-D63E-49C3-A3D0-3785382B92EE}"
+            },
+            {
+              "@Id": "2152821205",
+              "@Name": "VO_Tutorial_AreaPurify_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_004_Kyre\\VO_Tutorial_AreaPurify_004_Kyre",
+              "@GUID": "{B02D4F3A-40D3-4F8E-AE80-4E0AB62489BC}"
+            },
+            {
+              "@Id": "4255444618",
+              "@Name": "VO_Tutorial_AreaPurify_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_005_Kyre\\VO_Tutorial_AreaPurify_005_Kyre",
+              "@GUID": "{3E94F3CB-2ED9-4192-B99B-C1D8DFBED5F9}"
+            },
+            {
+              "@Id": "1224270411",
+              "@Name": "VO_Tutorial_AreaPurify_006_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_006_Kyre\\VO_Tutorial_AreaPurify_006_Kyre",
+              "@GUID": "{5BC5257D-B9B9-4210-A19A-DF52A115029B}"
+            },
+            {
+              "@Id": "2053175192",
+              "@Name": "VO_Tutorial_AreaPurify_007_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_007_Kyre\\VO_Tutorial_AreaPurify_007_Kyre",
+              "@GUID": "{3F83441B-3967-4A9A-AAD4-AED2A09353F8}"
+            },
+            {
+              "@Id": "150144977",
+              "@Name": "VO_Tutorial_AreaPurify_008_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_008_Kyre\\VO_Tutorial_AreaPurify_008_Kyre",
+              "@GUID": "{D6233F62-10DF-4EBA-84A6-EE9253EF055F}"
+            },
+            {
+              "@Id": "2092856118",
+              "@Name": "VO_Tutorial_AreaPurify_009_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_009_Kyre\\VO_Tutorial_AreaPurify_009_Kyre",
+              "@GUID": "{0C0F8BC6-97D3-4565-9E29-CF23C00F3F9D}"
+            },
+            {
+              "@Id": "3675288956",
+              "@Name": "VO_Tutorial_AreaPurify_010_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify\\VO_Tutorial_AreaPurify_010_Kyre\\VO_Tutorial_AreaPurify_010_Kyre",
+              "@GUID": "{058700E5-38DA-4715-9E51-80E1C2101EFE}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

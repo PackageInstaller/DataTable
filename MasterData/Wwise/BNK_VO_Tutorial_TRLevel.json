@@ -1,0 +1,1074 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2366385106",
+        "@GUID": "{2D740A32-D0AB-4AFC-95E8-D85EE24B0E9B}",
+        "@Language": "SFX",
+        "@Hash": "2928993339",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\BNK_VO_Tutorial_TRLevel",
+        "ShortName": "BNK_VO_Tutorial_TRLevel",
+        "Path": "BNK_VO_Tutorial_TRLevel.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "846866208",
+              "@Name": "Play_VO_Tutorial_TRLevel_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0101_Kyre",
+              "@GUID": "{6478BD19-2571-46FF-9706-CDF5B10DCDA7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1483395901",
+              "@Name": "Play_VO_Tutorial_TRLevel_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0102_Kyre",
+              "@GUID": "{030C1BA4-13FE-43DA-A3D5-19C48E34BDB7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2650953221",
+              "@Name": "Play_VO_Tutorial_TRLevel_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0201_Kyre",
+              "@GUID": "{B47D748A-54C4-4CE4-98FA-21E5742F0D38}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2126849992",
+              "@Name": "Play_VO_Tutorial_TRLevel_0202_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0202_Kyre",
+              "@GUID": "{D5E91010-277C-49A9-8901-9A1BF91BE8B9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1937728290",
+              "@Name": "Play_VO_Tutorial_TRLevel_0301_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0301_Kyre",
+              "@GUID": "{86CB9947-BF8E-433F-BA11-9073CBE6ECAE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3077276355",
+              "@Name": "Play_VO_Tutorial_TRLevel_0302_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0302_Kyre",
+              "@GUID": "{CEB73FF1-10F2-49AC-B47F-14993A968D9F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "846018864",
+              "@Name": "Play_VO_Tutorial_TRLevel_0303_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0303_Kyre",
+              "@GUID": "{BF13C883-2B69-40D8-AC8C-83C32B4D80E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "161082607",
+              "@Name": "Play_VO_Tutorial_TRLevel_0401_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0401_Kyre",
+              "@GUID": "{96203C2B-BEC5-4C5F-99A6-5B59F2753DBA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4043019534",
+              "@Name": "Play_VO_Tutorial_TRLevel_0402_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0402_Kyre",
+              "@GUID": "{0D442CF1-5125-453F-96A6-44EAC71DA508}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3630398580",
+              "@Name": "Play_VO_Tutorial_TRLevel_0501_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0501_Kyre",
+              "@GUID": "{5D86B702-58A8-4AE6-AEF1-B64324613AEB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1986162193",
+              "@Name": "Play_VO_Tutorial_TRLevel_0502_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0502_Kyre",
+              "@GUID": "{A2FCA09C-846B-46F4-9FC7-400058A27B8F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3061398745",
+              "@Name": "Play_VO_Tutorial_TRLevel_0601_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0601_Kyre",
+              "@GUID": "{1F74A0AF-2795-4761-8E2C-96532FE0F927}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2895207772",
+              "@Name": "Play_VO_Tutorial_TRLevel_0602_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_0602_Kyre",
+              "@GUID": "{FEC083F0-7C04-4F2D-8338-6C24A45A8CAA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2411756764",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0101_Kyre",
+              "@GUID": "{7227851A-D309-43AF-B696-0BFD5862793A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2577947737",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0102_Kyre",
+              "@GUID": "{ADC90823-8097-4017-BE92-E86366EB6659}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3451675582",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0103_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0103_Kyre",
+              "@GUID": "{936880D2-DE6F-44B4-8649-FBE2B0905F01}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3157558529",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0201_Kyre",
+              "@GUID": "{36ED1897-7B86-4ED9-950E-7D19E1096B5A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1673615716",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0202_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0202_Kyre",
+              "@GUID": "{FE878DC4-4CEF-4D10-9D9E-D9EF57881CBA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3860153319",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0203_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0203_Kyre",
+              "@GUID": "{292FBBBE-EA05-40CD-A447-BEFD7660105A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "599490274",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0204_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0204_Kyre",
+              "@GUID": "{AF2D4AE6-E4E9-4137-9180-329C0F794370}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "606492878",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0301_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0301_Kyre",
+              "@GUID": "{14402F0A-C5CF-4BA5-8772-ECAA19183CCB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1019626159",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0302_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0302_Kyre",
+              "@GUID": "{64142F39-8988-4CB6-9C8A-688D8C86887A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "566756780",
+              "@Name": "Play_VO_Tutorial_TRLevel_ADD_0303_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_ADD_0303_Kyre",
+              "@GUID": "{8236F256-AADF-4F4F-8634-D8E6B9E619D1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "476342929",
+              "@Name": "Play_VO_Tutorial_TRLevel_Halu_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Halu_0101_Kyre",
+              "@GUID": "{2CF25610-75C6-492E-BB34-553597E08D56}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2120579316",
+              "@Name": "Play_VO_Tutorial_TRLevel_Halu_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Halu_0102_Kyre",
+              "@GUID": "{86174276-FB7C-4B44-B24F-A703867F4379}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3366135543",
+              "@Name": "Play_VO_Tutorial_TRLevel_Halu_0103_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Halu_0103_Kyre",
+              "@GUID": "{5C962F42-D78F-4A27-BD05-E72DF162C741}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3235795052",
+              "@Name": "Play_VO_Tutorial_TRLevel_Halu_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Halu_0201_Kyre",
+              "@GUID": "{167B8FEA-B959-4140-8DC9-4C621793581D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2599321181",
+              "@Name": "Play_VO_Tutorial_TRLevel_Mista_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Mista_0101_Kyre",
+              "@GUID": "{DA622830-BAD2-4D72-9EA7-B010A988B82D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1220460864",
+              "@Name": "Play_VO_Tutorial_TRLevel_Mista_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Mista_0102_Kyre",
+              "@GUID": "{561FAD53-9410-45AC-A063-6C44645F80C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2872457112",
+              "@Name": "Play_VO_Tutorial_TRLevel_Mista_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Mista_0201_Kyre",
+              "@GUID": "{5C667D88-EB2C-4861-97E4-7AA2E6A709F1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2972103125",
+              "@Name": "Play_VO_Tutorial_TRLevel_Mista_0202_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Mista_0202_Kyre",
+              "@GUID": "{34B93F84-B061-45CE-8820-61CA42609DF8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "384049187",
+              "@Name": "Play_VO_Tutorial_TRLevel_Mista_0301_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Mista_0301_Kyre",
+              "@GUID": "{E4E779CC-AB8C-471C-A6CF-F69811BA2529}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "600126340",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moliere_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moliere_0101_Kyre",
+              "@GUID": "{2448AB08-98BA-438A-9F5D-CEF60719511C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2508526881",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moliere_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moliere_0102_Kyre",
+              "@GUID": "{12EE32D7-F4B8-4EEE-B82E-06064EAA5083}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "78509481",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moliere_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moliere_0201_Kyre",
+              "@GUID": "{98498369-C116-4FCA-919C-826D0D91BF27}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3547825462",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moliere_0301_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moliere_0301_Kyre",
+              "@GUID": "{D4DF72F4-FBD4-4AD3-961E-6F852E76AB00}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1160238715",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moliere_0401_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moliere_0401_Kyre",
+              "@GUID": "{1FB2AB3C-48DF-475C-A8F4-D42F2394DD8F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "843336442",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moliere_0402_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moliere_0402_Kyre",
+              "@GUID": "{B6D814C2-DC27-44F3-9256-F944B5D500A8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "172724877",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moyashi_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moyashi_0101_Kyre",
+              "@GUID": "{B901C8E6-DCDA-43B6-B6AA-25E32773D19A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3082922736",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moyashi_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moyashi_0102_Kyre",
+              "@GUID": "{207564AC-414F-4930-B98B-918ABC7DEDC2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "68889480",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moyashi_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moyashi_0201_Kyre",
+              "@GUID": "{D4A090C0-4BE5-4FA7-8D10-A7C2A94ECECB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2246511059",
+              "@Name": "Play_VO_Tutorial_TRLevel_Moyashi_0301_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Moyashi_0301_Kyre",
+              "@GUID": "{B37E5CD3-3805-4718-B5F0-0E0152D85D1F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1735456869",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0101_Kyre",
+              "@GUID": "{0E189EF1-095D-4105-B5DF-7C40F1F16EDD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "935056936",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0102_Kyre",
+              "@GUID": "{7FD45E1C-23E1-4CCF-A01A-665CCAC109C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "483123547",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0103_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0103_Kyre",
+              "@GUID": "{49CDCBDD-5734-4416-BFFF-73913A5C11F8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3214656512",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0201_Kyre",
+              "@GUID": "{9FCC6DB1-847F-4928-AEA9-9CC69ADFC99A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4275643677",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0202_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0202_Kyre",
+              "@GUID": "{FF242FF4-1C47-4C04-8EBF-575BA8E6DB89}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "765444786",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0203_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0203_Kyre",
+              "@GUID": "{7B553248-8EE2-4A5D-AA11-D7A272B8ED05}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3741048203",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0301_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0301_Kyre",
+              "@GUID": "{7ACE631C-2055-4860-A65C-5864AE152920}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2435781834",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0302_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0302_Kyre",
+              "@GUID": "{686F8A15-8283-448F-9159-8FC1150E9137}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "333158165",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0303_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0303_Kyre",
+              "@GUID": "{B5B6A6B8-D299-4090-AD07-F40A27830A7B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1856657388",
+              "@Name": "Play_VO_Tutorial_TRLevel_Nana_0304_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Nana_0304_Kyre",
+              "@GUID": "{F31C5AE0-30C2-4E76-A1C9-B72E875BDFDA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3130976170",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0101_Kyre",
+              "@GUID": "{1E2AACBE-6142-409F-B2DD-B93A7F4FF03B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640723179",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0102_Kyre",
+              "@GUID": "{F58C107A-D0F4-4749-9B23-29A75C8B1FC1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4098462648",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0103_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0103_Kyre",
+              "@GUID": "{A04BACCE-42A9-484E-85CF-71722BFF0EAE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1394077385",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0104_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0104_Kyre",
+              "@GUID": "{5071733D-AACD-4C92-BBF0-8BD2D3CB9AD5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "341678099",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0201_Kyre",
+              "@GUID": "{5DE6C45E-4A91-444D-A7E0-F02ACFE53B92}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "609042674",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0202_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0202_Kyre",
+              "@GUID": "{D10F4599-D4A4-4898-B8FF-2AFB9447B754}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "525028189",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0203_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0203_Kyre",
+              "@GUID": "{97EFB81D-ABF8-4750-8F6E-CE755FA78343}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3201251528",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0301_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0301_Kyre",
+              "@GUID": "{47602663-985C-41AC-8525-A6959D8E956A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3725354757",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0302_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0302_Kyre",
+              "@GUID": "{DD69DBA8-3A6F-47D9-A689-A9985FF060EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2473992570",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0303_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0303_Kyre",
+              "@GUID": "{30BEB7BC-4C70-4882-9A0E-852D863EB45D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1082973535",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0304_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0304_Kyre",
+              "@GUID": "{97932ED7-1DF0-49B1-85FB-9349C5E14E21}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "953886492",
+              "@Name": "Play_VO_Tutorial_TRLevel_Prome_0305_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Prome_0305_Kyre",
+              "@GUID": "{A7E6A571-1B27-40DB-BA5A-86DB63617BE9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "31521348",
+              "@Name": "Play_VO_Tutorial_TRLevel_Siro_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Siro_0101_Kyre",
+              "@GUID": "{699B32B4-2CDA-41BA-93A9-FA051E55E3DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2216218337",
+              "@Name": "Play_VO_Tutorial_TRLevel_Siro_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Siro_0102_Kyre",
+              "@GUID": "{23C26181-5F7A-4C75-96AE-DEAF480E4473}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "481264134",
+              "@Name": "Play_VO_Tutorial_TRLevel_Siro_0103_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Siro_0103_Kyre",
+              "@GUID": "{D6BEFDA4-70B2-4BC1-AEC1-F5BE4314EE95}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3338837609",
+              "@Name": "Play_VO_Tutorial_TRLevel_Siro_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_Siro_0201_Kyre",
+              "@GUID": "{C817C4AB-BE4E-4FE7-8D58-41564CF3392D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2896723629",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0101_Kyre",
+              "@GUID": "{F3CD58ED-FE15-4C26-A532-ABC19DEEFD42}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1883222416",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0102_Kyre",
+              "@GUID": "{C39DB0AB-8392-43A6-90F0-43DD63BA3B51}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4073006371",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0103_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0103_Kyre",
+              "@GUID": "{84C9F32C-170F-4CA2-B2E9-B865DB8CD214}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2792888232",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0201_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0201_Kyre",
+              "@GUID": "{09E10239-BB2A-447A-860D-C5D3D1AE8D55}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3593288165",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0202_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0202_Kyre",
+              "@GUID": "{AC22B878-148F-4D17-9A70-246160868D7D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2395217882",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0203_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0203_Kyre",
+              "@GUID": "{D1A97346-5C0B-4870-985B-190A018DCCD3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "951009855",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0204_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0204_Kyre",
+              "@GUID": "{45B87A3D-2DC6-46D2-B5F5-729541D9E517}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1246277372",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0205_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0205_Kyre",
+              "@GUID": "{64750C4C-B90F-4EF5-B4AA-E5A89CE5BB8B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3878290419",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0301_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0301_Kyre",
+              "@GUID": "{B394F93E-F432-48AF-A2FF-A9B0B7BA107B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4104078034",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0302_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0302_Kyre",
+              "@GUID": "{C434CAB5-0DB8-4917-AA11-CEF8E41A3C4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3648898237",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0303_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0303_Kyre",
+              "@GUID": "{255F912C-B286-4E07-9CAF-ED0928A95598}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "877429908",
+              "@Name": "Play_VO_Tutorial_TRLevel_UC_0304_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TRLevel\\Play_VO_Tutorial_TRLevel_UC_0304_Kyre",
+              "@GUID": "{A9936F9A-16F5-41F6-95E7-46FC0EA7953E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1349987409",
+              "@Name": "VO_Tutorial_TRLevel_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0101_Kyre\\VO_Tutorial_TRLevel_0101_Kyre",
+              "@GUID": "{F9840B2B-D1AA-4D14-BA61-5F5A85860D80}"
+            },
+            {
+              "@Id": "4160908468",
+              "@Name": "VO_Tutorial_TRLevel_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0102_Kyre\\VO_Tutorial_TRLevel_0102_Kyre",
+              "@GUID": "{0133D7AE-CD01-49E1-AC1B-FCE3A8B61997}"
+            },
+            {
+              "@Id": "238826284",
+              "@Name": "VO_Tutorial_TRLevel_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0201_Kyre\\VO_Tutorial_TRLevel_0201_Kyre",
+              "@GUID": "{B216D7C9-6BFD-4D5E-B7B8-C03265414A23}"
+            },
+            {
+              "@Id": "4118349865",
+              "@Name": "VO_Tutorial_TRLevel_0202_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0202_Kyre\\VO_Tutorial_TRLevel_0202_Kyre",
+              "@GUID": "{B5902759-18CE-4FB1-914E-819CEF273648}"
+            },
+            {
+              "@Id": "1863671943",
+              "@Name": "VO_Tutorial_TRLevel_0301_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0301_Kyre\\VO_Tutorial_TRLevel_0301_Kyre",
+              "@GUID": "{C34A49A6-AB51-4A88-8AD4-953BADF3AB04}"
+            },
+            {
+              "@Id": "3626221894",
+              "@Name": "VO_Tutorial_TRLevel_0302_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0302_Kyre\\VO_Tutorial_TRLevel_0302_Kyre",
+              "@GUID": "{9153C13C-4F79-4D0B-B8FB-36C4D4D257A9}"
+            },
+            {
+              "@Id": "1532242721",
+              "@Name": "VO_Tutorial_TRLevel_0303_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0303_Kyre\\VO_Tutorial_TRLevel_0303_Kyre",
+              "@GUID": "{86219EF1-9F04-4366-AA92-2B170A8C08F9}"
+            },
+            {
+              "@Id": "425036346",
+              "@Name": "VO_Tutorial_TRLevel_0401_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0401_Kyre\\VO_Tutorial_TRLevel_0401_Kyre",
+              "@GUID": "{19F31FB5-C0C0-4BBF-ACD1-CB74FF0869C0}"
+            },
+            {
+              "@Id": "317584315",
+              "@Name": "VO_Tutorial_TRLevel_0402_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0402_Kyre\\VO_Tutorial_TRLevel_0402_Kyre",
+              "@GUID": "{127AB3AC-D9D8-4BB1-A929-60C94652480D}"
+            },
+            {
+              "@Id": "2812615965",
+              "@Name": "VO_Tutorial_TRLevel_0501_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0501_Kyre\\VO_Tutorial_TRLevel_0501_Kyre",
+              "@GUID": "{9BAD3BE3-1218-4A5A-B8E2-1CCF5460261A}"
+            },
+            {
+              "@Id": "1751628800",
+              "@Name": "VO_Tutorial_TRLevel_0502_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0502_Kyre\\VO_Tutorial_TRLevel_0502_Kyre",
+              "@GUID": "{361C18FB-D59B-4CEB-83D7-CCF1C05D7368}"
+            },
+            {
+              "@Id": "2619821144",
+              "@Name": "VO_Tutorial_TRLevel_0601_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0601_Kyre\\VO_Tutorial_TRLevel_0601_Kyre",
+              "@GUID": "{6A0C2312-04A4-4018-B1B1-16A32B1A71D9}"
+            },
+            {
+              "@Id": "3886254997",
+              "@Name": "VO_Tutorial_TRLevel_0602_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_0602_Kyre\\VO_Tutorial_TRLevel_0602_Kyre",
+              "@GUID": "{E413DF37-BCF7-4EC5-8F56-15F27FB3C8BB}"
+            },
+            {
+              "@Id": "2655816021",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0101_Kyre\\VO_Tutorial_TRLevel_ADD_0101_Kyre",
+              "@GUID": "{22D97EBD-C69D-4D05-BD5C-C2F37C0033B6}"
+            },
+            {
+              "@Id": "2556170008",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0102_Kyre\\VO_Tutorial_TRLevel_ADD_0102_Kyre",
+              "@GUID": "{C7AA49D9-35EA-4AC4-B5C3-EFD200BA332B}"
+            },
+            {
+              "@Id": "1727265227",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0103_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0103_Kyre\\VO_Tutorial_TRLevel_ADD_0103_Kyre",
+              "@GUID": "{79F868EA-8D2D-47DA-9027-E9E39AD30BDF}"
+            },
+            {
+              "@Id": "3523623152",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0201_Kyre\\VO_Tutorial_TRLevel_ADD_0201_Kyre",
+              "@GUID": "{2206479D-AFB5-4FDB-AC13-00FACB35BD5D}"
+            },
+            {
+              "@Id": "613425293",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0202_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0202_Kyre\\VO_Tutorial_TRLevel_ADD_0202_Kyre",
+              "@GUID": "{F48CD29C-D570-4CCB-BA90-DC38EF9F252D}"
+            },
+            {
+              "@Id": "1062695906",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0203_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0203_Kyre\\VO_Tutorial_TRLevel_ADD_0203_Kyre",
+              "@GUID": "{B2D5F51C-DE2B-49AE-85B4-FD3263514A6D}"
+            },
+            {
+              "@Id": "28391655",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0204_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0204_Kyre\\VO_Tutorial_TRLevel_ADD_0204_Kyre",
+              "@GUID": "{C20AC914-D9D5-4E62-BE36-A53CA755571E}"
+            },
+            {
+              "@Id": "3928166331",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0301_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0301_Kyre\\VO_Tutorial_TRLevel_ADD_0301_Kyre",
+              "@GUID": "{BE20909C-7ED7-4A85-88FE-88CC09945DBD}"
+            },
+            {
+              "@Id": "4035618362",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0302_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0302_Kyre\\VO_Tutorial_TRLevel_ADD_0302_Kyre",
+              "@GUID": "{2922F54A-E266-4C8C-8775-EDD519C9F315}"
+            },
+            {
+              "@Id": "1351566533",
+              "@Name": "VO_Tutorial_TRLevel_ADD_0303_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_ADD_0303_Kyre\\VO_Tutorial_TRLevel_ADD_0303_Kyre",
+              "@GUID": "{918C5EB7-ECB9-40B0-A879-F275C8A259D4}"
+            },
+            {
+              "@Id": "2487014298",
+              "@Name": "VO_Tutorial_TRLevel_Halu_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Halu_0101_Kyre\\VO_Tutorial_TRLevel_Halu_0101_Kyre",
+              "@GUID": "{F192091A-0D0D-46B5-B351-5DA40F48B05F}"
+            },
+            {
+              "@Id": "2750624411",
+              "@Name": "VO_Tutorial_TRLevel_Halu_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Halu_0102_Kyre\\VO_Tutorial_TRLevel_Halu_0102_Kyre",
+              "@GUID": "{55FF9AD9-FB23-447B-A436-3895A49EDBBB}"
+            },
+            {
+              "@Id": "3160981352",
+              "@Name": "VO_Tutorial_TRLevel_Halu_0103_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Halu_0103_Kyre\\VO_Tutorial_TRLevel_Halu_0103_Kyre",
+              "@GUID": "{DCB38302-EEB6-4F57-AB10-FC91616D9CFF}"
+            },
+            {
+              "@Id": "439943875",
+              "@Name": "VO_Tutorial_TRLevel_Halu_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Halu_0201_Kyre\\VO_Tutorial_TRLevel_Halu_0201_Kyre",
+              "@GUID": "{3B75EA00-6DBE-458C-8382-E101DF007292}"
+            },
+            {
+              "@Id": "3582043016",
+              "@Name": "VO_Tutorial_TRLevel_Mista_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Mista_0101_Kyre\\VO_Tutorial_TRLevel_Mista_0101_Kyre",
+              "@GUID": "{946DAEB1-1C70-4E0F-A1F9-B8A37C7F3634}"
+            },
+            {
+              "@Id": "129052357",
+              "@Name": "VO_Tutorial_TRLevel_Mista_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Mista_0102_Kyre\\VO_Tutorial_TRLevel_Mista_0102_Kyre",
+              "@GUID": "{2010E2F5-13F6-41AB-B8C8-C5C41A87782B}"
+            },
+            {
+              "@Id": "3685878413",
+              "@Name": "VO_Tutorial_TRLevel_Mista_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Mista_0201_Kyre\\VO_Tutorial_TRLevel_Mista_0201_Kyre",
+              "@GUID": "{F9ACD80B-F2ED-413F-851F-CF0CA5DBF75A}"
+            },
+            {
+              "@Id": "2301108976",
+              "@Name": "VO_Tutorial_TRLevel_Mista_0202_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Mista_0202_Kyre\\VO_Tutorial_TRLevel_Mista_0202_Kyre",
+              "@GUID": "{B8F360E7-0ACA-4CBA-A7CD-6E73CBF8A6D0}"
+            },
+            {
+              "@Id": "3087207274",
+              "@Name": "VO_Tutorial_TRLevel_Mista_0301_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Mista_0301_Kyre\\VO_Tutorial_TRLevel_Mista_0301_Kyre",
+              "@GUID": "{56593258-6DE1-41E0-BED0-5B76A0D4B2E6}"
+            },
+            {
+              "@Id": "2217137701",
+              "@Name": "VO_Tutorial_TRLevel_Moliere_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moliere_0101_Kyre\\VO_Tutorial_TRLevel_Moliere_0101_Kyre",
+              "@GUID": "{1E5DBCDD-9B5D-4554-B27E-AB8C776C5770}"
+            },
+            {
+              "@Id": "1693034472",
+              "@Name": "VO_Tutorial_TRLevel_Moliere_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moliere_0102_Kyre\\VO_Tutorial_TRLevel_Moliere_0102_Kyre",
+              "@GUID": "{75D1E840-EA2D-4FE3-904F-29D82BD73980}"
+            },
+            {
+              "@Id": "3654760896",
+              "@Name": "VO_Tutorial_TRLevel_Moliere_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moliere_0201_Kyre\\VO_Tutorial_TRLevel_Moliere_0201_Kyre",
+              "@GUID": "{B7A5E832-FDD4-48AD-B587-CEA229A03D72}"
+            },
+            {
+              "@Id": "3756695115",
+              "@Name": "VO_Tutorial_TRLevel_Moliere_0301_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moliere_0301_Kyre\\VO_Tutorial_TRLevel_Moliere_0301_Kyre",
+              "@GUID": "{7B5A7071-EDB7-4739-A834-48C9FE1F4C9E}"
+            },
+            {
+              "@Id": "2151820614",
+              "@Name": "VO_Tutorial_TRLevel_Moliere_0401_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moliere_0401_Kyre\\VO_Tutorial_TRLevel_Moliere_0401_Kyre",
+              "@GUID": "{2846BBCB-FCA0-4BF0-80CA-7AA96E416C47}"
+            },
+            {
+              "@Id": "389270663",
+              "@Name": "VO_Tutorial_TRLevel_Moliere_0402_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moliere_0402_Kyre\\VO_Tutorial_TRLevel_Moliere_0402_Kyre",
+              "@GUID": "{67D4F2A3-BF9C-4B8B-8F5F-06AAAA3354B6}"
+            },
+            {
+              "@Id": "4127597928",
+              "@Name": "VO_Tutorial_TRLevel_Moyashi_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moyashi_0101_Kyre\\VO_Tutorial_TRLevel_Moyashi_0101_Kyre",
+              "@GUID": "{B83A66AD-336E-467D-A7B4-C1433FE8CE5F}"
+            },
+            {
+              "@Id": "356733861",
+              "@Name": "VO_Tutorial_TRLevel_Moyashi_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moyashi_0102_Kyre\\VO_Tutorial_TRLevel_Moyashi_0102_Kyre",
+              "@GUID": "{5896E08F-93FD-4B48-A418-C611D63EC7F8}"
+            },
+            {
+              "@Id": "3530679405",
+              "@Name": "VO_Tutorial_TRLevel_Moyashi_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moyashi_0201_Kyre\\VO_Tutorial_TRLevel_Moyashi_0201_Kyre",
+              "@GUID": "{B502B8F9-ADB0-4864-B4C7-0AC10FD92490}"
+            },
+            {
+              "@Id": "1932916298",
+              "@Name": "VO_Tutorial_TRLevel_Moyashi_0301_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Moyashi_0301_Kyre\\VO_Tutorial_TRLevel_Moyashi_0301_Kyre",
+              "@GUID": "{E0DB3AEA-D3BA-4DDC-BB01-04106B6D6A35}"
+            },
+            {
+              "@Id": "427388286",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0101_Kyre\\VO_Tutorial_TRLevel_Nana_0101_Kyre",
+              "@GUID": "{6B682DEE-58F9-4AD0-A782-B162D7C59BE7}"
+            },
+            {
+              "@Id": "4235981023",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0102_Kyre\\VO_Tutorial_TRLevel_Nana_0102_Kyre",
+              "@GUID": "{DA9670A4-EBAA-423E-8F0C-1836C57BEE49}"
+            },
+            {
+              "@Id": "4106893980",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0103_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0103_Kyre\\VO_Tutorial_TRLevel_Nana_0103_Kyre",
+              "@GUID": "{8A9F5516-F7E9-4CC0-A8F0-AF755B1281BB}"
+            },
+            {
+              "@Id": "702236007",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0201_Kyre\\VO_Tutorial_TRLevel_Nana_0201_Kyre",
+              "@GUID": "{1528C78B-18A8-4093-8B15-AEA5CFD5B9D1}"
+            },
+            {
+              "@Id": "2930819878",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0202_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0202_Kyre\\VO_Tutorial_TRLevel_Nana_0202_Kyre",
+              "@GUID": "{F4AE26B8-0BBE-47D5-96D3-13DD7DD150F2}"
+            },
+            {
+              "@Id": "4294608513",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0203_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0203_Kyre\\VO_Tutorial_TRLevel_Nana_0203_Kyre",
+              "@GUID": "{F83C0A8E-3608-4E5C-B85E-10757D4637CA}"
+            },
+            {
+              "@Id": "3683283852",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0301_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0301_Kyre\\VO_Tutorial_TRLevel_Nana_0301_Kyre",
+              "@GUID": "{2844C171-E41D-4D44-912A-7600F0239DDC}"
+            },
+            {
+              "@Id": "3692400777",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0302_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0302_Kyre\\VO_Tutorial_TRLevel_Nana_0302_Kyre",
+              "@GUID": "{E00165A2-9B0D-4911-9C9B-60A711492B99}"
+            },
+            {
+              "@Id": "3351957806",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0303_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0303_Kyre\\VO_Tutorial_TRLevel_Nana_0303_Kyre",
+              "@GUID": "{234A4268-0706-41AC-8A5A-8AA9E05C3656}"
+            },
+            {
+              "@Id": "1602399403",
+              "@Name": "VO_Tutorial_TRLevel_Nana_0304_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Nana_0304_Kyre\\VO_Tutorial_TRLevel_Nana_0304_Kyre",
+              "@GUID": "{E2102E8F-7493-44A0-9F56-A8441EE1E0D0}"
+            },
+            {
+              "@Id": "3594428987",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0101_Kyre\\VO_Tutorial_TRLevel_Prome_0101_Kyre",
+              "@GUID": "{8DC3A3E6-1239-4DE3-96E3-70964B5FA483}"
+            },
+            {
+              "@Id": "3701881018",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0102_Kyre\\VO_Tutorial_TRLevel_Prome_0102_Kyre",
+              "@GUID": "{342D07EB-D177-4EE9-B71A-B10F08DF7FAE}"
+            },
+            {
+              "@Id": "1017829189",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0103_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0103_Kyre\\VO_Tutorial_TRLevel_Prome_0103_Kyre",
+              "@GUID": "{25D6E769-F2CD-463E-AAD2-AEBA93012DA7}"
+            },
+            {
+              "@Id": "2541225052",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0104_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0104_Kyre\\VO_Tutorial_TRLevel_Prome_0104_Kyre",
+              "@GUID": "{8D446CA9-29A3-4E56-A0A5-105DE442505D}"
+            },
+            {
+              "@Id": "2754468466",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0201_Kyre\\VO_Tutorial_TRLevel_Prome_0201_Kyre",
+              "@GUID": "{79A40905-87D0-454C-93F1-EBF08EAB392D}"
+            },
+            {
+              "@Id": "2487103891",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0202_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0202_Kyre\\VO_Tutorial_TRLevel_Prome_0202_Kyre",
+              "@GUID": "{3DA1F758-0BEB-4BE3-90E1-A4671AD9489B}"
+            },
+            {
+              "@Id": "1291593664",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0203_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0203_Kyre\\VO_Tutorial_TRLevel_Prome_0203_Kyre",
+              "@GUID": "{E039E6A7-0BC2-4BCD-A74B-54557E9B9FAF}"
+            },
+            {
+              "@Id": "2322078677",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0301_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0301_Kyre\\VO_Tutorial_TRLevel_Prome_0301_Kyre",
+              "@GUID": "{8DC63815-DC9C-4CDE-AC37-4EA6010E4AB3}"
+            },
+            {
+              "@Id": "2222432664",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0302_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0302_Kyre\\VO_Tutorial_TRLevel_Prome_0302_Kyre",
+              "@GUID": "{22E48468-660F-4E0C-8128-44651DF68762}"
+            },
+            {
+              "@Id": "1393527883",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0303_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0303_Kyre\\VO_Tutorial_TRLevel_Prome_0303_Kyre",
+              "@GUID": "{550006F9-4B88-4E3F-94CE-6204C9B5B0B7}"
+            },
+            {
+              "@Id": "14803918",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0304_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0304_Kyre\\VO_Tutorial_TRLevel_Prome_0304_Kyre",
+              "@GUID": "{7EA79BE6-F9AB-4225-A54D-DF1E49246CA4}"
+            },
+            {
+              "@Id": "3854591401",
+              "@Name": "VO_Tutorial_TRLevel_Prome_0305_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Prome_0305_Kyre\\VO_Tutorial_TRLevel_Prome_0305_Kyre",
+              "@GUID": "{35EA3B77-2A11-46E5-AF7B-8D9E33347D41}"
+            },
+            {
+              "@Id": "1988887575",
+              "@Name": "VO_Tutorial_TRLevel_Siro_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Siro_0101_Kyre\\VO_Tutorial_TRLevel_Siro_0101_Kyre",
+              "@GUID": "{91921D8A-9C5D-4C22-B34B-3D26CD8DF288}"
+            },
+            {
+              "@Id": "246286742",
+              "@Name": "VO_Tutorial_TRLevel_Siro_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Siro_0102_Kyre\\VO_Tutorial_TRLevel_Siro_0102_Kyre",
+              "@GUID": "{6911AE87-3D81-4DB4-9844-54E7BD07A34C}"
+            },
+            {
+              "@Id": "3394165681",
+              "@Name": "VO_Tutorial_TRLevel_Siro_0103_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Siro_0103_Kyre\\VO_Tutorial_TRLevel_Siro_0103_Kyre",
+              "@GUID": "{11AC17C9-2593-46BA-93B9-C5787185416B}"
+            },
+            {
+              "@Id": "2456370670",
+              "@Name": "VO_Tutorial_TRLevel_Siro_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_Siro_0201_Kyre\\VO_Tutorial_TRLevel_Siro_0201_Kyre",
+              "@GUID": "{165CF5EC-1A99-4254-92DE-2B950900DA96}"
+            },
+            {
+              "@Id": "2143029614",
+              "@Name": "VO_Tutorial_TRLevel_UC_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0101_Kyre\\VO_Tutorial_TRLevel_UC_0101_Kyre",
+              "@GUID": "{D318763C-D48B-4E83-B17E-FBEF78D31788}"
+            },
+            {
+              "@Id": "2597739599",
+              "@Name": "VO_Tutorial_TRLevel_UC_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0102_Kyre\\VO_Tutorial_TRLevel_UC_0102_Kyre",
+              "@GUID": "{1542CCF8-3E4C-4A2F-94DC-85D18F908193}"
+            },
+            {
+              "@Id": "2516035532",
+              "@Name": "VO_Tutorial_TRLevel_UC_0103_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0103_Kyre\\VO_Tutorial_TRLevel_UC_0103_Kyre",
+              "@GUID": "{4951A78F-06F6-4875-A67B-AA70D415651C}"
+            },
+            {
+              "@Id": "1675546519",
+              "@Name": "VO_Tutorial_TRLevel_UC_0201_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0201_Kyre\\VO_Tutorial_TRLevel_UC_0201_Kyre",
+              "@GUID": "{897D2B07-8EEA-4836-BD07-AB6467373F46}"
+            },
+            {
+              "@Id": "4227912982",
+              "@Name": "VO_Tutorial_TRLevel_UC_0202_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0202_Kyre\\VO_Tutorial_TRLevel_UC_0202_Kyre",
+              "@GUID": "{F7070EB5-153A-4164-97A7-92D0C6FAE0F2}"
+            },
+            {
+              "@Id": "3080824625",
+              "@Name": "VO_Tutorial_TRLevel_UC_0203_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0203_Kyre\\VO_Tutorial_TRLevel_UC_0203_Kyre",
+              "@GUID": "{A4BFD65A-259A-47C6-BD94-BDEAEB48629D}"
+            },
+            {
+              "@Id": "2565032096",
+              "@Name": "VO_Tutorial_TRLevel_UC_0204_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0204_Kyre\\VO_Tutorial_TRLevel_UC_0204_Kyre",
+              "@GUID": "{4C428C91-2F05-4AE3-AD76-4EDF1CB0F38C}"
+            },
+            {
+              "@Id": "3430953971",
+              "@Name": "VO_Tutorial_TRLevel_UC_0205_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0205_Kyre\\VO_Tutorial_TRLevel_UC_0205_Kyre",
+              "@GUID": "{44FCFE09-23DC-4E79-B77E-FC75CA633A9C}"
+            },
+            {
+              "@Id": "77783676",
+              "@Name": "VO_Tutorial_TRLevel_UC_0301_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0301_Kyre\\VO_Tutorial_TRLevel_UC_0301_Kyre",
+              "@GUID": "{02D4DF84-A3A5-40D1-BF88-0D957B774C69}"
+            },
+            {
+              "@Id": "4209353337",
+              "@Name": "VO_Tutorial_TRLevel_UC_0302_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0302_Kyre\\VO_Tutorial_TRLevel_UC_0302_Kyre",
+              "@GUID": "{542CCF9D-30E7-4DE6-8B31-58F3C137EFBB}"
+            },
+            {
+              "@Id": "363656414",
+              "@Name": "VO_Tutorial_TRLevel_UC_0303_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0303_Kyre\\VO_Tutorial_TRLevel_UC_0303_Kyre",
+              "@GUID": "{8120BF85-476C-4A80-8115-23F8A7F7DDCF}"
+            },
+            {
+              "@Id": "1172461147",
+              "@Name": "VO_Tutorial_TRLevel_UC_0304_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel\\VO_Tutorial_TRLevel_UC_0304_Kyre\\VO_Tutorial_TRLevel_UC_0304_Kyre",
+              "@GUID": "{C55B19A2-09BF-4E4A-AED7-20EACBA3E810}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

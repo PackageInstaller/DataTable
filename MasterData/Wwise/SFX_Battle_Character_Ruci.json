@@ -1,0 +1,585 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2764068693",
+        "@GUID": "{FB9F595F-DAC4-4F8A-886C-36CB23AAA31A}",
+        "@Language": "SFX",
+        "@Hash": "1822769646",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci",
+        "ShortName": "SFX_Battle_Character_Ruci",
+        "Path": "SFX_Battle_Character_Ruci.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "855671798",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_FullAttack",
+              "@GUID": "{4F5F6C82-4AED-4E21-ABF4-1736D8C0DEB6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.95175",
+              "@DurationMax": "7.95175",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "866544668",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "238803905",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_GunFire",
+              "@GUID": "{66426EA9-F195-4316-B4E4-94DEE7337BF0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.971271",
+              "@DurationMax": "1.085458",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "227191657",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_GunFire_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_GunFire_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "316492280",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_GunFire_003.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_GunFire_003_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "739700894",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_GunFire_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_GunFire_001_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1106314792",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Fast",
+              "@GUID": "{F4ECF817-B4FE-4734-85C1-C241C3D6BED8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.017479",
+              "@DurationMax": "1.017479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "215989192",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_NormalSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_NormalSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1990681972",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Long",
+              "@GUID": "{44617EBF-EAEB-4821-AA30-A733852F51A4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.093083",
+              "@DurationMax": "3.093083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "139264418",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_NormalSkill_001.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_NormalSkill_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3821397948",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Short",
+              "@GUID": "{942B034E-95F8-44BF-B0F6-71CE3045ACB9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.202",
+              "@DurationMax": "1.202",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "523391568",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_NormalSkill_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_NormalSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1481710026",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_SpecialAttack",
+              "@GUID": "{51B7E0CA-876A-4525-A5F6-63E56FF36607}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.588646",
+              "@DurationMax": "3.588646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "163531224",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_SpecialAttack_Ruci.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_SpecialAttack_Ruci_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "417349693",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Fast",
+              "@GUID": "{95632CAE-0E2C-43A8-8FDE-20960DF19EEB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.801021",
+              "@DurationMax": "1.801021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "562628779",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3518519769",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Long",
+              "@GUID": "{D232786E-4B22-438B-97A7-EDBA9FE9ACCA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.444167",
+              "@DurationMax": "6.444167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "510429201",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3021733377",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Fast",
+              "@GUID": "{2F49A06A-B2E1-4F12-AFF4-7F4AAF2DDD7C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.179646",
+              "@DurationMax": "1.179646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "282543675",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1689875533",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Long",
+              "@GUID": "{BD2B5DC5-D424-4741-B09C-E858687BD8AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.801813",
+              "@DurationMax": "7.801813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "696484385",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Long_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2283509067",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Short",
+              "@GUID": "{AD72DD8A-65B8-4849-9DEC-2D49A8DC7394}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.980146",
+              "@DurationMax": "1.980146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "840646791",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4105248751",
+              "@Name": "Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Cast\\Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Short",
+              "@GUID": "{70A7C85E-EE63-40AA-9896-72B69B048F28}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.8275",
+              "@DurationMax": "1.8275",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "991422596",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Cast_Ruci_UltraSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2348850844",
+              "@Name": "Play_SFX_Battle_Character_Foley_Ruci_Reload_001",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Foley\\Play_SFX_Battle_Character_Foley_Ruci_Reload_001",
+              "@GUID": "{55B87D54-BC85-4F1D-A40D-D09DA5046C97}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.968292",
+              "@DurationMax": "3.968292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "457190546",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Foley_Ruci_Reload_001.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Foley_Ruci_Reload_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2348850847",
+              "@Name": "Play_SFX_Battle_Character_Foley_Ruci_Reload_002",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Foley\\Play_SFX_Battle_Character_Foley_Ruci_Reload_002",
+              "@GUID": "{707A66D9-A7D2-4CA5-B6DE-2415EE8F14F0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.807771",
+              "@DurationMax": "2.807771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "351781017",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Foley_Ruci_Reload_002.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Foley_Ruci_Reload_002_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1285228698",
+              "@Name": "Play_SFX_Battle_Character_Foley_Ruci_Rideshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Foley\\Play_SFX_Battle_Character_Foley_Ruci_Rideshow",
+              "@GUID": "{280537B9-4104-48FD-AF47-492CACB2B792}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.372646",
+              "@DurationMax": "4.372646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "733585558",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Foley_Ruci_Rideshow_001.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Foley_Ruci_Rideshow_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1035276653",
+              "@Name": "Play_SFX_Battle_Character_Hit_Ruci_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Hit\\Play_SFX_Battle_Character_Hit_Ruci_GunFire",
+              "@GUID": "{C917CEB6-F6AC-43C2-BDB7-2A85A76E6E9F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.378562",
+              "@DurationMax": "1.407521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "258289328",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_003.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_003_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "545899832",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1018755401",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_001_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1584877863",
+              "@Name": "Play_SFX_Battle_Character_Hit_Ruci_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Hit\\Play_SFX_Battle_Character_Hit_Ruci_NormalSkill",
+              "@GUID": "{5842B6DD-077B-4D63-B3EF-9DB3736E5205}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.787375",
+              "@DurationMax": "1.884167",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "328569368",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_NormalSkill_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_NormalSkill_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "985295290",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_NormalSkill_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_NormalSkill_001_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1166117822",
+              "@Name": "Play_SFX_Battle_Character_Hit_Ruci_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Hit\\Play_SFX_Battle_Character_Hit_Ruci_SpecialAttack",
+              "@GUID": "{FC951F3E-1B42-424D-B3FD-FB6BCF78022B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.822042",
+              "@DurationMax": "1.822042",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "232504071",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_SpecialAttack_Ruci_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_SpecialAttack_Ruci_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "608439103",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_SpecialAttack_Ruci_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_SpecialAttack_Ruci_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "824304276",
+              "@Name": "Play_SFX_Battle_Character_Hit_Ruci_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Ruci\\Hit\\Play_SFX_Battle_Character_Hit_Ruci_UltraSkill",
+              "@GUID": "{F34A62FA-0527-4A16-8247-767FDCBDF9F2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.663104",
+              "@DurationMax": "2.663104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "540273759",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_UltraSkill_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_UltraSkill_001_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1036907240",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_UltraSkill_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_UltraSkill_002_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

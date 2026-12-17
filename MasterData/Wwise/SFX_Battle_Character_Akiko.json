@@ -1,0 +1,652 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "64038293",
+        "@GUID": "{353EA851-6A74-4E3B-82C3-8FD3FA301656}",
+        "@Language": "SFX",
+        "@Hash": "2027241157",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko",
+        "ShortName": "SFX_Battle_Character_Akiko",
+        "Path": "SFX_Battle_Character_Akiko.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2586682948",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_FullAttack",
+              "@GUID": "{A4DE66B5-E3E0-4E71-8E96-B7DE41B6DAE8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.551646",
+              "@DurationMax": "11.551646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "921707607",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_FullAttack_Akiko.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_FullAttack_Akiko_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "963731679",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_GunFire",
+              "@GUID": "{602417AC-8A4F-4A7A-AF96-D5D8773CBC32}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.42798",
+              "@DurationMax": "0.517695",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "61468704",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "313383546",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "322804046",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1067470869",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_NormalSkill",
+              "@GUID": "{973C4966-C803-4F48-AA50-2981FB7E8B1A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.772938",
+              "@DurationMax": "2.772938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "602208454",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_Skill_FD01B92A.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2658657994",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_NormalSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_NormalSkill_Fast",
+              "@GUID": "{02B47C63-6DC2-4F68-ABA1-8E47D6E3B67D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.226583",
+              "@DurationMax": "1.226583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "929799443",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_Akiko_NormalSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_Akiko_NormalSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "230509496",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_SpecialAttack",
+              "@GUID": "{FD09329B-4CC0-4218-91D8-D173B1CEDF4C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.127",
+              "@DurationMax": "4.127",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "670385998",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_SpecialSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_SpecialSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3393938164",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_01",
+              "@GUID": "{9AAFC5F3-5142-4DE9-827B-089D1F762C06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.279399",
+              "@DurationMax": "2.279399",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "239113366",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_UltraSkill_S1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_UltraSkill_S1_48E61202.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3393938167",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_02",
+              "@GUID": "{5AAB17DB-BFE5-4FD5-8E38-9088C70E4348}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.162625",
+              "@DurationMax": "3.162625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "645336782",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_UltraSkill_S2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_UltraSkill_S2_F1C5F37F.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "764181083",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Fast",
+              "@GUID": "{0EBF7344-7017-46F9-B5BA-4FC5DAB8413F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.387479",
+              "@DurationMax": "2.387479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "686331513",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_Akiko_UltraSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_Akiko_UltraSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2326252675",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Long",
+              "@GUID": "{C9CE0CF8-4F0F-4865-A7B9-FB321A67F3EB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.893959",
+              "@DurationMax": "6.893959",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "815942784",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Long_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3980782013",
+              "@Name": "Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Cast\\Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Short",
+              "@GUID": "{D7CDE3E7-744B-4A7A-AF0B-2261FFF722DD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.662833",
+              "@DurationMax": "3.662833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "917545541",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Short_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2547594351",
+              "@Name": "Play_SFX_Battle_Character_Foley_Akiko_Aimshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Foley\\Play_SFX_Battle_Character_Foley_Akiko_Aimshow",
+              "@GUID": "{C82310C4-F134-492B-AEAE-E548C5B4571D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.256979",
+              "@DurationMax": "3.256979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "694192645",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_AimShow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_AimShow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1010255752",
+              "@Name": "Play_SFX_Battle_Character_Foley_Akiko_Reload_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Foley\\Play_SFX_Battle_Character_Foley_Akiko_Reload_01",
+              "@GUID": "{5579D330-374B-4974-BEA0-DEB0DF5FCA7D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.860354",
+              "@DurationMax": "2.860354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "691867344",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Reload_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Reload_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1010255755",
+              "@Name": "Play_SFX_Battle_Character_Foley_Akiko_Reload_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Foley\\Play_SFX_Battle_Character_Foley_Akiko_Reload_02",
+              "@GUID": "{9BBAFD6F-FF29-4A56-999D-E777495E8AB2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.997625",
+              "@DurationMax": "2.997625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "220947449",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Reload_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Reload_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1010255754",
+              "@Name": "Play_SFX_Battle_Character_Foley_Akiko_Reload_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Foley\\Play_SFX_Battle_Character_Foley_Akiko_Reload_03",
+              "@GUID": "{7BB3EC6C-A1BF-49FC-B5B6-6C019E80EB7E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.857042",
+              "@DurationMax": "2.857042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "689504842",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_Fpley_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_Fpley_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1010255757",
+              "@Name": "Play_SFX_Battle_Character_Foley_Akiko_Reload_04",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Foley\\Play_SFX_Battle_Character_Foley_Akiko_Reload_04",
+              "@GUID": "{C4B3E78A-B4DD-4C84-9992-936D48884BE7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.130896",
+              "@DurationMax": "2.130896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "784812890",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_Fpley_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_ChrPlayer_Akiko_Weapon_Fpley_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "14778836",
+              "@Name": "Play_SFX_Battle_Character_Foley_Akiko_Rideshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Foley\\Play_SFX_Battle_Character_Foley_Akiko_Rideshow",
+              "@GUID": "{6D960863-7A28-4656-B2AE-0DA74D9A3E42}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.795938",
+              "@DurationMax": "3.795938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "115081658",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_RIDEShow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_RIDEShow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "288572755",
+              "@Name": "Play_SFX_Battle_Character_Hit_Akiko_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Hit\\Play_SFX_Battle_Character_Hit_Akiko_GunFire",
+              "@GUID": "{7FAC5141-8C2B-4E18-9CC6-AF3A829668AA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.921876",
+              "@DurationMax": "1.350785",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "56779802",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "264798529",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "331844186",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "371903089",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "536959598",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "563196975",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "618183958",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01_CF178638.wem"
+                  },
+                  {
+                    "@Id": "696797804",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "856268192",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1017885933",
+                    "@Language": "SFX",
+                    "ShortName": "UI_System_Button_ChrBreak.wav",
+                    "Path": "SFX\\UI_System_Button_ChrBreak_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1027089627",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03_1881B291.wem"
+                  },
+                  {
+                    "@Id": "1050620347",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02_6F3339A7.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3721100209",
+              "@Name": "Play_SFX_Battle_Character_Hit_Akiko_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Hit\\Play_SFX_Battle_Character_Hit_Akiko_NormalSkill",
+              "@GUID": "{1D5B3443-4931-4DD2-A186-963876831939}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.726271",
+              "@DurationMax": "0.726271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1033555603",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_NormalSkill_Hit.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_NormalSkill_Hit_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1421280114",
+              "@Name": "Play_SFX_Battle_Character_Hit_Akiko_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Hit\\Play_SFX_Battle_Character_Hit_Akiko_UltraSkill",
+              "@GUID": "{03EC1515-1C8A-45CD-A0B6-6D774BA62AD2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.48952",
+              "@DurationMax": "2.48952",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "547280793",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_UltraSkill_S3.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_ChrPlayer_Akiko_UltraSkill_S3_418E8062.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3047635671",
+              "@Name": "Play_SFX_Battle_Character_Hit_Akiko_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Hit\\Play_SFX_Battle_Character_Hit_Akiko_UltraSkill_Fast",
+              "@GUID": "{61D863AA-64BD-4940-BDB7-D71E87A86EA8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.764896",
+              "@DurationMax": "1.764896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "775650017",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Hit_Akiko_UltraSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Hit_Akiko_UltraSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1118746839",
+              "@Name": "Play_SFX_Battle_Character_Hit_Akiko_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Akiko\\Hit\\Play_SFX_Battle_Character_Hit_Akiko_UltraSkill_Long",
+              "@GUID": "{3DB592F0-DD02-4355-805E-8764F9285DBD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.859208",
+              "@DurationMax": "1.859208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "375514467",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Hit_Akiko_UltraSkill_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Akiko\\SFX_Battle_Character_Hit_Akiko_UltraSkill_Long_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

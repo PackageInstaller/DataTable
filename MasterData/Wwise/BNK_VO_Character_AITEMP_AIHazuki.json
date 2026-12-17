@@ -1,0 +1,281 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1574687004",
+        "@GUID": "{09E1FACD-E8D0-425D-9A81-182989612816}",
+        "@Language": "SFX",
+        "@Hash": "3126915878",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\BNK_VO_Character_AITEMP_AIHazuki",
+        "ShortName": "BNK_VO_Character_AITEMP_AIHazuki",
+        "Path": "BNK_VO_Character_AITEMP_AIHazuki.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3272336084",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_MainStory_0200009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_MainStory_0200009",
+              "@GUID": "{9474B28B-E76B-4E27-A395-AACBB80B88B6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2770575210",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200063",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200063",
+              "@GUID": "{70BE4D1E-955B-4797-AEAB-C6FE55F7DC09}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2753797618",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200074",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200074",
+              "@GUID": "{C3B31035-8367-4667-9767-79BC594855E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2753797619",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200075",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200075",
+              "@GUID": "{8769C65A-B118-4E6B-8690-3FAA764D109B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2753797616",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200076",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200076",
+              "@GUID": "{6C1B6747-0C07-46BD-9EFB-7FFD390CAC18}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2753797617",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200077",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200077",
+              "@GUID": "{9F5FE26A-3D63-4385-B473-C04CD67F545C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2753797630",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200078",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200078",
+              "@GUID": "{5F8F4E78-2A49-4EB2-B8BF-B241C659BFAA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2938351396",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200083",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200083",
+              "@GUID": "{0662A9A9-FFD4-4821-92AB-200B22E7DF10}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2938351395",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200084",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200084",
+              "@GUID": "{D54FA3C8-AE70-4045-8510-568EDD0F1EFC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2938351394",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200085",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200085",
+              "@GUID": "{4548B68D-0004-4BF4-BB2D-208FCF65AE0B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2938351393",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200086",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200086",
+              "@GUID": "{B1C80A8A-9123-4EE4-A246-D006591AB078}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2938351392",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200087",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200087",
+              "@GUID": "{B4FE0CBD-F1B2-4188-B2DB-4B8A630A4C1B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2938351407",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200088",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200088",
+              "@GUID": "{8D77E4AD-3F4F-4FB8-AF59-831F2C7CA35D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2938351406",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200089",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200089",
+              "@GUID": "{C8CFC22E-3A72-4980-BBAF-7EDBC84BBD5E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2921573812",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200090",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200090",
+              "@GUID": "{4D945BE2-E745-4C9D-AFD7-B28CE2FC88A5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2921573811",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200097",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200097",
+              "@GUID": "{CFE792E9-9CE7-4107-A6FA-6A0942280D02}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2703317571",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200105",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200105",
+              "@GUID": "{ED243043-5098-4020-9FB3-58B593A95BCB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720095289",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200110",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200110",
+              "@GUID": "{CE5655C9-A263-4346-BD55-42EE8EA4067B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2669762401",
+              "@Name": "Play_VO_Character_AITEMP_AIHazuki_SideStory_0200121",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\Play_VO_Character_AITEMP_AIHazuki_SideStory_0200121",
+              "@GUID": "{9076C48F-F674-4978-B37C-CC5CCC8AFF1C}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "302067387",
+              "@Name": "VO_Character_AITEMP_AIHazuki_MainStory_0200009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_MainStory_0200009\\VO_Character_AITEMP_AIHazuki_MainStory_0200009",
+              "@GUID": "{4E8C621E-EB23-41AF-93D8-495A88A30ED1}"
+            },
+            {
+              "@Id": "1864790669",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200063",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200063\\VO_Character_AITEMP_AIHazuki_SideStory_0200063",
+              "@GUID": "{B3213CA7-A02D-4822-823E-E0F0ADB6B723}"
+            },
+            {
+              "@Id": "1881568357",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200074",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200074\\VO_Character_AITEMP_AIHazuki_SideStory_0200074",
+              "@GUID": "{1E2B0DDD-B07D-4244-8260-C7047137B1F5}"
+            },
+            {
+              "@Id": "1881568356",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200075",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200075\\VO_Character_AITEMP_AIHazuki_SideStory_0200075",
+              "@GUID": "{3C3FD2A9-719F-4275-B51F-469324BB88B8}"
+            },
+            {
+              "@Id": "1881568359",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200076",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200076\\VO_Character_AITEMP_AIHazuki_SideStory_0200076",
+              "@GUID": "{44F248DA-68BF-4B14-966D-59CC9E77A605}"
+            },
+            {
+              "@Id": "1881568358",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200077",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200077\\VO_Character_AITEMP_AIHazuki_SideStory_0200077",
+              "@GUID": "{27E99D86-57D1-4DF5-89D2-0B038C9780BD}"
+            },
+            {
+              "@Id": "1881568361",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200078",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200078\\VO_Character_AITEMP_AIHazuki_SideStory_0200078",
+              "@GUID": "{607FB33A-3B73-44FD-9E37-A52E80208DCA}"
+            },
+            {
+              "@Id": "1764125055",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200083",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200083\\VO_Character_AITEMP_AIHazuki_SideStory_0200083",
+              "@GUID": "{ECBBBEFC-B5E1-4B40-B1AF-25C0A0C4C2BB}"
+            },
+            {
+              "@Id": "1764125048",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200084",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200084\\VO_Character_AITEMP_AIHazuki_SideStory_0200084",
+              "@GUID": "{1E9FFAE5-CEAB-4AAC-B8BC-24A549FD8E14}"
+            },
+            {
+              "@Id": "1764125049",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200085",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200085\\VO_Character_AITEMP_AIHazuki_SideStory_0200085",
+              "@GUID": "{4526463A-A5C7-499B-AE3D-79EEA5BEF872}"
+            },
+            {
+              "@Id": "1764125050",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200086",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200086\\VO_Character_AITEMP_AIHazuki_SideStory_0200086",
+              "@GUID": "{98E19B34-3D48-4670-B0DE-3E0761195CEB}"
+            },
+            {
+              "@Id": "1764125051",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200087",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200087\\VO_Character_AITEMP_AIHazuki_SideStory_0200087",
+              "@GUID": "{098F8D2D-747C-4E0D-A5EC-5357D75A1DDD}"
+            },
+            {
+              "@Id": "1764125044",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200088",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200088\\VO_Character_AITEMP_AIHazuki_SideStory_0200088",
+              "@GUID": "{DC4FBA40-2F3F-431D-8184-5B77D9AE00D6}"
+            },
+            {
+              "@Id": "1764125045",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200089",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200089\\VO_Character_AITEMP_AIHazuki_SideStory_0200089",
+              "@GUID": "{2B4421CF-12DB-4A64-8BAB-25617E4F5432}"
+            },
+            {
+              "@Id": "1780902639",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200090",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200090\\VO_Character_AITEMP_AIHazuki_SideStory_0200090",
+              "@GUID": "{DE2C4579-DF2C-47C6-9B6D-021D8092D02A}"
+            },
+            {
+              "@Id": "1780902632",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200097",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200097\\VO_Character_AITEMP_AIHazuki_SideStory_0200097",
+              "@GUID": "{1B06344B-DCD5-4BB5-8F4C-29D4FAC4664B}"
+            },
+            {
+              "@Id": "4146693976",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200105",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200105\\VO_Character_AITEMP_AIHazuki_SideStory_0200105",
+              "@GUID": "{8FC94F27-2A4F-44E0-B27D-20FE9A120B62}"
+            },
+            {
+              "@Id": "4129916394",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200110",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200110\\VO_Character_AITEMP_AIHazuki_SideStory_0200110",
+              "@GUID": "{FE1BF885-1F59-4818-ABAF-C160BB71B4C2}"
+            },
+            {
+              "@Id": "4113138806",
+              "@Name": "VO_Character_AITEMP_AIHazuki_SideStory_0200121",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki\\VO_Character_AITEMP_AIHazuki_SideStory_0200121\\VO_Character_AITEMP_AIHazuki_SideStory_0200121",
+              "@GUID": "{C60C3A6A-2AE7-4E3F-837D-D1EF16E58F9F}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2650516524",
+        "@GUID": "{5BE1C113-526E-4F6C-905B-DC3F7117D4A9}",
+        "@Language": "SFX",
+        "@Hash": "3849777961",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\BNK_VO_Character_Ruci_Mood",
+        "ShortName": "BNK_VO_Character_Ruci_Mood",
+        "Path": "BNK_VO_Character_Ruci_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1957909777",
+              "@Name": "Play_VO_Character_Ruci_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_But",
+              "@GUID": "{855B1D60-C68D-4D94-A7C8-9D7F236A0561}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2025020372",
+              "@Name": "Play_VO_Character_Ruci_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Bye",
+              "@GUID": "{EEC6A6E7-F53C-4B20-AE2A-701C7ED9B2C6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1907776120",
+              "@Name": "Play_VO_Character_Ruci_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Comfort",
+              "@GUID": "{7ED3C1C4-4746-42F1-9AA3-9944841D905B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1890946506",
+              "@Name": "Play_VO_Character_Ruci_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Cuz",
+              "@GUID": "{A0F8182F-CEEE-47C4-B496-03BFFD2F9EE4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3091424743",
+              "@Name": "Play_VO_Character_Ruci_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Echo",
+              "@GUID": "{8544156B-383E-4091-9B51-E24AA64D0EE1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3724031667",
+              "@Name": "Play_VO_Character_Ruci_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Guess",
+              "@GUID": "{53723177-B799-472F-AD7F-AE8425DEC54D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1820577648",
+              "@Name": "Play_VO_Character_Ruci_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Hello_A",
+              "@GUID": "{203103F5-D9D4-4D44-A060-395E440530CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1820577651",
+              "@Name": "Play_VO_Character_Ruci_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Hello_B",
+              "@GUID": "{4AF886DC-D056-4B55-B57D-5E76EF85EDC2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1817598729",
+              "@Name": "Play_VO_Character_Ruci_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_HowAbout",
+              "@GUID": "{91CE10AC-82DA-49F9-84B8-1A7B2E139BB3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1003190177",
+              "@Name": "Play_VO_Character_Ruci_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_LookThis_A",
+              "@GUID": "{0382CFCA-9E97-4C41-959A-3C088D5D3941}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1003190178",
+              "@Name": "Play_VO_Character_Ruci_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_LookThis_B",
+              "@GUID": "{28279781-6A2C-4E32-BD0F-A1C724C65525}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3565132700",
+              "@Name": "Play_VO_Character_Ruci_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Nani_A",
+              "@GUID": "{505C9B04-EF44-45E0-B6E3-46AC6649BE4B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3565132703",
+              "@Name": "Play_VO_Character_Ruci_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Nani_B",
+              "@GUID": "{D3B8FED4-7C17-4C9D-9F8B-86C2DF294A6A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1104121585",
+              "@Name": "Play_VO_Character_Ruci_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_No",
+              "@GUID": "{736A2BA4-F2BD-48CB-9A91-7F66910D6AEF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2327708948",
+              "@Name": "Play_VO_Character_Ruci_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Now",
+              "@GUID": "{2A058C9B-512A-42F4-A368-F8080A155B03}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1120899162",
+              "@Name": "Play_VO_Character_Ruci_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_OK",
+              "@GUID": "{498AAC72-E47F-46C6-B47A-1FC9D43B0335}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2737667396",
+              "@Name": "Play_VO_Character_Ruci_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Past_A",
+              "@GUID": "{EE752F0D-01E9-44C6-86CC-25EE292B566A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2737667399",
+              "@Name": "Play_VO_Character_Ruci_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Past_B",
+              "@GUID": "{04F97556-6A89-419B-8361-97F40C2FEDD6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1322230650",
+              "@Name": "Play_VO_Character_Ruci_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_So",
+              "@GUID": "{0CBEF285-390F-4531-A313-D1B56A409769}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "84328490",
+              "@Name": "Play_VO_Character_Ruci_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Soga",
+              "@GUID": "{C152D099-0752-4BCF-AB38-CF99C07257D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1577934626",
+              "@Name": "Play_VO_Character_Ruci_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_What",
+              "@GUID": "{B9CBE271-CCAA-439D-901D-0A50D482C1E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1693263797",
+              "@Name": "Play_VO_Character_Ruci_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Ruci_Mood\\Play_VO_Character_Ruci_Mood_Yes",
+              "@GUID": "{824C2655-1942-49F8-ADD9-5549396015E6}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1661586858",
+              "@Name": "VO_Character_Ruci_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_But\\VO_Character_Ruci_Mood_But",
+              "@GUID": "{FBD1375B-E612-40BA-A51B-3E27D509D714}"
+            },
+            {
+              "@Id": "1594476535",
+              "@Name": "VO_Character_Ruci_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Bye\\VO_Character_Ruci_Mood_Bye",
+              "@GUID": "{668571A0-3EC3-4B97-B64A-3689D2663E10}"
+            },
+            {
+              "@Id": "25202151",
+              "@Name": "VO_Character_Ruci_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Comfort\\VO_Character_Ruci_Mood_Comfort",
+              "@GUID": "{5E17DA7E-87AC-40AA-A93F-FFE49B4E8231}"
+            },
+            {
+              "@Id": "1594329217",
+              "@Name": "VO_Character_Ruci_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Cuz\\VO_Character_Ruci_Mood_Cuz",
+              "@GUID": "{7016040E-C4DA-4A1F-BB25-09C05E158842}"
+            },
+            {
+              "@Id": "1477475706",
+              "@Name": "VO_Character_Ruci_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Echo\\VO_Character_Ruci_Mood_Echo",
+              "@GUID": "{012287C0-93DD-4F10-AE25-5D2F4EA8B253}"
+            },
+            {
+              "@Id": "948277700",
+              "@Name": "VO_Character_Ruci_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Guess\\VO_Character_Ruci_Mood_Guess",
+              "@GUID": "{23FFB3EA-8A3C-485C-B7EC-697C17F5A79B}"
+            },
+            {
+              "@Id": "3114417351",
+              "@Name": "VO_Character_Ruci_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Hello_A\\VO_Character_Ruci_Mood_Hello_A",
+              "@GUID": "{D6EE1D49-B18F-42F2-B6EC-3CF7F0BF14D2}"
+            },
+            {
+              "@Id": "3114417348",
+              "@Name": "VO_Character_Ruci_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Hello_B\\VO_Character_Ruci_Mood_Hello_B",
+              "@GUID": "{900377BD-8E8C-4518-8349-A1E855AC85B3}"
+            },
+            {
+              "@Id": "2480274848",
+              "@Name": "VO_Character_Ruci_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_HowAbout\\VO_Character_Ruci_Mood_HowAbout",
+              "@GUID": "{3D9825E3-D53E-42C1-8899-4845BB67B49B}"
+            },
+            {
+              "@Id": "2417276916",
+              "@Name": "VO_Character_Ruci_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_LookThis_A\\VO_Character_Ruci_Mood_LookThis_A",
+              "@GUID": "{4A725B1D-2495-4157-81AD-E53658769568}"
+            },
+            {
+              "@Id": "2417276919",
+              "@Name": "VO_Character_Ruci_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_LookThis_B\\VO_Character_Ruci_Mood_LookThis_B",
+              "@GUID": "{FC645D6D-714C-48AB-AA2F-F715ED6F7012}"
+            },
+            {
+              "@Id": "4287152685",
+              "@Name": "VO_Character_Ruci_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Nani_A\\VO_Character_Ruci_Mood_Nani_A",
+              "@GUID": "{AB3ABFCF-CE9F-4BD2-B0D8-C71C3BE9A53D}"
+            },
+            {
+              "@Id": "4287152686",
+              "@Name": "VO_Character_Ruci_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Nani_B\\VO_Character_Ruci_Mood_Nani_B",
+              "@GUID": "{6DCB8FF4-016F-401D-8923-38C21435F7CB}"
+            },
+            {
+              "@Id": "4276527876",
+              "@Name": "VO_Character_Ruci_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_No\\VO_Character_Ruci_Mood_No",
+              "@GUID": "{5BC5935B-5944-42A6-A9E5-C7357DDFFB47}"
+            },
+            {
+              "@Id": "1225957179",
+              "@Name": "VO_Character_Ruci_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Now\\VO_Character_Ruci_Mood_Now",
+              "@GUID": "{658C3A9A-1D4C-4140-B0BA-D351F2675AA7}"
+            },
+            {
+              "@Id": "4259750323",
+              "@Name": "VO_Character_Ruci_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_OK\\VO_Character_Ruci_Mood_OK",
+              "@GUID": "{D1D02845-4D87-4281-9B7F-36E11EAB6205}"
+            },
+            {
+              "@Id": "4224704413",
+              "@Name": "VO_Character_Ruci_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Past_A\\VO_Character_Ruci_Mood_Past_A",
+              "@GUID": "{254AC75A-3BBF-4814-90CF-A63168CE921B}"
+            },
+            {
+              "@Id": "4224704414",
+              "@Name": "VO_Character_Ruci_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Past_B\\VO_Character_Ruci_Mood_Past_B",
+              "@GUID": "{92F89BDB-2B80-4095-A530-775841E4AC0B}"
+            },
+            {
+              "@Id": "166114515",
+              "@Name": "VO_Character_Ruci_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_So\\VO_Character_Ruci_Mood_So",
+              "@GUID": "{9B47ECFC-AC26-4E50-BDE8-86714843F8C0}"
+            },
+            {
+              "@Id": "3799184043",
+              "@Name": "VO_Character_Ruci_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Soga\\VO_Character_Ruci_Mood_Soga",
+              "@GUID": "{4B4EB945-CF2C-47F1-A73F-5966DB4D4555}"
+            },
+            {
+              "@Id": "667199359",
+              "@Name": "VO_Character_Ruci_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_What\\VO_Character_Ruci_Mood_What",
+              "@GUID": "{C8C2A814-0537-4B01-AF7D-62E578B626B7}"
+            },
+            {
+              "@Id": "1934015678",
+              "@Name": "VO_Character_Ruci_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood\\VO_Character_Ruci_Mood_Yes\\VO_Character_Ruci_Mood_Yes",
+              "@GUID": "{BC762F23-162D-4224-A87A-D5FE8E8E4695}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

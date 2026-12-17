@@ -1,0 +1,73 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3437845675",
+        "@GUID": "{DBD8E2DB-4318-4A84-B1F6-8FD199CF497A}",
+        "@Language": "SFX",
+        "@Hash": "3763513553",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRushLevel\\BNK_VO_Tutorial_BossRushLevel",
+        "ShortName": "BNK_VO_Tutorial_BossRushLevel",
+        "Path": "BNK_VO_Tutorial_BossRushLevel.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2522484933",
+              "@Name": "Play_VO_Tutorial_BossRushLevel_Moliere_0101_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRushLevel\\Play_VO_Tutorial_BossRushLevel_Moliere_0101_Kyre",
+              "@GUID": "{69858B8F-6A1F-4492-94FD-B7EF01CDCF83}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1680508296",
+              "@Name": "Play_VO_Tutorial_BossRushLevel_Moliere_0102_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRushLevel\\Play_VO_Tutorial_BossRushLevel_Moliere_0102_Kyre",
+              "@GUID": "{AA327097-BD16-4598-89EC-366BC9824E89}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "804117435",
+              "@Name": "Play_VO_Tutorial_BossRushLevel_Moliere_0103_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRushLevel\\Play_VO_Tutorial_BossRushLevel_Moliere_0103_Kyre",
+              "@GUID": "{C51CAB4B-6713-447B-9AD0-8EEDE6F4892A}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "4214160812",
+              "@Name": "VO_Tutorial_BossRushLevel_Moliere_0101_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRushLevel\\VO_Tutorial_BossRushLevel\\VO_Tutorial_BossRushLevel_Moliere_0101_Kyre\\VO_Tutorial_BossRushLevel_Moliere_0101_Kyre",
+              "@GUID": "{1E6216BF-9C85-49EF-A705-9E89A85A680A}"
+            },
+            {
+              "@Id": "3798717097",
+              "@Name": "VO_Tutorial_BossRushLevel_Moliere_0102_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRushLevel\\VO_Tutorial_BossRushLevel\\VO_Tutorial_BossRushLevel_Moliere_0102_Kyre\\VO_Tutorial_BossRushLevel_Moliere_0102_Kyre",
+              "@GUID": "{B6205E07-D017-409E-ABA5-6DFFF496FC19}"
+            },
+            {
+              "@Id": "4253896910",
+              "@Name": "VO_Tutorial_BossRushLevel_Moliere_0103_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRushLevel\\VO_Tutorial_BossRushLevel\\VO_Tutorial_BossRushLevel_Moliere_0103_Kyre\\VO_Tutorial_BossRushLevel_Moliere_0103_Kyre",
+              "@GUID": "{4E37DBE3-AA06-49EF-8D28-749A9D4031F0}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2891588774",
+        "@GUID": "{C7CF8273-0CFA-4351-AA2E-BBE123E545CA}",
+        "@Language": "SFX",
+        "@Hash": "2918121979",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi",
+        "ShortName": "SFX_Battle_Character_Moyashi",
+        "Path": "SFX_Battle_Character_Moyashi.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3233424193",
+              "@Name": "Play_SFX_Battle_Character_Cast_Moyashi_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Cast\\Play_SFX_Battle_Character_Cast_Moyashi_FullAttack",
+              "@GUID": "{6C4B95CB-03B0-4FBD-A58C-01B0AEC9DC1B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.018229",
+              "@DurationMax": "9.018229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "803397254",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_MotoSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_MotoSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2006368076",
+              "@Name": "Play_SFX_Battle_Character_Cast_Moyashi_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Cast\\Play_SFX_Battle_Character_Cast_Moyashi_GunFire",
+              "@GUID": "{F0A48F59-F615-4772-ADF2-B8F88F6871D0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.932625",
+              "@DurationMax": "0.964844",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "91158359",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire1_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire1_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "373724120",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire1_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "963277692",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire1_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3908411070",
+              "@Name": "Play_SFX_Battle_Character_Cast_Moyashi_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Cast\\Play_SFX_Battle_Character_Cast_Moyashi_NormalSkill",
+              "@GUID": "{5AB17AEC-AE9C-4503-9F55-642781045240}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.278108",
+              "@DurationMax": "1.278108",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "365689411",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Skill_4746FDC2.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "557749755",
+              "@Name": "Play_SFX_Battle_Character_Cast_Moyashi_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Cast\\Play_SFX_Battle_Character_Cast_Moyashi_SpecialAttack",
+              "@GUID": "{87CF7405-985E-4EAB-BF1E-C44DAE050D51}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.414271",
+              "@DurationMax": "3.414271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "237346367",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3780318439",
+              "@Name": "Play_SFX_Battle_Character_Cast_Moyashi_UltraSkill_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Cast\\Play_SFX_Battle_Character_Cast_Moyashi_UltraSkill_01",
+              "@GUID": "{70879B99-2147-4E79-A23A-0C780F42A4D5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.116479",
+              "@DurationMax": "4.116479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "478983501",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_UltraSkill_S1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_UltraSkill_S1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3780318436",
+              "@Name": "Play_SFX_Battle_Character_Cast_Moyashi_UltraSkill_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Cast\\Play_SFX_Battle_Character_Cast_Moyashi_UltraSkill_02",
+              "@GUID": "{FC241929-1D57-4DF5-B96C-FA5F58A44930}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.579456",
+              "@DurationMax": "1.579456",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "635832573",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_UltraSkill_S2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_UltraSkill_S2_F96FB603.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1149867415",
+              "@Name": "Play_SFX_Battle_Character_Foley_Moyashi_Aim",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Foley\\Play_SFX_Battle_Character_Foley_Moyashi_Aim",
+              "@GUID": "{A3B273F5-6C85-46B2-9BA7-83BE3E44D870}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.536083",
+              "@DurationMax": "2.536083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "964564787",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Aim.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Aim_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "211691071",
+              "@Name": "Play_SFX_Battle_Character_Foley_Moyashi_Reload_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Foley\\Play_SFX_Battle_Character_Foley_Moyashi_Reload_01",
+              "@GUID": "{D8D8B951-0DEF-4685-987C-93A93E831CAF}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.590667",
+              "@DurationMax": "1.590667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "818711647",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Reload1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Reload1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "211691068",
+              "@Name": "Play_SFX_Battle_Character_Foley_Moyashi_Reload_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Foley\\Play_SFX_Battle_Character_Foley_Moyashi_Reload_02",
+              "@GUID": "{F7B8C9B2-8251-4812-8A0D-3A506A3B0CBE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.371854",
+              "@DurationMax": "3.371854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "69955806",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Reload2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Reload2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "922165529",
+              "@Name": "Play_SFX_Battle_Character_Foley_Moyashi_Rideshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Foley\\Play_SFX_Battle_Character_Foley_Moyashi_Rideshow",
+              "@GUID": "{E9931502-D42B-49F4-8F03-0ACB52AE2CDA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.819021",
+              "@DurationMax": "2.819021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "682792683",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Ridingshow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Ridingshow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3301086616",
+              "@Name": "Play_SFX_Battle_Character_Hit_Moyashi_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Hit\\Play_SFX_Battle_Character_Hit_Moyashi_GunFire",
+              "@GUID": "{EF6B2085-1F68-424F-A936-45823744A8C6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.644645",
+              "@DurationMax": "1.350785",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "56779802",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "264798529",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "331844186",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "371903089",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "536959598",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "563196975",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "618183958",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01_CF178638.wem"
+                  },
+                  {
+                    "@Id": "696797804",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "856268192",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1027089627",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03_1881B291.wem"
+                  },
+                  {
+                    "@Id": "1050620347",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02_6F3339A7.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1861230514",
+              "@Name": "Play_SFX_Battle_Character_Hit_Moyashi_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Hit\\Play_SFX_Battle_Character_Hit_Moyashi_NormalSkill",
+              "@GUID": "{9697A70D-1884-4165-B536-8B2AE7C02AA6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.160829",
+              "@DurationMax": "3.160829",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "417484166",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Skill_0A5CBC6E.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2332054219",
+              "@Name": "Play_SFX_Battle_Character_Hit_Moyashi_UltraSkill_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Hit\\Play_SFX_Battle_Character_Hit_Moyashi_UltraSkill_01",
+              "@GUID": "{52BBBC5E-8A68-41EB-B122-EAE45C04A258}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.357458",
+              "@DurationMax": "1.377875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "55499068",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_NormalSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_NormalSkill_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "399327292",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_NormalSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_NormalSkill_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2332054216",
+              "@Name": "Play_SFX_Battle_Character_Hit_Moyashi_UltraSkill_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Hit\\Play_SFX_Battle_Character_Hit_Moyashi_UltraSkill_02",
+              "@GUID": "{20D4CD0C-025D-47FE-84C4-7B37C366E0A4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.917",
+              "@DurationMax": "1.917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "139097320",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_UltraSkill_S3.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_UltraSkill_S3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "615766754",
+              "@Name": "Play_SFX_Battle_CHR_Moyashi_Fire2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Cast\\Play_SFX_Battle_CHR_Moyashi_Fire2",
+              "@GUID": "{13C6026B-C3EF-4324-A11E-8E1F20C7B703}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.886604",
+              "@DurationMax": "4.886604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "652474316",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4055122481",
+              "@Name": "Play_SFX_Battle_CHR_Moyashi_Fire2_Imp",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Moyashi\\Cast\\Play_SFX_Battle_CHR_Moyashi_Fire2_Imp",
+              "@GUID": "{326D4AA7-1EF7-4E40-8FAB-A57170F2FDF8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.763208",
+              "@DurationMax": "1.763208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "366610484",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire2_Imp.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_Fire2_Imp_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

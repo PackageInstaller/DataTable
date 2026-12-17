@@ -1,0 +1,151 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "889041151",
+        "@GUID": "{F4042CD3-256D-4273-B3E3-C8213223D81D}",
+        "@Language": "SFX",
+        "@Hash": "1124509949",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\BNK_VO_Character_AITEMP_AISiro",
+        "ShortName": "BNK_VO_Character_AITEMP_AISiro",
+        "Path": "BNK_VO_Character_AITEMP_AISiro.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2229963888",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2021058",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2021058",
+              "@GUID": "{5BB5BDD6-CFAE-4A6B-963E-9327DAF1D636}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "688915917",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2061051",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2061051",
+              "@GUID": "{93A526C4-316E-4705-93D0-8BE6FA5093D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "688915908",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2061058",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2061058",
+              "@GUID": "{C0FD9C71-DA43-4BC1-9D16-65383A23A104}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "739248775",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2061062",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2061062",
+              "@GUID": "{3C06DEDF-F523-4988-8900-1C48D12B35CE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "739248774",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2061063",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2061063",
+              "@GUID": "{56EA0F11-27ED-4B0A-8E65-E940CCA43831}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "772804076",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2061087",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2061087",
+              "@GUID": "{0BD501E8-1A83-4805-A5E2-18D9D7EB5E73}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2079958372",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2071015",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2071015",
+              "@GUID": "{23A240EF-6713-4B42-BA90-C4571D59616A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2763504211",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2101041",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2101041",
+              "@GUID": "{C173CD53-E501-4AC4-9CAA-3CFDFB3A8790}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3395647476",
+              "@Name": "Play_VO_Character_AITEMP_AISiro_MainStory_2112002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AISiro\\Play_VO_Character_AITEMP_AISiro_MainStory_2112002",
+              "@GUID": "{2C8383BA-0A80-4207-B514-DC1D2B9BC6C9}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1410555675",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2021058",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2021058\\VO_Character_AITEMP_AISiro_MainStory_2021058",
+              "@GUID": "{1641AEE9-48CF-4BFF-9F7A-B3B02A41D108}"
+            },
+            {
+              "@Id": "618568710",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2061051",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2061051\\VO_Character_AITEMP_AISiro_MainStory_2061051",
+              "@GUID": "{2C5B07E8-F6AB-4CAE-8631-C7CE05CB15F9}"
+            },
+            {
+              "@Id": "618568719",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2061058",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2061058\\VO_Character_AITEMP_AISiro_MainStory_2061058",
+              "@GUID": "{722E3F93-89D1-4D85-8079-EC8CA2D50A6F}"
+            },
+            {
+              "@Id": "635346424",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2061062",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2061062\\VO_Character_AITEMP_AISiro_MainStory_2061062",
+              "@GUID": "{8D68444B-CB87-4D43-B105-AA64B5007823}"
+            },
+            {
+              "@Id": "635346425",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2061063",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2061063\\VO_Character_AITEMP_AISiro_MainStory_2061063",
+              "@GUID": "{14488697-F3A2-49B4-BE79-ACB72F34EEA6}"
+            },
+            {
+              "@Id": "400459767",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2061087",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2061087\\VO_Character_AITEMP_AISiro_MainStory_2061087",
+              "@GUID": "{208EB66E-29E2-4F5C-AB2E-2A3C3BDE41C2}"
+            },
+            {
+              "@Id": "3904368159",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2071015",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2071015\\VO_Character_AITEMP_AISiro_MainStory_2071015",
+              "@GUID": "{8B8FA7DD-193B-4F98-8B26-1922C2B11C42}"
+            },
+            {
+              "@Id": "1380133328",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2101041",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2101041\\VO_Character_AITEMP_AISiro_MainStory_2101041",
+              "@GUID": "{0ADAC955-D256-4FDD-89B6-DD07F1AF0E84}"
+            },
+            {
+              "@Id": "1226698395",
+              "@Name": "VO_Character_AITEMP_AISiro_MainStory_2112002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro\\VO_Character_AITEMP_AISiro_MainStory_2112002\\VO_Character_AITEMP_AISiro_MainStory_2112002",
+              "@GUID": "{F589A0B5-BA31-4AF1-890B-07782B007576}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2885511695",
+        "@GUID": "{AE1074EB-2C7A-4A22-BB79-4DA0716BB42E}",
+        "@Language": "SFX",
+        "@Hash": "1356665520",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle",
+        "ShortName": "SFX_Battle_Character_Giselle",
+        "Path": "SFX_Battle_Character_Giselle.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2924518290",
+              "@Name": "Play_SFX_Battle_Character_Cast_Giselle_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Cast\\Play_SFX_Battle_Character_Cast_Giselle_FullAttack",
+              "@GUID": "{F6D72ED8-A6FA-441F-8CBB-353B762A6773}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.319083",
+              "@DurationMax": "9.319083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "322915077",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1215375353",
+              "@Name": "Play_SFX_Battle_Character_Cast_Giselle_GunFire_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Cast\\Play_SFX_Battle_Character_Cast_Giselle_GunFire_01",
+              "@GUID": "{289328FA-387C-4560-B40D-00DF82FE7B2E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.924458",
+              "@DurationMax": "2.006667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "269641627",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_1_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "958139653",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_1_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1215375354",
+              "@Name": "Play_SFX_Battle_Character_Cast_Giselle_GunFire_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Cast\\Play_SFX_Battle_Character_Cast_Giselle_GunFire_02",
+              "@GUID": "{789754C8-E48E-481C-90E3-6AB0594D6A27}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.947417",
+              "@DurationMax": "2.147792",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "208164556",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "772784978",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_2_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "459083607",
+              "@Name": "Play_SFX_Battle_Character_Cast_Giselle_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Cast\\Play_SFX_Battle_Character_Cast_Giselle_NormalSkill",
+              "@GUID": "{28D950BA-0674-45E7-A031-05629F08376A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.045724",
+              "@DurationMax": "3.045724",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "123417727",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_NormalSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_NormalSkill_294C87B2.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3234912878",
+              "@Name": "Play_SFX_Battle_Character_Cast_Giselle_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Cast\\Play_SFX_Battle_Character_Cast_Giselle_SpecialAttack",
+              "@GUID": "{EEB0FD2D-89A5-4E11-8503-87927754BA55}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.070125",
+              "@DurationMax": "2.070125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "336070962",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1682085156",
+              "@Name": "Play_SFX_Battle_Character_Cast_Giselle_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Cast\\Play_SFX_Battle_Character_Cast_Giselle_UltraSkill",
+              "@GUID": "{5258EDAA-6C83-4873-B2F0-2C9A2C56E77F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.903084",
+              "@DurationMax": "8.903084",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "463386016",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_UltraSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3610399241",
+              "@Name": "Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Cast\\Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long",
+              "@GUID": "{FC5356E5-CD3F-4EC7-AE9E-1D6F15D924C7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.",
+              "@DurationMax": "10.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "542232031",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2094231071",
+              "@Name": "Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Cast\\Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Short",
+              "@GUID": "{43947AF6-CDFB-4AB0-B104-69315F6D38D8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.604136",
+              "@DurationMax": "8.604136",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "277860414",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long_72A85EE9.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3761042340",
+              "@Name": "Play_SFX_Battle_Character_Foley_Giselle_Reload_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Foley\\Play_SFX_Battle_Character_Foley_Giselle_Reload_1",
+              "@GUID": "{DDFAFC82-95E4-42EB-A694-4E248C8BE855}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.149563",
+              "@DurationMax": "2.149563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "102375670",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Foley_Giselle_Reload_1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Foley_Giselle_Reload_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3761042343",
+              "@Name": "Play_SFX_Battle_Character_Foley_Giselle_Reload_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Foley\\Play_SFX_Battle_Character_Foley_Giselle_Reload_2",
+              "@GUID": "{7CE3ABDF-D8D4-4937-9AC8-8A9639DFD730}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.918313",
+              "@DurationMax": "2.918313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "735589419",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Foley_Giselle_Reload_2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Foley_Giselle_Reload_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3761042342",
+              "@Name": "Play_SFX_Battle_Character_Foley_Giselle_Reload_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Foley\\Play_SFX_Battle_Character_Foley_Giselle_Reload_3",
+              "@GUID": "{2198FFF7-1BB2-4001-986E-CA4CAC0B5A59}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.696787",
+              "@DurationMax": "0.696787",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "920961533",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_1_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Cast_Giselle_GunFire_1_01_1A08A253.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4283611665",
+              "@Name": "Play_SFX_Battle_Character_Hit_Giselle_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Hit\\Play_SFX_Battle_Character_Hit_Giselle_GunFire",
+              "@GUID": "{167E0349-0C97-4DB7-A20F-AB00A4DDDA25}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.652229",
+              "@DurationMax": "1.75825",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "66945127",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_1_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "96520646",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_2_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "142173618",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_3_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_3_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "295435562",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_1_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "710465937",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "881203385",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_3_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_GunFire_3_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2303156371",
+              "@Name": "Play_SFX_Battle_Character_Hit_Giselle_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Hit\\Play_SFX_Battle_Character_Hit_Giselle_NormalSkill",
+              "@GUID": "{929A4A8B-CC9F-4669-ADE4-F4F859305DE9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.382604",
+              "@DurationMax": "1.446208",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "420348025",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_NormalSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_NormalSkill_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "603942119",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_NormalSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_NormalSkill_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2598097114",
+              "@Name": "Play_SFX_Battle_Character_Hit_Giselle_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Hit\\Play_SFX_Battle_Character_Hit_Giselle_SpecialAttack",
+              "@GUID": "{6E32C7F6-7FA7-4010-90AE-AB7FCAEB0FA0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.661312",
+              "@DurationMax": "1.661312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "860688089",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2071325984",
+              "@Name": "Play_SFX_Battle_Character_Hit_Giselle_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Giselle\\Hit\\Play_SFX_Battle_Character_Hit_Giselle_UltraSkill",
+              "@GUID": "{5F871E07-6B26-4E15-B6D5-EA7781131565}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.066125",
+              "@DurationMax": "2.66175",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "377466298",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_UltraSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_UltraSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "867619017",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_UltraSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Character_Hit_Giselle_UltraSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

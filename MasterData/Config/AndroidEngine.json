@@ -1,0 +1,111 @@
+{
+  "/Script/Engine.Engine": {
+    "DefaultBloomKernelTextureName": "/Engine/EngineResources/DefaultTexture.DefaultTexture"
+  },
+  "PlatformCrypto": {
+    "PlatformRequiresDataCrypto": "True",
+    "PakSigningRequired": "False"
+  },
+  "/Script/Engine.GarbageCollectionSettings": {
+    "gc.MaxObjectsInGame": "500000"
+  },
+  "Audio": {
+    "AudioDeviceModuleName": "AndroidAudio",
+    "AudioMixerModuleName": "AudioMixerAndroid",
+    "PlatformHeadroomDB": "-6",
+    "UseAudioMixer": "true"
+  },
+  "PlatformMemoryBuckets": {
+    "LargestMemoryBucket_MinGB": "8",
+    "LargerMemoryBucket_MinGB": "6",
+    "DefaultMemoryBucket_MinGB": "4",
+    "SmallerMemoryBucket_MinGB": "3",
+    "SmallestMemoryBucket_MinGB": "3"
+  },
+  "DeviceProfileManager": {
+    "DeviceProfileSelectionModule": "\"AndroidDeviceProfileSelectorRuntime\""
+  },
+  "Advertising": {
+    "DefaultProviderName": "AndroidAdvertising"
+  },
+  "OnlineSubsystem": {
+    "DefaultPlatformService": "GooglePlay"
+  },
+  "SlateRenderer": {
+    "NumPreallocatedVertices": "200"
+  },
+  "/Script/TcpMessaging.TcpMessagingSettings": {
+    "EnableTransport": "True",
+    "ListenEndpoint": "127.0.0.1:6666",
+    "!ConnectToEndpoints": "CLEAR_ARRAY",
+    "ConnectionRetryDelay": "0"
+  },
+  "LocalNotification": {
+    "DefaultPlatformService": "AndroidLocalNotification"
+  },
+  "DeviceScreenDensity": {
+    "+Devices": "(Model=\"EVA-L09\",Density=423) ; Huawei P9"
+  },
+  "ConsoleVariables": {
+    "r.ShaderPipelineCache.Enabled": "0",
+    "Slate.CacheRenderData": "0",
+    "r.VSync": "1",
+    "r.ParallelShadows": "0",
+    "TaskGraph.EnablePowerSavingThreadPriorityReduction": "1",
+    "r.Vulkan.Depth24Bit": "0",
+    "r.Shadow.ForceSerialSingleRenderPass": "0",
+    "r.Forward.LightGridSizeZ": "8",
+    "r.Forward.MaxCulledLightsPerCell": "8",
+    "r.HairStrands.Simulation": "0",
+    "r.HairStrands.Strands": "0",
+    "r.HairStrands.Binding": "0",
+    "r.CSM.ControlCSMRadiusFactor": "4.0",
+    "r.Shadow.CSMCacheNum": "2",
+    "r.Debug.OutputPSOLog": "1",
+    "r.PSO.AsyncCreate": "1",
+    "r.Vulkan.EnableDefrag": "0",
+    "r.GPUCrashDebugging": "0",
+    "r.Vulkan.SupportsTimestampQueries": "1",
+    "Debug.OOMMemReport": "1",
+    "fx.NiagaraAllowRuntimeScalabilityChanges": "1",
+    "fx.NiagaraAllowGPUParticles": "0",
+    "FX.AllowGPUSorting": "0",
+    "fx.NiagaraAllowComputeShaders": "0",
+    "r.Android.SwappyGPUFrameTimeFence": "35",
+    "Sequencer.ThreadedEvaluation.AllocationThreshold": "256",
+    "Sequencer.ThreadedEvaluation.EntityThreshold": "2048"
+  },
+  "OnlineSubsystemGooglePlay.Store": {
+    "bSupportsInAppPurchasing": "true",
+    "bUseStoreV2": "true",
+    "bUseGooglePlayBillingApiV2": "true"
+  },
+  "ThermalSensors": {
+    "+SensorLocations": "/sys/htc/cpu_temp"
+  },
+  "/Script/Engine.RendererSettings": {
+    "r.DistanceFields": "0",
+    "r.Mobile.ShadingPath": "0",
+    "r.Vulkan.RHIThread": "1",
+    "r.MobileMSAA": "4",
+    "r.SMG.AAMethod": "4",
+    "r.Qualcomm.SGSR.Enabled": "0",
+    "r.ShaderPipelineCache.PrecompileBatchSize": "20"
+  },
+  "AlternateTextureCompression": {
+    "TextureCompressionFormat": "\"\"",
+    "TextureFormatPrefix": "\"\""
+  },
+  "DevOptions.Shaders": {
+    "NeedsShaderStableKeys": "True",
+    "bNeedsShaderStableKeys": "True"
+  },
+  "/Script/AndroidRuntimeSettings.AndroidRuntimeSettings": {},
+  "Core.Log": {
+    "LogImageWrapper": "Error",
+    "LogSerialization": "Error",
+    "LogAnimation": "Error",
+    "LogPrimitiveComponent": "Error",
+    "LogNiagara": "Error"
+  }
+}

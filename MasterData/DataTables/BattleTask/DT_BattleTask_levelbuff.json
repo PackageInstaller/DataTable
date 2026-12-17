@@ -1,0 +1,800 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": null,
+  "count": 16,
+  "rows": {
+    "300001": {
+      "Desc": "治疗流1-Boss获得随时间衰减的护盾。此护盾存在期间，减免70%伤害",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "Shield": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 4094
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "3000011": {
+      "Desc": "治疗流1-护盾减伤",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "DamageDec": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [
+            {
+              "Name": {
+                "ID": 17
+              },
+              "Base": 0.7,
+              "Percent": 0.0,
+              "Additional": 0.0,
+              "Ratio": 0.0
+            }
+          ],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "3000012": {
+      "Desc": "治疗流1-护盾移除加回减伤",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "DamageInc": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [
+            {
+              "Name": {
+                "ID": 17
+              },
+              "Base": -0.7,
+              "Percent": 0.0,
+              "Additional": 0.0,
+              "Ratio": 0.0
+            }
+          ],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "300002": {
+      "Desc": "治疗流2-拥有【元气】的角色无视护盾和【时衰护盾】的减伤效果",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "300003": {
+      "Desc": "护盾流1-每触发一次【以逸待劳】的反击，该角色获得等同于自身最大生命值5%的护盾",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "ShieldBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 4091
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "300004": {
+      "Desc": "弱点流1-同时破韧多个怪物时，每破韧一个怪物获得6层【精准】",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "300005": {
+      "Desc": "弱点流2-Boss每次进入破韧状态，其韧性值上限减二",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "300006": {
+      "Desc": "异常流1-【灼烧】效果的层数上限+1",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "300007": {
+      "Desc": "异常流2-技能命中相同属性的怪物时，【灼烧】的施加效果会额外触发一次",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "ExtraBrun": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 124
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 4058
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "300008": {
+      "Desc": "异常流3-BOSS超过4秒未受到伤害，会回复20%自身最大生命值",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "DamageDecrease": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 4092
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "300009": {
+      "Desc": "暴击流1-【爆炸】、【次级爆炸】的伤害对Boss额外增加20%",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "300010": {
+      "Desc": "暴击流2-若本次技能未暴击，则该角色暴击率增加20%。直到下一次技能暴击，清除所有因本效果获得的暴击率",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "3000101": {
+      "Desc": "暴击流2-暴击清空暴击率",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "300011": {
+      "Desc": "总攻流1-总攻开始时，每次触发【空中打击】都使该次伤害额外增加10%",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "3000111": {
+      "Desc": "总攻流1-总攻结束清空增伤",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "300012": {
+      "Desc": "总攻流2-战斗开始时，获得30点总攻值",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "AOA": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 1
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 30.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    }
+  }
+}

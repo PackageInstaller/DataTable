@@ -1,0 +1,2327 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "845700945",
+        "@GUID": "{321E9534-1536-432D-BE90-8B6D6F068CD2}",
+        "@Language": "SFX",
+        "@Hash": "2360805595",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_Battle\\Mus_Battle_Boss",
+        "ShortName": "Mus_Battle_Boss",
+        "Path": "Mus_Battle_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2673956994",
+              "@Name": "Play_Mus_Battle_Band_Boss",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_Battle_Band_Boss",
+              "@GUID": "{7AF98E64-F94C-4CC6-8892-29C75BCFFE6B}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "20377544",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_01_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_01_BPM150_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "47740110",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_03_Intro_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_03_Intro_BPM150_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "80703856",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_02_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_02_BPM150_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "504391510",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_02_Intro_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_02_Intro_BPM150_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "795858605",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_03_Loop_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_03_Loop_BPM150_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "20377544",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_01_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_01_BPM150_4766FE73.wem",
+                    "PrefetchSize": "2233"
+                  },
+                  {
+                    "@Id": "47740110",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_03_Intro_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_03_Intro_BPM150_4766FE73.wem",
+                    "PrefetchSize": "2892"
+                  },
+                  {
+                    "@Id": "80703856",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_02_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_02_BPM150_4766FE73.wem",
+                    "PrefetchSize": "2492"
+                  },
+                  {
+                    "@Id": "504391510",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_02_Intro_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_02_Intro_BPM150_4766FE73.wem",
+                    "PrefetchSize": "2437"
+                  },
+                  {
+                    "@Id": "795858605",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_03_Loop_BPM150.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_03_Loop_BPM150_4766FE73.wem",
+                    "PrefetchSize": "3178"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{3F57D5C1-4DE4-49AD-A49E-082041C3C6E8}",
+                        "Media": {
+                          "File": {
+                            "@Id": "20377544"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{D5550B6D-2E73-4751-A02E-E3B89BB455F4}",
+                        "Media": {
+                          "File": [
+                            {
+                              "@Id": "80703856"
+                            },
+                            {
+                              "@Id": "504391510"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{E4BAD320-CC73-4E09-AF69-C6FD3D4E8647}",
+                        "Media": {
+                          "File": [
+                            {
+                              "@Id": "47740110"
+                            },
+                            {
+                              "@Id": "795858605"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{D84AB3D2-20B7-46A4-BBE8-FC6246D5D3D2}",
+                        "Media": {
+                          "File": {
+                            "@Id": "20377544"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{5B789379-262F-4E86-ACC4-097B303CE91E}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{D84AB3D2-20B7-46A4-BBE8-FC6246D5D3D2}",
+                        "Media": {
+                          "File": [
+                            {
+                              "@Id": "80703856"
+                            },
+                            {
+                              "@Id": "504391510"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{52FF60F6-5EAD-4D54-B833-07E20F17ADED}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{D84AB3D2-20B7-46A4-BBE8-FC6246D5D3D2}",
+                        "Media": {
+                          "File": [
+                            {
+                              "@Id": "80703856"
+                            },
+                            {
+                              "@Id": "504391510"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{9F72E088-FB94-4E76-8C05-5B2C79B78580}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{D84AB3D2-20B7-46A4-BBE8-FC6246D5D3D2}",
+                        "Media": {
+                          "File": [
+                            {
+                              "@Id": "47740110"
+                            },
+                            {
+                              "@Id": "795858605"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{A706CE33-1401-4904-A3D3-7EBCF801180B}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{D84AB3D2-20B7-46A4-BBE8-FC6246D5D3D2}",
+                        "Media": {
+                          "File": [
+                            {
+                              "@Id": "47740110"
+                            },
+                            {
+                              "@Id": "795858605"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1305823856",
+              "@Name": "Play_Mus_Battle_Campus_Boss",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_Battle_Campus_Boss",
+              "@GUID": "{E337CEC2-722F-4A67-9E36-89CB753CD651}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "43553387",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "441753850",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Win\\Mus_Battle_Chase_2412_Win_BPM130.wav",
+                    "Path": "SFX\\Music\\Battle\\Win\\Mus_Battle_Chase_2412_Win_BPM130_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "529164764",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "565366413",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "669123479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "814863591",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_03_Intro_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_03_Intro_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "853523246",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_Transition_Groove_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_Transition_Groove_01_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "862584824",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_02_Intro_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_02_Intro_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "889879450",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_01_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "902282366",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\SMG-Mus_Battle_Debut_0908.wav",
+                    "Path": "SFX\\Music_Temp\\SMG-Mus_Battle_Debut_0908_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "1001444944",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Wave_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Wave_01_BPM147_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "43553387",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2116"
+                  },
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2316"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem",
+                    "PrefetchSize": "1890"
+                  },
+                  {
+                    "@Id": "441753850",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Win\\Mus_Battle_Chase_2412_Win_BPM130.wav",
+                    "Path": "SFX\\Music\\Battle\\Win\\Mus_Battle_Chase_2412_Win_BPM130_4766FE73.wem",
+                    "PrefetchSize": "5818"
+                  },
+                  {
+                    "@Id": "529164764",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73_4766FE73.wem",
+                    "PrefetchSize": "3301"
+                  },
+                  {
+                    "@Id": "565366413",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2235"
+                  },
+                  {
+                    "@Id": "669123479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2213"
+                  },
+                  {
+                    "@Id": "814863591",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_03_Intro_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_03_Intro_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2174"
+                  },
+                  {
+                    "@Id": "853523246",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_Transition_Groove_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_Transition_Groove_01_BPM147_4766FE73.wem",
+                    "PrefetchSize": "1449"
+                  },
+                  {
+                    "@Id": "862584824",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_02_Intro_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_02_Intro_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2197"
+                  },
+                  {
+                    "@Id": "889879450",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_01_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2159"
+                  },
+                  {
+                    "@Id": "902282366",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\SMG-Mus_Battle_Debut_0908.wav",
+                    "Path": "SFX\\Music_Temp\\SMG-Mus_Battle_Debut_0908_4766FE73.wem",
+                    "PrefetchSize": "2781"
+                  },
+                  {
+                    "@Id": "1001444944",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Wave_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Wave_01_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2811"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{6DC67303-458B-4D31-84EA-E9AD69A48566}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "889879450"
+                                },
+                                {
+                                  "@Id": "902282366"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": {
+                                "@Id": "1001444944"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{5B789379-262F-4E86-ACC4-097B303CE91E}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "853523246"
+                                },
+                                {
+                                  "@Id": "862584824"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{52FF60F6-5EAD-4D54-B833-07E20F17ADED}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": {
+                                "@Id": "1001444944"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{9F72E088-FB94-4E76-8C05-5B2C79B78580}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "814863591"
+                                },
+                                {
+                                  "@Id": "853523246"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "529164764"
+                                },
+                                {
+                                  "@Id": "565366413"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{CB71338C-D385-491E-8DA2-FDF030248568}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{C2E0548C-254B-46FE-B47E-4F9EC318662E}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{9A917EEE-B396-4CA2-BC33-537264D725A9}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{88AF2CD4-3D4B-45F2-B071-B7573F0F2DFD}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {}
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{CB71338C-D385-491E-8DA2-FDF030248568}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "529164764"
+                                },
+                                {
+                                  "@Id": "565366413"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{C2E0548C-254B-46FE-B47E-4F9EC318662E}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "529164764"
+                                },
+                                {
+                                  "@Id": "565366413"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{0F29D4CA-8818-43E8-8D9F-C46791BD1559}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": {
+                                "@Id": "441753850"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{09A23CD9-1D42-4F5D-B13A-B7848E1D1C96}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "96340833"
+                                },
+                                {
+                                  "@Id": "363356863"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "967158773",
+              "@Name": "Play_Mus_Battle_Ocean_Boss",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_Battle_Ocean_Boss",
+              "@GUID": "{A52227F2-5D1F-4217-9AAF-3F3051CAF0C5}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "87191334",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Win\\Mus_Battle_Knzol_2412_Win_BPM126.wav",
+                    "Path": "SFX\\Music\\Battle\\Win\\Mus_Battle_Knzol_2412_Win_BPM126_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "328022302",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_wave_01_Loop_BPM100.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_wave_01_Loop_BPM100_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "427878926",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM100.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM100_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "440476246",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_01_Loop_BPM120.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_01_Loop_BPM120_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "537903887",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_Battle_Ocean_Boss_Wave_01_End.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_Battle_Ocean_Boss_Wave_01_End_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "574632310",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Debut_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Debut_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "730419643",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_Death_1216\\Mus_Battle_Ocean_Boss_Death_Cutscene_v1_BPM160.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_Death_1216\\Mus_Battle_Ocean_Boss_Death_Cutscene_v1_BPM160_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "87191334",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Win\\Mus_Battle_Knzol_2412_Win_BPM126.wav",
+                    "Path": "SFX\\Music\\Battle\\Win\\Mus_Battle_Knzol_2412_Win_BPM126_4766FE73.wem",
+                    "PrefetchSize": "4062"
+                  },
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2316"
+                  },
+                  {
+                    "@Id": "328022302",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_wave_01_Loop_BPM100.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_wave_01_Loop_BPM100_4766FE73.wem",
+                    "PrefetchSize": "1754"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem",
+                    "PrefetchSize": "1890"
+                  },
+                  {
+                    "@Id": "427878926",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM100.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM100_4766FE73.wem",
+                    "PrefetchSize": "2939"
+                  },
+                  {
+                    "@Id": "440476246",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_01_Loop_BPM120.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_01_Loop_BPM120_4766FE73.wem",
+                    "PrefetchSize": "2516"
+                  },
+                  {
+                    "@Id": "537903887",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_Battle_Ocean_Boss_Wave_01_End.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_Battle_Ocean_Boss_Wave_01_End_4766FE73.wem",
+                    "PrefetchSize": "1930"
+                  },
+                  {
+                    "@Id": "574632310",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Debut_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Debut_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2581"
+                  },
+                  {
+                    "@Id": "730419643",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_Death_1216\\Mus_Battle_Ocean_Boss_Death_Cutscene_v1_BPM160.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_Death_1216\\Mus_Battle_Ocean_Boss_Death_Cutscene_v1_BPM160_4766FE73.wem",
+                    "PrefetchSize": "413"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{6DC67303-458B-4D31-84EA-E9AD69A48566}",
+                        "Media": {
+                          "File": {
+                            "@Id": "574632310"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Media": {
+                          "File": {
+                            "@Id": "440476246"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{CB71338C-D385-491E-8DA2-FDF030248568}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Media": {
+                          "File": {
+                            "@Id": "427878926"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                        "Media": {
+                          "File": {
+                            "@Id": "328022302"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{5B789379-262F-4E86-ACC4-097B303CE91E}",
+                        "Media": {
+                          "File": {
+                            "@Id": "537903887"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{52FF60F6-5EAD-4D54-B833-07E20F17ADED}",
+                        "Media": {
+                          "File": {
+                            "@Id": "328022302"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {}
+                  },
+                  {
+                    "@SwitchValue": "{88AF2CD4-3D4B-45F2-B071-B7573F0F2DFD}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Media": {
+                          "File": {
+                            "@Id": "730419643"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{0F29D4CA-8818-43E8-8D9F-C46791BD1559}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Media": {
+                          "File": {
+                            "@Id": "87191334"
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{09A23CD9-1D42-4F5D-B13A-B7848E1D1C96}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Media": {
+                          "File": [
+                            {
+                              "@Id": "96340833"
+                            },
+                            {
+                              "@Id": "363356863"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "955794238",
+              "@Name": "Play_Mus_Battle_Ocean_Boss_Stage01_CutScene",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_Battle_Ocean_Boss_Stage01_CutScene",
+              "@GUID": "{7C2EB2CC-7517-41C1-8B5C-ADCECD5F6BAE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "440476246",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_01_Loop_BPM120.wav",
+                  "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_01_Loop_BPM120_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "440476246",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_01_Loop_BPM120.wav",
+                  "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_01_Loop_BPM120_4766FE73.wem",
+                  "PrefetchSize": "2516"
+                }
+              }
+            },
+            {
+              "@Id": "2155115067",
+              "@Name": "Play_Mus_Battle_Ocean_Boss_Stage02_CutScene",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_Battle_Ocean_Boss_Stage02_CutScene",
+              "@GUID": "{FCE1D3A7-BF7E-42D1-A9CD-525FCB2516F5}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "427878926",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM100.wav",
+                  "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM100_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "427878926",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM100.wav",
+                  "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM100_4766FE73.wem",
+                  "PrefetchSize": "2939"
+                }
+              }
+            },
+            {
+              "@Id": "2312328362",
+              "@Name": "Play_Mus_Battle_Prelude_Boss",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_Battle_Prelude_Boss",
+              "@GUID": "{EE318261-C906-432C-A03D-D76E1A6DAFFA}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "43553387",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "441753850",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Win\\Mus_Battle_Chase_2412_Win_BPM130.wav",
+                    "Path": "SFX\\Music\\Battle\\Win\\Mus_Battle_Chase_2412_Win_BPM130_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "529164764",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "565366413",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "669123479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "814863591",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_03_Intro_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_03_Intro_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "853523246",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_Transition_Groove_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_Transition_Groove_01_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "862584824",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_02_Intro_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_02_Intro_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "889879450",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_01_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "902282366",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\SMG-Mus_Battle_Debut_0908.wav",
+                    "Path": "SFX\\Music_Temp\\SMG-Mus_Battle_Debut_0908_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "1001444944",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Wave_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Wave_01_BPM147_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "43553387",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2116"
+                  },
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2316"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem",
+                    "PrefetchSize": "1890"
+                  },
+                  {
+                    "@Id": "441753850",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Win\\Mus_Battle_Chase_2412_Win_BPM130.wav",
+                    "Path": "SFX\\Music\\Battle\\Win\\Mus_Battle_Chase_2412_Win_BPM130_4766FE73.wem",
+                    "PrefetchSize": "5818"
+                  },
+                  {
+                    "@Id": "529164764",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73_4766FE73.wem",
+                    "PrefetchSize": "3301"
+                  },
+                  {
+                    "@Id": "565366413",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2235"
+                  },
+                  {
+                    "@Id": "669123479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2213"
+                  },
+                  {
+                    "@Id": "814863591",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_03_Intro_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_03_Intro_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2174"
+                  },
+                  {
+                    "@Id": "853523246",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_Transition_Groove_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_Transition_Groove_01_BPM147_4766FE73.wem",
+                    "PrefetchSize": "1449"
+                  },
+                  {
+                    "@Id": "862584824",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_02_Intro_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Wave_02_Intro_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2197"
+                  },
+                  {
+                    "@Id": "889879450",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_01_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2159"
+                  },
+                  {
+                    "@Id": "902282366",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\SMG-Mus_Battle_Debut_0908.wav",
+                    "Path": "SFX\\Music_Temp\\SMG-Mus_Battle_Debut_0908_4766FE73.wem",
+                    "PrefetchSize": "2781"
+                  },
+                  {
+                    "@Id": "1001444944",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Wave_01_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_Wave_01_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2811"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{6DC67303-458B-4D31-84EA-E9AD69A48566}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "889879450"
+                                },
+                                {
+                                  "@Id": "902282366"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": {
+                                "@Id": "1001444944"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{5B789379-262F-4E86-ACC4-097B303CE91E}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "853523246"
+                                },
+                                {
+                                  "@Id": "862584824"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{52FF60F6-5EAD-4D54-B833-07E20F17ADED}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": {
+                                "@Id": "1001444944"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{9F72E088-FB94-4E76-8C05-5B2C79B78580}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "814863591"
+                                },
+                                {
+                                  "@Id": "853523246"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "529164764"
+                                },
+                                {
+                                  "@Id": "565366413"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{CB71338C-D385-491E-8DA2-FDF030248568}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{C2E0548C-254B-46FE-B47E-4F9EC318662E}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{9A917EEE-B396-4CA2-BC33-537264D725A9}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{88AF2CD4-3D4B-45F2-B071-B7573F0F2DFD}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {}
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{CB71338C-D385-491E-8DA2-FDF030248568}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "529164764"
+                                },
+                                {
+                                  "@Id": "565366413"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{C2E0548C-254B-46FE-B47E-4F9EC318662E}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "529164764"
+                                },
+                                {
+                                  "@Id": "565366413"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{0F29D4CA-8818-43E8-8D9F-C46791BD1559}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": {
+                                "@Id": "441753850"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{09A23CD9-1D42-4F5D-B13A-B7848E1D1C96}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "96340833"
+                                },
+                                {
+                                  "@Id": "363356863"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2899614224",
+              "@Name": "Play_Mus_DLG_Moliere_105_Boss",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_DLG_Moliere_105_Boss",
+              "@GUID": "{DB1253DD-FCF8-45E9-B8B4-C4BDEAC14B27}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "92963417",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Spacimen_Ocean\\Mus_Battle_Ocean_Boss_Stage_02_Intro_BPM155.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Spacimen_Ocean\\Mus_Battle_Ocean_Boss_Stage_02_Intro_BPM155_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "894369093",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Spacimen_Ocean\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM155.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Spacimen_Ocean\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM155_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "92963417",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Spacimen_Ocean\\Mus_Battle_Ocean_Boss_Stage_02_Intro_BPM155.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Spacimen_Ocean\\Mus_Battle_Ocean_Boss_Stage_02_Intro_BPM155_4766FE73.wem",
+                    "PrefetchSize": "1130"
+                  },
+                  {
+                    "@Id": "894369093",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Boss_2412_Spacimen_Ocean\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM155.wav",
+                    "Path": "SFX\\Music\\Battle\\Boss_2412_Spacimen_Ocean\\Mus_Battle_Ocean_Boss_Stage_02_Loop_BPM155_4766FE73.wem",
+                    "PrefetchSize": "3413"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": {
+                  "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                  "Children": {
+                    "SwitchContainer": {
+                      "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                      "Media": {
+                        "File": [
+                          {
+                            "@Id": "92963417"
+                          },
+                          {
+                            "@Id": "894369093"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "@Id": "3846246252",
+              "@Name": "Play_Mus_DLG_MS_0_4_1_Boss",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_DLG_MS_0_4_1_Boss",
+              "@GUID": "{FD95E105-DEFB-4F2C-A36F-BCBBCECC02AC}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "489913454",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_04_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_04_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "501544723",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Win\\Mus_Battle_Kenji_2412_Win_BPM145.wav",
+                    "Path": "SFX\\Music\\Battle\\Win\\Mus_Battle_Kenji_2412_Win_BPM145_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "752325831",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_02_BPM151.wav",
+                    "Path": "SFX\\Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_02_BPM151_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2316"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem",
+                    "PrefetchSize": "1890"
+                  },
+                  {
+                    "@Id": "489913454",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_04_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_04_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2190"
+                  },
+                  {
+                    "@Id": "501544723",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Win\\Mus_Battle_Kenji_2412_Win_BPM145.wav",
+                    "Path": "SFX\\Music\\Battle\\Win\\Mus_Battle_Kenji_2412_Win_BPM145_4766FE73.wem",
+                    "PrefetchSize": "5747"
+                  },
+                  {
+                    "@Id": "752325831",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_02_BPM151.wav",
+                    "Path": "SFX\\Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_02_BPM151_4766FE73.wem",
+                    "PrefetchSize": "3331"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{7E3C1AD2-BC1F-4BC3-A764-8EDD95CCC211}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{3F57D5C1-4DE4-49AD-A49E-082041C3C6E8}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                            "Media": {
+                              "File": {
+                                "@Id": "752325831"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{7E3C1AD2-BC1F-4BC3-A764-8EDD95CCC211}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{D5550B6D-2E73-4751-A02E-E3B89BB455F4}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+                            "Media": {
+                              "File": {
+                                "@Id": "489913454"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{26A43989-1C2A-4D6A-B647-8FE90BB57C8C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{5FF0AD74-A34B-4989-920B-205EC564EB99}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{0F29D4CA-8818-43E8-8D9F-C46791BD1559}",
+                            "Media": {
+                              "File": {
+                                "@Id": "501544723"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{26A43989-1C2A-4D6A-B647-8FE90BB57C8C}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{5FF0AD74-A34B-4989-920B-205EC564EB99}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{09A23CD9-1D42-4F5D-B13A-B7848E1D1C96}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "96340833"
+                                },
+                                {
+                                  "@Id": "363356863"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3340861357",
+              "@Name": "Play_Mus_DLG_MS_1_10_2_Boss",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Play_Mus_DLG_MS_1_10_2_Boss",
+              "@GUID": "{A63CB80F-ECD7-490A-82A1-DE5A34C17423}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "43553387",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "529164764",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "565366413",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "669123479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "43553387",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Intro_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2116"
+                  },
+                  {
+                    "@Id": "96340833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Kiho_DigiRock\\Mus_Battle_Kiho_DigiRock_Transition_D_BPM147_4766FE73.wem",
+                    "PrefetchSize": "2316"
+                  },
+                  {
+                    "@Id": "363356863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_Sebao_FusionRock\\Mus_Battle_Win_Stinger_Sebao_4766FE73.wem",
+                    "PrefetchSize": "1890"
+                  },
+                  {
+                    "@Id": "529164764",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Loop_BPM73_4766FE73.wem",
+                    "PrefetchSize": "3301"
+                  },
+                  {
+                    "@Id": "565366413",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT01_Intro_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2235"
+                  },
+                  {
+                    "@Id": "669123479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_Campus_Boss_INT02_Loop_BPM73_4766FE73.wem",
+                    "PrefetchSize": "2213"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{09A23CD9-1D42-4F5D-B13A-B7848E1D1C96}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "96340833"
+                                },
+                                {
+                                  "@Id": "363356863"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{88AF2CD4-3D4B-45F2-B071-B7573F0F2DFD}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{3F2B068D-D10E-4E7C-8516-D8069713D1C8}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{E5937925-4C73-424F-9BE6-9A9140C2047B}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "529164764"
+                                },
+                                {
+                                  "@Id": "565366413"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{3F2B068D-D10E-4E7C-8516-D8069713D1C8}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "43553387"
+                                },
+                                {
+                                  "@Id": "669123479"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{CB71338C-D385-491E-8DA2-FDF030248568}",
+                    "Children": {
+                      "SwitchContainer": {
+                        "@SwitchValue": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+                        "Children": {
+                          "SwitchContainer": {
+                            "@SwitchValue": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+                            "Media": {
+                              "File": [
+                                {
+                                  "@Id": "529164764"
+                                },
+                                {
+                                  "@Id": "565366413"
+                                }
+                              ]
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1147958388",
+              "@Name": "Stop_Mus_Battle_Ocean_Boss_Stage01_CutScene",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Stop_Mus_Battle_Ocean_Boss_Stage01_CutScene",
+              "@GUID": "{6896D59C-0F8C-49FD-AC33-A05701DB9963}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "852852981",
+              "@Name": "Stop_Mus_Battle_Ocean_Boss_Stage02_CutScene",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Boss\\Stop_Mus_Battle_Ocean_Boss_Stage02_CutScene",
+              "@GUID": "{2C617D25-E6BD-4853-9BB1-2A445D3F9161}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "1669332086",
+            "@Name": "Music_Playback_Speed",
+            "@ObjectPath": "\\Game Parameters\\Music\\Music_Playback_Speed",
+            "@GUID": "{E3A34DB7-927C-4A7B-AC9C-102179F1C5AA}"
+          }
+        },
+        "StateGroups": {
+          "StateGroup": [
+            {
+              "@Id": "1553005563",
+              "@Name": "State_Battle_Boss",
+              "@ObjectPath": "\\States\\Battle\\State_Battle_Boss",
+              "@GUID": "{5FF0AD74-A34B-4989-920B-205EC564EB99}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Boss\\None",
+                    "@GUID": "{D84AB3D2-20B7-46A4-BBE8-FC6246D5D3D2}"
+                  },
+                  {
+                    "@Id": "3630028968",
+                    "@Name": "Phase2",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Boss\\Phase2",
+                    "@GUID": "{D5550B6D-2E73-4751-A02E-E3B89BB455F4}"
+                  },
+                  {
+                    "@Id": "3630028971",
+                    "@Name": "Phase1",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Boss\\Phase1",
+                    "@GUID": "{3F57D5C1-4DE4-49AD-A49E-082041C3C6E8}"
+                  },
+                  {
+                    "@Id": "3630028969",
+                    "@Name": "Phase3",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Boss\\Phase3",
+                    "@GUID": "{E4BAD320-CC73-4E09-AF69-C6FD3D4E8647}"
+                  },
+                  {
+                    "@Id": "3630028974",
+                    "@Name": "Phase4",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Boss\\Phase4",
+                    "@GUID": "{8FCFD4C7-A54E-440F-AD1B-B04F54D2CB97}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1917555436",
+              "@Name": "Mus_Battle_EnemySkills",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills",
+              "@GUID": "{43960860-34BE-4D49-8783-246F2F504FEB}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\None",
+                    "@GUID": "{E5937925-4C73-424F-9BE6-9A9140C2047B}"
+                  },
+                  {
+                    "@Id": "2529096786",
+                    "@Name": "Mus_Battle_EnemySkills_01",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_01",
+                    "@GUID": "{211C2EA5-008A-4988-B172-2661BDD742F7}"
+                  },
+                  {
+                    "@Id": "2529096785",
+                    "@Name": "Mus_Battle_EnemySkills_02",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_02",
+                    "@GUID": "{300FB2E7-63B3-4772-84D2-476F45E08AE5}"
+                  },
+                  {
+                    "@Id": "2529096784",
+                    "@Name": "Mus_Battle_EnemySkills_03",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_03",
+                    "@GUID": "{3BFAB7E9-BA2A-4C62-9A7F-537691F874FB}"
+                  },
+                  {
+                    "@Id": "2529096791",
+                    "@Name": "Mus_Battle_EnemySkills_04",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_04",
+                    "@GUID": "{124BB920-ADE2-4FE6-AD63-00103EB7972C}"
+                  },
+                  {
+                    "@Id": "2529096790",
+                    "@Name": "Mus_Battle_EnemySkills_05",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_05",
+                    "@GUID": "{2A73ED27-8D24-4FA0-A3A6-9A928BC8ACA4}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2031878822",
+              "@Name": "Mus_Battle_Sections",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections",
+              "@GUID": "{057B05B0-3BC9-4A0B-8DF9-6163885B48C2}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\None",
+                    "@GUID": "{B88F51DC-9E3D-49CE-9704-E0A4DF6EA148}"
+                  },
+                  {
+                    "@Id": "2728596813",
+                    "@Name": "Mus_Battle_02_Wave_02",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_02_Wave_02",
+                    "@GUID": "{52FF60F6-5EAD-4D54-B833-07E20F17ADED}"
+                  },
+                  {
+                    "@Id": "17045233",
+                    "@Name": "Mus_Battle_05_Wave_05",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_05_Wave_05",
+                    "@GUID": "{C5AACDE4-49F7-428E-8F19-A7ACB594A0D2}"
+                  },
+                  {
+                    "@Id": "4174855441",
+                    "@Name": "Mus_Battle_01_Wave_01",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_01_Wave_01",
+                    "@GUID": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}"
+                  },
+                  {
+                    "@Id": "1998457313",
+                    "@Name": "Mus_Battle_04_Wave_04",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_04_Wave_04",
+                    "@GUID": "{7E4AAE5B-8114-48D1-A584-78DC13B798C3}"
+                  },
+                  {
+                    "@Id": "1479555957",
+                    "@Name": "Mus_Battle_03_Wave_03",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_03_Wave_03",
+                    "@GUID": "{A706CE33-1401-4904-A3D3-7EBCF801180B}"
+                  },
+                  {
+                    "@Id": "3036565673",
+                    "@Name": "Mus_Battle_00_Debut",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_00_Debut",
+                    "@GUID": "{6DC67303-458B-4D31-84EA-E9AD69A48566}"
+                  },
+                  {
+                    "@Id": "822009107",
+                    "@Name": "Mus_Battle_01_Wave_01_End",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_01_Wave_01_End",
+                    "@GUID": "{5B789379-262F-4E86-ACC4-097B303CE91E}"
+                  },
+                  {
+                    "@Id": "3536964559",
+                    "@Name": "Mus_Battle_02_Wave_02_End",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_02_Wave_02_End",
+                    "@GUID": "{9F72E088-FB94-4E76-8C05-5B2C79B78580}"
+                  },
+                  {
+                    "@Id": "172076535",
+                    "@Name": "Mus_Battle_03_Wave_03_End",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_03_Wave_03_End",
+                    "@GUID": "{BDACBBBF-7C2B-43DD-AE49-A724B867C50E}"
+                  },
+                  {
+                    "@Id": "1247652995",
+                    "@Name": "Mus_Battle_04_Wave_04_End",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_04_Wave_04_End",
+                    "@GUID": "{BACEFCA7-FE9B-4DE4-9F4E-D28F56E88B6A}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3127431936",
+              "@Name": "Mus_Battle_Important",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important",
+              "@GUID": "{7896135D-B083-45C3-A5EE-C72907E0546C}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\None",
+                    "@GUID": "{3F2B068D-D10E-4E7C-8516-D8069713D1C8}"
+                  },
+                  {
+                    "@Id": "2270420772",
+                    "@Name": "Mus_Battle_Boss_Stage_01",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_01",
+                    "@GUID": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}"
+                  },
+                  {
+                    "@Id": "2270420775",
+                    "@Name": "Mus_Battle_Boss_Stage_02",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_02",
+                    "@GUID": "{CB71338C-D385-491E-8DA2-FDF030248568}"
+                  },
+                  {
+                    "@Id": "2270420774",
+                    "@Name": "Mus_Battle_Boss_Stage_03",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_03",
+                    "@GUID": "{C2E0548C-254B-46FE-B47E-4F9EC318662E}"
+                  },
+                  {
+                    "@Id": "2270420769",
+                    "@Name": "Mus_Battle_Boss_Stage_04",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_04",
+                    "@GUID": "{9A917EEE-B396-4CA2-BC33-537264D725A9}"
+                  },
+                  {
+                    "@Id": "2270420768",
+                    "@Name": "Mus_Battle_Boss_Stage_05",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_05",
+                    "@GUID": "{88AF2CD4-3D4B-45F2-B071-B7573F0F2DFD}"
+                  },
+                  {
+                    "@Id": "3211513479",
+                    "@Name": "Mus_Battle_Win_Stinger",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Win_Stinger",
+                    "@GUID": "{09A23CD9-1D42-4F5D-B13A-B7848E1D1C96}"
+                  },
+                  {
+                    "@Id": "1338615727",
+                    "@Name": "Mus_Battle_Win_Screen",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Win_Screen",
+                    "@GUID": "{0F29D4CA-8818-43E8-8D9F-C46791BD1559}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4068942415",
+              "@Name": "Mus_Battle_Sections_UI",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections_UI",
+              "@GUID": "{26A43989-1C2A-4D6A-B647-8FE90BB57C8C}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections_UI\\None",
+                    "@GUID": "{AE3E1C6F-F31E-4732-B8E1-6F9D65F9D463}"
+                  },
+                  {
+                    "@Id": "3222959889",
+                    "@Name": "Mus_Battle_Sections_UI_Wave_01",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections_UI\\Mus_Battle_Sections_UI_Wave_01",
+                    "@GUID": "{7E3C1AD2-BC1F-4BC3-A764-8EDD95CCC211}"
+                  },
+                  {
+                    "@Id": "3222959890",
+                    "@Name": "Mus_Battle_Sections_UI_Wave_02",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections_UI\\Mus_Battle_Sections_UI_Wave_02",
+                    "@GUID": "{EFEF9A53-9803-4D3E-B259-63D2F3EF16D8}"
+                  },
+                  {
+                    "@Id": "3222959891",
+                    "@Name": "Mus_Battle_Sections_UI_Wave_03",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections_UI\\Mus_Battle_Sections_UI_Wave_03",
+                    "@GUID": "{9E19717D-3E53-47D9-9025-6F72843F480B}"
+                  },
+                  {
+                    "@Id": "3222959892",
+                    "@Name": "Mus_Battle_Sections_UI_Wave_04",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections_UI\\Mus_Battle_Sections_UI_Wave_04",
+                    "@GUID": "{B8062AF9-2E53-49FC-94E4-45BDECD5F4F4}"
+                  },
+                  {
+                    "@Id": "3222959893",
+                    "@Name": "Mus_Battle_Sections_UI_Wave_05",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections_UI\\Mus_Battle_Sections_UI_Wave_05",
+                    "@GUID": "{DB0D59FF-DACE-4831-ABDE-733613F1DAF7}"
+                  },
+                  {
+                    "@Id": "3222959894",
+                    "@Name": "Mus_Battle_Sections_UI_Wave_06",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections_UI\\Mus_Battle_Sections_UI_Wave_06",
+                    "@GUID": "{6E67EB37-693D-4EEF-A988-954DD76AC95C}"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

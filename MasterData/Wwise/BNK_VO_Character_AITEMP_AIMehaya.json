@@ -1,0 +1,1022 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "829421387",
+        "@GUID": "{935347CD-2C71-4D68-9D09-E33F8E92C0C4}",
+        "@Language": "SFX",
+        "@Hash": "2419830490",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\BNK_VO_Character_AITEMP_AIMehaya",
+        "ShortName": "BNK_VO_Character_AITEMP_AIMehaya",
+        "Path": "BNK_VO_Character_AITEMP_AIMehaya.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3053711079",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200010",
+              "@GUID": "{7480AC6B-4475-4F0D-B9FB-D10D95E9B3EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053711073",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200016",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200016",
+              "@GUID": "{36DDFF12-E969-4AD1-BEB5-D1A6458FB65F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053711072",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200017",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200017",
+              "@GUID": "{D0DAD898-B389-4D79-B61E-648137BAF08B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070488666",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200020",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200020",
+              "@GUID": "{544B95BE-0B8B-4F6D-A4CA-67CCB3D47C82}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070488667",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200021",
+              "@GUID": "{5446DA40-89C5-48C5-99F7-956D1073E5B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070488664",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200022",
+              "@GUID": "{F8E88E55-229C-4EFC-BB6C-93AA9D1B2760}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2986600636",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200057",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200057",
+              "@GUID": "{9F9E8915-0302-40F3-957C-DBA072BE4001}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2986600627",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200058",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200058",
+              "@GUID": "{603D3431-47F0-4243-84BB-FF82A4E0C16A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3003378219",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200065",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200065",
+              "@GUID": "{B8298B85-1C04-408A-8BD5-31136A7F8CBF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3003378216",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200066",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200066",
+              "@GUID": "{F3F001D8-1801-48A5-A5BE-9EEA694D31B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3003378217",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200067",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200067",
+              "@GUID": "{C8255620-F748-4913-A6DD-69FB76911181}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3003378214",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200068",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200068",
+              "@GUID": "{5036B6A7-F289-4280-8C42-95946A4E2217}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3003378215",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200069",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200069",
+              "@GUID": "{65E996C0-ACE3-49C6-8EC3-941E3F2DDB93}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020155777",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200070",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200070",
+              "@GUID": "{240614CD-B8E4-4018-863A-732CF1754C2F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020155776",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200071",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200071",
+              "@GUID": "{D6E21D58-6CF0-4191-AB18-2C3543679120}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020155779",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200072",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200072",
+              "@GUID": "{FDA2D403-2985-446D-A520-DDBFADF6FAFA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020155778",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200073",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200073",
+              "@GUID": "{990FD5F3-7060-4EB2-8D00-5E778040F6A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020155784",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200079",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200079",
+              "@GUID": "{620989B5-9681-4488-8C56-8F6D24B22BAB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2902712476",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200080",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200080",
+              "@GUID": "{1591E99B-E1AD-48E7-8C26-03DAB92C1357}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2902712477",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200081",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200081",
+              "@GUID": "{1940FA9D-9A70-4C08-A8E9-3D222A99A7AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2902712478",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200082",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200082",
+              "@GUID": "{05D8307D-EA3F-4DFB-9E58-EB035039B56A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2919490062",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200091",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200091",
+              "@GUID": "{A8DB91BA-8CD1-4FF2-814E-A71D7A3FD669}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2919490061",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200092",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200092",
+              "@GUID": "{5FFF0D63-E8D9-45BD-A731-BF9948784CC9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2919490054",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200099",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200099",
+              "@GUID": "{8176DDC2-CE9A-4E4D-9027-86084C19A35C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3137746300",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200101",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200101",
+              "@GUID": "{50407B45-5816-4554-8828-574EEA321489}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3137746298",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200107",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200107",
+              "@GUID": "{47089EA4-DC93-4BFF-AE9F-DD237EE4AA94}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3137746293",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200108",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200108",
+              "@GUID": "{F815AE1E-0DCA-442A-88E1-7FCEE55B1AC2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3104190994",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200125",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200125",
+              "@GUID": "{BF2DA9FA-A38D-478F-BD97-FC42827B41C2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3104190993",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200126",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200126",
+              "@GUID": "{7B05E7DE-5A71-4522-A05E-B592D5B99413}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3104190992",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200127",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200127",
+              "@GUID": "{C6AB7517-2ADC-459C-A069-0482142649A7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3104191007",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200128",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200128",
+              "@GUID": "{6D126836-2EEF-4F82-9B6D-3A7A5588C601}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3104191006",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200129",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200129",
+              "@GUID": "{9EB1284D-F3B6-431F-B844-51C202DE5E16}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3087413412",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200130",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200130",
+              "@GUID": "{0E2E1AFA-54FA-4951-9806-B3D4B35639BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3087413415",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200133",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200133",
+              "@GUID": "{5BB45D41-8361-4ACF-B69A-AC1E49FF14A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3087413408",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200134",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200134",
+              "@GUID": "{1AB15D92-7DF0-4BEA-A2DB-8F5629079051}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3087413409",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200135",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200135",
+              "@GUID": "{BF553595-0076-4D4D-A1A4-A772DD5CD152}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3087413410",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200136",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200136",
+              "@GUID": "{FF993CE6-DE08-4A82-9BB9-B0E8B7C72044}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635824",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200141",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200141",
+              "@GUID": "{2284AEC1-8E35-4655-84E2-9F1D24675EAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635827",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200142",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200142",
+              "@GUID": "{4AD717A3-9CB4-44F3-8AE0-019F304011A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635826",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200143",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200143",
+              "@GUID": "{0E41C35C-930E-4ECC-8DAA-F0EAA01F35E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635829",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200144",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200144",
+              "@GUID": "{62D7BD07-649C-4E82-9F83-FEC1D307F6C1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635828",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200145",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200145",
+              "@GUID": "{428D820B-8704-478A-A4AA-A611D05E3B0B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635831",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200146",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200146",
+              "@GUID": "{3526ECDB-9E3A-4B1E-A69C-D381776D301F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635830",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200147",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200147",
+              "@GUID": "{25BDC9AD-5FF5-4940-A164-64AFA81ECD72}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635833",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200148",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200148",
+              "@GUID": "{BB9FCF7F-D0AA-4831-A3E9-1FDC71D37126}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3070635832",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200149",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200149",
+              "@GUID": "{FE40C1BD-755A-4F3E-BCAF-41C878F9A0A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858142",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200150",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200150",
+              "@GUID": "{69C2EE98-EDEE-4D09-BCEF-FBB04F439060}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858143",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200151",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200151",
+              "@GUID": "{797C7FBD-D495-4DB0-BD24-343A5B44B7E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858140",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200152",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200152",
+              "@GUID": "{89BF5B66-A67F-44EB-A004-3DAC27CCF88D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858141",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200153",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200153",
+              "@GUID": "{C6EE45CA-0919-4E0E-8E94-229D8876B04E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858138",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200154",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200154",
+              "@GUID": "{85448D77-DBC2-4EF3-9CC2-E0F0108E1CE8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858139",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200155",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200155",
+              "@GUID": "{4DE99C03-E1DA-4AA4-AD32-36685B7F2168}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858136",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200156",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200156",
+              "@GUID": "{46796ADE-13B8-4FE0-A858-9D25789131F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858137",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200157",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200157",
+              "@GUID": "{2CE6E04E-DD29-47DA-9969-35DE09710AEE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858134",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200158",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200158",
+              "@GUID": "{B14941D8-CAB0-410B-907A-550313E1DF56}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3053858135",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200159",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200159",
+              "@GUID": "{34ABF6F9-640B-4667-8C24-E3F8B654091A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3037080554",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200161",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200161",
+              "@GUID": "{F53D824D-B209-4E1C-8AC9-5D440A1CC08B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3037080553",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200162",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200162",
+              "@GUID": "{60033F72-FEDB-49DD-8A74-CA4D3F608AD3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3037080557",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200166",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200166",
+              "@GUID": "{9F630135-CFAE-4ED2-94CD-5009CF5FA2B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3037080556",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200167",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200167",
+              "@GUID": "{4FE4ECCA-BA7B-4070-B4AB-682B51F24FC0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3037080547",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200168",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200168",
+              "@GUID": "{5B25986C-FADA-4B31-9F04-3B137E34D5DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3037080546",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200169",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200169",
+              "@GUID": "{9579CF6C-DC3C-411D-BCAF-9ED47250D4C0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302968",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200170",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200170",
+              "@GUID": "{BC90E345-4D94-4A08-ACA2-88C36C54BACB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302969",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200171",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200171",
+              "@GUID": "{92A748C1-0713-4F1B-B5B0-06488E32E5E2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302970",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200172",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200172",
+              "@GUID": "{B7810BEE-45F5-422F-8F19-DA6C6D507850}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302971",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200173",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200173",
+              "@GUID": "{8C1D1D7D-020C-4D0E-83FE-CA686BA34F38}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302972",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200174",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200174",
+              "@GUID": "{E64B73B5-3576-4AE0-B529-6C5A858566FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302973",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200175",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200175",
+              "@GUID": "{878E1DE6-24BC-40BD-842C-4E6C5DE74A48}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302974",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200176",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200176",
+              "@GUID": "{83EF13C0-452F-4F96-ABF5-CDEF63A07186}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302975",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200177",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200177",
+              "@GUID": "{FB1C196E-CB3D-4B55-A640-7FF8E1856A9F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020302960",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0200178",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0200178",
+              "@GUID": "{A2919BED-9AFD-4D7E-86CB-6764952B0137}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1213855079",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0210002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0210002",
+              "@GUID": "{33BD5EEC-9DCD-4FDA-96E3-DD19AB8098B6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1213855078",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0210003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0210003",
+              "@GUID": "{53283B1B-6326-48D5-BAEB-2F1566A91FEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2974058647",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0220001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0220001",
+              "@GUID": "{1F723DF4-BAE6-4B04-9F3C-B71ADBCE2889}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2974058644",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0220002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0220002",
+              "@GUID": "{4AE1C240-EA66-4494-91B2-8AEE19AAB0B7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2974058645",
+              "@Name": "Play_VO_Character_AITEMP_AIMehaya_SideStory_0220003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\Play_VO_Character_AITEMP_AIMehaya_SideStory_0220003",
+              "@GUID": "{2ABCAE68-664B-4AD6-9996-7CC5724C0BF5}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3457551908",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200010\\VO_Character_AITEMP_AIMehaya_SideStory_0200010",
+              "@GUID": "{975B29A9-7F47-4AE5-BE8A-5CBEBDB3C401}"
+            },
+            {
+              "@Id": "3457551906",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200016",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200016\\VO_Character_AITEMP_AIMehaya_SideStory_0200016",
+              "@GUID": "{7163C562-8976-4687-97CB-CFE8E1BFEEEE}"
+            },
+            {
+              "@Id": "3457551907",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200017",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200017\\VO_Character_AITEMP_AIMehaya_SideStory_0200017",
+              "@GUID": "{B3D9E0CB-3A2A-4418-A57A-F1293160D2D6}"
+            },
+            {
+              "@Id": "3507884797",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200020",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200020\\VO_Character_AITEMP_AIMehaya_SideStory_0200020",
+              "@GUID": "{F8DFFB1A-C12D-45BD-B536-9114A7E5BD6A}"
+            },
+            {
+              "@Id": "3507884796",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200021\\VO_Character_AITEMP_AIMehaya_SideStory_0200021",
+              "@GUID": "{2BE1E74F-14F0-4E9E-B9B7-B6F311FA18CF}"
+            },
+            {
+              "@Id": "3507884799",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200022\\VO_Character_AITEMP_AIMehaya_SideStory_0200022",
+              "@GUID": "{697448CC-8D7E-4C7D-BE17-57B315A593C6}"
+            },
+            {
+              "@Id": "3390441471",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200057",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200057\\VO_Character_AITEMP_AIMehaya_SideStory_0200057",
+              "@GUID": "{6716A8AF-11B0-471F-855E-BF7CC9C0F9B0}"
+            },
+            {
+              "@Id": "3390441456",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200058",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200058\\VO_Character_AITEMP_AIMehaya_SideStory_0200058",
+              "@GUID": "{72DC2182-6BB5-4637-9804-8654F14A9B8F}"
+            },
+            {
+              "@Id": "3440774324",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200065",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200065\\VO_Character_AITEMP_AIMehaya_SideStory_0200065",
+              "@GUID": "{1D4F5578-9CF5-46C5-948F-41817FA96FA2}"
+            },
+            {
+              "@Id": "3440774327",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200066",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200066\\VO_Character_AITEMP_AIMehaya_SideStory_0200066",
+              "@GUID": "{FC54BBE1-E3AB-4891-A975-6A66761C64B1}"
+            },
+            {
+              "@Id": "3440774326",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200067",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200067\\VO_Character_AITEMP_AIMehaya_SideStory_0200067",
+              "@GUID": "{ED6C290E-ED0D-4883-99AD-E1ACC8F3580E}"
+            },
+            {
+              "@Id": "3440774329",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200068",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200068\\VO_Character_AITEMP_AIMehaya_SideStory_0200068",
+              "@GUID": "{61904014-EED1-4666-AA74-CAF5EF37EACD}"
+            },
+            {
+              "@Id": "3440774328",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200069",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200069\\VO_Character_AITEMP_AIMehaya_SideStory_0200069",
+              "@GUID": "{099D5AFE-88E5-4C4D-93B0-AF8079E23ACE}"
+            },
+            {
+              "@Id": "3423996638",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200070",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200070\\VO_Character_AITEMP_AIMehaya_SideStory_0200070",
+              "@GUID": "{EF77D9D6-3D0F-403E-B41F-F6E63C4754F0}"
+            },
+            {
+              "@Id": "3423996639",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200071",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200071\\VO_Character_AITEMP_AIMehaya_SideStory_0200071",
+              "@GUID": "{69232059-2DB1-4CA7-9436-7480F46AF2EF}"
+            },
+            {
+              "@Id": "3423996636",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200072",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200072\\VO_Character_AITEMP_AIMehaya_SideStory_0200072",
+              "@GUID": "{2CC4BC8D-D993-45AF-BE05-A5EB74B92476}"
+            },
+            {
+              "@Id": "3423996637",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200073",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200073\\VO_Character_AITEMP_AIMehaya_SideStory_0200073",
+              "@GUID": "{15EEBF5A-6DAA-4459-B773-86BD39EC272C}"
+            },
+            {
+              "@Id": "3423996631",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200079",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200079\\VO_Character_AITEMP_AIMehaya_SideStory_0200079",
+              "@GUID": "{8E9B0330-19D6-4CCB-A110-9539C60047C4}"
+            },
+            {
+              "@Id": "3340108607",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200080",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200080\\VO_Character_AITEMP_AIMehaya_SideStory_0200080",
+              "@GUID": "{D5F0AF10-4065-4DA5-882D-D89916F852A8}"
+            },
+            {
+              "@Id": "3340108606",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200081",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200081\\VO_Character_AITEMP_AIMehaya_SideStory_0200081",
+              "@GUID": "{F9815604-31AA-4B70-AF59-FD7309D584E8}"
+            },
+            {
+              "@Id": "3340108605",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200082",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200082\\VO_Character_AITEMP_AIMehaya_SideStory_0200082",
+              "@GUID": "{D720EEA6-E3FA-4C98-85AB-09D7BB7F9AD1}"
+            },
+            {
+              "@Id": "3323330893",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200091",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200091\\VO_Character_AITEMP_AIMehaya_SideStory_0200091",
+              "@GUID": "{093018B9-79CD-4E55-984A-83BA75173629}"
+            },
+            {
+              "@Id": "3323330894",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200092",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200092\\VO_Character_AITEMP_AIMehaya_SideStory_0200092",
+              "@GUID": "{A04A3A55-4EBD-47EB-BBA7-5CD027B06292}"
+            },
+            {
+              "@Id": "3323330885",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200099",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200099\\VO_Character_AITEMP_AIMehaya_SideStory_0200099",
+              "@GUID": "{F378A4A4-513C-4962-8DBD-C8778F8CEEB8}"
+            },
+            {
+              "@Id": "3373516719",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200101",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200101\\VO_Character_AITEMP_AIMehaya_SideStory_0200101",
+              "@GUID": "{099E8B6D-01EA-4988-99FF-5412647557D5}"
+            },
+            {
+              "@Id": "3373516713",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200107",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200107\\VO_Character_AITEMP_AIMehaya_SideStory_0200107",
+              "@GUID": "{CD6B46CB-245D-4CD2-B8C6-CE30D3F42B90}"
+            },
+            {
+              "@Id": "3373516710",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200108",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200108\\VO_Character_AITEMP_AIMehaya_SideStory_0200108",
+              "@GUID": "{C4627F7F-B721-4808-9405-5B66C3C6961C}"
+            },
+            {
+              "@Id": "3339961421",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200125",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200125\\VO_Character_AITEMP_AIMehaya_SideStory_0200125",
+              "@GUID": "{0DBB0F16-2CF6-4934-9185-45E842EC3F89}"
+            },
+            {
+              "@Id": "3339961422",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200126",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200126\\VO_Character_AITEMP_AIMehaya_SideStory_0200126",
+              "@GUID": "{B0A26D83-71D6-404E-8216-3BA0E247BE00}"
+            },
+            {
+              "@Id": "3339961423",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200127",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200127\\VO_Character_AITEMP_AIMehaya_SideStory_0200127",
+              "@GUID": "{635AB7D2-AA92-4BE8-A514-A7E329277D41}"
+            },
+            {
+              "@Id": "3339961408",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200128",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200128\\VO_Character_AITEMP_AIMehaya_SideStory_0200128",
+              "@GUID": "{47348A9C-BBBB-45F9-B3AF-629AB0D1AE06}"
+            },
+            {
+              "@Id": "3339961409",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200129",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200129\\VO_Character_AITEMP_AIMehaya_SideStory_0200129",
+              "@GUID": "{762F38E7-5EE4-430A-A07D-05F35EB18A63}"
+            },
+            {
+              "@Id": "3356739131",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200130",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200130\\VO_Character_AITEMP_AIMehaya_SideStory_0200130",
+              "@GUID": "{58C7924B-DA66-4382-BE16-86A687089511}"
+            },
+            {
+              "@Id": "3356739128",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200133",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200133\\VO_Character_AITEMP_AIMehaya_SideStory_0200133",
+              "@GUID": "{1AED4E45-5EFD-4F92-8838-D166466182A2}"
+            },
+            {
+              "@Id": "3356739135",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200134",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200134\\VO_Character_AITEMP_AIMehaya_SideStory_0200134",
+              "@GUID": "{7018C0D1-6A03-4992-8D7F-F0DD1EAE16BA}"
+            },
+            {
+              "@Id": "3356739134",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200135",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200135\\VO_Character_AITEMP_AIMehaya_SideStory_0200135",
+              "@GUID": "{6E8B5625-4E6B-4D51-B8EA-094C68CB02AC}"
+            },
+            {
+              "@Id": "3356739133",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200136",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200136\\VO_Character_AITEMP_AIMehaya_SideStory_0200136",
+              "@GUID": "{D2AF7449-A379-4EC8-B84E-6E4438CA3FAD}"
+            },
+            {
+              "@Id": "3440627163",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200141",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200141\\VO_Character_AITEMP_AIMehaya_SideStory_0200141",
+              "@GUID": "{B4999441-3510-4DAA-A805-3B697641AE6A}"
+            },
+            {
+              "@Id": "3440627160",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200142",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200142\\VO_Character_AITEMP_AIMehaya_SideStory_0200142",
+              "@GUID": "{86504632-D0C5-4D24-A49C-53E5305B855F}"
+            },
+            {
+              "@Id": "3440627161",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200143",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200143\\VO_Character_AITEMP_AIMehaya_SideStory_0200143",
+              "@GUID": "{75861087-FB10-4CCE-BCD0-3BF5FF36ED4F}"
+            },
+            {
+              "@Id": "3440627166",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200144",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200144\\VO_Character_AITEMP_AIMehaya_SideStory_0200144",
+              "@GUID": "{7D38F4C9-BE8C-4595-902B-7731DBE44573}"
+            },
+            {
+              "@Id": "3440627167",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200145",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200145\\VO_Character_AITEMP_AIMehaya_SideStory_0200145",
+              "@GUID": "{3DF3227F-513B-4197-A3F1-CF3096CEEF75}"
+            },
+            {
+              "@Id": "3440627164",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200146",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200146\\VO_Character_AITEMP_AIMehaya_SideStory_0200146",
+              "@GUID": "{D1F2F9E0-BC5D-403E-BE3C-6BE26944733A}"
+            },
+            {
+              "@Id": "3440627165",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200147",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200147\\VO_Character_AITEMP_AIMehaya_SideStory_0200147",
+              "@GUID": "{99DDFC2D-DCB3-47BA-99D2-0A3DCBFC1DE9}"
+            },
+            {
+              "@Id": "3440627154",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200148",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200148\\VO_Character_AITEMP_AIMehaya_SideStory_0200148",
+              "@GUID": "{7069A726-6A1F-4583-8D25-422272255FBC}"
+            },
+            {
+              "@Id": "3440627155",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200149",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200149\\VO_Character_AITEMP_AIMehaya_SideStory_0200149",
+              "@GUID": "{7BC4DCD3-AE1B-45AA-B865-214A2920934E}"
+            },
+            {
+              "@Id": "3457404749",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200150",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200150\\VO_Character_AITEMP_AIMehaya_SideStory_0200150",
+              "@GUID": "{1950A3CD-A3AB-4F96-96C0-A47A27D81797}"
+            },
+            {
+              "@Id": "3457404748",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200151",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200151\\VO_Character_AITEMP_AIMehaya_SideStory_0200151",
+              "@GUID": "{87CAA48E-F63F-48BD-A190-8BEC353D0E0E}"
+            },
+            {
+              "@Id": "3457404751",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200152",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200152\\VO_Character_AITEMP_AIMehaya_SideStory_0200152",
+              "@GUID": "{636C58C2-6EFF-4814-AD17-5DFEEFAFD5A3}"
+            },
+            {
+              "@Id": "3457404750",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200153",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200153\\VO_Character_AITEMP_AIMehaya_SideStory_0200153",
+              "@GUID": "{8AA3ADDE-455F-461D-A3C8-69686E6C4406}"
+            },
+            {
+              "@Id": "3457404745",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200154",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200154\\VO_Character_AITEMP_AIMehaya_SideStory_0200154",
+              "@GUID": "{B25F8293-AE28-46A9-B7E5-A27BFC2261C5}"
+            },
+            {
+              "@Id": "3457404744",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200155",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200155\\VO_Character_AITEMP_AIMehaya_SideStory_0200155",
+              "@GUID": "{FFE71B32-B6A0-4ECA-9646-959C3F54D29C}"
+            },
+            {
+              "@Id": "3457404747",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200156",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200156\\VO_Character_AITEMP_AIMehaya_SideStory_0200156",
+              "@GUID": "{ECD526EA-032C-427C-8F6A-EF5B23A33520}"
+            },
+            {
+              "@Id": "3457404746",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200157",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200157\\VO_Character_AITEMP_AIMehaya_SideStory_0200157",
+              "@GUID": "{E058ADCA-AAE4-495E-8DA2-B4B86BFCFD1E}"
+            },
+            {
+              "@Id": "3457404741",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200158",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200158\\VO_Character_AITEMP_AIMehaya_SideStory_0200158",
+              "@GUID": "{0F7EE20B-D719-4ECF-931F-D69F7830A781}"
+            },
+            {
+              "@Id": "3457404740",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200159",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200159\\VO_Character_AITEMP_AIMehaya_SideStory_0200159",
+              "@GUID": "{BB009E11-8A9F-41D2-A302-6DA6EC415CAD}"
+            },
+            {
+              "@Id": "3407071989",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200161",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200161\\VO_Character_AITEMP_AIMehaya_SideStory_0200161",
+              "@GUID": "{6393A3BF-BEA4-4F02-A359-A765098D295B}"
+            },
+            {
+              "@Id": "3407071990",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200162",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200162\\VO_Character_AITEMP_AIMehaya_SideStory_0200162",
+              "@GUID": "{345BF7D5-B878-4EE9-8644-44F6F494261C}"
+            },
+            {
+              "@Id": "3407071986",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200166",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200166\\VO_Character_AITEMP_AIMehaya_SideStory_0200166",
+              "@GUID": "{06242C4C-EC3E-4BD2-92BA-764A31089B35}"
+            },
+            {
+              "@Id": "3407071987",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200167",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200167\\VO_Character_AITEMP_AIMehaya_SideStory_0200167",
+              "@GUID": "{CA94AFD4-B898-47E6-82E9-6ADE089F3C22}"
+            },
+            {
+              "@Id": "3407071996",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200168",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200168\\VO_Character_AITEMP_AIMehaya_SideStory_0200168",
+              "@GUID": "{0534572E-020E-4042-AD83-D677008C1457}"
+            },
+            {
+              "@Id": "3407071997",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200169",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200169\\VO_Character_AITEMP_AIMehaya_SideStory_0200169",
+              "@GUID": "{731281BA-8FDA-496E-ACBD-B997A6C1F90F}"
+            },
+            {
+              "@Id": "3423849575",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200170",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200170\\VO_Character_AITEMP_AIMehaya_SideStory_0200170",
+              "@GUID": "{41558029-B720-48A1-9409-8FCA71E48223}"
+            },
+            {
+              "@Id": "3423849574",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200171",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200171\\VO_Character_AITEMP_AIMehaya_SideStory_0200171",
+              "@GUID": "{F672C96B-C4CB-481C-8621-FF0F22006EEC}"
+            },
+            {
+              "@Id": "3423849573",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200172",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200172\\VO_Character_AITEMP_AIMehaya_SideStory_0200172",
+              "@GUID": "{FDA10008-DDDF-43C2-A3A1-78A7E7919EB2}"
+            },
+            {
+              "@Id": "3423849572",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200173",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200173\\VO_Character_AITEMP_AIMehaya_SideStory_0200173",
+              "@GUID": "{F1AD19BB-20A0-40FB-877E-F0A0082BBADA}"
+            },
+            {
+              "@Id": "3423849571",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200174",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200174\\VO_Character_AITEMP_AIMehaya_SideStory_0200174",
+              "@GUID": "{9EFBB392-03EB-4D18-90D9-52E17F6DF530}"
+            },
+            {
+              "@Id": "3423849570",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200175",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200175\\VO_Character_AITEMP_AIMehaya_SideStory_0200175",
+              "@GUID": "{4418C2D7-F4DC-4E0F-910F-DCF493687026}"
+            },
+            {
+              "@Id": "3423849569",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200176",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200176\\VO_Character_AITEMP_AIMehaya_SideStory_0200176",
+              "@GUID": "{BC604354-3733-4ED8-AE83-65A87F03FC9C}"
+            },
+            {
+              "@Id": "3423849568",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200177",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200177\\VO_Character_AITEMP_AIMehaya_SideStory_0200177",
+              "@GUID": "{DBD6CF79-5438-4BFA-B01D-5597C548EFB2}"
+            },
+            {
+              "@Id": "3423849583",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0200178",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0200178\\VO_Character_AITEMP_AIMehaya_SideStory_0200178",
+              "@GUID": "{EE58B006-2C5A-4BEE-9604-2B1ACD72EEB2}"
+            },
+            {
+              "@Id": "2613091972",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0210002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0210002\\VO_Character_AITEMP_AIMehaya_SideStory_0210002",
+              "@GUID": "{493DD0D7-00E5-48EB-9D1D-205942203ECA}"
+            },
+            {
+              "@Id": "2613091973",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0210003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0210003\\VO_Character_AITEMP_AIMehaya_SideStory_0210003",
+              "@GUID": "{80BDC347-4FC9-4B4D-BB63-612F5BE795B5}"
+            },
+            {
+              "@Id": "2979532116",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0220001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0220001\\VO_Character_AITEMP_AIMehaya_SideStory_0220001",
+              "@GUID": "{F35F548F-5331-40C4-B814-54CD003E37AC}"
+            },
+            {
+              "@Id": "2979532119",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0220002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0220002\\VO_Character_AITEMP_AIMehaya_SideStory_0220002",
+              "@GUID": "{B58817BD-B409-400D-B3F4-FD935A7DD07F}"
+            },
+            {
+              "@Id": "2979532118",
+              "@Name": "VO_Character_AITEMP_AIMehaya_SideStory_0220003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya\\VO_Character_AITEMP_AIMehaya_SideStory_0220003\\VO_Character_AITEMP_AIMehaya_SideStory_0220003",
+              "@GUID": "{F307E476-AE32-4CF8-9002-30034527EA75}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

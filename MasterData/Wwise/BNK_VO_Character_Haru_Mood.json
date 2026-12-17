@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "600519511",
+        "@GUID": "{11FC9FE6-18D7-4F33-9DD0-70C1D002B16D}",
+        "@Language": "SFX",
+        "@Hash": "3379901189",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\BNK_VO_Character_Haru_Mood",
+        "ShortName": "BNK_VO_Character_Haru_Mood",
+        "Path": "BNK_VO_Character_Haru_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "116478766",
+              "@Name": "Play_VO_Character_Haru_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_But",
+              "@GUID": "{4CC1F880-8C9E-4F77-830A-0EB575B10621}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4210114579",
+              "@Name": "Play_VO_Character_Haru_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Bye",
+              "@GUID": "{C33A1023-8F81-4180-80CC-124E62AB31D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "610254051",
+              "@Name": "Play_VO_Character_Haru_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Comfort",
+              "@GUID": "{E8816C88-EBEE-474A-BCB4-B263DCDC54D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "49117965",
+              "@Name": "Play_VO_Character_Haru_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Cuz",
+              "@GUID": "{D3E90DF3-23F5-4456-972A-718030760465}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "542801302",
+              "@Name": "Play_VO_Character_Haru_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Echo",
+              "@GUID": "{F7318AD7-54BC-4D9F-B500-28B7049076E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "578931616",
+              "@Name": "Play_VO_Character_Haru_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Guess",
+              "@GUID": "{FB01187C-B2EF-4709-9E72-A08AD6C9D4CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1873199731",
+              "@Name": "Play_VO_Character_Haru_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Hello_A",
+              "@GUID": "{0C8DE19F-0DAD-493C-A876-FC2A89E42A0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1873199728",
+              "@Name": "Play_VO_Character_Haru_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Hello_B",
+              "@GUID": "{5E0DE777-5488-444C-B8A3-72F467065A4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2432851060",
+              "@Name": "Play_VO_Character_Haru_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_HowAbout",
+              "@GUID": "{DE6DAE22-87B7-4989-B80D-DBCB34BFFBA4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3671495368",
+              "@Name": "Play_VO_Character_Haru_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_LookThis_A",
+              "@GUID": "{A47C1BB9-BE37-46BA-AD57-826FB4B430DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3671495371",
+              "@Name": "Play_VO_Character_Haru_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_LookThis_B",
+              "@GUID": "{6C509B3D-5DA9-4558-8540-C67EA2FBED08}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4056628881",
+              "@Name": "Play_VO_Character_Haru_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Nani_A",
+              "@GUID": "{E218F3D3-E481-4268-B389-405065DBD062}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4056628882",
+              "@Name": "Play_VO_Character_Haru_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Nani_B",
+              "@GUID": "{4470FBE9-9A78-47D0-806B-0A596835DD4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3071891664",
+              "@Name": "Play_VO_Character_Haru_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_No",
+              "@GUID": "{69E87527-9D8F-41D4-B1E8-5B2E54A8B5EF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "216452871",
+              "@Name": "Play_VO_Character_Haru_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Now",
+              "@GUID": "{E469B87A-EFD1-4204-A014-CBBD2AD575BA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3055114055",
+              "@Name": "Play_VO_Character_Haru_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_OK",
+              "@GUID": "{545D4147-8B8A-4217-9416-FBD1E7330776}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1404560169",
+              "@Name": "Play_VO_Character_Haru_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Past_A",
+              "@GUID": "{5098099D-5ECB-463A-B009-AFA3AF4BB52F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1404560170",
+              "@Name": "Play_VO_Character_Haru_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Past_B",
+              "@GUID": "{77231086-0330-4D04-92CF-D8D658DC7066}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3390666439",
+              "@Name": "Play_VO_Character_Haru_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_So",
+              "@GUID": "{50C9DE7F-0FEF-4746-BFDC-C58B1D847AD0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1536841447",
+              "@Name": "Play_VO_Character_Haru_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Soga",
+              "@GUID": "{01C12B53-A1B4-4310-BC1F-0CC6E4A73B23}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "806292699",
+              "@Name": "Play_VO_Character_Haru_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_What",
+              "@GUID": "{BF3B75A4-6B3E-43B1-AA97-1503F696031E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "117905882",
+              "@Name": "Play_VO_Character_Haru_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Haru_Mood\\Play_VO_Character_Haru_Mood_Yes",
+              "@GUID": "{7B1DD7FB-7382-421C-99F1-CC0D54C3E95B}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "482879373",
+              "@Name": "VO_Character_Haru_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_But\\VO_Character_Haru_Mood_But",
+              "@GUID": "{3BDE5CE9-EEF8-450A-B2A2-C8DBFD6960BD}"
+            },
+            {
+              "@Id": "684210872",
+              "@Name": "VO_Character_Haru_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Bye\\VO_Character_Haru_Mood_Bye",
+              "@GUID": "{EE20D987-9DAF-4523-98A9-ED8C6515D17F}"
+            },
+            {
+              "@Id": "4289959436",
+              "@Name": "VO_Character_Haru_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Comfort\\VO_Character_Haru_Mood_Comfort",
+              "@GUID": "{81DE1316-0D4E-4455-B389-5990F5CE7733}"
+            },
+            {
+              "@Id": "684357902",
+              "@Name": "VO_Character_Haru_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Cuz\\VO_Character_Haru_Mood_Cuz",
+              "@GUID": "{8B59D09C-67D4-4C6D-9EE8-CDB945DC44D2}"
+            },
+            {
+              "@Id": "196406795",
+              "@Name": "VO_Character_Haru_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Echo\\VO_Character_Haru_Mood_Echo",
+              "@GUID": "{83E357E7-C5EF-423F-8732-5124317C2D4F}"
+            },
+            {
+              "@Id": "254796151",
+              "@Name": "VO_Character_Haru_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Guess\\VO_Character_Haru_Mood_Guess",
+              "@GUID": "{033B1FD5-28D5-4771-A8DB-0104E151C05A}"
+            },
+            {
+              "@Id": "1954938548",
+              "@Name": "VO_Character_Haru_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Hello_A\\VO_Character_Haru_Mood_Hello_A",
+              "@GUID": "{576C0663-B66B-4ED7-B88E-F24700742FFB}"
+            },
+            {
+              "@Id": "1954938551",
+              "@Name": "VO_Character_Haru_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Hello_B\\VO_Character_Haru_Mood_Hello_B",
+              "@GUID": "{70DE5134-B112-4189-BC86-96441246D9E7}"
+            },
+            {
+              "@Id": "989269813",
+              "@Name": "VO_Character_Haru_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_HowAbout\\VO_Character_Haru_Mood_HowAbout",
+              "@GUID": "{2607BF83-D9B3-43F5-8656-23AB2ABA6423}"
+            },
+            {
+              "@Id": "2103552701",
+              "@Name": "VO_Character_Haru_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_LookThis_A\\VO_Character_Haru_Mood_LookThis_A",
+              "@GUID": "{45B9F81D-B5C4-4D0C-A710-F7D67A0BB33E}"
+            },
+            {
+              "@Id": "2103552702",
+              "@Name": "VO_Character_Haru_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_LookThis_B\\VO_Character_Haru_Mood_LookThis_B",
+              "@GUID": "{D7A913F8-1645-4ADE-B555-7D293ACC2A68}"
+            },
+            {
+              "@Id": "381087832",
+              "@Name": "VO_Character_Haru_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Nani_A\\VO_Character_Haru_Mood_Nani_A",
+              "@GUID": "{B17B1BA1-4576-4A17-8F39-DF29DB50C1F5}"
+            },
+            {
+              "@Id": "381087835",
+              "@Name": "VO_Character_Haru_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Nani_B\\VO_Character_Haru_Mood_Nani_B",
+              "@GUID": "{7CBB4473-1305-4C2C-ACC5-E2EFC07EF702}"
+            },
+            {
+              "@Id": "2357881589",
+              "@Name": "VO_Character_Haru_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_No\\VO_Character_Haru_Mood_No",
+              "@GUID": "{689E1AE4-0150-4FB0-BCF9-705107795287}"
+            },
+            {
+              "@Id": "853958616",
+              "@Name": "VO_Character_Haru_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Now\\VO_Character_Haru_Mood_Now",
+              "@GUID": "{4CCFEB7D-6146-4B5F-A294-756C02FFC39D}"
+            },
+            {
+              "@Id": "2374659142",
+              "@Name": "VO_Character_Haru_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_OK\\VO_Character_Haru_Mood_OK",
+              "@GUID": "{EED07D7C-C31C-41A4-9BDB-2FDED221D66B}"
+            },
+            {
+              "@Id": "2596549176",
+              "@Name": "VO_Character_Haru_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Past_A\\VO_Character_Haru_Mood_Past_A",
+              "@GUID": "{DBB78505-3F4E-4F44-A175-C41375A13404}"
+            },
+            {
+              "@Id": "2596549179",
+              "@Name": "VO_Character_Haru_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Past_B\\VO_Character_Haru_Mood_Past_B",
+              "@GUID": "{48331799-4147-48A8-97BD-334F4D618959}"
+            },
+            {
+              "@Id": "1904885878",
+              "@Name": "VO_Character_Haru_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_So\\VO_Character_Haru_Mood_So",
+              "@GUID": "{21A19B2A-EFBB-42A6-A322-74A3AC1A41F1}"
+            },
+            {
+              "@Id": "1549303518",
+              "@Name": "VO_Character_Haru_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Soga\\VO_Character_Haru_Mood_Soga",
+              "@GUID": "{D12B6689-9DC1-4E65-8849-88EFE86211F8}"
+            },
+            {
+              "@Id": "875713750",
+              "@Name": "VO_Character_Haru_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_What\\VO_Character_Haru_Mood_What",
+              "@GUID": "{3787C3AC-AEA0-456D-AD58-A0C184CAAC95}"
+            },
+            {
+              "@Id": "481452505",
+              "@Name": "VO_Character_Haru_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood\\VO_Character_Haru_Mood_Yes\\VO_Character_Haru_Mood_Yes",
+              "@GUID": "{17A74F23-DB14-4389-9024-5A3405B373CA}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

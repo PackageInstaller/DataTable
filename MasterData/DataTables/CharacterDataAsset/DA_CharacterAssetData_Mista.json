@@ -1,0 +1,907 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 109,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Mista.BP_Mista_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Mista_Display.BP_Mista_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Mista_Display.BP_Mista_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        40.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -153.0,
+        4.0,
+        -137.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        -8.0,
+        0.0
+      ]
+    },
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Mista_Barefoot_Display.BP_Mista_Barefoot_Display_C",
+      "bIsDefault": false,
+      "UseScenes": [
+        "CharaShow",
+        "LobbyAccompany"
+      ],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        40.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -140.0,
+        7.0,
+        -141.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "StickInBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Mista_Weapon02.SK_Mista_Weapon02",
+      "MeshVariants": [],
+      "AnimInstanceClass": "/Game/SMG/Art/Character/Human/Mista/Prop/ABP_Mista_Weapon02.ABP_Mista_Weapon02_C",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "MainWeapon_Left",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Stick",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Mista_Weapon01.SK_Mista_Weapon01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::BattleAndLobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Stick2",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Mista_Weapon02.SK_Mista_Weapon02",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::BattleAndLobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Sausage",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Sausage_01.SK_Sausage_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Seat",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Band_Seat.SK_Band_Seat",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Mista_Sticks",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Mista_Sticks.SK_Mista_Sticks",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Hairtie",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Mista_Hairtie.SK_Mista_Hairtie",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Shoe",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Model/SK_Mista_Shoe.SK_Mista_Shoe",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::BattleAndLobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "None",
+      "Mesh": "None",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "drinks",
+      "Mesh": "/Game/SMG/Art/Env/MiniProps/Mesh/SK_Drinks_01.SK_Drinks_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "NS",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Mista_NS.SK_Mista_NS",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "NS2",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Mista_NS.SK_Mista_NS",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_GotoWar_Face.AM_Mista_Lobby_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_GotoWar_Cloth.AM_Mista_Lobby_GotoWar_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_GotoWar_Weapon01.AM_Mista_Lobby_GotoWar_Weapon01",
+        "Stick2": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_GotoWar_Weapon02.AM_Mista_Lobby_GotoWar_Weapon02"
+      },
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AS_Mista_Lobby_GotoWar_Motor.AS_Mista_Lobby_GotoWar_Motor"
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Face.AS_Mista_Fire_03_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Cloth.AS_Mista_Fire_03_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Weapon01.AS_Mista_Fire_03_Weapon01",
+        "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Weapon02.AS_Mista_Fire_03_Weapon02",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Motor.AS_Mista_Fire_03_Motor",
+        "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Motor_SP.AS_Mista_Fire_03_Motor_SP"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_01_Face.AS_Mista_Fire_01_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_01_Cloth.AS_Mista_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_01_Weapon01.AS_Mista_Fire_01_Weapon01",
+            "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_01_Weapon02.AS_Mista_Fire_01_Weapon02",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_01_Motor.AS_Mista_Fire_01_Motor",
+            "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_01_Motor_SP.AS_Mista_Fire_01_Motor_SP"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_02_Face.AS_Mista_Fire_02_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_02_Cloth.AS_Mista_Fire_02_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_02_Weapon01.AS_Mista_Fire_02_Weapon01",
+            "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_02_Weapon02.AS_Mista_Fire_02_Weapon02",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_02_Motor.AS_Mista_Fire_02_Motor",
+            "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_02_Motor_SP.AS_Mista_Fire_02_Motor_SP"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Face.AS_Mista_Fire_03_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Cloth.AS_Mista_Fire_03_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Weapon01.AS_Mista_Fire_03_Weapon01",
+            "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Weapon02.AS_Mista_Fire_03_Weapon02",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Motor.AS_Mista_Fire_03_Motor",
+            "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Fire_03_Motor_SP.AS_Mista_Fire_03_Motor_SP"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Aiming_Face.AS_Mista_Aiming_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Aiming_Cloth.AS_Mista_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Aiming_Weapon01.AS_Mista_Aiming_Weapon01",
+        "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Aiming_Weapon02.AS_Mista_Aiming_Weapon02",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Aiming_Motor.AS_Mista_Aiming_Motor",
+        "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Aiming_Motor_SP.AS_Mista_Aiming_Motor_SP"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Face.AS_Mista_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Cloth.AS_Mista_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Weapon01.AS_Mista_Reload_1_Weapon01",
+        "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Weapon02.AS_Mista_Reload_1_Weapon02",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Motor.AS_Mista_Reload_1_Motor",
+        "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Motor_SP.AS_Mista_Reload_1_Motor_SP"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Face.AS_Mista_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Cloth.AS_Mista_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Weapon01.AS_Mista_Reload_1_Weapon01",
+        "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Weapon02.AS_Mista_Reload_1_Weapon02",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Motor.AS_Mista_Reload_1_Motor",
+        "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_1_Motor_SP.AS_Mista_Reload_1_Motor_SP"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Preskill_Face.AM_Mista_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Preskill_Cloth.AM_Mista_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Preskill_Motor.AM_Mista_Preskill_Motor",
+        "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Preskill_Weapon01.AM_Mista_Preskill_Weapon01",
+        "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Preskill_Weapon02.AM_Mista_Preskill_Weapon02"
+      },
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_2_Face.AS_Mista_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_2_Cloth.AS_Mista_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_2_Weapon01.AS_Mista_Reload_2_Weapon01",
+        "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_2_Weapon02.AS_Mista_Reload_2_Weapon02",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_2_Motor.AS_Mista_Reload_2_Motor",
+        "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_Reload_2_Motor_SP.AS_Mista_Reload_2_Motor_SP"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Dead_Face.AM_Mista_Dead_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Dead_Cloth.AM_Mista_Dead_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Dead_Motor.AM_Mista_Dead_Motor",
+        "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AM_Mista_Dead_Motor_SP.AM_Mista_Dead_Motor_SP"
+      }
+    },
+    "HitTwitch": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitTwitch_Face.AS_Mista_HitTwitch_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitTwitch_Cloth.AS_Mista_HitTwitch_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitTwitch_Motor.AS_Mista_HitTwitch_Motor",
+        "VehicleSP": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitTwitch_Motor_SP.AS_Mista_HitTwitch_Motor_SP"
+      },
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Face.AS_Mista_HitBackBig_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Cloth.AS_Mista_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Weapon01.AS_Mista_HitBackBig_Weapon01",
+        "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Weapon02.AS_Mista_HitBackBig_Weapon02",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Motor.AS_Mista_HitBackBig_Motor"
+      },
+      "NonMontageAnimSlot": "FullBody",
+      "NonMontageAdditionalAnimSlot": "FullBody",
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "HitBack": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Face.AS_Mista_HitBackBig_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Cloth.AS_Mista_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Weapon01.AS_Mista_HitBackBig_Weapon01",
+        "StickInBattle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Weapon02.AS_Mista_HitBackBig_Weapon02",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mista/Animation/BattleWave/AS_Mista_HitBackBig_Motor.AS_Mista_HitBackBig_Motor"
+      },
+      "NonMontageAnimSlot": "FullBody",
+      "NonMontageAdditionalAnimSlot": "FullBody",
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Mista.LS_WaveEnd_HandKeyed_Sabbisu_Mista"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AS_Mista_Lobby_Formations_Face.AS_Mista_Lobby_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AS_Mista_Lobby_Formations_Cloth.AS_Mista_Lobby_Formations_Cloth",
+      "AdditionalMeshAnim": {
+        "Mista_Sticks": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AS_Mista_Lobby_Formations_Sticks.AS_Mista_Lobby_Formations_Sticks"
+      }
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_CharacterSelect.LS_Mista_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_CharacterSelect_Face.AM_Mista_Lobby_CharacterSelect_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_CharacterSelect_Cloth.AM_Mista_Lobby_CharacterSelect_Cloth",
+      "AdditionalMeshAnim": {
+        "Mista_Sticks": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_CharacterSelect_Sticks.AM_Mista_Lobby_CharacterSelect_Sticks",
+        "Hairtie": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_CharacterSelect_Hairtie.AM_Mista_Lobby_CharacterSelect_Hairtie"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_1_3.LS_Mista_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Face.AM_Mista_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Barefoot_Cloth.AM_Mista_Lobby_Overview_1_3_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Sausage": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Sausage.AM_Mista_Lobby_Overview_1_3_Sausage"
+      }
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_3_2.LS_Mista_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Face.AM_Mista_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Barefoot_Cloth.AM_Mista_Lobby_Overview_3_2_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Weapon01.AM_Mista_Lobby_Overview_3_2_Weapon01",
+        "Sausage": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Sausage.AM_Mista_Lobby_Overview_3_2_Sausage",
+        "Seat": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Band.AM_Mista_Lobby_Overview_3_2_Band",
+        "Shoe": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Shoe.AM_Mista_Lobby_Overview_3_2_Shoe"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_1_3.LS_Mista_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Face.AM_Mista_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Barefoot_Cloth.AM_Mista_Lobby_Overview_1_3_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Sausage": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Sausage.AM_Mista_Lobby_Overview_1_3_Sausage"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_1_2.LS_Mista_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_2_Face.AM_Mista_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_2_Barefoot_Cloth.AM_Mista_Lobby_Overview_1_2_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_2_Weapon01.AM_Mista_Lobby_Overview_1_2_Weapon01",
+        "Seat": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_2_Band.AM_Mista_Lobby_Overview_1_2_Band",
+        "Shoe": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_2_Shoe.AM_Mista_Lobby_Overview_1_2_Shoe"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_1_4.LS_Mista_Lobby_Overview_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_4_Face.AM_Mista_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_4_Barefoot_Cloth.AM_Mista_Lobby_Overview_1_4_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_4_Weapon01.AM_Mista_Lobby_Overview_1_4_Weapon01",
+        "Stick2": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_4_Weapon02.AM_Mista_Lobby_Overview_1_4_Weapon02"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_3_1.LS_Mista_Lobby_Overview_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_1_Face.AM_Mista_Lobby_Overview_3_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_1_Barefoot_Cloth.AM_Mista_Lobby_Overview_3_1_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Sausage": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_1_Sausage.AM_Mista_Lobby_Overview_3_1_Sausage"
+      }
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_3_2.LS_Mista_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Face.AM_Mista_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Barefoot_Cloth.AM_Mista_Lobby_Overview_3_2_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Weapon01.AM_Mista_Lobby_Overview_3_2_Weapon01",
+        "Sausage": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Sausage.AM_Mista_Lobby_Overview_3_2_Sausage",
+        "Seat": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Band.AM_Mista_Lobby_Overview_3_2_Band",
+        "Shoe": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Shoe.AM_Mista_Lobby_Overview_3_2_Shoe"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_2_1.LS_Mista_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_1_Face.AM_Mista_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_1_Barefoot_Cloth.AM_Mista_Lobby_Overview_2_1_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_1_Weapon01.AM_Mista_Lobby_Overview_2_1_Weapon01",
+        "Seat": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_1_Band.AM_Mista_Lobby_Overview_2_1_Band"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_2_3.LS_Mista_Lobby_Overview_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Mista_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_3_Face.AM_Mista_Lobby_Overview_2_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_3_Barefoot_Cloth.AM_Mista_Lobby_Overview_2_3_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_3_Weapon01.AM_Mista_Lobby_Overview_2_3_Weapon01",
+        "Sausage": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_3_Sausage.AM_Mista_Lobby_Overview_2_3_Sausage",
+        "Seat": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_3_Band.AM_Mista_Lobby_Overview_2_3_Band"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_1_Idle.LS_Mista_Lobby_Overview_1_Idle"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_Idle_Face.AM_Mista_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_Idle_Barefoot_Cloth.AM_Mista_Lobby_Overview_1_Idle_Barefoot_Cloth"
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_2_1.LS_Mista_Lobby_Overview_2_1"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_1_Face.AM_Mista_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_1_Barefoot_Cloth.AM_Mista_Lobby_Overview_2_1_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_1_Weapon01.AM_Mista_Lobby_Overview_2_1_Weapon01",
+        "Seat": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_2_1_Band.AM_Mista_Lobby_Overview_2_1_Band"
+      }
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_1_3.LS_Mista_Lobby_Overview_1_3"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Face.AM_Mista_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Barefoot_Cloth.AM_Mista_Lobby_Overview_1_3_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Sausage": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_1_3_Sausage.AM_Mista_Lobby_Overview_1_3_Sausage"
+      }
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/LS_Mista_Lobby_Overview_3_2.LS_Mista_Lobby_Overview_3_2"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Face.AM_Mista_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Barefoot_Cloth.AM_Mista_Lobby_Overview_3_2_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "Stick": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Weapon01.AM_Mista_Lobby_Overview_3_2_Weapon01",
+        "Sausage": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Sausage.AM_Mista_Lobby_Overview_3_2_Sausage",
+        "Seat": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Band.AM_Mista_Lobby_Overview_3_2_Band",
+        "Shoe": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Overview_3_2_Shoe.AM_Mista_Lobby_Overview_3_2_Shoe"
+      }
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Idle01_Face.AM_Mista_Lobby_Idle01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Idle01_Barefoot_Cloth.AM_Mista_Lobby_Idle01_Barefoot_Cloth",
+      "AdditionalMeshAnim": {
+        "NS": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Idle01_NS.AM_Mista_Lobby_Idle01_NS"
+      }
+    }
+  },
+  "CharaFavIdleAnimSets": {
+    "DefaultClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mini_Mista2026_Idle_Cloth.AS_Mini_Mista2026_Idle_Cloth",
+    "Start": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_Start_Face.AS_Mista_Favor_Idle_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_Start_Cloth.AS_Mista_Favor_Idle_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "NS": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_Start_NS.AS_Mista_Favor_Idle_Start_NS"
+      }
+    },
+    "Loop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_Loop_Face.AS_Mista_Favor_Idle_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_Loop_Cloth.AS_Mista_Favor_Idle_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "NS": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_Loop_NS.AS_Mista_Favor_Idle_Loop_NS"
+      }
+    },
+    "End": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_End_Face.AS_Mista_Favor_Idle_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_End_Cloth.AS_Mista_Favor_Idle_End_Cloth",
+      "AdditionalMeshAnim": {
+        "NS": "/Game/SMG/Art/Mini/DLG/Dating/Mista_Dating/optimize/Favor_Idle/AS_Mista_Favor_Idle_End_NS.AS_Mista_Favor_Idle_End_NS"
+      }
+    }
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Mista/Animation/GaCha/AS_GaCha_Start_Mista_Cloth.AS_GaCha_Start_Mista_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Mista/Animation/GaCha/AS_GaCha_Start_Mista_Motor.AS_GaCha_Start_Mista_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T15/Model/SK_T15.SK_T15",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/GaCha/LS_Mista_Gacha.LS_Mista_Gacha"
+    },
+    "GachaSceneType": "ESMGGachaSceneType::None",
+    "PreviewSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/GaCha/Gacha_01/Gacha_ssr/LS_Gacha_ssr_Mista.LS_Gacha_ssr_Mista"
+    }
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_List_Mista_930.T_Hud_Card_Chara_List_Mista_930",
+    "GachaIcons": {
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Mista.T_Dynamic_GachaChara_S_Mista"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Mista.T_Dynamic_CharaList_Mista",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Mista.T_Hud_Bubble_Head_Mista",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Mista.T_Dynamic_Chara_Loading_Mista",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Mista.T_Dynamic_CharaList_Mista",
+    "Card_SmallSkillIcon": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_013.T_HUD_Image_Cardsurface_013",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Mista_930.T_Hud_Card_Chara_Big_Mista_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Mista.T_Dynamic_Skill_Base_Mista",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Mista.T_Dynamic_Skill_Passive_Mista",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Mista.MI_HUD_RoleLine_Mista",
+    "AdditiveCardIconMap": {
+      "SubUltra": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Mista2_930.T_Hud_Card_Chara_Mista2_930"
+    },
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Mista.T_Dynamic_CharaFav_Anecdote_Mista",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Mista_01.T_Dynamic_CharaFav_Anecdote_Mista_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Mista.T_Dynamic_Chara_Name_Mista",
+    "CharaDatingEntryImg": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_Mista.T_Dynamic_Dating_Role_Mista",
+    "CharaDatingCityWalkImg": "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_Mista.T_Dynamic_Activity_CityWalk_Role_Mista",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Mista.T_Illustration_Chara_Body_Mista",
+      "RecordColor": [
+        0.2,
+        0.028,
+        -0.37,
+        1.0
+      ],
+      "AchieveColor": [
+        0.105,
+        0.23,
+        0.489048,
+        1.05
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Mista.T_Illustration_Chara_Motor_Mista",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Sheshou.T_Dynamic_Chara_Constellation_Sheshou"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role04.T_Chara_Skin_Role04"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.482639,
+      0.225055,
+      0.176828,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.482639,
+      0.225055,
+      0.176828,
+      1.0
+    ]
+  },
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.742819,
+    -98.647789
+  ],
+  "CharaFavLocation": [
+    -153.0,
+    4.0,
+    -137.0
+  ],
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1",
+    "CameraMidView": {
+      "CameraLocation": [
+        50.0,
+        1.0,
+        5.0
+      ],
+      "CameraFOV": 30.0
+    },
+    "CameraCloseView": {
+      "CameraLocation": [
+        -10.0,
+        1.0,
+        8.0
+      ],
+      "CameraFOV": 30.0
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Mista.SFX_System_Character_Mista"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Mista_Gacha_Click"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_Mista_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Mista"
+  }
+}

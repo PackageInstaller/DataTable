@@ -1,0 +1,195 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Moyashi_Low.BP_Vehicle_Moyashi_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Moyashi_Low_Display.BP_Vehicle_Moyashi_Low_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "T11_Skill_01",
+      "Mesh": "/Game/SMG/Art/Character/Human/Moyashi/Weapon/SK_T11_Skill.SK_T11_Skill",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "T11_Skill_02",
+      "Mesh": "/Game/SMG/Art/Character/Human/Moyashi/Weapon/SK_T11_Skill.SK_T11_Skill",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T11/Model/SK_T11_Ctrl.SK_T11_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T11/Model/SK_T11__Classic.SK_T11__Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T11/Model/MI_T11_Tr.MI_T11_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_4.MI_T0X_Tyre_4",
+        "/Game/SMG/Art/Vehicle/T0X/T11/Model/MI_T11_Main__Classic.MI_T11_Main__Classic"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Motorshow_Classic.AM_Moyashi_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Motorshow_Classic.AM_Moyashi_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      0.022606,
+      -40.4505
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      0.022652,
+      -13.250664
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -12.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -28.0,
+    -20.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Moyashi_Low.T_Dynamic_Motor_Moyashi_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Moyashi_Low.T_Dynamic_GachaMotor_S_Moyashi_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -70.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Moyashi_AllAttack_VFX.LS_Moyashi_AllAttack_VFX"
+}

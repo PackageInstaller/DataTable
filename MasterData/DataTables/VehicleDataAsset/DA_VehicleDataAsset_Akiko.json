@@ -1,0 +1,550 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Akiko.BP_Vehicle_Akiko_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Akiko_Display.BP_Vehichle_Akiko_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T04_New/Model/SK_T04_New_Ctrl.SK_T04_New_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T04_New/Model/SK_T04_New.SK_T04_New",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_Akiko_Vehicle_loop_chibang_big.NS_Akiko_Vehicle_loop_chibang_big",
+          "SocketName": "R_backWingB_05_jnt",
+          "RelativeLoc": [
+            -14.684068,
+            -3.780106,
+            -9.64318
+          ],
+          "RelativeRot": [
+            10.087173,
+            15.35817,
+            -65.035667
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_Akiko_Vehicle_loop_chibang_big.NS_Akiko_Vehicle_loop_chibang_big",
+          "SocketName": "L_backWingB_05_jnt",
+          "RelativeLoc": [
+            13.368812,
+            23.008045,
+            -2.723531
+          ],
+          "RelativeRot": [
+            -15.461579,
+            -157.85202,
+            -25.922466
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_loop_chibang_small.NS_Akiko_Vehicle_loop_chibang_small",
+          "SocketName": "R_headWing_03_jnt",
+          "RelativeLoc": [
+            -12.482395,
+            -5.907444,
+            -2.407111
+          ],
+          "RelativeRot": [
+            9.462427,
+            15.816926,
+            -74.04863
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_loop_chibang_small.NS_Akiko_Vehicle_loop_chibang_small",
+          "SocketName": "L_headWing_03_jnt",
+          "RelativeLoc": [
+            6.933161,
+            4.534751,
+            -1.233065
+          ],
+          "RelativeRot": [
+            -3.213017,
+            -167.386719,
+            -48.942879
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_foot_big.NS_Akiko_Vehicle_foot_big",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            105.061005,
+            32.888336,
+            16.788105
+          ],
+          "RelativeRot": [
+            9.948088,
+            209.750015,
+            183.733994
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_foot_big.NS_Akiko_Vehicle_foot_big",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            107.056389,
+            32.550247,
+            -18.470758
+          ],
+          "RelativeRot": [
+            1.982491,
+            210.438721,
+            179.298813
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_Akiko_Vehicle_feather_low.NS_Akiko_Vehicle_feather_low",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.995411,
+            48.496155,
+            63.424698
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T04_New/Model/SK_T04_New_Ctrl.SK_T04_New_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T04_New/Model/SK_T04_New.SK_T04_New",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_06.MI_T0X_Tyre_06",
+        "/Game/SMG/Art/Vehicle/T0X/T04_New/Model/MI_T04_New.MI_T04_New"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_Akiko_Vehicle_loop_chibang_big.NS_Akiko_Vehicle_loop_chibang_big",
+          "SocketName": "R_backWingB_05_jnt",
+          "RelativeLoc": [
+            -14.684068,
+            -3.780106,
+            -9.64318
+          ],
+          "RelativeRot": [
+            10.087173,
+            15.35817,
+            -65.035667
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_Akiko_Vehicle_loop_chibang_big.NS_Akiko_Vehicle_loop_chibang_big",
+          "SocketName": "L_backWingB_05_jnt",
+          "RelativeLoc": [
+            13.368812,
+            23.008045,
+            -2.723531
+          ],
+          "RelativeRot": [
+            -15.461579,
+            -157.85202,
+            -25.922466
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_loop_chibang_small.NS_Akiko_Vehicle_loop_chibang_small",
+          "SocketName": "R_headWing_03_jnt",
+          "RelativeLoc": [
+            -12.482395,
+            -5.907444,
+            -2.407111
+          ],
+          "RelativeRot": [
+            9.462427,
+            15.816926,
+            -74.04863
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_loop_chibang_small.NS_Akiko_Vehicle_loop_chibang_small",
+          "SocketName": "L_headWing_03_jnt",
+          "RelativeLoc": [
+            6.933161,
+            4.534751,
+            -1.233065
+          ],
+          "RelativeRot": [
+            -3.213017,
+            -167.386719,
+            -48.942879
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_foot_big.NS_Akiko_Vehicle_foot_big",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            105.0625,
+            33.005768,
+            16.788776
+          ],
+          "RelativeRot": [
+            9.852131,
+            209.012711,
+            183.634964
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_foot_big.NS_Akiko_Vehicle_foot_big",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            105.391083,
+            33.785263,
+            -19.755699
+          ],
+          "RelativeRot": [
+            0.733193,
+            207.638596,
+            178.500534
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_Akiko_Vehicle_loop_chibang_mid_002.NS_Akiko_Vehicle_loop_chibang_mid_002",
+          "SocketName": "R_backWingA_05_jnt",
+          "RelativeLoc": [
+            -0.054018,
+            -0.063521,
+            2.0
+          ],
+          "RelativeRot": [
+            -7.808246,
+            -15.0,
+            -1.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_Akiko_Vehicle_loop_chibang_mid.NS_Akiko_Vehicle_loop_chibang_mid",
+          "SocketName": "L_backWingA_05_jnt",
+          "RelativeLoc": [
+            -0.05,
+            1.0,
+            -3.0
+          ],
+          "RelativeRot": [
+            16.975819,
+            175.095581,
+            63.562611
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_foot_small_001.NS_Akiko_Vehicle_foot_small_001",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -66.635742,
+            47.509747,
+            -31.064331
+          ],
+          "RelativeRot": [
+            -22.792341,
+            4.04736,
+            -176.996124
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_foot_small_002.NS_Akiko_Vehicle_foot_small_002",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -67.659828,
+            47.168522,
+            30.106802
+          ],
+          "RelativeRot": [
+            -66.779556,
+            -50.611599,
+            -91.620926
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_suolian.NS_Akiko_Vehicle_suolian",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            43.041595,
+            13.62841,
+            20.609482
+          ],
+          "RelativeRot": [
+            3.276988,
+            217.837448,
+            183.706802
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_suolian.NS_Akiko_Vehicle_suolian",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            41.434498,
+            10.113926,
+            -21.427029
+          ],
+          "RelativeRot": [
+            14.744739,
+            204.386292,
+            115.638229
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_loop_feather_small.NS_Akiko_Vehicle_loop_feather_small",
+          "SocketName": "R_backWingA_05_jnt",
+          "RelativeLoc": [
+            -7.370064,
+            -5.382689,
+            21.582178
+          ],
+          "RelativeRot": [
+            -0.000177,
+            173.768753,
+            -0.000603
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_show/NS_Akiko_Vehicle_loop_feather_small.NS_Akiko_Vehicle_loop_feather_small",
+          "SocketName": "L_backWingA_05_jnt",
+          "RelativeLoc": [
+            14.741209,
+            7.988425,
+            13.057706
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_Akiko_Vehicle_feather.NS_Akiko_Vehicle_feather",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.995411,
+            48.496155,
+            63.424698
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Akiko/NS_Advanced/NS_JN_MotorShow_Sparke_01.NS_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000145,
+            -104.471199,
+            46.97863
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Motorshow_1_Montage.AM_Akiko_Lobby_Motorshow_1_Montage"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Motorshow_2_Montage.AM_Akiko_Lobby_Motorshow_2_Montage"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_MotorShow_SpecialIdle_Montage.AM_Akiko_Lobby_MotorShow_SpecialIdle_Montage",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Akiko.SFX_System_Character_Akiko"
+  ],
+  "OffsetGachaDisplayLocation": [
+    -60.0,
+    20.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Akiko.T_Dynamic_Motor_Akiko",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Akiko.T_Dynamic_GachaMotor_S_Akiko"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -100.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -30.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -50.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Akiko_AllAttack_VFX.LS_Akiko_AllAttack_VFX"
+}

@@ -1,0 +1,818 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Mauriat.BP_Vehicle_Mauriat_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Mauriat_Display.BP_Vehicle_Mauriat_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T14/Model/SK_T14_Ctrl.SK_T14_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T14/Model/SK_T14.SK_T14",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T14/Model/MI_T14_Main.MI_T14_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_04.MI_T0X_Tyre_04"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced_Low/NS_Mauriat_JN_Light_Low_01.NS_Mauriat_JN_Light_Low_01",
+          "SocketName": "guanzi_R_02",
+          "RelativeLoc": [
+            -17.906939,
+            1.430666,
+            5.783673
+          ],
+          "RelativeRot": [
+            2.423407,
+            0.757544,
+            7.5013
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced_Low/NS_Mauriat_JN_Light_Low_01.NS_Mauriat_JN_Light_Low_01",
+          "SocketName": "guanzi_R_05",
+          "RelativeLoc": [
+            -17.972713,
+            1.406518,
+            4.876354
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced_Low/NS_Mauriat_JN_Light_Low_01.NS_Mauriat_JN_Light_Low_01",
+          "SocketName": "guanzi_R_08",
+          "RelativeLoc": [
+            -18.0,
+            1.4,
+            4.5
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced_Low/NS_Mauriat_JN_Light_Low_01.NS_Mauriat_JN_Light_Low_01",
+          "SocketName": "guanzi_L_02",
+          "RelativeLoc": [
+            -17.984137,
+            1.405222,
+            -4.712535
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced_Low/NS_Mauriat_JN_Light_Low_01.NS_Mauriat_JN_Light_Low_01",
+          "SocketName": "guanzi_L_05",
+          "RelativeLoc": [
+            -17.981247,
+            1.40448,
+            -4.757811
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced_Low/NS_Mauriat_JN_Light_Low_01.NS_Mauriat_JN_Light_Low_01",
+          "SocketName": "guanzi_L_08",
+          "RelativeLoc": [
+            -18.0,
+            1.4,
+            -4.5
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_MotorShow_wind_01.NS_Mauriat_JN_MotorShow_wind_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            141.404617,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced_Low/NS_Mauriat_MotorSkill_lunzi_Low_01.NS_Mauriat_MotorSkill_lunzi_Low_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced_Low/NS_Mauriat_MotorSkill_lunzi_Low_03.NS_Mauriat_MotorSkill_lunzi_Low_03",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Show_Low/NS_Mauriat_MotorSkill_fire_Low_01.NS_Mauriat_MotorSkill_fire_Low_01",
+          "SocketName": "guanzi_R_03",
+          "RelativeLoc": [
+            4.105147,
+            3.022543,
+            -0.603848
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Show_Low/NS_Mauriat_MotorSkill_fire_Low_01.NS_Mauriat_MotorSkill_fire_Low_01",
+          "SocketName": "guanzi_R_06",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Show_Low/NS_Mauriat_MotorSkill_fire_Low_01.NS_Mauriat_MotorSkill_fire_Low_01",
+          "SocketName": "guanzi_R_09",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Show_Low/NS_Mauriat_MotorSkill_fire_Low_01.NS_Mauriat_MotorSkill_fire_Low_01",
+          "SocketName": "guanzi_L_06",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Show_Low/NS_Mauriat_MotorSkill_fire_Low_01.NS_Mauriat_MotorSkill_fire_Low_01",
+          "SocketName": "guanzi_L_09",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Show_Low/NS_Mauriat_MotorSkill_fire_Low_01.NS_Mauriat_MotorSkill_fire_Low_01",
+          "SocketName": "guanzi_L_03",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T14/Model/SK_T14_Ctrl.SK_T14_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T14/Model/SK_T14.SK_T14",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T14/Model/MI_T14_Main.MI_T14_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_04.MI_T0X_Tyre_04"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Light_01.NS_Mauriat_JN_Light_01",
+          "SocketName": "guanzi_L_02",
+          "RelativeLoc": [
+            -17.984137,
+            1.405222,
+            -4.712535
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Light_01.NS_Mauriat_JN_Light_01",
+          "SocketName": "guanzi_L_05",
+          "RelativeLoc": [
+            -17.981247,
+            1.40448,
+            -4.757811
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Light_01.NS_Mauriat_JN_Light_01",
+          "SocketName": "guanzi_L_08",
+          "RelativeLoc": [
+            -18.0,
+            1.4,
+            -4.5
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Light_01.NS_Mauriat_JN_Light_01",
+          "SocketName": "guanzi_R_02",
+          "RelativeLoc": [
+            -17.906939,
+            1.430666,
+            5.783673
+          ],
+          "RelativeRot": [
+            2.423407,
+            0.757544,
+            7.5013
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Light_01.NS_Mauriat_JN_Light_01",
+          "SocketName": "guanzi_R_05",
+          "RelativeLoc": [
+            -17.972713,
+            1.406518,
+            4.876354
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Light_01.NS_Mauriat_JN_Light_01",
+          "SocketName": "guanzi_R_08",
+          "RelativeLoc": [
+            -18.0,
+            1.4,
+            4.5
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Pm_01.NS_Mauriat_JN_Pm_01",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -44.570274,
+            18.02552,
+            -89.471634
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Pm_02.NS_Mauriat_JN_Pm_02",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -25.70879,
+            51.260826,
+            -85.256134
+          ],
+          "RelativeRot": [
+            0.0,
+            -150.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_Pm_03.NS_Mauriat_JN_Pm_03",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -25.074284,
+            19.381449,
+            15.603078
+          ],
+          "RelativeRot": [
+            -7e-06,
+            198.314453,
+            -90.000107
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/NS_Resident/NS_Mauriat_JN_MotorShow_wind_Low_01.NS_Mauriat_JN_MotorShow_wind_Low_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000229,
+            151.728973,
+            0.623368
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_laba_02.NS_Mauriat_MotorSkill_laba_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            17.174599,
+            -5.039176,
+            -0.147473
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_lizi_01.NS_Mauriat_MotorSkill_lizi_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -7.856194,
+            -71.277435,
+            32.31369
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_lunzi_01.NS_Mauriat_MotorSkill_lunzi_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_lunzi_03.NS_Mauriat_MotorSkill_lunzi_03",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_word_08.NS_Mauriat_word_08",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            33.760471,
+            -24.341175,
+            -31.537056
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_fire_01.NS_Mauriat_MotorSkill_fire_01",
+          "SocketName": "guanzi_R_03",
+          "RelativeLoc": [
+            4.105147,
+            3.022543,
+            -0.603848
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_fire_01.NS_Mauriat_MotorSkill_fire_01",
+          "SocketName": "guanzi_R_06",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_fire_01.NS_Mauriat_MotorSkill_fire_01",
+          "SocketName": "guanzi_R_09",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_fire_01.NS_Mauriat_MotorSkill_fire_01",
+          "SocketName": "guanzi_L_03",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_fire_01.NS_Mauriat_MotorSkill_fire_01",
+          "SocketName": "guanzi_L_06",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mauriat/Ns_Advanced/NS_Mauriat_MotorSkill_fire_01.NS_Mauriat_MotorSkill_fire_01",
+          "SocketName": "guanzi_L_09",
+          "RelativeLoc": [
+            3.0,
+            4.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.001653,
+            -25.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Motorshow_1.LS_Mauriat_Lobby_Motorshow_1"
+      },
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Motorshow_Idle_1.AM_Mauriat_Lobby_Motorshow_Idle_1"
+    },
+    "LobbyShowHigh": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Motorshow_2.LS_Mauriat_Lobby_Motorshow_2"
+      },
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Motorshow_Idle.AM_Mauriat_Lobby_Motorshow_Idle"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_MotorShow_SpecialIdle.AM_Mauriat_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Mauriat.SFX_System_Character_Mauriat"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      5.624359,
+      -16.545135
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -0.817772,
+      -3.378761
+    ]
+  },
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Mauriat.T_Dynamic_Motor_Mauriat",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Mauriat.T_Dynamic_GachaMotor_S_Mauriat"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -120.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -40.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -100.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Mauriat_AllAttack_VFX.LS_Mauriat_AllAttack_VFX"
+}

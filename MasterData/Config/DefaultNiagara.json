@@ -1,0 +1,16 @@
+{
+  "/Script/Niagara.NiagaraSettings": {
+    "+AdditionalParameterTypes": "None",
+    "+AdditionalPayloadTypes": "None",
+    "+AdditionalParameterEnums": "/Niagara/Enums/ENiagaraRandomnessMode.ENiagaraRandomnessMode",
+    "bSystemViewportInOrbitMode": "True",
+    "DefaultEffectType": "/Game/SMG/Art/Effect/NE_BaseEffectType.NE_BaseEffectType",
+    "ComponentRendererWarningsPerClass": "((\"PostProcessComponent\", NSLOCTEXT(\"[/Script/Niagara]\", \"022421AD4D0A1767041BEE86A524E12D\", \"The post process component has a separate \\\"Enabled\\\" flag in PostProcessVolume that you need to overwrite\\n if you want to disable a component when a particle dies. Otherwise it will still affect the scene\\n when it goes back into the component pool.\")))",
+    "DefaultRenderTargetFormat": "RTF_RGBA16f",
+    "DefaultGridFormat": "HalfFloat",
+    "DefaultRendererMotionVectorSetting": "Precise",
+    "NDISkelMesh_GpuMaxInfluences": "Unlimited",
+    "NDISkelMesh_GpuUniformSamplingFormat": "Full",
+    "NDISkelMesh_AdjacencyTriangleIndexFormat": "Full"
+  }
+}

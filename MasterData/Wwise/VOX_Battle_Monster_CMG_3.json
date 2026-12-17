@@ -1,0 +1,123 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2061333482",
+        "@GUID": "{181F2905-484B-4DFB-840B-BA41B98DD973}",
+        "@Language": "SFX",
+        "@Hash": "2868094740",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\VOX_Battle_Monster_CMG_3",
+        "ShortName": "VOX_Battle_Monster_CMG_3",
+        "Path": "VOX_Battle_Monster_CMG_3.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2692918663",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMG_3_Death_Vo",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_3\\Play_SFX_Battle_ChrEnemy_CMG_3_Death_Vo",
+              "@GUID": "{22F243F9-4CAE-49D9-BDFF-24B5AD52E6E1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.229896",
+              "@DurationMax": "1.459021",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "302512691",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Death_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Death_Vo_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "540273721",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Death_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Death_Vo_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1049699221",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Death_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Death_Vo_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1146218033",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMG_3_Entrance_Vo",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_3\\Play_SFX_Battle_ChrEnemy_CMG_3_Entrance_Vo",
+              "@GUID": "{873A22B7-24E4-42DB-BEB1-D2055DD1CEC5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.897458",
+              "@DurationMax": "2.064604",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "632424203",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Entrance_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Entrance_Vo_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "903406774",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Entrance_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Entrance_Vo_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "941141937",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Entrance_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Entrance_Vo_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "942938190",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMG_3_Hurt_Vo",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_3\\Play_SFX_Battle_ChrEnemy_CMG_3_Hurt_Vo",
+              "@GUID": "{160FB299-316D-4A0F-A50C-1905FE86A1BE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.723875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "691026258",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Hit_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Hit_Vo_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "816937619",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Hit_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Hit_Vo_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "940346743",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Hit_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMG_3_Hit_Vo_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

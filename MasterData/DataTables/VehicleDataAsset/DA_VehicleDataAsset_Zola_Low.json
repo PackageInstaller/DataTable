@@ -1,0 +1,135 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Zola_Low.BP_Vehicle_Zola_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Zola_Low_Display.BP_Vehichle_Zola_Low_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T09/Model/SK_T09_Ctrl.SK_T09_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T09/Model/SK_T09.SK_T09",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_02_2.MI_T0X_Tyre_02_2",
+        "/Game/SMG/Art/Vehicle/T0X/T09/Model/MI_T09_Main.MI_T09_Main"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AM_Zola_Lobby_Motorshow_Classic.AM_Zola_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AM_Zola_Lobby_Motorshow_Classic.AM_Zola_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -60.0,
+    13.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Zola_Low.T_Dynamic_Motor_Zola_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Zola_Low.T_Dynamic_GachaMotor_S_Zola_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.287399,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Zola_AllAttack_VFX.LS_Zola_AllAttack_VFX"
+}

@@ -1,0 +1,2829 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1675882024",
+        "@GUID": "{445BBAD5-1427-49E3-AC27-662CDC116FB9}",
+        "@Language": "SFX",
+        "@Hash": "3604229165",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\BNK_VO_Character_Akiko_System",
+        "ShortName": "BNK_VO_Character_Akiko_System",
+        "Path": "BNK_VO_Character_Akiko_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "732976132",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Change_01",
+              "@GUID": "{8031708C-A185-417F-9A99-EDEEEC82D509}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "732976135",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Change_02",
+              "@GUID": "{03ED6BD6-A9BE-47C6-B966-1AB0FB9B6AD1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "732976134",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Change_03",
+              "@GUID": "{562A5655-44D0-4762-9B20-0161A94FF402}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2215780013",
+              "@Name": "Play_VO_Character_Akiko_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_CoreActive_001",
+              "@GUID": "{93145CC8-E32F-4521-808E-2A7F78A754A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4252270398",
+              "@Name": "Play_VO_Character_Akiko_System_Character_get_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_get_001",
+              "@GUID": "{861EEC4F-F3B8-440D-BCA6-3618A4104F50}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1018140726",
+              "@Name": "Play_VO_Character_Akiko_System_Character_get_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_get_A",
+              "@GUID": "{F9E02728-841F-47AB-8A79-DB316F3CED37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1018140725",
+              "@Name": "Play_VO_Character_Akiko_System_Character_get_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_get_B",
+              "@GUID": "{E71FDE5B-DCBB-4B64-B86A-4F23116ABCEE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1848857758",
+              "@Name": "Play_VO_Character_Akiko_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_get_B_Post",
+              "@GUID": "{26E9FE7C-C685-4723-BF8C-173D058B5B06}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2402981619",
+              "@Name": "Play_VO_Character_Akiko_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_get_B_Pre",
+              "@GUID": "{EF459E2A-C25C-41A4-B4E6-6E5930F64E24}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1922668400",
+              "@Name": "Play_VO_Character_Akiko_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_RisingStar_001",
+              "@GUID": "{3B40DA5B-45E0-492B-9A08-B42EA4E1AC44}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1009107354",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Select",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Select",
+              "@GUID": "{A543CB58-832D-48BC-A9A1-5C4D6C8F082B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1115572394",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Select_001",
+              "@GUID": "{D1F5C7A6-E0E3-4FAD-96B2-10BFCB8EA99B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1115572393",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Select_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Select_002",
+              "@GUID": "{6A4DEA61-3AE6-4825-A5AB-58D98A1F9C60}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2576604044",
+              "@Name": "Play_VO_Character_Akiko_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_UltimateUp_001",
+              "@GUID": "{B1F013A7-D76E-4587-AB49-2937031AD593}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2830053308",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Upgrade1_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Upgrade1_002",
+              "@GUID": "{063F00F7-41DB-483F-903B-BC854F874F0F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2486344243",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Upgrade2_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Upgrade2_002",
+              "@GUID": "{8D9A0A8A-56AF-4A75-8539-5E6DD4C33DD5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3884163490",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Upgrade_001",
+              "@GUID": "{3E0709D2-0B88-45A7-A6AE-A28729854F65}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3884163489",
+              "@Name": "Play_VO_Character_Akiko_System_Character_Upgrade_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Character_Upgrade_002",
+              "@GUID": "{F03B9650-4C4B-49CB-AFB1-EF7E2FC63A4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "657755819",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Gift_001",
+              "@GUID": "{35E8BDEF-619F-4B32-869E-4DBF6FA40199}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "657755816",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Gift_002",
+              "@GUID": "{BAC8E4CE-39B9-49EF-8CCF-E45FEAAEF524}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "657755817",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Gift_003",
+              "@GUID": "{C6F83FE5-243E-4891-A917-E101EC13CAF0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3548270555",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_011",
+              "@GUID": "{20AD6498-B32F-44EA-A492-F43F5A14AEA9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3548270552",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_012",
+              "@GUID": "{F47E9D36-F127-4584-9893-E6BEB887AD52}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3548270553",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_013",
+              "@GUID": "{470D07E9-169C-48CE-AE6D-894FC8744D4E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3531492966",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_021",
+              "@GUID": "{F4A90ED0-6CF1-47E1-ADE5-40DA99441538}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3531492965",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_022",
+              "@GUID": "{440572CC-D300-4438-8797-7CE7A10047DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3531492964",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_023",
+              "@GUID": "{EFDDB661-5200-4162-A139-3A491978C402}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3514715381",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_031",
+              "@GUID": "{4C0E6EC6-0E16-421E-B104-2C816A3A8234}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3514715382",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_032",
+              "@GUID": "{D7B1E98D-87D5-430F-BAE3-E756BA31F1A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3514715383",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Greet_033",
+              "@GUID": "{4D910A52-D9D1-48E1-AAB3-F2790DF808B1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "519853888",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_011",
+              "@GUID": "{3DDBECA4-45F2-4EC8-960A-ADEF60478EE9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "519853891",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_012",
+              "@GUID": "{F52FD5BB-3105-4361-AC3E-6D224831FF68}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "519853890",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_013",
+              "@GUID": "{E8C8A8D7-1DBF-42EF-BF7D-3B444EC650BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "469521033",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_021",
+              "@GUID": "{99C94F59-2798-4663-B4CE-0806222E5F01}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "469521034",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_022",
+              "@GUID": "{304C9456-6A23-4002-B728-143EC98F8E7F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "469521035",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_023",
+              "@GUID": "{278226BF-495B-4E33-9B2A-449C02EDD38F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "486298746",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_031",
+              "@GUID": "{05981BD6-A9FC-40E4-B012-00E66213D875}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "486298745",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_032",
+              "@GUID": "{25716DA3-187F-4B36-9FFD-C44B4E7392AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "486298744",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_Interact_033",
+              "@GUID": "{C6D6A375-A106-4125-8815-47EACE2012BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2296372745",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_RiderGift_001",
+              "@GUID": "{1E0926DF-8922-47EA-A80B-064FD7B9F6CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2818508845",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_RiderGift_001_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_RiderGift_001_001",
+              "@GUID": "{93E084FF-9D39-4F9F-B224-432F58CFB38B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2818508846",
+              "@Name": "Play_VO_Character_Akiko_System_Favor_RiderGift_001_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Favor_RiderGift_001_002",
+              "@GUID": "{43D16AC3-E8D4-49D2-B5E8-1D3E1244B01A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3254151344",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR",
+              "@GUID": "{37B2D782-0FEA-410B-B932-9F0D9CD58064}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "883315202",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{FB3DD474-41D7-40B0-9153-83080D45A6EB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "883315201",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{740C0565-590E-4143-89D1-01C0A61BF2C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "883315200",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{61B4275E-6A39-4BE5-90B4-AD93D11D7DD8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3262929347",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{2DF4F2CC-3CE1-441A-8A96-1B6EF99E8600}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3262929344",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{D15526BD-9A08-492B-981B-8259B96F3931}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3262929345",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{8A1675DA-7221-4E97-B4FA-9399B4AAD084}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3140058457",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Return_001",
+              "@GUID": "{A79F2C0B-B243-4881-9AEF-B32285F1F3B4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3140058458",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Return_002",
+              "@GUID": "{F43712CD-FB90-4426-B26D-EA8389A9F371}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3140058459",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Return_003",
+              "@GUID": "{1F79011B-624F-45B2-9483-40620C8C0FFA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3393419979",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_001",
+              "@GUID": "{7CEBEEBC-F25C-4788-9752-5BC2EAB382BE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3393419976",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_002",
+              "@GUID": "{5C271FBE-F23E-4115-AB9F-AD404A8CF5E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3393419977",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_003",
+              "@GUID": "{5B56DBE9-F861-416F-B494-139085E47412}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1143638514",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_001",
+              "@GUID": "{6CDB9DC0-F44E-484B-9CAB-C51292CE8AE7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1143638513",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_002",
+              "@GUID": "{B7876A1D-A3B1-4EAE-BCAE-387A3BD1B4E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1143638512",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_003",
+              "@GUID": "{5F97B9A2-A690-4D5E-AAC9-DA1E4A009DB2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2712280464",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Narration_Ending",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Narration_Ending",
+              "@GUID": "{ADD7A757-3253-4ADE-86D5-D908AA340D3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3882770470",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_001",
+              "@GUID": "{941D42A8-8EBE-496E-B0D1-FE7288D71D6B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3882770469",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_002",
+              "@GUID": "{F69FD454-D2AD-40B4-AC11-E7E119C8B29C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3882770468",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_003",
+              "@GUID": "{12F2EE1A-4155-4194-A5BE-59892EA47FF2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3605791950",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Begin_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Begin_001",
+              "@GUID": "{88A297CE-DA6D-420B-B5E4-336978BC7A4E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3605791949",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Begin_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Begin_002",
+              "@GUID": "{B7B69A9C-0155-4E21-B914-2A2184914A90}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3605791948",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Begin_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Begin_003",
+              "@GUID": "{819F1D90-F74E-4286-8D8B-B3199FB09CC8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2799771082",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_End_001",
+              "@GUID": "{AE497AD9-3267-4EF6-9B4C-CB30A46E0473}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2799771081",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_End_002",
+              "@GUID": "{4C063278-503D-4564-A534-33DD894CEF30}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2799771080",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_End_003",
+              "@GUID": "{38DF541F-CF08-4ED9-AB85-02232C82E67C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2862527406",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_001",
+              "@GUID": "{27934CBA-5A1E-483C-B93E-D09FFFF638FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2862527405",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_002",
+              "@GUID": "{0FA68FB1-9346-402B-925C-E329AC1A6739}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2862527404",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{81C8FB7E-D31C-469D-B0CD-E22B69E36EE5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3567166773",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_001",
+              "@GUID": "{E09EA634-C06D-49B5-8344-A9D40D0C58F8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3567166774",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_002",
+              "@GUID": "{3A4739AE-91DA-425D-9879-48DEE30A5A4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3567166775",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_003",
+              "@GUID": "{DB6A8B7E-7C6F-473C-8333-E3409F00A35C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2494600979",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1",
+              "@GUID": "{CE24F86B-DE9E-4671-8708-B38700D54ACE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1030449703",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Anser",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Anser",
+              "@GUID": "{4B2AD043-A5FA-4E00-8044-8655B295BF91}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2521005768",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_001",
+              "@GUID": "{26DBD6AE-71A0-4000-A7EA-D70627E15AED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2521005771",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_002",
+              "@GUID": "{2540CEE8-15C7-4B1F-B842-416D7066C5A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2521005770",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_003",
+              "@GUID": "{1A87F51F-51DB-4A01-AC19-C1457C715063}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2521005773",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_004",
+              "@GUID": "{62FE9EEA-57B4-4663-884A-4B06CAEEEB4A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2521005772",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_005",
+              "@GUID": "{AB02E7DF-9145-4B3E-B4F1-854953A4FE95}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2521005775",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_006",
+              "@GUID": "{E11F7361-CBE6-4AB5-A1D6-ACB61CBE0181}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2521005774",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_007",
+              "@GUID": "{E31B4CE1-66A4-44BE-8EAB-B922B53CBD8C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2521005761",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_008",
+              "@GUID": "{8B3F7089-4E61-4309-B986-0680FA5F42C7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2494600976",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2",
+              "@GUID": "{79540955-9244-4B18-9FA0-FC7DED2BE077}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1942086452",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Anser",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Anser",
+              "@GUID": "{FBC511C0-740E-4E97-BB98-DD41B0FCE06B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3139220121",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_001",
+              "@GUID": "{3EC6E38F-B24D-471E-A719-0759335000E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3139220122",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_002",
+              "@GUID": "{67A7992F-53AC-4D23-A06C-E1712FB7E8AF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3139220123",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_003",
+              "@GUID": "{78CF3D1A-CCE7-40B0-BD9C-6F1A42A23B3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3139220124",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_004",
+              "@GUID": "{2A6BA1D2-3FD0-4BD8-8AB5-8B5FC7BDEF17}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3139220125",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_005",
+              "@GUID": "{FCA5DD2B-7123-49FB-958E-D58A33F2BF6B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3139220126",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_006",
+              "@GUID": "{3DC22011-E81B-4E5B-B64D-AE76F111B5B9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3139220127",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_007",
+              "@GUID": "{2ADEE09E-5E96-4542-A35C-8B7AC9AA6C71}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2494600977",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3",
+              "@GUID": "{A16FB224-0E80-4422-99E1-73A8A57C4DDC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "36369965",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Anser",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Anser",
+              "@GUID": "{0BB5EFBA-9E32-4A88-B592-9D14728973DC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443443138",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_001",
+              "@GUID": "{61FD117F-5F9E-4F0B-A2A5-5517C3DD825A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443443137",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_002",
+              "@GUID": "{D94C69B4-DB5C-418E-8DE4-3864B8A0A6A4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443443136",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_003",
+              "@GUID": "{5D44DA0B-47AD-42D5-9AAF-93813F1F92CC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443443143",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_004",
+              "@GUID": "{C96D9A0D-7E7A-41F9-9D41-6BB900924DD1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443443142",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_005",
+              "@GUID": "{D0265A4E-6409-4F40-BEE4-A7D558E59889}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443443141",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_006",
+              "@GUID": "{AC796A6F-37F7-43C5-A5FF-3F914C2B5362}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443443140",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_007",
+              "@GUID": "{5635E7F8-57CD-421F-9285-8BFF6C90C994}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1520033836",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_001",
+              "@GUID": "{488CF2DC-B32F-454B-BB25-F910D66F64E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1520033839",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_002",
+              "@GUID": "{A724813C-CD84-4A05-8F91-BE89644738AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1520033838",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_003",
+              "@GUID": "{0183DA81-0C2C-4757-9CF1-3325170DDCD0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1677334721",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{3FDFA062-4F50-4146-8570-E8641FB3D759}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1677334722",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{4ADD2FCA-EE05-4932-BDC9-4149D6F672ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1677334723",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{14BD1D92-E730-482F-9B7E-F6246A6CA96F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "320148474",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_001",
+              "@GUID": "{AA928355-5D53-4B47-856D-C8B070F74D21}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "320148473",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_002",
+              "@GUID": "{FE7CAF53-A4EB-4430-9B1D-E2A1A3FA7693}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "320148472",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_003",
+              "@GUID": "{675DBD2C-7D6F-4683-B74A-EDDC631773A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "441270146",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1",
+              "@GUID": "{C923CD97-2FE7-485D-B1FF-B7771349BB18}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "570958198",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Anser",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Anser",
+              "@GUID": "{76E92659-C41E-4ACD-BD9A-EDA5B674856E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "643204215",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_001",
+              "@GUID": "{D80022F0-68B4-4313-A373-6892B46B793F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "643204212",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_002",
+              "@GUID": "{0AC3D6E4-85D1-49E2-89EF-11FA9A7F6A8E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "643204213",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_003",
+              "@GUID": "{AD5366D4-9DD7-4B59-9294-19832DF24623}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "643204210",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_004",
+              "@GUID": "{B3D78561-2964-4954-8556-D076E032C8A5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "643204211",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_005",
+              "@GUID": "{B49CD8D7-6196-4F92-A0D0-5AC645142507}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "643204208",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_006",
+              "@GUID": "{467AB7AD-F20B-4EA4-B09F-DFB474741A0F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "643204209",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_007",
+              "@GUID": "{1C397974-A2D4-49A1-AFC2-5902B9F82F3F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "441270145",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2",
+              "@GUID": "{8593ECF4-A945-47A0-BED7-561FEB4B3F45}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "944262973",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Anser",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Anser",
+              "@GUID": "{897C6878-9C03-4C2A-B2F6-7E44BFCD24CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3082085266",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_001",
+              "@GUID": "{9D8D2776-051A-4BB8-97ED-29707F0EB290}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3082085265",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_002",
+              "@GUID": "{98B9E201-0DA5-433C-AD67-56F078E4603E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3082085264",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_003",
+              "@GUID": "{A2CA0EB3-CE58-4CA1-BC24-ADA297DF091F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3082085271",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_004",
+              "@GUID": "{3933CE86-0E66-4979-826D-AEB035022804}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3082085270",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_005",
+              "@GUID": "{1790C3E0-9DD3-48C9-A814-30A2EB996C9F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "441270144",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3",
+              "@GUID": "{C5976F6A-9B2D-4057-A883-B9CBEF1E17A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3487044548",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Anser",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Anser",
+              "@GUID": "{00B9E2C1-A26A-402C-A6C4-22B9D5EB22FC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "563626345",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_001",
+              "@GUID": "{1AD48A26-9898-4CC8-B965-48BB8A331236}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "563626346",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_002",
+              "@GUID": "{8C198188-C73D-4AC6-B6FA-CE1CA0A42271}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "563626347",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_003",
+              "@GUID": "{8FF611F0-8044-48E9-888E-F24DFDA003FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "563626348",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_004",
+              "@GUID": "{02200201-F6EF-4E2B-9E6B-24F2E49869C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "563626349",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_005",
+              "@GUID": "{66694496-7328-488E-98A0-B4F3F372440C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "563626350",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_006",
+              "@GUID": "{702F22E0-A388-4D51-986F-A0ABE7ADBF23}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3195217327",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_001",
+              "@GUID": "{40DBF96E-1710-48BC-9F94-87F9E0E22F9F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3195217324",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_002",
+              "@GUID": "{F380190B-515C-422C-B10C-B03B1C5B8393}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3195217325",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_003",
+              "@GUID": "{3F35AA10-28A5-491B-AC9E-2452415CB9CE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "801180208",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{8B999C90-6090-4A9D-B76E-941EA72FA4E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "801180211",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{722BA03C-B1BF-4074-8E39-312760BEB5E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "801180210",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{12760977-CB70-4B43-B44A-F734DEF25C37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4031575823",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_001",
+              "@GUID": "{DF9A908C-0947-4E86-BD77-19F0FAF0B639}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4031575820",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_002",
+              "@GUID": "{6D33E741-8517-416E-AE98-9F3C055EF75D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4031575821",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_003",
+              "@GUID": "{331061B7-F910-4A67-A7A9-5432CA4F3EB1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3173365225",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1",
+              "@GUID": "{EB80932C-F3C1-4790-A06D-B429148C7287}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "487121317",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Anser",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Anser",
+              "@GUID": "{654FCEE2-410D-4C04-AB78-6B182B33E7F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2232850170",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_001",
+              "@GUID": "{41656612-A0FD-4BA3-89DF-98CD366554EB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2232850169",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_002",
+              "@GUID": "{C832642A-3906-4629-A94E-B1DF837AE733}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2232850168",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_003",
+              "@GUID": "{D270C9E7-D0D8-478F-B5C3-1B0FF9E757D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2232850175",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_004",
+              "@GUID": "{D737E73C-C0A4-4FDF-AE2D-40A4D678B5E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2232850174",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_005",
+              "@GUID": "{E6705439-0703-44F5-B82D-F6AC0D385F4E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2232850173",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_006",
+              "@GUID": "{E99568A4-70AB-498A-AEFE-601FA9ACA875}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2232850172",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_007",
+              "@GUID": "{A7F61BE1-8DCA-4F47-B48F-B0536C503E8C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2232850163",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_008",
+              "@GUID": "{B38241D4-FA16-42EA-9AF2-0E57882D5057}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3173365226",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2",
+              "@GUID": "{67C5478F-3DE6-466F-AFA7-AD9C66611D2C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3434376382",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Anser",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Anser",
+              "@GUID": "{E2DA699E-E20E-4DB7-B14B-9EDF18A7585D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026111",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_001",
+              "@GUID": "{55FB3036-BB2B-4152-8A1C-F679CAC3814C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026108",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_002",
+              "@GUID": "{BCB8777E-081A-498D-9C88-1A4807BE8C0D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026109",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_003",
+              "@GUID": "{25235AC4-287D-451A-8411-D776A1ACB8DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026106",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_004",
+              "@GUID": "{2B041820-34FC-4AB8-960B-A0A7E0F0AAEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026107",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_005",
+              "@GUID": "{DD72CCD7-E7C0-41D1-8C1A-0FB905DF1BB8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026104",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_006",
+              "@GUID": "{8C9FA1F3-1D63-4B02-A0D9-3D3C09EB4F13}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026105",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_007",
+              "@GUID": "{3CA3E833-4C12-4678-A606-DEEBE13E5239}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026102",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_008",
+              "@GUID": "{DE1B0EC6-59F6-445D-A31E-CCC8D2D9B069}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1607026103",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_009",
+              "@GUID": "{B7208A22-9770-46D7-A662-2B65463E535B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1623803665",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_010",
+              "@GUID": "{32B9B650-8EE1-4D41-9DF7-03AF5D7B071B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1623803664",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_011",
+              "@GUID": "{1AB62353-5D6C-41E9-9144-C6C0580077BA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1623803667",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_012",
+              "@GUID": "{3376650D-E006-408A-82EE-53B1758A8ED2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1623803666",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_013",
+              "@GUID": "{FB692E21-0329-43A3-BD17-598F6D058DBC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1623803669",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_014",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_014",
+              "@GUID": "{5A4970E4-5B8E-4034-B056-095A32D7071C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577911694",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_001",
+              "@GUID": "{112F22EE-6062-48F9-A4C1-F87381600EC7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577911693",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_002",
+              "@GUID": "{2E9EAFC5-7580-444F-8B22-CBFA18B87DE5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577911692",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_003",
+              "@GUID": "{0EEA4F29-B96B-4268-83B2-ED1E87160E66}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3001816496",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Inter01_001",
+              "@GUID": "{444A56CD-8C04-4CA7-8EBC-172BBE175A5E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3001816499",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Inter01_002",
+              "@GUID": "{6DD0613B-A028-4E8F-9DE3-6A0FD8776C05}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3001816498",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Inter01_003",
+              "@GUID": "{EF0A5612-55DB-460D-831B-4F343BB0D46D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3345525567",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Inter02_001",
+              "@GUID": "{6D802CCF-58EB-4186-99B2-B017EE668209}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3345525564",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Inter02_002",
+              "@GUID": "{510443F3-7C1C-426C-A558-01965584C8EA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3345525565",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Inter02_003",
+              "@GUID": "{57324029-465D-4C81-93A3-78226B58BC83}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2452992452",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_001",
+              "@GUID": "{ECA755BA-E785-4E62-AA77-787F622D4A42}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2452992455",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_002",
+              "@GUID": "{26939109-9083-4E4C-9A31-F68134838AB9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2452992454",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_003",
+              "@GUID": "{796C9E9D-22D8-4400-8DC3-65B4F0307202}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2810255262",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{8268E0AE-175C-4B74-A015-E815C1544792}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1048874909",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{ABBB4009-2D29-476A-BCEE-1301B6C1D801}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3641321794",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{997DD266-8CEB-486F-A6D2-BFF708D3C078}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1117752589",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{447EC706-B7EE-4A4B-AA6E-1BDDF5051F31}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2802803515",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Date_001",
+              "@GUID": "{80BE7F56-3ACC-4337-8716-6639F996DDCB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2802803512",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Date_002",
+              "@GUID": "{12C1EBC6-E01D-4F55-AFCC-1A4814BCF90B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2802803513",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Date_003",
+              "@GUID": "{323B87A1-A0FF-4607-AB80-3BF800BA7A0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1678521838",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{52AD4511-0CCD-4B6B-91B5-16725168FDDE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "654250085",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Skin01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Skin01_001",
+              "@GUID": "{690043C4-A60E-40F5-B6B8-CD4B777738EA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "654250086",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Skin01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Skin01_002",
+              "@GUID": "{8B4FDFAA-60C1-4C40-8419-F303072A02A0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "654250087",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Invitation_Skin01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Invitation_Skin01_003",
+              "@GUID": "{0C19E627-AB01-4CC5-94FB-EAC536B9CA35}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1210971084",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Login",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Login",
+              "@GUID": "{0529D067-1457-4BCE-AA48-9C12D1A3054B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4049336379",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Login_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Login_002",
+              "@GUID": "{A3BBF6A5-391F-4906-9A56-4FA9CB77A4B6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3122083288",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Promotion_001",
+              "@GUID": "{D7D85F82-F3A0-47D7-91E7-5AF14F8E8B10}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3122083291",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Promotion_002",
+              "@GUID": "{3FF03A42-9FC2-4CC6-B058-BBC3FD71AF37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3122083290",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Promotion_003",
+              "@GUID": "{2249CA4D-B0A3-42BB-B877-6D8733910073}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515002545",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Promotion_Skin01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Promotion_Skin01_001",
+              "@GUID": "{90B97069-9C51-4E44-A9A3-2545780AD163}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515002546",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Promotion_Skin01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Promotion_Skin01_002",
+              "@GUID": "{7D2AD919-D6DC-4B32-B54D-6A752A7F2DC6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515002547",
+              "@Name": "Play_VO_Character_Akiko_System_Lobby_Promotion_Skin01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_Lobby_Promotion_Skin01_003",
+              "@GUID": "{2DCC2E69-0B34-4445-8786-432C3D9C35D1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365490",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_001",
+              "@GUID": "{2555452B-7914-4231-8506-265E3ADAA347}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365489",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_002",
+              "@GUID": "{F28B5A5B-55F7-44BF-BDA1-98A670E8B662}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365488",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_003",
+              "@GUID": "{14183993-B2CC-48E1-95C4-A6DA91FE3737}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365495",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_004",
+              "@GUID": "{DC02F9A5-92EE-4233-93D5-FFE409AC6DC4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365494",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_005",
+              "@GUID": "{C5246F9F-F133-4258-BABA-6CD3660CD9CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365493",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_006",
+              "@GUID": "{49C87667-45BE-4A23-A13D-B46529E83A32}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365492",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_007",
+              "@GUID": "{A991242B-B708-45DC-A826-74608C0045DC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365499",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_008",
+              "@GUID": "{C9B27DB3-CD7A-4837-B427-6D05C93E34AF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3956365498",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_009",
+              "@GUID": "{935DB086-74C1-43C3-BBED-4775E7FD1362}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3939587776",
+              "@Name": "Play_VO_Character_Akiko_System_LoveWord_010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_LoveWord_010",
+              "@GUID": "{99AC8F45-8DBC-49EB-8288-C8B85B70B081}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1138268076",
+              "@Name": "Play_VO_Character_Akiko_System_PrePare_Stage",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_PrePare_Stage",
+              "@GUID": "{5E920C1B-440C-459B-BA67-A3494751677A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2647230939",
+              "@Name": "Play_VO_Character_Akiko_System_PrePare_Stage_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_PrePare_Stage_002",
+              "@GUID": "{79FBF5F0-CE7C-416B-AA9F-77321FDC7C57}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3066083497",
+              "@Name": "Play_VO_Character_Akiko_System_PrePare_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_PrePare_Team",
+              "@GUID": "{48AB0230-28F8-407D-9102-0310B00E3EA0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3701206414",
+              "@Name": "Play_VO_Character_Akiko_System_PrePare_Team_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Akiko_System\\Play_VO_Character_Akiko_System_PrePare_Team_002",
+              "@GUID": "{BD313A19-1BBC-4F0B-9A42-74566C1D920A}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3911239741",
+              "@Name": "VO_Character_Akiko_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Change_01\\VO_Character_Akiko_System_Character_Change_01",
+              "@GUID": "{7A2E8EA5-82B0-448B-9D55-83660D72EBD7}"
+            },
+            {
+              "@Id": "3911239742",
+              "@Name": "VO_Character_Akiko_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Change_02\\VO_Character_Akiko_System_Character_Change_02",
+              "@GUID": "{8CA4D8E6-8B7C-48AD-9B19-873204B3B750}"
+            },
+            {
+              "@Id": "3911239743",
+              "@Name": "VO_Character_Akiko_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Change_03\\VO_Character_Akiko_System_Character_Change_03",
+              "@GUID": "{F69BE719-BA18-477D-A9EE-A7FE13A8A77A}"
+            },
+            {
+              "@Id": "2327676170",
+              "@Name": "VO_Character_Akiko_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_CoreActive_001\\VO_Character_Akiko_System_Character_CoreActive_001",
+              "@GUID": "{049F5206-7FBE-4118-859A-2427C119F2A4}"
+            },
+            {
+              "@Id": "3844885195",
+              "@Name": "VO_Character_Akiko_System_Character_get_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_get_001\\VO_Character_Akiko_System_Character_get_001",
+              "@GUID": "{72A5928E-6E69-40E6-B1AB-C996A5D1279A}"
+            },
+            {
+              "@Id": "1805031883",
+              "@Name": "VO_Character_Akiko_System_Character_get_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_get_A\\VO_Character_Akiko_System_Character_get_A",
+              "@GUID": "{0B77D231-8008-4E52-80B5-50DBB1352A3C}"
+            },
+            {
+              "@Id": "1805031880",
+              "@Name": "VO_Character_Akiko_System_Character_get_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_get_B\\VO_Character_Akiko_System_Character_get_B",
+              "@GUID": "{3295BDC5-3B3C-4C47-9342-CA7842B6684D}"
+            },
+            {
+              "@Id": "1508779069",
+              "@Name": "VO_Character_Akiko_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_get_B_Post\\VO_Character_Akiko_System_Character_get_B_Post",
+              "@GUID": "{6BCEC1E2-2D75-4F24-B37B-0926CB60CD03}"
+            },
+            {
+              "@Id": "189761922",
+              "@Name": "VO_Character_Akiko_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_get_B_Pre\\VO_Character_Akiko_System_Character_get_B_Pre",
+              "@GUID": "{8E2DE10D-0514-4BE9-9D62-B8E7E83F4CC3}"
+            },
+            {
+              "@Id": "412800651",
+              "@Name": "VO_Character_Akiko_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_RisingStar_001\\VO_Character_Akiko_System_Character_RisingStar_001",
+              "@GUID": "{6A7A6733-1863-4539-A2C7-9000A4C97D51}"
+            },
+            {
+              "@Id": "3562673629",
+              "@Name": "VO_Character_Akiko_System_Character_Select",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Select\\VO_Character_Akiko_System_Character_Select",
+              "@GUID": "{4EAD9EB2-0BAE-44C5-A33D-FD99EBA0C2AF}"
+            },
+            {
+              "@Id": "1524011225",
+              "@Name": "VO_Character_Akiko_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Select_001\\VO_Character_Akiko_System_Character_Select_001",
+              "@GUID": "{CCB87A50-BA5B-40F9-9A5C-0AE0259354F3}"
+            },
+            {
+              "@Id": "1524011226",
+              "@Name": "VO_Character_Akiko_System_Character_Select_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Select_002\\VO_Character_Akiko_System_Character_Select_002",
+              "@GUID": "{AA342E29-9AE2-40DB-873A-984CD63E26CB}"
+            },
+            {
+              "@Id": "3381477375",
+              "@Name": "VO_Character_Akiko_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_UltimateUp_001\\VO_Character_Akiko_System_Character_UltimateUp_001",
+              "@GUID": "{DCBF72C0-2BF9-4DCA-95EE-56866141874E}"
+            },
+            {
+              "@Id": "1026128275",
+              "@Name": "VO_Character_Akiko_System_Character_Upgrade1_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Upgrade1_002\\VO_Character_Akiko_System_Character_Upgrade1_002",
+              "@GUID": "{4769E16F-D7CA-4737-A9E4-0FF414C45AF2}"
+            },
+            {
+              "@Id": "3941726876",
+              "@Name": "VO_Character_Akiko_System_Character_Upgrade2_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Upgrade2_002\\VO_Character_Akiko_System_Character_Upgrade2_002",
+              "@GUID": "{7D9732FF-337E-4C73-9F80-405BA6BDD45B}"
+            },
+            {
+              "@Id": "1915715695",
+              "@Name": "VO_Character_Akiko_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Upgrade_001\\VO_Character_Akiko_System_Character_Upgrade_001",
+              "@GUID": "{7F0E5D32-5453-4C23-9BDF-2824390356AB}"
+            },
+            {
+              "@Id": "1915715692",
+              "@Name": "VO_Character_Akiko_System_Character_Upgrade_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Character_Upgrade_002\\VO_Character_Akiko_System_Character_Upgrade_002",
+              "@GUID": "{678108E1-B621-40C3-9D33-7B470AFBB63E}"
+            },
+            {
+              "@Id": "1938821916",
+              "@Name": "VO_Character_Akiko_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Gift_001\\VO_Character_Akiko_System_Favor_Gift_001",
+              "@GUID": "{C7A89626-1F51-4193-AB5B-B41A8834FC88}"
+            },
+            {
+              "@Id": "1938821919",
+              "@Name": "VO_Character_Akiko_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Gift_002\\VO_Character_Akiko_System_Favor_Gift_002",
+              "@GUID": "{2809E198-13EA-440E-B304-C18375EBB3D6}"
+            },
+            {
+              "@Id": "1938821918",
+              "@Name": "VO_Character_Akiko_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Gift_003\\VO_Character_Akiko_System_Favor_Gift_003",
+              "@GUID": "{DA5A9144-F437-4F7A-98FC-A7855AD71F34}"
+            },
+            {
+              "@Id": "2188339290",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_011\\VO_Character_Akiko_System_Favor_Greet_011",
+              "@GUID": "{591C3DF6-57DD-4789-B94A-5D0D9154C625}"
+            },
+            {
+              "@Id": "2188339289",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_012\\VO_Character_Akiko_System_Favor_Greet_012",
+              "@GUID": "{5B9190D5-9CD3-438F-9F23-129CFE396115}"
+            },
+            {
+              "@Id": "2188339288",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_013\\VO_Character_Akiko_System_Favor_Greet_013",
+              "@GUID": "{CBE588E7-7527-4C1D-B681-8EC5C7339120}"
+            },
+            {
+              "@Id": "2205116879",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_021\\VO_Character_Akiko_System_Favor_Greet_021",
+              "@GUID": "{DF8DE899-BA86-4A09-9D34-E7BD507AB8A9}"
+            },
+            {
+              "@Id": "2205116876",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_022\\VO_Character_Akiko_System_Favor_Greet_022",
+              "@GUID": "{AA7D25E9-B3A8-4A60-8D02-7002CF03B167}"
+            },
+            {
+              "@Id": "2205116877",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_023\\VO_Character_Akiko_System_Favor_Greet_023",
+              "@GUID": "{1199E89C-3D2F-4096-A928-22948545C161}"
+            },
+            {
+              "@Id": "2221894560",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_031\\VO_Character_Akiko_System_Favor_Greet_031",
+              "@GUID": "{8EC24E11-79C7-4359-852A-670C333AF1EA}"
+            },
+            {
+              "@Id": "2221894563",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_032\\VO_Character_Akiko_System_Favor_Greet_032",
+              "@GUID": "{18720F41-BB0B-42E4-8DF9-766C4A0AA288}"
+            },
+            {
+              "@Id": "2221894562",
+              "@Name": "VO_Character_Akiko_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Greet_033\\VO_Character_Akiko_System_Favor_Greet_033",
+              "@GUID": "{E58CAFBD-0DD5-4362-B1BD-5333AA9B23D8}"
+            },
+            {
+              "@Id": "4271756903",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_011\\VO_Character_Akiko_System_Favor_Interact_011",
+              "@GUID": "{1DAC3C1A-D08A-4C92-9F9B-7E5E0A076E6C}"
+            },
+            {
+              "@Id": "4271756900",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_012\\VO_Character_Akiko_System_Favor_Interact_012",
+              "@GUID": "{F7AA9855-9D8A-48FE-AD95-BA6F19534467}"
+            },
+            {
+              "@Id": "4271756901",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_013\\VO_Character_Akiko_System_Favor_Interact_013",
+              "@GUID": "{826BDE1C-30D6-466B-9FAD-D7A8A579D55B}"
+            },
+            {
+              "@Id": "4254979314",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_021\\VO_Character_Akiko_System_Favor_Interact_021",
+              "@GUID": "{A84E6F0A-56CC-48D3-8735-A9008C2B6D08}"
+            },
+            {
+              "@Id": "4254979313",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_022\\VO_Character_Akiko_System_Favor_Interact_022",
+              "@GUID": "{970C750F-385C-47BE-A424-31BBBA2E676C}"
+            },
+            {
+              "@Id": "4254979312",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_023\\VO_Character_Akiko_System_Favor_Interact_023",
+              "@GUID": "{027B8BAC-67A7-460E-BA52-D81F2A1F3992}"
+            },
+            {
+              "@Id": "4238201601",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_031\\VO_Character_Akiko_System_Favor_Interact_031",
+              "@GUID": "{8180D9F9-0D7E-4335-9A00-37D755224CB9}"
+            },
+            {
+              "@Id": "4238201602",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_032\\VO_Character_Akiko_System_Favor_Interact_032",
+              "@GUID": "{85A6217B-4299-4D64-94E2-893A9BE2F806}"
+            },
+            {
+              "@Id": "4238201603",
+              "@Name": "VO_Character_Akiko_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_Interact_033\\VO_Character_Akiko_System_Favor_Interact_033",
+              "@GUID": "{219DA564-A5A7-4204-B5EE-6AC4805BD591}"
+            },
+            {
+              "@Id": "1645898064",
+              "@Name": "VO_Character_Akiko_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_RiderGift_001\\VO_Character_Akiko_System_Favor_RiderGift_001",
+              "@GUID": "{F74FA552-F9F1-4976-8019-05369179B3B1}"
+            },
+            {
+              "@Id": "3563120948",
+              "@Name": "VO_Character_Akiko_System_Favor_RiderGift_001_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_RiderGift_001_001\\VO_Character_Akiko_System_Favor_RiderGift_001_001",
+              "@GUID": "{EB55F5D9-4AD7-4592-9771-6C62656F0A7E}"
+            },
+            {
+              "@Id": "3563120951",
+              "@Name": "VO_Character_Akiko_System_Favor_RiderGift_001_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Favor_RiderGift_001_002\\VO_Character_Akiko_System_Favor_RiderGift_001_002",
+              "@GUID": "{30D96B8D-EDD9-487F-8250-AF8149F89A65}"
+            },
+            {
+              "@Id": "3106831115",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR\\VO_Character_Akiko_System_Lobby_ASMR",
+              "@GUID": "{598925BA-F802-495C-89B1-77BDD901A3AD}"
+            },
+            {
+              "@Id": "836340613",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Inter01_001\\VO_Character_Akiko_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{FA4D5042-3D12-4BCF-B996-1FE0E0DD0F84}"
+            },
+            {
+              "@Id": "836340614",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Inter01_002\\VO_Character_Akiko_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{43D8185F-EFF8-4B0D-9409-879F5728F588}"
+            },
+            {
+              "@Id": "836340615",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Inter01_003\\VO_Character_Akiko_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{6AE8E55A-37FE-4657-9FCD-98A41528A2DD}"
+            },
+            {
+              "@Id": "2750030248",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Intro_001\\VO_Character_Akiko_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{B146B06A-4ADE-4548-8C7E-ED983524F73E}"
+            },
+            {
+              "@Id": "2750030251",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Intro_002\\VO_Character_Akiko_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{8910474E-1319-482D-8FDE-AA736133154A}"
+            },
+            {
+              "@Id": "2750030250",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Intro_003\\VO_Character_Akiko_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{570F2D3B-08D8-47C5-ABD2-04EE3EC91A3F}"
+            },
+            {
+              "@Id": "2079903096",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Return_001\\VO_Character_Akiko_System_Lobby_ASMR_Return_001",
+              "@GUID": "{B1F680D3-B041-4ED5-BD50-61B7D0553CEF}"
+            },
+            {
+              "@Id": "2079903099",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Return_002\\VO_Character_Akiko_System_Lobby_ASMR_Return_002",
+              "@GUID": "{6036C976-6DFB-4826-B774-FFD784C5BF94}"
+            },
+            {
+              "@Id": "2079903098",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Return_003\\VO_Character_Akiko_System_Lobby_ASMR_Return_003",
+              "@GUID": "{58C61222-11F0-401C-A15B-F94DCB0ABEC1}"
+            },
+            {
+              "@Id": "1240997126",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_001\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_001",
+              "@GUID": "{623B2AA3-C2E3-4513-9AAC-1BF6B84215EB}"
+            },
+            {
+              "@Id": "1240997125",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_002\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_002",
+              "@GUID": "{7D0A9B7E-25E4-46C6-8723-714A2D8B77A2}"
+            },
+            {
+              "@Id": "1240997124",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_003\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Inter01_003",
+              "@GUID": "{4D101CBE-2097-4737-BC97-DFECDE5F6390}"
+            },
+            {
+              "@Id": "622758695",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_001\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_001",
+              "@GUID": "{E4694CB4-D164-449A-A397-C0CAB4F7DBC4}"
+            },
+            {
+              "@Id": "622758692",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_002\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_002",
+              "@GUID": "{552D55E2-49FD-4E28-8AFE-FA02E269979F}"
+            },
+            {
+              "@Id": "622758693",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_003\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Intro_003",
+              "@GUID": "{5C01199F-1B7B-4618-AC1B-26C2EF5B44F9}"
+            },
+            {
+              "@Id": "2486749175",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Narration_Ending",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Narration_Ending\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Narration_Ending",
+              "@GUID": "{FFF8D1CB-85E5-4BED-B1C2-D8AD8A2E5D43}"
+            },
+            {
+              "@Id": "2003475469",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_001\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_001",
+              "@GUID": "{E8999C0E-92DA-4A35-B48C-8C680C02DC5D}"
+            },
+            {
+              "@Id": "2003475470",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_002\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_002",
+              "@GUID": "{E93BF7C7-1A1E-4F06-9A19-FF10EE0015B4}"
+            },
+            {
+              "@Id": "2003475471",
+              "@Name": "VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_003\\VO_Character_Akiko_System_Lobby_ASMR_Skin01_Return_003",
+              "@GUID": "{AEF0088B-AE8F-45F5-94EF-510DF5C4FEBF}"
+            },
+            {
+              "@Id": "447039233",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Begin_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Begin_001\\VO_Character_Akiko_System_Lobby_Comp_Begin_001",
+              "@GUID": "{032E9750-94AE-40D5-8A6A-1B69CD1D2EEA}"
+            },
+            {
+              "@Id": "447039234",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Begin_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Begin_002\\VO_Character_Akiko_System_Lobby_Comp_Begin_002",
+              "@GUID": "{CD9478ED-9E36-4849-87D7-95F31FBCD629}"
+            },
+            {
+              "@Id": "447039235",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Begin_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Begin_003\\VO_Character_Akiko_System_Lobby_Comp_Begin_003",
+              "@GUID": "{446681B6-40F5-42EC-9F39-7E6EB5E2C8FD}"
+            },
+            {
+              "@Id": "2890987225",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_End_001\\VO_Character_Akiko_System_Lobby_Comp_End_001",
+              "@GUID": "{6DE9BADB-8B67-444D-A2A2-4A3FB805552B}"
+            },
+            {
+              "@Id": "2890987226",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_End_002\\VO_Character_Akiko_System_Lobby_Comp_End_002",
+              "@GUID": "{CD0794FF-3FD0-42A2-BA91-9A5E832DF2E8}"
+            },
+            {
+              "@Id": "2890987227",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_End_003\\VO_Character_Akiko_System_Lobby_Comp_End_003",
+              "@GUID": "{34113422-91CD-40F1-B58A-E00CCC1801C7}"
+            },
+            {
+              "@Id": "2735525653",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_001\\VO_Character_Akiko_System_Lobby_Comp_Inter01_001",
+              "@GUID": "{E9E12C70-7E31-4B16-9EAD-3651399FA687}"
+            },
+            {
+              "@Id": "2735525654",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_002\\VO_Character_Akiko_System_Lobby_Comp_Inter01_002",
+              "@GUID": "{8B58C300-CF13-412A-9BEF-B8EB1531E24F}"
+            },
+            {
+              "@Id": "2735525655",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_003\\VO_Character_Akiko_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{6EC7B2A5-C4A1-4487-90CA-7717C146D8F3}"
+            },
+            {
+              "@Id": "704910142",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_001\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_001",
+              "@GUID": "{3899CACF-90F5-47DA-A9BA-17D7306557D1}"
+            },
+            {
+              "@Id": "704910141",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_002\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_002",
+              "@GUID": "{4E150867-B885-4765-B8A9-DFBADED65F16}"
+            },
+            {
+              "@Id": "704910140",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_003\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Correct_003",
+              "@GUID": "{9E350FF4-0BB3-4678-B8ED-5A81B025DDDD}"
+            },
+            {
+              "@Id": "246899070",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1",
+              "@GUID": "{5162D24D-0383-45F5-B0F6-A65D0822BCF4}"
+            },
+            {
+              "@Id": "1710117882",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Anser",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Anser\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Anser",
+              "@GUID": "{A42DAD39-F259-4B8F-8E62-3B464752301E}"
+            },
+            {
+              "@Id": "2599976547",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_001\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_001",
+              "@GUID": "{9611327C-D67C-45F6-88C6-810414807EE5}"
+            },
+            {
+              "@Id": "2599976544",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_002\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_002",
+              "@GUID": "{9AB68855-0035-4E6D-B0D3-C948DABFF007}"
+            },
+            {
+              "@Id": "2599976545",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_003\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_003",
+              "@GUID": "{8131ACA3-3A5F-4B67-A9B6-5296FC4D0D85}"
+            },
+            {
+              "@Id": "2599976550",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_004\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_004",
+              "@GUID": "{A4521658-EBAF-4684-916D-6B5F26AFF169}"
+            },
+            {
+              "@Id": "2599976551",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_005\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_005",
+              "@GUID": "{643FF49E-1DD0-453D-BD37-A23EB85D0FCA}"
+            },
+            {
+              "@Id": "2599976548",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_006\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_006",
+              "@GUID": "{0AF77950-91BE-4319-A73D-3A2DCBFD0B4F}"
+            },
+            {
+              "@Id": "2599976549",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_007\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_007",
+              "@GUID": "{E5F6E6DD-7024-4366-A462-C3083029C1E8}"
+            },
+            {
+              "@Id": "2599976554",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_008\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q1_Answer_008",
+              "@GUID": "{AF393A86-7277-424E-8A20-2872523EEA34}"
+            },
+            {
+              "@Id": "246899069",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2",
+              "@GUID": "{BEAF39FF-4B43-47F5-9554-6FE7D67C8E36}"
+            },
+            {
+              "@Id": "2732199265",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Anser",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Anser\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Anser",
+              "@GUID": "{AA3B6E9F-649D-4B0F-9696-1124761AA1C2}"
+            },
+            {
+              "@Id": "1902192974",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_001\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_001",
+              "@GUID": "{2F30DD57-E13F-43E9-BF44-A3B9B76789E1}"
+            },
+            {
+              "@Id": "1902192973",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_002\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_002",
+              "@GUID": "{EF185E1F-5D14-4F59-BF9D-F96A6B007024}"
+            },
+            {
+              "@Id": "1902192972",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_003\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_003",
+              "@GUID": "{24419643-A9BF-460E-83C2-50ECA6C72112}"
+            },
+            {
+              "@Id": "1902192971",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_004\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_004",
+              "@GUID": "{D37D8687-CD18-4DC1-A2F6-3BA221D9D2BB}"
+            },
+            {
+              "@Id": "1902192970",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_005\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_005",
+              "@GUID": "{E38B96E8-8A49-4FE4-A65E-E121E8CAAB08}"
+            },
+            {
+              "@Id": "1902192969",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_006\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_006",
+              "@GUID": "{AE5E674E-20E5-41CE-A83F-2E9C773D037B}"
+            },
+            {
+              "@Id": "1902192968",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_007\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q2_Answer_007",
+              "@GUID": "{17989C46-718A-4A8A-B0CA-64DF6E1C9E74}"
+            },
+            {
+              "@Id": "246899068",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3",
+              "@GUID": "{3A54EC6A-AC68-4ED1-8018-D89AC5AFBE69}"
+            },
+            {
+              "@Id": "606167352",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Anser",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Anser\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Anser",
+              "@GUID": "{735D55F6-D663-4088-8D51-91474FD36915}"
+            },
+            {
+              "@Id": "886216933",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_001\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_001",
+              "@GUID": "{E132B393-1988-4106-954E-FCAEA878A2E0}"
+            },
+            {
+              "@Id": "886216934",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_002\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_002",
+              "@GUID": "{0222638D-471D-4100-A750-AF639DC4003C}"
+            },
+            {
+              "@Id": "886216935",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_003\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_003",
+              "@GUID": "{AB5BEAFE-DBFA-440A-A286-3FDD4107298D}"
+            },
+            {
+              "@Id": "886216928",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_004\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_004",
+              "@GUID": "{202B4AC4-E7F9-4D5B-A60D-B9827B233709}"
+            },
+            {
+              "@Id": "886216929",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_005\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_005",
+              "@GUID": "{043AEF8F-B576-455C-847D-E141D9504412}"
+            },
+            {
+              "@Id": "886216930",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_006\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_006",
+              "@GUID": "{9C468C1C-1109-460E-BA0D-031CB583CD08}"
+            },
+            {
+              "@Id": "886216931",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_007\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Q3_Answer_007",
+              "@GUID": "{A8FF87D7-3B90-4A2B-BC86-F413E14CFF48}"
+            },
+            {
+              "@Id": "2214465483",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_001\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_001",
+              "@GUID": "{6643D38B-6815-422F-AA1C-B4FD0F5A8F19}"
+            },
+            {
+              "@Id": "2214465480",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_002\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_002",
+              "@GUID": "{01961462-C49C-46E0-BCE8-89F995F5682A}"
+            },
+            {
+              "@Id": "2214465481",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_003\\VO_Character_Akiko_System_Lobby_Comp_Inter01_Wrong_003",
+              "@GUID": "{AF080A72-2310-475E-A97D-6C52ED373566}"
+            },
+            {
+              "@Id": "3596114754",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_001\\VO_Character_Akiko_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{F7410211-F833-4ED7-84D2-75B30F61C070}"
+            },
+            {
+              "@Id": "3596114753",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_002\\VO_Character_Akiko_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{A63AAB5A-43AF-4FC4-9C76-ADF7FBEA2494}"
+            },
+            {
+              "@Id": "3596114752",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_003\\VO_Character_Akiko_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{52D759F6-CB16-4B24-8375-390C7F6FBA6F}"
+            },
+            {
+              "@Id": "725130185",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_001\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_001",
+              "@GUID": "{B646E76F-873F-4E3A-8C55-C8227EE8C624}"
+            },
+            {
+              "@Id": "725130186",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_002\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_002",
+              "@GUID": "{A0701DAF-496E-439E-9997-019F91B5618F}"
+            },
+            {
+              "@Id": "725130187",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_003\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Correct_003",
+              "@GUID": "{4A09826F-4061-4B98-8A56-45961934DFB7}"
+            },
+            {
+              "@Id": "2279441423",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1",
+              "@GUID": "{C6309A2E-9ACA-4BEA-BD40-B3797E281E44}"
+            },
+            {
+              "@Id": "2775936267",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Anser",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Anser\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Anser",
+              "@GUID": "{50444A84-1DE5-4CFA-AADA-8E3D487244A0}"
+            },
+            {
+              "@Id": "2383561284",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_001\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_001",
+              "@GUID": "{0AE4E9C3-D904-462C-B32E-DFD6CA92A4B5}"
+            },
+            {
+              "@Id": "2383561287",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_002\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_002",
+              "@GUID": "{FB2E3F19-6457-44F4-85C2-3399CE40A4F5}"
+            },
+            {
+              "@Id": "2383561286",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_003\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_003",
+              "@GUID": "{C986C1AD-9B80-4DE1-BFFB-F90DB10F85D0}"
+            },
+            {
+              "@Id": "2383561281",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_004\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_004",
+              "@GUID": "{FC8A2472-1CEC-4B98-8907-224EB4A6BB71}"
+            },
+            {
+              "@Id": "2383561280",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_005\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_005",
+              "@GUID": "{7C0786C8-FAAC-452D-AC96-EEF5648A3D2E}"
+            },
+            {
+              "@Id": "2383561283",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_006\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_006",
+              "@GUID": "{FB307F56-07F2-4D80-B40B-A765F0F02FBD}"
+            },
+            {
+              "@Id": "2383561282",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_007\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q1_Answer_007",
+              "@GUID": "{BB4DAD82-1A60-4AEF-8A1F-ACB1EF02B376}"
+            },
+            {
+              "@Id": "2279441420",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2",
+              "@GUID": "{F61EA2F3-2034-4C76-B750-2A4EFFA365D1}"
+            },
+            {
+              "@Id": "1004584744",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Anser",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Anser\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Anser",
+              "@GUID": "{6BFF9609-A2B0-4696-AA0A-BD8FB6FBBD69}"
+            },
+            {
+              "@Id": "2918916309",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_001\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_001",
+              "@GUID": "{7CB1DB30-6DD9-40AB-AB23-CDCCD10BFE17}"
+            },
+            {
+              "@Id": "2918916310",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_002\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_002",
+              "@GUID": "{FA3601E9-FD77-4ED4-8DC4-EC5ED0774854}"
+            },
+            {
+              "@Id": "2918916311",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_003\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_003",
+              "@GUID": "{8C511347-7EF9-417C-86D5-7322A3AEBD5C}"
+            },
+            {
+              "@Id": "2918916304",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_004\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_004",
+              "@GUID": "{27011378-4741-4618-B9C3-3E6A2A0F8D0A}"
+            },
+            {
+              "@Id": "2918916305",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_005\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q2_Answer_005",
+              "@GUID": "{3076852E-8C90-406A-85F4-2889BEE6EBDB}"
+            },
+            {
+              "@Id": "2279441421",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3",
+              "@GUID": "{60357BC3-7494-4479-BF6A-8177D411AC0C}"
+            },
+            {
+              "@Id": "2870522897",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Anser",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Anser\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Anser",
+              "@GUID": "{4C0D28F6-DEC8-4CB1-BFD1-502CD13D6688}"
+            },
+            {
+              "@Id": "129846462",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_001\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_001",
+              "@GUID": "{B5C79AA4-C548-41A2-9398-F287224D00CD}"
+            },
+            {
+              "@Id": "129846461",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_002\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_002",
+              "@GUID": "{7972D1F1-CE97-4E19-815E-58DE1B2611F2}"
+            },
+            {
+              "@Id": "129846460",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_003\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_003",
+              "@GUID": "{168DB53C-8DA6-4190-8E7F-D5B54EAF73B7}"
+            },
+            {
+              "@Id": "129846459",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_004\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_004",
+              "@GUID": "{2D92CCB7-D28D-4BCA-80F6-4D5F58F55C9B}"
+            },
+            {
+              "@Id": "129846458",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_005\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_005",
+              "@GUID": "{A2356980-35CA-45D5-91DF-F14D603F97F8}"
+            },
+            {
+              "@Id": "129846457",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_006\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Q3_Answer_006",
+              "@GUID": "{4958BDE8-686A-45A6-B654-B268C0F2753F}"
+            },
+            {
+              "@Id": "3012761960",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_001\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_001",
+              "@GUID": "{1AF0605D-55EB-49D4-900D-1E8AE1355BA6}"
+            },
+            {
+              "@Id": "3012761963",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_002\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_002",
+              "@GUID": "{DA745443-B319-4036-B151-CD4FDF655086}"
+            },
+            {
+              "@Id": "3012761962",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_003\\VO_Character_Akiko_System_Lobby_Comp_Inter02_Wrong_003",
+              "@GUID": "{7C14A9BA-FBC7-4763-9533-B2DCCA33C883}"
+            },
+            {
+              "@Id": "1894042163",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_001\\VO_Character_Akiko_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{11BB458C-8DCF-441D-9367-9690717E47FA}"
+            },
+            {
+              "@Id": "1894042160",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_002\\VO_Character_Akiko_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{8381E12F-2EA6-42AA-9B66-ED5D2E2D3E83}"
+            },
+            {
+              "@Id": "1894042161",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_003\\VO_Character_Akiko_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{329E179B-029A-401B-881A-31F39B30055E}"
+            },
+            {
+              "@Id": "3017625236",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_001\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_001",
+              "@GUID": "{367A1F87-5F90-4690-A2BA-D33B6CDD7CF3}"
+            },
+            {
+              "@Id": "3017625239",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_002\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_002",
+              "@GUID": "{007FDA2B-FD49-4432-BCBF-E897DFF7B99F}"
+            },
+            {
+              "@Id": "3017625238",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_003\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Correct_003",
+              "@GUID": "{91F228CA-D767-40F7-8044-DF688B8C7D40}"
+            },
+            {
+              "@Id": "3831971176",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1",
+              "@GUID": "{545960D4-8090-4B0F-B84E-C4661539B7FF}"
+            },
+            {
+              "@Id": "1821990220",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Anser",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Anser\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Anser",
+              "@GUID": "{2A3830FA-9431-48FF-80CE-F0A369F01E9C}"
+            },
+            {
+              "@Id": "1159729073",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_001\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_001",
+              "@GUID": "{B484982D-1D03-4F58-AD19-2A85EAF1002E}"
+            },
+            {
+              "@Id": "1159729074",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_002\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_002",
+              "@GUID": "{12803A72-1854-4B7F-8EE5-C6E297CC5980}"
+            },
+            {
+              "@Id": "1159729075",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_003\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_003",
+              "@GUID": "{870B852A-520C-4FC5-9EA9-4DAFC8A2BFDF}"
+            },
+            {
+              "@Id": "1159729076",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_004\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_004",
+              "@GUID": "{E998727C-1810-428D-8D68-EE1ACF6F63CB}"
+            },
+            {
+              "@Id": "1159729077",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_005\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_005",
+              "@GUID": "{DD3964BB-97E4-4F40-B0AC-79FDA2010F29}"
+            },
+            {
+              "@Id": "1159729078",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_006\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_006",
+              "@GUID": "{58B222F0-3313-4192-9736-D375C69DEB67}"
+            },
+            {
+              "@Id": "1159729079",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_007\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_007",
+              "@GUID": "{950B33B0-1CF2-44FF-8332-7170A045F73C}"
+            },
+            {
+              "@Id": "1159729080",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_008\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q1_Answer_008",
+              "@GUID": "{FC97BB97-BA7A-43EA-8289-3738063732BA}"
+            },
+            {
+              "@Id": "3831971179",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2",
+              "@GUID": "{DB2C9BBA-B344-49F5-8DA5-E855E6D72A7C}"
+            },
+            {
+              "@Id": "3191934527",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Anser",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Anser\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Anser",
+              "@GUID": "{7653C448-BF01-4EBF-95F5-C2EC8B41D543}"
+            },
+            {
+              "@Id": "1954779360",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_001\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_001",
+              "@GUID": "{48D49A88-AAF1-4D82-9AAC-0537549A4F51}"
+            },
+            {
+              "@Id": "1954779363",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_002\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_002",
+              "@GUID": "{F446CC38-290B-45AE-B0A9-11D1DAE16A3B}"
+            },
+            {
+              "@Id": "1954779362",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_003\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_003",
+              "@GUID": "{92A71AB6-21C1-455C-B22F-AA1A5CF4FDC4}"
+            },
+            {
+              "@Id": "1954779365",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_004\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_004",
+              "@GUID": "{28A33D45-3C32-4A68-BD06-B2AADB36AFF5}"
+            },
+            {
+              "@Id": "1954779364",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_005\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_005",
+              "@GUID": "{85AD14C0-8A01-4E34-A1BE-63285E8A612E}"
+            },
+            {
+              "@Id": "1954779367",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_006\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_006",
+              "@GUID": "{FAB8A5E5-84F4-41E7-B5E1-731CE9D96699}"
+            },
+            {
+              "@Id": "1954779366",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_007\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_007",
+              "@GUID": "{9BF93439-B3F7-4F15-876A-D52275D7A132}"
+            },
+            {
+              "@Id": "1954779369",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_008\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_008",
+              "@GUID": "{2159607A-C63F-46EF-AFEC-CA2F8DE022EA}"
+            },
+            {
+              "@Id": "1954779368",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_009\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_009",
+              "@GUID": "{2AC0A814-1CCD-4E71-B156-24A659E2E478}"
+            },
+            {
+              "@Id": "1938001678",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_010\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_010",
+              "@GUID": "{56448170-FD45-4078-ABB4-6AD9261E1B43}"
+            },
+            {
+              "@Id": "1938001679",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_011\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_011",
+              "@GUID": "{9E9C5EE3-9D5C-4985-ADDF-D6EADED05661}"
+            },
+            {
+              "@Id": "1938001676",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_012\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_012",
+              "@GUID": "{C6154788-E4C1-4515-B8C6-33EE533C5767}"
+            },
+            {
+              "@Id": "1938001677",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_013\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_013",
+              "@GUID": "{5BEA2CA1-D802-4A7B-A2CB-28F744A0AC36}"
+            },
+            {
+              "@Id": "1938001674",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_014",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_014\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Q2_Answer_014",
+              "@GUID": "{DE6E93D1-8B6F-4A70-ABDD-6AC16FE2EC74}"
+            },
+            {
+              "@Id": "2765173825",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_001\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_001",
+              "@GUID": "{AD326131-43EB-48C4-AC3B-307006955C74}"
+            },
+            {
+              "@Id": "2765173826",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_002\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_002",
+              "@GUID": "{36AE6F8A-22F8-41B2-9486-D3996AE6B1FD}"
+            },
+            {
+              "@Id": "2765173827",
+              "@Name": "VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_003\\VO_Character_Akiko_System_Lobby_Comp_Inter03_Wrong_003",
+              "@GUID": "{F57E9144-AE63-4ED9-97BE-2E169F089AA8}"
+            },
+            {
+              "@Id": "2488039581",
+              "@Name": "VO_Character_Akiko_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Inter01_001\\VO_Character_Akiko_System_Lobby_Inter01_001",
+              "@GUID": "{BABAB2C8-D960-4373-94DD-A6BC5EA17868}"
+            },
+            {
+              "@Id": "2488039582",
+              "@Name": "VO_Character_Akiko_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Inter01_002\\VO_Character_Akiko_System_Lobby_Inter01_002",
+              "@GUID": "{20DC78AD-DABC-408A-9CD0-3962D6CCB38B}"
+            },
+            {
+              "@Id": "2488039583",
+              "@Name": "VO_Character_Akiko_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Inter01_003\\VO_Character_Akiko_System_Lobby_Inter01_003",
+              "@GUID": "{311E2626-9BE7-4848-836E-D23B22851733}"
+            },
+            {
+              "@Id": "1541365578",
+              "@Name": "VO_Character_Akiko_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Inter02_001\\VO_Character_Akiko_System_Lobby_Inter02_001",
+              "@GUID": "{469F9738-6300-4CDC-BA3E-1D6E95183868}"
+            },
+            {
+              "@Id": "1541365577",
+              "@Name": "VO_Character_Akiko_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Inter02_002\\VO_Character_Akiko_System_Lobby_Inter02_002",
+              "@GUID": "{57D3ACF4-68D8-427C-8289-060522C10D20}"
+            },
+            {
+              "@Id": "1541365576",
+              "@Name": "VO_Character_Akiko_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Inter02_003\\VO_Character_Akiko_System_Lobby_Inter02_003",
+              "@GUID": "{7D7C045F-AF3A-49B4-983A-A12F13522BF4}"
+            },
+            {
+              "@Id": "323074171",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_001\\VO_Character_Akiko_System_Lobby_Invitation_001",
+              "@GUID": "{4E183D2F-A074-4DA0-8C04-A80825627A97}"
+            },
+            {
+              "@Id": "323074168",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_002\\VO_Character_Akiko_System_Lobby_Invitation_002",
+              "@GUID": "{8C7CB659-945C-465B-8E59-D505A488E110}"
+            },
+            {
+              "@Id": "323074169",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_003\\VO_Character_Akiko_System_Lobby_Invitation_003",
+              "@GUID": "{740D2960-C8EA-476F-8865-C229AB174C7B}"
+            },
+            {
+              "@Id": "976104707",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Comp_001\\VO_Character_Akiko_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{D3AD5FA0-73B3-401C-9676-58A90AE0C544}"
+            },
+            {
+              "@Id": "707624766",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Akiko_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{75D953FD-AA97-4772-9E76-1F00243B5962}"
+            },
+            {
+              "@Id": "892386921",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Akiko_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{101D6206-9389-406B-849C-B918DC7A3167}"
+            },
+            {
+              "@Id": "2124443606",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Akiko_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{2F53955F-F178-4155-ADCA-DF34CF1D482A}"
+            },
+            {
+              "@Id": "2311087642",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Date_001\\VO_Character_Akiko_System_Lobby_Invitation_Date_001",
+              "@GUID": "{F40B4B99-DEF2-488D-8F3D-8BFBE03E6811}"
+            },
+            {
+              "@Id": "2311087641",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Date_002\\VO_Character_Akiko_System_Lobby_Invitation_Date_002",
+              "@GUID": "{A03DF9BD-701E-418B-902A-163EC1CE3F88}"
+            },
+            {
+              "@Id": "2311087640",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Date_003\\VO_Character_Akiko_System_Lobby_Invitation_Date_003",
+              "@GUID": "{D622CF15-B5A4-4F94-A3A2-7F317FCF933E}"
+            },
+            {
+              "@Id": "161502241",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Greet_001\\VO_Character_Akiko_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{ED52B63E-A346-463F-AF3A-9B20711F6E4A}"
+            },
+            {
+              "@Id": "1453836312",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Skin01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Skin01_001\\VO_Character_Akiko_System_Lobby_Invitation_Skin01_001",
+              "@GUID": "{3FF52DEE-EA7B-4465-B9BB-78910FD76A41}"
+            },
+            {
+              "@Id": "1453836315",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Skin01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Skin01_002\\VO_Character_Akiko_System_Lobby_Invitation_Skin01_002",
+              "@GUID": "{724D30DF-7FE8-45C1-9039-4FDEE393F40B}"
+            },
+            {
+              "@Id": "1453836314",
+              "@Name": "VO_Character_Akiko_System_Lobby_Invitation_Skin01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Invitation_Skin01_003\\VO_Character_Akiko_System_Lobby_Invitation_Skin01_003",
+              "@GUID": "{A541AECC-76C6-4780-9D3D-3E5FCBBBCE08}"
+            },
+            {
+              "@Id": "3314463469",
+              "@Name": "VO_Character_Akiko_System_Lobby_Login",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Login\\VO_Character_Akiko_System_Lobby_Login",
+              "@GUID": "{35845946-FF94-4242-94A2-5C70786852EB}"
+            },
+            {
+              "@Id": "1200480554",
+              "@Name": "VO_Character_Akiko_System_Lobby_Login_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Login_002\\VO_Character_Akiko_System_Lobby_Login_002",
+              "@GUID": "{FEE98D8D-EC87-4E59-A3C6-70EB223C2A8C}"
+            },
+            {
+              "@Id": "2942663445",
+              "@Name": "VO_Character_Akiko_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Promotion_001\\VO_Character_Akiko_System_Lobby_Promotion_001",
+              "@GUID": "{C273DA0C-386C-461D-BC17-8F6F5D57073E}"
+            },
+            {
+              "@Id": "2942663446",
+              "@Name": "VO_Character_Akiko_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Promotion_002\\VO_Character_Akiko_System_Lobby_Promotion_002",
+              "@GUID": "{044EC3F0-B629-4D17-A8DA-3B77C6740966}"
+            },
+            {
+              "@Id": "2942663447",
+              "@Name": "VO_Character_Akiko_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Promotion_003\\VO_Character_Akiko_System_Lobby_Promotion_003",
+              "@GUID": "{BFE08143-85A9-4402-86E3-5E6F39CC8ED0}"
+            },
+            {
+              "@Id": "990468390",
+              "@Name": "VO_Character_Akiko_System_Lobby_Promotion_Skin01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Promotion_Skin01_001\\VO_Character_Akiko_System_Lobby_Promotion_Skin01_001",
+              "@GUID": "{6DE449EB-BB55-47C9-9416-A64BC652CD72}"
+            },
+            {
+              "@Id": "990468389",
+              "@Name": "VO_Character_Akiko_System_Lobby_Promotion_Skin01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Promotion_Skin01_002\\VO_Character_Akiko_System_Lobby_Promotion_Skin01_002",
+              "@GUID": "{5561458E-878F-44E9-B665-4945FFF6F1E7}"
+            },
+            {
+              "@Id": "990468388",
+              "@Name": "VO_Character_Akiko_System_Lobby_Promotion_Skin01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_Lobby_Promotion_Skin01_003\\VO_Character_Akiko_System_Lobby_Promotion_Skin01_003",
+              "@GUID": "{B75F3FAC-DF1A-4A11-B404-343FAAE027F0}"
+            },
+            {
+              "@Id": "2497201205",
+              "@Name": "VO_Character_Akiko_System_LoveWord_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_001\\VO_Character_Akiko_System_LoveWord_001",
+              "@GUID": "{4D66E217-8876-4169-8623-D39AF3E58184}"
+            },
+            {
+              "@Id": "2497201206",
+              "@Name": "VO_Character_Akiko_System_LoveWord_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_002\\VO_Character_Akiko_System_LoveWord_002",
+              "@GUID": "{1B56A0E9-C371-402D-955F-196483432854}"
+            },
+            {
+              "@Id": "2497201207",
+              "@Name": "VO_Character_Akiko_System_LoveWord_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_003\\VO_Character_Akiko_System_LoveWord_003",
+              "@GUID": "{88406B39-0184-446E-BF16-030FF296A6A3}"
+            },
+            {
+              "@Id": "2497201200",
+              "@Name": "VO_Character_Akiko_System_LoveWord_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_004\\VO_Character_Akiko_System_LoveWord_004",
+              "@GUID": "{1648CAF8-988A-45A2-B932-2774777DC235}"
+            },
+            {
+              "@Id": "2497201201",
+              "@Name": "VO_Character_Akiko_System_LoveWord_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_005\\VO_Character_Akiko_System_LoveWord_005",
+              "@GUID": "{D6681758-606D-459E-8DF0-B4FEC14245AE}"
+            },
+            {
+              "@Id": "2497201202",
+              "@Name": "VO_Character_Akiko_System_LoveWord_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_006\\VO_Character_Akiko_System_LoveWord_006",
+              "@GUID": "{649926B3-C199-4967-BC9E-5DFA28859427}"
+            },
+            {
+              "@Id": "2497201203",
+              "@Name": "VO_Character_Akiko_System_LoveWord_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_007\\VO_Character_Akiko_System_LoveWord_007",
+              "@GUID": "{DC45261E-B329-4498-929F-57CA350D889A}"
+            },
+            {
+              "@Id": "2497201212",
+              "@Name": "VO_Character_Akiko_System_LoveWord_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_008\\VO_Character_Akiko_System_LoveWord_008",
+              "@GUID": "{7F5586B6-64C3-4E5E-B8D5-53097DEB06D0}"
+            },
+            {
+              "@Id": "2497201213",
+              "@Name": "VO_Character_Akiko_System_LoveWord_009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_009\\VO_Character_Akiko_System_LoveWord_009",
+              "@GUID": "{5CA34657-07C7-4394-9640-1F265CC1B7A0}"
+            },
+            {
+              "@Id": "2513978791",
+              "@Name": "VO_Character_Akiko_System_LoveWord_010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_LoveWord_010\\VO_Character_Akiko_System_LoveWord_010",
+              "@GUID": "{BB948B5D-B3B3-4610-BE58-07D5304A0CA7}"
+            },
+            {
+              "@Id": "2678624973",
+              "@Name": "VO_Character_Akiko_System_PrePare_Stage",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_PrePare_Stage\\VO_Character_Akiko_System_PrePare_Stage",
+              "@GUID": "{532896B9-E1BC-4ACD-AF02-94EB80A9E783}"
+            },
+            {
+              "@Id": "1530898762",
+              "@Name": "VO_Character_Akiko_System_PrePare_Stage_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_PrePare_Stage_002\\VO_Character_Akiko_System_PrePare_Stage_002",
+              "@GUID": "{389CC70F-E60B-4CEC-A491-785409E87967}"
+            },
+            {
+              "@Id": "2596671718",
+              "@Name": "VO_Character_Akiko_System_PrePare_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_PrePare_Team\\VO_Character_Akiko_System_PrePare_Team",
+              "@GUID": "{15BD710D-8C0A-4C40-AF79-5189414C21A9}"
+            },
+            {
+              "@Id": "1535927133",
+              "@Name": "VO_Character_Akiko_System_PrePare_Team_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System\\VO_Character_Akiko_System_PrePare_Team_002\\VO_Character_Akiko_System_PrePare_Team_002",
+              "@GUID": "{B97556F0-E042-418A-912F-02145B47FD16}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

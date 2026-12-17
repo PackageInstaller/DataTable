@@ -1,0 +1,788 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "531535495",
+        "@GUID": "{C6A7ED66-3396-464F-B3AE-6A32B120EB68}",
+        "@Language": "SFX",
+        "@Hash": "4236122780",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Jormungia",
+        "ShortName": "SFX_System_Character_Jormungia",
+        "Path": "SFX_System_Character_Jormungia.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2533399423",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Begin",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Begin",
+              "@GUID": "{8B6FD35C-6321-4559-9D99-20852D2A1247}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.76875",
+              "@DurationMax": "8.76875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "528381011",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Begin.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Begin_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1309681647",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_End",
+              "@GUID": "{F18281AE-75BF-4147-A1A1-377FF9C52A08}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.227208",
+              "@DurationMax": "12.227208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "649271246",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2869219374",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Idle",
+              "@GUID": "{0654ACB5-BA6B-4B8B-8ECA-E51F30936A65}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.553729",
+              "@DurationMax": "5.553729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "600629735",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "233113638",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter",
+              "@GUID": "{15085062-578F-401E-A4B5-1CB9DBA0FA5B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.025917",
+              "@DurationMax": "11.025917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "905399775",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2636025079",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter01",
+              "@GUID": "{19397AE8-7758-4C18-91EA-4D4976F564E1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.052583",
+              "@DurationMax": "6.052583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "263188942",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2636025076",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter02",
+              "@GUID": "{F69C4DB4-3393-4654-AA88-8223E80D9D5D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.229708",
+              "@DurationMax": "7.229708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "905101526",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2582045034",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter02_end",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter02_end",
+              "@GUID": "{CDA05109-BA42-478B-85D6-D04365E2EB4D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.635625",
+              "@DurationMax": "9.635625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "255828965",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter02_end.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter02_end_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2901516589",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter02_loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter02_loop",
+              "@GUID": "{70A09E25-00C2-4280-A356-11EAD39FB764}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.092916",
+              "@DurationMax": "5.092916",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "466443026",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter02_loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter02_loop_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "334233689",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter02_start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter02_start",
+              "@GUID": "{7FCA6877-7002-4261-9E87-747844319C65}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.188562",
+              "@DurationMax": "2.188562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "829603866",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter02_start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter02_start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1176737655",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter03_end",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter03_end",
+              "@GUID": "{9AE8DBF6-0114-47B5-B92E-DD4C3C670E61}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.623833",
+              "@DurationMax": "4.623833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "478485048",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter03_end.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter03_end_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3230298202",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter03_loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter03_loop",
+              "@GUID": "{FE624D1F-C232-4BD7-BE27-958B2DDADD5A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.282042",
+              "@DurationMax": "6.282042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "712343992",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter03_loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter03_loop_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3412116836",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter03_start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Inter03_start",
+              "@GUID": "{D4951FC7-7D5F-43D8-AC59-684A793BC6A9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.568792",
+              "@DurationMax": "3.568792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "573844845",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter03_start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Inter03_start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3008141597",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Comp_Rand",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Comp_Rand",
+              "@GUID": "{7DC71A92-5DAF-42EE-AA76-5489C67ABB89}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.022104",
+              "@DurationMax": "5.022104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "127735451",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Rand.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Comp_Rand_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "789525710",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Inter",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Inter",
+              "@GUID": "{79448EC2-9F74-48B2-A1FC-81AEFA434946}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.926167",
+              "@DurationMax": "6.926167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "6480996",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Inter.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Inter_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1926265733",
+              "@Name": "Play_SFX_System_Character_Jormungia_Lobby_Rand",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Character_Jormungia_Lobby_Rand",
+              "@GUID": "{E56805FC-08F4-43EC-8AD3-CB5D387D976A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.820938",
+              "@DurationMax": "7.820938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "917145279",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Rand.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia_Lobby_Rand_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2914886710",
+              "@Name": "Play_SFX_System_Jormungia_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Gacha_Click",
+              "@GUID": "{742BB840-3F0A-4CEA-B815-AD6E74913A31}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.412354",
+              "@DurationMax": "2.412354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "630864587",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1235271884",
+              "@Name": "Play_SFX_System_Jormungia_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Gacha_Post",
+              "@GUID": "{FA7E4F7B-7A53-4EEB-A756-BDE0471B7D2C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.874458",
+              "@DurationMax": "9.874458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "72564311",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3131403881",
+              "@Name": "Play_SFX_System_Jormungia_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Gacha_Pre",
+              "@GUID": "{97C2BD3A-6BCA-483D-AF36-EC076F677B55}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.775",
+              "@DurationMax": "7.775",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "141923643",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2662400061",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_CharacterSelect",
+              "@GUID": "{52B60F5B-4C15-4206-A120-2A855269D7CD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.586792",
+              "@DurationMax": "9.586792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "867519289",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "649117724",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_Comp_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_Comp_Inter02",
+              "@GUID": "{1FC5C6BF-23EF-4117-933C-742F451D803C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.459291",
+              "@DurationMax": "8.459291",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "884016787",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_Comp_Inter02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_Comp_Inter02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2691021108",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_MotorShow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_MotorShow_1",
+              "@GUID": "{DBF9F432-6AD5-473C-9A1A-CA8402440AC7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.263877",
+              "@DurationMax": "7.263877",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1053760049",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_MotorShow_base.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_MotorShow_base_6BF9B286.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2691021111",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_MotorShow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_MotorShow_2",
+              "@GUID": "{6C76BFE8-7027-4866-8D35-CB9A1DB1D016}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.397007",
+              "@DurationMax": "7.397007",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "65329044",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_MotorShow_SFX.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_MotorShow_SFX_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "512247022",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_MotorShow_base.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_MotorShow_base_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3359649334",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_MotorShow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_MotorShow_SpecialIdle",
+              "@GUID": "{99007AEC-5346-492D-8830-3131524DD2CC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.260994",
+              "@DurationMax": "4.260994",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "181352241",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_MotorShow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_MotorShow_SpecialIdle_A5F85093.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1676206218",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_Overview_1_2",
+              "@GUID": "{66FF884F-AC01-4F8E-A7C5-38B996F824ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.815167",
+              "@DurationMax": "2.815167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1001599284",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Lobby_Overview_1_2.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Lobby_Overview_1_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1676206219",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_Overview_1_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_Overview_1_3",
+              "@GUID": "{9F3F4EAB-502B-4B39-8B17-7C1D7241CEF2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.794667",
+              "@DurationMax": "3.794667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "247242974",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Lobby_Overview_1_3.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Lobby_Overview_1_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1676206220",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_Overview_1_4",
+              "@GUID": "{4DF36EDD-A46B-40C1-8F1B-72C969C6E2B9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.454729",
+              "@DurationMax": "3.454729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "843693420",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Jormungia_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "602585790",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_Overview_2_1",
+              "@GUID": "{0C4055CA-8768-423F-8001-2D94D3E5217D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.297437",
+              "@DurationMax": "3.297437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "596958600",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Lobby_Overview_2_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "602585788",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_Overview_2_3",
+              "@GUID": "{E3BA688A-EA29-4745-86DF-0AE41BB11E3C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.660958",
+              "@DurationMax": "3.660958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "801923073",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Lobby_Overview_2_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "602732823",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_Overview_3_1",
+              "@GUID": "{E31E569C-F3D5-4702-86BA-4AF92AD6DAD0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.704187",
+              "@DurationMax": "3.704187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "822972022",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "602732820",
+              "@Name": "Play_SFX_System_Jormungia_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Jormungia\\Play_SFX_System_Jormungia_Lobby_Overview_3_2",
+              "@GUID": "{E7E176CD-779E-477E-8B04-39A031F354BE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.427479",
+              "@DurationMax": "4.427479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "613818504",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Jormungia_Lobby_Overview_3_2.wav",
+                  "Path": "SFX\\SFX_System_Jormungia_Lobby_Overview_3_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

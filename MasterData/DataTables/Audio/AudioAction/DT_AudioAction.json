@@ -1,0 +1,308 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Audio/AudioAction/SAudioAction.SAudioAction",
+  "count": 43,
+  "rows": {
+    "Login": {
+      "Desc": "登录",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "Lobby": {
+      "Desc": "大厅",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Enter",
+      "LeaveEvent": "Music_System_Lobby_Leave",
+      "IsMultEvent": true
+    },
+    "LobbyActivityAccompany": {
+      "Desc": "大厅（活动互动）",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "Favorability": {
+      "Desc": "羁绊",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Kizuna_Enter",
+      "LeaveEvent": "Music_System_Lobby_Kizuna_Leave",
+      "IsMultEvent": false
+    },
+    "Characters": {
+      "Desc": "卡蕾多",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_CharaShow_Enter",
+      "LeaveEvent": "Music_System_Lobby_CharaShow_Leave",
+      "IsMultEvent": false
+    },
+    "CharacterStarUpScene": {
+      "Desc": "卡蕾多升星界面",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "VehicleStrengthen": {
+      "Desc": "机车养成",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_CharaShow_VehicleStrengthen_Enter",
+      "LeaveEvent": "Music_System_Lobby_CharaShow_VehicleStrengthen_Leave",
+      "IsMultEvent": false
+    },
+    "Vehicles": {
+      "Desc": "机车",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_CharaShow_MotorShow_Enter",
+      "LeaveEvent": "Music_System_Lobby_CharaShow_MotorShow_Leave",
+      "IsMultEvent": false
+    },
+    "BattlePreview": {
+      "Desc": "角色-机车骑行预览",
+      "AudioCategory": "EAudioCategory::NewEnumerator1",
+      "EnterEvent": "Music_System_Lobby_CharaShow_MotorPreview_Enter",
+      "LeaveEvent": "Music_System_Lobby_CharaShow_MotorPreview_Leave",
+      "IsMultEvent": false
+    },
+    "EquipStrengthen": {
+      "Desc": "徽记养成",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_CharaShow_EquipStrengthen_Enter",
+      "LeaveEvent": "Music_System_Lobby_CharaShow_EquipStrengthen_Leave",
+      "IsMultEvent": false
+    },
+    "AreaMapStory": {
+      "Desc": "故事",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Story_Enter",
+      "LeaveEvent": "Music_System_Lobby_Story_Leave",
+      "IsMultEvent": false
+    },
+    "StorySelection": {
+      "Desc": "故事选择",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "Formation": {
+      "Desc": "编队",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_Formation_Enter",
+      "LeaveEvent": "Music_Formation_Leave",
+      "IsMultEvent": false
+    },
+    "AreaMap": {
+      "Desc": "场域净化大地图",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": true
+    },
+    "GameplaySelection": {
+      "Desc": "场域净化选地图界面",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Domain_Enter",
+      "LeaveEvent": "Music_System_Lobby_Domain_Leave",
+      "IsMultEvent": false
+    },
+    "AreaMapRogue": {
+      "Desc": "大都会巡查",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Domain_Rouge_Enter",
+      "LeaveEvent": "Music_System_Lobby_Domain_Rouge_Leave",
+      "IsMultEvent": false
+    },
+    "BossRush": {
+      "Desc": "灭虫计划",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Domain_BossRush_Lobby_Enter",
+      "LeaveEvent": "Music_System_Lobby_Domain_BossRush_Lobby_Leave",
+      "IsMultEvent": false
+    },
+    "BossRushInfo": {
+      "Desc": "灭虫计划（镜像），配置相同即可",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Domain_BossRush_Lobby_Enter",
+      "LeaveEvent": "Music_System_Lobby_Domain_BossRush_Lobby_Leave",
+      "IsMultEvent": false
+    },
+    "BossRushFormation": {
+      "Desc": "灭虫计划编队",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Domain_BossRush_Formation_Enter",
+      "LeaveEvent": "Music_System_Lobby_Domain_BossRush_Formation_Leave",
+      "IsMultEvent": true
+    },
+    "BossRushFormationIngame": {
+      "Desc": "灭虫计划编队局内衔接，被BossRushFormation使用，非Scene",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Domain_BossRush_Formation_Ingame_Enter",
+      "LeaveEvent": "Music_System_Lobby_Domain_BossRush_Formation_Ingame_Leave",
+      "IsMultEvent": false
+    },
+    "Gacha": {
+      "Desc": "集结",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Gacha_Enter",
+      "LeaveEvent": "Music_System_Lobby_Gacha_Leave",
+      "IsMultEvent": false
+    },
+    "Dating": {
+      "Desc": "约会选择地点界面",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Date_Enter",
+      "LeaveEvent": "Music_System_Lobby_Date_Leave",
+      "IsMultEvent": true
+    },
+    "DatingInternal": {
+      "Desc": "约会局内",
+      "AudioCategory": "EAudioCategory::NewEnumerator1",
+      "EnterEvent": "Music_System_Lobby_Date_Enter",
+      "LeaveEvent": "Music_System_Lobby_Date_Leave",
+      "IsMultEvent": true
+    },
+    "Battle": {
+      "Desc": "战斗",
+      "AudioCategory": "EAudioCategory::NewEnumerator1",
+      "EnterEvent": "Music_Battle_Enter",
+      "LeaveEvent": "Music_Battle_Leave",
+      "IsMultEvent": true
+    },
+    "Dialogue": {
+      "Desc": "剧情",
+      "AudioCategory": "EAudioCategory::NewEnumerator1",
+      "EnterEvent": "Music_Drama",
+      "LeaveEvent": "",
+      "IsMultEvent": true
+    },
+    "CatGuard": {
+      "Desc": "喵卫队",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_CatGuard_Enter",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "MonthlyActivityLobby": {
+      "Desc": "月度活动大厅",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_MonthlyActivity_Enter",
+      "LeaveEvent": "",
+      "IsMultEvent": true
+    },
+    "MonthlyActivityArea": {
+      "Desc": "月度活动大地图",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_MonthlyActivity_Domain_Enter",
+      "LeaveEvent": "",
+      "IsMultEvent": true
+    },
+    "Confession": {
+      "Desc": "告白",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Kizuna_Confess_Enter",
+      "LeaveEvent": "Music_System_Kizuna_Confess_Leave",
+      "IsMultEvent": false
+    },
+    "ConfessionShow": {
+      "Desc": "告白演出",
+      "AudioCategory": "EAudioCategory::NewEnumerator1",
+      "EnterEvent": "Music_Kizuna_Confess",
+      "LeaveEvent": "",
+      "IsMultEvent": true
+    },
+    "Achievement": {
+      "Desc": "成就",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Achievements_Enter",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "CharacterSkinScene": {
+      "Desc": "皮肤试衣间",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "Tower": {
+      "Desc": "爬塔",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Tower_Enter",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "CharaLevel": {
+      "Desc": "角色关卡",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "ContinuousCombatPage": {
+      "Desc": "BOSSLIANZHAN ",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": true
+    },
+    "Core": {
+      "Desc": "癔兽核心",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "ShopSkinScene": {
+      "Desc": "皮肤商城",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "WheelWalk": {
+      "Desc": "新版CityWalk的轮盘消除玩法",
+      "AudioCategory": "EAudioCategory::NewEnumerator1",
+      "EnterEvent": "Music_Citywalk_Enter",
+      "LeaveEvent": "Music_Citywalk_Leave",
+      "IsMultEvent": false
+    },
+    "MotorCollection": {
+      "Desc": "饰品预览",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    },
+    "DailyChallenge": {
+      "Desc": "每日挑战",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Domain_BossRush_Lobby_Enter",
+      "LeaveEvent": "Music_System_Lobby_Domain_BossRush_Lobby_Leave",
+      "IsMultEvent": false
+    },
+    "ChristmasArea": {
+      "Desc": "圣诞场域",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": true
+    },
+    "Badge": {
+      "Desc": "藏卡",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "Music_System_Lobby_Badge_Enter",
+      "LeaveEvent": "Music_System_Lobby_Badge_Leave",
+      "IsMultEvent": false
+    },
+    "BadgePreview": {
+      "Desc": "藏卡预览",
+      "AudioCategory": "EAudioCategory::NewEnumerator0",
+      "EnterEvent": "",
+      "LeaveEvent": "",
+      "IsMultEvent": false
+    }
+  }
+}

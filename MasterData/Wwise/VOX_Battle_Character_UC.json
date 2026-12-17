@@ -1,0 +1,1049 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2029275456",
+        "@GUID": "{960F0234-4822-4DCA-8566-A6E6BFFDBC77}",
+        "@Language": "Japanese",
+        "@Hash": "77055021",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC",
+        "ShortName": "VOX_Battle_Character_UC",
+        "Path": "Japanese\\VOX_Battle_Character_UC.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2799765319",
+              "@Name": "Play_VOX_Battle_Character_UC_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Birth",
+              "@GUID": "{ACB46F99-5A50-4E1D-878F-D477E044F72E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.132313",
+              "@DurationMax": "4.132313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1039460302",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3305628879",
+              "@Name": "Play_VOX_Battle_Character_UC_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Birth_001",
+              "@GUID": "{3594DCCC-87AB-4137-B2E7-56E6503A248D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.632313",
+              "@DurationMax": "2.632313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1039460302",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1796590863",
+              "@Name": "Play_VOX_Battle_Character_UC_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_Birth_CP_001",
+              "@GUID": "{E866148C-1E01-4271-983A-9A8008CEC064}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.388354",
+              "@DurationMax": "5.388354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "92776212",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2641774018",
+              "@Name": "Play_VOX_Battle_Character_UC_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_Birth_Member_CP_001",
+              "@GUID": "{6D696E2A-CCC6-431F-A9DE-FE1DFFF456B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.441896",
+              "@DurationMax": "3.441896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "237758441",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2583605872",
+              "@Name": "Play_VOX_Battle_Character_UC_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_Chat_CP_001",
+              "@GUID": "{C8184D16-034E-4098-BEBA-EC99F219524C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.0725",
+              "@DurationMax": "3.0725",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "565833553",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2583605875",
+              "@Name": "Play_VOX_Battle_Character_UC_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_Chat_CP_002",
+              "@GUID": "{D7AE8A3A-EA86-4EDC-B6B2-35955AFA4BA8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.171708",
+              "@DurationMax": "2.171708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1022044305",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "358243434",
+              "@Name": "Play_VOX_Battle_Character_UC_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Death",
+              "@GUID": "{1A198C36-99C7-4AD8-A3D7-2A4D237EDBA0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.491229",
+              "@DurationMax": "2.794146",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "660660444",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1030701308",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1078908602",
+              "@Name": "Play_VOX_Battle_Character_UC_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Death_001",
+              "@GUID": "{F85266B9-DA59-49B9-9173-31062523D95C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.491229",
+              "@DurationMax": "2.491229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "660660444",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1078908601",
+              "@Name": "Play_VOX_Battle_Character_UC_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Death_002",
+              "@GUID": "{21953260-EC8A-4FC1-9D0B-5D2D9F7ACC92}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.794146",
+              "@DurationMax": "2.794146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1030701308",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2078227217",
+              "@Name": "Play_VOX_Battle_Character_UC_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_FinallyKill",
+              "@GUID": "{A56619F6-9F79-42AB-B8B4-0E832DC55E27}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.601667",
+              "@DurationMax": "1.462937",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "271178126",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "478400170",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4037871747",
+              "@Name": "Play_VOX_Battle_Character_UC_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_FullAttack",
+              "@GUID": "{02486BC3-B259-4838-96CE-C07C92221377}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.250375",
+              "@DurationMax": "3.093333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "512944101",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "702717632",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "889205377",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2513388595",
+              "@Name": "Play_VOX_Battle_Character_UC_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_FullAttack_001",
+              "@GUID": "{0EAA0F18-F9CC-4478-A758-507FD98EF1C1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.4325",
+              "@DurationMax": "2.4325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "512944101",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2513388592",
+              "@Name": "Play_VOX_Battle_Character_UC_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_FullAttack_002",
+              "@GUID": "{F0C76324-D58B-4FCD-8179-051046DECE61}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.093333",
+              "@DurationMax": "3.093333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "702717632",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2513388593",
+              "@Name": "Play_VOX_Battle_Character_UC_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_FullAttack_003",
+              "@GUID": "{0BEAD367-21E0-4E63-B50E-E6BB5AE11D4E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.250375",
+              "@DurationMax": "2.250375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "889205377",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2249383747",
+              "@Name": "Play_VOX_Battle_Character_UC_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_FullAttack_CP_001",
+              "@GUID": "{975140A7-D55B-40A9-904D-E08967E0F407}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.675667",
+              "@DurationMax": "3.675667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "246891372",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2249383744",
+              "@Name": "Play_VOX_Battle_Character_UC_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_FullAttack_CP_002",
+              "@GUID": "{A379BE4B-0B94-4F33-924F-5F02DFA1CC97}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.068687",
+              "@DurationMax": "3.068687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "742177994",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "846639503",
+              "@Name": "Play_VOX_Battle_Character_UC_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Hint_001",
+              "@GUID": "{0F28503D-09BD-4B22-BF7B-E63A215297FC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.4695",
+              "@DurationMax": "2.4695",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "99995996",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2884125999",
+              "@Name": "Play_VOX_Battle_Character_UC_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Hurt",
+              "@GUID": "{ED6AA37E-B152-4F4B-84DA-CE0C93F691BB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.945708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "644035972",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "797518452",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_007.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_007_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "966191244",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_004.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_004_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "469544071",
+              "@Name": "Play_VOX_Battle_Character_UC_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Hurt_001",
+              "@GUID": "{015235BE-BB32-4AA4-9065-90947DEB7E30}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.854167",
+              "@DurationMax": "0.854167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "644035972",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "469544066",
+              "@Name": "Play_VOX_Battle_Character_UC_Hurt_004",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Hurt_004",
+              "@GUID": "{E5134B55-93E3-4C0A-A06D-75585C4A8B3E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.75925",
+              "@DurationMax": "0.75925",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "966191244",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_004.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_004_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "469544065",
+              "@Name": "Play_VOX_Battle_Character_UC_Hurt_007",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Hurt_007",
+              "@GUID": "{B6394E02-F0E3-46F2-BD07-BB2F11DD6731}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.945708",
+              "@DurationMax": "0.945708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "797518452",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_007.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Hurt_007_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "349630257",
+              "@Name": "Play_VOX_Battle_Character_UC_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Injury",
+              "@GUID": "{9ACFF6BB-C48A-4D58-8E7E-56E9AF306BCA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "4.071959",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "569302578",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2706152965",
+              "@Name": "Play_VOX_Battle_Character_UC_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Injury_001",
+              "@GUID": "{2D3A28D6-1993-4D3F-AB2A-AF642BD39045}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.071959",
+              "@DurationMax": "4.071959",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "569302578",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "876090065",
+              "@Name": "Play_VOX_Battle_Character_UC_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_Injury_CP_001",
+              "@GUID": "{BE94456D-9B09-468E-9AD3-B5369B0A3CD0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.423667",
+              "@DurationMax": "2.423667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "239842117",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "661952789",
+              "@Name": "Play_VOX_Battle_Character_UC_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_NormalKill",
+              "@GUID": "{62828E42-DFED-4FDE-981F-CE1F9F20C899}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.462937",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "271178126",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "478400170",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "941831009",
+              "@Name": "Play_VOX_Battle_Character_UC_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_NormalKill_001",
+              "@GUID": "{7863177B-435B-4B26-A5B8-604ED3230BB4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.462937",
+              "@DurationMax": "1.462937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "478400170",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "941831010",
+              "@Name": "Play_VOX_Battle_Character_UC_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_NormalKill_002",
+              "@GUID": "{F1856B32-22B9-4763-BDF8-1A70A60765F4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.601667",
+              "@DurationMax": "0.601667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "271178126",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "733041009",
+              "@Name": "Play_VOX_Battle_Character_UC_NormalKill_01",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_NormalKill_01",
+              "@GUID": "{61DAD872-729D-4B2A-955A-4A554E60B3D9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.462937",
+              "@DurationMax": "1.462937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "478400170",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "733041010",
+              "@Name": "Play_VOX_Battle_Character_UC_NormalKill_02",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_NormalKill_02",
+              "@GUID": "{639BFF79-F2FD-414C-B20D-A4693F4E5D18}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.601667",
+              "@DurationMax": "0.601667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "271178126",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "613081435",
+              "@Name": "Play_VOX_Battle_Character_UC_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Reload",
+              "@GUID": "{232D14B9-7AAB-4790-BF1D-0E78335E5396}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.805083",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "43608685",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Reload_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "558979458",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Reload_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3696269755",
+              "@Name": "Play_VOX_Battle_Character_UC_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Reload_001",
+              "@GUID": "{90350DEC-D8FC-479D-942A-787AC5113A3C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.805083",
+              "@DurationMax": "1.805083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "558979458",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3696269752",
+              "@Name": "Play_VOX_Battle_Character_UC_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Reload_002",
+              "@GUID": "{150B0865-F76E-445A-8BB1-55029D33D5C8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.753708",
+              "@DurationMax": "0.753708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "43608685",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "812396588",
+              "@Name": "Play_VOX_Battle_Character_UC_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Skill_Long",
+              "@GUID": "{06004B95-C909-4BA8-99CC-F2AE5304E44C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.382771",
+              "@DurationMax": "2.382771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "173974264",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3692964440",
+              "@Name": "Play_VOX_Battle_Character_UC_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Skill_Long_001",
+              "@GUID": "{5A328778-1337-42CC-B9F2-78A76A02F588}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.382771",
+              "@DurationMax": "2.382771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "173974264",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1450922036",
+              "@Name": "Play_VOX_Battle_Character_UC_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Skill_Short",
+              "@GUID": "{96C83901-6979-41C8-A824-5D0DAED361AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.576292",
+              "@DurationMax": "0.577843",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "242331384",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Short_002_EAB2AFB5.wem"
+                  },
+                  {
+                    "@Id": "413802700",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Short_001_CEA8B891.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "288472496",
+              "@Name": "Play_VOX_Battle_Character_UC_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Skill_Short_001",
+              "@GUID": "{8E7125B1-10FD-4262-8492-3FD675208D89}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.576292",
+              "@DurationMax": "0.576292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "413802700",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Short_001_CEA8B891.wem"
+                }
+              }
+            },
+            {
+              "@Id": "288472499",
+              "@Name": "Play_VOX_Battle_Character_UC_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Skill_Short_002",
+              "@GUID": "{E6DB724E-676F-4910-8691-14395A9009FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.577843",
+              "@DurationMax": "0.577843",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "242331384",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Skill_Short_002_EAB2AFB5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2544351181",
+              "@Name": "Play_VOX_Battle_Character_UC_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_SpecialAttack",
+              "@GUID": "{25A52F97-8074-406E-9219-36D65A36B9F4}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.520333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "768800590",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4182515273",
+              "@Name": "Play_VOX_Battle_Character_UC_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_SpecialAttack_001",
+              "@GUID": "{272276C6-8293-420E-8BE3-DEFE476D278B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.520333",
+              "@DurationMax": "1.520333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "768800590",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3159093080",
+              "@Name": "Play_VOX_Battle_Character_UC_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Switch",
+              "@GUID": "{96C7CFBC-05E6-491C-AD4F-526902E165DE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "3.689833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "232613467",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "751568460",
+              "@Name": "Play_VOX_Battle_Character_UC_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Switch_001",
+              "@GUID": "{81F51A01-E437-45EE-B33D-37ED7E476A76}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.689833",
+              "@DurationMax": "3.689833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "232613467",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1195204562",
+              "@Name": "Play_VOX_Battle_Character_UC_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_Switch_CP_001",
+              "@GUID": "{CEE8218F-7BBD-40D9-B80E-7664E47809BF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.819542",
+              "@DurationMax": "2.819542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1043077369",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1195204561",
+              "@Name": "Play_VOX_Battle_Character_UC_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\CP\\Play_VOX_Battle_Character_UC_Switch_CP_002",
+              "@GUID": "{A9EE4267-2330-4A91-B2BC-E11AAC58FBB4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.44075",
+              "@DurationMax": "3.44075",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "411652820",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "42009514",
+              "@Name": "Play_VOX_Battle_Character_UC_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_UltraSkill_Long",
+              "@GUID": "{5AA4DAF1-76D4-4777-A9B7-CBFF8BCD0E5E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.201063",
+              "@DurationMax": "5.201063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "224267828",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3043121018",
+              "@Name": "Play_VOX_Battle_Character_UC_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_UltraSkill_Long_001",
+              "@GUID": "{CA9B25C2-4ADF-42B6-9E77-60CBAD27BD64}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.201063",
+              "@DurationMax": "5.201063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "224267828",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1425718182",
+              "@Name": "Play_VOX_Battle_Character_UC_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_UltraSkill_Short",
+              "@GUID": "{4C286A73-DF4E-43A6-99C6-17FD88190DE9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.595361",
+              "@DurationMax": "2.307186",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "163658499",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Short_001_D999BA7D.wem"
+                  },
+                  {
+                    "@Id": "259553954",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Short_002_A13EF818.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2495042718",
+              "@Name": "Play_VOX_Battle_Character_UC_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_UltraSkill_Short_001",
+              "@GUID": "{C017022E-8BFE-47A8-B04F-FF05D212D84E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.595361",
+              "@DurationMax": "1.595361",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "163658499",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Short_001_D999BA7D.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2495042717",
+              "@Name": "Play_VOX_Battle_Character_UC_UltraSkill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_UltraSkill_Short_002",
+              "@GUID": "{4EB0E5A7-83DD-4A97-9799-AED65474FDFB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.307186",
+              "@DurationMax": "2.307186",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "259553954",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_UltraSkill_Short_002_A13EF818.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3398921271",
+              "@Name": "Play_VOX_Battle_Character_UC_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_Battle_Character_UC_Wave",
+              "@GUID": "{E53F2114-5002-4612-8C0D-B6F1BE746564}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.307729",
+              "@DurationMax": "3.681542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "327406458",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "885922420",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "926456613",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2523934527",
+              "@Name": "Play_VOX_Battle_Character_UC_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Wave_001",
+              "@GUID": "{2C7199ED-C249-4333-BD52-83F7B60F0CC1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.307729",
+              "@DurationMax": "1.307729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "885922420",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2523934524",
+              "@Name": "Play_VOX_Battle_Character_UC_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Wave_002",
+              "@GUID": "{6B59E325-AD88-4B6C-9463-9B15D8CE9C17}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.508375",
+              "@DurationMax": "1.508375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "327406458",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2523934525",
+              "@Name": "Play_VOX_Battle_Character_UC_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_Battle_Character_UC_Wave_003",
+              "@GUID": "{B93BBDAB-87C8-4374-9E41-AF42D86FC63A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.681542",
+              "@DurationMax": "2.681542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "926456613",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_Battle_Character_UC_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2880176363",
+              "@Name": "Play_VOX_System_Character_Win_UC",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\Old\\Play_VOX_System_Character_Win_UC",
+              "@GUID": "{2F3E817C-6AE0-4CE1-920D-3F797A768699}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.219729",
+              "@DurationMax": "2.219729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "722725619",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_System_Character_Win_UC_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_System_Character_Win_UC_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1820407819",
+              "@Name": "Play_VOX_System_Character_Win_UC_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_UC\\UC\\New\\Play_VOX_System_Character_Win_UC_001",
+              "@GUID": "{B74A6115-DF96-4314-9515-7873C05049F4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.219729",
+              "@DurationMax": "2.219729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "722725619",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\UC\\VOX_System_Character_Win_UC_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\UC\\VOX_System_Character_Win_UC_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

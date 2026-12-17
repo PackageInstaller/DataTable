@@ -1,0 +1,567 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1819418265",
+        "@GUID": "{2D645661-86D0-4685-BA2C-8ED8267932B2}",
+        "@Language": "SFX",
+        "@Hash": "531316641",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\BNK_VO_Character_Rico_Bark",
+        "ShortName": "BNK_VO_Character_Rico_Bark",
+        "Path": "BNK_VO_Character_Rico_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3501454780",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Afraid",
+              "@GUID": "{7CCA2BC1-14AC-45B2-85E9-8298E3BAA3C5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "26782117",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Aggrieved_A",
+              "@GUID": "{DCD3456C-552B-4164-816E-78B95C1A85B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "26782118",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Aggrieved_B",
+              "@GUID": "{D47A23DF-EAC7-40F5-B720-44864B991AC9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "26782119",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Aggrieved_C",
+              "@GUID": "{EFDBBC34-28E0-4DEB-8A9B-99800E83FA85}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "309322579",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Agree",
+              "@GUID": "{A70BECE3-77A9-432A-9625-5A61890B3983}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1306172591",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Amaze",
+              "@GUID": "{7B5362C0-A432-4565-A94D-3EEB51EA719B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4122155751",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Amaze_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Amaze_A",
+              "@GUID": "{872ACA57-28D3-4E55-82D3-1D4013090AE2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4122155748",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Amaze_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Amaze_B",
+              "@GUID": "{112AD090-C9F8-462A-9091-AF7C16D1718D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4122155749",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Amaze_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Amaze_C",
+              "@GUID": "{B4D43530-360F-457A-9876-CD0C8C1A7449}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "122333160",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Angry",
+              "@GUID": "{965C1989-C39A-4804-A41A-50FC3B838ED6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4120573089",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Cough",
+              "@GUID": "{5F9F011D-5F0B-4D2B-BADF-46DA43AC1D23}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "849745853",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Disagree",
+              "@GUID": "{1EE4C373-C998-4715-97E3-5B0B6E8F2F68}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "177394207",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Disdain",
+              "@GUID": "{7311D571-5B71-4CEC-A240-A878320CF9CC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1368954807",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Disdain_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Disdain_A",
+              "@GUID": "{D631637D-2371-4519-A6E4-A3227DA9D359}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1368954804",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Disdain_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Disdain_B",
+              "@GUID": "{D58429F8-3074-4B0E-A12A-33AED384CFBF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2911671697",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Doubt",
+              "@GUID": "{3517F5E1-6912-4EFD-8FEC-961A5E1AFDE5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2742481668",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Embarrassed",
+              "@GUID": "{FDC99EE2-96BA-4B14-8369-826876D9F841}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1213784358",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Force_A",
+              "@GUID": "{9531DC7C-4070-44A8-A0EA-D88D158B94DD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1213784357",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Force_B",
+              "@GUID": "{AAFF2BEB-A1E2-4B48-BC76-F02F3F8A76E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1213784356",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Force_C",
+              "@GUID": "{7D62E705-3F4E-43F9-9ABF-35FB945580C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1050847862",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Happy1",
+              "@GUID": "{9082776A-FB7D-41FD-BE11-5D7D9921784B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1050847861",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Happy2",
+              "@GUID": "{564DFC06-50AE-4966-9396-7FA7BD202536}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3618706468",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Hesitate",
+              "@GUID": "{C90E9DFD-4B31-4811-A970-F2BE1F4106C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "98555604",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Hit_A",
+              "@GUID": "{74BC0953-836B-4BE5-B41C-B1214BA9525C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "98555607",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Hit_B",
+              "@GUID": "{0374E7B6-90EC-4171-B064-5291B8630693}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "98555606",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Hit_C",
+              "@GUID": "{18C77A73-58B3-4D7D-88E8-A3268CA4EA55}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "236017400",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Perfunctory",
+              "@GUID": "{E74EF840-F808-468C-8C24-35B4652DF98E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3288158729",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Relax_A",
+              "@GUID": "{3F4502B3-A731-4AB3-92FE-50979EEE6F3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3288158730",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Relax_B",
+              "@GUID": "{7DFF64FC-67A0-47AE-B89B-D99ACA78595E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3288158731",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Relax_C",
+              "@GUID": "{E07C759C-1F5B-4714-ABA1-8B027F5FF1FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3649257843",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Sad",
+              "@GUID": "{19603F28-87E7-4411-AFD2-FE3D9222AA0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2585958711",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Scare",
+              "@GUID": "{80DAC787-85A6-4A11-A1AE-804A02A75904}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3498259093",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Shy",
+              "@GUID": "{64B3462A-2AD7-4A87-A311-FCC6EDE69FE4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3918201254",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Sign",
+              "@GUID": "{E3F75485-6EAA-4F36-B2A8-F8E18FEB512E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2195518720",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Surprise_A",
+              "@GUID": "{F7395E83-9237-45FF-9169-D5734A10A0EC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2195518723",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Surprise_B",
+              "@GUID": "{5B768A00-B0FE-4FA4-8F4C-7C9CFD9E978F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2195518722",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Surprise_C",
+              "@GUID": "{3BF2A7D6-1280-418B-8A23-15B408BF3564}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2558275643",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Think",
+              "@GUID": "{709F6449-3DA9-4671-8A3F-D3821340F3A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3134080072",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Worry_A",
+              "@GUID": "{88DB09EF-FD63-480B-9473-8ACD6B17CEDD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3134080075",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Worry_B",
+              "@GUID": "{FB05D6C2-3572-4B75-A792-1AEA0DFF617C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3134080074",
+              "@Name": "Play_VO_Character_Rico_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Rico_Bark\\Play_VO_Character_Rico_Bark_Mood_Worry_C",
+              "@GUID": "{A18DFC60-911E-4911-8502-A19A9096BB1F}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3777356743",
+              "@Name": "VO_Character_Rico_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Afraid\\VO_Character_Rico_Bark_Mood_Afraid",
+              "@GUID": "{8D9B6E07-2685-496A-B4E2-614E3A2A6B68}"
+            },
+            {
+              "@Id": "3711690256",
+              "@Name": "VO_Character_Rico_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Aggrieved_A\\VO_Character_Rico_Bark_Mood_Aggrieved_A",
+              "@GUID": "{911B7BB8-4EC4-487C-9E0A-11CBA6D162B3}"
+            },
+            {
+              "@Id": "3711690259",
+              "@Name": "VO_Character_Rico_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Aggrieved_B\\VO_Character_Rico_Bark_Mood_Aggrieved_B",
+              "@GUID": "{1EAFA426-46A5-470D-AD3E-805AACC85516}"
+            },
+            {
+              "@Id": "3711690258",
+              "@Name": "VO_Character_Rico_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Aggrieved_C\\VO_Character_Rico_Bark_Mood_Aggrieved_C",
+              "@GUID": "{24CDD0FE-0686-4CE0-A6E2-D2A5CB998DCB}"
+            },
+            {
+              "@Id": "2154437222",
+              "@Name": "VO_Character_Rico_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Agree\\VO_Character_Rico_Bark_Mood_Agree",
+              "@GUID": "{09D37656-4855-4688-84B2-9604461D85E9}"
+            },
+            {
+              "@Id": "889836798",
+              "@Name": "VO_Character_Rico_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Amaze\\VO_Character_Rico_Bark_Mood_Amaze",
+              "@GUID": "{870A9A0E-44C7-4EEF-BE1B-645C593A3616}"
+            },
+            {
+              "@Id": "2038751806",
+              "@Name": "VO_Character_Rico_Bark_Mood_Amaze_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Amaze_A\\VO_Character_Rico_Bark_Mood_Amaze_A",
+              "@GUID": "{186C46F8-624B-4368-8C35-1147187F12AE}"
+            },
+            {
+              "@Id": "2038751805",
+              "@Name": "VO_Character_Rico_Bark_Mood_Amaze_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Amaze_B\\VO_Character_Rico_Bark_Mood_Amaze_B",
+              "@GUID": "{183BDF65-DAB3-45EE-9630-18799147B756}"
+            },
+            {
+              "@Id": "2038751804",
+              "@Name": "VO_Character_Rico_Bark_Mood_Amaze_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Amaze_C\\VO_Character_Rico_Bark_Mood_Amaze_C",
+              "@GUID": "{D12EC154-BD53-4F03-9959-3ECF68891724}"
+            },
+            {
+              "@Id": "2198143089",
+              "@Name": "VO_Character_Rico_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Angry\\VO_Character_Rico_Bark_Mood_Angry",
+              "@GUID": "{A8D0A452-3579-4866-AFCB-FA0F9E78A7C8}"
+            },
+            {
+              "@Id": "4084888520",
+              "@Name": "VO_Character_Rico_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Cough\\VO_Character_Rico_Bark_Mood_Cough",
+              "@GUID": "{BFD31171-53FD-467F-9010-0DD4FD209D3A}"
+            },
+            {
+              "@Id": "2779633426",
+              "@Name": "VO_Character_Rico_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Disagree\\VO_Character_Rico_Bark_Mood_Disagree",
+              "@GUID": "{71332760-5859-4E2A-9D3F-8B679161C559}"
+            },
+            {
+              "@Id": "3152487390",
+              "@Name": "VO_Character_Rico_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Disdain\\VO_Character_Rico_Bark_Mood_Disdain",
+              "@GUID": "{BFEDC5B5-9866-4642-BB80-00E04C6BB7BA}"
+            },
+            {
+              "@Id": "530644062",
+              "@Name": "VO_Character_Rico_Bark_Mood_Disdain_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Disdain_A\\VO_Character_Rico_Bark_Mood_Disdain_A",
+              "@GUID": "{822A8AE8-C0B2-438A-BB89-03516E62B07B}"
+            },
+            {
+              "@Id": "530644061",
+              "@Name": "VO_Character_Rico_Bark_Mood_Disdain_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Disdain_B\\VO_Character_Rico_Bark_Mood_Disdain_B",
+              "@GUID": "{7841FC6C-796B-42EF-B272-AD36231E34F0}"
+            },
+            {
+              "@Id": "1072237460",
+              "@Name": "VO_Character_Rico_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Doubt\\VO_Character_Rico_Bark_Mood_Doubt",
+              "@GUID": "{0FA0B706-9D04-4A49-AC62-F1C1C6240DA0}"
+            },
+            {
+              "@Id": "715351309",
+              "@Name": "VO_Character_Rico_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Embarrassed\\VO_Character_Rico_Bark_Mood_Embarrassed",
+              "@GUID": "{80B6BBD2-E993-4E74-8800-0C7AFA384DC3}"
+            },
+            {
+              "@Id": "3897453119",
+              "@Name": "VO_Character_Rico_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Force_A\\VO_Character_Rico_Bark_Mood_Force_A",
+              "@GUID": "{50E11F42-214D-4E43-AB2B-33F9097A65DA}"
+            },
+            {
+              "@Id": "3897453116",
+              "@Name": "VO_Character_Rico_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Force_B\\VO_Character_Rico_Bark_Mood_Force_B",
+              "@GUID": "{6AD28A0B-86A6-4C39-BAF7-7CA26026675D}"
+            },
+            {
+              "@Id": "3897453117",
+              "@Name": "VO_Character_Rico_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Force_C\\VO_Character_Rico_Bark_Mood_Force_C",
+              "@GUID": "{4540571E-DF03-4B26-8FEC-ACA9BEDFDE20}"
+            },
+            {
+              "@Id": "3333381481",
+              "@Name": "VO_Character_Rico_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Happy1\\VO_Character_Rico_Bark_Mood_Happy1",
+              "@GUID": "{7ABB2970-9495-4E07-8046-5FD7B874281B}"
+            },
+            {
+              "@Id": "3333381482",
+              "@Name": "VO_Character_Rico_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Happy2\\VO_Character_Rico_Bark_Mood_Happy2",
+              "@GUID": "{CA742EDF-F757-4CD3-94CC-57C6D6E178DE}"
+            },
+            {
+              "@Id": "3837462591",
+              "@Name": "VO_Character_Rico_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Hesitate\\VO_Character_Rico_Bark_Mood_Hesitate",
+              "@GUID": "{E447E5F0-9DF1-41A6-8977-8CB4093FC659}"
+            },
+            {
+              "@Id": "2092230833",
+              "@Name": "VO_Character_Rico_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Hit_A\\VO_Character_Rico_Bark_Mood_Hit_A",
+              "@GUID": "{41972FB1-FC55-47E7-872E-A80031BF2857}"
+            },
+            {
+              "@Id": "2092230834",
+              "@Name": "VO_Character_Rico_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Hit_B\\VO_Character_Rico_Bark_Mood_Hit_B",
+              "@GUID": "{F645A116-8A7F-4277-866B-81A83B7DE085}"
+            },
+            {
+              "@Id": "2092230835",
+              "@Name": "VO_Character_Rico_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Hit_C\\VO_Character_Rico_Bark_Mood_Hit_C",
+              "@GUID": "{38D46BC0-694E-4A52-87BA-8D9FE9F3EFC2}"
+            },
+            {
+              "@Id": "278108001",
+              "@Name": "VO_Character_Rico_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Perfunctory\\VO_Character_Rico_Bark_Mood_Perfunctory",
+              "@GUID": "{4E0D4046-4184-4D4B-8273-045B3B105A60}"
+            },
+            {
+              "@Id": "259793472",
+              "@Name": "VO_Character_Rico_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Relax_A\\VO_Character_Rico_Bark_Mood_Relax_A",
+              "@GUID": "{BD89CF94-67AC-4E85-94F4-10F098100211}"
+            },
+            {
+              "@Id": "259793475",
+              "@Name": "VO_Character_Rico_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Relax_B\\VO_Character_Rico_Bark_Mood_Relax_B",
+              "@GUID": "{203E9601-33D5-4670-9D35-743CB7116CE5}"
+            },
+            {
+              "@Id": "259793474",
+              "@Name": "VO_Character_Rico_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Relax_C\\VO_Character_Rico_Bark_Mood_Relax_C",
+              "@GUID": "{1F56BBF0-17E1-4884-AFF1-8948294FF5FB}"
+            },
+            {
+              "@Id": "3181426134",
+              "@Name": "VO_Character_Rico_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Sad\\VO_Character_Rico_Bark_Mood_Sad",
+              "@GUID": "{4164C4F8-1EE3-4055-A4F7-39505D7E50D8}"
+            },
+            {
+              "@Id": "1812516762",
+              "@Name": "VO_Character_Rico_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Scare\\VO_Character_Rico_Bark_Mood_Scare",
+              "@GUID": "{4D8E274C-FE3B-48E4-A1E1-AFBB94607EBC}"
+            },
+            {
+              "@Id": "3332424612",
+              "@Name": "VO_Character_Rico_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Shy\\VO_Character_Rico_Bark_Mood_Shy",
+              "@GUID": "{15750450-376F-444E-A01E-937A808DFAD7}"
+            },
+            {
+              "@Id": "1225895097",
+              "@Name": "VO_Character_Rico_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Sign\\VO_Character_Rico_Bark_Mood_Sign",
+              "@GUID": "{0756A056-935A-40F9-8FED-BA61820014E8}"
+            },
+            {
+              "@Id": "1266124419",
+              "@Name": "VO_Character_Rico_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Surprise_A\\VO_Character_Rico_Bark_Mood_Surprise_A",
+              "@GUID": "{F143C96A-EFFD-4616-B00A-872A4F3B4AD4}"
+            },
+            {
+              "@Id": "1266124416",
+              "@Name": "VO_Character_Rico_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Surprise_B\\VO_Character_Rico_Bark_Mood_Surprise_B",
+              "@GUID": "{F5F23A85-125A-4182-A57B-DE93FD875561}"
+            },
+            {
+              "@Id": "1266124417",
+              "@Name": "VO_Character_Rico_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Surprise_C\\VO_Character_Rico_Bark_Mood_Surprise_C",
+              "@GUID": "{977D6590-2388-4B71-A1FA-C9D1F6EF45BF}"
+            },
+            {
+              "@Id": "2615223254",
+              "@Name": "VO_Character_Rico_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Think\\VO_Character_Rico_Bark_Mood_Think",
+              "@GUID": "{AC6CD2AD-4448-4167-BE8D-F41CF01706B6}"
+            },
+            {
+              "@Id": "483666261",
+              "@Name": "VO_Character_Rico_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Worry_A\\VO_Character_Rico_Bark_Mood_Worry_A",
+              "@GUID": "{98FAD8EB-8C0A-4E9E-81D1-0BBBA1B19277}"
+            },
+            {
+              "@Id": "483666262",
+              "@Name": "VO_Character_Rico_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Worry_B\\VO_Character_Rico_Bark_Mood_Worry_B",
+              "@GUID": "{1DF6357E-29A7-487E-920D-0D86C54143CD}"
+            },
+            {
+              "@Id": "483666263",
+              "@Name": "VO_Character_Rico_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark\\VO_Character_Rico_Bark_Mood_Worry_C\\VO_Character_Rico_Bark_Mood_Worry_C",
+              "@GUID": "{A5662569-3226-423D-9EBB-D69A1936F6CE}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

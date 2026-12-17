@@ -1,0 +1,55 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGTakePhotoUnitData",
+  "count": 4,
+  "rows": {
+    "1": {
+      "CharacterID": 101,
+      "PoseName": "动作1-自信",
+      "PoseIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Icon/T_Dynamic_Dating_Icon_Mood03.T_Dynamic_Dating_Icon_Mood03",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Mini/DLG/Dating/Nana_Dating/Nana_QA/LS_Nana_QA_Interact_zixin.LS_Nana_QA_Interact_zixin"
+      },
+      "HighlightRange": {
+        "Start": 1.0,
+        "End": 2.0
+      }
+    },
+    "2": {
+      "CharacterID": 101,
+      "PoseName": "动作2-娇羞",
+      "PoseIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Icon/T_Dynamic_Dating_Icon_Mood01.T_Dynamic_Dating_Icon_Mood01",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Mini/DLG/Dating/Nana_Dating/Nana_QA/LS_Nana_QA_Interact_jiaoxiu.LS_Nana_QA_Interact_jiaoxiu"
+      },
+      "HighlightRange": {
+        "Start": 1.0,
+        "End": 2.0
+      }
+    },
+    "3": {
+      "CharacterID": 101,
+      "PoseName": "动作3-难过",
+      "PoseIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Icon/T_Dynamic_Dating_Icon_Mood07.T_Dynamic_Dating_Icon_Mood07",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Mini/DLG/Dating/Nana_Dating/Nana_QA/LS_Nana_QA_Interact_nanguo.LS_Nana_QA_Interact_nanguo"
+      },
+      "HighlightRange": {
+        "Start": 1.0,
+        "End": 2.0
+      }
+    },
+    "4": {
+      "CharacterID": 101,
+      "PoseName": "动作4-生气",
+      "PoseIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Icon/T_Dynamic_Dating_Icon_Mood06.T_Dynamic_Dating_Icon_Mood06",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Mini/DLG/Dating/Nana_Dating/Nana_QA/LS_Nana_QA_Interact_shengqi.LS_Nana_QA_Interact_shengqi"
+      },
+      "HighlightRange": {
+        "Start": 1.0,
+        "End": 2.0
+      }
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2568022379",
+        "@GUID": "{F64D53AD-691B-4109-9A66-E5A41C77B9C3}",
+        "@Language": "SFX",
+        "@Hash": "1719792120",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\BNK_VO_Tutorial_PROLevel",
+        "ShortName": "BNK_VO_Tutorial_PROLevel",
+        "Path": "BNK_VO_Tutorial_PROLevel.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "415723128",
+              "@Name": "Play_VO_Tutorial_PROLevel_0101_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0101_Nana",
+              "@GUID": "{1A3B517D-4B12-431D-9600-0FAE54A04815}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2543474157",
+              "@Name": "Play_VO_Tutorial_PROLevel_0102_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0102_Nana",
+              "@GUID": "{C6123767-8AAE-42DA-A27F-A0825156B556}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2525484690",
+              "@Name": "Play_VO_Tutorial_PROLevel_0103_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0103_Nana",
+              "@GUID": "{ACEB14CE-F7D8-47CD-AFE3-61D67825F254}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3293603143",
+              "@Name": "Play_VO_Tutorial_PROLevel_0104_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0104_Nana",
+              "@GUID": "{85464499-BFD2-418F-8467-3BBBA0037367}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1389096357",
+              "@Name": "Play_VO_Tutorial_PROLevel_0201_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0201_Nana",
+              "@GUID": "{6B280899-0326-456C-BE74-C9869DC5DED0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1946012176",
+              "@Name": "Play_VO_Tutorial_PROLevel_0202_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0202_Nana",
+              "@GUID": "{AF14331B-5403-4390-947C-CF0CCFE371A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4181158155",
+              "@Name": "Play_VO_Tutorial_PROLevel_0203_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0203_Nana",
+              "@GUID": "{1F15097D-7E07-4BAD-8588-9B3D6AE13EA3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3379280094",
+              "@Name": "Play_VO_Tutorial_PROLevel_0204_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0204_Nana",
+              "@GUID": "{3BD9226A-2B6C-4ADC-885C-D4921693EE98}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2978618105",
+              "@Name": "Play_VO_Tutorial_PROLevel_0205_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0205_Nana",
+              "@GUID": "{A9F4968D-BAF1-4FD1-A4CB-F8A86351C134}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1269518212",
+              "@Name": "Play_VO_Tutorial_PROLevel_0206_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0206_Nana",
+              "@GUID": "{85BBE3ED-9650-409F-82E5-99969F1B040E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3881739007",
+              "@Name": "Play_VO_Tutorial_PROLevel_0207_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0207_Nana",
+              "@GUID": "{AC4A0FF7-F966-4846-8F42-F792400BD623}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3714129474",
+              "@Name": "Play_VO_Tutorial_PROLevel_0301_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0301_Nana",
+              "@GUID": "{7CA712E6-86AD-4174-A39D-803841D0B60B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1438126851",
+              "@Name": "Play_VO_Tutorial_PROLevel_0302_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0302_Nana",
+              "@GUID": "{ED233BE2-8E75-4625-871E-BCBD58697B28}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2221669864",
+              "@Name": "Play_VO_Tutorial_PROLevel_0303_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0303_Nana",
+              "@GUID": "{DA56EE04-ECA2-4E15-87D9-56F1BD345428}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1841453713",
+              "@Name": "Play_VO_Tutorial_PROLevel_0304_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0304_Nana",
+              "@GUID": "{9DBB8332-8A6F-4A61-BE33-D5220F346A15}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2531965679",
+              "@Name": "Play_VO_Tutorial_PROLevel_0401_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0401_Nana",
+              "@GUID": "{671D8580-81B7-4876-A0D1-4E3B686C97A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2406478094",
+              "@Name": "Play_VO_Tutorial_PROLevel_0402_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0402_Nana",
+              "@GUID": "{46AF68A9-F963-4D8A-9D33-13A65E50697C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2000010089",
+              "@Name": "Play_VO_Tutorial_PROLevel_0403_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0403_Nana",
+              "@GUID": "{397CE7BC-916C-4C52-91C8-F60CB24E8351}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2009060672",
+              "@Name": "Play_VO_Tutorial_PROLevel_0404_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0404_Nana",
+              "@GUID": "{B8399B24-6300-42EC-84DF-5BB825A10F61}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3249933179",
+              "@Name": "Play_VO_Tutorial_PROLevel_0405_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0405_Nana",
+              "@GUID": "{0D93BEF9-11BA-4C1C-960B-BBCB9D6F23E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3130355034",
+              "@Name": "Play_VO_Tutorial_PROLevel_0406_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0406_Nana",
+              "@GUID": "{3E3F4214-9362-4F55-8015-2AD9A0C46660}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "651985429",
+              "@Name": "Play_VO_Tutorial_PROLevel_0407_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_PROLevel\\Play_VO_Tutorial_PROLevel_0407_Nana",
+              "@GUID": "{B127390F-7F59-44B4-B8C7-B1D4145FEB3E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3957457571",
+              "@Name": "VO_Tutorial_PROLevel_0101_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0101_Nana\\VO_Tutorial_PROLevel_0101_Nana",
+              "@GUID": "{CC7B246B-3F74-4723-BE28-C24BC3175CBC}"
+            },
+            {
+              "@Id": "1555612130",
+              "@Name": "VO_Tutorial_PROLevel_0102_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0102_Nana\\VO_Tutorial_PROLevel_0102_Nana",
+              "@GUID": "{1EEE4F10-7915-4C3E-AAD3-9AF5736F9ABF}"
+            },
+            {
+              "@Id": "1165395837",
+              "@Name": "VO_Tutorial_PROLevel_0103_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0103_Nana\\VO_Tutorial_PROLevel_0103_Nana",
+              "@GUID": "{F561FCDC-E377-4B02-AEA4-516A99CE292F}"
+            },
+            {
+              "@Id": "2726193756",
+              "@Name": "VO_Tutorial_PROLevel_0104_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0104_Nana\\VO_Tutorial_PROLevel_0104_Nana",
+              "@GUID": "{34894F89-727E-4828-89A2-0676EFBFB55A}"
+            },
+            {
+              "@Id": "2284570698",
+              "@Name": "VO_Tutorial_PROLevel_0201_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0201_Nana\\VO_Tutorial_PROLevel_0201_Nana",
+              "@GUID": "{B2E17D09-4920-4F8C-AC95-898144D9216F}"
+            },
+            {
+              "@Id": "2818263595",
+              "@Name": "VO_Tutorial_PROLevel_0202_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0202_Nana\\VO_Tutorial_PROLevel_0202_Nana",
+              "@GUID": "{E333AC35-88A5-429F-A5CE-C726F671ADEB}"
+            },
+            {
+              "@Id": "158556976",
+              "@Name": "VO_Tutorial_PROLevel_0203_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0203_Nana\\VO_Tutorial_PROLevel_0203_Nana",
+              "@GUID": "{334E43E2-ADB0-4205-BFDF-F6F3BB87977F}"
+            },
+            {
+              "@Id": "820100505",
+              "@Name": "VO_Tutorial_PROLevel_0204_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0204_Nana\\VO_Tutorial_PROLevel_0204_Nana",
+              "@GUID": "{BA6AA693-B3B3-46FF-993C-A9836BC2DB49}"
+            },
+            {
+              "@Id": "1550351358",
+              "@Name": "VO_Tutorial_PROLevel_0205_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0205_Nana\\VO_Tutorial_PROLevel_0205_Nana",
+              "@GUID": "{2E042731-D2FB-4E1C-A188-49F1ABAE29AF}"
+            },
+            {
+              "@Id": "1352056095",
+              "@Name": "VO_Tutorial_PROLevel_0206_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0206_Nana\\VO_Tutorial_PROLevel_0206_Nana",
+              "@GUID": "{1ED1CCA2-8773-4EE7-B8BC-20BA99C48E6E}"
+            },
+            {
+              "@Id": "3405968164",
+              "@Name": "VO_Tutorial_PROLevel_0207_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0207_Nana\\VO_Tutorial_PROLevel_0207_Nana",
+              "@GUID": "{9DAFEA08-8233-4B10-B966-BBB926C2504D}"
+            },
+            {
+              "@Id": "2292897741",
+              "@Name": "VO_Tutorial_PROLevel_0301_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0301_Nana\\VO_Tutorial_PROLevel_0301_Nana",
+              "@GUID": "{AE89D0A4-62DF-4587-A7B2-E1116E67673E}"
+            },
+            {
+              "@Id": "260015576",
+              "@Name": "VO_Tutorial_PROLevel_0302_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0302_Nana\\VO_Tutorial_PROLevel_0302_Nana",
+              "@GUID": "{E3048B8F-07E3-4B2E-96C3-037FBA02F30D}"
+            },
+            {
+              "@Id": "4106937907",
+              "@Name": "VO_Tutorial_PROLevel_0303_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0303_Nana\\VO_Tutorial_PROLevel_0303_Nana",
+              "@GUID": "{6D624340-87BC-42EA-BEBC-669021C22BCA}"
+            },
+            {
+              "@Id": "3831600934",
+              "@Name": "VO_Tutorial_PROLevel_0304_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0304_Nana\\VO_Tutorial_PROLevel_0304_Nana",
+              "@GUID": "{71B4C4BE-0F4B-4469-BE1A-C6A13C3F28A8}"
+            },
+            {
+              "@Id": "2039337012",
+              "@Name": "VO_Tutorial_PROLevel_0401_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0401_Nana\\VO_Tutorial_PROLevel_0401_Nana",
+              "@GUID": "{E1074133-DEFC-4357-BA39-4CA342CC4699}"
+            },
+            {
+              "@Id": "3188963241",
+              "@Name": "VO_Tutorial_PROLevel_0402_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0402_Nana\\VO_Tutorial_PROLevel_0402_Nana",
+              "@GUID": "{803913F4-73E7-4BD8-9183-0D9F5144D7EB}"
+            },
+            {
+              "@Id": "3171077198",
+              "@Name": "VO_Tutorial_PROLevel_0403_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0403_Nana\\VO_Tutorial_PROLevel_0403_Nana",
+              "@GUID": "{B0C348C0-50A2-449E-B0A0-CC5526CAF439}"
+            },
+            {
+              "@Id": "102445499",
+              "@Name": "VO_Tutorial_PROLevel_0404_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0404_Nana\\VO_Tutorial_PROLevel_0404_Nana",
+              "@GUID": "{59EC596B-62B1-46A4-85F5-211B8A6FDBFE}"
+            },
+            {
+              "@Id": "3515886976",
+              "@Name": "VO_Tutorial_PROLevel_0405_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0405_Nana\\VO_Tutorial_PROLevel_0405_Nana",
+              "@GUID": "{5B697937-D7DF-4F17-8D3D-24C6EF63AA0F}"
+            },
+            {
+              "@Id": "2583372629",
+              "@Name": "VO_Tutorial_PROLevel_0406_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0406_Nana\\VO_Tutorial_PROLevel_0406_Nana",
+              "@GUID": "{16BCE7B8-7347-4E69-94FC-9E12B92FE2B5}"
+            },
+            {
+              "@Id": "342317210",
+              "@Name": "VO_Tutorial_PROLevel_0407_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel\\VO_Tutorial_PROLevel_0407_Nana\\VO_Tutorial_PROLevel_0407_Nana",
+              "@GUID": "{8C95EAF5-F886-4DBD-84B1-944F906FC89D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

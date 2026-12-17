@@ -1,0 +1,1022 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3836195146",
+        "@GUID": "{0435040D-9789-4305-8429-405E2136944F}",
+        "@Language": "SFX",
+        "@Hash": "1418418465",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\BNK_VO_Character_Shikibu_System",
+        "ShortName": "BNK_VO_Character_Shikibu_System",
+        "Path": "BNK_VO_Character_Shikibu_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "920797770",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_Change_01",
+              "@GUID": "{0AAD7311-0A82-452F-A2D7-DAB2FF76467C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "920797769",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_Change_02",
+              "@GUID": "{7FF6091D-4633-496F-9ABA-931876DF023A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "920797768",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_Change_03",
+              "@GUID": "{5D5700EB-B57F-4B72-A74A-9FD144DD5DD7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "380581343",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_CoreActive_001",
+              "@GUID": "{8C9F1EA0-C78B-41AB-9C39-2F23B9E55936}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "954482828",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_get_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_get_001",
+              "@GUID": "{A03FA565-91A1-402F-BF36-D8CF45CB91DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "555628503",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_get_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_get_B",
+              "@GUID": "{2F1641FD-87A3-4F86-AFC4-BFA144A14A70}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1294408176",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_get_B_Post",
+              "@GUID": "{3135BB4C-CC27-4B31-8078-94CE1E753099}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "216244461",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_get_B_Pre",
+              "@GUID": "{6C1D8A4E-E576-439F-806A-A0EF9A953EC8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3382733382",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_RisingStar_001",
+              "@GUID": "{9C54C37A-ECD2-490E-81F5-416110CE40B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2616062008",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_Select_001",
+              "@GUID": "{959B986C-66A5-478B-8763-109E67322C3B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1397343551",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_Team",
+              "@GUID": "{C6C8AFE6-D99E-46CA-B5ED-353DD9E6CA99}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1459105026",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_UltimateUp_001",
+              "@GUID": "{44C05779-055D-464C-A73E-968E5B9A88FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3376008821",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_Upgrade1_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_Upgrade1_001",
+              "@GUID": "{3304BF35-1C5C-4AEB-92A1-1BEFE5411C3E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "243634644",
+              "@Name": "Play_VO_Character_Shikibu_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Character_Upgrade_001",
+              "@GUID": "{B2C06E6D-8CC9-4132-8B17-D828CEB6879F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4132499001",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Gift_001",
+              "@GUID": "{9CE25212-CB65-4C17-B196-3EF267903CAB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4132499002",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Gift_002",
+              "@GUID": "{82D067A8-70A2-4F41-88D9-0D55DF445D13}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4132499003",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Gift_003",
+              "@GUID": "{03242255-430A-4A8E-9511-18DF55158CA1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1643756189",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_011",
+              "@GUID": "{162F7DB3-F0CA-49F3-AB6C-CC033A026B8F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1643756190",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_012",
+              "@GUID": "{6CD49737-3D99-4537-BA76-5D10E0C6D179}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1643756191",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_013",
+              "@GUID": "{08C70FFA-71C1-4524-8902-29323E8982B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1694089044",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_021",
+              "@GUID": "{7F52520D-9ACC-41FA-8191-3DA3C73E96A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1694089047",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_022",
+              "@GUID": "{116F924D-0CD1-44EF-9CC9-9C4F73CAE812}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1694089046",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_023",
+              "@GUID": "{6D861215-DE0D-4201-AF3F-59C75FD380D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1677311459",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_031",
+              "@GUID": "{9CAF3D3B-1136-4FB6-9816-CC3D97CC3884}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1677311456",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_032",
+              "@GUID": "{3190E93C-311C-473F-B8DC-8138CA0237B7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1677311457",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Greet_033",
+              "@GUID": "{72F53B68-4CC2-4652-9D58-7E9DF77EA058}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1392623642",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_011",
+              "@GUID": "{75A0ED1B-F3BA-4C8D-8DA6-EBA94BA43E92}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2830872362",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_011_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_011_001",
+              "@GUID": "{D67E32CE-F26D-4AA0-8A0C-6ED2F63A75AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2830872361",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_011_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_011_002",
+              "@GUID": "{5AB6AE25-3C73-4E81-A477-A972CC75D091}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1392623641",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_012",
+              "@GUID": "{97B6DC83-5FD1-4DD4-90CA-381A5C92C7FC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1392623640",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_013",
+              "@GUID": "{E24A7786-5887-4EF6-A115-702E9CA32746}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1409401231",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_021",
+              "@GUID": "{C82F912B-9F48-4D44-9FE6-7EF37F9CBAB3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2659464615",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_021_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_021_001",
+              "@GUID": "{80138530-1D97-405D-B8B9-145C76BD638E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2659464612",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_021_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_021_002",
+              "@GUID": "{EC1E4ADF-2EEC-477F-8936-9D0279BAFDC6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1409401228",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_022",
+              "@GUID": "{1FDBCACB-50FE-416D-8480-33DF4BAC573D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3283434616",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_022_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_022_001",
+              "@GUID": "{4A609932-26F5-4D95-91AE-7C9BD93CBCC7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3283434619",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_022_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_022_002",
+              "@GUID": "{B2FA393C-7A58-4819-97CA-AC63ADBDE9FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1409401229",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_023",
+              "@GUID": "{546098AF-8960-41B0-AD19-81664CDAB9F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3713228425",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_023_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_023_001",
+              "@GUID": "{E9E8C878-BFB3-412B-924E-F41B51265F97}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3713228426",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_023_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_023_002",
+              "@GUID": "{5FD54143-1E02-4FBA-B3E4-C4C1EEFC63BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1426178912",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_031",
+              "@GUID": "{BA503BBF-8B9B-49E0-B2D8-6E2A80554A68}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2418500164",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_031_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_031_001",
+              "@GUID": "{39C55A74-BEDF-442D-BEB6-3B488A7E4D9B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2418500167",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_031_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_031_002",
+              "@GUID": "{3E14B75D-5157-4178-B2FE-8EB5CEA82BEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2418500166",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_031_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_031_003",
+              "@GUID": "{2C3C59CD-DE2B-4D81-91B2-0386928BD73E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1426178915",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_032",
+              "@GUID": "{DE1355F7-1686-46FB-9194-6BA9A3A7FAEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "66332755",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_032_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_032_001",
+              "@GUID": "{EC12DDBF-B499-4452-9A1A-192AD617BB54}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "66332752",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_032_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_032_002",
+              "@GUID": "{C00B36FE-645D-4691-9090-7DA9785E2E3A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "66332753",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_032_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_032_003",
+              "@GUID": "{83425A25-DC5A-4454-A25C-E1A569612604}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1426178914",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_033",
+              "@GUID": "{C83B64EC-57E7-43A4-9D27-0E5BDA4C4209}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1789193826",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_033_001",
+              "@GUID": "{1DC1E374-30F1-4E67-8045-65740D5B0F45}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1789193825",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_Interact_033_002",
+              "@GUID": "{D2996B83-4783-4DD0-B13A-D06C9FA55D77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3037977643",
+              "@Name": "Play_VO_Character_Shikibu_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Favor_RiderGift_001",
+              "@GUID": "{57D43B39-06C4-4505-80C1-79B372DF4680}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1387039564",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_End_001",
+              "@GUID": "{29722AA5-A706-42AA-9077-EC1DF66C943D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1387039567",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_End_002",
+              "@GUID": "{266B27C3-1882-4715-91D3-4C825FC0A21B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1387039566",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_End_003",
+              "@GUID": "{B07BA24B-1B37-4AE9-91FF-438133F849CD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1555302828",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter01_001",
+              "@GUID": "{96A6FE2B-2D81-42D4-ADAE-00F72C9AC1DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1555302831",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter01_002",
+              "@GUID": "{B30B585A-21D6-42AB-B1F9-37B32A26F267}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1555302830",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{D8EB900B-6058-4013-9984-0E34DAC0D578}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1899011867",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{8CE63D10-CBA9-453F-A7C6-C89441764F59}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1899011864",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{1429E367-11BF-435C-AD22-86C1CCA10486}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1899011865",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{CD7844D1-CD84-49CD-9186-EA7AAA0EC496}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2649074122",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{30F4B506-017A-42AF-936A-4594D2CCB9A8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2649074121",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{88D595F6-83BC-4FDC-8A5B-B2AD05F39516}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2649074120",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{22C24ED8-1DCC-49AE-A859-FB3A6066A44F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3234458035",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Start_001",
+              "@GUID": "{A76BFA7C-4FF9-47DA-AC88-8813158E30AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3234458032",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Start_002",
+              "@GUID": "{9C9A3535-C8D3-4A77-B507-5E929B29B924}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3234458033",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Comp_Start_003",
+              "@GUID": "{761964ED-D9A6-4F62-90E1-9AB0390C4D7D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443325750",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Inter01_001",
+              "@GUID": "{AF64CF81-4077-448D-A454-B24332447BF1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443325749",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Inter01_002",
+              "@GUID": "{310EDCA1-B45F-4597-BD39-AF3B9C11B0F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443325748",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Inter01_003",
+              "@GUID": "{CCB479C2-3F3B-44E8-AC96-3A5A12500C49}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "45852777",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Inter02_001",
+              "@GUID": "{EB227763-AB94-4198-88FB-40BA6E92C9A8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "45852778",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Inter02_002",
+              "@GUID": "{782D3D1E-7A47-440C-A0D7-15C82358EA94}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "45852779",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Inter02_003",
+              "@GUID": "{171D08AF-65C0-41FE-AE47-A29FBEA1FDE8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1560480402",
+              "@Name": "Play_VO_Character_Shikibu_System_Lobby_Login",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_Lobby_Login",
+              "@GUID": "{42098D61-DE93-4AAC-B5A8-F2DD3537735C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "227386138",
+              "@Name": "Play_VO_Character_Shikibu_System_PrePare_Stage",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_PrePare_Stage",
+              "@GUID": "{3589995D-C8BB-433E-A2BE-485AD43FA13F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "351437971",
+              "@Name": "Play_VO_Character_Shikibu_System_PrePare_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Shikibu_System\\Play_VO_Character_Shikibu_System_PrePare_Team",
+              "@GUID": "{E84CEA98-1576-4B9E-919A-D0C8DB6C114C}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "67396399",
+              "@Name": "VO_Character_Shikibu_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_Change_01\\VO_Character_Shikibu_System_Character_Change_01",
+              "@GUID": "{72EFD70B-C29D-4503-BD32-13558B947E75}"
+            },
+            {
+              "@Id": "67396396",
+              "@Name": "VO_Character_Shikibu_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_Change_02\\VO_Character_Shikibu_System_Character_Change_02",
+              "@GUID": "{E143177E-98FB-4116-AC90-28563094B315}"
+            },
+            {
+              "@Id": "67396397",
+              "@Name": "VO_Character_Shikibu_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_Change_03\\VO_Character_Shikibu_System_Character_Change_03",
+              "@GUID": "{A4B631E5-7695-4CAC-AD41-ED4F2762A12A}"
+            },
+            {
+              "@Id": "4189225312",
+              "@Name": "VO_Character_Shikibu_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_CoreActive_001\\VO_Character_Shikibu_System_Character_CoreActive_001",
+              "@GUID": "{E40B43CC-6F79-479C-B8E4-352B0F139534}"
+            },
+            {
+              "@Id": "4200762197",
+              "@Name": "VO_Character_Shikibu_System_Character_get_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_get_001\\VO_Character_Shikibu_System_Character_get_001",
+              "@GUID": "{ED26EF39-8CFC-42E4-A136-64CCD178EF6E}"
+            },
+            {
+              "@Id": "2521479302",
+              "@Name": "VO_Character_Shikibu_System_Character_get_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_get_B\\VO_Character_Shikibu_System_Character_get_B",
+              "@GUID": "{896EFE9C-1591-46C9-81D5-BA76300C0B1D}"
+            },
+            {
+              "@Id": "1550954179",
+              "@Name": "VO_Character_Shikibu_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_get_B_Post\\VO_Character_Shikibu_System_Character_get_B_Post",
+              "@GUID": "{7278059A-FD36-4398-9A46-1C081D065009}"
+            },
+            {
+              "@Id": "2462153040",
+              "@Name": "VO_Character_Shikibu_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_get_B_Pre\\VO_Character_Shikibu_System_Character_get_B_Pre",
+              "@GUID": "{3903B560-BF04-40C7-82F8-15B0BEA1D89D}"
+            },
+            {
+              "@Id": "82843101",
+              "@Name": "VO_Character_Shikibu_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_RisingStar_001\\VO_Character_Shikibu_System_Character_RisingStar_001",
+              "@GUID": "{30D23940-A5A4-42AF-95AA-9B323B60D36C}"
+            },
+            {
+              "@Id": "1782309107",
+              "@Name": "VO_Character_Shikibu_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_Select_001\\VO_Character_Shikibu_System_Character_Select_001",
+              "@GUID": "{3C05DD66-D1C9-4532-A83E-6D1EB264CCA2}"
+            },
+            {
+              "@Id": "1100072640",
+              "@Name": "VO_Character_Shikibu_System_Character_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_Team\\VO_Character_Shikibu_System_Character_Team",
+              "@GUID": "{AAECF050-305D-482C-B57E-ED1299A2F0AD}"
+            },
+            {
+              "@Id": "3274584465",
+              "@Name": "VO_Character_Shikibu_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_UltimateUp_001\\VO_Character_Shikibu_System_Character_UltimateUp_001",
+              "@GUID": "{AF62D3A5-4A95-4C4B-8689-6817479B9BA3}"
+            },
+            {
+              "@Id": "2832628890",
+              "@Name": "VO_Character_Shikibu_System_Character_Upgrade1_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_Upgrade1_001\\VO_Character_Shikibu_System_Character_Upgrade1_001",
+              "@GUID": "{3CBC2A69-1373-4189-9894-B482AFACBA7C}"
+            },
+            {
+              "@Id": "1556869597",
+              "@Name": "VO_Character_Shikibu_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Character_Upgrade_001\\VO_Character_Shikibu_System_Character_Upgrade_001",
+              "@GUID": "{85EDCA79-92BE-403F-8866-6A7F80D1B134}"
+            },
+            {
+              "@Id": "3670332670",
+              "@Name": "VO_Character_Shikibu_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Gift_001\\VO_Character_Shikibu_System_Favor_Gift_001",
+              "@GUID": "{2D9C2321-E987-45BD-A5D5-D316CE630F3E}"
+            },
+            {
+              "@Id": "3670332669",
+              "@Name": "VO_Character_Shikibu_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Gift_002\\VO_Character_Shikibu_System_Favor_Gift_002",
+              "@GUID": "{75C65D3D-320B-461B-AA5C-EFE9F0A9ED07}"
+            },
+            {
+              "@Id": "3670332668",
+              "@Name": "VO_Character_Shikibu_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Gift_003\\VO_Character_Shikibu_System_Favor_Gift_003",
+              "@GUID": "{28503C38-B4C0-4384-8BF4-1E6CD1AA176B}"
+            },
+            {
+              "@Id": "3267061896",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_011\\VO_Character_Shikibu_System_Favor_Greet_011",
+              "@GUID": "{E119DCE7-49BC-41DD-8888-797D43B8FA8D}"
+            },
+            {
+              "@Id": "3267061899",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_012\\VO_Character_Shikibu_System_Favor_Greet_012",
+              "@GUID": "{589C2397-D5E0-4DFD-A2C8-7A15D6DA63F1}"
+            },
+            {
+              "@Id": "3267061898",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_013\\VO_Character_Shikibu_System_Favor_Greet_013",
+              "@GUID": "{F0FDF387-4577-4CEA-A518-8224F3EA6A56}"
+            },
+            {
+              "@Id": "3216729137",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_021\\VO_Character_Shikibu_System_Favor_Greet_021",
+              "@GUID": "{FEE2B0C3-3ABA-4FA1-A3A4-6F100C5F4A36}"
+            },
+            {
+              "@Id": "3216729138",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_022\\VO_Character_Shikibu_System_Favor_Greet_022",
+              "@GUID": "{989C00E3-3974-4524-A412-60604650B420}"
+            },
+            {
+              "@Id": "3216729139",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_023\\VO_Character_Shikibu_System_Favor_Greet_023",
+              "@GUID": "{4984DDE1-93C2-4DBA-B919-A1FC6BEA515E}"
+            },
+            {
+              "@Id": "3233506722",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_031\\VO_Character_Shikibu_System_Favor_Greet_031",
+              "@GUID": "{6D5FE79E-D069-4493-A2AA-674163057D8D}"
+            },
+            {
+              "@Id": "3233506721",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_032\\VO_Character_Shikibu_System_Favor_Greet_032",
+              "@GUID": "{F85577F1-4FD3-44E7-A918-167D43BF04B2}"
+            },
+            {
+              "@Id": "3233506720",
+              "@Name": "VO_Character_Shikibu_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Greet_033\\VO_Character_Shikibu_System_Favor_Greet_033",
+              "@GUID": "{DE103957-6DB9-4E4A-BA21-8E7D07C979EE}"
+            },
+            {
+              "@Id": "2898613397",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_011\\VO_Character_Shikibu_System_Favor_Interact_011",
+              "@GUID": "{F57F29C5-E1C5-41D0-B035-F2A4DAED6E77}"
+            },
+            {
+              "@Id": "715400929",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_011_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_011_001\\VO_Character_Shikibu_System_Favor_Interact_011_001",
+              "@GUID": "{6B3938B1-C8A2-46BB-9050-C54419607955}"
+            },
+            {
+              "@Id": "715400930",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_011_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_011_002\\VO_Character_Shikibu_System_Favor_Interact_011_002",
+              "@GUID": "{DDBA2F37-5D80-4B44-8E99-9B77CFBE9A79}"
+            },
+            {
+              "@Id": "2898613398",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_012\\VO_Character_Shikibu_System_Favor_Interact_012",
+              "@GUID": "{4CE39325-227C-474B-B166-530C1B87D293}"
+            },
+            {
+              "@Id": "2898613399",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_013\\VO_Character_Shikibu_System_Favor_Interact_013",
+              "@GUID": "{C434962E-94D0-4987-A176-70DAE360E1D0}"
+            },
+            {
+              "@Id": "2948946284",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_021\\VO_Character_Shikibu_System_Favor_Interact_021",
+              "@GUID": "{0A09D797-EB95-46D5-A243-3888889B2314}"
+            },
+            {
+              "@Id": "3431615768",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_021_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_021_001\\VO_Character_Shikibu_System_Favor_Interact_021_001",
+              "@GUID": "{D056E7FB-220E-4118-9BA1-D80D80213DBE}"
+            },
+            {
+              "@Id": "3431615771",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_021_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_021_002\\VO_Character_Shikibu_System_Favor_Interact_021_002",
+              "@GUID": "{2FA2568D-AFE1-433F-8D0F-5B2A868D567B}"
+            },
+            {
+              "@Id": "2948946287",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_022\\VO_Character_Shikibu_System_Favor_Interact_022",
+              "@GUID": "{82528516-4FB8-4C1B-877A-4C9DE7132FE7}"
+            },
+            {
+              "@Id": "3019926087",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_022_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_022_001\\VO_Character_Shikibu_System_Favor_Interact_022_001",
+              "@GUID": "{DC9BE023-3AC5-41DB-B8B7-7066EB053782}"
+            },
+            {
+              "@Id": "3019926084",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_022_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_022_002\\VO_Character_Shikibu_System_Favor_Interact_022_002",
+              "@GUID": "{90E82E2F-81F9-44B6-A194-A5555772B9D4}"
+            },
+            {
+              "@Id": "2948946286",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_023\\VO_Character_Shikibu_System_Favor_Interact_023",
+              "@GUID": "{63948A05-6F6B-4081-8C1F-1B1E164F729B}"
+            },
+            {
+              "@Id": "963915382",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_023_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_023_001\\VO_Character_Shikibu_System_Favor_Interact_023_001",
+              "@GUID": "{AE8A49A6-7FFE-4F88-9B49-2EE163AF7F90}"
+            },
+            {
+              "@Id": "963915381",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_023_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_023_002\\VO_Character_Shikibu_System_Favor_Interact_023_002",
+              "@GUID": "{696A4C49-2A56-40F1-A433-EEEED20CCE0D}"
+            },
+            {
+              "@Id": "2932168699",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_031\\VO_Character_Shikibu_System_Favor_Interact_031",
+              "@GUID": "{75941595-7C5F-4EC4-821B-4C00DADAAFAB}"
+            },
+            {
+              "@Id": "81559195",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_031_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_031_001\\VO_Character_Shikibu_System_Favor_Interact_031_001",
+              "@GUID": "{38DAC9FA-4C7D-42A9-9074-69775E85863D}"
+            },
+            {
+              "@Id": "81559192",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_031_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_031_002\\VO_Character_Shikibu_System_Favor_Interact_031_002",
+              "@GUID": "{89B455D0-57FA-4945-8620-2542ED9F08A9}"
+            },
+            {
+              "@Id": "81559193",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_031_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_031_003\\VO_Character_Shikibu_System_Favor_Interact_031_003",
+              "@GUID": "{04C15C78-E166-48EE-92D3-1936FCB6C1BB}"
+            },
+            {
+              "@Id": "2932168696",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_032\\VO_Character_Shikibu_System_Favor_Interact_032",
+              "@GUID": "{AF4C8536-6827-4C83-A2A2-227A8D3E3DFA}"
+            },
+            {
+              "@Id": "4032817452",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_032_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_032_001\\VO_Character_Shikibu_System_Favor_Interact_032_001",
+              "@GUID": "{AF9E2DEC-85F7-4735-9815-146484212E72}"
+            },
+            {
+              "@Id": "4032817455",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_032_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_032_002\\VO_Character_Shikibu_System_Favor_Interact_032_002",
+              "@GUID": "{D7F8A9E6-0E2D-4524-8FF7-157FC655757B}"
+            },
+            {
+              "@Id": "4032817454",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_032_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_032_003\\VO_Character_Shikibu_System_Favor_Interact_032_003",
+              "@GUID": "{C23DFA97-D501-4360-88E0-4AEB088FFD6A}"
+            },
+            {
+              "@Id": "2932168697",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_033\\VO_Character_Shikibu_System_Favor_Interact_033",
+              "@GUID": "{0AA7A022-7875-49E9-966A-EFBC5E4BF843}"
+            },
+            {
+              "@Id": "1778295453",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_033_001\\VO_Character_Shikibu_System_Favor_Interact_033_001",
+              "@GUID": "{DAC0AC08-5E3E-4EC0-8983-EB0FAEFBE26D}"
+            },
+            {
+              "@Id": "1778295454",
+              "@Name": "VO_Character_Shikibu_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_Interact_033_002\\VO_Character_Shikibu_System_Favor_Interact_033_002",
+              "@GUID": "{B6D5FF77-4CDC-4737-9D79-D5AFA23043D2}"
+            },
+            {
+              "@Id": "4021020062",
+              "@Name": "VO_Character_Shikibu_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Favor_RiderGift_001\\VO_Character_Shikibu_System_Favor_RiderGift_001",
+              "@GUID": "{BA2BCAE4-8F61-4214-B57F-49EAD4787DCD}"
+            },
+            {
+              "@Id": "2227736719",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_End_001\\VO_Character_Shikibu_System_Lobby_Comp_End_001",
+              "@GUID": "{952CA470-AF77-4306-905B-901870CA0CB5}"
+            },
+            {
+              "@Id": "2227736716",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_End_002\\VO_Character_Shikibu_System_Lobby_Comp_End_002",
+              "@GUID": "{4E92A272-6DFF-46A5-A87D-2F16A1159219}"
+            },
+            {
+              "@Id": "2227736717",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_End_003\\VO_Character_Shikibu_System_Lobby_Comp_End_003",
+              "@GUID": "{20D41795-A1C5-4225-A62D-92F8A7B0BFB8}"
+            },
+            {
+              "@Id": "1078746263",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter01_001\\VO_Character_Shikibu_System_Lobby_Comp_Inter01_001",
+              "@GUID": "{D28B20DF-F35E-40FE-9A37-1E4819421DAB}"
+            },
+            {
+              "@Id": "1078746260",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter01_002\\VO_Character_Shikibu_System_Lobby_Comp_Inter01_002",
+              "@GUID": "{96652E06-68E2-4E7D-A813-917C8202FBC1}"
+            },
+            {
+              "@Id": "1078746261",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter01_003\\VO_Character_Shikibu_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{8136F21A-9758-4531-8271-6818A45268CD}"
+            },
+            {
+              "@Id": "2882572456",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter02_001\\VO_Character_Shikibu_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{8EB50A6C-5A1F-4FF1-8C64-A82F779EB3CC}"
+            },
+            {
+              "@Id": "2882572459",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter02_002\\VO_Character_Shikibu_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{9C2B96E7-B4A3-4128-973B-55BE72E7ABEA}"
+            },
+            {
+              "@Id": "2882572458",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter02_003\\VO_Character_Shikibu_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{E14CD5C4-E819-443F-A871-0E4D593834E9}"
+            },
+            {
+              "@Id": "4088553465",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter03_001\\VO_Character_Shikibu_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{C7F48110-CF1B-4D81-B4B7-B4CCD9E277C4}"
+            },
+            {
+              "@Id": "4088553466",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter03_002\\VO_Character_Shikibu_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{0D2A9A84-3522-4D86-80C0-B76D8DE886A3}"
+            },
+            {
+              "@Id": "4088553467",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Inter03_003\\VO_Character_Shikibu_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{F98751F9-DFEE-4EE1-BDE6-A172CA8079EE}"
+            },
+            {
+              "@Id": "118881904",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Start_001\\VO_Character_Shikibu_System_Lobby_Comp_Start_001",
+              "@GUID": "{A7B8CB33-E529-4668-B489-1909F156C74D}"
+            },
+            {
+              "@Id": "118881907",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Start_002\\VO_Character_Shikibu_System_Lobby_Comp_Start_002",
+              "@GUID": "{23266B95-6F40-4948-8046-134FD3CF647D}"
+            },
+            {
+              "@Id": "118881906",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Comp_Start_003\\VO_Character_Shikibu_System_Lobby_Comp_Start_003",
+              "@GUID": "{EE1F62E5-7C95-4F79-9C8D-2419243F826F}"
+            },
+            {
+              "@Id": "1491143055",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Inter01_001\\VO_Character_Shikibu_System_Lobby_Inter01_001",
+              "@GUID": "{FE4A86E8-935B-4E2F-BA42-365DFD8C0183}"
+            },
+            {
+              "@Id": "1491143052",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Inter01_002\\VO_Character_Shikibu_System_Lobby_Inter01_002",
+              "@GUID": "{C3FD640E-15AF-4D2C-8223-9E8E0F890DBB}"
+            },
+            {
+              "@Id": "1491143053",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Inter01_003\\VO_Character_Shikibu_System_Lobby_Inter01_003",
+              "@GUID": "{26193BC3-5619-413C-B275-354915784D21}"
+            },
+            {
+              "@Id": "3294969216",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Inter02_001\\VO_Character_Shikibu_System_Lobby_Inter02_001",
+              "@GUID": "{55F7493F-20FF-4A2C-896A-72EA838FA2C1}"
+            },
+            {
+              "@Id": "3294969219",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Inter02_002\\VO_Character_Shikibu_System_Lobby_Inter02_002",
+              "@GUID": "{4EC6FC58-47A1-4842-9370-A04C7F2FFB7C}"
+            },
+            {
+              "@Id": "3294969218",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Inter02_003\\VO_Character_Shikibu_System_Lobby_Inter02_003",
+              "@GUID": "{F1828A9B-A7D2-43BD-A517-A2D4F6004624}"
+            },
+            {
+              "@Id": "110379559",
+              "@Name": "VO_Character_Shikibu_System_Lobby_Login",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_Lobby_Login\\VO_Character_Shikibu_System_Lobby_Login",
+              "@GUID": "{22A16FAE-451C-4C60-BBC5-04CDFFE5FD6D}"
+            },
+            {
+              "@Id": "1642069831",
+              "@Name": "VO_Character_Shikibu_System_PrePare_Stage",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_PrePare_Stage\\VO_Character_Shikibu_System_PrePare_Stage",
+              "@GUID": "{A6973292-4533-48F9-A2C9-8807DAF9B87F}"
+            },
+            {
+              "@Id": "1184576140",
+              "@Name": "VO_Character_Shikibu_System_PrePare_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System\\VO_Character_Shikibu_System_PrePare_Team\\VO_Character_Shikibu_System_PrePare_Team",
+              "@GUID": "{1BC69EFF-44FF-4303-A271-07F5A3747676}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

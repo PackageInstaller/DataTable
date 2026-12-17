@@ -1,0 +1,1223 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3493364721",
+        "@GUID": "{4B1F7A1F-F575-43B2-AD13-99E55BA0B019}",
+        "@Language": "Japanese",
+        "@Hash": "2747093299",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu",
+        "ShortName": "VOX_Battle_Character_Shikibu",
+        "Path": "Japanese\\VOX_Battle_Character_Shikibu.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "29386956",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Birth",
+              "@GUID": "{5FC18736-8FE3-4417-9E55-3313970E3CEA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.851979",
+              "@DurationMax": "8.851979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "698841096",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1793113400",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Birth_001",
+              "@GUID": "{EC2A935B-9018-4D74-968C-1A3FBFC776B5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.351979",
+              "@DurationMax": "7.351979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "698841096",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1954064590",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_Birth_CP_001",
+              "@GUID": "{124837C9-DBEE-437F-9D13-119732FF410A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.269979",
+              "@DurationMax": "4.269979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "362835451",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1146142221",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_Birth_Member_CP_001",
+              "@GUID": "{699598E1-327C-4C7F-A34C-C011C634FE39}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.323771",
+              "@DurationMax": "6.323771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "919755292",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1299115163",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_Chat_CP_001",
+              "@GUID": "{FF961E3A-E396-4F79-AE39-0EAEB74CB5F7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.068354",
+              "@DurationMax": "4.068354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "114716915",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1299115160",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_Chat_CP_002",
+              "@GUID": "{B22FFA33-BCE8-406A-B4B6-088A9158A28E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.674417",
+              "@DurationMax": "4.674417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "458429444",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "151635841",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Death",
+              "@GUID": "{3D96FC35-4554-499F-8CE8-5152C2ECC402}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.7405",
+              "@DurationMax": "4.076687",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "150384458",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "574798827",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "220264469",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Death_001",
+              "@GUID": "{7AE30C0A-1C4E-4A79-B91E-C8B691BED285}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.7405",
+              "@DurationMax": "3.7405",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "150384458",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "220264470",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Death_002",
+              "@GUID": "{2A9DBD08-D40A-464A-8884-16231FEC2ABE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.076687",
+              "@DurationMax": "4.076687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "574798827",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "28655694",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_FinallyKill",
+              "@GUID": "{43A7E69E-4D0B-45F3-82C6-FFB9CA21A52C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.448812",
+              "@DurationMax": "1.448812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "317371720",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "804795158",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_FinallyKill_001",
+              "@GUID": "{CAB0620C-EBDE-467F-95FA-B2ECEBC29429}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.448812",
+              "@DurationMax": "1.448812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "317371720",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "796037474",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_FullAttack",
+              "@GUID": "{D590A3DB-B675-4225-9EA3-D8C49E457251}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.781521",
+              "@DurationMax": "1.669125",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "880209705",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "916361454",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "383032418",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_FullAttack_001",
+              "@GUID": "{2883FB95-C57D-4EAC-A0BA-DA1015B6F276}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.669125",
+              "@DurationMax": "1.669125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "880209705",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "383032417",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_FullAttack_002",
+              "@GUID": "{3D11826D-78D9-4A80-B7C0-7C847D6689CA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.781521",
+              "@DurationMax": "0.781521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "916361454",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1009297740",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_FullAttack_CP_001",
+              "@GUID": "{EC0875D5-3E08-4DD5-B757-D9D88CCB0245}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.136604",
+              "@DurationMax": "3.136604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "717279187",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1009297743",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_FullAttack_CP_002",
+              "@GUID": "{C1622CBC-473D-4C26-AB5A-9900DCA229B6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.063333",
+              "@DurationMax": "3.063333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "22522698",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1861465562",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Hint_001",
+              "@GUID": "{4743AC22-A4A9-43F9-A859-77DDF1947E3C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.793562",
+              "@DurationMax": "2.793562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "5353189",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1161668626",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Hurt",
+              "@GUID": "{1DA2F55F-A003-4D56-B94F-AE43004A7F8C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.165313",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "519966170",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "907327435",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hurt_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "755060370",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Hurt_001",
+              "@GUID": "{AAEEAE43-BC5D-4339-B3C1-B715DA7CFE22}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.165313",
+              "@DurationMax": "1.165313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "907327435",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "755060369",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Hurt_002",
+              "@GUID": "{8AD4E6AF-CCBB-4ACC-A9B0-1F783642ECD1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.642021",
+              "@DurationMax": "0.642021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "519966170",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "336451204",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Injury",
+              "@GUID": "{E3D69F89-D395-4F9F-9AE5-AB501C655F5E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.617854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "214073059",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2313175424",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Injury_001",
+              "@GUID": "{C7BDA14C-4158-42F4-8B6C-9276EC8F5080}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.617854",
+              "@DurationMax": "2.617854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "214073059",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1388091542",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_Injury_CP_001",
+              "@GUID": "{8C4F15D4-98AA-4762-BB94-FC9B97BA361A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.044812",
+              "@DurationMax": "3.044812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "750730370",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "157058248",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_NormalKill",
+              "@GUID": "{F823FCC5-3444-4E75-B1B3-8C1FF018CC8D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.967",
+              "@DurationMax": "0.967",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "525604281",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3752470844",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_NormalKill_001",
+              "@GUID": "{68AFBF56-56ED-43AE-9B34-83E25E524009}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.967",
+              "@DurationMax": "0.967",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "525604281",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "310056002",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Reload",
+              "@GUID": "{1DC23375-280D-45BC-BB75-E7DD14743D73}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.078708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "422088718",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "559412735",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2155624322",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Reload_001",
+              "@GUID": "{AA723CD5-D4FB-42B6-A9E6-6C5575BFF1AA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.760521",
+              "@DurationMax": "0.760521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "422088718",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2155624321",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Reload_002",
+              "@GUID": "{8E136CF5-879F-4319-B38D-E02BA981565A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.078708",
+              "@DurationMax": "1.078708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "559412735",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3161436309",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Skill_Long",
+              "@GUID": "{2B71DFF4-41F1-49F3-BF48-105A49039C25}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.001812",
+              "@DurationMax": "2.001812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "450659433",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4053287649",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Skill_Long_001",
+              "@GUID": "{C2BD504E-A0E0-4267-8E6F-2893E62920DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.001812",
+              "@DurationMax": "2.001812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "450659433",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "791601267",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Skill_Short",
+              "@GUID": "{037BA6BC-D0CB-4D91-945D-A449C29F1E99}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.817841",
+              "@DurationMax": "0.856047",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "188809733",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Short_001_6CBE7513.wem"
+                  },
+                  {
+                    "@Id": "809080210",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Short_002_64E716C7.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3394868451",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Skill_Short_001",
+              "@GUID": "{6F8986F7-B4CE-44F8-90ED-3202C4541FE8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.817841",
+              "@DurationMax": "0.817841",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "188809733",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Short_001_6CBE7513.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3394868448",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Skill_Short_002",
+              "@GUID": "{784BB44E-4627-4E12-8CC4-3A019449D942}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.856047",
+              "@DurationMax": "0.856047",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "809080210",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Skill_Short_002_64E716C7.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3619834430",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_SpecialAttack",
+              "@GUID": "{85DB05F8-090A-4623-A428-2647C118F841}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.78625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "298949427",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_SpecialAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_SpecialAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "878675679",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_SpecialAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_SpecialAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "129738886",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_SpecialAttack_001",
+              "@GUID": "{0BFBEAF2-F1EF-4A84-8FB0-A40192B02B23}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.78625",
+              "@DurationMax": "1.78625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "878675679",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "129738885",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_SpecialAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_SpecialAttack_002",
+              "@GUID": "{B8C05A70-130B-4276-8370-EFF5F15BD2E3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.704208",
+              "@DurationMax": "0.704208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "298949427",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_SpecialAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_SpecialAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1487821077",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Switch",
+              "@GUID": "{5A39A938-3E26-4216-83B5-72B82119BD46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.452354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "334531060",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3006853985",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Switch_001",
+              "@GUID": "{4D5A84F4-552B-4A5A-9F86-D3BF002346DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.452354",
+              "@DurationMax": "1.452354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "334531060",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1547226237",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_Switch_CP_001",
+              "@GUID": "{969CAFD3-3804-4D98-8ECC-72EBE2EEB346}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.237542",
+              "@DurationMax": "1.237542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "324035588",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1547226238",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\CP\\Play_VOX_Battle_Character_Shikibu_Switch_CP_002",
+              "@GUID": "{B865930F-3381-4D23-8C82-C822B489B98D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.098542",
+              "@DurationMax": "2.098542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "389196957",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194185",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_001",
+              "@GUID": "{A122DBBB-DD25-4A50-829A-5929ED51606F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.211083",
+              "@DurationMax": "3.211083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "148069464",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194186",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_002",
+              "@GUID": "{61A01934-AFCD-43FF-8612-D1861CA67EE7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.323",
+              "@DurationMax": "3.323",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "349097276",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194187",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_003",
+              "@GUID": "{F08F7BAF-5A6E-4E43-8B3A-97333D11A94B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.123875",
+              "@DurationMax": "3.123875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "591189000",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194188",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_004",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_004",
+              "@GUID": "{1DA08FCA-A2BD-459F-B48F-4EE92B3BB2BC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.822417",
+              "@DurationMax": "2.822417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1030056596",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_004.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_004_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194189",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_005",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_005",
+              "@GUID": "{C619DD6E-2F2F-408B-ADF9-CCBE95E01ED9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.127",
+              "@DurationMax": "3.127",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "840646060",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_005.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_005_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194190",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_006",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_006",
+              "@GUID": "{1874FE18-6F41-4672-9106-176C2FDAD10B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.956208",
+              "@DurationMax": "2.956208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "154803670",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_006.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_006_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194191",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_007",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_007",
+              "@GUID": "{41661C0E-9E9D-4EEA-83B5-58686825279F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.919792",
+              "@DurationMax": "2.919792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "779373715",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_007.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_007_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194176",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_008",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_008",
+              "@GUID": "{34A7FC46-3751-4F38-A33C-FB4C2B91F39B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.876958",
+              "@DurationMax": "2.876958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "723457752",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_008.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_008_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544194177",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_009",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_009",
+              "@GUID": "{56683EA3-EEE3-42ED-A926-1B6092DE8A8A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.126062",
+              "@DurationMax": "3.126062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1040032895",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_009.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_009_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1560971899",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_010",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Long_010",
+              "@GUID": "{16420655-4108-4D68-BBFC-11D1093DECFA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.821625",
+              "@DurationMax": "2.821625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "946977106",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_010.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Long_010_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3602325387",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Short",
+              "@GUID": "{EF704DAB-1F4E-4A3D-B74D-0DDE70E95C11}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.168771",
+              "@DurationMax": "1.168771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "979935068",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "149331947",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Short_001",
+              "@GUID": "{8ED09E23-3119-4780-8D5A-993BCDAC3F08}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.168771",
+              "@DurationMax": "1.168771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "979935068",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1221221366",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Wrong",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Wrong",
+              "@GUID": "{20F2FA58-1662-4CAE-ABD4-1505C9D9754C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.168771",
+              "@DurationMax": "1.168771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "979935068",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2832845166",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001",
+              "@GUID": "{AA76DE59-F5D4-4CCD-A83B-AA28D21C038C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.168771",
+              "@DurationMax": "1.168771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "979935068",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_UltraSkill_Wrong_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2545116610",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_Battle_Character_Shikibu_Wave",
+              "@GUID": "{2DDD5C17-71BB-43CE-BE79-46ECC0896D5A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.112896",
+              "@DurationMax": "2.925292",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "4674953",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "486112764",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "883472285",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "927473922",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Wave_001",
+              "@GUID": "{68CBB7CB-06DC-4A7C-A93B-889E3EFBBEC2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.925292",
+              "@DurationMax": "1.925292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "4674953",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "927473921",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Wave_002",
+              "@GUID": "{94B7DAD9-1D2D-467B-B933-61B9ED2DC93F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.112896",
+              "@DurationMax": "1.112896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "486112764",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "927473920",
+              "@Name": "Play_VOX_Battle_Character_Shikibu_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_Battle_Character_Shikibu_Wave_003",
+              "@GUID": "{CB69354D-C143-4E00-9E9A-D51F386D06E1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.866458",
+              "@DurationMax": "1.866458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "883472285",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_Battle_Character_Shikibu_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "535038956",
+              "@Name": "Play_VOX_System_Character_Win_Shikibu",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Play_VOX_System_Character_Win_Shikibu",
+              "@GUID": "{FE4387BC-0FCD-4C40-BA1C-0788D34F06F5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.987271",
+              "@DurationMax": "3.987271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "827704202",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_System_Character_Win_Shikibu_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_System_Character_Win_Shikibu_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2055317400",
+              "@Name": "Play_VOX_System_Character_Win_Shikibu_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\New\\Play_VOX_System_Character_Win_Shikibu_001",
+              "@GUID": "{949D166E-5B1C-47CF-8C94-E51C0491BE03}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.987271",
+              "@DurationMax": "3.987271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "827704202",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Shikibu\\VOX_System_Character_Win_Shikibu_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Shikibu\\VOX_System_Character_Win_Shikibu_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2717271583",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_001",
+              "@GUID": "{046256D8-5493-4862-A182-8F5DB060BAE0}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2717271580",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_002",
+              "@GUID": "{7B9A9926-5809-4B06-B830-F29BFE1B8196}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2717271581",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_003",
+              "@GUID": "{1329A3BF-6005-40E3-85CA-55C51C78D5CD}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2717271578",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_004",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_004",
+              "@GUID": "{C4B5E4D1-F932-4AF1-9F54-F43CA589CF7C}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2717271579",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_005",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_005",
+              "@GUID": "{F1D2FE52-E168-452C-875B-5A97750A2FF7}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2717271576",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_006",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_006",
+              "@GUID": "{23230B4A-F9CB-4BA6-98B8-6BC82956D7F3}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2717271577",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_007",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_007",
+              "@GUID": "{9BEAE605-AF77-4A51-B2C7-45241C5541D7}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2717271574",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_008",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_008",
+              "@GUID": "{9BD3AA6D-0B0F-4CC6-B2D7-802165113870}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2717271575",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_009",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_009",
+              "@GUID": "{E74208F9-61A6-45E8-88C2-CAC8CE90E260}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2734049265",
+              "@Name": "Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_010",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Shikibu\\Shikibu\\Old\\Stop_VOX_Battle_Character_Shikibu_UltraSkill_Long_010",
+              "@GUID": "{9F8327A8-9C75-4F71-B4AF-2860EDBB7425}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

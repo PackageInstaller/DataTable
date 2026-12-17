@@ -1,0 +1,542 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "621719003",
+        "@GUID": "{4FBCD7B2-EBDE-43BA-8B23-1D3173CB28C4}",
+        "@Language": "SFX",
+        "@Hash": "1894761163",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_Battle\\Mus_Battle_UltraSkill",
+        "ShortName": "Mus_Battle_UltraSkill",
+        "Path": "Mus_Battle_UltraSkill.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3799013588",
+              "@Name": "Play_MUS_Battle_UltraSkill_Adodol_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_MUS_Battle_UltraSkill_Adodol_End",
+              "@GUID": "{F147EEED-8B5E-43DF-896F-E71FA6ACA6E4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1300258873",
+              "@Name": "Play_MUS_Battle_UltraSkill_Adodol_Intro",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_MUS_Battle_UltraSkill_Adodol_Intro",
+              "@GUID": "{E416547A-F910-4B6E-9E69-9AC72F4F15BB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "669529375",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Adodol.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Adodol_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "669529375",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Adodol.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Adodol_4766FE73.wem",
+                  "PrefetchSize": "904"
+                }
+              }
+            },
+            {
+              "@Id": "102693950",
+              "@Name": "Play_MUS_Battle_UltraSkill_Akiko_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_MUS_Battle_UltraSkill_Akiko_End",
+              "@GUID": "{FF5FD850-6FB8-46C3-9729-BE54D7F7147F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1857199099",
+              "@Name": "Play_MUS_Battle_UltraSkill_Akiko_Intro",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_MUS_Battle_UltraSkill_Akiko_Intro",
+              "@GUID": "{02EC2FA6-33F1-40B0-8573-C68F7391EE5B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "974261372",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "974261372",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_4766FE73.wem",
+                  "PrefetchSize": "2368"
+                }
+              }
+            },
+            {
+              "@Id": "2853244273",
+              "@Name": "Play_Mus_Battle_UltraSkill_Akiko_Long",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Akiko_Long",
+              "@GUID": "{160840EF-C934-428A-901F-F488655BDD6C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.155604",
+              "@DurationMax": "7.155604",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1021688698",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_Long_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1021688698",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_Long_4766FE73.wem",
+                  "PrefetchSize": "2330"
+                }
+              }
+            },
+            {
+              "@Id": "1824513383",
+              "@Name": "Play_Mus_Battle_UltraSkill_Akiko_Short",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Akiko_Short",
+              "@GUID": "{84B0C696-5997-4852-8051-B1647726B734}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.917708",
+              "@DurationMax": "4.917708",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1045799841",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_Short_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1045799841",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Akiko_Short_4766FE73.wem",
+                  "PrefetchSize": "2164"
+                }
+              }
+            },
+            {
+              "@Id": "141766920",
+              "@Name": "Play_Mus_Battle_UltraSkill_Haru_Long",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Haru_Long",
+              "@GUID": "{6F5AD8FA-5539-427E-AFDF-74029357AACE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.",
+              "@DurationMax": "7.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "500093571",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Halu_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Halu_Long_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "500093571",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Halu_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Halu_Long_4766FE73.wem",
+                  "PrefetchSize": "3217"
+                }
+              }
+            },
+            {
+              "@Id": "2186729800",
+              "@Name": "Play_Mus_Battle_UltraSkill_Haru_Short",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Haru_Short",
+              "@GUID": "{DD40528E-E9BF-4BA6-9E63-072FCF841829}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.091688",
+              "@DurationMax": "6.091688",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "943446960",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Halu_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Halu_Short_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "943446960",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Halu_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Halu_Short_4766FE73.wem",
+                  "PrefetchSize": "3204"
+                }
+              }
+            },
+            {
+              "@Id": "4194578627",
+              "@Name": "Play_Mus_Battle_UltraSKill_Mista",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSKill_Mista",
+              "@GUID": "{431E6D78-C68B-46EA-9E3C-4DC575D50B80}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.783333",
+              "@DurationMax": "9.783333",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "872872041",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Mista.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Mista_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "872872041",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Mista.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Mista_4766FE73.wem",
+                  "PrefetchSize": "2655"
+                }
+              }
+            },
+            {
+              "@Id": "3594628995",
+              "@Name": "Play_Mus_Battle_UltraSkill_Nana_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Nana_End",
+              "@GUID": "{26C3EF6F-DFBA-4224-97AD-084382479B46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "885573924",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_End.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_End_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "885573924",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_End.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_End_4766FE73.wem",
+                  "PrefetchSize": "2679"
+                }
+              }
+            },
+            {
+              "@Id": "2786215378",
+              "@Name": "Play_Mus_Battle_UltraSkill_Nana_Intro",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Nana_Intro",
+              "@GUID": "{781CCC43-C99F-48D0-9FF7-CCB20B9D4896}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "148782813",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana.wav",
+                    "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "821311186",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_Intro.wav",
+                    "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_Intro_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "148782813",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana.wav",
+                    "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_4766FE73.wem",
+                    "PrefetchSize": "1751"
+                  },
+                  {
+                    "@Id": "821311186",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_Intro.wav",
+                    "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Nana_Intro_4766FE73.wem",
+                    "PrefetchSize": "2252"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "674474885",
+              "@Name": "Play_Mus_Battle_UltraSkill_Prome_Long",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Prome_Long",
+              "@GUID": "{4834DE2B-1388-4658-80D9-F73DBA707DFD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.",
+              "@DurationMax": "8.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "205164418",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Prome_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Prome_Long_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "205164418",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Prome_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Prome_Long_4766FE73.wem",
+                  "PrefetchSize": "2618"
+                }
+              }
+            },
+            {
+              "@Id": "1257562339",
+              "@Name": "Play_Mus_Battle_UltraSkill_Prome_Short",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Prome_Short",
+              "@GUID": "{8ABDFF6F-C3AA-4FDE-8A68-FF642C9277F9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.",
+              "@DurationMax": "7.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "310892310",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Prome_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Prome_Short_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "310892310",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Prome_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Prome_Short_4766FE73.wem",
+                  "PrefetchSize": "3007"
+                }
+              }
+            },
+            {
+              "@Id": "1912483463",
+              "@Name": "Play_Mus_Battle_UltraSkill_Shikibu_Long",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Shikibu_Long",
+              "@GUID": "{EB0552C4-FD86-4E77-94E3-7F5FD3037BBF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.492146",
+              "@DurationMax": "9.492146",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "964785983",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Shikibu_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Shikibu_Long_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "964785983",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Shikibu_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Shikibu_Long_4766FE73.wem",
+                  "PrefetchSize": "3252"
+                }
+              }
+            },
+            {
+              "@Id": "3895131737",
+              "@Name": "Play_Mus_Battle_UltraSkill_Shikibu_Short",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Shikibu_Short",
+              "@GUID": "{6F6F8C31-A36C-4117-B6B1-5A6559DEDF19}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.",
+              "@DurationMax": "5.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "821583289",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Shikibu_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Shikibu_Short_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "821583289",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Shikibu_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Shikibu_Short_4766FE73.wem",
+                  "PrefetchSize": "2895"
+                }
+              }
+            },
+            {
+              "@Id": "2028221118",
+              "@Name": "Play_MUS_Battle_UltraSkill_Siro_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_MUS_Battle_UltraSkill_Siro_End",
+              "@GUID": "{AC424523-64CB-4D4D-89B3-07B2D9DE2C9E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3935237755",
+              "@Name": "Play_Mus_Battle_UltraSkill_Siro_Intro",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Siro_Intro",
+              "@GUID": "{F3FD38A5-349E-4633-BDF3-3A08964EB7C8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "624716818",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_UltraSkill_Siro_Intro.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_UltraSkill_Siro_Intro_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "953754780",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Siro.wav",
+                    "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Siro_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "624716818",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Mus_Battle\\Mus_Battle_UltraSkill_Siro_Intro.wav",
+                    "Path": "SFX\\Music\\Battle\\Mus_Battle\\Mus_Battle_UltraSkill_Siro_Intro_4766FE73.wem",
+                    "PrefetchSize": "2788"
+                  },
+                  {
+                    "@Id": "953754780",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Siro.wav",
+                    "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Siro_4766FE73.wem",
+                    "PrefetchSize": "1961"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3310659183",
+              "@Name": "Play_MUS_Battle_UltraSkill_Zola_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_MUS_Battle_UltraSkill_Zola_End",
+              "@GUID": "{148BB33B-90DA-488D-A7B8-BFDEBBBB335D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2303053950",
+              "@Name": "Play_MUS_Battle_UltraSkill_Zola_Intro",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_MUS_Battle_UltraSkill_Zola_Intro",
+              "@GUID": "{65E4EB12-04B4-4D62-B3C9-50BCBC0EEAB3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "27929016",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "27929016",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_4766FE73.wem",
+                  "PrefetchSize": "2302"
+                }
+              }
+            },
+            {
+              "@Id": "910662594",
+              "@Name": "Play_Mus_Battle_UltraSkill_Zola_Long",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Zola_Long",
+              "@GUID": "{71C57870-5B59-48BF-9E65-72305956EE75}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.",
+              "@DurationMax": "7.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "862733886",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_Long_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "862733886",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_Long.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_Long_4766FE73.wem",
+                  "PrefetchSize": "1839"
+                }
+              }
+            },
+            {
+              "@Id": "1496144798",
+              "@Name": "Play_Mus_Battle_UltraSkill_Zola_Short",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_UltraSkill\\Play_Mus_Battle_UltraSkill_Zola_Short",
+              "@GUID": "{35AF6518-ED33-4461-A9C8-B9EDA6947D8F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.",
+              "@DurationMax": "4.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "260650784",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_Short_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "260650784",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_Short.wav",
+                  "Path": "SFX\\Music\\Battle\\UltraSkill\\Mus_Battle_UltraSkill_Zola_Short_4766FE73.wem",
+                  "PrefetchSize": "2539"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

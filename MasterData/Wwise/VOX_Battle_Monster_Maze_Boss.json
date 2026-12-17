@@ -1,0 +1,418 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3998482236",
+        "@GUID": "{8BA57077-D3E6-40FA-8B63-EFA8E5DD6F2A}",
+        "@Language": "Japanese",
+        "@Hash": "2254742261",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss",
+        "ShortName": "VOX_Battle_Monster_Maze_Boss",
+        "Path": "Japanese\\VOX_Battle_Monster_Maze_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "183147655",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Attack_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Skill\\Play_VOX_Battle_Monster_Maze_Boss_Attack_Long",
+              "@GUID": "{24C2ABFB-CCEC-4FDC-A187-38673F6876D1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.256563",
+              "@DurationMax": "4.739833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "15907590",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Long_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Long_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "464358829",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Long_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Long_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "876302978",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Long_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Long_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2757503065",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Attack_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Skill\\Play_VOX_Battle_Monster_Maze_Boss_Attack_Short",
+              "@GUID": "{FDCC3EDA-EBB9-4C13-ABAC-617F9562BC74}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.323417",
+              "@DurationMax": "3.530542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "160838918",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Short_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Short_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "461344744",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Short_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Short_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "954258434",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Short_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Attack_Short_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1508496904",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Skill\\Play_VOX_Battle_Monster_Maze_Boss_Death",
+              "@GUID": "{17A86672-C089-4E93-8BB5-CA19F9205406}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.635958",
+              "@DurationMax": "4.116667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "135363218",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Death_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Death_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "341598833",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Death_04.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Death_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "519669336",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Death_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Death_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "977440569",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Death_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Death_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3366655969",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Humm",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Skill\\Play_VOX_Battle_Monster_Maze_Boss_Humm",
+              "@GUID": "{F820C574-97A9-4CB5-BE36-6F594E12F8A4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.331104",
+              "@DurationMax": "4.069167",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "315831149",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Humm_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Humm_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "396544067",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Humm_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Humm_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "942748467",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Humm_04.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Humm_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1015672276",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Humm_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Humm_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3752541109",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Skill\\Play_VOX_Battle_Monster_Maze_Boss_Hurt",
+              "@GUID": "{3F342737-8FA6-4FE9-A95E-33B0ED9FB87A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.020792",
+              "@DurationMax": "3.083521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "220173883",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Hurt_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Hurt_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "269125909",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Hurt_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Hurt_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1010057223",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Hurt_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Hurt_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1992464908",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Scream_High",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_Scream_High",
+              "@GUID": "{8279A945-D261-4E58-94DF-5D368CAAF21D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.869542",
+              "@DurationMax": "4.869542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "213427374",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Scream_High.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Scream_High_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1741622990",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Scream_Low",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_Scream_Low",
+              "@GUID": "{4B683A29-474A-41B7-8B86-B634E06A967F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.333917",
+              "@DurationMax": "5.333917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "372155264",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Scream_Low.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Scream_Low_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1342772718",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Scream_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_Scream_Short",
+              "@GUID": "{842701B1-3FAB-451A-A930-2ED1F81DC35D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.031354",
+              "@DurationMax": "2.031354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "639943399",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Scream_Short.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Scream_Short_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3335465233",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Stomp",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Skill\\Play_VOX_Battle_Monster_Maze_Boss_Stomp",
+              "@GUID": "{446205BB-20AD-4447-AB67-152CF9B5384B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.126563",
+              "@DurationMax": "3.126563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "491342281",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Stomp.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Stomp_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3563056923",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_Summon",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Skill\\Play_VOX_Battle_Monster_Maze_Boss_Summon",
+              "@GUID": "{9F17ACA7-90B0-4F0E-8275-858B8CC2D8EB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.84825",
+              "@DurationMax": "3.84825",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "599239096",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Summon.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_Summon_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3721125120",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_01_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_01_Long",
+              "@GUID": "{A6ECB6A8-9561-4287-8247-BF69A5C97D7B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.842667",
+              "@DurationMax": "10.842667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "219107173",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_01_Long.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_01_Long_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2025539872",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_01_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_01_Short",
+              "@GUID": "{B0934813-4D5B-47D3-BE92-15E41C70CFD0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.792",
+              "@DurationMax": "7.792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "575288553",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_01_Short.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_01_Short_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "491363845",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_02_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_02_Long",
+              "@GUID": "{4AD425D2-EBCB-4836-A987-3557A665AE93}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.525333",
+              "@DurationMax": "11.525333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "555884011",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_02_Long.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_02_Long_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2625740899",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_02_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_02_Short",
+              "@GUID": "{39FAFC23-4E10-45DC-ADE6-D042CB80E224}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.308666",
+              "@DurationMax": "8.308666",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "928539134",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_02_Short.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_02_Short_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2543304562",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_03_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_03_Long",
+              "@GUID": "{5D0B96F4-918C-4F73-8FB5-AD425B5E38FD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.62",
+              "@DurationMax": "10.62",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1002978842",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_03_Long.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_03_Long_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2617512142",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_03_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_03_Short",
+              "@GUID": "{9A36D255-BBD0-4704-A036-92BE3BC6FDD7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.392",
+              "@DurationMax": "6.392",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "769144394",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_03_Short.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_03_Short_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1784822063",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_04_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_04_Long",
+              "@GUID": "{7D285187-B804-4BB1-9FEA-3241CEACE3CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.48",
+              "@DurationMax": "8.48",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "389223454",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_04_Long.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_04_Long_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1142134017",
+              "@Name": "Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_04_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Maze_Boss\\Sequence\\Play_VOX_Battle_Monster_Maze_Boss_UltraSkill_04_Short",
+              "@GUID": "{4EE887F7-4EEC-41F6-8164-D47450C64E27}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.121333",
+              "@DurationMax": "5.121333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "570202212",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_04_Short.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Maze\\VOX_Battle_Monster_Maze_Boss_UltraSkill_04_Short_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

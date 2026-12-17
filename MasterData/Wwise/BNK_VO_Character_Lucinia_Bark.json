@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3295766337",
+        "@GUID": "{901B30BE-0E91-46F4-A404-09A46D33C2BA}",
+        "@Language": "SFX",
+        "@Hash": "1902998824",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\BNK_VO_Character_Lucinia_Bark",
+        "ShortName": "BNK_VO_Character_Lucinia_Bark",
+        "Path": "BNK_VO_Character_Lucinia_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2606782718",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Afraid",
+              "@GUID": "{DD88AF17-51AE-46D3-A48D-E86072FCA77F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2857928855",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Aggrieved_A",
+              "@GUID": "{B73F6D18-39F6-4D91-BA0A-32173193511F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2857928852",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Aggrieved_B",
+              "@GUID": "{ADDCE763-4B4C-4A89-B083-4D5ABD9472B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2857928853",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Aggrieved_C",
+              "@GUID": "{00AA631E-0B51-4D33-B35E-A1B21E70A31A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3855789673",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Agree",
+              "@GUID": "{2850D250-EFBB-435A-8F59-55479A443B08}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2385459225",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Amaze",
+              "@GUID": "{5BFE596E-4CE6-4269-9E7E-19472404D26E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4276634178",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Angry",
+              "@GUID": "{63EFC423-C43E-45FD-8B81-66290996AF39}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2106887651",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Cough",
+              "@GUID": "{4C9CB6F8-1CAA-4B27-983A-472F9963066C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "136579483",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Disagree",
+              "@GUID": "{B3F39430-D1A4-4559-ACE6-BA0318BA217B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3558951525",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Disdain",
+              "@GUID": "{027E4EFA-D592-49E8-AF3B-A32EEAEF4E4C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3287518911",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Doubt",
+              "@GUID": "{42BB035E-5461-4A51-AB4A-EDD561041776}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "588105574",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Embarrassed",
+              "@GUID": "{5CE42ED1-BFB8-4D12-B545-A59034642541}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "103734980",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Exclaim",
+              "@GUID": "{EB687311-96A6-46DE-AC34-B7414AEBC7BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4115144184",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Force_A",
+              "@GUID": "{6AFAAD4D-0B7F-44BF-A579-B5FEE0533F7F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4115144187",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Force_B",
+              "@GUID": "{B7FCC75B-75D1-4EA1-8AB8-CFFD9FFCA269}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4115144186",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Force_C",
+              "@GUID": "{FB08693D-7C20-4908-9C58-BD57343BCE61}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "666519816",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Happy1",
+              "@GUID": "{EEFCF960-11F9-4E5D-8237-8CDF5EB6254E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "666519819",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Happy2",
+              "@GUID": "{1227565E-0560-4BDA-AA79-0CA5F49159B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "666519818",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Happy3",
+              "@GUID": "{4EE8403C-8837-44D2-935F-353BD1D625B7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2729024922",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Hesitate",
+              "@GUID": "{A8B55B0B-946E-46E2-9BE7-79975BB25061}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1629300694",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Hit_A",
+              "@GUID": "{D154C9B9-BBD9-4F12-826B-768019A97823}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1629300693",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Hit_B",
+              "@GUID": "{59B84E52-39A1-48EC-8019-22AA88011464}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1629300692",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Hit_C",
+              "@GUID": "{DC4B68B8-EB33-44B7-A3F6-809786F7AF04}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2810530846",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Perfunctory",
+              "@GUID": "{BC5F6D87-9D4A-4343-94BA-BC8C3E747848}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1537065831",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Relax_A",
+              "@GUID": "{8D1A7D6E-7FEC-4B2A-94E1-B16178DA492E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1537065828",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Relax_B",
+              "@GUID": "{8CE97FD5-8FF4-425E-AA4B-061D10692EB5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1537065829",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Relax_C",
+              "@GUID": "{3FB45E63-FE99-4C73-836C-575468659DF7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "161215381",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Sad",
+              "@GUID": "{AD231CD8-E902-43AA-8FB5-FF530B59E3B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3673896161",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Scare",
+              "@GUID": "{AD8ACAFA-D65A-44A5-9F7A-0848644DDBE7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "10216895",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Shy",
+              "@GUID": "{B6D9309A-AD08-4544-B59B-D12B023C3EB2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3329033972",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Sign",
+              "@GUID": "{5C48EE4B-4802-4E36-B877-24B1A87147B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1256789638",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Surprise_A",
+              "@GUID": "{F8A3518E-598A-4E1D-BBFA-8B4B2B456A28}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1256789637",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Surprise_B",
+              "@GUID": "{D8835A63-ED90-4A72-A12A-D1D8D0F142E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1256789636",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Surprise_C",
+              "@GUID": "{0749BAD4-38D8-4811-A6AC-33875C10D387}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "124755729",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Think",
+              "@GUID": "{265341E8-B815-4CA5-860F-C5026F1063DD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2206646818",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Worry_A",
+              "@GUID": "{2DFD687B-BA7C-4B81-A4EA-0BF4EC1809BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2206646817",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Worry_B",
+              "@GUID": "{4A063D7D-83DB-4923-8795-11BB1797A9E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2206646816",
+              "@Name": "Play_VO_Character_Lucinia_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\Play_VO_Character_Lucinia_Bark_Mood_Worry_C",
+              "@GUID": "{62928F9A-66AC-4106-855D-95B211F41161}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "970535255",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Afraid\\VO_Character_Lucinia_Bark_Mood_Afraid",
+              "@GUID": "{A3847624-199E-44FD-AB9E-5A769B948A55}"
+            },
+            {
+              "@Id": "2093180928",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Aggrieved_A\\VO_Character_Lucinia_Bark_Mood_Aggrieved_A",
+              "@GUID": "{718D5A3B-6A81-4135-A1E1-39F903B2B5DF}"
+            },
+            {
+              "@Id": "2093180931",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Aggrieved_B\\VO_Character_Lucinia_Bark_Mood_Aggrieved_B",
+              "@GUID": "{E485AB7B-4C90-4D4A-94FE-31F9AD055DDF}"
+            },
+            {
+              "@Id": "2093180930",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Aggrieved_C\\VO_Character_Lucinia_Bark_Mood_Aggrieved_C",
+              "@GUID": "{36878815-3B6C-40E7-835C-69E8744666CB}"
+            },
+            {
+              "@Id": "2840849046",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Agree\\VO_Character_Lucinia_Bark_Mood_Agree",
+              "@GUID": "{CCC01092-D5BF-42D8-9FE2-B913C940A4C7}"
+            },
+            {
+              "@Id": "2149486446",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Amaze\\VO_Character_Lucinia_Bark_Mood_Amaze",
+              "@GUID": "{D2EE41FC-34A8-4858-B355-C816027E341B}"
+            },
+            {
+              "@Id": "3426661697",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Angry\\VO_Character_Lucinia_Bark_Mood_Angry",
+              "@GUID": "{464E8CD6-33DA-4862-B773-8667AAD7165C}"
+            },
+            {
+              "@Id": "1591677496",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Cough\\VO_Character_Lucinia_Bark_Mood_Cough",
+              "@GUID": "{DC4140D0-3879-43A2-87BF-229831D20024}"
+            },
+            {
+              "@Id": "1137377410",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Disagree\\VO_Character_Lucinia_Bark_Mood_Disagree",
+              "@GUID": "{3B90C23F-BCCA-4BD7-8B58-13C8AD35DCE9}"
+            },
+            {
+              "@Id": "2261932750",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Disdain\\VO_Character_Lucinia_Bark_Mood_Disdain",
+              "@GUID": "{6C01B8C9-12D1-4AD7-89BC-7DD59AE0C95E}"
+            },
+            {
+              "@Id": "2832417252",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Doubt\\VO_Character_Lucinia_Bark_Mood_Doubt",
+              "@GUID": "{F4EB47BB-90BF-48C0-AA20-B5D9E03B3CE0}"
+            },
+            {
+              "@Id": "464838685",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Embarrassed\\VO_Character_Lucinia_Bark_Mood_Embarrassed",
+              "@GUID": "{D11AA6F4-EF85-4F19-9318-891E5377AC2C}"
+            },
+            {
+              "@Id": "102787927",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Exclaim\\VO_Character_Lucinia_Bark_Mood_Exclaim",
+              "@GUID": "{DA19FF19-D361-41B8-AA59-92D77E2D1FD1}"
+            },
+            {
+              "@Id": "3872390543",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Force_A\\VO_Character_Lucinia_Bark_Mood_Force_A",
+              "@GUID": "{24985450-604A-424F-8A60-B3246F77E9DB}"
+            },
+            {
+              "@Id": "3872390540",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Force_B\\VO_Character_Lucinia_Bark_Mood_Force_B",
+              "@GUID": "{C0DDE3E0-AAA1-45A7-B266-32040229F259}"
+            },
+            {
+              "@Id": "3872390541",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Force_C\\VO_Character_Lucinia_Bark_Mood_Force_C",
+              "@GUID": "{D01403CF-4479-44A9-AC79-20263B0BF8E4}"
+            },
+            {
+              "@Id": "633763417",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Happy1\\VO_Character_Lucinia_Bark_Mood_Happy1",
+              "@GUID": "{ED827B60-FF52-4634-B511-796A05299DA9}"
+            },
+            {
+              "@Id": "633763418",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Happy2\\VO_Character_Lucinia_Bark_Mood_Happy2",
+              "@GUID": "{E190878B-281C-4979-8486-7B2C17DADDF1}"
+            },
+            {
+              "@Id": "633763419",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Happy3\\VO_Character_Lucinia_Bark_Mood_Happy3",
+              "@GUID": "{695E0DB3-2FF2-48BF-83DC-CADCACCCCE09}"
+            },
+            {
+              "@Id": "2615938447",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Hesitate\\VO_Character_Lucinia_Bark_Mood_Hesitate",
+              "@GUID": "{1A85F2B7-6C9A-4970-A3D9-20EB5AD94AA7}"
+            },
+            {
+              "@Id": "3315526721",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Hit_A\\VO_Character_Lucinia_Bark_Mood_Hit_A",
+              "@GUID": "{CDBBCAC0-38A5-40EB-B8BC-2FF953EEE474}"
+            },
+            {
+              "@Id": "3315526722",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Hit_B\\VO_Character_Lucinia_Bark_Mood_Hit_B",
+              "@GUID": "{30AFFBAD-7519-40C2-B1DF-6197CB7428A2}"
+            },
+            {
+              "@Id": "3315526723",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Hit_C\\VO_Character_Lucinia_Bark_Mood_Hit_C",
+              "@GUID": "{ECB95E04-E3F9-45EA-A423-84FA5656697A}"
+            },
+            {
+              "@Id": "2775950257",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Perfunctory\\VO_Character_Lucinia_Bark_Mood_Perfunctory",
+              "@GUID": "{8A4647D5-1681-4321-A759-1AE21892E361}"
+            },
+            {
+              "@Id": "2571748528",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Relax_A\\VO_Character_Lucinia_Bark_Mood_Relax_A",
+              "@GUID": "{B2F355B3-B173-4E2B-B567-19CE3A95574E}"
+            },
+            {
+              "@Id": "2571748531",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Relax_B\\VO_Character_Lucinia_Bark_Mood_Relax_B",
+              "@GUID": "{3FC863DE-F8A5-4713-BAED-077C44CBE243}"
+            },
+            {
+              "@Id": "2571748530",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Relax_C\\VO_Character_Lucinia_Bark_Mood_Relax_C",
+              "@GUID": "{9FE93205-F6A0-4C4A-8C28-8F65DC8921A5}"
+            },
+            {
+              "@Id": "4172176134",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Sad\\VO_Character_Lucinia_Bark_Mood_Sad",
+              "@GUID": "{1BA95CD3-9B21-4D9F-A7FD-3A0D4DDF15F4}"
+            },
+            {
+              "@Id": "1884819306",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Scare\\VO_Character_Lucinia_Bark_Mood_Scare",
+              "@GUID": "{3F33A00C-AC8B-4B32-B274-F805FE91905D}"
+            },
+            {
+              "@Id": "28207604",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Shy\\VO_Character_Lucinia_Bark_Mood_Shy",
+              "@GUID": "{A56EA70F-CF5C-4BEA-B9CD-84BDBACF8773}"
+            },
+            {
+              "@Id": "2945260617",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Sign\\VO_Character_Lucinia_Bark_Mood_Sign",
+              "@GUID": "{68DC1AF1-B670-4C46-A7CF-1B1AF79E429B}"
+            },
+            {
+              "@Id": "2022416083",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Surprise_A\\VO_Character_Lucinia_Bark_Mood_Surprise_A",
+              "@GUID": "{9910869C-1381-4BB0-A0F6-5772E0AF4913}"
+            },
+            {
+              "@Id": "2022416080",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Surprise_B\\VO_Character_Lucinia_Bark_Mood_Surprise_B",
+              "@GUID": "{F5750EB5-4B56-4DC6-8A65-B574BFEDDDF6}"
+            },
+            {
+              "@Id": "2022416081",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Surprise_C\\VO_Character_Lucinia_Bark_Mood_Surprise_C",
+              "@GUID": "{18D6B7FC-7DDD-45CC-A0D8-91683DF5F386}"
+            },
+            {
+              "@Id": "3255643398",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Think\\VO_Character_Lucinia_Bark_Mood_Think",
+              "@GUID": "{45AB2AD4-47CF-4C6E-B01F-4C02956D793B}"
+            },
+            {
+              "@Id": "2868300549",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Worry_A\\VO_Character_Lucinia_Bark_Mood_Worry_A",
+              "@GUID": "{F0B584A7-8712-4C48-9672-A8EFCB8DDFE5}"
+            },
+            {
+              "@Id": "2868300550",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Worry_B\\VO_Character_Lucinia_Bark_Mood_Worry_B",
+              "@GUID": "{F8AAA306-1E43-4ABD-B9C8-72B9E5E6B3B8}"
+            },
+            {
+              "@Id": "2868300551",
+              "@Name": "VO_Character_Lucinia_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark\\VO_Character_Lucinia_Bark_Mood_Worry_C\\VO_Character_Lucinia_Bark_Mood_Worry_C",
+              "@GUID": "{834A6502-58DC-4F42-9612-FC7BC3644E4F}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

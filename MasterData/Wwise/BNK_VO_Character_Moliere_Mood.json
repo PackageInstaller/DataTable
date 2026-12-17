@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "728389108",
+        "@GUID": "{C1E4174B-6DA2-450C-B75B-224F03D7F057}",
+        "@Language": "SFX",
+        "@Hash": "1356552386",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\BNK_VO_Character_Moliere_Mood",
+        "ShortName": "BNK_VO_Character_Moliere_Mood",
+        "Path": "BNK_VO_Character_Moliere_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1591617927",
+              "@Name": "Play_VO_Character_Moliere_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_But",
+              "@GUID": "{1F19F7DE-D374-4278-B94F-2329B7D56650}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1792949426",
+              "@Name": "Play_VO_Character_Moliere_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Bye",
+              "@GUID": "{759FA08A-DF21-41EF-8C9E-89157A2272BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "552534382",
+              "@Name": "Play_VO_Character_Moliere_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Comfort",
+              "@GUID": "{F7D75BB8-436A-483A-A870-A1850C239197}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1658875564",
+              "@Name": "Play_VO_Character_Moliere_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Cuz",
+              "@GUID": "{175AD4AF-B6C8-4C01-905C-DDB630132174}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1812433477",
+              "@Name": "Play_VO_Character_Moliere_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Echo",
+              "@GUID": "{E155B9E5-5913-412A-A38D-40FDECC37ACB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2057012633",
+              "@Name": "Play_VO_Character_Moliere_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Guess",
+              "@GUID": "{756BD98B-84EE-4257-AF77-61019E48440A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1134997458",
+              "@Name": "Play_VO_Character_Moliere_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Hello_A",
+              "@GUID": "{A44219B6-F43A-4490-AA74-6D9D39633391}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1134997457",
+              "@Name": "Play_VO_Character_Moliere_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Hello_B",
+              "@GUID": "{41ACCFA4-E287-4B2D-A2D6-FCDB14C1282A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3741690135",
+              "@Name": "Play_VO_Character_Moliere_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_HowAbout",
+              "@GUID": "{4E68BD15-2BF9-4539-9D0E-6BCC25C26F76}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4023570315",
+              "@Name": "Play_VO_Character_Moliere_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_LookThis_A",
+              "@GUID": "{C7551FFE-178B-4BE9-900A-446045898A48}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4023570312",
+              "@Name": "Play_VO_Character_Moliere_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_LookThis_B",
+              "@GUID": "{62C56E54-E57D-4273-8774-61C789DF6AE9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2721703550",
+              "@Name": "Play_VO_Character_Moliere_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Nani_A",
+              "@GUID": "{0EE735F6-EBD5-468E-8441-EFB3BDF32CF3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2721703549",
+              "@Name": "Play_VO_Character_Moliere_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Nani_B",
+              "@GUID": "{414EB61E-CCD3-4591-BE10-6F90C1660C61}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1186717471",
+              "@Name": "Play_VO_Character_Moliere_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_No",
+              "@GUID": "{8187D400-6925-41D6-AD3A-D59E9273677A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2025864634",
+              "@Name": "Play_VO_Character_Moliere_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Now",
+              "@GUID": "{F247F571-5392-4A8C-AC55-D88C50B30577}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1203495272",
+              "@Name": "Play_VO_Character_Moliere_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_OK",
+              "@GUID": "{FC7A9053-1EFB-4691-BBA1-665F1B1E3CC8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2056091722",
+              "@Name": "Play_VO_Character_Moliere_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Past_A",
+              "@GUID": "{20E4BF93-D8C7-47A5-9DA9-CE4BEF3544F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2056091721",
+              "@Name": "Play_VO_Character_Moliere_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Past_B",
+              "@GUID": "{C4949BD5-CA9C-45E5-8B4C-B2EB54B188A7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1136384728",
+              "@Name": "Play_VO_Character_Moliere_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_So",
+              "@GUID": "{BD422690-AF68-46B1-BD0F-A4E73DABC028}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2064143580",
+              "@Name": "Play_VO_Character_Moliere_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Soga",
+              "@GUID": "{7D6A9EC2-A6BF-4BC8-B4F1-EFD36DDD1621}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3759772796",
+              "@Name": "Play_VO_Character_Moliere_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_What",
+              "@GUID": "{DC50F702-B1A4-4105-954A-08B13EF8F437}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1319777555",
+              "@Name": "Play_VO_Character_Moliere_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moliere_Mood\\Play_VO_Character_Moliere_Mood_Yes",
+              "@GUID": "{EAAA9D02-BD0F-4904-B629-B49F229AB0A4}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2702618270",
+              "@Name": "VO_Character_Moliere_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_But\\VO_Character_Moliere_Mood_But",
+              "@GUID": "{B25DECFE-2E3E-472A-8347-795544CAEF80}"
+            },
+            {
+              "@Id": "2501287011",
+              "@Name": "VO_Character_Moliere_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Bye\\VO_Character_Moliere_Mood_Bye",
+              "@GUID": "{8C73EAE6-3372-4CC8-A219-DFA5C6588AC8}"
+            },
+            {
+              "@Id": "3938643283",
+              "@Name": "VO_Character_Moliere_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Comfort\\VO_Character_Moliere_Mood_Comfort",
+              "@GUID": "{AD1A3E73-30C0-4C94-8F53-9E72D9EE90DF}"
+            },
+            {
+              "@Id": "2635360893",
+              "@Name": "VO_Character_Moliere_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Cuz\\VO_Character_Moliere_Mood_Cuz",
+              "@GUID": "{769E93C2-41D7-4B57-B5E6-2DB5F789B3FD}"
+            },
+            {
+              "@Id": "1542700262",
+              "@Name": "VO_Character_Moliere_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Echo\\VO_Character_Moliere_Mood_Echo",
+              "@GUID": "{7210A932-106E-41FA-81E8-2472BC8C8D61}"
+            },
+            {
+              "@Id": "3343494576",
+              "@Name": "VO_Character_Moliere_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Guess\\VO_Character_Moliere_Mood_Guess",
+              "@GUID": "{205F0D90-C218-4C93-BF04-39B300A7866D}"
+            },
+            {
+              "@Id": "1363003011",
+              "@Name": "VO_Character_Moliere_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Hello_A\\VO_Character_Moliere_Mood_Hello_A",
+              "@GUID": "{F49C1C00-FC04-479C-989E-F47E39319AC8}"
+            },
+            {
+              "@Id": "1363003008",
+              "@Name": "VO_Character_Moliere_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Hello_B\\VO_Character_Moliere_Mood_Hello_B",
+              "@GUID": "{873A10E0-45F2-4734-93BF-D7CA4F14262A}"
+            },
+            {
+              "@Id": "1395004068",
+              "@Name": "VO_Character_Moliere_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_HowAbout\\VO_Character_Moliere_Mood_HowAbout",
+              "@GUID": "{B92C1862-4ADD-4D43-A70B-4470A6F9295A}"
+            },
+            {
+              "@Id": "3935095480",
+              "@Name": "VO_Character_Moliere_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_LookThis_A\\VO_Character_Moliere_Mood_LookThis_A",
+              "@GUID": "{38C8166A-11E1-4593-9166-A3FC75AC5F34}"
+            },
+            {
+              "@Id": "3935095483",
+              "@Name": "VO_Character_Moliere_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_LookThis_B\\VO_Character_Moliere_Mood_LookThis_B",
+              "@GUID": "{E6AB9301-8109-444C-88E1-9A4801FF5BB2}"
+            },
+            {
+              "@Id": "3641600257",
+              "@Name": "VO_Character_Moliere_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Nani_A\\VO_Character_Moliere_Mood_Nani_A",
+              "@GUID": "{1A3E6272-F11A-4BF2-9C03-D7CDB244AE41}"
+            },
+            {
+              "@Id": "3641600258",
+              "@Name": "VO_Character_Moliere_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Nani_B\\VO_Character_Moliere_Mood_Nani_B",
+              "@GUID": "{0E34766C-2AA7-4A87-82EF-0905CAE0E776}"
+            },
+            {
+              "@Id": "2479491552",
+              "@Name": "VO_Character_Moliere_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_No\\VO_Character_Moliere_Mood_No",
+              "@GUID": "{D11EB041-F3DF-48EF-8DC2-2C68157C9F71}"
+            },
+            {
+              "@Id": "2265811927",
+              "@Name": "VO_Character_Moliere_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Now\\VO_Character_Moliere_Mood_Now",
+              "@GUID": "{5165A50C-27EC-4BCD-8B71-B50F9A4EACDA}"
+            },
+            {
+              "@Id": "2462713751",
+              "@Name": "VO_Character_Moliere_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_OK\\VO_Character_Moliere_Mood_OK",
+              "@GUID": "{D028C438-6688-4C14-856C-81E961D17052}"
+            },
+            {
+              "@Id": "1383759865",
+              "@Name": "VO_Character_Moliere_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Past_A\\VO_Character_Moliere_Mood_Past_A",
+              "@GUID": "{4B04F45D-627D-4367-8C6C-AE40D25CEACD}"
+            },
+            {
+              "@Id": "1383759866",
+              "@Name": "VO_Character_Moliere_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Past_B\\VO_Character_Moliere_Mood_Past_B",
+              "@GUID": "{2EEA9E62-F55C-4172-AFE8-B51C7BF370BB}"
+            },
+            {
+              "@Id": "2261382519",
+              "@Name": "VO_Character_Moliere_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_So\\VO_Character_Moliere_Mood_So",
+              "@GUID": "{CE2B17C5-A531-4EF5-AA6A-168F1003D0C7}"
+            },
+            {
+              "@Id": "4189990103",
+              "@Name": "VO_Character_Moliere_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Soga\\VO_Character_Moliere_Mood_Soga",
+              "@GUID": "{7769C9CF-CF58-41B0-8B96-19AE4E1B0D7D}"
+            },
+            {
+              "@Id": "2375227947",
+              "@Name": "VO_Character_Moliere_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_What\\VO_Character_Moliere_Mood_What",
+              "@GUID": "{DEA4F8F2-F510-484B-8FCE-4F282BD491A4}"
+            },
+            {
+              "@Id": "2162041738",
+              "@Name": "VO_Character_Moliere_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood\\VO_Character_Moliere_Mood_Yes\\VO_Character_Moliere_Mood_Yes",
+              "@GUID": "{F43FF03F-63E7-4472-AB4C-63E1CE0C20F6}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

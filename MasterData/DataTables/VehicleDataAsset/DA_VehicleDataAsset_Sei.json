@@ -1,0 +1,267 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Sei.BP_Vehicle_Sei_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Sei_Display.BP_Vehichle_Sei_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Fish_01",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T22/Prop/SK_Metis_Fish_01.SK_Metis_Fish_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Fish_02",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T22/Prop/SK_Metis_Fish_02.SK_Metis_Fish_02",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Fish_03",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T22/Prop/SK_Metis_Fish_03.SK_Metis_Fish_03",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Fish_04",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T22/Prop/SK_Metis_Fish_04.SK_Metis_Fish_04",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T24/Model/SK_T24_Ctrl.SK_T24_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T24/Model/SK_T24.SK_T24",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": []
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T24/Model/SK_T24_Ctrl.SK_T24_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T24/Model/SK_T24.SK_T24",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_1.AM_Metis_Lobby_Motorshow_1",
+      "AdditionalMeshAnim": {
+        "Fish_01": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Fish_01_1.AM_Metis_Lobby_Motorshow_Fish_01_1",
+        "Fish_02": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Fish_02_1.AM_Metis_Lobby_Motorshow_Fish_02_1",
+        "Fish_03": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Fish_03_1.AM_Metis_Lobby_Motorshow_Fish_03_1",
+        "Fish_04": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Fish_04_1.AM_Metis_Lobby_Motorshow_Fish_04_1"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_2.AM_Metis_Lobby_Motorshow_2",
+      "AdditionalMeshAnim": {
+        "Fish_01": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Fish_01_2.AM_Metis_Lobby_Motorshow_Fish_01_2",
+        "Fish_02": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Fish_02_2.AM_Metis_Lobby_Motorshow_Fish_02_2",
+        "Fish_03": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Fish_03_2.AM_Metis_Lobby_Motorshow_Fish_03_2",
+        "Fish_04": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Fish_04_2.AM_Metis_Lobby_Motorshow_Fish_04_2"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_SpecialIdle.AM_Metis_Lobby_Motorshow_SpecialIdle",
+        "AdditionalMeshAnim": {
+          "Fish_01": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_SpecialIdle_Fish_01.AM_Metis_Lobby_Motorshow_SpecialIdle_Fish_01",
+          "Fish_02": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_SpecialIdle_Fish_02.AM_Metis_Lobby_Motorshow_SpecialIdle_Fish_02",
+          "Fish_03": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_SpecialIdle_Fish_03.AM_Metis_Lobby_Motorshow_SpecialIdle_Fish_03",
+          "Fish_04": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_SpecialIdle_Fish_04.AM_Metis_Lobby_Motorshow_SpecialIdle_Fish_04"
+        },
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Metis.SFX_System_Character_Metis"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      0.019997,
+      -0.037708,
+      -26.501694
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      -0.123222,
+      0.441956
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -60.0,
+    -1.0,
+    3.0
+  ],
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.287399,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Sei_AllAttack_VFX.LS_Sei_AllAttack_VFX"
+}

@@ -1,0 +1,2096 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.EnemyDisplayDataRow",
+  "count": 37,
+  "rows": {
+    "101001": {
+      "MonsterId": {
+        "ID": 101001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 101001
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMG4_1.T_Enemy_Card_CMG4_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          -0.0,
+          0.410057,
+          0.91206
+        ],
+        "Translation": [
+          -218.0,
+          -237.195892,
+          19.136547
+        ],
+        "Scale3D": [
+          0.697133,
+          0.697133,
+          0.697133
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/CMG4/Meshes/SK_CMG4_1.SK_CMG4_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/CMG4/Animation/AS_CMG_4_CombatIdleLoop.AS_CMG_4_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "101002": {
+      "MonsterId": {
+        "ID": 101002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 101002
+        },
+        {
+          "ID": 101006
+        },
+        {
+          "ID": 101013
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMG5_1.T_Enemy_Card_CMG5_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/CMG5/Meshes/SK_CMG5_1.SK_CMG5_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/CMG5/Animation/AS_CMG_5_CombatIdleLoop.AS_CMG_5_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "101003": {
+      "MonsterId": {
+        "ID": 101003
+      },
+      "MonsterIdList": [
+        {
+          "ID": 101003
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMG_6.T_Enemy_Card_CMG_6",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/CMG6/Meshes/SK_CMG_6.SK_CMG_6",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/CMG6/Animation/AS_CMG_6_CombatIdleLoop.AS_CMG_6_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "101004": {
+      "MonsterId": {
+        "ID": 101004
+      },
+      "MonsterIdList": [
+        {
+          "ID": 101004
+        },
+        {
+          "ID": 101005
+        },
+        {
+          "ID": 101007
+        },
+        {
+          "ID": 101008
+        },
+        {
+          "ID": 101010
+        },
+        {
+          "ID": 101011
+        },
+        {
+          "ID": 101012
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMG_3.T_Enemy_Card_CMG_3",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/CMG_3/Meshes/SK_CMG_3.SK_CMG_3",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/CMG_3/Animation/AS_CMG_3_CombatldleLoop.AS_CMG_3_CombatldleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "102001": {
+      "MonsterId": {
+        "ID": 102001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 102001
+        },
+        {
+          "ID": 102002
+        },
+        {
+          "ID": 102003
+        },
+        {
+          "ID": 102004
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_EMG_2.T_Enemy_Card_EMG_2",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/EMG_2/Meshes/SK_EMG_2.SK_EMG_2",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/EMG_2/Animation/AS_EMG_2_CombatldleLoop.AS_EMG_2_CombatldleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "103002": {
+      "MonsterId": {
+        "ID": 103002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 103001
+        },
+        {
+          "ID": 103002
+        },
+        {
+          "ID": 103003
+        },
+        {
+          "ID": 109001
+        },
+        {
+          "ID": 109002
+        },
+        {
+          "ID": 109003
+        },
+        {
+          "ID": 109004
+        },
+        {
+          "ID": 109005
+        },
+        {
+          "ID": 109006
+        },
+        {
+          "ID": 109007
+        },
+        {
+          "ID": 109008
+        },
+        {
+          "ID": 109009
+        },
+        {
+          "ID": 109010
+        },
+        {
+          "ID": 109011
+        },
+        {
+          "ID": 109012
+        },
+        {
+          "ID": 109017
+        },
+        {
+          "ID": 109018
+        },
+        {
+          "ID": 109019
+        },
+        {
+          "ID": 109020
+        },
+        {
+          "ID": 109021
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_BossMaze.T_Enemy_Card_BossMaze",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/Boss_Maze/Meshes/SK_Boss_Maze.SK_Boss_Maze",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/Boss_Maze/Animation/AS_Boss_Maze_CombatIdleLoop.AS_Boss_Maze_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "/Game/SMG/Art/Character/Enemy/Generic/Boss_Maze/Animation/AS_Boss_Maze_Skill01_Summon.AS_Boss_Maze_Skill01_Summon",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "/Game/SMG/Art/Character/Enemy/Generic/Boss_Maze/Animation/AS_Boss_Maze_Skill01_Summon.AS_Boss_Maze_Skill01_Summon",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "111002": {
+      "MonsterId": {
+        "ID": 111002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 111002
+        },
+        {
+          "ID": 111009
+        },
+        {
+          "ID": 111008
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMS_4.T_Enemy_Card_CMS_4",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/SeaMonsters/CMS_4/Meshes/SK_CMS_4.SK_CMS_4",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/CMS_4/Animation/AS_CMS_4_CombatIdleLoop.AS_CMS_4_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "111003": {
+      "MonsterId": {
+        "ID": 111003
+      },
+      "MonsterIdList": [
+        {
+          "ID": 111003
+        },
+        {
+          "ID": 111010
+        },
+        {
+          "ID": 111001
+        },
+        {
+          "ID": 111011
+        },
+        {
+          "ID": 111022
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMG_Gnd_1.T_Enemy_Card_CMG_Gnd_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/SeaMonsters/CMS_Gnd_1/Meshes/SK_CMS_Gnd_1.SK_CMS_Gnd_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/CMS_Gnd_1/Animation/AS_CMS_Gnd_1_move.AS_CMS_Gnd_1_move",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "111004": {
+      "MonsterId": {
+        "ID": 111004
+      },
+      "MonsterIdList": [
+        {
+          "ID": 111004
+        },
+        {
+          "ID": 111012
+        },
+        {
+          "ID": 111016
+        },
+        {
+          "ID": 111026
+        },
+        {
+          "ID": 111017
+        },
+        {
+          "ID": 111027
+        },
+        {
+          "ID": 111019
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMG_2.T_Enemy_Card_CMG_2",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/CMG_2/Meshes/SK_CMG_2.SK_CMG_2",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/CMG_2/Animation/AS_CMG_2_Idle.AS_CMG_2_Idle",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "111005": {
+      "MonsterId": {
+        "ID": 111005
+      },
+      "MonsterIdList": [
+        {
+          "ID": 111005
+        },
+        {
+          "ID": 111013
+        },
+        {
+          "ID": 111007
+        },
+        {
+          "ID": 111020
+        },
+        {
+          "ID": 111028
+        },
+        {
+          "ID": 111015
+        },
+        {
+          "ID": 111025
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMG_1.T_Enemy_Card_CMG_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/CMG_1/Meshes/SK_CMG_1.SK_CMG_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/CMG_1/Animation/AS_CMG_1_move.AS_CMG_1_move",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "111006": {
+      "MonsterId": {
+        "ID": 111006
+      },
+      "MonsterIdList": [
+        {
+          "ID": 111006
+        },
+        {
+          "ID": 111014
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMS_5.T_Enemy_Card_CMS_5",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/SeaMonsters/CMS_5/Meshes/SK_CMS_5.SK_CMS_5",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/CMS_5/Animation/AS_CMS_5_CombatIdleLoop.AS_CMS_5_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "112001": {
+      "MonsterId": {
+        "ID": 112001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 112001
+        },
+        {
+          "ID": 112004
+        },
+        {
+          "ID": 112007
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_EMS_3.T_Enemy_Card_EMS_3",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/SeaMonsters/EMS_3/Meshes/SK_EMS_3.SK_EMS_3",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/EMS_3/Animation/AS_EMS_3_Move.AS_EMS_3_Move",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "112002": {
+      "MonsterId": {
+        "ID": 112002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 112002
+        },
+        {
+          "ID": 112005
+        },
+        {
+          "ID": 112008
+        },
+        {
+          "ID": 112009
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_EMS_3_Break.T_Enemy_Card_EMS_3_Break",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/SeaMonsters/EMS_4/Meshes/SK_EMS_4.SK_EMS_4",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/EMS_3/Animation/AS_EMS_3_Move.AS_EMS_3_Move",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "113013": {
+      "MonsterId": {
+        "ID": 113013
+      },
+      "MonsterIdList": [
+        {
+          "ID": 113013
+        },
+        {
+          "ID": 112003
+        },
+        {
+          "ID": 113008
+        },
+        {
+          "ID": 113007
+        },
+        {
+          "ID": 113088
+        },
+        {
+          "ID": 112006
+        },
+        {
+          "ID": 112010
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_EMG_1.T_Enemy_Card_EMG_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Generic/EMG_1/Meshes/SK_EMG_1.SK_EMG_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Generic/EMG_1/Animation/AS_EMG_1_Move.AS_EMG_1_Move",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "113003": {
+      "MonsterId": {
+        "ID": 113003
+      },
+      "MonsterIdList": [
+        {
+          "ID": 113009
+        },
+        {
+          "ID": 113003
+        },
+        {
+          "ID": 113902
+        },
+        {
+          "ID": 113011
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_Miniboss_Gnd_1.T_Enemy_Card_Miniboss_Gnd_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/SeaMonsters/Miniboss_Gnd_1/Meshes/SK_Miniboss_Gnd_1_New.SK_Miniboss_Gnd_1_New",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/Miniboss_Gnd_1/Animation/AS_Miniboss_Gnd_1_CombatIdle.AS_Miniboss_Gnd_1_CombatIdle",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "113002": {
+      "MonsterId": {
+        "ID": 113002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 113004
+        },
+        {
+          "ID": 113010
+        },
+        {
+          "ID": 113002
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_Miniboss_Gnd_2.T_Enemy_Card_Miniboss_Gnd_2",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/SeaMonsters/Miniboss_Gnd_1/Meshes/SK_Miniboss_Gnd_1_New.SK_Miniboss_Gnd_1_New",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/Miniboss_Gnd_1/Animation/AS_Miniboss_Gnd_1_CombatIdle.AS_Miniboss_Gnd_1_CombatIdle",
+      "AnimSet": {
+        "EnterAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/Miniboss_Gnd_2/Animation/AS_Miniboss_Gnd_2_Skill05_GroupAccelerate.AS_Miniboss_Gnd_2_Skill05_GroupAccelerate",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/Miniboss_Gnd_2/Animation/AS_Miniboss_Gnd_2_Skill05_GroupAccelerate.AS_Miniboss_Gnd_2_Skill05_GroupAccelerate",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": [
+          {
+            "IdleAnim": "/Game/SMG/Art/Character/Enemy/SeaMonsters/Miniboss_Gnd_2/Animation/AS_Miniboss_Gnd_2_Skill05_GroupAccelerate.AS_Miniboss_Gnd_2_Skill05_GroupAccelerate",
+            "AdditionalSkeletonAnims": []
+          }
+        ]
+      }
+    },
+    "121001": {
+      "MonsterId": {
+        "ID": 121001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 121001
+        },
+        {
+          "ID": 121009
+        },
+        {
+          "ID": 121012
+        },
+        {
+          "ID": 121015
+        },
+        {
+          "ID": 121019
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMSCH_GND_3.T_Enemy_Card_CMSCH_GND_3",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/School/CMSCH_GND_3/Meshes/SK_CMSCH_GND_3.SK_CMSCH_GND_3",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/School/CMSCH_GND_3/Animation/AS_CMSCH_GND_3_CombatIdleLoop.AS_CMSCH_GND_3_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "121002": {
+      "MonsterId": {
+        "ID": 121002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 121002
+        },
+        {
+          "ID": 121013
+        },
+        {
+          "ID": 121008
+        },
+        {
+          "ID": 121011
+        },
+        {
+          "ID": 121016
+        },
+        {
+          "ID": 121021
+        },
+        {
+          "ID": 121022
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMSCH2.T_Enemy_Card_CMSCH2",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/School/CMSCH2/SK_CMSCH2.SK_CMSCH2",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/School/CMSCH2/Animation/AS_CMSCH2_CombatIdle.AS_CMSCH2_CombatIdle",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "121003": {
+      "MonsterId": {
+        "ID": 121003
+      },
+      "MonsterIdList": [
+        {
+          "ID": 121003
+        },
+        {
+          "ID": 121014
+        },
+        {
+          "ID": 121007
+        },
+        {
+          "ID": 121010
+        },
+        {
+          "ID": 121017
+        },
+        {
+          "ID": 121018
+        },
+        {
+          "ID": 121023
+        },
+        {
+          "ID": 121025
+        },
+        {
+          "ID": 121028
+        },
+        {
+          "ID": 121903
+        },
+        {
+          "ID": 121091
+        },
+        {
+          "ID": 121092
+        },
+        {
+          "ID": 121093
+        },
+        {
+          "ID": 121094
+        },
+        {
+          "ID": 121095
+        },
+        {
+          "ID": 121096
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMSCH1.T_Enemy_Card_CMSCH1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/School/CMSCH1/Meshes/SK_CMSCH1.SK_CMSCH1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/School/CMSCH1/Animation/AS_CMSCH1_1_CombatldleLoop.AS_CMSCH1_1_CombatldleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "121004": {
+      "MonsterId": {
+        "ID": 121004
+      },
+      "MonsterIdList": [
+        {
+          "ID": 121004
+        },
+        {
+          "ID": 121005
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMSCH5.T_Enemy_Card_CMSCH5",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/School/CMSCH5/Meshes/SK_CMSCH5.SK_CMSCH5",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/School/CMSCH5/Animation/AS_CMSCH5_CombatIdleLoop.AS_CMSCH5_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "121006": {
+      "MonsterId": {
+        "ID": 121006
+      },
+      "MonsterIdList": [
+        {
+          "ID": 121006
+        },
+        {
+          "ID": 121020
+        },
+        {
+          "ID": 121026
+        },
+        {
+          "ID": 121029
+        },
+        {
+          "ID": 122099
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMSCH_4.T_Enemy_Card_CMSCH_4",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/School/CMSCH_4/Meshes/SK_CMSCH_4.SK_CMSCH_4",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/School/CMSCH_4/Animation/AS_CMSCH_4_CombatldleLoop.AS_CMSCH_4_CombatldleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "123099": {
+      "MonsterId": {
+        "ID": 123099
+      },
+      "MonsterIdList": [
+        {
+          "ID": 123099
+        },
+        {
+          "ID": 122005
+        },
+        {
+          "ID": 122901
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_EMSCH2_1.T_Enemy_Card_EMSCH2_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/School/EMSCH2/Meshes/SK_EMSCH2_1.SK_EMSCH2_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/School/EMSCH2/Animation/AS_EMSCH2_CombatIdleLoop.AS_EMSCH2_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "122002": {
+      "MonsterId": {
+        "ID": 122002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 122002
+        },
+        {
+          "ID": 122003
+        },
+        {
+          "ID": 122006
+        },
+        {
+          "ID": 122007
+        },
+        {
+          "ID": 122902
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_EMSCH1.T_Enemy_Card_EMSCH1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/School/EMSCH1/Meshes/SK_EMSCH1.SK_EMSCH1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/School/EMSCH1/Animation/AS_EMSCH_1_CombatldleLoop.AS_EMSCH_1_CombatldleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "123001": {
+      "MonsterId": {
+        "ID": 123001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 123001
+        },
+        {
+          "ID": 123002
+        },
+        {
+          "ID": 123004
+        },
+        {
+          "ID": 123901
+        },
+        {
+          "ID": 123003
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_MainBoss.T_Enemy_Card_MainBoss",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/School/Boss_Praefectus/Meshes/SK_Boss_Praefectus.SK_Boss_Praefectus",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/School/Boss_Praefectus/Animation/AS_Boss_Praefectus_CombatIdleLoop_Intact.AS_Boss_Praefectus_CombatIdleLoop_Intact",
+      "AnimSet": {
+        "EnterAnim": "/Game/SMG/Art/Character/Enemy/School/Boss_Praefectus/Animation/AS_Boss_Praefectus_3D_Happy_02.AS_Boss_Praefectus_3D_Happy_02",
+        "EnterAdditionalAnims": [
+          {
+            "SkeletonName": "SK_Boss_Face",
+            "Anim": "/Game/SMG/Art/Character/Enemy/School/Boss_Praefectus/Animation/AS_Boss_Praefectus_3D_Happy_01_BossRush_Face.AS_Boss_Praefectus_3D_Happy_01_BossRush_Face"
+          }
+        ],
+        "ExitAnim": "/Game/SMG/Art/Character/Enemy/School/Boss_Praefectus/Animation/AS_Boss_Praefectus_3D_Happy_02.AS_Boss_Praefectus_3D_Happy_02",
+        "ExitAdditionalAnims": [
+          {
+            "SkeletonName": "SK_Boss_Face",
+            "Anim": "/Game/SMG/Art/Character/Enemy/School/Boss_Praefectus/Animation/AS_Boss_Praefectus_3D_Happy_01_BossRush_Face.AS_Boss_Praefectus_3D_Happy_01_BossRush_Face"
+          }
+        ],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "131001": {
+      "MonsterId": {
+        "ID": 131001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 131001
+        },
+        {
+          "ID": 131008
+        },
+        {
+          "ID": 131009
+        },
+        {
+          "ID": 131010
+        },
+        {
+          "ID": 131013
+        },
+        {
+          "ID": 131014
+        },
+        {
+          "ID": 131015
+        },
+        {
+          "ID": 131016
+        },
+        {
+          "ID": 131017
+        },
+        {
+          "ID": 991011
+        },
+        {
+          "ID": 991031
+        },
+        {
+          "ID": 131901
+        },
+        {
+          "ID": 131018
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMGB_1.T_Enemy_Card_CMGB_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/CMGB_1/Meshes/SK_CMGB_1.SK_CMGB_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/CMGB_1/Animation/AS_CMGB_1_CombatIdleLoop.AS_CMGB_1_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "131002": {
+      "MonsterId": {
+        "ID": 131002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 131002
+        },
+        {
+          "ID": 131007
+        },
+        {
+          "ID": 131011
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMGB_2.T_Enemy_Card_CMGB_2",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/CMGB_2/Meshes/SK_CMGB_2.SK_CMGB_2",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/CMGB_2/Animation/AS_CMGB_2_CombatIdleLoop.AS_CMGB_2_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "131003": {
+      "MonsterId": {
+        "ID": 131003
+      },
+      "MonsterIdList": [
+        {
+          "ID": 131003
+        },
+        {
+          "ID": 131012
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMGB_3.T_Enemy_Card_CMGB_3",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/CMGB_3/Meshes/SK_CMGB_3.SK_CMGB_3",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/CMGB_3/Animation/AS_CMGB_3_CombatIdleLoop.AS_CMGB_3_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "131004": {
+      "MonsterId": {
+        "ID": 131004
+      },
+      "MonsterIdList": [
+        {
+          "ID": 131004
+        },
+        {
+          "ID": 131013
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMGB_4.T_Enemy_Card_CMGB_4",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/CMGB_4/Meshes/SK_CMGB_4.SK_CMGB_4",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/CMGB_4/Animation/AS_CMGB_4_CombatIdleLoop.AS_CMGB_4_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "131005": {
+      "MonsterId": {
+        "ID": 131005
+      },
+      "MonsterIdList": [
+        {
+          "ID": 131005
+        },
+        {
+          "ID": 991012
+        },
+        {
+          "ID": 131905
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMGB_5.T_Enemy_Card_CMGB_5",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/CMGB_5/Meshes/SK_CMGB_5.SK_CMGB_5",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/CMGB_5/Animation/AS_CMGB_5_CombatIdleLoop.AS_CMGB_5_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "131006": {
+      "MonsterId": {
+        "ID": 131006
+      },
+      "MonsterIdList": [
+        {
+          "ID": 131006
+        },
+        {
+          "ID": 991013
+        },
+        {
+          "ID": 131906
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMGB_6.T_Enemy_Card_CMGB_6",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/CMGB_6/Meshes/SK_CMGB_6.SK_CMGB_6",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/CMGB_6/Animation/AS_CMGB_6_CombatIdleLoop.AS_CMGB_6_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "132001": {
+      "MonsterId": {
+        "ID": 132001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 132001
+        },
+        {
+          "ID": 132003
+        },
+        {
+          "ID": 992001
+        },
+        {
+          "ID": 132901
+        },
+        {
+          "ID": 132005
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_EMGB_1.T_Enemy_Card_EMGB_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/EMGB_1/Meshes/SK_EMGB_1.SK_EMGB_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/EMGB_1/Animation/AS_EMGB_1_CombatIdleLoop.AS_EMGB_1_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "133012": {
+      "MonsterId": {
+        "ID": 133012
+      },
+      "MonsterIdList": [
+        {
+          "ID": 133012
+        },
+        {
+          "ID": 132004
+        },
+        {
+          "ID": 992002
+        },
+        {
+          "ID": 132902
+        },
+        {
+          "ID": 132006
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_EMGB_2.T_Enemy_Card_EMGB_2",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/EMGB_2/Meshes/SK_EMGB_2.SK_EMGB_2",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/EMGB_2/Animation/AS_EMGB_2_CombatIdleLoop_BR.AS_EMGB_2_CombatIdleLoop_BR",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "133001": {
+      "MonsterId": {
+        "ID": 133001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 133001
+        },
+        {
+          "ID": 133002
+        },
+        {
+          "ID": 133013
+        },
+        {
+          "ID": 993001
+        },
+        {
+          "ID": 993002
+        },
+        {
+          "ID": 993003
+        },
+        {
+          "ID": 993013
+        },
+        {
+          "ID": 133901
+        },
+        {
+          "ID": 133902
+        },
+        {
+          "ID": 133903
+        },
+        {
+          "ID": 133008
+        },
+        {
+          "ID": 133009
+        },
+        {
+          "ID": 133010
+        },
+        {
+          "ID": 133004
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_BossMolia_V3.T_Enemy_Card_BossMolia_V3",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Band/BossMolia/Meshes/SK_BossMolia.SK_BossMolia",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Band/BossMolia/Animation/AS_BossMolia_V1_Idle.AS_BossMolia_V1_Idle",
+      "AnimSet": {
+        "EnterAnim": "/Game/SMG/Art/Character/Enemy/Band/BossMolia/Animation/AS_BossMolia_V3_Skill02.AS_BossMolia_V3_Skill02",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "/Game/SMG/Art/Character/Enemy/Band/BossMolia/Animation/AS_BossMolia_V3_Skill02.AS_BossMolia_V3_Skill02",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": [
+          {
+            "IdleAnim": "/Game/SMG/Art/Character/Enemy/Band/BossMolia/Animation/AS_BossMolia_V3_Skill02.AS_BossMolia_V3_Skill02",
+            "AdditionalSkeletonAnims": []
+          }
+        ]
+      }
+    },
+    "141001": {
+      "MonsterId": {
+        "ID": 141001
+      },
+      "MonsterIdList": [
+        {
+          "ID": 141001
+        },
+        {
+          "ID": 141101
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMCR_1.T_Enemy_Card_CMCR_1",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Cycle/CMCR_1/Meshes/SK_CMCR_1.SK_CMCR_1",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Cycle/CMCR_1/Animation/AS_CMCR_1_CombatIdleLoop.AS_CMCR_1_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "141002": {
+      "MonsterId": {
+        "ID": 141002
+      },
+      "MonsterIdList": [
+        {
+          "ID": 141002
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMCR_2.T_Enemy_Card_CMCR_2",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Cycle/CMCR_2/Meshes/SK_CMCR_2.SK_CMCR_2",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Cycle/CMCR_2/Animation/AS_CMCR_2_CombatIdleLoop.AS_CMCR_2_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "141003": {
+      "MonsterId": {
+        "ID": 141003
+      },
+      "MonsterIdList": [
+        {
+          "ID": 141003
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMCR_3.T_Enemy_Card_CMCR_3",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Cycle/CMCR_3/Meshes/SK_CMCR_3.SK_CMCR_3",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Cycle/CMCR_3/Animation/AS_CMCR_3_CombatIdleLoop.AS_CMCR_3_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    },
+    "141004": {
+      "MonsterId": {
+        "ID": 141004
+      },
+      "MonsterIdList": [
+        {
+          "ID": 141004
+        }
+      ],
+      "FindPlaceId": {
+        "ID": 0
+      },
+      "OuterMonsterIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Enemy/Moster_Card/T_Enemy_Card_CMCR_4.T_Enemy_Card_CMCR_4",
+      "CustomTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "bManualEdit": false,
+      "SkeletalMesh": "/Game/SMG/Art/Character/Enemy/Cycle/CMCR_4/Meshes/SK_CMCR_4.SK_CMCR_4",
+      "DefaultAnim": "/Game/SMG/Art/Character/Enemy/Cycle/CMCR_4/Animation/AS_CMCR_4_CombatIdleLoop.AS_CMCR_4_CombatIdleLoop",
+      "AnimSet": {
+        "EnterAnim": "None",
+        "EnterAdditionalAnims": [],
+        "ExitAnim": "None",
+        "ExitAdditionalAnims": [],
+        "MinInterval": 10.0,
+        "MaxInterval": 15.0,
+        "IdleAnimSets": []
+      }
+    }
+  }
+}

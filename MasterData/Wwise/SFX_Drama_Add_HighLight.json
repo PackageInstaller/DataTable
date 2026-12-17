@@ -1,0 +1,2340 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3261376927",
+        "@GUID": "{77AA7513-CD1B-4FA0-9785-A77430142D62}",
+        "@Language": "SFX",
+        "@Hash": "2219141357",
+        "ObjectPath": "\\SoundBanks\\SFX_Drama\\SFX_Drama_Add_HighLight",
+        "ShortName": "SFX_Drama_Add_HighLight",
+        "Path": "SFX_Drama_Add_HighLight.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2386252885",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0000_Amb",
+              "@GUID": "{B3B790A0-547F-49D7-AC60-32E2D6B7912C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "17.326229",
+              "@DurationMax": "17.326229",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "171056291",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0000_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3833841277",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0010_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0010_FoleyCloth",
+              "@GUID": "{06CFA08D-0095-494F-B9C7-7DCF88AFB143}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.305375",
+              "@DurationMax": "2.305375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "77063592",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0010_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0010_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2648213718",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0034_BubbleToy",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0034_BubbleToy",
+              "@GUID": "{383027AB-470D-4ADB-B358-CDD11BBA11BB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.038563",
+              "@DurationMax": "1.038563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "201075553",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0034_BubbleToy.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0034_BubbleToy_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3967337873",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0292_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0292_FoleyCloth",
+              "@GUID": "{6DDD05C5-40A5-4966-9C17-7DB43265E4DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.595833",
+              "@DurationMax": "0.595833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1005980998",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0292_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0292_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3725270292",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0357_Grab",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0357_Grab",
+              "@GUID": "{27FBAD70-6870-4B14-BB47-773ADF010B26}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.102708",
+              "@DurationMax": "0.102708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "188258271",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0357_Grab.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0357_Grab_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "404994075",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0399_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0399_FoleyCloth",
+              "@GUID": "{071B6811-FCF0-44D5-A079-6CE4D1C3EB59}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.316709",
+              "@DurationMax": "4.316709",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "817807356",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0399_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0399_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1801034947",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0491_Bubble",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0491_Bubble",
+              "@GUID": "{A27BF70D-AB1C-4124-A22F-A3C5A17D9317}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.943875",
+              "@DurationMax": "3.943875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "279659602",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0491_Bubble.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0491_Bubble_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3759736009",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0814_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0814_FoleyCloth",
+              "@GUID": "{2CD2BC55-FB53-4193-9ACE-E76BA028A119}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.772958",
+              "@DurationMax": "0.772958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "400158839",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0814_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0814_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "49830684",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_0945_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_0945_FoleyCloth",
+              "@GUID": "{1418F7D3-7CF5-4633-A8F4-2571FDDD7684}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.748688",
+              "@DurationMax": "2.748688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "670419318",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0945_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_0945_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "815512308",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_1223_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_1223_FoleyCloth",
+              "@GUID": "{EE801E44-84A8-43E5-956A-B10D5B2FB95A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.377875",
+              "@DurationMax": "2.377875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "302338035",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1223_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1223_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1354372989",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_1256_Grab",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_1256_Grab",
+              "@GUID": "{F66745BA-358A-42C6-A031-4DA500E094C5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.107208",
+              "@DurationMax": "0.107208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "734824881",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1256_Grab.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1256_Grab_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1797690005",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_1346_BubbleToy",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_1346_BubbleToy",
+              "@GUID": "{E0878D77-DEFE-4F4D-B0F3-C0D1A7960BC6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.098083",
+              "@DurationMax": "1.098083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "196204575",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1346_BubbleToy.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1346_BubbleToy_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2348990068",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_1564_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_1564_FoleyCloth",
+              "@GUID": "{EADAF615-CBA4-4CC3-98E6-BEF862CC6345}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.568021",
+              "@DurationMax": "1.568021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "974898883",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1564_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1564_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "762969947",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_1726_AmbLoop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_1726_AmbLoop",
+              "@GUID": "{CEA8B5E7-1216-43AE-8720-E566594852BE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "763251136",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1726_AmbLoop.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_1726_AmbLoop_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3040394426",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_2030_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_2030_Amb",
+              "@GUID": "{65D64B73-3BBB-4B28-BFA1-99B9DAA8F633}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.147792",
+              "@DurationMax": "4.147792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1040297096",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_2030_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_2030_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2579628051",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_2123_Bubble",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_2123_Bubble",
+              "@GUID": "{F54AB157-8F58-41F6-87DD-1D5FDB0F927D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.593167",
+              "@DurationMax": "2.593167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "452130381",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_2123_Bubble.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_2123_Bubble_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1637537979",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104113_2168_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104113_2168_FoleyCloth",
+              "@GUID": "{58F70212-1F07-4F59-8CF9-9A2C142BDC6E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.766729",
+              "@DurationMax": "2.766729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "963389992",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_2168_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104113_2168_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "335051894",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0000_Amb",
+              "@GUID": "{C680C1CC-8E74-4876-B524-2AE86FDD7B26}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "33.318188",
+              "@DurationMax": "33.318188",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "120789897",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0000_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2929739712",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0013_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0013_Whoosh",
+              "@GUID": "{FCE48019-F189-464B-856E-2B894D686B24}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.754521",
+              "@DurationMax": "1.754521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "940090913",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0013_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0013_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3045618681",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0226_FoelyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0226_FoelyCloth",
+              "@GUID": "{B44B0B78-EE8A-4774-BA8E-950B3146DD04}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.835438",
+              "@DurationMax": "1.835438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "558445057",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0226_FoelyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0226_FoelyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "86062783",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0423_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0423_Whoosh",
+              "@GUID": "{7D99EDEA-F996-4D4B-8F06-AAF915E0B635}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.526729",
+              "@DurationMax": "2.526729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "866105963",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0423_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0423_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3854053412",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0545_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0545_Whoosh",
+              "@GUID": "{DF3B6904-24B4-4BF3-8E33-5E13B7DCDB09}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.838562",
+              "@DurationMax": "1.838562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "274462461",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0545_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0545_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1914523929",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0637_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0637_FoleyCloth",
+              "@GUID": "{DF5B78B8-6A94-4989-BB4A-F9EA33CA3E0B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.872563",
+              "@DurationMax": "1.872563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "191984516",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0637_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0637_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1215804945",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0915_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0915_Whoosh",
+              "@GUID": "{F7A9ED65-5276-4F52-BDAC-CE0AEBA3A98A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.37825",
+              "@DurationMax": "1.37825",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "676083094",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0915_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0915_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1687851300",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0976_Fire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0976_Fire",
+              "@GUID": "{B9E01789-8E59-4348-AEA0-02346C4C1F44}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.809542",
+              "@DurationMax": "3.809542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "677962932",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0976_Fire.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0976_Fire_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4029685397",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_0985_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_0985_FoleyCloth",
+              "@GUID": "{89E5B329-D817-4082-9FCB-1E5EAFFB2AB3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.693313",
+              "@DurationMax": "1.693313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "630070596",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0985_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_0985_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2227583453",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_1328_Transition",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_1328_Transition",
+              "@GUID": "{CD443288-A657-4B2E-B00C-782C053B9DDB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.969354",
+              "@DurationMax": "3.969354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "135130387",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1328_Transition.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1328_Transition_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1036281328",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_1383_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_1383_FoleyCloth",
+              "@GUID": "{7851C38D-6BC1-4CA1-B614-0F6C06999D24}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.585792",
+              "@DurationMax": "0.585792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "353169639",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1383_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1383_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3955034763",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_1399_Earthquake",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_1399_Earthquake",
+              "@GUID": "{A4D3CC4A-EE86-4E52-BC67-9CD59969D704}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.03225",
+              "@DurationMax": "6.03225",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "816185636",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1399_Earthquake.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1399_Earthquake_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2804960508",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_1403_WristWrestling",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_1403_WristWrestling",
+              "@GUID": "{6160CE19-9C00-4BBF-8AB7-6F435DD64B8F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.032417",
+              "@DurationMax": "7.032417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "54294734",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1403_WristWrestling.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1403_WristWrestling_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2034565955",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_1661_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_1661_FoleyCloth",
+              "@GUID": "{DC76BBCD-6AC5-4B24-9E4A-F15799BE43AD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.519042",
+              "@DurationMax": "0.519042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "164735879",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1661_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1661_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3171927777",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_1923_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_1923_Whoosh",
+              "@GUID": "{23992401-B9F5-448D-8E15-7169667D194F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.466938",
+              "@DurationMax": "2.466938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "242135722",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1923_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1923_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "981761907",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_1926_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_1926_FoleyCloth",
+              "@GUID": "{BF3FE126-61C0-4692-A503-DCB93862EF49}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.266708",
+              "@DurationMax": "1.266708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "245330861",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1926_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_1926_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2327623920",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2033_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2033_Whoosh",
+              "@GUID": "{C6DA263A-2786-4546-828D-1902C41AF99E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.109354",
+              "@DurationMax": "1.109354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "960682751",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2033_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2033_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4202610868",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2078_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2078_FoleyCloth",
+              "@GUID": "{9748637A-E7EA-4FB0-BCE0-C4DFBAFD69E6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.467458",
+              "@DurationMax": "0.467458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1049926059",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2078_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2078_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "810286794",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2133_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2133_FoleyCloth",
+              "@GUID": "{4B3FB7D8-3890-4957-B4B3-E19A63430F35}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.856938",
+              "@DurationMax": "1.856938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "799948063",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2133_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2133_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1366562059",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2180_Cartoon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2180_Cartoon",
+              "@GUID": "{AD22BB33-0E5C-4F39-84EF-EE299A28E42A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.906563",
+              "@DurationMax": "2.906563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "219074664",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2180_Cartoon.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2180_Cartoon_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "135788575",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2325_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2325_FoleyCloth",
+              "@GUID": "{4C167273-1705-415A-AEFA-5B9F9F3DFED4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.885354",
+              "@DurationMax": "1.885354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "438911477",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2325_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2325_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "756779747",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2407_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2407_Whoosh",
+              "@GUID": "{8418DEAC-8D71-4903-B449-BE12C56F623C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.483188",
+              "@DurationMax": "1.483188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "109799892",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2407_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2407_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1853024499",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2574_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2574_FoleyCloth",
+              "@GUID": "{7F6BC01A-BB18-4EB1-83E8-DD304DD1FCB8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.258687",
+              "@DurationMax": "1.258687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "623640841",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2574_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2574_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2289002197",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2593_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2593_Whoosh",
+              "@GUID": "{32E66246-68A5-4933-AE10-1E3DFD2BF8D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.397333",
+              "@DurationMax": "1.397333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "517782269",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2593_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2593_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2680403337",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2785_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2785_FoleyCloth",
+              "@GUID": "{840DD94D-81A6-4898-82C8-A60FBF09307D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.65525",
+              "@DurationMax": "2.65525",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "204714606",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2785_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2785_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "572056296",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2833_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2833_Whoosh",
+              "@GUID": "{9863946C-B840-4CFB-B532-2E7FE54B6566}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.237354",
+              "@DurationMax": "1.237354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "219495914",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2833_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2833_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "883562408",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2910_Whoosh",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2910_Whoosh",
+              "@GUID": "{9AD196D9-CD16-44A4-9AB0-CDBD27811B49}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.381333",
+              "@DurationMax": "1.381333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "554841726",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2910_Whoosh.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2910_Whoosh_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "634251741",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_2918_Bell",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_2918_Bell",
+              "@GUID": "{1A1D3ECD-2DC2-4ADE-83EF-F4A4CE4DC0B6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.747833",
+              "@DurationMax": "1.747833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "443325579",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2918_Bell.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_2918_Bell_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "48284772",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_3082_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_3082_FoleyCloth",
+              "@GUID": "{B7884F2B-6815-40EA-9CE4-636725B79258}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.369208",
+              "@DurationMax": "2.369208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "642809733",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_3082_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_3082_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1433842219",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104123_3150_Cartoon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104123_3150_Cartoon",
+              "@GUID": "{52223FF5-BCF0-4665-A1CD-58D1525D7634}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.715812",
+              "@DurationMax": "1.715812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "152873080",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_3150_Cartoon.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104123_3150_Cartoon_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1059081676",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_0000_Amb",
+              "@GUID": "{ADF0D2D1-4C5F-42D3-9E4B-FFF6DC4CC170}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "39.063438",
+              "@DurationMax": "39.063438",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "997669550",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0000_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3125554933",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_0005_Footstep",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_0005_Footstep",
+              "@GUID": "{60143E97-FA72-40DD-854E-6B6A974CE6F5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.955271",
+              "@DurationMax": "2.955271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "515075470",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0005_Footstep.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0005_Footstep_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2468060573",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_0217_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_0217_FoleyCloth",
+              "@GUID": "{3367CDE4-DC58-414B-A012-17C63F296C16}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.89175",
+              "@DurationMax": "2.89175",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "183014534",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0217_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0217_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "900118914",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_0537_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_0537_FoleyCloth",
+              "@GUID": "{11E68127-AE2C-4A7C-8C32-B43C2111D7FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.638083",
+              "@DurationMax": "1.638083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "893938695",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0537_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0537_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1544331734",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_0744_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_0744_FoleyCloth",
+              "@GUID": "{E61B0EAB-E941-430E-8824-11952AC0677F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.546687",
+              "@DurationMax": "1.546687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "480552188",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0744_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_0744_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1269499845",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_1009_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_1009_FoleyCloth",
+              "@GUID": "{85A1CCB8-EBEF-4CFD-9D62-A74D65E41FCF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.715833",
+              "@DurationMax": "1.715833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "156955745",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1009_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1009_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3763530164",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_1442_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_1442_FoleyCloth",
+              "@GUID": "{96F1C556-327B-4967-AFE8-66238F602267}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.879771",
+              "@DurationMax": "0.879771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "795039575",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1442_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1442_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "404673816",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_1554_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_1554_FoleyCloth",
+              "@GUID": "{9A8816B4-7192-4F95-BE03-0D8D565ECFDF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.981479",
+              "@DurationMax": "0.981479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "619512730",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1554_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1554_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3342757801",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_1690_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_1690_FoleyCloth",
+              "@GUID": "{E43E5277-DDA0-4BBE-A667-5C87D5B44490}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.03975",
+              "@DurationMax": "1.03975",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "186691940",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1690_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1690_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1609017307",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_1831_Footstep",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_1831_Footstep",
+              "@GUID": "{1025B62B-F8E7-41D4-B754-165CDAF9506D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.947062",
+              "@DurationMax": "0.947062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "610771645",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1831_Footstep.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1831_Footstep_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2272055155",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_1858_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_1858_FoleyCloth",
+              "@GUID": "{EA0F5843-CBC7-46C9-9341-000B8015A53E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.507042",
+              "@DurationMax": "2.507042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "628981918",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1858_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_1858_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "828583778",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_2188_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_2188_FoleyCloth",
+              "@GUID": "{1233B62B-51EC-4E5D-943A-FF0758BA8D8F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.142396",
+              "@DurationMax": "3.142396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "775827552",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_2188_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_2188_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "634151989",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_2447_Footstep",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_2447_Footstep",
+              "@GUID": "{73213E9B-6218-43E0-B591-C92988782F40}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.372188",
+              "@DurationMax": "2.372188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "221620002",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_2447_Footstep.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_2447_Footstep_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "524904127",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_2587_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_2587_FoleyCloth",
+              "@GUID": "{5BDCF242-E391-40B8-A96B-1D0AF2937F7B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.373271",
+              "@DurationMax": "2.373271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "729315831",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_2587_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_2587_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2921964241",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_2952_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_2952_FoleyCloth",
+              "@GUID": "{0CEF6483-BB2C-4769-8A3C-DAAB954BF9B4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.340437",
+              "@DurationMax": "2.340437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1034620309",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_2952_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_2952_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "729523418",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_3226_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_3226_FoleyCloth",
+              "@GUID": "{E0CD4373-A6B9-4C3E-93D6-680B4C0C0786}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.466271",
+              "@DurationMax": "1.466271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "156392846",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3226_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3226_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1345874102",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_3565_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_3565_FoleyCloth",
+              "@GUID": "{BE9453BB-F4A8-40C8-A5ED-216A6D1B2674}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.219563",
+              "@DurationMax": "1.219563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "116217393",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3565_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3565_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "64886794",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_3580_Footstep",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_3580_Footstep",
+              "@GUID": "{103EA4E0-38EF-4B2B-8360-5220D47599BA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.51475",
+              "@DurationMax": "0.51475",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "919465344",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3580_Footstep.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3580_Footstep_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2088451376",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_3904_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_3904_Amb",
+              "@GUID": "{4684C17D-EE37-4A3A-B486-0597D51E492C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "20.306",
+              "@DurationMax": "20.306",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "626905168",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3904_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3904_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3405025702",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_3936_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_3936_FoleyCloth",
+              "@GUID": "{C0ED61B8-9F99-4F0B-A6B0-48A3A0A6283B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.302958",
+              "@DurationMax": "1.302958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "568863544",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3936_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3936_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3016224333",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_3956_Footstep",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_3956_Footstep",
+              "@GUID": "{1992A4F5-43BA-4B59-8E9E-72ED814C32B0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.015396",
+              "@DurationMax": "1.015396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "310101197",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3956_Footstep.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_3956_Footstep_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3875456515",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_4080_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_4080_FoleyCloth",
+              "@GUID": "{576FDC3E-C298-4F5E-82F8-E3D4AC984D03}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.526333",
+              "@DurationMax": "1.526333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "878645949",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4080_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4080_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1821265827",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_4220_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_4220_FoleyCloth",
+              "@GUID": "{9672395D-556B-4415-AF00-9F85FD2184D0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.801042",
+              "@DurationMax": "2.801042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "124056660",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4220_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4220_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4106707372",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_4470_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_4470_FoleyCloth",
+              "@GUID": "{F263036A-327B-414D-BBCC-02FB5536B371}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.433625",
+              "@DurationMax": "1.433625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "631650531",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4470_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4470_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2385955520",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_4477_Footstep",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_4477_Footstep",
+              "@GUID": "{502235F7-713E-439C-8B4D-969E25D4647A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.764",
+              "@DurationMax": "1.764",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "774398136",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4477_Footstep.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4477_Footstep_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3952960322",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_4560_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_4560_FoleyCloth",
+              "@GUID": "{858F28F6-0193-4AE4-8D32-002A7D7DFFBE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.295479",
+              "@DurationMax": "1.295479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "221807619",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4560_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4560_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3577092717",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_4577_Cartoon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_4577_Cartoon",
+              "@GUID": "{484CC469-CE2E-4691-B017-EE7A2EADAE8D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.982813",
+              "@DurationMax": "0.982813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "600228590",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4577_Cartoon.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4577_Cartoon_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3416701770",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_4780_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_4780_FoleyCloth",
+              "@GUID": "{6046EF88-81DD-4E2C-925E-0910B26C8ABB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.223333",
+              "@DurationMax": "2.223333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "314834479",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4780_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_4780_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "679540006",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_5031_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_5031_FoleyCloth",
+              "@GUID": "{81E7D69A-3AA3-413F-8B99-C75E31F61C7B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.782333",
+              "@DurationMax": "1.782333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1748531",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5031_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5031_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2035440076",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_5240_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_5240_FoleyCloth",
+              "@GUID": "{A4D9FD20-30F0-4B93-9C8C-BB84236A840F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.372875",
+              "@DurationMax": "2.372875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "472320020",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5240_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5240_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "874967589",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_5262_SkinTouch",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_5262_SkinTouch",
+              "@GUID": "{09BEFEA8-50B3-4776-93BD-E02B1CCD7F96}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.906563",
+              "@DurationMax": "0.906563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "105420517",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5262_SkinTouch.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5262_SkinTouch_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "994548815",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_5471_Footstep",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_5471_Footstep",
+              "@GUID": "{4C984A22-C767-4072-8FE1-E6E4164BF031}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.618271",
+              "@DurationMax": "4.618271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "561236163",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5471_Footstep.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5471_Footstep_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3111870397",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104213_5544_FoleyCloth",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104213_5544_FoleyCloth",
+              "@GUID": "{0933A4FD-C482-4856-863F-0A383DA78982}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.45425",
+              "@DurationMax": "2.45425",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "862918151",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5544_FoleyCloth.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104213_5544_FoleyCloth_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2677786962",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_0202_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_0202_Foley",
+              "@GUID": "{2D77194A-0F17-401C-9A46-D6020BD14FB2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.635646",
+              "@DurationMax": "5.635646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "819337327",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_0202_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_0202_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "533045605",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_1101_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_1101_Foley",
+              "@GUID": "{D87F89C1-DE65-4412-99B8-52A0F6DA2A98}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.639188",
+              "@DurationMax": "2.639188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "165366452",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1101_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1101_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "31165518",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_1278_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_1278_SFX",
+              "@GUID": "{C93DEA5C-6B85-4F67-BE43-14493B972B0F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.5",
+              "@DurationMax": "3.5",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "968815733",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1278_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1278_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1992261310",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_1335_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_1335_Foley",
+              "@GUID": "{E4871F00-A49C-4BC5-AFD8-E8F765D5C808}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.069146",
+              "@DurationMax": "1.069146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "96317898",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1335_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1335_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2129647203",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_1675_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_1675_SFX",
+              "@GUID": "{FAC838E0-21AD-499E-8CEB-F2BFED7970AC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.45975",
+              "@DurationMax": "3.45975",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "337171740",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1675_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1675_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3178574492",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_1715_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_1715_Foley",
+              "@GUID": "{F57EC27F-157A-43FE-825D-1B0B974FEDDC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.404917",
+              "@DurationMax": "3.404917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "948534086",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1715_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_1715_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1121748944",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_2101_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_2101_SFX",
+              "@GUID": "{2F70661C-FE5D-4927-A567-E21889D2DF78}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.270062",
+              "@DurationMax": "8.270062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "173728330",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_2101_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_2101_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2855923252",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_2178_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_2178_Foley",
+              "@GUID": "{BFC3E9AA-34D7-456C-BA37-D98ABBB63E54}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.597",
+              "@DurationMax": "1.597",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "541256439",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_2178_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_2178_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3240056740",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_2884_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_2884_Foley",
+              "@GUID": "{64A30213-42F3-45D3-80F3-BCDADCD5F18C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.26825",
+              "@DurationMax": "1.26825",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "884606130",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_2884_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_2884_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "828044247",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_3174_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_3174_Foley",
+              "@GUID": "{6D84A940-F2DD-4FDA-9333-579C1BA974D6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.329958",
+              "@DurationMax": "1.329958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "227166816",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3174_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3174_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1384450514",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_3210_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_3210_SFX",
+              "@GUID": "{B9288065-ACFA-49F6-8714-22B909F914CB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.936021",
+              "@DurationMax": "2.936021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "268941066",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3210_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3210_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1317104320",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_3388_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_3388_Foley",
+              "@GUID": "{BA5C7FCE-3169-4728-89DA-068FF53371C6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.020771",
+              "@DurationMax": "1.020771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "136465200",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3388_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3388_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2727264401",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_3547_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_3547_Foley",
+              "@GUID": "{A84A3B39-AF16-4D87-B6D1-0038DF1F5254}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.295063",
+              "@DurationMax": "2.295063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "503042375",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3547_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3547_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1006330891",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_3909_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_3909_Foley",
+              "@GUID": "{3CEE1A13-59E4-4757-8CD9-3743BBA10C28}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.955125",
+              "@DurationMax": "1.955125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "871301714",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3909_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_3909_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2915950426",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_4105_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_4105_SFX",
+              "@GUID": "{1AD402BE-541F-4B8D-B59F-FBBF054BE5E7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.978708",
+              "@DurationMax": "4.978708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "802610285",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_4105_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_4105_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2386809210",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_4501_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_4501_Foley",
+              "@GUID": "{524AA8D8-48C8-4100-8787-D38C8C770043}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.444479",
+              "@DurationMax": "1.444479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "402129973",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_4501_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_4501_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3270392826",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104322_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104322_AMB",
+              "@GUID": "{73A95F26-7040-47B6-8363-49D270FDAE0C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "51.654564",
+              "@DurationMax": "51.654564",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "565368712",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104322_AMB_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1492577493",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_0010_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_0010_Foley",
+              "@GUID": "{9BDCE205-586D-43AA-8603-434C7DA1A7BF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.066562",
+              "@DurationMax": "3.066562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354467393",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0010_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0010_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3127956875",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_0342_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_0342_SFX",
+              "@GUID": "{3078BDEC-3B31-4029-8D70-52F2B0EBD0C0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.541687",
+              "@DurationMax": "4.541687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "135175370",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0342_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0342_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "567866767",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_0359_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_0359_Foley",
+              "@GUID": "{827A513E-9A1A-4D19-A64D-19D7211EC625}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.028646",
+              "@DurationMax": "1.028646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "124713658",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0359_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0359_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3593893353",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_0595_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_0595_Foley",
+              "@GUID": "{B0FEF933-6C3D-4923-8F45-18E7B0B44CBD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.305562",
+              "@DurationMax": "1.305562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "972595080",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0595_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0595_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2590155105",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_0955_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_0955_Foley",
+              "@GUID": "{4D6D3B42-7F55-4DCA-A04A-C0E75749D754}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.069167",
+              "@DurationMax": "1.069167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "127855033",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0955_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_0955_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "970058810",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_1195_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_1195_Foley",
+              "@GUID": "{4D4E9912-C27D-482E-9416-874475B6B68F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.266",
+              "@DurationMax": "4.266",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "925737045",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1195_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1195_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "447697095",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_1323_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_1323_SFX",
+              "@GUID": "{9E4C6DDF-83D0-4D25-865C-B5B4D2E1C410}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.626021",
+              "@DurationMax": "1.626021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "394691681",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1323_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1323_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1311985372",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_1683_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_1683_Foley",
+              "@GUID": "{03F5E120-22FF-4624-B144-35DDCFBA6CF9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.712812",
+              "@DurationMax": "0.712812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "974017017",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1683_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1683_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "137862550",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_1696_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_1696_SFX",
+              "@GUID": "{3D741615-3C6C-452B-A486-4A86E06E8809}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.722042",
+              "@DurationMax": "0.722042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "546089935",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1696_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1696_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "172735349",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_1800_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_1800_Foley",
+              "@GUID": "{53A11461-2CB2-49AF-925C-B41FA2DA9E27}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.949333",
+              "@DurationMax": "2.949333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "637482769",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1800_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1800_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1360812238",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_1883_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_1883_SFX",
+              "@GUID": "{15243F18-BB18-47B7-894F-B9B97F5B1E2E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.799229",
+              "@DurationMax": "0.799229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "384313959",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1883_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_1883_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2246914730",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_2118_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_2118_Foley",
+              "@GUID": "{DB0212C6-59DA-4D1C-8B3F-21AC75CF928E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.383875",
+              "@DurationMax": "1.383875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "750977859",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_2118_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_2118_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "352751430",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_2280_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_2280_SFX",
+              "@GUID": "{1AD24C0E-604E-413B-9A55-737B75F29820}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.741292",
+              "@DurationMax": "0.741292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "788459084",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_2280_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_2280_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "190946645",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_2485_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_2485_Foley",
+              "@GUID": "{0D215B7B-0B6A-4E16-9455-7F5984D68F03}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.998854",
+              "@DurationMax": "3.998854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "497373779",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_2485_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_2485_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "976382600",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_2578_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_2578_SFX",
+              "@GUID": "{8199BDF5-8358-457B-9DAC-9023F61E0561}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.537458",
+              "@DurationMax": "2.537458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "712257798",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_2578_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_2578_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3466447258",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104421_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104421_AMB",
+              "@GUID": "{30DEF6DA-94CA-4E76-8375-E80D863B6EBA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "29.915272",
+              "@DurationMax": "29.915272",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "667537188",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104421_AMB_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4245393321",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_0043_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_0043_Foley",
+              "@GUID": "{0BA8E737-4C58-4152-A7BA-243D4379B5B8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.418021",
+              "@DurationMax": "4.418021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "400003553",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_0043_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_0043_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2580177645",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_0559_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_0559_Foley",
+              "@GUID": "{FF8F2ED0-3825-4A60-AA56-D91F372012EA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.57375",
+              "@DurationMax": "1.57375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "10396606",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_0559_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_0559_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4112485426",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_1119_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_1119_Foley",
+              "@GUID": "{4F5AE0AA-BD31-44C2-9DE2-5A4D30CB50DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.276958",
+              "@DurationMax": "2.276958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "555713811",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_1119_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_1119_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "104718267",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_1576_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_1576_Foley",
+              "@GUID": "{FFBA0A02-63AA-4668-A014-E5178D4EABBC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.613313",
+              "@DurationMax": "5.613313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "526703731",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_1576_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_1576_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2643219839",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_1859_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_1859_SFX",
+              "@GUID": "{B53A4915-977D-4E7D-8DF4-CA7B49E612C5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.246812",
+              "@DurationMax": "4.246812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "265442535",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_1859_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_1859_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3517958447",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_2366_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_2366_Foley",
+              "@GUID": "{9997BFA7-5547-4E04-B127-9245594F28DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.652167",
+              "@DurationMax": "2.652167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "846481851",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_2366_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_2366_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "999587653",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_3143_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_3143_Foley",
+              "@GUID": "{FAB748E7-C0E3-4B4E-8F21-F9EE46D40D81}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.801042",
+              "@DurationMax": "2.801042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "16747106",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_3143_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_3143_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4082446663",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_3505_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_3505_SFX",
+              "@GUID": "{94D99A1C-DB4D-4176-A44D-F6C450D4C598}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.822979",
+              "@DurationMax": "6.822979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "351640977",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_3505_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_3505_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2524571766",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_4215_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_4215_SFX",
+              "@GUID": "{10F03641-7B55-43F4-8524-A03C094EAFD3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.286625",
+              "@DurationMax": "3.286625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "224843213",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_4215_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_4215_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3864923448",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_4378_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_4378_Foley",
+              "@GUID": "{2DC42036-9C00-4F46-BC38-BBEA19DC6D5A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.268229",
+              "@DurationMax": "1.268229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "528740710",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_4378_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_4378_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2255277171",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_4669_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_4669_Foley",
+              "@GUID": "{7630669B-C4C8-4A3E-916F-2386CB3E869C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.763188",
+              "@DurationMax": "1.763188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "531302036",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_4669_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_4669_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "978179051",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_4746_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_4746_SFX",
+              "@GUID": "{1DBB14C7-1868-4914-A67B-7BB4959C04DC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.983104",
+              "@DurationMax": "1.983104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "794608828",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_4746_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_4746_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1853945108",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_5467_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_5467_Foley",
+              "@GUID": "{6C818C0F-10A9-45DE-AF56-A00C4722A85D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.855167",
+              "@DurationMax": "1.855167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "653077616",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_5467_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_5467_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2750328866",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_5656_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_5656_SFX",
+              "@GUID": "{E2A01730-1EFE-4F00-BAF3-FD9595A3E264}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.738187",
+              "@DurationMax": "4.738187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "506405135",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_5656_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_5656_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "829837879",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_5693_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_5693_Foley",
+              "@GUID": "{CEF970D3-4E39-440E-BC4F-083CC91D4339}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.934",
+              "@DurationMax": "2.934",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "675725992",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_5693_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_5693_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1022322903",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_6155_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_6155_Foley",
+              "@GUID": "{F5F6F2EC-3165-4DAD-A830-9D71B358B261}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.251104",
+              "@DurationMax": "2.251104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "495823389",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_6155_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_6155_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3767695651",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_6506_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_6506_Foley",
+              "@GUID": "{03901964-526C-4F7A-8BEF-6830547C2982}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.436542",
+              "@DurationMax": "2.436542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "546852981",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_6506_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_6506_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1764881012",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_7050_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_7050_SFX",
+              "@GUID": "{189FFBA8-98C1-428A-BF10-EDACF48D0195}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.994646",
+              "@DurationMax": "0.994646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "100763026",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7050_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7050_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1766305659",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_7196_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_7196_Foley",
+              "@GUID": "{E86D5C4A-B4F6-4A2C-8A4F-2A916471F384}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.360938",
+              "@DurationMax": "3.360938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "947802762",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7196_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7196_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2530177240",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_7209_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_7209_SFX",
+              "@GUID": "{7154DCED-9D40-4832-B558-F7C7102FED2F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.390604",
+              "@DurationMax": "2.390604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "428833888",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7209_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7209_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4004777732",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_7652_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_7652_Foley",
+              "@GUID": "{956D7D56-ED24-4873-82A3-3F540E24A38A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.201396",
+              "@DurationMax": "14.201396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "284800786",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7652_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7652_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1130046106",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_7863_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_7863_SFX",
+              "@GUID": "{9DD0BDF3-7402-407B-B60D-A0912D14493F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.093958",
+              "@DurationMax": "10.093958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "656842751",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7863_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_7863_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "319860078",
+              "@Name": "Play_SFX_Drama_DLG_Add_Mood_03104432_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Add_HighLight\\Play_SFX_Drama_DLG_Add_Mood_03104432_AMB",
+              "@GUID": "{D1A34826-C6A5-4472-8304-1C61E72ACF12}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "94.53479",
+              "@DurationMax": "94.53479",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1040615515",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Add_HighLight\\SFX_Drama_DLG_Add_Mood_03104432_AMB_E9045315.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

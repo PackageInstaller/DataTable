@@ -1,0 +1,46 @@
+{
+  "BaseVersion": "1.21057.101.1",
+  "Version": "1.21057.101.0",
+  "VersionFormat": "MajorVersion.MinorVersion.BuildVersion.FixVersion_DevopsBuildNum.P4Changelist",
+  "remote": {
+    "pc_repo": {
+      "region": "global",
+      "game_id": 6000070,
+      "branch_id": 1,
+      "region_id": 10001,
+      "error_code": 8000207,
+      "error_msg": "no latest version id exist",
+      "version_id": "",
+      "version_name": ""
+    },
+    "env": "prod",
+    "app_version": "1.21057.101.0",
+    "res_version": "1.21057.101.1",
+    "dolphin_version": "1.21057.101.0",
+    "dolphin_url": "http://download.projectsmg.com/dolphin/925012801/1241084448/apkupdate/1.21057.101.0/925012801_1241084448_1.21057.101.0_20261207163154_1182094872_apkupdate.json",
+    "apkupdate": {
+      "AllChannelsFull": {
+        "md5": "",
+        "name": "",
+        "size": 0,
+        "url": ""
+      },
+      "full": {
+        "completedmd5": "",
+        "datacompletedmd5": "",
+        "filesize": 0,
+        "fullapkname": "",
+        "toversion": "",
+        "url": "",
+        "versionInterval": 5
+      },
+      "predownload": "false"
+    },
+    "patch_puffer_version": "1.21057.111.5",
+    "patch_puffer_url": "http://download.projectsmg.com/dolphin/925012801/775957350/dyncures/1.21057.111.5/925012801_775957350_1.21057.111.5_20261217115107_1518875776_dyncures.ifs",
+    "chunk_puffer_version": "1.21057.101.1",
+    "chunk_puffer_url": "http://download.projectsmg.com/dolphin/925012801/477856322/dyncures/154.13.79.0/925012801_477856322_154.13.79.0_20261207162851_1800525361_dyncures.ifs",
+    "appdiff_puffer_version": "1.21057.101.1",
+    "appdiff_puffer_url": "http://download.projectsmg.com/dolphin/925012801/1694847189/dyncures/154.13.79.0/925012801_1694847189_154.13.79.0_20261207163900_2083840647_dyncures.ifs"
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1851892280",
+        "@GUID": "{4225265D-E24D-45FE-BE46-91D55318DEC0}",
+        "@Language": "SFX",
+        "@Hash": "1024250168",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\BNK_VO_Character_Jormungia_Bark",
+        "ShortName": "BNK_VO_Character_Jormungia_Bark",
+        "Path": "BNK_VO_Character_Jormungia_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1152143079",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Afraid",
+              "@GUID": "{B43AD471-FB6F-46D1-97E7-1647552187EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2754622320",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Aggrieved_A",
+              "@GUID": "{5153E426-2D78-485E-B87D-E37CF62B7811}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2754622323",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Aggrieved_B",
+              "@GUID": "{11E1E65F-EFA0-4641-A34B-54C244115729}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2754622322",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Aggrieved_C",
+              "@GUID": "{FB61C740-F6FB-40EB-8427-8224176E6955}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4113950214",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Agree",
+              "@GUID": "{4966BD14-3D6B-4159-9741-6051A22E50F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2890926494",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Amaze",
+              "@GUID": "{4539483D-293B-49A8-BCA0-78A01ED971D5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4157656081",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Angry",
+              "@GUID": "{8575D3E1-3C02-4D98-832D-42373A682B0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1366450536",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Cough",
+              "@GUID": "{AEF7145B-61C9-43CC-B3EC-3479E81550C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2962947122",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Disagree",
+              "@GUID": "{90E32DB4-DF14-40C3-A92C-750103616E0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "801737342",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Disdain",
+              "@GUID": "{AEC6B43D-76B4-472B-BC10-16B96C40C127}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2607293236",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Doubt",
+              "@GUID": "{E0647BE2-5E8D-4A3D-9945-B74CE7360F60}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2197810605",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Embarrassed",
+              "@GUID": "{4F9F7288-469B-4D8A-8B3F-C372EE44F9B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2127404551",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Exclaim",
+              "@GUID": "{CD7AD4E9-8C37-40AB-9EB1-E2CE6FD2056B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1961404575",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Force_A",
+              "@GUID": "{EDD03139-5798-4584-93DF-E1BE2D1BE4F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1961404572",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Force_B",
+              "@GUID": "{52A1B66A-C811-4A4E-81C3-DE9CD64F1DF2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1961404573",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Force_C",
+              "@GUID": "{8F464882-3F7F-44BF-A2D7-52F4AF401BFE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1450498313",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Happy1",
+              "@GUID": "{DA25EFD6-BDA6-4B17-A358-BE4783946F75}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1450498314",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Happy2",
+              "@GUID": "{C5E0D433-ADBE-4AC2-9D59-CE1A03E6A390}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1450498315",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Happy3",
+              "@GUID": "{5CA2A51D-EB3F-4B14-9CD2-397D92A72D57}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4062249823",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Hesitate",
+              "@GUID": "{DF1AD95C-749F-4C04-B35F-E6BCD53E29EC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2553518865",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Hit_A",
+              "@GUID": "{CE68C3FD-D117-4E4E-B8AD-584DFEC2A97B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2553518866",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Hit_B",
+              "@GUID": "{FFE6C3F4-4F2D-4549-8481-30E966DC80B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2553518867",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Hit_C",
+              "@GUID": "{9E260A68-C12A-4A87-B4B0-6F7524D48091}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "910850049",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Perfunctory",
+              "@GUID": "{8938BD1A-4A5D-4BE1-9D84-87AE64D5B328}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3043169696",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Relax_A",
+              "@GUID": "{A73161AA-37BC-4DE1-B724-4A482FFD7C0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3043169699",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Relax_B",
+              "@GUID": "{97F385FB-8A93-462C-81C5-EDB3C6A8A0DE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3043169698",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Relax_C",
+              "@GUID": "{0BF81950-348D-406C-879A-E11709913AF9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1653686390",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Sad",
+              "@GUID": "{B21ED700-6EA4-485D-924D-21D40CF6D62F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3347469370",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Scare",
+              "@GUID": "{D89C765F-CA3F-49AB-AD91-D1F4B88515FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1804684868",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Shy",
+              "@GUID": "{56BBEC10-A6A4-418F-9CDC-CF9DD0FB938E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2411456217",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Sign",
+              "@GUID": "{45EC5591-7514-4F09-9695-3A1D5B279AA4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1435308259",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Surprise_A",
+              "@GUID": "{F527791A-1970-4CBC-B1E1-F71FA5C8D5A5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1435308256",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Surprise_B",
+              "@GUID": "{23EBECF8-9A76-4552-9EA9-4CE40BCCA843}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1435308257",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Surprise_C",
+              "@GUID": "{B9F85541-A046-4574-802B-48482DC2B11F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4191752566",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Think",
+              "@GUID": "{F83540AC-C2F6-4C16-9E41-5D5E3107BDBA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1354115765",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Worry_A",
+              "@GUID": "{7FB5ABF8-6CD0-47C3-A8DB-7534D4BD0D58}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1354115766",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Worry_B",
+              "@GUID": "{D13E4BCE-12B2-4DA2-99FE-581AB5026E59}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1354115767",
+              "@Name": "Play_VO_Character_Jormungia_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\Play_VO_Character_Jormungia_Bark_Mood_Worry_C",
+              "@GUID": "{B28A6F72-44D4-4567-BD21-3A89BC5D6F0F}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3981845998",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Afraid\\VO_Character_Jormungia_Bark_Mood_Afraid",
+              "@GUID": "{699A2815-A81E-46A9-A1CC-06DAAC2B1D85}"
+            },
+            {
+              "@Id": "1817291431",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Aggrieved_A\\VO_Character_Jormungia_Bark_Mood_Aggrieved_A",
+              "@GUID": "{FD3552FF-D795-4DF6-8FBC-6F8850AEAD10}"
+            },
+            {
+              "@Id": "1817291428",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Aggrieved_B\\VO_Character_Jormungia_Bark_Mood_Aggrieved_B",
+              "@GUID": "{D588B7E7-A527-4508-B23E-0D2EF77CA5E7}"
+            },
+            {
+              "@Id": "1817291429",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Aggrieved_C\\VO_Character_Jormungia_Bark_Mood_Aggrieved_C",
+              "@GUID": "{20F21075-2F82-4F2D-BF5C-FF3639AC2475}"
+            },
+            {
+              "@Id": "1608194809",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Agree\\VO_Character_Jormungia_Bark_Mood_Agree",
+              "@GUID": "{F36EE74E-5916-443C-9BD9-7416227713A1}"
+            },
+            {
+              "@Id": "3932301737",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Amaze\\VO_Character_Jormungia_Bark_Mood_Amaze",
+              "@GUID": "{504B67F8-252E-400F-92D2-E64D20B7F4C2}"
+            },
+            {
+              "@Id": "1497378354",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Angry\\VO_Character_Jormungia_Bark_Mood_Angry",
+              "@GUID": "{16FC0C43-87F5-48B1-8C3C-A229F174035F}"
+            },
+            {
+              "@Id": "3729802611",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Cough\\VO_Character_Jormungia_Bark_Mood_Cough",
+              "@GUID": "{A205C883-B8A3-4FA8-80AB-BD7634A1FFE4}"
+            },
+            {
+              "@Id": "428608875",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Disagree\\VO_Character_Jormungia_Bark_Mood_Disagree",
+              "@GUID": "{402444D7-B7A8-428A-AC47-AFFB7D370763}"
+            },
+            {
+              "@Id": "1255182837",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Disdain\\VO_Character_Jormungia_Bark_Mood_Disdain",
+              "@GUID": "{E8856F7C-29BE-4447-BC20-4ED19EBE216F}"
+            },
+            {
+              "@Id": "656940079",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Doubt\\VO_Character_Jormungia_Bark_Mood_Doubt",
+              "@GUID": "{F0CEE183-4D2E-4705-AB6B-79A5AE24A6A0}"
+            },
+            {
+              "@Id": "2563953622",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Embarrassed\\VO_Character_Jormungia_Bark_Mood_Embarrassed",
+              "@GUID": "{07A8E374-9A3E-4C79-8430-9BE94A71ADAA}"
+            },
+            {
+              "@Id": "1835083412",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Exclaim\\VO_Character_Jormungia_Bark_Mood_Exclaim",
+              "@GUID": "{E008EC85-42F1-4C16-8698-F558AEAE0D08}"
+            },
+            {
+              "@Id": "2899357416",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Force_A\\VO_Character_Jormungia_Bark_Mood_Force_A",
+              "@GUID": "{A558ED02-8ECF-4090-ABC3-6B20F880A3CC}"
+            },
+            {
+              "@Id": "2899357419",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Force_B\\VO_Character_Jormungia_Bark_Mood_Force_B",
+              "@GUID": "{5B764658-0E6E-43B4-AFD4-9B2F51720054}"
+            },
+            {
+              "@Id": "2899357418",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Force_C\\VO_Character_Jormungia_Bark_Mood_Force_C",
+              "@GUID": "{264869F2-8567-4D27-B2E5-007545861793}"
+            },
+            {
+              "@Id": "2950318680",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Happy1\\VO_Character_Jormungia_Bark_Mood_Happy1",
+              "@GUID": "{3AAEE56A-CFE6-47CD-9282-6DAE57F7ED9B}"
+            },
+            {
+              "@Id": "2950318683",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Happy2\\VO_Character_Jormungia_Bark_Mood_Happy2",
+              "@GUID": "{DF527506-012F-44F4-8830-90F3DBEFD6A3}"
+            },
+            {
+              "@Id": "2950318682",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Happy3\\VO_Character_Jormungia_Bark_Mood_Happy3",
+              "@GUID": "{49D579B4-6FF6-4F31-B781-01D77780C77E}"
+            },
+            {
+              "@Id": "1720210634",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Hesitate\\VO_Character_Jormungia_Bark_Mood_Hesitate",
+              "@GUID": "{54B5D2D1-E4CE-426D-8848-6D38936CC213}"
+            },
+            {
+              "@Id": "4128153542",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Hit_A\\VO_Character_Jormungia_Bark_Mood_Hit_A",
+              "@GUID": "{85E9884E-DF7F-443A-8F2B-1240898E0D5B}"
+            },
+            {
+              "@Id": "4128153541",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Hit_B\\VO_Character_Jormungia_Bark_Mood_Hit_B",
+              "@GUID": "{00CC167F-2AC2-44DC-AEC4-7BE63D383D34}"
+            },
+            {
+              "@Id": "4128153540",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Hit_C\\VO_Character_Jormungia_Bark_Mood_Hit_C",
+              "@GUID": "{531D9437-68C5-43BF-89A2-987EF743FBE3}"
+            },
+            {
+              "@Id": "2992605582",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Perfunctory\\VO_Character_Jormungia_Bark_Mood_Perfunctory",
+              "@GUID": "{5CB3EE4B-AB93-4EE5-849E-6C74AC036AD7}"
+            },
+            {
+              "@Id": "1487715959",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Relax_A\\VO_Character_Jormungia_Bark_Mood_Relax_A",
+              "@GUID": "{3265710A-2665-4137-B895-1F09C28F7311}"
+            },
+            {
+              "@Id": "1487715956",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Relax_B\\VO_Character_Jormungia_Bark_Mood_Relax_B",
+              "@GUID": "{BFB43201-7DDD-4F30-BC65-CE7FFBD6A976}"
+            },
+            {
+              "@Id": "1487715957",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Relax_C\\VO_Character_Jormungia_Bark_Mood_Relax_C",
+              "@GUID": "{733E968D-C53C-4CEF-897A-8B4121BA3ABC}"
+            },
+            {
+              "@Id": "4200643109",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Sad\\VO_Character_Jormungia_Bark_Mood_Sad",
+              "@GUID": "{D9A962E1-5298-478F-9AB1-88F5C7B51481}"
+            },
+            {
+              "@Id": "4027585105",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Scare\\VO_Character_Jormungia_Bark_Mood_Scare",
+              "@GUID": "{4479F1C4-9E71-42D9-A859-291F83428DD8}"
+            },
+            {
+              "@Id": "4049644655",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Shy\\VO_Character_Jormungia_Bark_Mood_Shy",
+              "@GUID": "{080113D5-C0EA-45F6-AC11-3B24E2A6A873}"
+            },
+            {
+              "@Id": "1546754852",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Sign\\VO_Character_Jormungia_Bark_Mood_Sign",
+              "@GUID": "{0D20DF68-B0C9-4F37-BC0A-8B1EFC3E553E}"
+            },
+            {
+              "@Id": "40115254",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Surprise_A\\VO_Character_Jormungia_Bark_Mood_Surprise_A",
+              "@GUID": "{1430236C-E4D6-4C90-ABD3-16073449C725}"
+            },
+            {
+              "@Id": "40115253",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Surprise_B\\VO_Character_Jormungia_Bark_Mood_Surprise_B",
+              "@GUID": "{7C34227F-08D3-4484-9B91-FC83A710484E}"
+            },
+            {
+              "@Id": "40115252",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Surprise_C\\VO_Character_Jormungia_Bark_Mood_Surprise_C",
+              "@GUID": "{F9B37E04-9E3E-498A-8638-8D6BF1EBAC4A}"
+            },
+            {
+              "@Id": "4226082657",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Think\\VO_Character_Jormungia_Bark_Mood_Think",
+              "@GUID": "{DF695BD0-7C86-41FF-9E35-DBEB29901CDD}"
+            },
+            {
+              "@Id": "2315276466",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Worry_A\\VO_Character_Jormungia_Bark_Mood_Worry_A",
+              "@GUID": "{B83D0D33-D728-4D9F-8437-2CF2769CC01A}"
+            },
+            {
+              "@Id": "2315276465",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Worry_B\\VO_Character_Jormungia_Bark_Mood_Worry_B",
+              "@GUID": "{0098C69E-91C8-47B4-B79C-C8D3B5E4654C}"
+            },
+            {
+              "@Id": "2315276464",
+              "@Name": "VO_Character_Jormungia_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark\\VO_Character_Jormungia_Bark_Mood_Worry_C\\VO_Character_Jormungia_Bark_Mood_Worry_C",
+              "@GUID": "{0914F020-BA08-4F46-AD8E-F01CC119A479}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

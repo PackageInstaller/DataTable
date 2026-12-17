@@ -1,0 +1,238 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 33,
+  "rows": {
+    "MonthlyActivity_WheelWalk_SelectFirstTarget_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "先选择本次行程的目标。目标越高，完成后可获得的奖品越好。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_SelectActionOption_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "点击选项，表针会按选项显示的步数移动，并将停留的心格调色成为对应颜色。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_SelectActionOptionAgain_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "再次点击选项确认。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroColorPalette_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "表针停留后，会将该心格调色成为选项对应的颜色。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroFusion_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "相邻的同色心格会自动融合，等阶与分数也会合并。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroEnergy_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "每次选择都会消耗1点精力。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_SelectActionOption2_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "再选择一次，让刚才融合出的心格继续成长。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_SelectActionOptionAgain2_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "再次点击选项确认。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroBlossom_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "心格达到绽放临界值后会自动绽放，并将自身分数计入目标。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroTargetProgress_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "这里显示当前目标进度。进度填满后，就能领取本次目标奖品。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_SelectBrush_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "选择【妙奇画笔】，它能主动改变心格颜色。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_ConfirmReward_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "点击确认，领取刚才选择的奖品。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_UseBrush_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "点击心札即可使用。现在试着用妙奇画笔改变表盘。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroItemSlots_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "心札可以主动改变表盘局势。妙奇画笔能为心格调色，帮助你创造融合机会。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_UpgradeItemSlot_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "升级栏位可以增加其中心札的使用次数。点击按钮完成升级。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_ConfirmUpgradeItemSlot_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "再次点击确认",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_SelectLevelReward_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "选择表盘等级奖品，提高后续生成心格的基础分数。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_ConfirmSelectLevelReward_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "点击确定，领取表盘等级奖品。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroPaletteLevel_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "表盘等级越高，之后生成的心格基础分数越高。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_BuyDessert_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "在购物行程中，可以消耗约会经费购买商品。先购买【馨意甜点】。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_ConfirmBuyDessert_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "再次点击购买",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_UnlockSecondItemSlot_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "解锁心札栏位，才能使用暂存在其中的心札。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_ConfirmUnlockSecondItemSlot_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "再次点击确认",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_UseDessert_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "点击馨意甜点，为对应颜色的心格施加【甜点】印记。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroImprint_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "带有【甜点】印记的心格绽放时，会触发对应效果，回复1点精力。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_OpenTalent_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "进入心迹，可以使用心迹点激活局外天赋。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_SelectTalentNode_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "先选择节点【初见礼】。激活后，每局开始时都会获得一个随机心札。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_ActivateTalentNode_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "点击，消耗心迹点激活【初见礼】。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroBuild_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "回合结束后，表盘会生成新的心格，持续改变后续的融合路线。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroVitality_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "精力耗尽损失1点生命力。生命力耗尽后，本局漫游将会终止。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroFullBloom_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "清空表盘上的全部心格，即可触发全盘绽放并获得一次特别赠礼。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroStrengthening_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "获得的重复心札会得到强化，提升原有能力效果。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_WheelWalk_IntroCommonSouvenir_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "获得的纪念品会在整场游戏中持续生效。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

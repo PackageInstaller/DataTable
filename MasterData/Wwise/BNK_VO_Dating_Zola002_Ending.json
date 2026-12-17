@@ -1,0 +1,151 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2809306539",
+        "@GUID": "{CED3FFB6-2AC5-444A-BC2C-48270B9869A1}",
+        "@Language": "SFX",
+        "@Hash": "2644321032",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\BNK_VO_Dating_Zola002_Ending",
+        "ShortName": "BNK_VO_Dating_Zola002_Ending",
+        "Path": "BNK_VO_Dating_Zola002_Ending.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "441622585",
+              "@Name": "Play_VO_Dating_Zola002_Ending_001_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_001_Zola",
+              "@GUID": "{5E8C3A5A-2A20-46F8-826C-1C7F6C6E8AEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3696737096",
+              "@Name": "Play_VO_Dating_Zola002_Ending_002_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_002_Zola",
+              "@GUID": "{541158A7-7EE8-43AE-9700-F2C0853483B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3298046583",
+              "@Name": "Play_VO_Dating_Zola002_Ending_003_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_003_Zola",
+              "@GUID": "{132FAEC5-D257-4A3A-92EE-6E8A901598FE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2426497998",
+              "@Name": "Play_VO_Dating_Zola002_Ending_004_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_004_Zola",
+              "@GUID": "{2D9B202D-B272-403A-8472-7560FB031934}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2021898045",
+              "@Name": "Play_VO_Dating_Zola002_Ending_005_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_005_Zola",
+              "@GUID": "{A6608596-07A9-4886-AE65-72F5D47E80D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4266167612",
+              "@Name": "Play_VO_Dating_Zola002_Ending_006_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_006_Zola",
+              "@GUID": "{85BCF9D5-EEBA-4B6C-A2EC-590688CBD6F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3867477035",
+              "@Name": "Play_VO_Dating_Zola002_Ending_007_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_007_Zola",
+              "@GUID": "{CFC97D73-C625-42A9-BF1C-B8C0C89BFEE6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3521680194",
+              "@Name": "Play_VO_Dating_Zola002_Ending_008_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_008_Zola",
+              "@GUID": "{F65680CC-4234-435A-B388-65C6F692D6F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3128212369",
+              "@Name": "Play_VO_Dating_Zola002_Ending_009_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Zola002_Ending\\Play_VO_Dating_Zola002_Ending_009_Zola",
+              "@GUID": "{3A0051BC-DB69-4FB2-AF87-880243DFC90A}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1327601448",
+              "@Name": "VO_Dating_Zola002_Ending_001_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_001_Zola\\VO_Dating_Zola002_Ending_001_Zola",
+              "@GUID": "{59ACC4EF-7142-4B50-8E66-4165C322D21B}"
+            },
+            {
+              "@Id": "2367454233",
+              "@Name": "VO_Dating_Zola002_Ending_002_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_002_Zola\\VO_Dating_Zola002_Ending_002_Zola",
+              "@GUID": "{8BFCBBAA-D498-4BA8-8EBD-8ED297C8229C}"
+            },
+            {
+              "@Id": "2766145002",
+              "@Name": "VO_Dating_Zola002_Ending_003_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_003_Zola\\VO_Dating_Zola002_Ending_003_Zola",
+              "@GUID": "{4DD8F5EB-A038-4DDA-8D8A-803E883DC3C6}"
+            },
+            {
+              "@Id": "1911083403",
+              "@Name": "VO_Dating_Zola002_Ending_004_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_004_Zola\\VO_Dating_Zola002_Ending_004_Zola",
+              "@GUID": "{B988B0F8-863A-42FD-98C2-2320B4561C99}"
+            },
+            {
+              "@Id": "1897031964",
+              "@Name": "VO_Dating_Zola002_Ending_005_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_005_Zola\\VO_Dating_Zola002_Ending_005_Zola",
+              "@GUID": "{4D2372E3-6ECB-43FE-98DB-79BDDBB71FEC}"
+            },
+            {
+              "@Id": "3152106909",
+              "@Name": "VO_Dating_Zola002_Ending_006_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_006_Zola\\VO_Dating_Zola002_Ending_006_Zola",
+              "@GUID": "{76558FE4-6C61-48B6-9500-C48FC6A0B302}"
+            },
+            {
+              "@Id": "3556706862",
+              "@Name": "VO_Dating_Zola002_Ending_007_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_007_Zola\\VO_Dating_Zola002_Ending_007_Zola",
+              "@GUID": "{1E9C3D7F-0B91-4EA1-BFE9-C0FB14A0EE82}"
+            },
+            {
+              "@Id": "3491358863",
+              "@Name": "VO_Dating_Zola002_Ending_008_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_008_Zola\\VO_Dating_Zola002_Ending_008_Zola",
+              "@GUID": "{D6D949E1-556F-42C4-9F23-12FC93C5EE34}"
+            },
+            {
+              "@Id": "3466278400",
+              "@Name": "VO_Dating_Zola002_Ending_009_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending\\VO_Dating_Zola002_Ending_009_Zola\\VO_Dating_Zola002_Ending_009_Zola",
+              "@GUID": "{C0C7E277-EA8E-41AB-9FA3-C68969C7338F}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

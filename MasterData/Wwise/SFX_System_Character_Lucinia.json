@@ -1,0 +1,855 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3125414556",
+        "@GUID": "{A9B0B0FF-F7EF-43E8-BC82-A8103AB145C8}",
+        "@Language": "SFX",
+        "@Hash": "3353611196",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Lucinia",
+        "ShortName": "SFX_System_Character_Lucinia",
+        "Path": "SFX_System_Character_Lucinia.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "756091462",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_End",
+              "@GUID": "{8FDD4375-BE52-450A-A4E8-D3E6E06C5D29}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.11",
+              "@DurationMax": "6.11",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "492346402",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2842701113",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Idle",
+              "@GUID": "{4B84DEC8-7162-4BC3-8021-814E040A16A8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.010104",
+              "@DurationMax": "3.04",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "75096876",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Idle_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Idle_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "82414945",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Idle_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Idle_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "460951417",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Idle_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Idle_03_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "332937384",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter01_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter01_End",
+              "@GUID": "{86089E15-D07F-494C-92E7-3A8D6B1437B3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.77",
+              "@DurationMax": "8.77",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "688904436",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter01_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter01_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4102914515",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter01_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter01_Start",
+              "@GUID": "{138CF4D1-B312-49E6-9951-FB724C632851}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.229167",
+              "@DurationMax": "7.229167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "9077653",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter01_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter01_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2256247411",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter02_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter02_End",
+              "@GUID": "{976B89A0-66EA-4DFC-82BE-4646EA0D963A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.45",
+              "@DurationMax": "3.45",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "172444938",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter02_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter02_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "113733774",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter02_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter02_Loop",
+              "@GUID": "{425697D1-92E9-421B-B146-15AF0741630C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.",
+              "@DurationMax": "2.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "214470999",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter02_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter02_Loop_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3746874632",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter02_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter02_Start",
+              "@GUID": "{C868AE51-B7CE-45E6-8C5B-B95A8DFECDBA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.",
+              "@DurationMax": "4.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "88148904",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter02_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter02_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3124567766",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter03_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter03_End",
+              "@GUID": "{CE84D541-9D4F-4923-909A-83CD50A8F2B7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.46",
+              "@DurationMax": "3.46",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1072170740",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter03_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter03_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4043565921",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Loop",
+              "@GUID": "{2DEAAC64-3D79-4B3B-AA7B-10C7E173D7C7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.666667",
+              "@DurationMax": "2.666667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "131448708",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Loop_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Loop_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "870525398",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Loop_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Loop_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3626461373",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Start",
+              "@GUID": "{5259655F-9EB3-4E02-91D3-D2C1DE417B1C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.708333",
+              "@DurationMax": "2.708333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "996215993",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Inter03_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1098216717",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand01_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand01_End",
+              "@GUID": "{337BE266-E436-4B78-8E94-5DB7021C1F88}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.77",
+              "@DurationMax": "6.77",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "421329378",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1050592328",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Loop",
+              "@GUID": "{16275BE2-EEA4-46C5-A667-B55BD1B2F895}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.982563",
+              "@DurationMax": "3.01",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "311063321",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Loop_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Loop_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "488701555",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Loop_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Loop_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "553387742",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Loop_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Loop_03_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "384266886",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Start",
+              "@GUID": "{841AF7F3-8F8E-41A3-AC09-521AD5C1D642}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.05",
+              "@DurationMax": "7.05",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "358382204",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand01_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2317262894",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand02_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand02_End",
+              "@GUID": "{0ACDD1A7-B25F-4C97-A89F-7679E085F268}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.28",
+              "@DurationMax": "4.28",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "808174218",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand02_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand02_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1476388933",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand02_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Rand02_Start",
+              "@GUID": "{54410307-73A9-4775-9991-529582BC49CC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.875",
+              "@DurationMax": "4.875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "298308470",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand02_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Rand02_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2402846509",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Comp_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Comp_Start",
+              "@GUID": "{130E16D3-8D22-4E6A-84A4-E6C4DF21F5E7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.343646",
+              "@DurationMax": "5.487667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "553643052",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Start_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Start_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "857435952",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Start_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Start_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1036360629",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Start_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Comp_Start_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3089471712",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Inter01",
+              "@GUID": "{19C032B7-A27B-4AA7-AC64-ECFE138611B8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.",
+              "@DurationMax": "10.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "49769629",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1658797213",
+              "@Name": "Play_SFX_System_Character_Lucinia_Lobby_Rand01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Character_Lucinia_Lobby_Rand01",
+              "@GUID": "{14737824-35F4-4183-A71D-FF5683738415}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.568334",
+              "@DurationMax": "8.568334",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "927551687",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Rand01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia_Lobby_Rand01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1435439081",
+              "@Name": "Play_SFX_System_Lucinia_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Gacha_Click",
+              "@GUID": "{313E607E-C84D-49AF-B237-01CBCF6D8566}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.863896",
+              "@DurationMax": "2.863896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1055385394",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1910911425",
+              "@Name": "Play_SFX_System_Lucinia_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Gacha_Post",
+              "@GUID": "{90EE7233-6FF4-4E20-8142-3263410AD0C1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.323688",
+              "@DurationMax": "10.323688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "959217054",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3823121574",
+              "@Name": "Play_SFX_System_Lucinia_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Gacha_Pre",
+              "@GUID": "{D4BA766F-88EF-4D08-A9EC-8356300B8245}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.566916",
+              "@DurationMax": "6.566916",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "276281122",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2350300246",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_CharacterSelect",
+              "@GUID": "{654F8015-5AC0-4C96-A3C9-9E72679D983D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.525021",
+              "@DurationMax": "11.525021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "364395318",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Lucinia_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\SFX_System_Lucinia_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3858775091",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Motorshow_1",
+              "@GUID": "{561D27DA-017F-42F1-9DC9-88BFEE924B85}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.403069",
+              "@DurationMax": "10.403069",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "957351788",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Lobby_Motorshow_1_7E84E1D8.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3858775088",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Motorshow_2",
+              "@GUID": "{B593413B-55E0-4567-AA1B-1BFB8E11153B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "13.117029",
+              "@DurationMax": "13.117029",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "247110021",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Lobby_Motorshow_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Lobby_Motorshow_2_EE378712.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3189411045",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Motorshow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Motorshow_SpecialIdle",
+              "@GUID": "{41C2002E-4457-474B-8AC8-ADED13E9BFA4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.698542",
+              "@DurationMax": "6.698542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "408476972",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Lobby_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Lucinia_Lobby_SpecialIdle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4206328287",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Overview_1_2",
+              "@GUID": "{0068BE58-9D38-40E2-B0CA-82A1F99A1901}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.725167",
+              "@DurationMax": "4.725167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1065311290",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Lucinia_Lobby_Overview_1_2.wav",
+                  "Path": "SFX\\SFX_System_Lucinia_Lobby_Overview_1_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4206328281",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Overview_1_4",
+              "@GUID": "{F0EDA5F6-FA4C-4AA6-811C-D9F76D7BD79C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.259521",
+              "@DurationMax": "3.259521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "407807604",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Lucinia_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System_Lucinia_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3133001923",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Overview_2_1",
+              "@GUID": "{4EDC1C41-59E8-4613-9B91-28D690088BB7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.503458",
+              "@DurationMax": "4.503458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1006568354",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Lucinia_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\SFX_System_Lucinia_Lobby_Overview_2_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3133001921",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Overview_2_3",
+              "@GUID": "{7DA2178A-2449-4EB0-A088-172E6601092E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.181104",
+              "@DurationMax": "5.181104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "826579414",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Lucinia_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\SFX_System_Lucinia_Lobby_Overview_2_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3132854890",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Overview_3_1",
+              "@GUID": "{EB4F13AF-F481-4901-B768-BEC5EFC8FD6A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.811208",
+              "@DurationMax": "6.811208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "975554154",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Lucinia_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System_Lucinia_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3132854889",
+              "@Name": "Play_SFX_System_Lucinia_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Lucinia\\Play_SFX_System_Lucinia_Lobby_Overview_3_2",
+              "@GUID": "{0997619D-EAA6-4DDF-AF44-54BEEC44AB1F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.955417",
+              "@DurationMax": "5.955417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "661621734",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Lucinia_Lobby_Overview_3_2.wav",
+                  "Path": "SFX\\SFX_System_Lucinia_Lobby_Overview_3_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

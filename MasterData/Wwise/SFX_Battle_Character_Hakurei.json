@@ -1,0 +1,652 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1078006497",
+        "@GUID": "{63B3045C-254B-4D8D-9E82-C6C1AE80F4E4}",
+        "@Language": "SFX",
+        "@Hash": "849612511",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei",
+        "ShortName": "SFX_Battle_Character_Hakurei",
+        "Path": "SFX_Battle_Character_Hakurei.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2871580876",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_FullAttack",
+              "@GUID": "{D51666C9-FDBD-4FCF-A44B-28F94CF4BB57}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.5",
+              "@DurationMax": "8.5",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "661746584",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2517024523",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_GunFire_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_GunFire_01",
+              "@GUID": "{56F0BF2F-2F82-4BEE-997D-38CE225353A8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.175583",
+              "@DurationMax": "1.226979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544525093",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire1_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "835439151",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire1_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire1_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1028209532",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire1_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2517024520",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_GunFire_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_GunFire_02",
+              "@GUID": "{3FB57DAB-1D6D-41EE-83D3-3506B8F412ED}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.905667",
+              "@DurationMax": "6.905667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "80680290",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2517024521",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_GunFire_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_GunFire_03",
+              "@GUID": "{EC80284A-05CF-43AE-9952-81114A4D6B2E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.544034",
+              "@DurationMax": "3.544034",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "659525406",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire3.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Fire3_56009521.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1229117458",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_NormalSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_NormalSkill_Fast",
+              "@GUID": "{86E9DFAE-06D6-401B-AB4A-DED38FC5F814}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.088688",
+              "@DurationMax": "1.088688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "70478577",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_NormalSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_NormalSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "644084722",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_NormalSkill_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_NormalSkill_Long",
+              "@GUID": "{407F893C-3ABC-4A3C-8334-D12B59DB156B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.291219",
+              "@DurationMax": "2.291219",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "490397897",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Skill_5CB3D59F.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3883578958",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_NormalSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_NormalSkill_Short",
+              "@GUID": "{78DE0A2C-312E-4CCD-A9C2-F849F953515E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.014417",
+              "@DurationMax": "1.014417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "589265615",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_NormalSkill_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_NormalSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3851793233",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_Passiveskill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_Passiveskill",
+              "@GUID": "{2DB0B7DA-70A6-4C9C-8EBD-9CE12B8187C0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.342209",
+              "@DurationMax": "3.342209",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "973216718",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Passiveskill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Passiveskill_F796D581.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3352559600",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_SpecialAttack",
+              "@GUID": "{FCDF16EC-210B-464E-9B10-89164F1DD7FD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.385562",
+              "@DurationMax": "4.385562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1061161957",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2592320227",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Fast",
+              "@GUID": "{18CDFAF0-C50B-4486-9578-7D56577F09C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.938646",
+              "@DurationMax": "2.938646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "487191414",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4028017891",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Long",
+              "@GUID": "{334A468D-CE8E-4A3D-B62B-38C862C91185}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.698729",
+              "@DurationMax": "6.698729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "355453292",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_UltraSkill_3599AF0D.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1153283451",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Fast",
+              "@GUID": "{241AF86C-3B1C-43A1-A1E5-59DAEA0CBB6B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.039646",
+              "@DurationMax": "3.039646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1066050432",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Fast_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2007449611",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Long",
+              "@GUID": "{5754FA90-7C12-495D-80DB-69F41AA30CFA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.666667",
+              "@DurationMax": "10.666667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "993140219",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Long_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1052112965",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Short",
+              "@GUID": "{9197ED5B-491A-4D4E-8EE7-8380BFDB2522}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.824521",
+              "@DurationMax": "3.824521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "529420968",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Music_Short_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4166329501",
+              "@Name": "Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Cast\\Play_SFX_Battle_Character_Cast_Hakurei_UltraSkill_Short",
+              "@GUID": "{B705736D-E906-43F0-B11B-2E1DB9F64701}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.256667",
+              "@DurationMax": "3.256667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "306965121",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_Character_Cast_Hakurei_UltraSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1078942371",
+              "@Name": "Play_SFX_Battle_Character_Foley_Hakurei_Aimshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Foley\\Play_SFX_Battle_Character_Foley_Hakurei_Aimshow",
+              "@GUID": "{D1257037-3C96-4CEF-BFE8-04F90AD59FCB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.699375",
+              "@DurationMax": "3.699375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "3953283",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_aim.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_aim_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2950341232",
+              "@Name": "Play_SFX_Battle_Character_Foley_Hakurei_Idleshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Foley\\Play_SFX_Battle_Character_Foley_Hakurei_Idleshow",
+              "@GUID": "{5F473070-67A4-411B-9765-DA3E3D2CB265}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.853437",
+              "@DurationMax": "2.853437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "460850478",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Show.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Show_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3771431102",
+              "@Name": "Play_SFX_Battle_Character_Foley_Hakurei_Reload",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Foley\\Play_SFX_Battle_Character_Foley_Hakurei_Reload",
+              "@GUID": "{94A9B050-F351-4C59-83BF-7AC183DE8ACE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.463583",
+              "@DurationMax": "1.463583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "887589523",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Reload.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Reload_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1442153112",
+              "@Name": "Play_SFX_Battle_Character_Foley_Hakurei_Rideshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Foley\\Play_SFX_Battle_Character_Foley_Hakurei_Rideshow",
+              "@GUID": "{61BF6E12-BD84-4BF5-980D-9DE92DC78CDE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.412292",
+              "@DurationMax": "2.412292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "474701729",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_RidingShow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_RidingShow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "444679331",
+              "@Name": "Play_SFX_Battle_Character_Hit_Hakurei_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Hit\\Play_SFX_Battle_Character_Hit_Hakurei_GunFire",
+              "@GUID": "{77D4526F-69AA-4415-B4BC-0A4B255259C7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.378562",
+              "@DurationMax": "1.407521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "258289328",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_003.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_003_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "545899832",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1018755401",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_001_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1051371585",
+              "@Name": "Play_SFX_Battle_Character_Hit_Hakurei_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Hit\\Play_SFX_Battle_Character_Hit_Hakurei_NormalSkill",
+              "@GUID": "{4005B375-4F39-4FA6-BC1A-17D3931009A2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.316485",
+              "@DurationMax": "2.316485",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "573686345",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_Skill_32B99CC9.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2966644772",
+              "@Name": "Play_SFX_Battle_Character_Hit_Hakurei_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Hit\\Play_SFX_Battle_Character_Hit_Hakurei_SpecialAttack",
+              "@GUID": "{E5F3E075-1346-4CC6-9E06-85CF278DB970}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.378562",
+              "@DurationMax": "1.407521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "258289328",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_003.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_003_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "545899832",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1018755401",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Character_Hit_Ruci_GunFire_001_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3863239778",
+              "@Name": "Play_SFX_Battle_Character_Hit_Hakurei_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Hakurei\\Hit\\Play_SFX_Battle_Character_Hit_Hakurei_UltraSkill",
+              "@GUID": "{D4D9513C-C918-44F4-88DB-2253F4C4E62A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.187598",
+              "@DurationMax": "3.187598",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "355453293",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_UltraSkill_DC62013A.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

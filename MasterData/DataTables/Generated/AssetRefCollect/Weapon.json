@@ -1,0 +1,920 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGRefAssetConfig",
+  "count": 33,
+  "rows": {
+    "9010": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Zola.BP_SMGWeapon_Zola",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Zola.BP_Projectile_Zola",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/NS_Zola_Impact_001.NS_Zola_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Zola_GunFire.Play_SFX_Battle_Character_Hit_Zola_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/NS_Zola_Bullet_001.NS_Zola_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11002,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1041": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Metis.BP_SMGWeapon_Metis",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Metis.BP_Projectile_Metis",
+        "/Game/SMG/Art/Effect/Character/Human/Metis/NS_Metis_Impact_001.NS_Metis_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Yang_GunFire.Play_SFX_Battle_Character_Hit_Yang_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Metis/NS_Metis_Bullet_001.NS_Metis_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12036,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1040": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Riyuko.BP_SMGWeapon_Riyuko",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Riyuko.BP_Projectile_Riyuko",
+        "/Game/SMG/Art/Effect/Character/Human/Riyuko/NS_Riyuko_Impact_001.NS_Riyuko_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Riyuko_GunFire.Play_SFX_Battle_Character_Hit_Riyuko_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12027,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1039": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Giselle.BP_SMGWeapon_Giselle",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Giselle.BP_Projectile_Giselle",
+        "/Game/SMG/Art/Effect/Character/Human/Giselle/NS_Giselle_impact01.NS_Giselle_Impact01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Giselle_GunFire.Play_SFX_Battle_Character_Hit_Giselle_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Giselle/NS_Giselle_bullet01.NS_Giselle_Bullet01"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12025,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1038": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Jormungia.BP_SMGWeapon_Jormungia",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Jormungia.BP_Projectile_Jormungia",
+        "/Game/SMG/Art/Effect/Character/Human/Jormungia/NS_Jormungia_Impact01.NS_Jormungia_Impact01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Jormungia_GunFire.Play_SFX_Battle_Character_Hit_Jormungia_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Jormungia/NS_Jormungia_Bullet01.NS_Jormungia_Bullet01",
+        "/Game/SMG/Art/Character/Human/Jormungia/Weapon/MI_Jormungia_Weapon_01.MI_Jormungia_Weapon_01",
+        "/Game/SMG/Art/Character/Human/Jormungia/Weapon/MaterialPerm/MI_Jormungia_Weapon_01_Dis.MI_Jormungia_Weapon_01_Dis"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12026,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1037": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Yang.BP_SMGWeapon_Yang",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Yang.BP_Projectile_Yang",
+        "/Game/SMG/Art/Effect/Character/Human/Yang/NS_Yang_Impact_001.NS_Yang_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Yang_GunFire.Play_SFX_Battle_Character_Hit_Yang_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Yang/NS_Yang_Bullet_001.NS_Yang_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12029,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1036": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Lucinia.BP_SMGWeapon_Lucinia",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Lucinia.BP_Projectile_Lucinia",
+        "/Game/SMG/Art/Effect/Character/Human/Lucinia/NS_Lucinia_impact01.NS_Lucinia_impact01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Lucinia_GunFire.Play_SFX_Battle_Character_Hit_Lucinia_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Lucinia/NS_Lucinia_bullet01.NS_Lucinia_bullet01"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12030,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1035": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Sei.BP_SMGWeapon_Sei",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Hakurei.BP_Projectile_Hakurei",
+        "/Game/SMG/Art/Effect/Character/Human/Hakurei/NS_Hakurei_Impact_001.NS_Hakurei_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Hakurei_GunFire.Play_SFX_Battle_Character_Hit_Hakurei_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Hakurei/NS_NS_Hakurei_Bullet_001.NS_NS_Hakurei_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12019,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1034": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Chifuyu.BP_SMGWeapon_Chifuyu",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Hakurei.BP_Projectile_Hakurei",
+        "/Game/SMG/Art/Effect/Character/Human/Hakurei/NS_Hakurei_Impact_001.NS_Hakurei_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Hakurei_GunFire.Play_SFX_Battle_Character_Hit_Hakurei_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Hakurei/NS_NS_Hakurei_Bullet_001.NS_NS_Hakurei_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12019,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1033": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Rico.BP_SMGWeapon_Rico",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Rico_GunFire.Play_SFX_Battle_Character_Cast_Rico_GunFire",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Rico.BP_Projectile_Rico",
+        "/Game/SMG/Art/Effect/Character/Human/Rico/Skill/NS_Rico_Fire_1_002.NS_Rico_Fire_1_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Rico_GunFire.Play_SFX_Battle_Character_Hit_Rico_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Rico/Skill/NS_Rico_Fire_1_Trail.NS_Rico_Fire_1_Trail"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12022,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1032": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Mauriat.BP_SMGWeapon_Mauriat",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Mauriat.BP_Projectile_Mauriat",
+        "/Game/SMG/Art/Effect/Character/Human/Mauriat/NS_Mauriat_Impact_001.NS_Mauriat_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mauriat_GunFire.Play_SFX_Battle_Character_Hit_Mauriat_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Mauriat/NS_Mauriat_Bullet_001.NS_Mauriat_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12024,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1031": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Mista.BP_SMGWeapon_Mista",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Haru.BP_Projectile_Haru",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Haru_GunFire.Play_SFX_Battle_Character_Hit_Haru_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12015,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1030": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Ruci.BP_SMGWeapon_Ruci",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Ruci.BP_Projectile_Ruci",
+        "/Game/SMG/Art/Effect/Character/Human/Ruci/Skill/NS_Ruci_Fire_02.NS_Ruci_Fire_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Ruci_GunFire.Play_SFX_Battle_Character_Hit_Ruci_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Ruci/Skill/NS_Ruci_Fire_03.NS_Ruci_Fire_03",
+        "/Game/SMG/Art/Character/Human/Ruci/Weapon/MI_Ruci_weapon.MI_Ruci_weapon",
+        "/Game/SMG/Art/Character/Human/Ruci/Weapon/MaterialPerm/MI_Ruci_weapon_Dis.MI_Ruci_weapon_Dis"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12020,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1029": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Hakurei.BP_SMGWeapon_Hakurei",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Hakurei.BP_Projectile_Hakurei",
+        "/Game/SMG/Art/Effect/Character/Human/Hakurei/NS_Hakurei_Impact_001.NS_Hakurei_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Hakurei_GunFire.Play_SFX_Battle_Character_Hit_Hakurei_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Hakurei/NS_NS_Hakurei_Bullet_001.NS_NS_Hakurei_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12019,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1028": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Moyashi.BP_SMGWeapon_Moyashi",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Moyashi.BP_Projectile_Moyashi",
+        "/Game/SMG/Art/Effect/Character/Human/Moyashi/NS_Moyashi_Impact_001.NS_Moyashi_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Moyashi_GunFire.Play_SFX_Battle_Character_Hit_Moyashi_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Moyashi/NS_Moyashi_Bullet_001.NS_Moyashi_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12018,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1027": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Shikibu.BP_SMGWeapon_Shikibu",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Shikibu.BP_Projectile_Shikibu",
+        "/Game/SMG/Art/Effect/Character/Human/Shikibu/NS_Shikibu_Impact_001.NS_Shikibu_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Shikibu_GunFire.Play_SFX_Battle_Character_Hit_Shikibu_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Shikibu/NS_Prome_Bullet_001.NS_Prome_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12017,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1026": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Haru.BP_SMGWeapon_Haru",
+        "/Game/SMG/Art/Character/Human/Haru/Weapon/MI_Haru_Weapon.MI_Haru_Weapon",
+        "/Game/SMG/Art/Character/Human/Haru/Weapon/MaterialPerm/MI_Haru_Weapon_Dis.MI_Haru_Weapon_Dis",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Haru.BP_Projectile_Haru",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Haru_GunFire.Play_SFX_Battle_Character_Hit_Haru_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12015,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1025": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Prome.BP_SMGWeapon_Prome",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Prome.BP_Projectile_Prome",
+        "/Game/SMG/Art/Effect/Character/Human/Prome/NS_Prome_Impact_001.NS_Prome_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Prome_GunFire.Play_SFX_Battle_Character_Hit_Prome_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Prome/NS_Prome_Bullet_001.NS_Prome_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12014,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1023": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Akiko.BP_SMGWeapon_Akiko",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Akiko.BP_Projectile_Akiko",
+        "/Game/SMG/Art/Effect/Character/Human/UC/NS_UC_Impact_001.NS_UC_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Akiko_GunFire.Play_SFX_Battle_Character_Hit_Akiko_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Akiko/NS_Akiko_Bullet_001.NS_Akiko_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12013,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1022": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Yeyue.BP_SMGWeapon_Yeyue",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Hazuki2.BP_Projectile_Hazuki2",
+        "/Game/SMG/Art/Effect/Character/Human/Yeyue/NS_yeyue_Impact_001.NS_yeyue_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Hazuki_GunFire.Play_SFX_Battle_Character_Hit_Hazuki_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Yeyue/NS_yeyue_Bullet_001.NS_yeyue_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12011,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1021": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Siro.BP_SMGWeapon_Siro",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Siro.BP_Projectile_Siro",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Art/Effect/Character/Human/Siro/NS_Siro_Impcat_001.NS_Siro_Impcat_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Siro_GunFire.Play_SFX_Battle_Character_Hit_Siro_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Siro/NS_Siro_Bullet_001.NS_Siro_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12007,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1020": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_UC.BP_SMGWeapon_UC",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_UC.BP_Projectile_UC",
+        "/Game/SMG/Art/Effect/Character/Human/UC/NS_UC_Impact_001.NS_UC_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_UC_GunFire.Play_SFX_Battle_Character_Hit_UC_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/UC/NS_UC_Bullet_001.NS_UC_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12005,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1019": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SMG.BP_Projectile_SMG",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Impact_001.NS_NANA_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_GunFire.Play_SFX_Battle_Character_Hit_Nana_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Bullet_001.NS_NANA_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11001
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1016": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SMG.BP_Projectile_SMG",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Impact_001.NS_NANA_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_GunFire.Play_SFX_Battle_Character_Hit_Nana_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Bullet_001.NS_NANA_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11001
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1010": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Zola.BP_SMGWeapon_Zola",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Zola.BP_Projectile_Zola",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/NS_Zola_Impact_001.NS_Zola_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Zola_GunFire.Play_SFX_Battle_Character_Hit_Zola_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/NS_Zola_Bullet_001.NS_Zola_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11002,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1009": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Motoko.BP_SMGWeapon_Motoko",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SMG.BP_Projectile_SMG",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Impact_001.NS_NANA_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_GunFire.Play_SFX_Battle_Character_Hit_Nana_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Bullet_001.NS_NANA_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11001,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1008": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SMG.BP_Projectile_SMG",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Impact_001.NS_NANA_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_GunFire.Play_SFX_Battle_Character_Hit_Nana_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Bullet_001.NS_NANA_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11001
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1006": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SMG.BP_Projectile_SMG",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Impact_001.NS_NANA_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_GunFire.Play_SFX_Battle_Character_Hit_Nana_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Bullet_001.NS_NANA_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11001
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1005": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SMG.BP_Projectile_SMG",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Impact_001.NS_NANA_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_GunFire.Play_SFX_Battle_Character_Hit_Nana_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Bullet_001.NS_NANA_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11001
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1004": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Zola.BP_Projectile_Zola",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/NS_Zola_Impact_001.NS_Zola_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Zola_GunFire.Play_SFX_Battle_Character_Hit_Zola_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/NS_Zola_Bullet_001.NS_Zola_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11002
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1003": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Nana.BP_SMGWeapon_Nana",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SMG.BP_Projectile_SMG",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Impact_001.NS_NANA_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_GunFire.Play_SFX_Battle_Character_Hit_Nana_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Bullet_001.NS_NANA_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11001,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1002": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Core/Items/BP_SMGWeapon_Motoko.BP_SMGWeapon_Motoko",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_MotokoRL.BP_Projectile_MotokoRL",
+        "/Game/SMG/Art/Effect/Character/Human/Adodol/NS_Explo_001.NS_Explo_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_ADD_GunFire.Play_SFX_Battle_Character_Hit_ADD_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_RPG.Curve_ParticleScale_RPG",
+        "/Game/SMG/Art/Effect/Character/Human/Adodol/NS_Adodol_Bullet_001.NS_Adodol_Bullet_001",
+        "/Game/SMG/Art/Character/Human/_Deprecated/ADD/Model/MI_ADD_Bazooka_New.MI_ADD_Bazooka_New"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12001,
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1001": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/T_Icon_Ability_Temp_Nana_01.T_Icon_Ability_Temp_Nana_01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SMG.BP_Projectile_SMG",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Impact_001.NS_NANA_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_GunFire.Play_SFX_Battle_Character_Hit_Nana_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/NS_NANA_Bullet_001.NS_NANA_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11001
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    }
+  }
+}

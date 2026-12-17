@@ -1,0 +1,489 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3562691899",
+        "@GUID": "{7611C2C9-4ACE-4B80-B626-A6886A2A0529}",
+        "@Language": "SFX",
+        "@Hash": "1558991895",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\BNK_VO_Character_Giselle_Bark",
+        "ShortName": "BNK_VO_Character_Giselle_Bark",
+        "Path": "BNK_VO_Character_Giselle_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2538800092",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Afraid",
+              "@GUID": "{1FBAEA1F-9BF1-425F-ACEB-65F7E7C8E73D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4215502853",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Aggrieved_A",
+              "@GUID": "{50E6DCBF-4F06-464C-BFB5-5B35089657A7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4215502854",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Aggrieved_B",
+              "@GUID": "{E32BBF2C-071C-4538-822B-AEC086961F0B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1760451827",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Agree",
+              "@GUID": "{94727237-A5B6-4FE1-B0A4-E7961637802D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2715725135",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Amaze",
+              "@GUID": "{A215CFA1-3690-42E2-ADCD-B91F43821301}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1573462152",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Angry",
+              "@GUID": "{1C1ECC56-4225-4334-8903-FE3131228236}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1276735041",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Cough",
+              "@GUID": "{EE635AD8-CF54-4351-81ED-5B732E16B88C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3206387933",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Disagree",
+              "@GUID": "{C7D5FE4E-0D57-4A5C-9528-4660DD60155D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3181889215",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Disdain",
+              "@GUID": "{EECA9875-BAD2-4371-8706-0D1336FFFCDC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "67833649",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Doubt",
+              "@GUID": "{C9D26859-667A-4EE8-91F4-3825BA9B7229}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2913855652",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Embarrassed",
+              "@GUID": "{A08FD235-B06F-4455-B61C-A1937537D82E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1342096722",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Exclaim",
+              "@GUID": "{941D19C3-9C2B-47AE-A76D-78FFADF94841}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3890753414",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Force_A",
+              "@GUID": "{B6666EED-2F47-46D0-A36D-147C863DE1DA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3890753413",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Force_B",
+              "@GUID": "{DC9241FC-BD73-40D9-90E7-141B06AF7B23}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3890753412",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Force_C",
+              "@GUID": "{19B49A0D-B651-4CA9-B099-075E2136232B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4065184022",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Happy1",
+              "@GUID": "{F6642875-B25E-4E06-9ACB-87FB8B4B667D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4065184021",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Happy2",
+              "@GUID": "{EF2F1971-61F7-48DF-B67C-2CE406AF275A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4065184020",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Happy3",
+              "@GUID": "{791B75C0-A3CD-4EE7-AC8A-8AADB8E2427A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3749126724",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Hesitate",
+              "@GUID": "{905F521F-4B4E-47B0-B823-3CA7FB0CB339}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3047909812",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Hit_A",
+              "@GUID": "{AD603460-03F8-4837-A84A-9428DC647AF7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3047909815",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Hit_B",
+              "@GUID": "{431E9BDA-6D60-43B6-9F37-8293C24C57A7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3047909814",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Hit_C",
+              "@GUID": "{74566D1C-EA73-443B-B212-B8CA6AAB250A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4056191128",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Perfunctory",
+              "@GUID": "{CB3FE4BE-195B-4D4A-91FB-596421CD8B80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1670160745",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Relax_A",
+              "@GUID": "{96CFD319-2BEC-4835-8045-E05A0C0C3F23}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1670160746",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Relax_B",
+              "@GUID": "{1F8C2E27-1BFE-4FE5-8310-EDC4A19723E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1670160747",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Relax_C",
+              "@GUID": "{BEC6207E-B743-42DB-9D16-20F640FA0869}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "624314643",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Sad",
+              "@GUID": "{40996C18-4840-4947-BB71-4C4FC7A0E300}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "166578135",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Scare",
+              "@GUID": "{8997E358-07C1-47CC-A559-68E2DB27F8C2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "473316149",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Shy",
+              "@GUID": "{BA7FE227-5B73-4E40-86B1-4AA04D996A01}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3026294214",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Sign",
+              "@GUID": "{F13B560F-9A97-4042-9DE5-061B55A85C7D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1951075040",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Surprise_A",
+              "@GUID": "{BC333FD8-A0A8-467E-9C57-B2A659ECB43A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1951075043",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Surprise_B",
+              "@GUID": "{DD518063-E056-4C74-8F1F-C8A43350B095}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4009301723",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Think",
+              "@GUID": "{09DF81C4-ABDD-4A99-A248-267C9416EE09}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3341832744",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Worry_A",
+              "@GUID": "{24DD159A-5BE0-430F-8D22-A71427C47A87}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3341832747",
+              "@Name": "Play_VO_Character_Giselle_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Giselle_Bark\\Play_VO_Character_Giselle_Bark_Mood_Worry_B",
+              "@GUID": "{4FBA660B-FEDA-485F-9134-AEA2ADE7CE2C}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1699810633",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Afraid\\VO_Character_Giselle_Bark_Mood_Afraid",
+              "@GUID": "{7719D74A-FFDA-4148-B53C-16C578C54F04}"
+            },
+            {
+              "@Id": "1584595426",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Aggrieved_A\\VO_Character_Giselle_Bark_Mood_Aggrieved_A",
+              "@GUID": "{70E0B05E-6A87-4EC7-91A6-0A417482BDFE}"
+            },
+            {
+              "@Id": "1584595425",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Aggrieved_B\\VO_Character_Giselle_Bark_Mood_Aggrieved_B",
+              "@GUID": "{BBFA3587-F8A5-4ED3-8F17-E33AD6BA991A}"
+            },
+            {
+              "@Id": "3480369228",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Agree\\VO_Character_Giselle_Bark_Mood_Agree",
+              "@GUID": "{2BCAFA7A-9A7A-45D4-A58D-77116692E537}"
+            },
+            {
+              "@Id": "179056112",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Amaze\\VO_Character_Giselle_Bark_Mood_Amaze",
+              "@GUID": "{9471325E-DACA-490F-A4B3-7D3FDA9B86D0}"
+            },
+            {
+              "@Id": "2479170139",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Angry\\VO_Character_Giselle_Bark_Mood_Angry",
+              "@GUID": "{2DF9AFB4-9478-493E-9151-A8FB66DFFABC}"
+            },
+            {
+              "@Id": "1169446978",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Cough\\VO_Character_Giselle_Bark_Mood_Cough",
+              "@GUID": "{7B353EFF-6FCC-48A5-9B91-586CB696B00E}"
+            },
+            {
+              "@Id": "68373912",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Disagree\\VO_Character_Giselle_Bark_Mood_Disagree",
+              "@GUID": "{42782D37-69A3-499A-8CDC-5D1E2F402E74}"
+            },
+            {
+              "@Id": "3490294100",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Disdain\\VO_Character_Giselle_Bark_Mood_Disdain",
+              "@GUID": "{4168A8EC-8164-424A-887D-4826B861D0B1}"
+            },
+            {
+              "@Id": "2023781090",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Doubt\\VO_Character_Giselle_Bark_Mood_Doubt",
+              "@GUID": "{950B48AC-DA30-4E13-BAE6-97DAE20A11C7}"
+            },
+            {
+              "@Id": "1214272791",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Embarrassed\\VO_Character_Giselle_Bark_Mood_Embarrassed",
+              "@GUID": "{BF929C4B-7900-4D94-A932-285C20D6BEC4}"
+            },
+            {
+              "@Id": "303791241",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Exclaim\\VO_Character_Giselle_Bark_Mood_Exclaim",
+              "@GUID": "{FF16A2BE-F3E2-43C1-99F3-9D2F0E48F107}"
+            },
+            {
+              "@Id": "2825037713",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Force_A\\VO_Character_Giselle_Bark_Mood_Force_A",
+              "@GUID": "{8A53ED85-6CFA-49DC-A485-8FDC276D662F}"
+            },
+            {
+              "@Id": "2825037714",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Force_B\\VO_Character_Giselle_Bark_Mood_Force_B",
+              "@GUID": "{F27F2FFE-4C80-402B-92C2-45F4104B7E76}"
+            },
+            {
+              "@Id": "2825037715",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Force_C\\VO_Character_Giselle_Bark_Mood_Force_C",
+              "@GUID": "{464E9222-8C98-4BF0-AE28-91181689BA9A}"
+            },
+            {
+              "@Id": "3165714787",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Happy1\\VO_Character_Giselle_Bark_Mood_Happy1",
+              "@GUID": "{AC31AC90-3518-44B9-8555-A536DD768D23}"
+            },
+            {
+              "@Id": "3165714784",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Happy2\\VO_Character_Giselle_Bark_Mood_Happy2",
+              "@GUID": "{0C2CCBE4-12CC-4B9B-81E9-D5D11B98D1E1}"
+            },
+            {
+              "@Id": "3165714785",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Happy3\\VO_Character_Giselle_Bark_Mood_Happy3",
+              "@GUID": "{5F1F037C-FCC5-4D4B-90A2-B400C4688C10}"
+            },
+            {
+              "@Id": "3708442333",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Hesitate\\VO_Character_Giselle_Bark_Mood_Hesitate",
+              "@GUID": "{8BD56259-BDF2-4028-BDCE-9B09442F1AA3}"
+            },
+            {
+              "@Id": "3887666619",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Hit_A\\VO_Character_Giselle_Bark_Mood_Hit_A",
+              "@GUID": "{B6D2CDA9-B607-4E91-A23A-C55FD48C5326}"
+            },
+            {
+              "@Id": "3887666616",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Hit_B\\VO_Character_Giselle_Bark_Mood_Hit_B",
+              "@GUID": "{DE6864B1-85A5-41B2-98A6-D7F93E45437C}"
+            },
+            {
+              "@Id": "3887666617",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Hit_C\\VO_Character_Giselle_Bark_Mood_Hit_C",
+              "@GUID": "{D11A3E99-74FE-41BA-A6C1-B2002525E1B1}"
+            },
+            {
+              "@Id": "1299606135",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Perfunctory\\VO_Character_Giselle_Bark_Mood_Perfunctory",
+              "@GUID": "{08AD0356-523A-43F9-AD77-3A1A910E78BD}"
+            },
+            {
+              "@Id": "332751742",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Relax_A\\VO_Character_Giselle_Bark_Mood_Relax_A",
+              "@GUID": "{3D00021C-D1BD-4667-9210-2567AE6C6C74}"
+            },
+            {
+              "@Id": "332751741",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Relax_B\\VO_Character_Giselle_Bark_Mood_Relax_B",
+              "@GUID": "{C69646B6-E19E-40CD-8845-F428DF12E8CD}"
+            },
+            {
+              "@Id": "332751740",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Relax_C\\VO_Character_Giselle_Bark_Mood_Relax_C",
+              "@GUID": "{9AF1FD8C-2321-4265-A10D-C976D14B987E}"
+            },
+            {
+              "@Id": "1502252752",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Sad\\VO_Character_Giselle_Bark_Mood_Sad",
+              "@GUID": "{49F9C5C6-6063-4B89-8699-142F35ACCCC8}"
+            },
+            {
+              "@Id": "750676108",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Scare\\VO_Character_Giselle_Bark_Mood_Scare",
+              "@GUID": "{D628842D-DCCB-4057-9F99-7CFCDFF16F22}"
+            },
+            {
+              "@Id": "1384809430",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Shy\\VO_Character_Giselle_Bark_Mood_Shy",
+              "@GUID": "{DF6AD539-4A5A-4E5E-9420-C698C22E5C20}"
+            },
+            {
+              "@Id": "3624626127",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Sign\\VO_Character_Giselle_Bark_Mood_Sign",
+              "@GUID": "{C59328BF-03FC-4C07-9A9F-E69EB0D3E218}"
+            },
+            {
+              "@Id": "696418593",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Surprise_A\\VO_Character_Giselle_Bark_Mood_Surprise_A",
+              "@GUID": "{D02B9AE8-973B-44A5-A856-3FCD88D55C1E}"
+            },
+            {
+              "@Id": "696418594",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Surprise_B\\VO_Character_Giselle_Bark_Mood_Surprise_B",
+              "@GUID": "{FD792618-805C-4C50-87DA-CE1E690ED106}"
+            },
+            {
+              "@Id": "1568725156",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Think\\VO_Character_Giselle_Bark_Mood_Think",
+              "@GUID": "{D5B1E29E-6A26-4A41-A8CC-933108E4F7CC}"
+            },
+            {
+              "@Id": "3992543951",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Worry_A\\VO_Character_Giselle_Bark_Mood_Worry_A",
+              "@GUID": "{634A4498-8F20-49AC-8BE0-22AC89476BD0}"
+            },
+            {
+              "@Id": "3992543948",
+              "@Name": "VO_Character_Giselle_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark\\VO_Character_Giselle_Bark_Mood_Worry_B\\VO_Character_Giselle_Bark_Mood_Worry_B",
+              "@GUID": "{62EBB451-A899-401C-BF60-518AECC36098}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "679421617",
+        "@GUID": "{FD548366-B9E3-4322-8932-C01B4BC0B862}",
+        "@Language": "SFX",
+        "@Hash": "3551789239",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Settings",
+        "ShortName": "SFX_Battle_Settings",
+        "Path": "SFX_Battle_Settings.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1016773429",
+              "@Name": "Set_Game_Parameter_SFX_Battle_3D",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Settings\\Set_Game_Parameter_SFX_Battle_3D",
+              "@GUID": "{992ED629-6D7B-4235-B807-887532FD5DCC}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1355786028",
+              "@Name": "Set_Game_Parameter_SFX_Battle_3Dto2D",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Settings\\Set_Game_Parameter_SFX_Battle_3Dto2D",
+              "@GUID": "{F5E76DF0-16AB-42AA-99CC-A1D2EB9F79D8}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "943278493",
+              "@Name": "Set_SFX_Battle_SideView",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Settings\\Set_SFX_Battle_SideView",
+              "@GUID": "{83A02BDF-358E-4C99-ACAE-E9A9B6D95404}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

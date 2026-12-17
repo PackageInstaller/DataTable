@@ -1,0 +1,1032 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3449083204",
+        "@GUID": "{B582FC67-66A9-466F-AED2-B6D65D9435B1}",
+        "@Language": "Japanese",
+        "@Hash": "3832309810",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia",
+        "ShortName": "VOX_Battle_Character_Jormungia",
+        "Path": "Japanese\\VOX_Battle_Character_Jormungia.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1933982885",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Birth",
+              "@GUID": "{3F12C6AA-32FF-4FDE-ADB1-95F11F76FCF9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.573292",
+              "@DurationMax": "3.545813",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "241670079",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Birth_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "256020413",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Birth_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2022165681",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Birth_001",
+              "@GUID": "{4561657A-9758-467F-AF67-8D05F9118E87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.545813",
+              "@DurationMax": "3.545813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "256020413",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2022165682",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Birth_002",
+              "@GUID": "{7984BC6F-451D-40D6-A838-4064FD80CCBA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.573292",
+              "@DurationMax": "2.573292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "241670079",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "362950336",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Death",
+              "@GUID": "{2BBE650E-1892-44D8-9FBC-143632DAB4E9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.181854",
+              "@DurationMax": "2.990521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "30495836",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "264624182",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2533391716",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Death_001",
+              "@GUID": "{345A795A-A37D-4A58-9A90-A0649FA831CF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.181854",
+              "@DurationMax": "1.181854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "30495836",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2533391719",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Death_002",
+              "@GUID": "{ED826B7C-8FAD-40A8-81FF-8014EBDED937}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.990521",
+              "@DurationMax": "2.990521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "264624182",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2204079515",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_FinallyKill",
+              "@GUID": "{362AE38C-B3D6-4460-BC2F-5E2915BDBCBF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.584333",
+              "@DurationMax": "3.791354",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "273536935",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FinallyKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FinallyKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "515775173",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FinallyKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FinallyKill_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4012242811",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_FinallyKill_001",
+              "@GUID": "{95031FF5-1F3D-4661-8A18-157DA03B879B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.584333",
+              "@DurationMax": "1.584333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "273536935",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4012242808",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_FinallyKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_FinallyKill_002",
+              "@GUID": "{DF2456DA-6DA0-4BD8-A59B-0C6B5E09354C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.791354",
+              "@DurationMax": "3.791354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "515775173",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FinallyKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FinallyKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4115830145",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_FullAttack",
+              "@GUID": "{BA02E5AD-5DC0-4533-B594-3D619F31A4D4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.09575",
+              "@DurationMax": "4.219666",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "426591452",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "837253396",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "972512011",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "279488021",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_FullAttack_001",
+              "@GUID": "{9D8F5A14-BF29-41D3-A255-E75BFD5719F3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.09575",
+              "@DurationMax": "2.09575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "837253396",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "279488022",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_FullAttack_002",
+              "@GUID": "{828039D8-42B9-4F98-AC98-DA1C4D26459F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.242354",
+              "@DurationMax": "2.242354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "426591452",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "279488023",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_FullAttack_003",
+              "@GUID": "{8750EC46-F92B-4143-BEF8-BF2ABCD5AD3C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.219666",
+              "@DurationMax": "4.219666",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "972512011",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1825107953",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Hint_001",
+              "@GUID": "{A181EF09-0D29-48A1-9251-9BA5F1F954A9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.921833",
+              "@DurationMax": "2.921833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "481375475",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "602119261",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Hurt",
+              "@GUID": "{20A80D82-DE9D-4920-BD23-44EBFAA9BADE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.7695",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "285236892",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "296081562",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "668910711",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2568093529",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Hurt_001",
+              "@GUID": "{ACCDDF31-F177-49CB-BF31-122B1B336E5E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.597417",
+              "@DurationMax": "0.597417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "296081562",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2568093530",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Hurt_002",
+              "@GUID": "{E796200E-A7B7-4A2A-9A2D-B8231611F792}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.7695",
+              "@DurationMax": "0.7695",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "668910711",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2568093531",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Hurt_003",
+              "@GUID": "{D9D5E443-BE04-452F-B306-9F99D7CD70FC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.748125",
+              "@DurationMax": "0.748125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "285236892",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3226002287",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Injury",
+              "@GUID": "{4B217A02-D216-48DA-9652-2C0126E6BCD0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "3.012021",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "510560597",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Injury_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Injury_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "868853568",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Injury_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Injury_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3820131399",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Injury_001",
+              "@GUID": "{E0F1FD4C-44AF-4E94-86A2-56A81CB043A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.012021",
+              "@DurationMax": "3.012021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "868853568",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3820131396",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Injury_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Injury_002",
+              "@GUID": "{38F5AC26-8DD8-461E-B663-DDCE08A6A4A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.940187",
+              "@DurationMax": "2.940187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "510560597",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Injury_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Injury_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3150201175",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_NormalKill",
+              "@GUID": "{C1176F4F-88F9-43FA-BF3C-6E6519A6FD58}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.150875",
+              "@DurationMax": "3.539396",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "260069421",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "275558420",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "824581281",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "295814687",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_NormalKill_001",
+              "@GUID": "{715CFF4A-5147-42E6-8B0A-7543BC984452}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.240333",
+              "@DurationMax": "1.240333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "275558420",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "295814684",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_NormalKill_002",
+              "@GUID": "{32417628-BCD8-4B2C-BFE8-45910F069B54}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.539396",
+              "@DurationMax": "3.539396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "260069421",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "295814685",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_NormalKill_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_NormalKill_003",
+              "@GUID": "{6CFD1EF1-8C0E-4F66-BEDC-0E8C14F16892}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.150875",
+              "@DurationMax": "1.150875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "824581281",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_NormalKill_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1345614189",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Reload",
+              "@GUID": "{9F8CE66E-0E36-4F5C-8DC7-F4122039C019}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.723312",
+              "@DurationMax": "1.935771",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "54804638",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Reload_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "387172663",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Reload_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "74516393",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Reload_001",
+              "@GUID": "{7661F5D8-81D8-4FDD-A313-2A4EFA008B59}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.723312",
+              "@DurationMax": "1.723312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "387172663",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "74516394",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Reload_002",
+              "@GUID": "{F7D5DDE3-950A-4996-ABE8-965F3E6D87DF}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.935771",
+              "@DurationMax": "1.935771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "54804638",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1763543142",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Skill_Long",
+              "@GUID": "{ECC53E9E-E776-4330-B0DD-B65B52D0E578}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.541667",
+              "@DurationMax": "3.311563",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "922516678",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Long_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Long_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "951946128",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Long_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Long_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "532927198",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Skill_Long_001",
+              "@GUID": "{592218FE-97A9-418C-B86F-9622D5221D94}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.541667",
+              "@DurationMax": "2.541667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "951946128",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "532927197",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Skill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Skill_Long_002",
+              "@GUID": "{F87BBA2B-A909-400E-A8AA-F285921363CF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.311563",
+              "@DurationMax": "3.311563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "922516678",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Long_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Long_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2136198410",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Skill_Short",
+              "@GUID": "{7D564137-FEA3-49A1-A09C-3EDEA5783085}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.935229",
+              "@DurationMax": "2.248958",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "8330737",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "230752271",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Short_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3134281626",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Skill_Short_001",
+              "@GUID": "{4C8E8FFB-F1A1-46F2-97F3-FB815588E91F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.248958",
+              "@DurationMax": "2.248958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "8330737",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3134281625",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Skill_Short_002",
+              "@GUID": "{076819C6-B257-4E73-9F4C-8BA5B44DE7DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.935229",
+              "@DurationMax": "1.935229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "230752271",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3652142651",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_SpecialAttack",
+              "@GUID": "{87D1F8A1-BCE3-4ACC-B3A9-95096B635105}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.196021",
+              "@DurationMax": "2.196021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "318330236",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4021119835",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_SpecialAttack_001",
+              "@GUID": "{2F58C8EA-86EF-4355-958E-73975308FF60}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.196021",
+              "@DurationMax": "2.196021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "318330236",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "98669278",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Switch",
+              "@GUID": "{3F217D58-971B-4ACF-8E7A-B85E2DEE8915}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.14675",
+              "@DurationMax": "4.822875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "91593920",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "735614592",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "916409054",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2453078118",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Switch_001",
+              "@GUID": "{CDED3C23-E64E-4DFB-97D4-02F705B58F09}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.14675",
+              "@DurationMax": "2.14675",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "735614592",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2453078117",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Switch_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Switch_002",
+              "@GUID": "{D77265E4-17F8-4FF5-8AF8-731A15AC9EEA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.822875",
+              "@DurationMax": "4.822875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "91593920",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2453078116",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Switch_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Switch_003",
+              "@GUID": "{4AD5C97F-802D-4C83-9DD1-411F6E69A871}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.448937",
+              "@DurationMax": "3.448937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "916409054",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Switch_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4294153764",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_UltraSkill_Long",
+              "@GUID": "{8E3A3465-AEAC-43CC-95C4-800ABAE0CAC5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.86375",
+              "@DurationMax": "4.86375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "926283664",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1640117856",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_UltraSkill_Long_001",
+              "@GUID": "{F7841D77-D187-4CB5-B0EE-5349FFE8739E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.86375",
+              "@DurationMax": "4.86375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "926283664",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1876371564",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_UltraSkill_Short",
+              "@GUID": "{65324EA9-706E-48DC-BDD8-BF4FEB895CF7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.211458",
+              "@DurationMax": "2.211458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "514531840",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2208959512",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_UltraSkill_Short_001",
+              "@GUID": "{9DC97601-F8C2-44A7-8D74-80954E3F53DC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.211458",
+              "@DurationMax": "2.211458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "514531840",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1157116993",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\Old\\Play_VOX_Battle_Character_Jormungia_Wave",
+              "@GUID": "{F144E4F7-5B23-4D19-B486-4795630253E3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.471313",
+              "@DurationMax": "3.694896",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "94735691",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "347726564",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "659262099",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4066364245",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Wave_001",
+              "@GUID": "{1322AD16-F1FD-44D0-B017-35D06458B824}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.471313",
+              "@DurationMax": "2.471313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "347726564",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4066364246",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Wave_002",
+              "@GUID": "{A78F2871-B328-4E54-905A-A5C17670FF46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.492021",
+              "@DurationMax": "3.492021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "94735691",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4066364247",
+              "@Name": "Play_VOX_Battle_Character_Jormungia_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_Battle_Character_Jormungia_Wave_003",
+              "@GUID": "{441C48B4-EC04-4693-B19B-88AF677AF124}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.694896",
+              "@DurationMax": "3.694896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "659262099",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_Battle_Character_Jormungia_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4242208349",
+              "@Name": "Play_VOX_System_Character_Win_Jormungia_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_System_Character_Win_Jormungia_001",
+              "@GUID": "{3C19A271-A000-4B93-A6CA-A57195AE405D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.012125",
+              "@DurationMax": "2.012125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "936137110",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_System_Character_Win_Jormungia_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_System_Character_Win_Jormungia_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4242208350",
+              "@Name": "Play_VOX_System_Character_Win_Jormungia_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_System_Character_Win_Jormungia_002",
+              "@GUID": "{D877F93C-B23E-4AB4-AA4B-8FB4A9534087}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.868604",
+              "@DurationMax": "2.868604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "645240230",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_System_Character_Win_Jormungia_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_System_Character_Win_Jormungia_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4242208351",
+              "@Name": "Play_VOX_System_Character_Win_Jormungia_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Jormungia\\Jormungia\\New\\Play_VOX_System_Character_Win_Jormungia_003",
+              "@GUID": "{60B39FDE-0CD1-4662-B957-158E7A778617}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.741021",
+              "@DurationMax": "4.741021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "609104597",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Jormungia\\VOX_System_Character_Win_Jormungia_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Jormungia\\VOX_System_Character_Win_Jormungia_003_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

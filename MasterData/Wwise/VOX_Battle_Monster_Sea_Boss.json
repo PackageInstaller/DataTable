@@ -1,0 +1,323 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1876208918",
+        "@GUID": "{67E3568E-8293-4D5E-8CAD-8A4EE258258C}",
+        "@Language": "Japanese",
+        "@Hash": "3957310468",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss",
+        "ShortName": "VOX_Battle_Monster_Sea_Boss",
+        "Path": "Japanese\\VOX_Battle_Monster_Sea_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1900769081",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase01_Attack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase01_Attack",
+              "@GUID": "{B3D4FD56-CCB3-4D77-A5CA-B9D06991AED3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.760125",
+              "@DurationMax": "1.846083",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "572464241",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Attack_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Attack_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "916731661",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Attack_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Attack_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1013195686",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Attack_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Attack_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1033360969",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase01_Death_01",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase01_Death_01",
+              "@GUID": "{FCF65317-D5E7-407F-A730-396F4BEA455F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.555083",
+              "@DurationMax": "2.555083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "724730025",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Death_01.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Death_01_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1416604420",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase01_Growl",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase01_Growl",
+              "@GUID": "{31E9F585-6979-4D11-B3B3-FB2318DECA54}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.765208",
+              "@DurationMax": "6.264875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "622669",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Growl_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Growl_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "424129493",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Growl_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Growl_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3112685102",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase01_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase01_Hurt",
+              "@GUID": "{D7760829-2FC4-439D-B191-9D27ADBA33DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.475688",
+              "@DurationMax": "1.836104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "488601735",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Hurt_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Hurt_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "540603232",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Hurt_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Hurt_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "833842977",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Hurt_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Hurt_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3425564794",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase01_Scream",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase01_Scream",
+              "@GUID": "{0FAF7D02-D63A-41EA-96B3-238536CE14BC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.772",
+              "@DurationMax": "4.883375",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "85481989",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Scream_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Scream_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "316563324",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Scream_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Scream_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1287320471",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase01_Sequence_Entrance",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Sequence\\Play_VOX_Battle_Monster_Sea_Boss_Phase01_Sequence_Entrance",
+              "@GUID": "{219B0D52-2504-4D88-99CA-5B876507D498}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.857208",
+              "@DurationMax": "6.857208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "842156530",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Sequence_Entrance.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase01_Sequence_Entrance_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1619407608",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase02_Attack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase02_Attack",
+              "@GUID": "{E8ED7C04-C24B-4195-A2E2-F694E7981B39}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.613667",
+              "@DurationMax": "1.636104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "253217236",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Attack_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Attack_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "779746283",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Attack_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Attack_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "789161998",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Attack_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Attack_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3250612663",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase02_Growl_01",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase02_Growl_01",
+              "@GUID": "{79A4ED80-B5D6-433C-9172-204259E03059}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.633167",
+              "@DurationMax": "4.633167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "252685823",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Growl_01.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Growl_01_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3020609183",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase02_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase02_Hurt",
+              "@GUID": "{3512F2FD-B474-4211-BC33-28D02680B837}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.696187",
+              "@DurationMax": "1.854729",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "275831814",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Hurt_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Hurt_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "437023373",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Hurt_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Hurt_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "595208750",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Hurt_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Hurt_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "225391219",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase02_Scream_01",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase02_Scream_01",
+              "@GUID": "{C0E3EE3C-CA35-46EA-99CC-02E24AC8E1D1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.121687",
+              "@DurationMax": "4.121687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "714291377",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Scream_01.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Scream_01_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "225391216",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase02_Scream_02",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Skill\\Play_VOX_Battle_Monster_Sea_Boss_Phase02_Scream_02",
+              "@GUID": "{A7C72D4E-9FA1-4AD7-BB52-C6815601E45B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.421396",
+              "@DurationMax": "4.421396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "89222474",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Scream_02.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Scream_02_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3012426632",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase02_Sequence_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Sequence\\Play_VOX_Battle_Monster_Sea_Boss_Phase02_Sequence_Death",
+              "@GUID": "{CD9D3BD2-8A9E-4C3F-BC14-B10CD9AC327D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.569021",
+              "@DurationMax": "14.569021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "473665013",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Sequence_Death.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Sequence_Death_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "505543544",
+              "@Name": "Play_VOX_Battle_Monster_Sea_Boss_Phase02_Sequence_Entrance",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Sea_Boss\\Sequence\\Play_VOX_Battle_Monster_Sea_Boss_Phase02_Sequence_Entrance",
+              "@GUID": "{D7CFE0AE-6E9F-4D50-8759-E5B4814A323A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "15.36046",
+              "@DurationMax": "15.36046",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "729747140",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Sequence_Entrance.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\Sea\\VOX_Battle_Monster_Sea_Boss_Phase02_Sequence_Entrance_BE888497.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

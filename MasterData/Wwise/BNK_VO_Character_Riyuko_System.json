@@ -1,0 +1,1256 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2248059154",
+        "@GUID": "{A118BA1A-04D3-405B-99B6-7E79E81D1E44}",
+        "@Language": "SFX",
+        "@Hash": "83253741",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\BNK_VO_Character_Riyuko_System",
+        "ShortName": "BNK_VO_Character_Riyuko_System",
+        "Path": "BNK_VO_Character_Riyuko_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1220267514",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_Change_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_Change_001",
+              "@GUID": "{799581F8-9032-4FC2-8827-B0E01EA0EFF9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1220267513",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_Change_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_Change_002",
+              "@GUID": "{F40298B2-BDAE-4F50-949D-84DAE9160116}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1220267512",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_Change_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_Change_003",
+              "@GUID": "{23C9CAC9-4175-463D-9214-1FD02681C355}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1528006120",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_Change_01",
+              "@GUID": "{8ECA256E-AA66-4D08-86B7-148303673742}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1528006123",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_Change_02",
+              "@GUID": "{1D268644-3F4B-4380-B5D7-4BDB6FE83757}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1528006122",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_Change_03",
+              "@GUID": "{1DDF6B65-CDDA-4392-9B5F-5DAAFA34EF19}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3187187010",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_get_B_Post",
+              "@GUID": "{56CB6E8D-7CE7-48E4-98FF-A43D574EF7AF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4113655511",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_get_B_Pre",
+              "@GUID": "{0F94D0A6-4611-4158-B90D-E83766EF57FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3849594142",
+              "@Name": "Play_VO_Character_Riyuko_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Character_Select_001",
+              "@GUID": "{442FC331-F958-486B-8165-231025A0632D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "161871076",
+              "@Name": "Play_VO_Character_Riyuko_System_Comp_End01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Comp_End01_001",
+              "@GUID": "{B57271D8-2594-4956-8CDD-01A4E24513BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "161871079",
+              "@Name": "Play_VO_Character_Riyuko_System_Comp_End01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Comp_End01_002",
+              "@GUID": "{BC8A042E-6E5C-488F-9198-5AD3E0A69611}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "161871078",
+              "@Name": "Play_VO_Character_Riyuko_System_Comp_End01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Comp_End01_003",
+              "@GUID": "{1F16F618-AED8-4419-973C-958E3AE41E60}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2167084353",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_CharacterBirthday",
+              "@GUID": "{31F12133-8F27-483D-97E8-6FD944D322E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3179026671",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Gift_001",
+              "@GUID": "{FE6C06D6-D130-4F50-98B9-26B918A37E96}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3179026668",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Gift_002",
+              "@GUID": "{FA6CAE5E-2418-4681-B42E-FBE07DD9E59F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3179026669",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Gift_003",
+              "@GUID": "{A7934828-48B1-41B5-A38D-F6857CDF8E00}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3768556207",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_011",
+              "@GUID": "{AEF145E7-888C-4CE4-B3EF-63FEE04BE649}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3768556204",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_012",
+              "@GUID": "{9C3B5B63-0B5B-4F29-B3F3-B70D48369F33}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3768556205",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_013",
+              "@GUID": "{E3CAC315-07B7-4539-9CC1-57E6ADDB886C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3751778618",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_021",
+              "@GUID": "{DD5136D1-CACB-4317-B50D-092547C90ECB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3751778617",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_022",
+              "@GUID": "{002E0C28-CFCE-4503-BE34-860A202C87E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3751778616",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_023",
+              "@GUID": "{949CE060-1824-46EF-8166-32D3697923AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3735000905",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_031",
+              "@GUID": "{8600E3AD-54A9-4876-9992-856908840C55}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3735000906",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_032",
+              "@GUID": "{A757EBB0-8591-4477-AA7A-86E9CA1ED7AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3735000907",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Greet_033",
+              "@GUID": "{059E431A-6669-45D1-81B6-E9C6F1EBBEAC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1423326588",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_011",
+              "@GUID": "{89343D80-6E0B-43F1-A5A6-9E0AD5AD8616}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1423326591",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_012",
+              "@GUID": "{BF7357A3-3A1B-4190-A8BA-9A1AD969902F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1423326590",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_013",
+              "@GUID": "{1861D1E5-98BE-43A4-9E6C-4B5A926E8CB0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1372993701",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_021",
+              "@GUID": "{99424C8B-957A-4816-AF01-44629249F37E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1372993702",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_022",
+              "@GUID": "{E38E1C20-FB78-41BA-B57C-7A8B2DE71D8C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1372993703",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_023",
+              "@GUID": "{0D17D8A5-CA4C-403D-84AD-90D93A4A9B89}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1389771286",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_031",
+              "@GUID": "{04B186EF-9877-44CE-82F1-625BE2B3FBF0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1389771285",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_032",
+              "@GUID": "{9AA3A69E-DF6C-4764-8EB1-3FB2B189D86B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1389771284",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_Interact_033",
+              "@GUID": "{E4F0813A-C42B-4777-8B70-1A9535545953}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1382811025",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_PlayerBirthday",
+              "@GUID": "{66B46871-7BD1-47C1-BCAF-77495315C992}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "414848309",
+              "@Name": "Play_VO_Character_Riyuko_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Favor_RiderGift_001",
+              "@GUID": "{740DEB70-E741-4D14-AC81-EC7128C511C4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1674655636",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR",
+              "@GUID": "{DCB04602-94DF-4C48-900E-79BC9699B27F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "818371134",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{C4AB54AC-274E-41F6-B032-D64C4BBD2E2C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "818371133",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{CA8A37D5-75F3-49B9-AA0B-A2D688C0C296}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "818371132",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{9C3B3DE5-CD42-499E-9963-0308933E991B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2932771631",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{4749D829-5852-45A4-867F-7B2A7CA508EF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2932771628",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{08E4616F-0E14-4780-9905-20B3CE42DF5A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2932771629",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{D50F5E7B-92FC-4759-9A28-35CCA1A0AD18}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2791549477",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Return_001",
+              "@GUID": "{34061CCC-5D70-4325-B73D-5DE6ADCAF0FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2791549478",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Return_002",
+              "@GUID": "{C131D9CC-99CC-4BB3-A499-FF0FAD18FE34}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2791549479",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_ASMR_Return_003",
+              "@GUID": "{C0F5148C-B179-4EE1-BE87-7E6030955183}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4200561495",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A001_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A001_001",
+              "@GUID": "{F756BA64-21FC-4A5D-BAF5-5E19F57386FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "329118321",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_001",
+              "@GUID": "{5BA92C2B-4306-41F9-ACCD-B0D6333D2445}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "329118322",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_002",
+              "@GUID": "{23743174-16DB-4E67-9B42-9560804E852B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "746030818",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A105_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A105_001",
+              "@GUID": "{6F9FF7D2-4077-4B1C-887C-2794A71C0E27}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2638501641",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A201_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A201_001",
+              "@GUID": "{68412BA1-B984-4070-90CF-A6A39BEB903C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1870335130",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A206_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A206_001",
+              "@GUID": "{F67F10EA-2982-4BB2-BF58-26153C3ACF28}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4188589795",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A306_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_A306_001",
+              "@GUID": "{0A2812D5-FC86-45B6-BF43-6AB747551F8D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1050333415",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q001_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q001_001",
+              "@GUID": "{30813FD9-6964-42F8-ADA8-74E51DE3B040}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1249845944",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q002_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q002_001",
+              "@GUID": "{3160BBC8-45BA-48A9-9685-C51F1D52AE3B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1679639753",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q003_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q003_001",
+              "@GUID": "{EE4078CD-6E8E-4866-AA1F-4A5B05474736}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3253608238",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q101_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q101_001",
+              "@GUID": "{59A24002-BF84-46B7-9EBD-C1B06AB94E13}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2068415553",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q102_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q102_001",
+              "@GUID": "{CEB9B7D6-AC7B-45A3-842F-5F5E57596EE4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1192261040",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q103_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q103_001",
+              "@GUID": "{99E9E2E4-4DAB-4A5B-8BD0-EA5CE67F84D9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "762467107",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q104_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q104_001",
+              "@GUID": "{6727A139-61A5-4CF9-A7FF-CDD95D2BF702}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1305471986",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q105_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q105_001",
+              "@GUID": "{E4FBACBC-9E81-4855-89FB-CB62021AC94F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "82831705",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q201_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q201_001",
+              "@GUID": "{C6950C50-FA0D-4F68-9CE3-34EBEB9983F6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "512625638",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q202_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q202_001",
+              "@GUID": "{A9C3F618-CBDA-41C7-BD85-43AF1639BC2D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3324035191",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q203_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q203_001",
+              "@GUID": "{8E829519-D6FC-41B0-B19E-4830FE1F7B58}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2303683916",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q204_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q204_001",
+              "@GUID": "{7915FC88-EA31-423D-A883-CF883C0CA0B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2217382461",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q205_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q205_001",
+              "@GUID": "{E3A2B11B-1B24-4333-B150-508ADC9A628D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3609632490",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q206_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q206_001",
+              "@GUID": "{6C94D2A1-AF94-4C88-83F4-250C005E1824}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1691548352",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q301_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q301_001",
+              "@GUID": "{30F398B8-DD87-4FA1-8D82-F78B2D4EC765}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "312179663",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q302_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q302_001",
+              "@GUID": "{C677B4CD-82DE-4B90-BBF0-84D86C071EFA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2997496958",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q303_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q303_001",
+              "@GUID": "{E966E370-74C1-4563-A5DF-C17BE34AA35C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1347839317",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q304_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q304_001",
+              "@GUID": "{AE1E3303-6222-4406-B027-4AD17B552C76}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "923268324",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q305_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q305_001",
+              "@GUID": "{9CD1F525-6A12-4D35-ACFB-0BA9FBFAF013}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "506355827",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q306_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q306_001",
+              "@GUID": "{9AC1AA32-C971-40DA-B490-2833F7EDFD07}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4188337765",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{597A23CF-4EDE-4A0E-B131-1C4766D6B1FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4188337766",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{F9059F7B-07D4-4E25-BB26-AFFB2F09CE25}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4188337767",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{6149DA49-7538-43B7-80E3-BA93B8FAB28A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "924880841",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Start_001",
+              "@GUID": "{8ED8876D-63CA-4903-84ED-5622D5AE4237}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "924880842",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Start_002",
+              "@GUID": "{F41CC454-4352-43E8-8F10-4BDCD46268A8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "924880843",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Comp_Start_003",
+              "@GUID": "{7076EE39-E85D-4F72-B21A-8A84A9CDB390}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3128479076",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Inter01_001",
+              "@GUID": "{8524B6A9-88B2-4666-825D-D573E2C91377}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3128479079",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Inter01_002",
+              "@GUID": "{B74B73C0-B5B0-4416-9003-EDFB22C5B7AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3128479078",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Inter01_003",
+              "@GUID": "{0F837032-1749-4D52-943B-C851076810E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1687236680",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_001",
+              "@GUID": "{80E7D930-9F31-4BA9-810F-18A74C8ABF09}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1687236683",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_002",
+              "@GUID": "{2C6CDE45-BC2A-488F-94EC-20F9B38BB569}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1687236682",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_003",
+              "@GUID": "{6E100780-BBB8-4737-9CEF-515C6F23DC69}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3391059250",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{EAC5CDD6-D4B4-45AA-A3AC-B32BFC3F99C1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2587343041",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{3B319C7B-86CC-4DCA-B00E-0A09A65D2365}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "585214406",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{84F61C96-4F47-4EDC-979D-2EB446BE7DAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2499414257",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{4715C813-1783-49F1-8407-3FFC39995A4E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "545093207",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_Date_001",
+              "@GUID": "{E8697C1D-EA1D-46A7-A016-48991E139FD2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "890599194",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{FF961180-BDFA-4A0C-AD1D-AB75A5931ED6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3319673252",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Promotion_001",
+              "@GUID": "{DB6505EC-FA84-4654-AF72-CB677B387376}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3319673255",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Promotion_002",
+              "@GUID": "{0C7A0C65-1E1F-4BB0-88ED-632A8456A813}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3319673254",
+              "@Name": "Play_VO_Character_Riyuko_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Riyuko_System\\Play_VO_Character_Riyuko_System_Lobby_Promotion_003",
+              "@GUID": "{D124B2AA-CCA5-4D42-8EC9-712684DD8751}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "442207759",
+              "@Name": "VO_Character_Riyuko_System_Character_Change_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_Change_001\\VO_Character_Riyuko_System_Character_Change_001",
+              "@GUID": "{4E6E4E4B-D40E-44BB-AC31-9524F943F9E2}"
+            },
+            {
+              "@Id": "442207756",
+              "@Name": "VO_Character_Riyuko_System_Character_Change_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_Change_002\\VO_Character_Riyuko_System_Character_Change_002",
+              "@GUID": "{63AE652F-B3F1-4D7C-9EBB-1E7ACA00A144}"
+            },
+            {
+              "@Id": "442207757",
+              "@Name": "VO_Character_Riyuko_System_Character_Change_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_Change_003\\VO_Character_Riyuko_System_Character_Change_003",
+              "@GUID": "{B5A7501C-0AE5-41F1-A00F-8C4A0033C71D}"
+            },
+            {
+              "@Id": "3405748107",
+              "@Name": "VO_Character_Riyuko_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_Change_01\\VO_Character_Riyuko_System_Character_Change_01",
+              "@GUID": "{E0217A9A-0049-483C-BAAC-2AD0FC83E084}"
+            },
+            {
+              "@Id": "3405748104",
+              "@Name": "VO_Character_Riyuko_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_Change_02\\VO_Character_Riyuko_System_Character_Change_02",
+              "@GUID": "{2B5EDB01-0304-4EA0-BC30-3C007C1EEF02}"
+            },
+            {
+              "@Id": "3405748105",
+              "@Name": "VO_Character_Riyuko_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_Change_03\\VO_Character_Riyuko_System_Character_Change_03",
+              "@GUID": "{21C8047E-53C5-4E51-9E28-D992B3259C8F}"
+            },
+            {
+              "@Id": "3811163759",
+              "@Name": "VO_Character_Riyuko_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_get_B_Post\\VO_Character_Riyuko_System_Character_get_B_Post",
+              "@GUID": "{2B8DC8EE-2276-4A50-8330-E0DC6E57FA41}"
+            },
+            {
+              "@Id": "356077164",
+              "@Name": "VO_Character_Riyuko_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_get_B_Pre\\VO_Character_Riyuko_System_Character_get_B_Pre",
+              "@GUID": "{694E067E-B41D-430C-8AEE-87CB8F5FE690}"
+            },
+            {
+              "@Id": "3022576015",
+              "@Name": "VO_Character_Riyuko_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Character_Select_001\\VO_Character_Riyuko_System_Character_Select_001",
+              "@GUID": "{599EA44D-0516-4263-824F-B2CE0D6BC586}"
+            },
+            {
+              "@Id": "557942833",
+              "@Name": "VO_Character_Riyuko_System_Comp_End01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Comp_End01_001\\VO_Character_Riyuko_System_Comp_End01_001",
+              "@GUID": "{356F9E40-537F-4766-904F-03AC6FFB3FA2}"
+            },
+            {
+              "@Id": "557942834",
+              "@Name": "VO_Character_Riyuko_System_Comp_End01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Comp_End01_002\\VO_Character_Riyuko_System_Comp_End01_002",
+              "@GUID": "{686E0771-6802-4CDE-BFDE-6ADC3A32CBA9}"
+            },
+            {
+              "@Id": "557942835",
+              "@Name": "VO_Character_Riyuko_System_Comp_End01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Comp_End01_003\\VO_Character_Riyuko_System_Comp_End01_003",
+              "@GUID": "{57DD9A1D-96FC-4238-9943-B4EA83DC2647}"
+            },
+            {
+              "@Id": "2110367026",
+              "@Name": "VO_Character_Riyuko_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_CharacterBirthday\\VO_Character_Riyuko_System_Favor_CharacterBirthday",
+              "@GUID": "{439B4BFF-7277-405D-9CF1-E6309C72DE80}"
+            },
+            {
+              "@Id": "1843370106",
+              "@Name": "VO_Character_Riyuko_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Gift_001\\VO_Character_Riyuko_System_Favor_Gift_001",
+              "@GUID": "{7AEDF1AD-8FEA-4B1F-A6D3-22DD4480813C}"
+            },
+            {
+              "@Id": "1843370105",
+              "@Name": "VO_Character_Riyuko_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Gift_002\\VO_Character_Riyuko_System_Favor_Gift_002",
+              "@GUID": "{9F9D54C3-8E07-47D4-879D-CBE073F2B83B}"
+            },
+            {
+              "@Id": "1843370104",
+              "@Name": "VO_Character_Riyuko_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Gift_003\\VO_Character_Riyuko_System_Favor_Gift_003",
+              "@GUID": "{049217C7-F992-494C-980E-645C32139781}"
+            },
+            {
+              "@Id": "947936564",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_011\\VO_Character_Riyuko_System_Favor_Greet_011",
+              "@GUID": "{58403054-692C-47F5-8BB1-3387D64C29E8}"
+            },
+            {
+              "@Id": "947936567",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_012\\VO_Character_Riyuko_System_Favor_Greet_012",
+              "@GUID": "{39341A85-E9C2-4ACC-9F4D-B386E1D74B79}"
+            },
+            {
+              "@Id": "947936566",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_013\\VO_Character_Riyuko_System_Favor_Greet_013",
+              "@GUID": "{E14C9643-858C-4F97-AB32-C139F9FEE870}"
+            },
+            {
+              "@Id": "897603709",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_021\\VO_Character_Riyuko_System_Favor_Greet_021",
+              "@GUID": "{47C1BA9E-0927-45D4-A636-E6AFAF384020}"
+            },
+            {
+              "@Id": "897603710",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_022\\VO_Character_Riyuko_System_Favor_Greet_022",
+              "@GUID": "{73FF97A9-646C-4D5F-9BEE-F55E6ABA192E}"
+            },
+            {
+              "@Id": "897603711",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_023\\VO_Character_Riyuko_System_Favor_Greet_023",
+              "@GUID": "{47DE649B-2852-4919-AAFD-F209E6C8F50E}"
+            },
+            {
+              "@Id": "914381294",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_031\\VO_Character_Riyuko_System_Favor_Greet_031",
+              "@GUID": "{55D39779-35C8-4046-B313-D2F588BC49CC}"
+            },
+            {
+              "@Id": "914381293",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_032\\VO_Character_Riyuko_System_Favor_Greet_032",
+              "@GUID": "{D17186EF-7EF8-41A6-B8A5-E7110AEEC8C1}"
+            },
+            {
+              "@Id": "914381292",
+              "@Name": "VO_Character_Riyuko_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Greet_033\\VO_Character_Riyuko_System_Favor_Greet_033",
+              "@GUID": "{5B8580C2-43D5-4659-B862-0424DC940572}"
+            },
+            {
+              "@Id": "3543802633",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_011\\VO_Character_Riyuko_System_Favor_Interact_011",
+              "@GUID": "{C7286DCF-F5D2-4EFF-9C92-CAE69BD08940}"
+            },
+            {
+              "@Id": "3543802634",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_012\\VO_Character_Riyuko_System_Favor_Interact_012",
+              "@GUID": "{464EA130-BF9D-4702-B2A3-9119BA0317C4}"
+            },
+            {
+              "@Id": "3543802635",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_013\\VO_Character_Riyuko_System_Favor_Interact_013",
+              "@GUID": "{25E72340-5602-425A-80F2-FE944BE3376E}"
+            },
+            {
+              "@Id": "3594135488",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_021\\VO_Character_Riyuko_System_Favor_Interact_021",
+              "@GUID": "{FF3E656D-617D-416C-8176-939215BBCED5}"
+            },
+            {
+              "@Id": "3594135491",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_022\\VO_Character_Riyuko_System_Favor_Interact_022",
+              "@GUID": "{4B0D6866-F5BE-41D8-AF24-B65983D3B698}"
+            },
+            {
+              "@Id": "3594135490",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_023\\VO_Character_Riyuko_System_Favor_Interact_023",
+              "@GUID": "{1887E859-F131-4254-9C53-F28C56212376}"
+            },
+            {
+              "@Id": "3577357935",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_031\\VO_Character_Riyuko_System_Favor_Interact_031",
+              "@GUID": "{7AD4217C-B67A-409A-9CD3-2DFB907F42DD}"
+            },
+            {
+              "@Id": "3577357932",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_032\\VO_Character_Riyuko_System_Favor_Interact_032",
+              "@GUID": "{3BDBE6CB-75F1-4FEB-B73E-A59486E03544}"
+            },
+            {
+              "@Id": "3577357933",
+              "@Name": "VO_Character_Riyuko_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_Interact_033\\VO_Character_Riyuko_System_Favor_Interact_033",
+              "@GUID": "{A55D65EE-AFEF-4E17-A95A-2C717705EDB7}"
+            },
+            {
+              "@Id": "3111059148",
+              "@Name": "VO_Character_Riyuko_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_PlayerBirthday\\VO_Character_Riyuko_System_Favor_PlayerBirthday",
+              "@GUID": "{56F903BA-EC55-42D3-8643-CE07FB70663F}"
+            },
+            {
+              "@Id": "2463305042",
+              "@Name": "VO_Character_Riyuko_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Favor_RiderGift_001\\VO_Character_Riyuko_System_Favor_RiderGift_001",
+              "@GUID": "{FC163329-292A-4EFE-8C88-DC1A4A56BC2A}"
+            },
+            {
+              "@Id": "837965385",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR\\VO_Character_Riyuko_System_Lobby_ASMR",
+              "@GUID": "{5C4A1FBA-7B41-45B2-99EA-67AA8EDFE2C9}"
+            },
+            {
+              "@Id": "641259251",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Inter01_001\\VO_Character_Riyuko_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{EDC83E50-EB24-4C08-8500-8831947EE85B}"
+            },
+            {
+              "@Id": "641259248",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Inter01_002\\VO_Character_Riyuko_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{FFA877E7-4C60-4560-87E8-DAB577301E8C}"
+            },
+            {
+              "@Id": "641259249",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Inter01_003\\VO_Character_Riyuko_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{AACF1F66-2965-4BB9-A1E2-CD6C313E9037}"
+            },
+            {
+              "@Id": "4263179050",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Intro_001\\VO_Character_Riyuko_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{6AFC74F5-8700-47D6-8F61-284A97610451}"
+            },
+            {
+              "@Id": "4263179049",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Intro_002\\VO_Character_Riyuko_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{10A98A7C-AC21-4157-9C68-F9B96C53C6E4}"
+            },
+            {
+              "@Id": "4263179048",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Intro_003\\VO_Character_Riyuko_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{3CA1C928-94D3-4FC3-9F9C-573F6CAD489B}"
+            },
+            {
+              "@Id": "4105262862",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Return_001\\VO_Character_Riyuko_System_Lobby_ASMR_Return_001",
+              "@GUID": "{7FCA38C5-5A1F-4025-8B44-F60AF795592E}"
+            },
+            {
+              "@Id": "4105262861",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Return_002\\VO_Character_Riyuko_System_Lobby_ASMR_Return_002",
+              "@GUID": "{3BEA7C19-432D-447A-AD88-83F13820FCEE}"
+            },
+            {
+              "@Id": "4105262860",
+              "@Name": "VO_Character_Riyuko_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_ASMR_Return_003\\VO_Character_Riyuko_System_Lobby_ASMR_Return_003",
+              "@GUID": "{FB7F136D-E633-49CE-9332-AC7503A7901F}"
+            },
+            {
+              "@Id": "2748527844",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_A001_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A001_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A001_001",
+              "@GUID": "{DC6C956E-1A40-4908-9257-34001D119553}"
+            },
+            {
+              "@Id": "1139924714",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_001",
+              "@GUID": "{4CB2CB21-2659-4A62-A03E-3470EA13068B}"
+            },
+            {
+              "@Id": "1139924713",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_002\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A102_002",
+              "@GUID": "{383F5BE0-E338-46B0-B7C9-B5736AC99990}"
+            },
+            {
+              "@Id": "1908091225",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_A105_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A105_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A105_001",
+              "@GUID": "{5BCC0BCB-7162-4BCF-9361-C8BF8F233996}"
+            },
+            {
+              "@Id": "648713234",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_A201_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A201_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A201_001",
+              "@GUID": "{DEA15A80-FF40-4ABF-8F6B-CA02C3AF0D03}"
+            },
+            {
+              "@Id": "987199457",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_A206_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A206_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A206_001",
+              "@GUID": "{254C332C-09CF-4CC2-8F86-4FEBD874ABCA}"
+            },
+            {
+              "@Id": "3075105464",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_A306_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A306_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_A306_001",
+              "@GUID": "{1F141CFE-5362-42D0-B1B9-330FD01A4219}"
+            },
+            {
+              "@Id": "1380395796",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q001_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q001_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q001_001",
+              "@GUID": "{D48A928D-7E1C-49AC-8EE4-09ADD50E430D}"
+            },
+            {
+              "@Id": "1718882019",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q002_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q002_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q002_001",
+              "@GUID": "{C5B0FD4F-0E38-4525-BC56-46CA0E1B22FB}"
+            },
+            {
+              "@Id": "2686344370",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q003_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q003_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q003_001",
+              "@GUID": "{92915442-1907-435F-9278-45FF127F8CDB}"
+            },
+            {
+              "@Id": "3271023661",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q101_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q101_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q101_001",
+              "@GUID": "{F5250C77-E6E7-4FF5-94D9-0B64CE2775CE}"
+            },
+            {
+              "@Id": "3695594650",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q102_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q102_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q102_001",
+              "@GUID": "{AAC683A6-5A49-454D-BFB6-529816224A67}"
+            },
+            {
+              "@Id": "3178601067",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q103_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q103_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q103_001",
+              "@GUID": "{478897C5-17C9-49E8-8247-BEF8C96EE18F}"
+            },
+            {
+              "@Id": "4033967352",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q104_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q104_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q104_001",
+              "@GUID": "{7E328B46-6F20-4BBB-A5C7-75986F45A792}"
+            },
+            {
+              "@Id": "168793865",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q105_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q105_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q105_001",
+              "@GUID": "{2802F5EA-D57B-48F6-B4DE-5E6C1739B834}"
+            },
+            {
+              "@Id": "2024526978",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q201_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q201_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q201_001",
+              "@GUID": "{91B568F1-8DF9-4878-814A-9E146C21E51A}"
+            },
+            {
+              "@Id": "1163937877",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q202_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q202_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q202_001",
+              "@GUID": "{4B058452-A4BA-4D1F-95D3-657ECA39EC9E}"
+            },
+            {
+              "@Id": "739366884",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q203_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q203_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q203_001",
+              "@GUID": "{EF6E210A-5F40-43F4-8557-3C2359F38040}"
+            },
+            {
+              "@Id": "128278223",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q204_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q204_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q204_001",
+              "@GUID": "{2F114A04-104D-46F8-9748-B98ECFF8E6D4}"
+            },
+            {
+              "@Id": "2813595518",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q205_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q205_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q205_001",
+              "@GUID": "{AED46788-68C7-4B5F-AC1D-A4263689D967}"
+            },
+            {
+              "@Id": "3563657745",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q206_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q206_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q206_001",
+              "@GUID": "{B818FBF8-00CD-462E-86B9-993689DB3D51}"
+            },
+            {
+              "@Id": "3966718235",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q301_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q301_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q301_001",
+              "@GUID": "{D91F8FA5-42FE-4723-ABE7-94834925E0F3}"
+            },
+            {
+              "@Id": "3623009196",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q302_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q302_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q302_001",
+              "@GUID": "{8B1497F8-F15D-4B61-BA99-51D94BAA8FAE}"
+            },
+            {
+              "@Id": "1368487197",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q303_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q303_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q303_001",
+              "@GUID": "{F71633FA-646D-4454-877D-975936D0F767}"
+            },
+            {
+              "@Id": "3767205702",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q304_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q304_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q304_001",
+              "@GUID": "{24E7B759-D99B-4167-B15B-05B2D913A418}"
+            },
+            {
+              "@Id": "327604695",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q305_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q305_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q305_001",
+              "@GUID": "{682A2D24-65A3-4A69-BBBB-883A9C514DB5}"
+            },
+            {
+              "@Id": "1706973416",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q306_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q306_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter01_Q306_001",
+              "@GUID": "{CD3035E1-C521-490F-AA1A-D52F47FC8E3F}"
+            },
+            {
+              "@Id": "1786516996",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter02_001\\VO_Character_Riyuko_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{76D334D2-9289-4661-8204-8B2DB5AE3414}"
+            },
+            {
+              "@Id": "1786516999",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter02_002\\VO_Character_Riyuko_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{B183F850-4F68-492B-BAD5-5B74A015CDCE}"
+            },
+            {
+              "@Id": "1786516998",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Inter02_003\\VO_Character_Riyuko_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{3B48DD78-D6F8-4B53-9312-E51CB97F8C4D}"
+            },
+            {
+              "@Id": "1882549396",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Start_001\\VO_Character_Riyuko_System_Lobby_Comp_Start_001",
+              "@GUID": "{EFB72112-1FC8-465A-B5BE-7F3FF7AAD5A6}"
+            },
+            {
+              "@Id": "1882549399",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Start_002\\VO_Character_Riyuko_System_Lobby_Comp_Start_002",
+              "@GUID": "{50CEB52A-3813-4D3F-AA49-35EA22347584}"
+            },
+            {
+              "@Id": "1882549398",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Comp_Start_003\\VO_Character_Riyuko_System_Lobby_Comp_Start_003",
+              "@GUID": "{5703902C-75BC-4B42-A057-59BD97337C12}"
+            },
+            {
+              "@Id": "1234222203",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Inter01_001\\VO_Character_Riyuko_System_Lobby_Inter01_001",
+              "@GUID": "{97DF7BB1-6D96-45D0-B146-B77ED3A6E254}"
+            },
+            {
+              "@Id": "1234222200",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Inter01_002\\VO_Character_Riyuko_System_Lobby_Inter01_002",
+              "@GUID": "{45BF611F-7529-49AA-A0D7-4DD84E46D109}"
+            },
+            {
+              "@Id": "1234222201",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Inter01_003\\VO_Character_Riyuko_System_Lobby_Inter01_003",
+              "@GUID": "{929E35B5-8314-4BB2-8343-8E588BFEB849}"
+            },
+            {
+              "@Id": "4062076397",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_001\\VO_Character_Riyuko_System_Lobby_Invitation_001",
+              "@GUID": "{1CCDF639-94CC-44EA-B2AC-3FBEFDC2CA4C}"
+            },
+            {
+              "@Id": "4062076398",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_002\\VO_Character_Riyuko_System_Lobby_Invitation_002",
+              "@GUID": "{5C5D0850-D368-4BCA-9677-262004C177F6}"
+            },
+            {
+              "@Id": "4062076399",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_003\\VO_Character_Riyuko_System_Lobby_Invitation_003",
+              "@GUID": "{257D7A28-D52A-4E04-A94D-427C74E830DD}"
+            },
+            {
+              "@Id": "72614133",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_Comp_001\\VO_Character_Riyuko_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{1CA2F732-B9E7-4913-A0D0-8726FAC0DCC4}"
+            },
+            {
+              "@Id": "1653376592",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Riyuko_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{77B212D3-7EDF-42EF-ADD7-D7D5B710C252}"
+            },
+            {
+              "@Id": "1703483247",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Riyuko_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{80C2A55C-B308-4087-AC37-0FE778B38A22}"
+            },
+            {
+              "@Id": "237152180",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Riyuko_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{A78B727E-CCF3-4EB4-BF0E-BBB62E9EB0EE}"
+            },
+            {
+              "@Id": "706254556",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_Date_001\\VO_Character_Riyuko_System_Lobby_Invitation_Date_001",
+              "@GUID": "{550B66E2-2A96-4933-90C1-4CDDECE1C223}"
+            },
+            {
+              "@Id": "1210517167",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Invitation_Greet_001\\VO_Character_Riyuko_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{182EF75D-EB99-4B3B-A812-3BC544B9DC59}"
+            },
+            {
+              "@Id": "3144875711",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Promotion_001\\VO_Character_Riyuko_System_Lobby_Promotion_001",
+              "@GUID": "{6D19C0DA-B24E-4CA0-8A8B-17D920A78B6F}"
+            },
+            {
+              "@Id": "3144875708",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Promotion_002\\VO_Character_Riyuko_System_Lobby_Promotion_002",
+              "@GUID": "{81AFBE40-7F92-4670-9865-3FBAF0C67DC5}"
+            },
+            {
+              "@Id": "3144875709",
+              "@Name": "VO_Character_Riyuko_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System\\VO_Character_Riyuko_System_Lobby_Promotion_003\\VO_Character_Riyuko_System_Lobby_Promotion_003",
+              "@GUID": "{3742E3CE-59CB-425E-ABAD-3FA64F63E5E6}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

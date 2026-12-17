@@ -1,0 +1,125 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2561483427",
+        "@GUID": "{3BE06882-829A-46FC-A0E4-5CE535B74149}",
+        "@Language": "SFX",
+        "@Hash": "355574728",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRush\\BNK_VO_Tutorial_BossRush",
+        "ShortName": "BNK_VO_Tutorial_BossRush",
+        "Path": "BNK_VO_Tutorial_BossRush.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1587476326",
+              "@Name": "Play_VO_Tutorial_BossRush_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRush\\Play_VO_Tutorial_BossRush_001_Kyre",
+              "@GUID": "{CD440A21-954A-4A4B-8821-7561547EA075}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3695436199",
+              "@Name": "Play_VO_Tutorial_BossRush_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRush\\Play_VO_Tutorial_BossRush_002_Kyre",
+              "@GUID": "{48218E57-7FEA-4271-B62C-F534ED262EEC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1084441124",
+              "@Name": "Play_VO_Tutorial_BossRush_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRush\\Play_VO_Tutorial_BossRush_003_Kyre",
+              "@GUID": "{436D1F5A-A0EB-4794-A363-29E46F77224A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3855909453",
+              "@Name": "Play_VO_Tutorial_BossRush_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRush\\Play_VO_Tutorial_BossRush_004_Kyre",
+              "@GUID": "{1D9059EF-F080-4DD3-BF73-D7EBDD55C1E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4263706274",
+              "@Name": "Play_VO_Tutorial_BossRush_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRush\\Play_VO_Tutorial_BossRush_005_Kyre",
+              "@GUID": "{095AA62C-C013-4678-B636-399FDB243036}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1108287043",
+              "@Name": "Play_VO_Tutorial_BossRush_006_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRush\\Play_VO_Tutorial_BossRush_006_Kyre",
+              "@GUID": "{EC63F449-4DB0-4648-BDA9-34D8FF2FB1F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3171996848",
+              "@Name": "Play_VO_Tutorial_BossRush_007_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BossRush\\Play_VO_Tutorial_BossRush_007_Kyre",
+              "@GUID": "{E84B849F-E4D7-469D-8098-C32D31AE2411}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1910212379",
+              "@Name": "VO_Tutorial_BossRush_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush_001_Kyre\\VO_Tutorial_BossRush_001_Kyre",
+              "@GUID": "{B8A93E6C-15C2-48EB-B16E-F4CA932238B7}"
+            },
+            {
+              "@Id": "1646602266",
+              "@Name": "VO_Tutorial_BossRush_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush_002_Kyre\\VO_Tutorial_BossRush_002_Kyre",
+              "@GUID": "{D3C9B1CB-DF7B-4275-95BB-746CDBF9E106}"
+            },
+            {
+              "@Id": "2844672549",
+              "@Name": "VO_Tutorial_BossRush_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush_003_Kyre\\VO_Tutorial_BossRush_003_Kyre",
+              "@GUID": "{38641598-9E8C-4758-9BB3-CE60A2F8FD5B}"
+            },
+            {
+              "@Id": "73204284",
+              "@Name": "VO_Tutorial_BossRush_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush_004_Kyre\\VO_Tutorial_BossRush_004_Kyre",
+              "@GUID": "{70FB6252-9CF0-4FD5-8F91-DA72118E7B79}"
+            },
+            {
+              "@Id": "160714623",
+              "@Name": "VO_Tutorial_BossRush_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush_005_Kyre\\VO_Tutorial_BossRush_005_Kyre",
+              "@GUID": "{CC7F8D67-208D-4AEC-A0B7-E74036244503}"
+            },
+            {
+              "@Id": "1059830942",
+              "@Name": "VO_Tutorial_BossRush_006_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush_006_Kyre\\VO_Tutorial_BossRush_006_Kyre",
+              "@GUID": "{6ABEC31E-FBD3-4B36-82A1-C66F1719F82C}"
+            },
+            {
+              "@Id": "652034105",
+              "@Name": "VO_Tutorial_BossRush_007_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush\\VO_Tutorial_BossRush_007_Kyre\\VO_Tutorial_BossRush_007_Kyre",
+              "@GUID": "{D225BDB7-9758-45B6-B243-C0F0D0FA7EB1}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

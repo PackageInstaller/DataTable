@@ -1,0 +1,593 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4176014245",
+        "@GUID": "{2E593131-D9DB-431D-9AF4-055CF79E353A}",
+        "@Language": "SFX",
+        "@Hash": "806990344",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\BNK_VO_Character_Hakurei_Bark",
+        "ShortName": "BNK_VO_Character_Hakurei_Bark",
+        "Path": "BNK_VO_Character_Hakurei_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2023326754",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Afraid",
+              "@GUID": "{B4BF48F2-F890-433F-8B15-C8A3542340A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1526472555",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Aggrieved_A",
+              "@GUID": "{BCE12D48-CED0-4976-A769-841BCF93A645}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1526472552",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Aggrieved_B",
+              "@GUID": "{0F83FA63-A961-40E5-B3C0-DD32CF1C46ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1526472553",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Aggrieved_C",
+              "@GUID": "{CAF31D6B-9F1F-4F98-BCD1-065ACF334C45}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1969208717",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Agree",
+              "@GUID": "{3C66B594-715A-4ECA-A2C1-FA9317D3B9BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "448322021",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Amaze",
+              "@GUID": "{30490727-A668-4F0D-8E91-2904AD96F6DA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2567641950",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Angry",
+              "@GUID": "{B455D2D4-B2D1-4DA8-89AC-EE39B254559F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "568573255",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Cough",
+              "@GUID": "{FF85DA96-5303-4DE7-A0E6-CEF52BD2622D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2002680319",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Disagree",
+              "@GUID": "{DF57FB24-A899-4E87-AB63-A5E30CED7E31}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1753461625",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Disdain",
+              "@GUID": "{94A8BBEF-BB7B-4C45-A9EA-A0C19BB8D98B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3156663451",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Doubt",
+              "@GUID": "{8B1C5A57-825B-4374-B39B-C38EAA40C7B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2486590082",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Embarrassed",
+              "@GUID": "{548F392E-396E-49E8-98BE-59FE16BB60DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1952628248",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Exclaim",
+              "@GUID": "{22AF11C1-5E38-48CC-B52B-99676A2E1112}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2892888996",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Force_A",
+              "@GUID": "{B3BE87B7-0B5B-4CB2-AE47-A296F6F0C828}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2892888999",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Force_B",
+              "@GUID": "{B2BDEDBC-08AD-4CE2-B2C6-547485F982F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2892888998",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Force_C",
+              "@GUID": "{0698A6FD-61A8-4ADA-8CBA-4497B6FD0F08}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4291395052",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Happy1",
+              "@GUID": "{3DFD73ED-71B5-43A9-86C1-9F5D326F98A5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4291395055",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Happy2",
+              "@GUID": "{F81FD981-27F7-4EE0-A316-0DECDA822D3E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4291395054",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Happy3",
+              "@GUID": "{7680BF1C-001A-4B39-9BBE-E3DB5DCE4EE0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3350882222",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Hesitate",
+              "@GUID": "{FE9B028A-949B-4BBC-8C5A-82A3164974E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "703976306",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Hit_A",
+              "@GUID": "{8167931F-8F8D-42B7-B1E6-916E32EA0075}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "703976305",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Hit_B",
+              "@GUID": "{A6EEA5D7-13A1-48F4-A7D9-A5D29BD59238}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "703976304",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Hit_C",
+              "@GUID": "{F3CA4CF4-2A05-4CB5-B5A5-295DAB990F27}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1146106058",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Perfunctory",
+              "@GUID": "{AA8043E6-5296-4F8C-91AD-E2EFC0DBE8C4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2528729115",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Relax_A",
+              "@GUID": "{1C398937-3DCB-44B5-9696-918E2CB0437B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2528729112",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Relax_B",
+              "@GUID": "{52A30B4A-1679-46ED-B405-FCE1A01A1740}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2528729113",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Relax_C",
+              "@GUID": "{3192D437-1A4A-4AFC-B881-30E90086A442}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1942898921",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Sad",
+              "@GUID": "{BCC6F992-B09D-4768-B546-3CCDDCB1EA89}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4136269925",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Scare",
+              "@GUID": "{478F7697-8C41-4169-8534-6C76590DDD55}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1791900187",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Shy",
+              "@GUID": "{206B88D0-4EA9-4814-972A-9E83C263772B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1202177720",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Sign",
+              "@GUID": "{9A4AAD94-0153-405B-8EFC-8B157195820E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1859078673",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Song01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Song01",
+              "@GUID": "{DD0C1331-AF7F-4D85-A664-636CA6AD4958}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1859078674",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Song02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Song02",
+              "@GUID": "{FD62A676-D4B5-45E7-A379-535BEF946C61}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1859078675",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Song03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Song03",
+              "@GUID": "{DC2C64F6-10C3-4C00-8617-45976AC8B520}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1859078676",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Song04",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Song04",
+              "@GUID": "{E2631F2F-A334-4560-96B1-47FAAEBF585B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1859078677",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Song05",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Song05",
+              "@GUID": "{DD4F442E-7782-4004-B29F-95EA550EAE2A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1150853634",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Surprise_A",
+              "@GUID": "{85017453-2215-46C8-87AA-CC7384B0472F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1150853633",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Surprise_B",
+              "@GUID": "{AF07C1E5-B08B-4535-8351-1A46FD69E753}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1150853632",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Surprise_C",
+              "@GUID": "{C85BF30B-370E-438B-AC1B-9330D8F76645}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2187164173",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Think",
+              "@GUID": "{2A6690A7-03FB-4C2E-A7B6-CB033243015C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2114587414",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Worry_A",
+              "@GUID": "{EB1071F7-E8DD-4BA3-A88D-DB013895979C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2114587413",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Worry_B",
+              "@GUID": "{F28B3C7D-BFF1-48B7-97BF-BCE9650E2823}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2114587412",
+              "@Name": "Play_VO_Character_Hakurei_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\Play_VO_Character_Hakurei_Bark_Mood_Worry_C",
+              "@GUID": "{691CE57B-6C8D-4E9B-A682-312927CE76EF}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2292058587",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Afraid\\VO_Character_Hakurei_Bark_Mood_Afraid",
+              "@GUID": "{6D525C2B-D654-4131-AA20-A92A783AF4A2}"
+            },
+            {
+              "@Id": "3696626180",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Aggrieved_A\\VO_Character_Hakurei_Bark_Mood_Aggrieved_A",
+              "@GUID": "{48756B05-A308-4ECB-B1F3-DA3412303D3E}"
+            },
+            {
+              "@Id": "3696626183",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Aggrieved_B\\VO_Character_Hakurei_Bark_Mood_Aggrieved_B",
+              "@GUID": "{F689AE9A-2F1A-4594-B1F5-D9C5A062676D}"
+            },
+            {
+              "@Id": "3696626182",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Aggrieved_C\\VO_Character_Hakurei_Bark_Mood_Aggrieved_C",
+              "@GUID": "{5B261FA1-5E57-44A1-80EF-A9BC51AEF388}"
+            },
+            {
+              "@Id": "3708455626",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Agree\\VO_Character_Hakurei_Bark_Mood_Agree",
+              "@GUID": "{F0FD2DAA-ED1D-40B7-BB81-29FE2EA5B47C}"
+            },
+            {
+              "@Id": "1777359114",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Amaze\\VO_Character_Hakurei_Bark_Mood_Amaze",
+              "@GUID": "{DB3D1FFB-0B56-4C17-9E0E-C11F8C1E256A}"
+            },
+            {
+              "@Id": "3042808925",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Angry\\VO_Character_Hakurei_Bark_Mood_Angry",
+              "@GUID": "{89312055-1953-46F1-BAE3-2656F0C8B691}"
+            },
+            {
+              "@Id": "3000518460",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Cough\\VO_Character_Hakurei_Bark_Mood_Cough",
+              "@GUID": "{96272248-45B2-42E3-83C9-AAD362B0EC63}"
+            },
+            {
+              "@Id": "2251089398",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Disagree\\VO_Character_Hakurei_Bark_Mood_Disagree",
+              "@GUID": "{820F119D-9B96-4314-9F5D-39C0A7702787}"
+            },
+            {
+              "@Id": "1688725778",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Disdain\\VO_Character_Hakurei_Bark_Mood_Disdain",
+              "@GUID": "{7DC66723-B9B9-4BB9-B1B2-C08F406F1314}"
+            },
+            {
+              "@Id": "1819887200",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Doubt\\VO_Character_Hakurei_Bark_Mood_Doubt",
+              "@GUID": "{5F016ED9-8707-49C0-BC79-9B7A96DC1177}"
+            },
+            {
+              "@Id": "2446760217",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Embarrassed\\VO_Character_Hakurei_Bark_Mood_Embarrassed",
+              "@GUID": "{54AF543A-3FA8-4DAF-8E49-D30049B3823F}"
+            },
+            {
+              "@Id": "3736699595",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Exclaim\\VO_Character_Hakurei_Bark_Mood_Exclaim",
+              "@GUID": "{5051AE95-D2AA-499D-AECD-338CFFE7B9E3}"
+            },
+            {
+              "@Id": "2342040139",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Force_A\\VO_Character_Hakurei_Bark_Mood_Force_A",
+              "@GUID": "{77AA52DB-7C81-493A-AC3C-F6C94EC9037D}"
+            },
+            {
+              "@Id": "2342040136",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Force_B\\VO_Character_Hakurei_Bark_Mood_Force_B",
+              "@GUID": "{45714074-BAB4-4EE0-8919-9EE3DF80B196}"
+            },
+            {
+              "@Id": "2342040137",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Force_C\\VO_Character_Hakurei_Bark_Mood_Force_C",
+              "@GUID": "{FF150825-360E-432B-8C59-8A10939F23D2}"
+            },
+            {
+              "@Id": "1115347245",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Happy1\\VO_Character_Hakurei_Bark_Mood_Happy1",
+              "@GUID": "{235F6DE4-53BC-4012-A345-0072C4309920}"
+            },
+            {
+              "@Id": "1115347246",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Happy2\\VO_Character_Hakurei_Bark_Mood_Happy2",
+              "@GUID": "{93E61905-9915-44B3-94F7-B41D55830423}"
+            },
+            {
+              "@Id": "1115347247",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Happy3\\VO_Character_Hakurei_Bark_Mood_Happy3",
+              "@GUID": "{EE0B8693-99ED-4696-985A-179799B5BD50}"
+            },
+            {
+              "@Id": "3817347",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Hesitate\\VO_Character_Hakurei_Bark_Mood_Hesitate",
+              "@GUID": "{91C4FF90-15A4-4603-8DE3-E4FCF08338E8}"
+            },
+            {
+              "@Id": "855155869",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Hit_A\\VO_Character_Hakurei_Bark_Mood_Hit_A",
+              "@GUID": "{8E229D1C-07CF-4748-852D-4ACB24CE528E}"
+            },
+            {
+              "@Id": "855155870",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Hit_B\\VO_Character_Hakurei_Bark_Mood_Hit_B",
+              "@GUID": "{14A15893-A132-47B1-AE17-A857F4C46BF0}"
+            },
+            {
+              "@Id": "855155871",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Hit_C\\VO_Character_Hakurei_Bark_Mood_Hit_C",
+              "@GUID": "{40D8EA5C-13B9-4EF1-9E7B-87C10F593625}"
+            },
+            {
+              "@Id": "3867136557",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Perfunctory\\VO_Character_Hakurei_Bark_Mood_Perfunctory",
+              "@GUID": "{63387644-0B07-4DDB-A600-FDBB9B9EA2D3}"
+            },
+            {
+              "@Id": "1868731316",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Relax_A\\VO_Character_Hakurei_Bark_Mood_Relax_A",
+              "@GUID": "{2339B175-E4E5-4A81-98E5-1EF1136E1C64}"
+            },
+            {
+              "@Id": "1868731319",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Relax_B\\VO_Character_Hakurei_Bark_Mood_Relax_B",
+              "@GUID": "{62673432-E6ED-40C3-B556-1F494A5D6B0A}"
+            },
+            {
+              "@Id": "1868731318",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Relax_C\\VO_Character_Hakurei_Bark_Mood_Relax_C",
+              "@GUID": "{E63B0F8E-4037-4218-B838-3BE03ECCCEF0}"
+            },
+            {
+              "@Id": "3809403114",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Sad\\VO_Character_Hakurei_Bark_Mood_Sad",
+              "@GUID": "{4A92B820-3E62-42AF-B59E-1B022DDD491D}"
+            },
+            {
+              "@Id": "2726378366",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Scare\\VO_Character_Hakurei_Bark_Mood_Scare",
+              "@GUID": "{F9FED1D6-DD12-4794-90C8-D4E860F1ADC6}"
+            },
+            {
+              "@Id": "3691959792",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Shy\\VO_Character_Hakurei_Bark_Mood_Shy",
+              "@GUID": "{5A1AC9FC-DF34-4019-B779-372F4576AEAD}"
+            },
+            {
+              "@Id": "1767312685",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Sign\\VO_Character_Hakurei_Bark_Mood_Sign",
+              "@GUID": "{3E738385-4CC1-495D-9E50-9B3D88BA74D6}"
+            },
+            {
+              "@Id": "2171589816",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Song01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Song01\\VO_Character_Hakurei_Bark_Mood_Song01",
+              "@GUID": "{F6AE5B23-FC41-4D16-8123-7AA532B20EE0}"
+            },
+            {
+              "@Id": "2171589819",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Song02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Song02\\VO_Character_Hakurei_Bark_Mood_Song02",
+              "@GUID": "{3C05B17F-461A-4502-8F8E-516F8491EAD9}"
+            },
+            {
+              "@Id": "2171589818",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Song03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Song03\\VO_Character_Hakurei_Bark_Mood_Song03",
+              "@GUID": "{7E1376A8-D1D6-4BA9-B777-74EAFA1D0DB2}"
+            },
+            {
+              "@Id": "2171589821",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Song04",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Song04\\VO_Character_Hakurei_Bark_Mood_Song04",
+              "@GUID": "{95912F8F-76D6-4DCC-BC14-34D4ECBF5580}"
+            },
+            {
+              "@Id": "2171589820",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Song05",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Song05\\VO_Character_Hakurei_Bark_Mood_Song05",
+              "@GUID": "{9A7B7671-8A88-4E92-ACBF-F3BC82CB2117}"
+            },
+            {
+              "@Id": "2577312175",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Surprise_A\\VO_Character_Hakurei_Bark_Mood_Surprise_A",
+              "@GUID": "{6AA83EEE-C9CD-4BB5-9AE7-9D4634F34F29}"
+            },
+            {
+              "@Id": "2577312172",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Surprise_B\\VO_Character_Hakurei_Bark_Mood_Surprise_B",
+              "@GUID": "{FDC37C15-016E-433E-8956-1B7AFFDC6A81}"
+            },
+            {
+              "@Id": "2577312173",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Surprise_C\\VO_Character_Hakurei_Bark_Mood_Surprise_C",
+              "@GUID": "{161ADDF5-8AAF-46E1-A23A-EE82ABEDD05B}"
+            },
+            {
+              "@Id": "1686684946",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Think\\VO_Character_Hakurei_Bark_Mood_Think",
+              "@GUID": "{FB739312-2A61-484B-AC8E-1EFCD6F8637F}"
+            },
+            {
+              "@Id": "3806645865",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Worry_A\\VO_Character_Hakurei_Bark_Mood_Worry_A",
+              "@GUID": "{4C04CE9C-70E2-438F-8256-C44B49D87EC3}"
+            },
+            {
+              "@Id": "3806645866",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Worry_B\\VO_Character_Hakurei_Bark_Mood_Worry_B",
+              "@GUID": "{932FE4DC-4E77-412B-85A5-638B63824262}"
+            },
+            {
+              "@Id": "3806645867",
+              "@Name": "VO_Character_Hakurei_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark\\VO_Character_Hakurei_Bark_Mood_Worry_C\\VO_Character_Hakurei_Bark_Mood_Worry_C",
+              "@GUID": "{5669657A-BBBB-41E4-B94F-5F4FCE9009A2}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

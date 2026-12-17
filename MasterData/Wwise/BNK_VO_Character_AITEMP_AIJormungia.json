@@ -1,0 +1,346 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2825378",
+        "@GUID": "{49FAF56C-311C-4A37-8F40-88267A3CA585}",
+        "@Language": "SFX",
+        "@Hash": "1348760198",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\BNK_VO_Character_AITEMP_AIJormungia",
+        "ShortName": "BNK_VO_Character_AITEMP_AIJormungia",
+        "Path": "BNK_VO_Character_AITEMP_AIJormungia.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3086653043",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2102061",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2102061",
+              "@GUID": "{9611EDD0-BA46-4366-93CA-4616BA675F54}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3086653040",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2102062",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2102062",
+              "@GUID": "{0DE23942-F890-43A0-B614-4AC143B080DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1193568513",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2111023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2111023",
+              "@GUID": "{98FDB40B-A92A-4014-A500-8E0B759E0C77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "551071885",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112017",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112017",
+              "@GUID": "{32498E12-0E30-40C3-BC0D-F945537F3860}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "551071874",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112018",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112018",
+              "@GUID": "{2FC6D09C-599D-4497-B799-7059EAA83373}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "551071875",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112019",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112019",
+              "@GUID": "{45330ED5-AB9E-4312-BC06-BEC4AAC7ABB3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294295",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112020",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112020",
+              "@GUID": "{CAF3BA3B-D504-4727-9C3C-F6E6B5F431F8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294294",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112021",
+              "@GUID": "{D5CEBDA0-FA88-4DF4-97D5-60A8DB449A94}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294293",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112022",
+              "@GUID": "{A1ED42B5-3164-46DD-8842-5BF522BE858D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294292",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112023",
+              "@GUID": "{E4546988-29E2-41E4-B15A-23C1A5C2F00E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294291",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112024",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112024",
+              "@GUID": "{29DFC3CE-9223-4744-8893-5A3397E28D92}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294290",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112025",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112025",
+              "@GUID": "{817A3D07-9135-40E7-A034-4BED96C789EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294289",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112026",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112026",
+              "@GUID": "{9339FC7C-BE16-4EA4-A234-86945CBA4878}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294288",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112027",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112027",
+              "@GUID": "{A5935DEF-0114-45C4-BCB5-75954423E11A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294303",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112028",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112028",
+              "@GUID": "{7D9810D1-0CBF-4F06-9BF6-E51CE658A153}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "534294302",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112029",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112029",
+              "@GUID": "{CA42F6ED-A10D-48F8-B0B8-EDE7B638F608}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "517516708",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112030",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112030",
+              "@GUID": "{0B3C80B1-6160-4D46-963E-B9327E68853B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "517516707",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112037",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112037",
+              "@GUID": "{0F6902F4-6817-4F8E-9BD9-0ED00B6B64EC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "517516717",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112039",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112039",
+              "@GUID": "{41236992-3AE7-4612-BD1A-AEEC08467D4C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "500739121",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112040",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112040",
+              "@GUID": "{80D69C62-4E54-4E38-BC7F-CD22385E8730}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "500739120",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112041",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112041",
+              "@GUID": "{4E789D8C-CEA0-4712-977C-DFAAC7037A9E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "500739123",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112042",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112042",
+              "@GUID": "{F6BCDBBA-C9DF-42EB-B63F-349A95E8A783}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "500739122",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112043",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112043",
+              "@GUID": "{7AA6E35C-01CE-4CFC-875C-A230DAB41855}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "500739127",
+              "@Name": "Play_VO_Character_AITEMP_AIJormungia_MainStory_2112046",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\Play_VO_Character_AITEMP_AIJormungia_MainStory_2112046",
+              "@GUID": "{CBD8A9B5-2F71-499B-B324-D8D3E9ACF252}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "4067138998",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2102061",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2102061\\VO_Character_AITEMP_AIJormungia_MainStory_2102061",
+              "@GUID": "{F7E82397-E680-469D-8339-DC5CA91EA24C}"
+            },
+            {
+              "@Id": "4067138997",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2102062",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2102062\\VO_Character_AITEMP_AIJormungia_MainStory_2102062",
+              "@GUID": "{2D504DB1-2A78-4842-A924-BA335619E1CF}"
+            },
+            {
+              "@Id": "2242617228",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2111023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2111023\\VO_Character_AITEMP_AIJormungia_MainStory_2111023",
+              "@GUID": "{2B1F934E-ED28-4867-83D7-CED15FA08704}"
+            },
+            {
+              "@Id": "3416774784",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112017",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112017\\VO_Character_AITEMP_AIJormungia_MainStory_2112017",
+              "@GUID": "{2DF5006F-0337-4159-AEE4-B3C44FD7A182}"
+            },
+            {
+              "@Id": "3416774799",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112018",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112018\\VO_Character_AITEMP_AIJormungia_MainStory_2112018",
+              "@GUID": "{DAA25510-2674-472C-A754-C6DE75E0EBB3}"
+            },
+            {
+              "@Id": "3416774798",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112019",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112019\\VO_Character_AITEMP_AIJormungia_MainStory_2112019",
+              "@GUID": "{3693FC11-FE31-4C17-A06B-8BE74057A814}"
+            },
+            {
+              "@Id": "3433552506",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112020",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112020\\VO_Character_AITEMP_AIJormungia_MainStory_2112020",
+              "@GUID": "{BCFC6136-36C7-4A26-A4F7-AEF1FCA0BCA1}"
+            },
+            {
+              "@Id": "3433552507",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112021\\VO_Character_AITEMP_AIJormungia_MainStory_2112021",
+              "@GUID": "{D5987AA6-766D-45D5-8F08-7F7EB5AC6887}"
+            },
+            {
+              "@Id": "3433552504",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112022\\VO_Character_AITEMP_AIJormungia_MainStory_2112022",
+              "@GUID": "{856A005B-BDF5-4572-8D90-76603CCBB127}"
+            },
+            {
+              "@Id": "3433552505",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112023\\VO_Character_AITEMP_AIJormungia_MainStory_2112023",
+              "@GUID": "{4622CF62-B7FB-49D6-B77D-29833FD16AFD}"
+            },
+            {
+              "@Id": "3433552510",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112024",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112024\\VO_Character_AITEMP_AIJormungia_MainStory_2112024",
+              "@GUID": "{5B9F317F-8846-4332-A269-358DE40442A1}"
+            },
+            {
+              "@Id": "3433552511",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112025",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112025\\VO_Character_AITEMP_AIJormungia_MainStory_2112025",
+              "@GUID": "{D63C3ADC-F2B7-4A9D-885E-91682B2FB509}"
+            },
+            {
+              "@Id": "3433552508",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112026",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112026\\VO_Character_AITEMP_AIJormungia_MainStory_2112026",
+              "@GUID": "{D6ED97C2-B498-4E36-B611-DCBF5512B8E5}"
+            },
+            {
+              "@Id": "3433552509",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112027",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112027\\VO_Character_AITEMP_AIJormungia_MainStory_2112027",
+              "@GUID": "{83DEB14A-9F1A-4DEB-84BD-B0581674BE28}"
+            },
+            {
+              "@Id": "3433552498",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112028",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112028\\VO_Character_AITEMP_AIJormungia_MainStory_2112028",
+              "@GUID": "{CEC325D3-C6C2-4F63-A4B8-A4B8D3CE5513}"
+            },
+            {
+              "@Id": "3433552499",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112029",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112029\\VO_Character_AITEMP_AIJormungia_MainStory_2112029",
+              "@GUID": "{A003F73D-4051-4DDF-AAB7-F16CF6DFF5B4}"
+            },
+            {
+              "@Id": "3450330093",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112030",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112030\\VO_Character_AITEMP_AIJormungia_MainStory_2112030",
+              "@GUID": "{0547FF34-E0E9-489E-9F24-E5E5CDF48734}"
+            },
+            {
+              "@Id": "3450330090",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112037",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112037\\VO_Character_AITEMP_AIJormungia_MainStory_2112037",
+              "@GUID": "{5148B478-511F-41AC-B3FC-FC88D7975231}"
+            },
+            {
+              "@Id": "3450330084",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112039",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112039\\VO_Character_AITEMP_AIJormungia_MainStory_2112039",
+              "@GUID": "{BD27FAD6-E0A9-472F-839D-0A7F5BF1C493}"
+            },
+            {
+              "@Id": "3332886760",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112040",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112040\\VO_Character_AITEMP_AIJormungia_MainStory_2112040",
+              "@GUID": "{55788245-695F-41C9-80D0-323913C8CFB5}"
+            },
+            {
+              "@Id": "3332886761",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112041",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112041\\VO_Character_AITEMP_AIJormungia_MainStory_2112041",
+              "@GUID": "{54AB23EB-F922-4335-B7DB-26581640BDDD}"
+            },
+            {
+              "@Id": "3332886762",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112042",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112042\\VO_Character_AITEMP_AIJormungia_MainStory_2112042",
+              "@GUID": "{8D55121F-B711-428F-BA1C-31F47F0E6075}"
+            },
+            {
+              "@Id": "3332886763",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112043",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112043\\VO_Character_AITEMP_AIJormungia_MainStory_2112043",
+              "@GUID": "{1F85B3C4-B579-410B-8207-BF4BD4248D61}"
+            },
+            {
+              "@Id": "3332886766",
+              "@Name": "VO_Character_AITEMP_AIJormungia_MainStory_2112046",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia\\VO_Character_AITEMP_AIJormungia_MainStory_2112046\\VO_Character_AITEMP_AIJormungia_MainStory_2112046",
+              "@GUID": "{5BA47708-FB10-4ED5-BFAA-BC8520C79F15}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

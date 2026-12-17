@@ -1,0 +1,612 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1087027394",
+        "@GUID": "{83CD7F29-7B45-4CB0-96B8-47CB03FE6382}",
+        "@Language": "SFX",
+        "@Hash": "1782839822",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola",
+        "ShortName": "SFX_Battle_Character_Zola",
+        "Path": "SFX_Battle_Character_Zola.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "440079971",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_FullAttack",
+              "@GUID": "{59954566-C50B-499A-9FEF-C1C41B406849}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.224125",
+              "@DurationMax": "4.224125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "52682284",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Zola_MotoSkill.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Zola_MotoSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "422906190",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_GunFire",
+              "@GUID": "{76F1F7E9-1C80-472C-BFC3-7AD3C23CDF49}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.326521",
+              "@DurationMax": "2.719687",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "33011147",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Weapon_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Weapon_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "537280996",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Weapon_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Weapon_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "748984523",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Weapon_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Weapon_03_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2386598882",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_NormalSkill_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_NormalSkill_01",
+              "@GUID": "{C971EECA-63FB-4A10-908E-326124905055}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.828841",
+              "@DurationMax": "0.828841",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1055668370",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Zola_Skill.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Zola_Skill_4173CB5B.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2386598881",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_NormalSkill_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_NormalSkill_02",
+              "@GUID": "{D2C718D4-7923-41CC-8224-F19A93A66AC8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.135859",
+              "@DurationMax": "2.135859",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "867836724",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Zola_Skill.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Zola_Skill_2746988F.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "131857833",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_NormalSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_NormalSkill_Fast",
+              "@GUID": "{E994884C-376C-496D-8364-D0769B40D282}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.688771",
+              "@DurationMax": "1.688771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "851597096",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_NormalSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_NormalSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "360685121",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_UltraSkill_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_UltraSkill_01",
+              "@GUID": "{75C2AFB4-51B9-4760-A5E1-05A315142D2B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.661775",
+              "@DurationMax": "2.661775",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "358529960",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Zola_UltraSkil.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Zola_UltraSkil_DA1FC0BB.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "360685122",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_UltraSkill_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_UltraSkill_02",
+              "@GUID": "{9FEE22FB-D258-4FB8-93A4-F207C74E90D2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.386831",
+              "@DurationMax": "2.386831",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "634605982",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Zola_UltraSkil.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Zola_UltraSkil_7EFA86A2.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3877478042",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Fast",
+              "@GUID": "{5B58CAAA-F00F-427D-B65B-24DFDF16E561}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.699312",
+              "@DurationMax": "1.699312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1053501906",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_UltraSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_UltraSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "47588646",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Fast",
+              "@GUID": "{6BB441F2-143C-4569-A37B-0CD1DBD8F9BD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.790083",
+              "@DurationMax": "2.790083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "329047907",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Short_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2235165302",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Long",
+              "@GUID": "{FF2AC833-5A62-4AA9-A57A-8E75A5F4C9DF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.341938",
+              "@DurationMax": "6.341938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "974387203",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Long_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "777208154",
+              "@Name": "Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Cast\\Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Short",
+              "@GUID": "{7A5F676F-B657-46F3-BB4A-B8B85029EDEC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.643371",
+              "@DurationMax": "2.643371",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "803464646",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Long_702E99E4.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1178609949",
+              "@Name": "Play_SFX_Battle_Character_Foley_Zola_Aim",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Foley\\Play_SFX_Battle_Character_Foley_Zola_Aim",
+              "@GUID": "{D5898F81-3F2C-4280-ACBD-98A51AF8B3DA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.340688",
+              "@DurationMax": "1.340688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "707014929",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_AimShow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_AimShow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "930935769",
+              "@Name": "Play_SFX_Battle_Character_Foley_Zola_Reload_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Foley\\Play_SFX_Battle_Character_Foley_Zola_Reload_01",
+              "@GUID": "{C90CC065-4780-46B1-86FF-6438D76E9905}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.046854",
+              "@DurationMax": "2.046854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "899261403",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Reload_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Reload_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "930935770",
+              "@Name": "Play_SFX_Battle_Character_Foley_Zola_Reload_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Foley\\Play_SFX_Battle_Character_Foley_Zola_Reload_02",
+              "@GUID": "{EDDD0BEA-9C38-4598-BDE7-523AEAA950A5}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.178062",
+              "@DurationMax": "4.178062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "832051298",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Reload_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Reload_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "930935771",
+              "@Name": "Play_SFX_Battle_Character_Foley_Zola_Reload_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Foley\\Play_SFX_Battle_Character_Foley_Zola_Reload_03",
+              "@GUID": "{00A5A793-A16F-4483-BD50-2BBB1056A29E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.176042",
+              "@DurationMax": "2.176042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "608177390",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Reload_03.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_Reload_03_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2174992043",
+              "@Name": "Play_SFX_Battle_Character_Foley_Zola_Rideshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Foley\\Play_SFX_Battle_Character_Foley_Zola_Rideshow",
+              "@GUID": "{004E75A0-9BBF-4638-8A67-EF6306A045FD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.746646",
+              "@DurationMax": "2.746646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "325391851",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_Battle_ChrPlayer_Zola_RIDEShow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_Battle_ChrPlayer_Zola_RIDEShow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "59656166",
+              "@Name": "Play_SFX_Battle_Character_Foley_Zola_SpecialSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Foley\\Play_SFX_Battle_Character_Foley_Zola_SpecialSkill",
+              "@GUID": "{720DC494-6530-4370-8C72-67F59D3A9CF8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.815938",
+              "@DurationMax": "3.815938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "170428110",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_SpecialSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_ChrPlayer_Zola_SpecialSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1480496706",
+              "@Name": "Play_SFX_Battle_Character_Hit_Zola_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Hit\\Play_SFX_Battle_Character_Hit_Zola_GunFire",
+              "@GUID": "{6AAF62C8-8480-4F80-9014-C72B530955C8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.644645",
+              "@DurationMax": "1.350785",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "56779802",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "264798529",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "331844186",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "371903089",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "536959598",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "563196975",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "618183958",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01_CF178638.wem"
+                  },
+                  {
+                    "@Id": "696797804",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "856268192",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1027089627",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03_1881B291.wem"
+                  },
+                  {
+                    "@Id": "1050620347",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02_6F3339A7.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "720437128",
+              "@Name": "Play_SFX_Battle_Character_Hit_Zola_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Hit\\Play_SFX_Battle_Character_Hit_Zola_NormalSkill",
+              "@GUID": "{DB672B5A-BEC1-49F6-97B4-BE503B9E3F5A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.536979",
+              "@DurationMax": "0.536979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "102583159",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_Battle_ChrPlayer_Zola_NormalSkill_Hit.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_Battle_ChrPlayer_Zola_NormalSkill_Hit_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1693074401",
+              "@Name": "Play_SFX_Battle_Character_Hit_Zola_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Zola\\Hit\\Play_SFX_Battle_Character_Hit_Zola_UltraSkill",
+              "@GUID": "{90BEEDCC-BB39-4D87-918C-517C4EF7D670}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.61",
+              "@DurationMax": "1.61",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "108013995",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Zola\\SFX_Battle_ChrPlayer_Zola_UltraSkill_Hit.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Zola\\SFX_Battle_ChrPlayer_Zola_UltraSkill_Hit_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

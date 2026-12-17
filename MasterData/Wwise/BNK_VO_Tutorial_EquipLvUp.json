@@ -1,0 +1,190 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "601791715",
+        "@GUID": "{357C33E0-31F6-486E-93AF-0CB8A104FCE0}",
+        "@Language": "SFX",
+        "@Hash": "196711054",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\BNK_VO_Tutorial_EquipLvUp",
+        "ShortName": "BNK_VO_Tutorial_EquipLvUp",
+        "Path": "BNK_VO_Tutorial_EquipLvUp.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3004701548",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_001_Kyre",
+              "@GUID": "{D83F6D86-946C-4956-99DC-4E57EF892F58}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1846927209",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_002_Kyre",
+              "@GUID": "{00898D9F-2AF2-491E-8997-4B5A84BF21DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "594125067",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_004_Kyre",
+              "@GUID": "{E0563DBF-B790-4B03-91F1-621E89CED2B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "214768472",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_005_Kyre",
+              "@GUID": "{F13D0444-73D6-44D2-A957-57B1E2F0D14B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1481202325",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_006_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_006_Kyre",
+              "@GUID": "{8B845B7C-563D-4566-AC53-FD9E95B3F4FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3583825994",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_007_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_007_Kyre",
+              "@GUID": "{C78DB08C-3CB9-46C8-BAC3-315FBD2E2111}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2368215543",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_008_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_008_Kyre",
+              "@GUID": "{8E2B0ECF-122A-4BB7-9F64-838E186B1AB3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1122659316",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_009_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_009_Kyre",
+              "@GUID": "{BCFCE208-227B-47D8-873E-FA885122D22D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2671503250",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_010_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_010_Kyre",
+              "@GUID": "{514B5934-78C3-48FA-9203-A1DF0F1FF5C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2640781181",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_011_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_011_Kyre",
+              "@GUID": "{6D97EE50-F2E5-4C2E-A960-0B8C14E84CE9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "837463392",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_012_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_012_Kyre",
+              "@GUID": "{922A522C-B920-44E2-9559-E39217B2EF70}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2404138931",
+              "@Name": "Play_VO_Tutorial_EquipLvUp_013_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\Play_VO_Tutorial_EquipLvUp_013_Kyre",
+              "@GUID": "{67C80747-10E5-477B-9C7F-716D1D615C00}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "4126864811",
+              "@Name": "VO_Tutorial_EquipLvUp_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_001_Kyre\\VO_Tutorial_EquipLvUp_001_Kyre",
+              "@GUID": "{BE64306F-702C-4997-8CB0-2CE64910D7BE}"
+            },
+            {
+              "@Id": "2491906666",
+              "@Name": "VO_Tutorial_EquipLvUp_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_002_Kyre\\VO_Tutorial_EquipLvUp_002_Kyre",
+              "@GUID": "{977120C0-2412-437E-AF52-5737C3DEABF3}"
+            },
+            {
+              "@Id": "1912781964",
+              "@Name": "VO_Tutorial_EquipLvUp_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_004_Kyre\\VO_Tutorial_EquipLvUp_004_Kyre",
+              "@GUID": "{1EBF42CD-81B4-4284-8EED-EC0511605371}"
+            },
+            {
+              "@Id": "2418943503",
+              "@Name": "VO_Tutorial_EquipLvUp_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_005_Kyre\\VO_Tutorial_EquipLvUp_005_Kyre",
+              "@GUID": "{408D03EB-77F2-4527-9BAD-0B9A07EB8E33}"
+            },
+            {
+              "@Id": "1581455918",
+              "@Name": "VO_Tutorial_EquipLvUp_006_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_006_Kyre\\VO_Tutorial_EquipLvUp_006_Kyre",
+              "@GUID": "{48037AB5-A4F8-4EDF-8194-76214AE596BD}"
+            },
+            {
+              "@Id": "1921898889",
+              "@Name": "VO_Tutorial_EquipLvUp_007_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_007_Kyre\\VO_Tutorial_EquipLvUp_007_Kyre",
+              "@GUID": "{B1B2F9F4-AB46-4CB3-A1C8-CB0ED37D018B}"
+            },
+            {
+              "@Id": "2536946848",
+              "@Name": "VO_Tutorial_EquipLvUp_008_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_008_Kyre\\VO_Tutorial_EquipLvUp_008_Kyre",
+              "@GUID": "{C533AE50-1F38-48A7-AB27-53B9D5A5645F}"
+            },
+            {
+              "@Id": "3402868723",
+              "@Name": "VO_Tutorial_EquipLvUp_009_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_009_Kyre\\VO_Tutorial_EquipLvUp_009_Kyre",
+              "@GUID": "{D1DC660B-5E66-4EDE-A947-3F9FDDBD9B67}"
+            },
+            {
+              "@Id": "521252325",
+              "@Name": "VO_Tutorial_EquipLvUp_010_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_010_Kyre\\VO_Tutorial_EquipLvUp_010_Kyre",
+              "@GUID": "{60004E50-C3C9-45B0-ABE3-920D77CB1E19}"
+            },
+            {
+              "@Id": "3618149338",
+              "@Name": "VO_Tutorial_EquipLvUp_011_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_011_Kyre\\VO_Tutorial_EquipLvUp_011_Kyre",
+              "@GUID": "{83BD0BB6-EDD7-40B9-82DF-7FE8B40AD43D}"
+            },
+            {
+              "@Id": "3563886299",
+              "@Name": "VO_Tutorial_EquipLvUp_012_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_012_Kyre\\VO_Tutorial_EquipLvUp_012_Kyre",
+              "@GUID": "{C90822C7-F5D8-4B7C-9222-81F96C26EBEB}"
+            },
+            {
+              "@Id": "4015819688",
+              "@Name": "VO_Tutorial_EquipLvUp_013_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp\\VO_Tutorial_EquipLvUp_013_Kyre\\VO_Tutorial_EquipLvUp_013_Kyre",
+              "@GUID": "{16875830-2F2E-422E-BD4D-3D47316928E2}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

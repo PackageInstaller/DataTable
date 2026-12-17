@@ -1,0 +1,372 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGLoginVideoSettings",
+  "count": 10,
+  "rows": {
+    "DefaultPCCN": {
+      "LoginLoopTexture": {
+        "AssetID": "/Game/Movies/PC_CN/Login/MT_4K_CN_Login3D.MT_4K_CN_Login3D"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "/Game/Movies/PC_CN/Login/MT_4K_CN_LoginTransition3D.MT_4K_CN_LoginTransition3D"
+      },
+      "PVMoviePic": {
+        "AssetID": "None"
+      },
+      "PVMovieUrls": {},
+      "LOC_Text": "",
+      "Number": "",
+      "TextColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "DefaultPCEN": {
+      "LoginLoopTexture": {
+        "AssetID": "/Game/Movies/PC_EN/Login/MT_4K_EN_Login3D.MT_4K_EN_Login3D"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "/Game/Movies/PC_EN/Login/MT_4K_EN_LoginTransition3D.MT_4K_EN_LoginTransition3D"
+      },
+      "PVMoviePic": {
+        "AssetID": "None"
+      },
+      "PVMovieUrls": {},
+      "LOC_Text": "",
+      "Number": "",
+      "TextColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "DefaultCN": {
+      "LoginLoopTexture": {
+        "AssetID": "/Game/Movies/MOBILE_CN/Login/MT_CN_Login3D.MT_CN_Login3D"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "/Game/Movies/MOBILE_CN/Login/MT_CN_LoginTransition3D.MT_CN_LoginTransition3D"
+      },
+      "PVMoviePic": {
+        "AssetID": "None"
+      },
+      "PVMovieUrls": {},
+      "LOC_Text": "",
+      "Number": "",
+      "TextColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "DefaultEN": {
+      "LoginLoopTexture": {
+        "AssetID": "/Game/Movies/MOBILE_EN/Login/MT_EN_Login3D.MT_EN_Login3D"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "/Game/Movies/MOBILE_EN/Login/MT_EN_LoginTransition3D.MT_EN_LoginTransition3D"
+      },
+      "PVMoviePic": {
+        "AssetID": "None"
+      },
+      "PVMovieUrls": {},
+      "LOC_Text": "",
+      "Number": "",
+      "TextColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "PV1": {
+      "LoginLoopTexture": {
+        "AssetID": "None"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "None"
+      },
+      "PVMoviePic": {
+        "AssetID": "/Game/SMG/Art/UI/Texture/Dynamic/Companion/Login/T_Companion_CD_Login_01.T_Companion_CD_Login_01"
+      },
+      "PVMovieUrls": {
+        "Internal_PC_Japanese": "https://launcher.kaleidorider.com/video/PV01_ EN_PC.mp4",
+        "Internal_Mobile_Japanese": "https://launcher.kaleidorider.com/video/PV01_EN_Mobile.mp4",
+        "Internal_PC_Chinese": "https://launcher.kaleidorider.com/video/PV01_CN_PC.mp4",
+        "Internal_Mobile_Chinese": "https://launcher.kaleidorider.com/video/PV01_CN_Mobile.mp4",
+        "CN_PC_Japanese": "https://launcher.kaleidorider.qq.com/video/PV01_ EN_PC.mp4",
+        "CN_Mobile_Japanese": "https://launcher.kaleidorider.qq.com/video/PV01_EN_Mobile.mp4",
+        "CN_PC_Chinese": "https://launcher.kaleidorider.qq.com/video/PV01_CN_PC.mp4",
+        "CN_Mobile_Chinese": "https://launcher.kaleidorider.qq.com/video/PV01_CN_Mobile.mp4"
+      },
+      "LOC_Text": "追逐！卡蕾多！",
+      "Number": "01",
+      "TextColor": {
+        "SpecifiedColor": [
+          0.23074,
+          0.068478,
+          0.806952,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          0.23074,
+          0.068478,
+          0.806952,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "PV2": {
+      "LoginLoopTexture": {
+        "AssetID": "None"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "None"
+      },
+      "PVMoviePic": {
+        "AssetID": "/Game/SMG/Art/UI/Texture/Dynamic/Companion/Login/T_Companion_CD_Login_02.T_Companion_CD_Login_02"
+      },
+      "PVMovieUrls": {
+        "Internal_PC_Japanese": "https://launcher.kaleidorider.com/video/PV02_EN_PC.mp4",
+        "Internal_Mobile_Japanese": "https://launcher.kaleidorider.com/video/PV02_EN_Mobile.mp4",
+        "Internal_PC_Chinese": "https://launcher.kaleidorider.com/video/PV02_CN_PC.mp4",
+        "Internal_Mobile_Chinese": "https://launcher.kaleidorider.com/video/PV02_CN_Mobile.mp4",
+        "CN_PC_Japanese": "https://launcher.kaleidorider.qq.com/video/PV02_EN_PC.mp4",
+        "CN_Mobile_Japanese": "https://launcher.kaleidorider.qq.com/video/PV02_EN_Mobile.mp4",
+        "CN_PC_Chinese": "https://launcher.kaleidorider.qq.com/video/PV02_CN_PC.mp4",
+        "CN_Mobile_Chinese": "https://launcher.kaleidorider.qq.com/video/PV02_CN_Mobile.mp4"
+      },
+      "LOC_Text": "少女、机车与海",
+      "Number": "02",
+      "TextColor": {
+        "SpecifiedColor": [
+          0.011612,
+          0.238398,
+          0.381326,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          0.011612,
+          0.238398,
+          0.381326,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "PV3": {
+      "LoginLoopTexture": {
+        "AssetID": "None"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "None"
+      },
+      "PVMoviePic": {
+        "AssetID": "/Game/SMG/Art/UI/Texture/Dynamic/Companion/Login/T_Companion_CD_Login_03.T_Companion_CD_Login_03"
+      },
+      "PVMovieUrls": {
+        "Internal_PC_Japanese": "https://launcher.kaleidorider.com/video/PV03_EN_PC.mp4",
+        "Internal_Mobile_Japanese": "https://launcher.kaleidorider.com/video/PV03_EN_Mobile.mp4",
+        "Internal_PC_Chinese": "https://launcher.kaleidorider.com/video/PV03_CN_PC.mp4",
+        "Internal_Mobile_Chinese": "https://launcher.kaleidorider.com/video/PV03_CN_Mobile.mp4",
+        "CN_PC_Japanese": "https://launcher.kaleidorider.qq.com/video/PV03_EN_PC.mp4",
+        "CN_Mobile_Japanese": "https://launcher.kaleidorider.qq.com/video/PV03_EN_Mobile.mp4",
+        "CN_PC_Chinese": "https://launcher.kaleidorider.qq.com/video/PV03_CN_PC.mp4",
+        "CN_Mobile_Chinese": "https://launcher.kaleidorider.qq.com/video/PV03_CN_Mobile.mp4"
+      },
+      "LOC_Text": "EVO搜查令",
+      "Number": "03",
+      "TextColor": {
+        "SpecifiedColor": [
+          0.672443,
+          0.059511,
+          0.417885,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          0.672443,
+          0.059511,
+          0.417885,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "PV4": {
+      "LoginLoopTexture": {
+        "AssetID": "None"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "None"
+      },
+      "PVMoviePic": {
+        "AssetID": "/Game/SMG/Art/UI/Texture/Dynamic/Companion/Login/T_Companion_CD_Login_04.T_Companion_CD_Login_04"
+      },
+      "PVMovieUrls": {
+        "Internal_PC_Japanese": "https://launcher.kaleidorider.com/video/ADD_EN-PC.mp4",
+        "Internal_Mobile_Japanese": "https://launcher.kaleidorider.com/video/ADD_EN-Mobile.mp4",
+        "Internal_PC_Chinese": "https://launcher.kaleidorider.com/video/ADD_CN-PC.mp4",
+        "Internal_Mobile_Chinese": "https://launcher.kaleidorider.com/video/ADD_CN-Mobile.mp4",
+        "CN_PC_Japanese": "https://launcher.kaleidorider.qq.com/video/ADD_EN-PC.mp4",
+        "CN_Mobile_Japanese": "https://launcher.kaleidorider.qq.com/video/ADD_EN-Mobile.mp4",
+        "CN_PC_Chinese": "https://launcher.kaleidorider.qq.com/video/ADD_CN-PC.mp4",
+        "CN_Mobile_Chinese": "https://launcher.kaleidorider.qq.com/video/ADD_CN-Mobile.mp4"
+      },
+      "LOC_Text": "永远第一",
+      "Number": "04",
+      "TextColor": {
+        "SpecifiedColor": [
+          0.94902,
+          0.45098,
+          0.733333,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          0.94902,
+          0.45098,
+          0.733333,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "PV5": {
+      "LoginLoopTexture": {
+        "AssetID": "None"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "None"
+      },
+      "PVMoviePic": {
+        "AssetID": "/Game/SMG/Art/UI/Texture/Dynamic/Companion/Login/T_Companion_CD_Login_05.T_Companion_CD_Login_05"
+      },
+      "PVMovieUrls": {
+        "Internal_PC_Japanese": "https://launcher.kaleidorider.com/video/UC_EN_PC.mp4",
+        "Internal_Mobile_Japanese": "https://launcher.kaleidorider.com/video/UC_EN_Mobile.mp4",
+        "Internal_PC_Chinese": "https://launcher.kaleidorider.com/video/UC_CN_PC.mp4",
+        "Internal_Mobile_Chinese": "https://launcher.kaleidorider.com/video/UC_CN_Mobile.mp4",
+        "CN_PC_Japanese": "https://launcher.kaleidorider.qq.com/video/UC_EN_PC.mp4",
+        "CN_Mobile_Japanese": "https://launcher.kaleidorider.qq.com/video/UC_EN_Mobile.mp4",
+        "CN_PC_Chinese": "https://launcher.kaleidorider.qq.com/video/UC_CN_PC.mp4",
+        "CN_Mobile_Chinese": "https://launcher.kaleidorider.qq.com/video/UC_CN_Mobile.mp4"
+      },
+      "LOC_Text": "青春乌托邦",
+      "Number": "05",
+      "TextColor": {
+        "SpecifiedColor": [
+          0.921582,
+          0.072272,
+          0.38643,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          0.921582,
+          0.072272,
+          0.38643,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    },
+    "PV6": {
+      "LoginLoopTexture": {
+        "AssetID": "None"
+      },
+      "LoginTransitionTexture": {
+        "AssetID": "None"
+      },
+      "PVMoviePic": {
+        "AssetID": "/Game/SMG/Art/UI/Texture/Dynamic/Companion/Login/T_Companion_CD_Login_Empty.T_Companion_CD_Login_Empty"
+      },
+      "PVMovieUrls": {},
+      "LOC_Text": "",
+      "Number": "",
+      "TextColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      },
+      "NumberColor": {
+        "SpecifiedColor": [
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "ColorUseRule": "ESlateColorStylingMode::UseColor_Specified"
+      }
+    }
+  }
+}

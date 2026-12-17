@@ -1,0 +1,28 @@
+{
+  "p4_version": "1546659",
+  "content_version": "1541379",
+  "patch": [
+    {
+      "chunkid": "chunk0",
+      "first": "pakchunk0-Android_ASTC_2_p.pak",
+      "hdiff": [
+        "pakchunk0-Android_ASTC_2_to_3.hdiff",
+        "pakchunk0-Android_ASTC_3_to_4.hdiff",
+        "pakchunk0-Android_ASTC_4_to_5.hdiff",
+        "pakchunk0-Android_ASTC_5_to_6.hdiff",
+        "pakchunk0-Android_ASTC_6_to_7.hdiff",
+        "pakchunk0-Android_ASTC_7_to_8.hdiff",
+        "pakchunk0-Android_ASTC_8_to_9.hdiff",
+        "pakchunk0-Android_ASTC_9_to_10.hdiff",
+        "pakchunk0-Android_ASTC_10_to_11.hdiff",
+        "pakchunk0-Android_ASTC_11_to_12.hdiff"
+      ],
+      "last": "pakchunk0-Android_ASTC_12_p.pak",
+      "skip_diff": false
+    }
+  ],
+  "shader_chunk_ids": [
+    1
+  ],
+  "outpak_content": []
+}

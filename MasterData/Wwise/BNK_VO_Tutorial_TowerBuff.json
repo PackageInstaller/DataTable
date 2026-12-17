@@ -1,0 +1,60 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4286025662",
+        "@GUID": "{4E2E5E1A-F481-463E-90F5-550FE65B6BB9}",
+        "@Language": "SFX",
+        "@Hash": "2508947000",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TowerBuff\\BNK_VO_Tutorial_TowerBuff",
+        "ShortName": "BNK_VO_Tutorial_TowerBuff",
+        "Path": "BNK_VO_Tutorial_TowerBuff.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1979913487",
+              "@Name": "Play_VO_Tutorial_TowerBuff_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TowerBuff\\Play_VO_Tutorial_TowerBuff_001_Kyre",
+              "@GUID": "{C4312305-4FE4-4607-B63E-467525918FF1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1142425902",
+              "@Name": "Play_VO_Tutorial_TowerBuff_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_TowerBuff\\Play_VO_Tutorial_TowerBuff_002_Kyre",
+              "@GUID": "{205BB863-196A-45F1-90D5-2C29B2298EDB}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2514216520",
+              "@Name": "VO_Tutorial_TowerBuff_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TowerBuff\\VO_Tutorial_TowerBuff\\VO_Tutorial_TowerBuff_001_Kyre\\VO_Tutorial_TowerBuff_001_Kyre",
+              "@GUID": "{7AD983D1-9E32-4E25-A8A0-281E9D7346A1}"
+            },
+            {
+              "@Id": "3038319749",
+              "@Name": "VO_Tutorial_TowerBuff_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_TowerBuff\\VO_Tutorial_TowerBuff\\VO_Tutorial_TowerBuff_002_Kyre\\VO_Tutorial_TowerBuff_002_Kyre",
+              "@GUID": "{605CD0D3-E12B-40DE-8960-0715299E757D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

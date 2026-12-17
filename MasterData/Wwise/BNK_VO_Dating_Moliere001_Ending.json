@@ -1,0 +1,541 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "530635565",
+        "@GUID": "{F9A19EE0-5FE0-4032-8547-396301877FA5}",
+        "@Language": "SFX",
+        "@Hash": "307350173",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\BNK_VO_Dating_Moliere001_Ending",
+        "ShortName": "BNK_VO_Dating_Moliere001_Ending",
+        "Path": "BNK_VO_Dating_Moliere001_Ending.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "312186430",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_001_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_001_Moliere",
+              "@GUID": "{FE68905B-3388-4ECE-8F5D-91735B29B6D1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1253411377",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_002_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_002_Moliere",
+              "@GUID": "{6DCB7A62-1497-4E5A-9B7D-53347E909D36}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3665062624",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_003_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_003_Moliere",
+              "@GUID": "{78060B14-20BF-4E58-BF2C-9377E71BEAFF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "589835971",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_004_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_004_Moliere",
+              "@GUID": "{90B6905D-23F4-4B44-9B73-89488F15B13B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "857237674",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_005_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_005_Moliere",
+              "@GUID": "{0BAC2BE4-391D-469D-B6B2-D1EF95EDE86E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1803620557",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_006_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_006_Moliere",
+              "@GUID": "{635EEEE3-C8A8-4A57-973B-FB978E2049D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "612570604",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_007_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_007_Moliere",
+              "@GUID": "{50424D7C-2E68-4CF9-8E9D-7BCAA5253D88}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3913227439",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_008_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_008_Moliere",
+              "@GUID": "{57A3E520-441D-44C7-940D-3BD7F3781DA6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1110554454",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_009_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_009_Moliere",
+              "@GUID": "{36FEF9CA-63D9-4077-8AF0-B03F37AFEFC1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1939134960",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_010_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_010_Moliere",
+              "@GUID": "{A1BB8144-01A2-4D8C-B6FA-E577C17BC8D8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2728221121",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_011_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_011_Moliere",
+              "@GUID": "{84A9A57D-948C-4711-A9B7-4E580C0231BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2459493070",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_012_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_012_Moliere",
+              "@GUID": "{25ACEEA8-2EDB-4C1E-AE0C-DF5881F17B09}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "510476583",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_013_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_013_Moliere",
+              "@GUID": "{CD5ECA68-D887-4030-BB77-AB60678047ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3227661820",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_014_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_014_Moliere",
+              "@GUID": "{64C68E9D-B856-4B3D-A4B1-B65FE70F3564}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1290517021",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_015_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_015_Moliere",
+              "@GUID": "{5C6778B6-E88D-48D4-B596-9B52FBE41F7E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "383714042",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_016_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_016_Moliere",
+              "@GUID": "{347F6CB4-6864-4BAE-B5A3-43D72D8319E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "300369491",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_017_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_017_Moliere",
+              "@GUID": "{C765009C-19B3-46A1-94A6-EC2AD7E29B24}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "704696360",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_018_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_018_Moliere",
+              "@GUID": "{3313CB76-D1BA-436D-8085-A5181B764B11}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3662932313",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_019_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_019_Moliere",
+              "@GUID": "{967708D2-C19E-4B09-92B8-675BC8932C02}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "511036329",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_020_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_020_Moliere",
+              "@GUID": "{CD9AFD29-3D08-4049-BA96-8AB98DBF9EF6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1490803128",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_021_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_021_Moliere",
+              "@GUID": "{F288A992-E48A-4F5A-A6B8-DC23A4EB085B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1816961103",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_022_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_022_Moliere",
+              "@GUID": "{79F6FA40-596E-41EC-B0D2-1046CEFE6B40}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1244984822",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_023_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_023_Moliere",
+              "@GUID": "{3303917E-0A33-4EE5-BB4F-8CDDF172C6F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1937329029",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_024_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_024_Moliere",
+              "@GUID": "{02B00395-489D-484C-9BB5-0CEA642FB12A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4253364996",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_025_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_025_Moliere",
+              "@GUID": "{16365C6E-361D-4CCE-8DA0-8B0B2913D801}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1243407771",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_026_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_026_Moliere",
+              "@GUID": "{1A901712-C120-455F-A49E-9B372EF680FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1913002786",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_027_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_027_Moliere",
+              "@GUID": "{0C183D96-7D1A-4FBB-BCF6-7B5C0C5C4F47}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4240597713",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_028_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_028_Moliere",
+              "@GUID": "{A389A176-604C-40EE-BBEC-E6BFB61B88B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1568796032",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_029_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_029_Moliere",
+              "@GUID": "{724C63D8-797B-4134-9A76-F882233E05E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "810716018",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_030_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_030_Moliere",
+              "@GUID": "{87C06597-1F1D-47A9-AD06-1615AA47A199}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1922233899",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_031_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_031_Moliere",
+              "@GUID": "{6D4E9752-1647-49A7-8C54-8E2B96808840}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "119502932",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_032_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_032_Moliere",
+              "@GUID": "{4224A67E-1CA5-4640-BC0C-BBF1F6D1E60D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1154479253",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_033_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_033_Moliere",
+              "@GUID": "{84BE7F94-1A6D-448C-B535-8B3A944BE046}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1618591174",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_034_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_034_Moliere",
+              "@GUID": "{F27054B1-365B-4F96-A33E-8B4E01746150}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3349311199",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_035_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_035_Moliere",
+              "@GUID": "{70BC1A0E-D9D4-45F1-BCD8-905055BCC016}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2161836744",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_036_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_036_Moliere",
+              "@GUID": "{83A4B800-90F6-4913-84DA-38171B4DA54A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "850587513",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_037_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_037_Moliere",
+              "@GUID": "{6C2B79AE-23A9-4914-B11D-22A8F08EFDE7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3324745370",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_038_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_038_Moliere",
+              "@GUID": "{D851791B-E9E1-4BB1-90D5-94AD360EA277}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "959476016",
+              "@Name": "Play_VO_Dating_Moliere001_Ending_173_Moliere",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Moliere001_Ending\\Play_VO_Dating_Moliere001_Ending_173_Moliere",
+              "@GUID": "{BAC5F852-84C3-4679-9F58-425A9C9ABB62}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1798743591",
+              "@Name": "VO_Dating_Moliere001_Ending_001_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_001_Moliere\\VO_Dating_Moliere001_Ending_001_Moliere",
+              "@GUID": "{EF9602C4-0F21-4081-B41A-07CE80C77285}"
+            },
+            {
+              "@Id": "3227401968",
+              "@Name": "VO_Dating_Moliere001_Ending_002_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_002_Moliere\\VO_Dating_Moliere001_Ending_002_Moliere",
+              "@GUID": "{EE583977-31B2-436C-8647-843AEA5FD665}"
+            },
+            {
+              "@Id": "4016488129",
+              "@Name": "VO_Dating_Moliere001_Ending_003_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_003_Moliere\\VO_Dating_Moliere001_Ending_003_Moliere",
+              "@GUID": "{843E6943-5C9B-4C39-9547-C4DD596B286F}"
+            },
+            {
+              "@Id": "1671981050",
+              "@Name": "VO_Dating_Moliere001_Ending_004_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_004_Moliere\\VO_Dating_Moliere001_Ending_004_Moliere",
+              "@GUID": "{37FC6918-7BC6-43CA-97D1-1BDC7B4FFEB8}"
+            },
+            {
+              "@Id": "1588636499",
+              "@Name": "VO_Dating_Moliere001_Ending_005_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_005_Moliere\\VO_Dating_Moliere001_Ending_005_Moliere",
+              "@GUID": "{D78268D1-6B64-4893-8843-05F2504A8ABF}"
+            },
+            {
+              "@Id": "220961532",
+              "@Name": "VO_Dating_Moliere001_Ending_006_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_006_Moliere\\VO_Dating_Moliere001_Ending_006_Moliere",
+              "@GUID": "{40443186-B0EB-42AE-8345-65EE931C11D1}"
+            },
+            {
+              "@Id": "2578784029",
+              "@Name": "VO_Dating_Moliere001_Ending_007_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_007_Moliere\\VO_Dating_Moliere001_Ending_007_Moliere",
+              "@GUID": "{7E5D1F2B-1E1E-4EB1-B75B-B3234062440F}"
+            },
+            {
+              "@Id": "723481766",
+              "@Name": "VO_Dating_Moliere001_Ending_008_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_008_Moliere\\VO_Dating_Moliere001_Ending_008_Moliere",
+              "@GUID": "{3FB1B6DD-0FE0-4E1C-9A78-C6401A4AC2BC}"
+            },
+            {
+              "@Id": "2014522943",
+              "@Name": "VO_Dating_Moliere001_Ending_009_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_009_Moliere\\VO_Dating_Moliere001_Ending_009_Moliere",
+              "@GUID": "{6361F2CE-63C8-4D23-A6B9-7D4C06A64707}"
+            },
+            {
+              "@Id": "2018500197",
+              "@Name": "VO_Dating_Moliere001_Ending_010_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_010_Moliere\\VO_Dating_Moliere001_Ending_010_Moliere",
+              "@GUID": "{DF91A310-9AAB-47D0-BE78-3F7E6AA36836}"
+            },
+            {
+              "@Id": "2176143204",
+              "@Name": "VO_Dating_Moliere001_Ending_011_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_011_Moliere\\VO_Dating_Moliere001_Ending_011_Moliere",
+              "@GUID": "{A86A28DE-41E8-4464-8577-704B0D0C8645}"
+            },
+            {
+              "@Id": "1032957947",
+              "@Name": "VO_Dating_Moliere001_Ending_012_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_012_Moliere\\VO_Dating_Moliere001_Ending_012_Moliere",
+              "@GUID": "{0EE691B5-6C78-403C-87AA-26C9A3E73A74}"
+            },
+            {
+              "@Id": "1760224002",
+              "@Name": "VO_Dating_Moliere001_Ending_013_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_013_Moliere\\VO_Dating_Moliere001_Ending_013_Moliere",
+              "@GUID": "{713B16EB-040B-42FB-9BFF-C4EC456D82AA}"
+            },
+            {
+              "@Id": "948794505",
+              "@Name": "VO_Dating_Moliere001_Ending_014_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_014_Moliere\\VO_Dating_Moliere001_Ending_014_Moliere",
+              "@GUID": "{348C7F1D-BE1E-456B-AAA7-BBD99539FD3B}"
+            },
+            {
+              "@Id": "2992469912",
+              "@Name": "VO_Dating_Moliere001_Ending_015_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_015_Moliere\\VO_Dating_Moliere001_Ending_015_Moliere",
+              "@GUID": "{520CF6FF-CF22-4DE9-84F5-76F5F62B68D8}"
+            },
+            {
+              "@Id": "906527151",
+              "@Name": "VO_Dating_Moliere001_Ending_016_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_016_Moliere\\VO_Dating_Moliere001_Ending_016_Moliere",
+              "@GUID": "{C2D0D159-37D0-468C-9C0A-3F6DDF5E60E4}"
+            },
+            {
+              "@Id": "2398821462",
+              "@Name": "VO_Dating_Moliere001_Ending_017_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_017_Moliere\\VO_Dating_Moliere001_Ending_017_Moliere",
+              "@GUID": "{22C16D45-18D8-4E36-9ED0-71A9FA45CF4C}"
+            },
+            {
+              "@Id": "3091887565",
+              "@Name": "VO_Dating_Moliere001_Ending_018_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_018_Moliere\\VO_Dating_Moliere001_Ending_018_Moliere",
+              "@GUID": "{95A6E242-88E0-41DA-BFB9-A56384186369}"
+            },
+            {
+              "@Id": "1900837612",
+              "@Name": "VO_Dating_Moliere001_Ending_019_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_019_Moliere\\VO_Dating_Moliere001_Ending_019_Moliere",
+              "@GUID": "{3EAB250E-9966-4EA7-BFB7-95F3FA1ABCA7}"
+            },
+            {
+              "@Id": "2667843036",
+              "@Name": "VO_Dating_Moliere001_Ending_020_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_020_Moliere\\VO_Dating_Moliere001_Ending_020_Moliere",
+              "@GUID": "{7404B558-C31B-4C92-B385-0CB4744E3863}"
+            },
+            {
+              "@Id": "2571988349",
+              "@Name": "VO_Dating_Moliere001_Ending_021_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_021_Moliere\\VO_Dating_Moliere001_Ending_021_Moliere",
+              "@GUID": "{2A7B3BD5-A113-4FDF-A5CA-7FAC97FD9B5A}"
+            },
+            {
+              "@Id": "3153654362",
+              "@Name": "VO_Dating_Moliere001_Ending_022_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_022_Moliere\\VO_Dating_Moliere001_Ending_022_Moliere",
+              "@GUID": "{65000DB4-3B18-4BD9-A3DD-065880A4D282}"
+            },
+            {
+              "@Id": "1611900723",
+              "@Name": "VO_Dating_Moliere001_Ending_023_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_023_Moliere\\VO_Dating_Moliere001_Ending_023_Moliere",
+              "@GUID": "{C2102C0E-2E44-40B8-AB89-CE6F5043450D}"
+            },
+            {
+              "@Id": "2826208720",
+              "@Name": "VO_Dating_Moliere001_Ending_024_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_024_Moliere\\VO_Dating_Moliere001_Ending_024_Moliere",
+              "@GUID": "{8F7569B1-42D6-47EE-A1A6-14775D84924B}"
+            },
+            {
+              "@Id": "512597793",
+              "@Name": "VO_Dating_Moliere001_Ending_025_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_025_Moliere\\VO_Dating_Moliere001_Ending_025_Moliere",
+              "@GUID": "{31B6F1B3-3CFD-471F-8E82-E7071CE52AEE}"
+            },
+            {
+              "@Id": "218490798",
+              "@Name": "VO_Dating_Moliere001_Ending_026_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_026_Moliere\\VO_Dating_Moliere001_Ending_026_Moliere",
+              "@GUID": "{61E4AE7C-69F7-4B3D-9062-532772BEEC2D}"
+            },
+            {
+              "@Id": "1822007815",
+              "@Name": "VO_Dating_Moliere001_Ending_027_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_027_Moliere\\VO_Dating_Moliere001_Ending_027_Moliere",
+              "@GUID": "{363CE2BB-AD8B-4037-B08F-E5DD6264F3A9}"
+            },
+            {
+              "@Id": "1588224788",
+              "@Name": "VO_Dating_Moliere001_Ending_028_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_028_Moliere\\VO_Dating_Moliere001_Ending_028_Moliere",
+              "@GUID": "{C4E3AD26-9BEA-464E-BD22-36B0989032E4}"
+            },
+            {
+              "@Id": "3407005525",
+              "@Name": "VO_Dating_Moliere001_Ending_029_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_029_Moliere\\VO_Dating_Moliere001_Ending_029_Moliere",
+              "@GUID": "{636D3590-AA78-4B6B-B773-D2108B1237E0}"
+            },
+            {
+              "@Id": "4283510947",
+              "@Name": "VO_Dating_Moliere001_Ending_030_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_030_Moliere\\VO_Dating_Moliere001_Ending_030_Moliere",
+              "@GUID": "{18FAF029-7FB2-4BD8-8212-80D584107574}"
+            },
+            {
+              "@Id": "3652660106",
+              "@Name": "VO_Dating_Moliere001_Ending_031_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_031_Moliere\\VO_Dating_Moliere001_Ending_031_Moliere",
+              "@GUID": "{88CC289F-861C-4B9D-B968-9677B977D9D7}"
+            },
+            {
+              "@Id": "486146605",
+              "@Name": "VO_Dating_Moliere001_Ending_032_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_032_Moliere\\VO_Dating_Moliere001_Ending_032_Moliere",
+              "@GUID": "{CF0AA734-438B-41A0-9B55-73D53B27C6BC}"
+            },
+            {
+              "@Id": "1249600076",
+              "@Name": "VO_Dating_Moliere001_Ending_033_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_033_Moliere\\VO_Dating_Moliere001_Ending_033_Moliere",
+              "@GUID": "{D048617D-D9B8-48B8-830F-BECDED018391}"
+            },
+            {
+              "@Id": "1949883319",
+              "@Name": "VO_Dating_Moliere001_Ending_034_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_034_Moliere\\VO_Dating_Moliere001_Ending_034_Moliere",
+              "@GUID": "{E3BFB09B-73F1-4F72-9556-728D3D011FD5}"
+            },
+            {
+              "@Id": "2366151454",
+              "@Name": "VO_Dating_Moliere001_Ending_035_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_035_Moliere\\VO_Dating_Moliere001_Ending_035_Moliere",
+              "@GUID": "{CB154934-1E3E-4E4A-86FA-6BA3A0B967DC}"
+            },
+            {
+              "@Id": "4023351697",
+              "@Name": "VO_Dating_Moliere001_Ending_036_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_036_Moliere\\VO_Dating_Moliere001_Ending_036_Moliere",
+              "@GUID": "{07326F5A-8E17-4184-82D3-B3665242F738}"
+            },
+            {
+              "@Id": "2840122688",
+              "@Name": "VO_Dating_Moliere001_Ending_037_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_037_Moliere\\VO_Dating_Moliere001_Ending_037_Moliere",
+              "@GUID": "{E1ED5EA8-B6E3-4689-A9A6-C473A2637147}"
+            },
+            {
+              "@Id": "2514631259",
+              "@Name": "VO_Dating_Moliere001_Ending_038_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_038_Moliere\\VO_Dating_Moliere001_Ending_038_Moliere",
+              "@GUID": "{47D2A671-52D7-4329-BADF-06878AB922BD}"
+            },
+            {
+              "@Id": "2996433521",
+              "@Name": "VO_Dating_Moliere001_Ending_173_Moliere",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending\\VO_Dating_Moliere001_Ending_173_Moliere\\VO_Dating_Moliere001_Ending_173_Moliere",
+              "@GUID": "{9ECBDC73-2076-470C-9C48-5C8542D32604}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

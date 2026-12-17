@@ -1,0 +1,746 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "BaseCharacterAssetList": "/Game/SMG/Configs/CharacterDataAsset/DA_CharacterAssetData_UC.DA_CharacterAssetData_UC",
+  "InternalIndex": 102,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_UC_01.BP_UC_01_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/Costume/BP_UC_01_Display.BP_UC_01_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/Costume/BP_UC_01_Display.BP_UC_01_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.486817,
+        -15.737366
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.256002,
+        -82.910423
+      ],
+      "OffsetLevelUpCamera": [
+        40.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -136.0,
+        4.0,
+        -135.737366
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "GuitarBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Weapon/SK_UC_Guitar.SK_UC_Guitar",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Gun",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Weapon/SK_UC_Gun.SK_UC_Gun",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Guitar",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Weapon/SK_UC_Guitar.SK_UC_Guitar",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bubble",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Prop/SK_UC_Bubble.SK_UC_Bubble",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bopian",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Prop/SK_UC_Companion_Bopian.SK_UC_Companion_Bopian",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Headphone",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Prop/SK_UC_Headphone.SK_UC_Headphone",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "MiniSpeaker",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Prop/SK_UC_MiniSpeaker.SK_UC_MiniSpeaker",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Drinks",
+      "Mesh": "/Game/SMG/Art/Env/MiniProps/Mesh/SK_Drinks_01.SK_Drinks_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "WeaponMesh": "/Game/SMG/Art/Character/Human/UC/Weapon/SK_UC_Gun.SK_UC_Gun",
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AS_Lobby_UC_GotoWar_Face.AS_Lobby_UC_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AS_Lobby_UC_GotoWar_Cloth.AS_Lobby_UC_GotoWar_Cloth",
+      "AdditionalMeshAnim": {
+        "GuitarBattle": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AS_Lobby_UC_GotoWar_Weapon.AS_Lobby_UC_GotoWar_Weapon"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AS_Lobby_UC_GotoWar_Motor.AS_Lobby_UC_GotoWar_Motor",
+      "NonMontageLoopCount": 1
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Fire_01_Face.AS_UC_Fire_01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Fire_01_Cloth.AS_UC_Fire_01_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Fire_01_Weapon.AS_UC_Fire_01_Weapon",
+        "GuitarBattle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Fire_01_Guitar.AS_UC_Fire_01_Guitar"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.05,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "FireInterval": {
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageLoopCount": 1
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Aiming_Face.AS_UC_Aiming_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Aiming_Cloth.AS_UC_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "GuitarBattle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Aiming_Guitar.AS_UC_Aiming_Guitar"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_1_Face.AS_UC_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_1_Cloth.AS_UC_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "GuitarBattle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_1_Guitar.AS_UC_Reload_1_Guitar"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_1_Face.AS_UC_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_1_Cloth.AS_UC_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "GuitarBattle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_1_Guitar.AS_UC_Reload_1_Guitar"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AM_UC_Preskill_Face.AM_UC_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AM_UC_Preskill_Cloth.AM_UC_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AM_UC_Preskill_Motor.AM_UC_Preskill_Motor",
+        "None": "None",
+        "GuitarBattle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AM_UC_Preskill_Guitar_02.AM_UC_Preskill_Guitar_02"
+      },
+      "NonMontageAnimSlot": "FullBody",
+      "NonMontageAdditionalAnimSlot": "FullBody",
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_2_Face.AS_UC_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_2_Cloth.AS_UC_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_2_Weapon.AS_UC_Reload_2_Weapon",
+        "GuitarBattle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Reload_2_Guitar.AS_UC_Reload_2_Guitar"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DriveShow": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_RidingShow_Face.AS_UC_RidingShow_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_RidingShow_Cloth.AS_UC_RidingShow_Cloth",
+      "AdditionalMeshAnim": {
+        "GuitarBattle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_RidingShow_Guitar.AS_UC_RidingShow_Guitar"
+      },
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AM_UC_Dead_Face.AM_UC_Dead_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AM_UC_Dead_Cloth.AM_UC_Dead_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AM_UC_Dead_Motor.AM_UC_Dead_Motor"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "HitTwitch": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_HitTwitch_Cloth.AS_UC_HitTwitch_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_HitBack_Motor.AS_UC_HitBack_Motor"
+      },
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Show_Cloth.AS_UC_Show_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_Show_Motor.AS_UC_Show_Motor"
+      },
+      "NonMontageAnimSlot": "FullBody",
+      "NonMontageAdditionalAnimSlot": "FullBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_HitBack_Cloth.AS_UC_HitBack_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_HitBackBig_Motor.AS_UC_HitBackBig_Motor"
+      },
+      "NonMontageAnimSlot": "FullBody",
+      "NonMontageAdditionalAnimSlot": "FullBody",
+      "NonMontageBlendOutTime": 0.3,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_UC.LS_WaveEnd_HandKeyed_Sabbisu_UC"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_1": {},
+    "FormationSlot_2": {},
+    "FormationSlot_3": {},
+    "FormationSlot_4": {},
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AS_Lobby_UC_Formations_Face.AS_Lobby_UC_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AS_Lobby_UC_Formations_Cloth.AS_Lobby_UC_Formations_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AS_Lobby_UC_Formations_Weapon.AS_Lobby_UC_Formations_Weapon"
+      }
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_CharacterSelect_Sequence.LS_UC_Lobby_CharacterSelect_Sequence"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_CharacterSelect_Face.AM_UC_Lobby_CharacterSelect_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_CharacterSelect_Cloth.AM_UC_Lobby_CharacterSelect_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_CharacterSelect_Guitar.AM_UC_Lobby_CharacterSelect_Guitar"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_1-3_Sequence.LS_UC_Lobby_Overview_1-3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Face.AM_UC_Lobby_Overview_1-3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Cloth.AM_UC_Lobby_Overview_1-3_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Guitar.AM_UC_Lobby_Overview_1-3_Guitar",
+        "Gun": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Gun.AM_UC_Lobby_Overview_1-3_Gun"
+      }
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_3-2_Sequence.LS_UC_Lobby_Overview_3-2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-2_Face.AM_UC_Lobby_Overview_3-2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-2_Cloth.AM_UC_Lobby_Overview_3-2_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-2_Guitar.AM_UC_Lobby_Overview_3-2_Guitar",
+        "Gun": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-2_Gun.AM_UC_Lobby_Overview_3-2_Gun"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_1-3_Sequence.LS_UC_Lobby_Overview_1-3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Face.AM_UC_Lobby_Overview_1-3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Cloth.AM_UC_Lobby_Overview_1-3_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Guitar.AM_UC_Lobby_Overview_1-3_Guitar",
+        "Gun": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Gun.AM_UC_Lobby_Overview_1-3_Gun",
+        "Bubble": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-3_Bubble.AM_UC_Lobby_Overview_1-3_Bubble"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_1-2_Sequence.LS_UC_Lobby_Overview_1-2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-2_Face.AM_UC_Lobby_Overview_1-2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-2_Cloth.AM_UC_Lobby_Overview_1-2_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-2_Guitar.AM_UC_Lobby_Overview_1-2_Guitar",
+        "Gun": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-2_Gun.AM_UC_Lobby_Overview_1-2_Gun"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_1-5_Sequence.LS_UC_Lobby_Overview_1-5_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-5_Face.AM_UC_Lobby_Overview_1-5_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-5_Cloth.AM_UC_Lobby_Overview_1-5_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1-5_Guitar.AM_UC_Lobby_Overview_1-5_Guitar"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_3-1_Sequence.LS_UC_Lobby_Overview_3-1_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-1_Face.AM_UC_Lobby_Overview_3-1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-1_Cloth.AM_UC_Lobby_Overview_3-1_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-1_Guitar.AM_UC_Lobby_Overview_3-1_Guitar",
+        "Gun": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-1_Gun.AM_UC_Lobby_Overview_3-1_Gun"
+      }
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_3-2_Sequence.LS_UC_Lobby_Overview_3-2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-2_Face.AM_UC_Lobby_Overview_3-2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-2_Cloth.AM_UC_Lobby_Overview_3-2_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-2_Guitar.AM_UC_Lobby_Overview_3-2_Guitar",
+        "Gun": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_3-2_Gun.AM_UC_Lobby_Overview_3-2_Gun"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_2-1_Sequence.LS_UC_Lobby_Overview_2-1_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_2-1_Face.AM_UC_Lobby_Overview_2-1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_2-1_Cloth.AM_UC_Lobby_Overview_2-1_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_2-1_Guitar.AM_UC_Lobby_Overview_2-1_Guitar",
+        "Gun": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_2-1_Gun.AM_UC_Lobby_Overview_2-1_Gun"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_2-3_Sequence.LS_UC_Lobby_Overview_2-3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_2-3_Face.AM_UC_Lobby_Overview_2-3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_2-3_Cloth.AM_UC_Lobby_Overview_2-3_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_2-3_Guitar.AM_UC_Lobby_Overview_2-3_Guitar",
+        "Gun": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_2-3_Gun.AM_UC_Lobby_Overview_2-3_Gun"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Overview_1_Idle_Sequence.LS_UC_Lobby_Overview_1_Idle_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_UC_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1_Idle_Face.AM_UC_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1_Idle_Cloth.AM_UC_Lobby_Overview_1_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1_Idle_Guitar.AM_UC_Lobby_Overview_1_Idle_Guitar"
+      }
+    },
+    "ShowClip_1_11": {},
+    "ShowClip_11_1": {},
+    "ShowClip_14_1": {},
+    "ShowClip_14_2": {},
+    "ShowClip_14_3": {},
+    "ShowClip_6_1": {},
+    "ShowClip_6_2": {},
+    "ShowClip_6_3": {},
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Idle01_Face.AS_UC_Lobby_Idle01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Idle01_Cloth.AS_UC_Lobby_Idle01_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Idle01_Guitar.AS_UC_Lobby_Idle01_Guitar",
+        "Bopian": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Idle01_Bopian.AS_UC_Lobby_Idle01_Bopian",
+        "Headphone": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Idle01_Headphone.AS_UC_Lobby_Idle01_Headphone",
+        "MiniSpeaker": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Idle01_MinSpeaker.AS_UC_Lobby_Idle01_MinSpeaker",
+        "Drinks": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Idle01_Drinks.AS_UC_Lobby_Idle01_Drinks"
+      },
+      "bAdditionalMeshCollision": true,
+      "NonMontageBlendOutTime": 0.25
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        0.0,
+        -0.0,
+        0.996195,
+        0.087156
+      ],
+      "Translation": [
+        163.997421,
+        -21.999969,
+        114.0
+      ]
+    }
+  },
+  "CharaFavIdleAnimSets": {
+    "DefaultClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/AS_Mini_UC2026_Idle_Cloth.AS_Mini_UC2026_Idle_Cloth",
+    "Start": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/UC_01/AS_UC_01_Favor_Idle_Start_Face.AS_UC_01_Favor_Idle_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/UC_01/AS_UC_01_Favor_Idle_Start_Cloth.AS_UC_01_Favor_Idle_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "Bubble": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/UC_01/AS_UC_01_Favor_Idle_Start_Bubble.AS_UC_01_Favor_Idle_Start_Bubble"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "Loop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/UC_01/AS_UC_01_Favor_Idle_Loop_Face.AS_UC_01_Favor_Idle_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/UC_01/AS_UC_01_Favor_Idle_Loop_Cloth.AS_UC_01_Favor_Idle_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "Bubble": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/UC_01/AS_UC_01_Favor_Idle_Loop_Bubble.AS_UC_01_Favor_Idle_Loop_Bubble"
+      }
+    },
+    "End": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/UC_01/AS_UC_01_Favor_Idle_End_Face.AS_UC_01_Favor_Idle_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Uc_Dating/optimize/Favor_Idle/UC_01/AS_UC_01_Favor_Idle_End_Cloth.AS_UC_01_Favor_Idle_End_Cloth",
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageLoopCount": 1
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/UltraSkill/LS_UC_LevelCompleteAnim.LS_UC_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/UC/Animation/GaCha/AS_GaCha_Start_UC_Cloth.AS_GaCha_Start_UC_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/UC/Animation/GaCha/AS_GaCha_Start_UC_Motor.AS_GaCha_Start_UC_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/SK_T01_New.SK_T01_New",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/GaCha/LS_UC_Gacha.LS_UC_Gacha"
+    }
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/Skin/T_Hud_Card_Chara_List_Skin_UC.T_Hud_Card_Chara_List_Skin_UC",
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara/T_Dynamic_GachaChara_UC.T_Dynamic_GachaChara_UC",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_UC.T_Dynamic_GachaChara_S_UC"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/Skin/T_Dynamic_CharaList_Skin_UC.T_Dynamic_CharaList_Skin_UC",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_UC.T_Hud_Bubble_Head_UC",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_UC.T_Dynamic_Chara_Loading_UC",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_UC.T_Dynamic_CharaList_UC",
+    "Card_SmallSkillIcon": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_015.T_HUD_Image_Cardsurface_015",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_UC_930.T_Hud_Card_Chara_Big_UC_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_UC.T_Dynamic_Skill_Base_UC",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_UC.T_Dynamic_Skill_Passive_UC",
+    "Card_Selected": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_UC_Ready.T_Hud_Card_Chara_UC_Ready",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_UC.MI_HUD_RoleLine_UC",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_UC.T_Dynamic_CharaFav_Anecdote_UC",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_UC_01.T_Dynamic_CharaFav_Anecdote_UC_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_UC.T_Dynamic_Chara_Name_UC",
+    "CharaDatingEntryImg": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_UC.T_Dynamic_Dating_Role_UC",
+    "CharaDatingCityWalkImg": "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_UC.T_Dynamic_Activity_CityWalk_Role_UC",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_UC.T_Illustration_Chara_Body_UC",
+      "DiffuseColor": [
+        1.0,
+        1.0,
+        0.0,
+        0.069841
+      ],
+      "RecordColor": [
+        0.22,
+        0.01,
+        -0.29,
+        1.0
+      ],
+      "AchieveColor": [
+        0.12,
+        0.255,
+        0.452698,
+        0.111746
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_UC.T_Illustration_Chara_Motor_UC",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Baiyang.T_Dynamic_Chara_Constellation_Baiyang"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/Skin/T_Chara_Skin_UC01.T_Chara_Skin_UC01"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.916671,
+      0.611204,
+      1.0,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.364583,
+      0.273402,
+      0.27582,
+      1.0
+    ]
+  },
+  "OffsetReferenceRootToZero": [
+    0.0,
+    0.486817,
+    -15.737366
+  ],
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.256002,
+    -82.910423
+  ],
+  "CharaFavLocation": [
+    -136.0,
+    4.0,
+    -135.737366
+  ],
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1",
+    "CameraDistantView": {
+      "CameraLocation": [
+        -10.0,
+        2.0,
+        -2.0
+      ]
+    },
+    "CameraMidView": {
+      "CameraLocation": [
+        -53.0,
+        2.0,
+        -1.0
+      ]
+    },
+    "CameraCloseView": {
+      "CameraLocation": [
+        -83.0,
+        1.0,
+        2.0
+      ]
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_UC.SFX_System_Character_UC"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_UC_Gacha_Click"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_UC_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_UC"
+  }
+}

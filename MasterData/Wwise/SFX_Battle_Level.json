@@ -1,0 +1,1496 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1008256684",
+        "@GUID": "{FDF0F3F6-68F2-4C5F-81AC-7BEAD30AE0E2}",
+        "@Language": "SFX",
+        "@Hash": "3047859020",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Level",
+        "ShortName": "SFX_Battle_Level",
+        "Path": "SFX_Battle_Level.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2150652822",
+              "@Name": "Play_LS_EnemyMoyashi_Summon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_LS_EnemyMoyashi_Summon",
+              "@GUID": "{EFB3A165-0A56-49E2-9FAC-2393BB15F0F2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.170658",
+              "@DurationMax": "3.170658",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "397216895",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\LS_EnemyMoyashi_Summon.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\LS_EnemyMoyashi_Summon_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1493321098",
+              "@Name": "Play_SFX_Battle_CHR_Adodol_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Adodol_LevelComplete",
+              "@GUID": "{DF90B9C4-3CE9-4C28-AD70-F0A89A62A672}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.029479",
+              "@DurationMax": "4.029479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "486669564",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\ADD\\SFX_Battle_CHR_Adodol_LevelComplete.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\ADD\\SFX_Battle_CHR_Adodol_LevelComplete_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3229563916",
+              "@Name": "Play_SFX_Battle_CHR_Akiko_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Akiko_LevelComplete",
+              "@GUID": "{07B7AD74-645F-4A62-9AEE-9027413FD590}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.007563",
+              "@DurationMax": "5.007563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "848770154",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Akiko_LevelComplete.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Akiko_LevelComplete_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1959685360",
+              "@Name": "Play_SFX_Battle_CHR_Hakurei_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Hakurei_LevelComplete",
+              "@GUID": "{C0B99412-50A2-416F-94F7-717CF520869C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.325104",
+              "@DurationMax": "3.325104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "393393709",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_LevelComplete.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Hakurei\\SFX_Battle_CHR_Hakurei_LevelComplete_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4208442795",
+              "@Name": "Play_SFX_Battle_CHR_Haru_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Haru_LevelComplete",
+              "@GUID": "{DB2F734F-995F-4B0F-8A08-E6AC2449371E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.258083",
+              "@DurationMax": "4.258083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "270626750",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Haru\\SFX_Battle_CHR_Haru_LevelComplete.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Haru\\SFX_Battle_CHR_Haru_LevelComplete_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1029993747",
+              "@Name": "Play_SFX_Battle_CHR_Hazuki_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Hazuki_LevelComplete",
+              "@GUID": "{0D8A398E-C660-4963-A1D5-FBE5C27E7482}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.191283",
+              "@DurationMax": "4.191283",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "607433644",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Hazuki_LevelComplete.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Hazuki_LevelComplete_9798F4F2.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3925911859",
+              "@Name": "Play_SFX_Battle_CHR_Moyashi_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Moyashi_LevelComplete",
+              "@GUID": "{6029A38D-4695-4748-AD08-0ECF261EBAA9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.218",
+              "@DurationMax": "4.218",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "248554700",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_LevelComplete.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Moyashi\\SFX_Battle_CHR_Moyashi_LevelComplete_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1843558409",
+              "@Name": "Play_SFX_Battle_CHR_Nana_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Nana_LevelComplete",
+              "@GUID": "{43674932-48E4-457B-8494-6B9FFBD8F5A1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.935362",
+              "@DurationMax": "4.935362",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "532662913",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Nana_LevelComplete.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Nana_LevelComplete_5BF6C0B8.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2572187716",
+              "@Name": "Play_SFX_Battle_CHR_Prome_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Prome_LevelComplete",
+              "@GUID": "{27F2A734-89E7-4D73-9530-7315E4119F25}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.716292",
+              "@DurationMax": "3.716292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "539424468",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Prome_LevelComplete.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Prome_LevelComplete_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1555112270",
+              "@Name": "Play_SFX_Battle_CHR_Shikibu_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Shikibu_LevelComplete",
+              "@GUID": "{951CC449-2740-4A39-9BEB-DD158BA2F248}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.717333",
+              "@DurationMax": "4.717333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "907498908",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Siro_LevelComplete.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Siro_LevelComplete_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2964800584",
+              "@Name": "Play_SFX_Battle_CHR_Siro_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Siro_LevelComplete",
+              "@GUID": "{D3A1BF8C-858D-4121-BC0D-A8674358D1CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.717333",
+              "@DurationMax": "4.717333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "907498908",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Siro_LevelComplete.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Siro_LevelComplete_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3220960377",
+              "@Name": "Play_SFX_Battle_CHR_UC_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_UC_LevelComplete",
+              "@GUID": "{EE72134A-1914-4A00-A79E-1F012687E162}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.824542",
+              "@DurationMax": "4.824542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "210099223",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\UC\\SFX_Battle_CHR_UC_LevelComplete.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\UC\\SFX_Battle_CHR_UC_LevelComplete_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1147807245",
+              "@Name": "Play_SFX_Battle_CHR_Zola_LevelComplete",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\LevelComplete\\Play_SFX_Battle_CHR_Zola_LevelComplete",
+              "@GUID": "{6E050C03-B527-4822-8583-CE86BF1C10F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.874167",
+              "@DurationMax": "3.874167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "661141604",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_CHR_Zola_LevelComplete.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_CHR_Zola_LevelComplete_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3303948556",
+              "@Name": "Play_SFX_Battle_Level_LS_Teleport_Cap",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Play_SFX_Battle_Level_LS_Teleport_Cap",
+              "@GUID": "{521EFBA9-5689-4742-8EA4-A8C7BD90DB5D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.175854",
+              "@DurationMax": "4.175854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "863173273",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\SFX_Battle_ChrEnemy_Boss_V1toV2.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\SFX_Battle_ChrEnemy_Boss_V1toV2_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "288239273",
+              "@Name": "Play_SFX_Battle_Level_SQ_Enter",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Play_SFX_Battle_Level_SQ_Enter",
+              "@GUID": "{ADC9FAF5-FB5F-4C5A-99A1-B66571788615}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.221701",
+              "@DurationMax": "5.221701",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "231936922",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle_Entre.wav",
+                  "Path": "SFX\\SFX_Battle_Entre_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4003027341",
+              "@Name": "Play_SFX_Battle_Level_SQ_Enter_Driving",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Play_SFX_Battle_Level_SQ_Enter_Driving",
+              "@GUID": "{D8360687-9403-4710-AB80-0179C8FE0C79}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.319646",
+              "@DurationMax": "4.319646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "235191258",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle_Level_SQ_Enter_Driving.wav",
+                  "Path": "SFX\\SFX_Battle_Level_SQ_Enter_Driving_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2458215145",
+              "@Name": "Play_SFX_Battle_Level_SQ_Motor_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Play_SFX_Battle_Level_SQ_Motor_Start",
+              "@GUID": "{25985663-858E-4B39-9527-CEDB6454A585}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.269705",
+              "@DurationMax": "11.269705",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "317114588",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Motor\\Motor_1\\SFX_Motor_Start.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Motor\\Motor_1\\SFX_Motor_Start_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "706706284",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_GameStart_Motor.wav",
+                    "Path": "SFX\\UI_Battle_GameStart_Motor_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2316183374",
+              "@Name": "Play_SFX_Battle_Level_SQ_Waterfall_Enter",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Play_SFX_Battle_Level_SQ_Waterfall_Enter",
+              "@GUID": "{CD826CD3-0AC8-4ED5-B2C4-EE051B1B9EBD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.386667",
+              "@DurationMax": "5.386667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "318378584",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle_SQ_Waterfall_Enter.wav",
+                  "Path": "SFX\\SFX_Battle_SQ_Waterfall_Enter_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2360348660",
+              "@Name": "Play_SFX_Battle_Level_SQ_Waterfall_Exit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Play_SFX_Battle_Level_SQ_Waterfall_Exit",
+              "@GUID": "{E89728C1-610F-44ED-A429-A81473691700}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.468438",
+              "@DurationMax": "4.468438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "469263532",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle_SQ_Waterfall_Exit.wav",
+                  "Path": "SFX\\SFX_Battle_SQ_Waterfall_Exit_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1593845426",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_ADD",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_ADD",
+              "@GUID": "{B9205B36-EF55-4B23-9076-CBA0C24EE43E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.071",
+              "@DurationMax": "8.071",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "705954732",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_SFX_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "730325884",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_Foley_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "776084100",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_sfx2.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_sfx2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1005547206",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_Motor_1A3D03BA.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1887961884",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Akiko",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Akiko",
+              "@GUID": "{F5FFD51E-D280-4088-AA82-F950935D4176}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.094063",
+              "@DurationMax": "8.094063",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "209725047",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Akiko_motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Akiko_motor_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "382392913",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Akiko_sfx2.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Akiko_sfx2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "436225593",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Akiko_foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Akiko_foley_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "735498112",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Akiko_sfx.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Akiko_sfx_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3794698438",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Giselle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Giselle",
+              "@GUID": "{E6F554A3-6ED9-43DF-8EF7-4DA9D79ACB0E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.435208",
+              "@DurationMax": "8.435208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "976863875",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Giselle\\SFX_Battle_Level_SQ_WaveSwitch_Giselle.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Giselle\\SFX_Battle_Level_SQ_WaveSwitch_Giselle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1178591807",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Hakure",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Hakure",
+              "@GUID": "{97925F05-A7A6-4CEB-945F-61007BB4680C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.178905",
+              "@DurationMax": "7.178905",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "623901326",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hakure_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hakure_Motor_A199C43D.wem"
+                  },
+                  {
+                    "@Id": "746282535",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hakure_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hakure_SFX_FEF44B90.wem"
+                  },
+                  {
+                    "@Id": "986738628",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hakure_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hakure_Foley_C2398358.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4271767107",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Haru",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Haru",
+              "@GUID": "{C2BA1082-1F88-48C6-8EBC-3FA029286809}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.906271",
+              "@DurationMax": "7.906271",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "213741839",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Haru_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Haru_Foley_B31E315B.wem"
+                  },
+                  {
+                    "@Id": "292603802",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Haru_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Haru_Motor_2B73B693.wem"
+                  },
+                  {
+                    "@Id": "340209364",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Haru_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Haru_SFX_71A394D9.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2288319447",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Hazuki",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Hazuki",
+              "@GUID": "{953C767D-651E-4470-B1D3-75A32C97012E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.924273",
+              "@DurationMax": "6.924273",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "246059735",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hazuki_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hazuki_SFX_C458E679.wem"
+                  },
+                  {
+                    "@Id": "651320657",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hazuki_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hazuki_Foley_E65FB7DA.wem"
+                  },
+                  {
+                    "@Id": "761889212",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hazuki_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Hazuki_Motor_B5EE2F7E.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1930011243",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Jormungia",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Jormungia",
+              "@GUID": "{300DFD91-86AF-4BCE-994A-72EAA01A842B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.978354",
+              "@DurationMax": "5.978354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "984870466",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Jormungia\\SFX_Battle_Level_SQ_WaveSwitch_Jormungia.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Jormungia\\SFX_Battle_Level_SQ_WaveSwitch_Jormungia_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3079654848",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Lucinia",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Lucinia",
+              "@GUID": "{40BD320F-B53B-46A7-80C1-66B36E54A158}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.951521",
+              "@DurationMax": "8.951521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "565505383",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Level_SQ_WaveSwitch_Lucinia.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Level_SQ_WaveSwitch_Lucinia_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3051589084",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Mauriat",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Mauriat",
+              "@GUID": "{2EE7C222-7AD0-4B25-9317-83A65013B46E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.00525",
+              "@DurationMax": "12.00525",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "756310049",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Level_SQ_WaveSwitch_Mauriat.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Level_SQ_WaveSwitch_Mauriat_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2894565765",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Metis",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Metis",
+              "@GUID": "{3ABC8A82-E89F-44FD-AB00-51129C729D98}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.255688",
+              "@DurationMax": "8.255688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "873110885",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Metis\\SFX_Battle_Level_SQ_WaveSwitch_Metis.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Metis\\SFX_Battle_Level_SQ_WaveSwitch_Metis_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2351188911",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Mista",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Mista",
+              "@GUID": "{2C6183DA-2CD7-40E9-9A64-B3A10FE83016}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.8",
+              "@DurationMax": "7.8",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "23187617",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Mista.wav",
+                  "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Mista_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "553328129",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_MotorDrift",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\MotorDrift\\Play_SFX_Battle_Level_SQ_WaveSwitch_MotorDrift",
+              "@GUID": "{E0BF9C31-F993-4A35-BAAE-E438722135E7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.268458",
+              "@DurationMax": "12.268458",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "705954732",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Adodol_SFX_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "885491599",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_MotorDrift.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_MotorDrift_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4124297355",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Moyashi",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Moyashi",
+              "@GUID": "{8DB8D148-A6B9-41EA-94F4-3310E6FEDAE8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.64503",
+              "@DurationMax": "5.64503",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "222687532",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Moyashi_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Moyashi_Foley_99E57CA7.wem"
+                  },
+                  {
+                    "@Id": "325110629",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Moyashi_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Moyashi_Motor_43393E3C.wem"
+                  },
+                  {
+                    "@Id": "602670412",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Moyashi_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Moyashi_SFX_1ADBE97A.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4090281365",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Nana",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Nana",
+              "@GUID": "{E33A41D2-26BB-4008-8CEB-CD4362528B06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.171729",
+              "@DurationMax": "8.171729",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "37190980",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Nana_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Nana_Motor_74C2E1DF.wem"
+                  },
+                  {
+                    "@Id": "640069297",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Nana_sfx2.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Nana_sfx2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "682995285",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Nana_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Nana_SFX_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "982413846",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Nana_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Nana_Foley_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4173263440",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Prome",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Prome",
+              "@GUID": "{99F2A0CB-D733-4461-AD9F-09790EDE8BC6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.626268",
+              "@DurationMax": "6.626268",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "262063516",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Prome_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Prome_Motor_F7F5A5A6.wem"
+                  },
+                  {
+                    "@Id": "468899325",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Prome_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Prome_SFX_7CBF2F73.wem"
+                  },
+                  {
+                    "@Id": "1013433567",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Prome_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Prome_Foley_40856E2E.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4165198552",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Rico",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Rico",
+              "@GUID": "{323B493A-9D97-4ED1-A625-31511B323937}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.145667",
+              "@DurationMax": "9.145667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "860815481",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Level_SQ_WaveSwitch_Rico.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Level_SQ_WaveSwitch_Rico_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2654136862",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Riyuko",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Riyuko",
+              "@GUID": "{B1B95B0C-98B8-4325-808C-9EDBE972EA7D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.190979",
+              "@DurationMax": "7.190979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "200035441",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Level_SQ_WaveSwitch_Riyuko.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Level_SQ_WaveSwitch_Riyuko_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1200874",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Ruci",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Ruci",
+              "@GUID": "{1CF21E1A-0CDF-4C2C-A1DD-FC273894C938}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.242562",
+              "@DurationMax": "8.242562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "994958097",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Ruci\\SFX_Battle_Level_SQ_WaveSwitch_Ruci.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Ruci\\SFX_Battle_Level_SQ_WaveSwitch_Ruci_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4278379686",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Shikibu",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Shikibu",
+              "@GUID": "{69B5BCF6-4439-4555-A837-4EC1537DC9A7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.897363",
+              "@DurationMax": "7.897363",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "96009259",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Shikibu_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Shikibu_SFX_4C05B5C9.wem"
+                  },
+                  {
+                    "@Id": "127510041",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Shikibu_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Shikibu_Foley_807574EA.wem"
+                  },
+                  {
+                    "@Id": "574380877",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Shikibu_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Shikibu_Motor_BE152595.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2489414196",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Siro",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Siro",
+              "@GUID": "{0665C6A4-0719-4C67-BC56-8F6EA3650543}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.126667",
+              "@DurationMax": "8.126667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "133892485",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Siro_sfx2.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Siro_sfx2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "219685703",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Siro_sfx.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Siro_sfx_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "264781831",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Siro_foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Siro_foley_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "454587028",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Siro_motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Siro_motor_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2077247857",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_UC",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_UC",
+              "@GUID": "{6584C0F9-84FA-4A19-B47D-CC23CFDC60D0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.080292",
+              "@DurationMax": "8.080292",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "3861673",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_UC_motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_UC_motor_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "335114621",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_UC_foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_UC_foley_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "746417812",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_UC_sfx2.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_UC_sfx2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "946129510",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_UC_sfx.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_UC_sfx_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3232934174",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Yang",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Yang",
+              "@GUID": "{8B199A43-7D84-4EAE-AD49-70B7D7A3B00D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.614979",
+              "@DurationMax": "5.614979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "152455906",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Level_SQ_WaveSwitch_Yang.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Level_SQ_WaveSwitch_Yang_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1337466785",
+              "@Name": "Play_SFX_Battle_Level_SQ_WaveSwitch_Zola",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Character\\WaveSwitch\\Play_SFX_Battle_Level_SQ_WaveSwitch_Zola",
+              "@GUID": "{3C38E53C-8B56-4839-92BA-DD4A09ADB0B3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.716187",
+              "@DurationMax": "7.716187",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "153985751",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Zola_Foley.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Zola_Foley_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "377526083",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Zola_sfx2.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Zola_sfx2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "662519273",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Zola_SFX.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Zola_SFX_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "973583112",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Zola_Motor.wav",
+                    "Path": "SFX\\SFX_Battle\\WaveSwitch\\SFX_Battle_Level_SQ_WaveSwitch_Zola_Motor_5315B4DD.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "92688055",
+              "@Name": "Play_SFX_Battle_Sequence_Band_M1_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Band\\Play_SFX_Battle_Sequence_Band_M1_01",
+              "@GUID": "{CDA5C4EF-3579-46E2-B0B1-65B369F8019F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "542644256",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Band_M1_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Band_M1_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3578679222",
+              "@Name": "Play_SFX_Battle_Sequence_Band_M2_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Band\\Play_SFX_Battle_Sequence_Band_M2_01",
+              "@GUID": "{1CC9B097-C52B-45E8-9F3F-F93DEF5470DE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "921017656",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Band_M2_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Band_M2_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "802583117",
+              "@Name": "Play_SFX_Battle_Sequence_Band_M3_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Band\\Play_SFX_Battle_Sequence_Band_M3_01",
+              "@GUID": "{A15A28B1-C799-4510-AAEE-A296FA1C1F7F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "342947740",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Band_M3_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Band_M3_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2873567675",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M1_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M1_01",
+              "@GUID": "{B14A3E80-F435-4050-A151-1976ED9802D9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "16.393475",
+              "@DurationMax": "16.393475",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1007187334",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_2A497A75.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2810660780",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M1_01_Blade",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M1_01_Blade",
+              "@GUID": "{E06039C5-FC2F-4756-AE26-DF5A149459C9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.177275",
+              "@DurationMax": "11.177275",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "976146412",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_DD1BC83D.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2056383453",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M1_01_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M1_01_End",
+              "@GUID": "{112D3522-967A-4B15-8B40-E66A31E9D813}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "15.322083",
+              "@DurationMax": "15.322083",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1044635312",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_End.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_End_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3205074195",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M1_01_Eyes_Open",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M1_01_Eyes_Open",
+              "@GUID": "{BF60E358-03F7-4FBB-98F8-C4B32476D21E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.324167",
+              "@DurationMax": "4.324167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "369214403",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_Eyes_Open.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_Eyes_Open_4228A77E.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3877038539",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M1_01_QTE_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M1_01_QTE_Loop",
+              "@GUID": "{EF03146E-9611-4FF3-AFB3-105857E5CD0C}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "640986448",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_QTE_Loop.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_QTE_Loop_107191DB.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2873567672",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M1_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M1_02",
+              "@GUID": "{A646A0DD-A730-4D45-A315-BE41F85C5F7A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.385312",
+              "@DurationMax": "10.385312",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "148494956",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3685585498",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M2_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M2_01",
+              "@GUID": "{E518FC4C-9AC9-4A88-838F-11D696C5CA52}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "20.63208",
+              "@DurationMax": "20.63208",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "932342210",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M2_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M2_01_17B7EE3D.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3866938224",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M2_01_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M2_01_End",
+              "@GUID": "{C9A14990-1877-493F-89BF-1B90631D63F5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.949938",
+              "@DurationMax": "12.949938",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "658379701",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M2_01_End.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M2_01_End_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3685585497",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M2_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M2_02",
+              "@GUID": "{FA4A5322-9E74-49BA-849E-9CCA42BC731A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.94",
+              "@DurationMax": "6.94",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "625483960",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M2_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M2_02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3685585496",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M2_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M2_03",
+              "@GUID": "{B0C6B68E-47B8-4692-8262-C4F6ACAD0E1A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.43",
+              "@DurationMax": "6.43",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "773212185",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M2_03.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M2_03_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "919935249",
+              "@Name": "Play_SFX_Battle_Sequence_Generic_M3_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Play_SFX_Battle_Sequence_Generic_M3_01",
+              "@GUID": "{B5502088-77F7-4DFB-87BC-3B6C013BAF9E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.549334",
+              "@DurationMax": "9.549334",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "91738175",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M3_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M3_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "454501378",
+              "@Name": "Play_SFX_Battle_Sequence_School_M1_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M1_01",
+              "@GUID": "{AE747495-0BB2-4E8F-8951-5644CD50505A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "23.688541",
+              "@DurationMax": "23.688541",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "84355499",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M1_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M1_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "454501377",
+              "@Name": "Play_SFX_Battle_Sequence_School_M1_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M1_02",
+              "@GUID": "{BC7ECA53-9887-49BB-9617-83A89CE47230}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "30.145012",
+              "@DurationMax": "30.145012",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "370579171",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M1_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M1_02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3979027555",
+              "@Name": "Play_SFX_Battle_Sequence_School_M2_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M2_01",
+              "@GUID": "{8317D26B-1CDD-4E3F-8048-A811B11966F3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "756950776",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M2_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M2_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3979027552",
+              "@Name": "Play_SFX_Battle_Sequence_School_M2_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M2_02",
+              "@GUID": "{3B8D613F-933C-466B-A396-83FCF4E28B29}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "273555303",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M2_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M2_02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2428922156",
+              "@Name": "Play_SFX_Battle_Sequence_School_M3_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M3_01",
+              "@GUID": "{B804CBC4-F669-493F-A6B1-3BD1E1EF7807}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "505539353",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M3_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M3_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1803403077",
+              "@Name": "Play_SFX_Battle_Sequence_School_M4_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M4_01",
+              "@GUID": "{7E099F15-D165-48AE-AAA3-7CB2A32E7796}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "124736489",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M4_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M4_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1895080110",
+              "@Name": "Play_SFX_Battle_Sequence_School_M5_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M5_01",
+              "@GUID": "{2E7CC62C-779B-4138-B5A9-9D9404858572}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "901226694",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M5_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M5_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1083062159",
+              "@Name": "Play_SFX_Battle_Sequence_School_M6_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M6_01",
+              "@GUID": "{F7277B29-1752-481F-A62A-6A550B90DFA4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "45128953",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M6_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M6_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1185184920",
+              "@Name": "Play_SFX_Battle_Sequence_School_M7_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\School\\Play_SFX_Battle_Sequence_School_M7_01",
+              "@GUID": "{EC917089-E3F6-4B61-97CE-F41A65A90766}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "12438304",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M7_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_School_M7_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1248471157",
+              "@Name": "Stop_SFX_Battle_Sequence_Generic_M1_01_QTE_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Sequence\\Battle_DLG\\Generic\\Stop_SFX_Battle_Sequence_Generic_M1_01_QTE_Loop",
+              "@GUID": "{71D0370F-68FA-4514-9317-B8123E797B3C}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "640986448",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_QTE_Loop.wav",
+                  "Path": "SFX\\SFX_Battle\\Sequence\\SFX_Battle_Sequence_Generic_M1_01_QTE_Loop_107191DB.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

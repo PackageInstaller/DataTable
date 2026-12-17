@@ -1,0 +1,53 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1647569161",
+        "@GUID": "{33804902-78E9-460F-AEDD-66735341F047}",
+        "@Language": "Japanese",
+        "@Hash": "811507539",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Metis_ASMR",
+        "ShortName": "SFX_System_Character_Metis_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Metis_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": {
+            "@Id": "1621062220",
+            "@Name": "Play_SFX_System_Metis_ASMR",
+            "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis_ASMR\\Play_SFX_System_Metis_ASMR",
+            "@GUID": "{FE8AB3BF-9C1C-4FFF-AC18-D59C2248A38B}",
+            "@DurationType": "OneShot",
+            "@DurationMin": "1221.",
+            "@DurationMax": "1221.",
+            "ReferencedStreamedFiles": {
+              "File": {
+                "@Id": "481775326",
+                "@Language": "Japanese",
+                "ShortName": "SFX_System_Metis_ASMR.wav",
+                "Path": "Voices\\Japanese\\SFX_System_Metis_ASMR_CD8EDA95.wem"
+              }
+            },
+            "AuxBusSends": {
+              "AuxBus": {
+                "@Id": "2517217545",
+                "@Name": "SFX_System_Reverb",
+                "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

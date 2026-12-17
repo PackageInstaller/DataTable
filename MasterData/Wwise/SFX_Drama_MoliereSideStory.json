@@ -1,0 +1,2123 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3211549266",
+        "@GUID": "{2E600177-AE11-4613-972B-53157E4AEFC3}",
+        "@Language": "SFX",
+        "@Hash": "1341813070",
+        "ObjectPath": "\\SoundBanks\\SFX_Drama\\SFX_Drama_MoliereSideStory",
+        "ShortName": "SFX_Drama_MoliereSideStory",
+        "Path": "SFX_Drama_MoliereSideStory.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2520365781",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_101_0_Block11_Stage_Open",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_101_0_Block11_Stage_Open",
+              "@GUID": "{171A779A-B1AD-4033-A6C9-6BE7F3E7E79E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.080125",
+              "@DurationMax": "9.080125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "175492321",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block11_Stage_Open.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block11_Stage_Open_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "566550699",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_101_0_Block11_Stage_Shining",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_101_0_Block11_Stage_Shining",
+              "@GUID": "{4C4D07A7-EBB3-47E5-87E1-7BB1E5E06A48}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "16.49827",
+              "@DurationMax": "16.49827",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "799568051",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block11_Stage_Shining.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block11_Stage_Shining_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1610840466",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_101_0_Block14_Electric",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_101_0_Block14_Electric",
+              "@GUID": "{B17DC29B-E80F-465D-8C0A-CF333864D411}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.991834",
+              "@DurationMax": "8.991834",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "116090179",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block14_Electric.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block14_Electric_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3321307214",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_101_0_Block3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_101_0_Block3",
+              "@GUID": "{2F40AB16-B177-44DC-971E-1D85612BCABB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "18.229813",
+              "@DurationMax": "18.229813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748779750",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block3.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block3_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3488546095",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_101_0_Block5_Pad_Rain",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_101_0_Block5_Pad_Rain",
+              "@GUID": "{E5F87C6D-BC91-46AF-8675-D6BF8FCB6E29}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "33.648418",
+              "@DurationMax": "33.648418",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "280255606",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block5_Pad_Rain.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block5_Pad_Rain_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3302226772",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_101_0_Block5_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_101_0_Block5_SFX",
+              "@GUID": "{03BC7E9A-9235-42A0-88CA-D615282584E6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.250229",
+              "@DurationMax": "3.250229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "316478923",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block5_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_0_Block5_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4196765415",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_101_1_ElectricDemon01_Block14",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_101_1_ElectricDemon01_Block14",
+              "@GUID": "{E7DA24AB-97AF-4EE6-958E-8CBBF2B74F90}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.942771",
+              "@DurationMax": "11.942771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "630522262",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_1_ElectricDemon01_Block14.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_1_ElectricDemon01_Block14_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "641828297",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_101_1_ElectricDemon01_Block9",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_101_1_ElectricDemon01_Block9",
+              "@GUID": "{66407A5A-9D09-43E8-BF17-FE5BAFB5BA8F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.79275",
+              "@DurationMax": "5.79275",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "985062411",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_1_ElectricDemon01_Block9.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_101_1_ElectricDemon01_Block9_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2165659366",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_102_2_LiveVideo_Block2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_102_2_LiveVideo_Block2",
+              "@GUID": "{7CB7B55A-0F10-4B8F-BA63-802E6B5F2C1A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.743083",
+              "@DurationMax": "2.743083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1010650730",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_102_2_LiveVideo_Block2.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_102_2_LiveVideo_Block2_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3415510704",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_102_2_ReverseInvasion_Block0",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_102_2_ReverseInvasion_Block0",
+              "@GUID": "{6C9F2BD8-23AA-4A51-9CAE-BB6C09C7F640}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.204125",
+              "@DurationMax": "8.204125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "826053531",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_102_2_ReverseInvasion_Block0.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_102_2_ReverseInvasion_Block0_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1920479108",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_102_4_Block0",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_102_4_Block0",
+              "@GUID": "{697CB401-52E6-468F-8DC3-0C6F3D09966A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "15.766639",
+              "@DurationMax": "15.766639",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "303279245",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_Moliere_102_4_Block0.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_Moliere_102_4_Block0_D99B6E69.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1920479109",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_102_4_Block1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_102_4_Block1",
+              "@GUID": "{DAC4E597-4DB4-4BCC-BF26-E6E630F02FA7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "18.841499",
+              "@DurationMax": "18.841499",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "122710759",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_Moliere_102_4_Block1.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_Moliere_102_4_Block1_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3591560560",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_104_4_AboutMovie0_Block13",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_104_4_AboutMovie0_Block13",
+              "@GUID": "{70BAF79C-E91D-4155-A39A-B54D49DB2B17}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.642333",
+              "@DurationMax": "9.642333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "242109498",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_104_4_AboutMovie0_Block13.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_104_4_AboutMovie0_Block13_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1335159129",
+              "@Name": "Play_SFX_Drama_DLG_Moliere_105_5_YJWD_Block6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\Play_SFX_Drama_DLG_Moliere_105_5_YJWD_Block6",
+              "@GUID": "{8EADB62D-F1E8-45F3-A428-375800D87045}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.390667",
+              "@DurationMax": "9.390667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1044089119",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_105_5_YJWD_Block6.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_Moliere_105_5_YJWD_Block6_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "805118444",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_101_1_block0_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_101_1_block0_SFX",
+              "@GUID": "{A1980E32-F2A4-4B9A-98DC-69485693A37E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.703792",
+              "@DurationMax": "14.703792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "8398498",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_101_1_block0_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_101_1_block0_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2575759240",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_101_2_block0_DoorOpen_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_101_2_block0_DoorOpen_SFX",
+              "@GUID": "{DA427DF2-53CB-4209-A517-23EB9B8C90C5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.363729",
+              "@DurationMax": "1.363729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "239177311",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_101_2_block0_DoorOpen_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_101_2_block0_DoorOpen_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1912353200",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_101_3_block06_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_101_3_block06_SFX",
+              "@GUID": "{859A34E9-7181-4C9F-BF53-8DF5E5E2432B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.284833",
+              "@DurationMax": "12.284833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "613444813",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_101_3_block06_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_101_3_block06_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3421768559",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_1_0919_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_1_0919_SFX",
+              "@GUID": "{6A8D80D0-BDC0-4C0D-BD26-1F50D0DF004F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.064375",
+              "@DurationMax": "1.064375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "954087069",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_1_0919_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_1_0919_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1859941753",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_1_3871_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_1_3871_SFX",
+              "@GUID": "{40B53EAE-B05B-4E31-AF1B-77940FF46DD2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.570479",
+              "@DurationMax": "3.570479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "951632454",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_1_3871_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_1_3871_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1381312146",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_1_4279_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_1_4279_SFX",
+              "@GUID": "{77CC2781-664F-4E37-9F44-E6DF1DBEC98D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.435",
+              "@DurationMax": "6.435",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "280740283",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_1_4279_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_1_4279_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2526231146",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_1_block05_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_1_block05_SFX",
+              "@GUID": "{D9B0468E-C90C-42C9-927C-343F9E1820B3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.744125",
+              "@DurationMax": "2.744125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "111597438",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_1_block05_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_1_block05_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3919929444",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_0000_AMB",
+              "@GUID": "{53AB2F73-6A5B-41E6-8FAB-BB173CC49EDC}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "532886146",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_0000_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_0000_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2681417012",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_10954_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_10954_SFX",
+              "@GUID": "{29BD99A9-F664-4673-B570-EAD171065D77}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.767562",
+              "@DurationMax": "2.767562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "567638529",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_10954_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_10954_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4286073642",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_11007_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_11007_SFX",
+              "@GUID": "{5B324058-ACAA-443E-9118-7F937EEB7859}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.496",
+              "@DurationMax": "1.496",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "698368518",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_11007_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_11007_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1329288999",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_11172_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_11172_SFX",
+              "@GUID": "{BF586F3A-BE21-4B98-90A3-AC8BD1CC9060}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.740917",
+              "@DurationMax": "1.740917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "422066553",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_11172_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_11172_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1649129292",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_12798_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_12798_SFX",
+              "@GUID": "{4E420906-EAB2-4B96-9FC9-FE8C54E30A9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.912208",
+              "@DurationMax": "0.912208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "536612727",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_12798_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_12798_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2947367720",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_12901_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_12901_SFX",
+              "@GUID": "{93BC961D-403D-43BE-80F1-11D23156374E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.365792",
+              "@DurationMax": "1.365792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "934343231",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_12901_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_12901_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3375114700",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_2872_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_2872_SFX",
+              "@GUID": "{D07BC2E1-00BE-47BF-A9BF-F9977FB4550A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.652854",
+              "@DurationMax": "0.652854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "259258787",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_2872_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_2872_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1866971841",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_5911_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_5911_SFX",
+              "@GUID": "{3C05691D-382A-472B-8264-48531D3E291D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.57325",
+              "@DurationMax": "2.57325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "789651711",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_5911_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_5911_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1094925787",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_2_7920_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_2_7920_SFX",
+              "@GUID": "{114733E1-5E12-4307-8FBD-C44D6225A6BE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.918792",
+              "@DurationMax": "0.918792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "732400501",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_7920_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_2_7920_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2757155411",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_3_1073_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_3_1073_SFX",
+              "@GUID": "{FB90EBF3-3AA9-4DD6-9DAF-5C74BFDE909F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.628458",
+              "@DurationMax": "1.628458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "969781936",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_3_1073_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_3_1073_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4020247609",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_3_1567_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_3_1567_SFX",
+              "@GUID": "{21B2081A-9D77-48D1-9C7C-308751068F6B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.403354",
+              "@DurationMax": "2.403354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "53876567",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_3_1567_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_3_1567_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "172223165",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_3_2179_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_3_2179_SFX",
+              "@GUID": "{96992D46-FAEA-41B7-9B88-1CB055E44753}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.228188",
+              "@DurationMax": "0.228188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "326699390",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_3_2179_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_3_2179_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "392652814",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_3_3320_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_3_3320_SFX",
+              "@GUID": "{F28ECFE2-0110-4689-BFE1-276971BC86A2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.335562",
+              "@DurationMax": "1.335562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "578920585",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_3_3320_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_3_3320_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "313742914",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_4_1693_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_4_1693_SFX",
+              "@GUID": "{E2C6572D-E39A-4434-8DEB-4459B1C9A657}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.4",
+              "@DurationMax": "2.4",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1040451093",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_4_1693_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_4_1693_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3536282476",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_4_2579_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_4_2579_SFX",
+              "@GUID": "{61E566DB-E8FC-47A3-A054-8CBF1A6AAABD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.889854",
+              "@DurationMax": "1.889854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "347036490",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_4_2579_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_4_2579_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3155365175",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_4_6297_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_102_4_6297_SFX",
+              "@GUID": "{7396130E-CF0B-4C1E-AC1A-362C3F097511}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.801125",
+              "@DurationMax": "4.801125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1057906953",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_4_6297_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_4_6297_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "172736546",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_102_AMB_Electric",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_102_AMB_Electric",
+              "@GUID": "{EAEC0948-B94A-436D-97FE-F1E1243C4A65}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "599299163",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_AMB_Electric.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_102_AMB_Electric_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3737709792",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_103_2_block01_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_103_2_block01_SFX",
+              "@GUID": "{49B78179-84C1-4B4A-95D1-44D2B1F4FDB0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.171979",
+              "@DurationMax": "6.171979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "730413640",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_103_2_block01_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_103_2_block01_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "949433862",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_103_2_block03_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_103_2_block03_SFX",
+              "@GUID": "{B3547B47-44C3-40AF-A12D-63BE5E872707}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.163437",
+              "@DurationMax": "1.163437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "484204383",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_103_2_block03_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_103_2_block03_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2465527775",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_104_4_block18_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_104_4_block18_SFX",
+              "@GUID": "{06314F47-C8DD-4769-9481-8C4E23F89864}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.279271",
+              "@DurationMax": "4.279271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "888859098",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_104_4_block18_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_104_4_block18_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1847358031",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_1_0062_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_1_0062_AMB",
+              "@GUID": "{0D6F3183-6B08-4C68-8292-7DB9BB8C028F}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "840516391",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_1_0062_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_1_0062_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2837384699",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_1_1292_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_1_1292_AMB",
+              "@GUID": "{E8CF178C-6C2C-4A9B-82CC-FB3E12D48D27}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "89559583",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_1_1292_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_1_1292_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "615034210",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_0000_AMB",
+              "@GUID": "{99EFB1A0-1133-482B-879F-7C61C0ED62DC}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "849630276",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_0000_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_0000_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2191433957",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_0433_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_0433_SFX",
+              "@GUID": "{62254972-EDC6-4D31-88F6-1BAE7A1412AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.779708",
+              "@DurationMax": "1.779708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "890391276",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_0433_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_0433_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4238842626",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_1770_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_1770_SFX",
+              "@GUID": "{279C3B38-4A9C-4CB0-A67D-621205404B34}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.454167",
+              "@DurationMax": "3.454167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "843215250",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_1770_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_1770_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1028132232",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_4906_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_4906_SFX",
+              "@GUID": "{EF39BF5F-098F-4BEC-963E-2A8EE004E668}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.39775",
+              "@DurationMax": "0.39775",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "422082051",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_4906_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_4906_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2260794918",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_5828_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_5828_SFX",
+              "@GUID": "{30A4CDF6-B767-47CA-93CA-EE753B3890F4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.503188",
+              "@DurationMax": "1.503188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "160896841",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_5828_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_5828_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2964634382",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_6375_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_2_6375_SFX",
+              "@GUID": "{3FD67A91-EBFD-4F80-9AE3-974A90049E30}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.467417",
+              "@DurationMax": "3.467417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "71736886",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_6375_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_2_6375_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3517816533",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_0044_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_0044_AMB",
+              "@GUID": "{8DCA0D97-79E3-4F28-AB9C-D3FDB2D7B55A}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "106570931",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_0044_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_0044_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "415869670",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_0528_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_0528_AMB",
+              "@GUID": "{4038CA86-6CD2-43A6-8DF9-2CBFE2172970}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "599835738",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_0528_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_0528_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1003259487",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_0796_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_0796_AMB",
+              "@GUID": "{C4E0C461-34C6-4077-AD05-6E4B46152F3F}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "528425066",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_0796_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_0796_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2496139382",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_0914_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_0914_SFX",
+              "@GUID": "{EF7EDD2C-D76C-4A6A-B248-6EF71ABB048F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.652437",
+              "@DurationMax": "1.652437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "58512743",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_0914_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_0914_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4158480853",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_2341_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_2341_AMB",
+              "@GUID": "{FABB577E-C686-49DA-9303-DBD6D1462B23}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "285674306",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_2341_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_2341_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3732342360",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_3030_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_3030_SFX",
+              "@GUID": "{BE9099C4-3B48-4163-95EB-5BF86FD8A209}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.347208",
+              "@DurationMax": "1.347208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "969653177",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_3030_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_3030_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3164379589",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_3181_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_3181_SFX",
+              "@GUID": "{242198F8-575B-4EA0-B82D-543A3ACE56E4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.306271",
+              "@DurationMax": "2.306271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "257197262",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_3181_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_3181_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2335270461",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_3817_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_3817_SFX",
+              "@GUID": "{68E57324-19E3-4B8C-80DA-D9D33033C3ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.855208",
+              "@DurationMax": "1.855208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "642256070",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_3817_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_3817_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1660579826",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_4947_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_4947_SFX",
+              "@GUID": "{B693A101-D565-4FF4-98D1-987D71DFA9DF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.770062",
+              "@DurationMax": "2.770062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "41858489",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_4947_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_4947_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "364960522",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_6325_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_6325_SFX",
+              "@GUID": "{797B2288-40F7-43E8-A19A-752BDC346F38}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.147771",
+              "@DurationMax": "3.147771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "62259798",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_6325_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_6325_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2985110914",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_6927_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_3_6927_SFX",
+              "@GUID": "{64C34C53-8BE1-49E9-8F8A-5E1F9290807F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.002667",
+              "@DurationMax": "2.002667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "446758034",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_6927_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_3_6927_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3083969635",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_4_0036_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_4_0036_AMB",
+              "@GUID": "{44D7F3A4-E464-43C7-9F18-0C1F5F3D42EB}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "24149437",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_4_0036_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_4_0036_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2691774893",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_4_0291_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_4_0291_SFX",
+              "@GUID": "{3B23AB32-5014-45AD-9544-DC4F22D31D51}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.080062",
+              "@DurationMax": "2.080062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "260050558",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_4_0291_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_4_0291_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3467976078",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_4_0685_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_4_0685_SFX",
+              "@GUID": "{28B94880-E968-4305-9D87-992D902F4267}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.33575",
+              "@DurationMax": "1.33575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "663898418",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_4_0685_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_4_0685_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2290014404",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_4_1288_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_4_1288_SFX",
+              "@GUID": "{4840EC14-EBCE-498D-8C40-C847DF56E453}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.478521",
+              "@DurationMax": "2.478521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "927818464",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_4_1288_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_4_1288_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1446600896",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0007_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0007_AMB",
+              "@GUID": "{243381C8-66C1-4F75-8A80-13904F43A9CF}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "316825554",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0007_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0007_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "921542858",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0347_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0347_SFX",
+              "@GUID": "{19B32F34-E43C-4886-916E-F079F0711CE6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.652833",
+              "@DurationMax": "0.652833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "189782354",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0347_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0347_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3615669640",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0891_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0891_SFX",
+              "@GUID": "{5745775E-99E6-40B0-9400-CAF3C4212E83}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.904562",
+              "@DurationMax": "1.904562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "894829734",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0891_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_1_0891_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1007533246",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_2_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_2_0000_AMB",
+              "@GUID": "{C9A98A32-0A2C-44B7-B723-D6FB46F9F2A8}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "302194419",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_2_0000_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_2_0000_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "617053153",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_2_0767_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_5_2_0767_SFX",
+              "@GUID": "{73060908-8800-4402-8651-00DD9051CD70}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.296583",
+              "@DurationMax": "4.296583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "28419715",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_2_0767_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_5_2_0767_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2450595920",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_0033_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_0033_AMB",
+              "@GUID": "{B2390B86-EB51-4B09-9E9E-0128EBAD7EAA}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "790594537",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_0033_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_0033_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1382461626",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_0089_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_0089_SFX",
+              "@GUID": "{F498C701-1844-4480-B598-4C5E25B742EE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.722083",
+              "@DurationMax": "2.722083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "818190125",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_0089_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_0089_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "210200170",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_0438_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_0438_SFX",
+              "@GUID": "{7A42C3BE-8871-48B8-A560-19FAEB407824}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.149062",
+              "@DurationMax": "2.149062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "624598350",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_0438_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_0438_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4161457510",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_0799_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_0799_SFX",
+              "@GUID": "{551C5E03-201F-44E7-BD9D-40AB27B603FB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.725604",
+              "@DurationMax": "0.725604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "724343388",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_0799_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_0799_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "411741216",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_1004_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_1004_SFX",
+              "@GUID": "{D0300242-86DC-4B00-B5E4-7BF2100C3D7D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.000937",
+              "@DurationMax": "2.000937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "367888555",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_1004_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_1004_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4257499470",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_11016_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_11016_SFX",
+              "@GUID": "{0146EACB-8588-4AE2-A3B0-F2E072DBE72C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.391833",
+              "@DurationMax": "2.391833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "446154502",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_11016_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_11016_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "570529595",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_1205_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_1205_SFX",
+              "@GUID": "{D024DBBC-3FB4-4725-BAA3-3E9AADF8232B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.909292",
+              "@DurationMax": "1.909292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "402488643",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_1205_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_1205_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2088516467",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_2086_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_2086_SFX",
+              "@GUID": "{8CBE65AF-548D-4B98-8D22-47BDF50851B6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.3435",
+              "@DurationMax": "1.3435",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "874107667",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_2086_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_2086_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3209998157",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_3281_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_3281_SFX",
+              "@GUID": "{3D4B14E5-9583-4EAE-B961-4B4A099A6133}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.149062",
+              "@DurationMax": "2.149062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "202806940",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_3281_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_3281_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1434078667",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_3979_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_3979_SFX",
+              "@GUID": "{8C0C1280-8CE8-432B-BF83-7511FCB00089}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.149062",
+              "@DurationMax": "2.149062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "739313111",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_3979_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_3979_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3545452757",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_4752_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_01_6_4752_SFX",
+              "@GUID": "{8FCEA3A9-7B63-4AC3-B18E-B5F664ADBBF6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.399667",
+              "@DurationMax": "1.399667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "889418801",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_4752_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_01_6_4752_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "482294429",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_02_1_0249_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_02_1_0249_AMB",
+              "@GUID": "{EB59915E-4EFF-446E-A259-AF1607D552D8}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "822937402",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_02_1_0249_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_02_1_0249_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2510244444",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_02_2_0047_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_02_2_0047_AMB",
+              "@GUID": "{E8C5F758-0D7B-455E-B01D-602E23D00562}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1007186989",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_02_2_0047_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_02_2_0047_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1864159664",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_02_3_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_02_3_0000_AMB",
+              "@GUID": "{FE52A843-39DD-42C4-A2EF-881AFE5E5E4E}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "262166006",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_02_3_0000_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_02_3_0000_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3754371416",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_02_4_0166_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_02_4_0166_AMB",
+              "@GUID": "{D3A77896-4750-431F-AF8B-9C8651EEE10C}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "108227644",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_02_4_0166_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_02_4_0166_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "400162625",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_0000_AMB",
+              "@GUID": "{FF7CB08F-DD6C-4997-AC33-2A40A11CAAD0}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "45515144",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_0000_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_0000_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1317160219",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_1153_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_1153_AMB",
+              "@GUID": "{0E91D359-066C-4306-B496-C98F19251179}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "587195447",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_1153_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_1153_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "272501033",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_2032_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_2032_SFX",
+              "@GUID": "{97997E60-E0F9-4DE2-9977-ABFE4207BF45}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.337125",
+              "@DurationMax": "4.337125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "754531618",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_2032_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_2032_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1716229200",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_5146_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_5146_SFX",
+              "@GUID": "{9D28B218-E25F-4957-ADD2-30A4281A028A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.854833",
+              "@DurationMax": "2.854833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "275845078",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_5146_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_5146_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "901136524",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_5573_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_5573_SFX",
+              "@GUID": "{F36276F4-2241-473D-8FD0-5B7ADED7989E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.436",
+              "@DurationMax": "4.436",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "838302705",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_5573_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_5573_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3404779331",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_8788_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_8788_SFX",
+              "@GUID": "{A218F48D-39AC-4708-9896-4265A187A6DE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.149062",
+              "@DurationMax": "2.149062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "705274705",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_8788_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_8788_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4004929306",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_9720_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_1_9720_SFX",
+              "@GUID": "{220B827D-0DE1-43C4-80B8-2D034498B7E5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.939125",
+              "@DurationMax": "1.939125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "979995698",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_9720_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_1_9720_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3664817123",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_0043_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_0043_AMB",
+              "@GUID": "{98026788-8D12-41AF-B3B5-0C9102D75D74}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "560018638",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_0043_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_0043_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "158680698",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_10509_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_10509_SFX",
+              "@GUID": "{1A8E3E86-796D-489D-809E-0DA045D8DDB3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.413",
+              "@DurationMax": "0.413",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "861320570",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_10509_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_10509_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "104933540",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_10675_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_10675_SFX",
+              "@GUID": "{FA8B6FDC-0680-42FA-A165-5B786B4AE251}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.256833",
+              "@DurationMax": "0.256833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "434122415",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_10675_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_10675_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2561943279",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_10751_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_10751_SFX",
+              "@GUID": "{314E5DAE-FD0C-461E-A0A8-328783C1A764}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.326167",
+              "@DurationMax": "0.326167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "113187613",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_10751_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_10751_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3234289530",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_12065_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_12065_AMB",
+              "@GUID": "{0A661404-6D2C-486B-95EE-AF1DE652AC33}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "210200248",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_12065_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_12065_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1880461941",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_1312_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_1312_AMB",
+              "@GUID": "{728572C4-5430-4245-AA5D-4C460E060476}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "208832957",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_1312_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_1312_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2913617458",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_14229_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_14229_AMB",
+              "@GUID": "{E92FF3BE-F38C-4140-ABF3-E97D6A7977D4}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "528466075",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_14229_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_14229_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3786620353",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_3729_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_3729_AMB",
+              "@GUID": "{82B6F39D-D562-4E91-893D-4688C2F5B5E6}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "821246002",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_3729_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_3729_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1596686444",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_6374_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_6374_AMB",
+              "@GUID": "{92AD11F2-4E2F-4060-95FB-2E59651BFF25}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "811743827",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_6374_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_6374_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "687986931",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_9131_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_9131_SFX",
+              "@GUID": "{28BD4E2D-CDF3-4E3F-90CF-661719025994}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.14575",
+              "@DurationMax": "0.14575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "27036592",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_9131_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_9131_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2249345430",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_9166_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_9166_AMB",
+              "@GUID": "{D4EC7D1C-CB44-4F9B-85D6-DC3603E5D1DF}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "52987108",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_9166_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_9166_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1851039108",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_9280_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_2_9280_SFX",
+              "@GUID": "{46575E8B-ADCB-4754-9D2A-E7A7190D6654}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.093625",
+              "@DurationMax": "0.093625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "233136433",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_9280_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_2_9280_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3279602700",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_3_0050_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_3_0050_AMB",
+              "@GUID": "{EF3954AD-61E0-4F04-AE42-7546AAE20D7C}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1030790492",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_3_0050_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_3_0050_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1790502943",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_3_3589_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_3_3589_SFX",
+              "@GUID": "{D7A172B5-0328-4DE5-B5A0-FBF05149FC22}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.601021",
+              "@DurationMax": "2.601021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "120905726",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_3_3589_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_3_3589_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2267780402",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_3_4839_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_3_4839_SFX",
+              "@GUID": "{936DA3B5-7C00-4674-A8FA-445A19923F0C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.476354",
+              "@DurationMax": "0.476354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "458745844",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_3_4839_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_3_4839_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4269849368",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_03_3_5795_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_03_3_5795_SFX",
+              "@GUID": "{D8F14386-8440-4971-B96F-FF4DFCB0A949}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.296583",
+              "@DurationMax": "4.296583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "516051226",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_3_5795_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_03_3_5795_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1759358492",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_14331_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_14331_AMB",
+              "@GUID": "{6D6ABCC0-A215-403E-8586-EEAA7EAD2AAE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "903451474",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_14331_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_14331_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2332537644",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_18143_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_18143_SFX",
+              "@GUID": "{EFEB4476-79CE-41FF-AB4F-5CA3A0B09EA3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.652479",
+              "@DurationMax": "0.652479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "556324796",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_18143_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_18143_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "236112554",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_19443_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_19443_SFX",
+              "@GUID": "{08D871D4-3F94-4522-9DBB-6BAD658F2796}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.149062",
+              "@DurationMax": "2.149062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "823141895",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_19443_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_19443_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1361525304",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_20676_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_20676_SFX",
+              "@GUID": "{CC09A4E8-EA6D-4F21-AE4B-6EE4EC43F534}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.476354",
+              "@DurationMax": "0.476354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "461239293",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_20676_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_20676_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2307576117",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_22288_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_22288_SFX",
+              "@GUID": "{BE25BE91-CEE7-4343-B936-FF06D736D360}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.476354",
+              "@DurationMax": "0.476354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "727874920",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_22288_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_22288_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4170252924",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_5216_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_5216_AMB",
+              "@GUID": "{80B33921-1049-41A2-8691-11BAA09E293C}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "173313118",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_5216_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_5216_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1356155938",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_8301_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_1_8301_AMB",
+              "@GUID": "{5EA968DA-0854-4E80-B714-18B075F54193}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "677424445",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_8301_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_1_8301_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "911522262",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_0322_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_0322_AMB",
+              "@GUID": "{B572E069-7722-403A-9217-079747626280}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1038861186",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_0322_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_0322_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "425802270",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_12052_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_12052_SFX",
+              "@GUID": "{F81F5639-AA20-4DBA-B777-227B9F99CD67}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.296583",
+              "@DurationMax": "4.296583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "945119702",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_12052_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_12052_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2289670465",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_1252_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_1252_AMB",
+              "@GUID": "{6A0E9C07-D45D-43AF-8261-6C1317869D4F}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "922944731",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_1252_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_1252_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1081516385",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_15330_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\AMB\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_15330_AMB",
+              "@GUID": "{ADD29095-2598-4AF7-82AD-9D86DBF70788}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "348584847",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_15330_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_15330_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2667543532",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_4332_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_04_2_4332_SFX",
+              "@GUID": "{A4FA0C4A-92CC-4C24-986A-FAC3EEADB513}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.149062",
+              "@DurationMax": "2.149062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1065086853",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_4332_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_04_2_4332_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3047064448",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_10766_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_10766_SFX",
+              "@GUID": "{80E95588-F1A3-4CD8-B8BC-A519FA6BFCB5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.278708",
+              "@DurationMax": "1.278708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "861891229",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_10766_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_10766_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "687409133",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_3846_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_3846_SFX",
+              "@GUID": "{55A08DF9-9474-400B-80F6-04707D6C0086}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.278708",
+              "@DurationMax": "1.278708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "8394776",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_3846_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_3846_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3131811752",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_5355_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_5355_SFX",
+              "@GUID": "{DFBC5FC2-9CC2-4DE3-AF5F-24658444A8F0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.278708",
+              "@DurationMax": "1.278708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "363367840",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_5355_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_5355_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3956186329",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_7640_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_7640_SFX",
+              "@GUID": "{426196CD-B9D6-4ECB-BEA2-CFAD7AF5A13D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.278708",
+              "@DurationMax": "1.278708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1018279295",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_7640_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_7640_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1511002037",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_8447_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_8447_SFX",
+              "@GUID": "{00DF4460-87C5-4695-AC08-4B5F2D9B5EF8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.278708",
+              "@DurationMax": "1.278708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "142683152",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_8447_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_8447_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2719405841",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_9646_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_05_1_9646_SFX",
+              "@GUID": "{0B3B96A0-65AC-477A-A314-8CCEFD94EF8F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.278708",
+              "@DurationMax": "1.278708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1009349414",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_9646_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_1_9646_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3645292054",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_05_2_5345_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_05_2_5345_SFX",
+              "@GUID": "{97A8A832-5A38-4DD5-BAE0-6D477365936B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.601021",
+              "@DurationMax": "2.601021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "9816182",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_2_5345_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_2_5345_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "711588182",
+              "@Name": "Play_SFX_Drama_DLG_MoliereSideStory_1_05_2_8269_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drame_MoliereSideStory\\SFX\\Play_SFX_Drama_DLG_MoliereSideStory_1_05_2_8269_SFX",
+              "@GUID": "{BE082A30-532D-41C5-B522-9C3BDFB53CF4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.071917",
+              "@DurationMax": "9.071917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "536396376",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_2_8269_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MoliereSideStory\\SFX_Drama_DLG_MoliereSideStory_1_05_2_8269_SFX_E9045315.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

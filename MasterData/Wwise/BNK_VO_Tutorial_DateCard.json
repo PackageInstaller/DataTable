@@ -1,0 +1,73 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3115426172",
+        "@GUID": "{CDF017AE-0288-45B8-BD94-BB391F58F1A7}",
+        "@Language": "SFX",
+        "@Hash": "2536033633",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateCard\\BNK_VO_Tutorial_DateCard",
+        "ShortName": "BNK_VO_Tutorial_DateCard",
+        "Path": "BNK_VO_Tutorial_DateCard.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3052863067",
+              "@Name": "Play_VO_Tutorial_DateCard_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateCard\\Play_VO_Tutorial_DateCard_001_Kyre",
+              "@GUID": "{FF4927A9-9C91-405A-8441-792C6D92D0DE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3107126106",
+              "@Name": "Play_VO_Tutorial_DateCard_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateCard\\Play_VO_Tutorial_DateCard_002_Kyre",
+              "@GUID": "{0F1BEE53-554F-4EFB-92BB-41C9DDF30B0D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "10229093",
+              "@Name": "Play_VO_Tutorial_DateCard_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateCard\\Play_VO_Tutorial_DateCard_003_Kyre",
+              "@GUID": "{4DCC48C8-83F9-42F5-8891-2F4F3D4CA576}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "970692222",
+              "@Name": "VO_Tutorial_DateCard_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateCard\\VO_Tutorial_DateCard\\VO_Tutorial_DateCard_001_Kyre\\VO_Tutorial_DateCard_001_Kyre",
+              "@GUID": "{4FE4450F-C58B-436C-BCB4-198031964DB8}"
+            },
+            {
+              "@Id": "484317663",
+              "@Name": "VO_Tutorial_DateCard_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateCard\\VO_Tutorial_DateCard\\VO_Tutorial_DateCard_002_Kyre\\VO_Tutorial_DateCard_002_Kyre",
+              "@GUID": "{33127876-8298-45B9-A33A-F4F28D0E2E41}"
+            },
+            {
+              "@Id": "355230620",
+              "@Name": "VO_Tutorial_DateCard_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateCard\\VO_Tutorial_DateCard\\VO_Tutorial_DateCard_003_Kyre\\VO_Tutorial_DateCard_003_Kyre",
+              "@GUID": "{6DB5F45D-DE61-4168-9904-4BDED22795D0}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

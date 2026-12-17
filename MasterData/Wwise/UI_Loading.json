@@ -1,0 +1,75 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2563992102",
+        "@GUID": "{A1DE8B16-2E2A-4CAD-B1BA-03DEA894E2C1}",
+        "@Language": "Japanese",
+        "@Hash": "3305309836",
+        "ObjectPath": "\\SoundBanks\\UI\\UI_Loading",
+        "ShortName": "UI_Loading",
+        "Path": "Japanese\\UI_Loading.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1254551773",
+              "@Name": "Loading_End",
+              "@ObjectPath": "\\Events\\UI\\UI_Loading\\Loading_End",
+              "@GUID": "{FBFF50E5-8AD0-4C3D-99CC-7AFF12870A65}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3539497238",
+              "@Name": "Loading_Start",
+              "@ObjectPath": "\\Events\\UI\\UI_Loading\\Loading_Start",
+              "@GUID": "{4C5F8364-76F1-4BE9-A001-F541CB9AAA14}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "96105172",
+                    "@Language": "Japanese",
+                    "ShortName": "Music_System_Song_Mista_MMA.wav",
+                    "Path": "Voices\\Japanese\\Music_System_Song_Mista_MMA_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "296017998",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Loading_Radio_Switch.wav",
+                    "Path": "SFX\\SFX_System_Loading_Radio_Switch_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "509759126",
+                    "@Language": "Japanese",
+                    "ShortName": "Music_System_Song_ADD_MMA.wav",
+                    "Path": "Voices\\Japanese\\Music_System_Song_ADD_MMA_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "703274504",
+                    "@Language": "Japanese",
+                    "ShortName": "Music_System_Song_RideOn_MMA.wav",
+                    "Path": "Voices\\Japanese\\Music_System_Song_RideOn_MMA_CD8EDA95.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

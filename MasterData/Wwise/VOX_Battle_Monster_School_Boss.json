@@ -1,0 +1,491 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3997566767",
+        "@GUID": "{0545F4DD-8EE8-4D7C-9DC8-B39FDD93455F}",
+        "@Language": "Japanese",
+        "@Hash": "1821112444",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss",
+        "ShortName": "VOX_Battle_Monster_School_Boss",
+        "Path": "Japanese\\VOX_Battle_Monster_School_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1844709640",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Bark_Attack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Bark_Attack",
+              "@GUID": "{74D16A9B-09FA-4FED-9DAF-D7FD5F16C2C5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.225625",
+              "@DurationMax": "1.633479",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "51295638",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Attack_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Attack_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "66283005",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Attack_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Attack_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "581504872",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Attack_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Attack_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3057940527",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Bark_Damage",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Bark_Damage",
+              "@GUID": "{A201F826-CF1B-44C0-A8D0-2D45E67C74DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.673447",
+              "@DurationMax": "1.673447",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "492696872",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Damage.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Damage_8A144C38.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2174729423",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_EyesRay",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_EyesRay",
+              "@GUID": "{0023575E-5DC7-4C8E-8B16-1585C5DFDFDE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.335583",
+              "@DurationMax": "1.335583",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "647528630",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_EyesRay_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_EyesRay_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "702648664",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_EyesRay_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_EyesRay_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "921709283",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_EyesRay_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_EyesRay_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1583805897",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Hurt_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Hurt_Long",
+              "@GUID": "{9D78466F-3C4C-4D58-9D76-CB07DBBD7EE8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.662438",
+              "@DurationMax": "2.666708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "329324889",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "525309796",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_05.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_05_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "588980705",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_04.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "826649662",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "972006102",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Long_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "347054815",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Hurt_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Hurt_Short",
+              "@GUID": "{4938CA82-7CBB-4782-A0D0-0539446F42E6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.297104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "57689988",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_05.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_05_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "548207322",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "685783889",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "804256097",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_04.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "822616458",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Bark_Hurt_Short_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "56362336",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Laugh_Far",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Laugh_Far",
+              "@GUID": "{D32A6694-C5D8-40FD-9364-DAD4D2588E0C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.342146",
+              "@DurationMax": "5.188625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "190570845",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_Far_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_Far_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "762167021",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_Far_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_Far_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "873132472",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_Far_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_Far_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1053900023",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_Far_04.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_Far_04_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1032396784",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_MouthRay",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_MouthRay",
+              "@GUID": "{3B881F1F-43E0-459C-8FFE-0831B3E2C336}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.631812",
+              "@DurationMax": "4.847437",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "13331268",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_MouthRay_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_MouthRay_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "673434267",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_MouthRay_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_MouthRay_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "835025188",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_MouthRay_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_MouthRay_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "937226338",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_MouthRay_04.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_MouthRay_04_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2704923407",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_SelfDestruct",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_SelfDestruct",
+              "@GUID": "{6F2738DC-6AC4-4350-998C-7CD2A8156B94}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.452458",
+              "@DurationMax": "6.452458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "151764608",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_SelfDestruct.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_SelfDestruct_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3562095303",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Sequence_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Sequence\\Play_VOX_Battle_Monster_School_Boss_Sequence_Death",
+              "@GUID": "{0E5AB8C9-0667-4F4D-8990-D6A459FDAE5B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.690749",
+              "@DurationMax": "5.690749",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "936977415",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Sequence_Exit.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Sequence_Exit_09248F5A.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3026527721",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Sequence_Entrance",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Sequence\\Play_VOX_Battle_Monster_School_Boss_Sequence_Entrance",
+              "@GUID": "{701CC9CB-7DE6-46C6-AB69-CA4EEE76FEE0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.687104",
+              "@DurationMax": "4.687104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "498896192",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Sequence_Enter.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Sequence_Enter_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1149616935",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Sequence_Trans_01",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Sequence\\Play_VOX_Battle_Monster_School_Boss_Sequence_Trans_01",
+              "@GUID": "{A95CBBFF-862E-4E4E-8DD9-6DC6F2FF0919}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.755229",
+              "@DurationMax": "5.755229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "793181479",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Sequence_Trans_01.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Sequence_Trans_01_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2748529830",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Summon",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Summon",
+              "@GUID": "{586F089F-8310-4A8A-A011-F3BA643657E7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.588146",
+              "@DurationMax": "4.350075",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "51888055",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_03_CF478BC9.wem"
+                  },
+                  {
+                    "@Id": "198223224",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_02_C74E14FA.wem"
+                  },
+                  {
+                    "@Id": "777954120",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "841449386",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "875033681",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "951469639",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Laugh_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "123422541",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Summon_Bag",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Summon_Bag",
+              "@GUID": "{74EAD5EB-8119-4C49-A1C7-53269178804D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.360604",
+              "@DurationMax": "3.747625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "219351942",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Bag_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Bag_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "375733722",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "920818164",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Bag_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Bag_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1073473398",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Bag_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Bag_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3650002742",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Summon_Book",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Summon_Book",
+              "@GUID": "{EEEAFB04-31D9-43E2-BFAB-22EEF0332C49}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.588146",
+              "@DurationMax": "4.188188",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "777954120",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "841449386",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "875033681",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_Book_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3401796300",
+              "@Name": "Play_VOX_Battle_Monster_School_Boss_Summon_JK",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_School_Boss\\Skill\\Play_VOX_Battle_Monster_School_Boss_Summon_JK",
+              "@GUID": "{16ADCFC9-9A27-4F2C-A7BA-D5F0A6EC3CCD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.713438",
+              "@DurationMax": "2.696958",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "347532324",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_JK_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_JK_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "375733722",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "496932586",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_JK_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_JK_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "922979339",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_JK_03.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\BOSS\\School\\VOX_Battle_Monster_School_Boss_Summon_JK_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

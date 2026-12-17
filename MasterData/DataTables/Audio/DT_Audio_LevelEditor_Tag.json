@@ -1,0 +1,427 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGBattleMusicTag",
+  "count": 105,
+  "rows": {
+    "Mus_System_Motorcycle": {
+      "MusicTag": "None",
+      "AudioAction": "Music_Motorcycle"
+    },
+    "Prelude_01": {
+      "MusicTag": "Prelude_01",
+      "AudioAction": "Mus_Battle_00_Prelude_01"
+    },
+    "Prelude_02": {
+      "MusicTag": "Prelude_02",
+      "AudioAction": "Mus_Battle_00_Prelude_02"
+    },
+    "Prelude_03_Boss": {
+      "MusicTag": "Prelude_03_Boss",
+      "AudioAction": "Mus_Battle_00_Prelude_Boss"
+    },
+    "Campus_01": {
+      "MusicTag": "Campus_01",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    },
+    "Campus_02": {
+      "MusicTag": "Campus_02",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    },
+    "Campus_03": {
+      "MusicTag": "Campus_03",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    },
+    "Campus_04": {
+      "MusicTag": "Campus_04",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    },
+    "Campus_05": {
+      "MusicTag": "Campus_05",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    },
+    "Campus_06": {
+      "MusicTag": "Campus_06",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    },
+    "Campus_07": {
+      "MusicTag": "Campus_07",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    },
+    "Campus_08": {
+      "MusicTag": "Campus_08",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    },
+    "Campus_09": {
+      "MusicTag": "Campus_09",
+      "AudioAction": "Mus_Battle_01_Campus_02"
+    },
+    "Campus_10": {
+      "MusicTag": "Campus_10",
+      "AudioAction": "Mus_Battle_01_Campus_02"
+    },
+    "Campus_11": {
+      "MusicTag": "Campus_11",
+      "AudioAction": "Mus_Battle_01_Campus_02"
+    },
+    "Campus_12": {
+      "MusicTag": "Campus_12",
+      "AudioAction": "Mus_Battle_01_Campus_02"
+    },
+    "Campus_13": {
+      "MusicTag": "Campus_13",
+      "AudioAction": "Mus_Battle_01_Campus_02"
+    },
+    "Campus_14": {
+      "MusicTag": "Campus_14",
+      "AudioAction": "Mus_Battle_01_Campus_02"
+    },
+    "Campus_15_Boss": {
+      "MusicTag": "Campus_15_Boss",
+      "AudioAction": "Mus_Battle_01_Campus_Boss"
+    },
+    "Band_01": {
+      "MusicTag": "Band_01",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_02": {
+      "MusicTag": "Band_02",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_03": {
+      "MusicTag": "Band_03",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_04": {
+      "MusicTag": "Band_04",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_05": {
+      "MusicTag": "Band_05",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_06": {
+      "MusicTag": "Band_06",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_07": {
+      "MusicTag": "Band_07",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_08": {
+      "MusicTag": "Band_08",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_09": {
+      "MusicTag": "Band_09",
+      "AudioAction": "Mus_Battle_03_Band_01"
+    },
+    "Band_10": {
+      "MusicTag": "Band_10",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_11": {
+      "MusicTag": "Band_11",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_12": {
+      "MusicTag": "Band_12",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_13": {
+      "MusicTag": "Band_13",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_14": {
+      "MusicTag": "Band_14",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_15": {
+      "MusicTag": "Band_15",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_16": {
+      "MusicTag": "Band_16",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_17": {
+      "MusicTag": "Band_17",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_18": {
+      "MusicTag": "Band_18",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_19": {
+      "MusicTag": "Band_19",
+      "AudioAction": "Mus_Battle_03_Band_02"
+    },
+    "Band_20_Boss": {
+      "MusicTag": "Band_20_Boss",
+      "AudioAction": "Mus_Battle_03_Band_Boss"
+    },
+    "Ocean_01": {
+      "MusicTag": "Ocean_01",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_02": {
+      "MusicTag": "Ocean_02",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_03": {
+      "MusicTag": "Ocean_03",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_04": {
+      "MusicTag": "Ocean_04",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_05": {
+      "MusicTag": "Ocean_05",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_06": {
+      "MusicTag": "Ocean_06",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_07": {
+      "MusicTag": "Ocean_07",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_08": {
+      "MusicTag": "Ocean_08",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_09": {
+      "MusicTag": "Ocean_09",
+      "AudioAction": "Mus_Battle_02_Ocean_01"
+    },
+    "Ocean_10": {
+      "MusicTag": "Ocean_10",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_11": {
+      "MusicTag": "Ocean_11",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_12": {
+      "MusicTag": "Ocean_12",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_13": {
+      "MusicTag": "Ocean_13",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_14": {
+      "MusicTag": "Ocean_14",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_15": {
+      "MusicTag": "Ocean_15",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_16": {
+      "MusicTag": "Ocean_16",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_17": {
+      "MusicTag": "Ocean_17",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_18": {
+      "MusicTag": "Ocean_18",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_19": {
+      "MusicTag": "Ocean_19",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_20": {
+      "MusicTag": "Ocean_20",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_21": {
+      "MusicTag": "Ocean_21",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_22": {
+      "MusicTag": "Ocean_22",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_23": {
+      "MusicTag": "Ocean_23",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_24": {
+      "MusicTag": "Ocean_24",
+      "AudioAction": "Mus_Battle_02_Ocean_02"
+    },
+    "Ocean_25_Boss": {
+      "MusicTag": "Ocean_25_Boss",
+      "AudioAction": "Mus_Battle_02_Ocean_Boss"
+    },
+    "BossRush_School_01": {
+      "MusicTag": "BossRush_School_01",
+      "AudioAction": "Mus_Battle_01_Campus_Boss"
+    },
+    "BossRush_School_02": {
+      "MusicTag": "BossRush_School_02",
+      "AudioAction": "Mus_Battle_01_Campus_Boss"
+    },
+    "BossRush_School_03": {
+      "MusicTag": "BossRush_School_02",
+      "AudioAction": "Mus_Battle_01_Campus_Boss"
+    },
+    "BossRush_School_04": {
+      "MusicTag": "BossRush_School_02",
+      "AudioAction": "Mus_Battle_01_Campus_Boss"
+    },
+    "BossRush_School_05": {
+      "MusicTag": "BossRush_School_02",
+      "AudioAction": "Mus_Battle_01_Campus_Boss"
+    },
+    "BossRush_School_06": {
+      "MusicTag": "BossRush_School_02",
+      "AudioAction": "Mus_Battle_01_Campus_Boss"
+    },
+    "BossRush_Ocean_01": {
+      "MusicTag": "Ocean_25_Boss",
+      "AudioAction": "Mus_Battle_02_Ocean_Boss"
+    },
+    "BossRush_Ocean_02": {
+      "MusicTag": "Ocean_25_Boss",
+      "AudioAction": "Mus_Battle_02_Ocean_Boss"
+    },
+    "BossRush_Ocean_03": {
+      "MusicTag": "Ocean_25_Boss",
+      "AudioAction": "Mus_Battle_02_Ocean_Boss"
+    },
+    "BossRush_Ocean_04": {
+      "MusicTag": "Ocean_25_Boss",
+      "AudioAction": "Mus_Battle_02_Ocean_Boss"
+    },
+    "BossRush_Ocean_05": {
+      "MusicTag": "Ocean_25_Boss",
+      "AudioAction": "Mus_Battle_02_Ocean_Boss"
+    },
+    "BossRush_Ocean_06": {
+      "MusicTag": "Ocean_25_Boss",
+      "AudioAction": "Mus_Battle_02_Ocean_Boss"
+    },
+    "BossRush_Band_01": {
+      "MusicTag": "BossRush_Band_01",
+      "AudioAction": "Mus_Battle_03_Band_Boss"
+    },
+    "BossRush_Band_02": {
+      "MusicTag": "BossRush_Band_03",
+      "AudioAction": "Mus_Battle_03_Band_Boss"
+    },
+    "BossRush_Band_03": {
+      "MusicTag": "BossRush_Band_03",
+      "AudioAction": "Mus_Battle_03_Band_Boss"
+    },
+    "RogueLike_Default_01": {
+      "MusicTag": "RogueLike_Default_01",
+      "AudioAction": "Mus_Battle_RogueLike_Default_01"
+    },
+    "RogueLike_Default_02": {
+      "MusicTag": "RogueLike_Default_02",
+      "AudioAction": "Mus_Battle_RogueLike_Default_02"
+    },
+    "RogueLike_Campus_01": {
+      "MusicTag": "RogueLike_Campus_01",
+      "AudioAction": "Mus_Battle_RogueLike_Campus_01"
+    },
+    "RogueLike_Campus_02": {
+      "MusicTag": "RogueLike_Campus_02",
+      "AudioAction": "Mus_Battle_RogueLike_Campus_02"
+    },
+    "RogueLike_Ocean_01": {
+      "MusicTag": "RogueLike_Ocean_01",
+      "AudioAction": "Mus_Battle_RogueLike_Ocean_01"
+    },
+    "RogueLike_Ocean_02": {
+      "MusicTag": "RogueLike_Ocean_02",
+      "AudioAction": "Mus_Battle_RogueLike_Ocean_02"
+    },
+    "RogueLike_Band_01": {
+      "MusicTag": "RogueLike_Band_01",
+      "AudioAction": "Mus_Battle_RogueLike_Band_02"
+    },
+    "RogueLike_Band_02": {
+      "MusicTag": "RogueLike_Band_02",
+      "AudioAction": "Mus_Battle_RogueLike_Band_02"
+    },
+    "MS0_2_4": {
+      "MusicTag": "MS0_2_4",
+      "AudioAction": "Mus_Battle_MS0_2_4"
+    },
+    "MS0_3_1": {
+      "MusicTag": "MS0_3_1",
+      "AudioAction": "Mus_Battle_MS0_3_1"
+    },
+    "MS0_3_2": {
+      "MusicTag": "MS0_3_2",
+      "AudioAction": "Mus_Battle_MS0_3_2"
+    },
+    "MS0_4_1_Boss": {
+      "MusicTag": "MS0_4_1_Boss",
+      "AudioAction": "Mus_Battle_MS0_4_1_Boss"
+    },
+    "MS1_2": {
+      "MusicTag": "MS1_2",
+      "AudioAction": "Mus_Battle_MS1_2_2"
+    },
+    "MS1_3": {
+      "MusicTag": "MS1_3",
+      "AudioAction": "Mus_Battle_MS1_3_2"
+    },
+    "MS1_4": {
+      "MusicTag": "MS1_4",
+      "AudioAction": "Mus_Battle_MS1_4_2"
+    },
+    "MS1_5": {
+      "MusicTag": "MS1_5",
+      "AudioAction": "Mus_Battle_MS1_5_2"
+    },
+    "MS1_6": {
+      "MusicTag": "MS1_6",
+      "AudioAction": "Mus_Battle_MS1_6_2"
+    },
+    "MS1_8": {
+      "MusicTag": "MS1_8",
+      "AudioAction": "Mus_Battle_MS1_8_2"
+    },
+    "MS1_9": {
+      "MusicTag": "MS1_9",
+      "AudioAction": "Mus_Battle_MS1_9_2"
+    },
+    "MS1_10_Boss": {
+      "MusicTag": "MS1_10_Boss",
+      "AudioAction": "Mus_Battle_MS1_10_1_Boss"
+    },
+    "MS3_4_1": {
+      "MusicTag": "MS3_3",
+      "AudioAction": "Mus_Battle_MS3_4_1"
+    },
+    "MS3_5_1": {
+      "MusicTag": "MS3_5",
+      "AudioAction": "Mus_Battle_MS3_5_1"
+    },
+    "MS3_10_3": {
+      "MusicTag": "MS3_5",
+      "AudioAction": "Mus_Battle_MS3_5_1"
+    },
+    "MS3_10_Boss": {
+      "MusicTag": "MS3_10_Boss",
+      "AudioAction": "Mus_Battle_MS3_10_Boss"
+    },
+    "Moliere_105": {
+      "MusicTag": "Moliere_105",
+      "AudioAction": "Mus_Battle_Moliere_105"
+    },
+    "MS3-16-1": {
+      "MusicTag": "MS3-16-1",
+      "AudioAction": "Mus_Battle_01_Campus_01"
+    }
+  }
+}

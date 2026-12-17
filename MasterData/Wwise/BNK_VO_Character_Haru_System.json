@@ -1,0 +1,1373 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2184508369",
+        "@GUID": "{27B15A89-675D-4D71-ABF4-7E64AB5BFC2B}",
+        "@Language": "SFX",
+        "@Hash": "698878405",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\BNK_VO_Character_Haru_System",
+        "ShortName": "BNK_VO_Character_Haru_System",
+        "Path": "BNK_VO_Character_Haru_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2417095103",
+              "@Name": "Play_VO_Character_Haru_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_Change_01",
+              "@GUID": "{32AEF289-BB06-4E60-B09A-514EA46B02AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2417095100",
+              "@Name": "Play_VO_Character_Haru_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_Change_02",
+              "@GUID": "{DBA010D4-B259-4F0C-9BD4-6BC6A3912C93}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2417095101",
+              "@Name": "Play_VO_Character_Haru_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_Change_03",
+              "@GUID": "{8E1C7608-DBE7-4EAA-9CBE-8400B66F8D86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3532147664",
+              "@Name": "Play_VO_Character_Haru_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_CoreActive_001",
+              "@GUID": "{4C025D22-A32B-45BC-8594-EB5EC8883BBD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "904613477",
+              "@Name": "Play_VO_Character_Haru_System_Character_get_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_get_001",
+              "@GUID": "{B63EE99E-2F49-4AEA-9EAD-C601F6A446FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2497909430",
+              "@Name": "Play_VO_Character_Haru_System_Character_get_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_get_B",
+              "@GUID": "{AB7CF2B0-C8AC-47E3-84FE-0F2AA72257E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3772782867",
+              "@Name": "Play_VO_Character_Haru_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_get_B_Post",
+              "@GUID": "{995E9EDA-A5D4-4B9C-834B-649AB043F6EA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1764925216",
+              "@Name": "Play_VO_Character_Haru_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_get_B_Pre",
+              "@GUID": "{8D2990A2-C892-43C0-A078-E6432F49B01B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "886613389",
+              "@Name": "Play_VO_Character_Haru_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_RisingStar_001",
+              "@GUID": "{8F284517-2EB8-4DC7-8FBE-8754B26A0B03}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "612691267",
+              "@Name": "Play_VO_Character_Haru_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_Select_001",
+              "@GUID": "{A14AACFA-C07D-465C-B00F-1375BAEA03DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2661505584",
+              "@Name": "Play_VO_Character_Haru_System_Character_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_Team",
+              "@GUID": "{0DD1F6BF-D16E-4D6F-BB52-FAB09A5C0D4B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2631028801",
+              "@Name": "Play_VO_Character_Haru_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_UltimateUp_001",
+              "@GUID": "{B6F1C83A-5AE9-4780-9610-EA36AA46F762}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1856773930",
+              "@Name": "Play_VO_Character_Haru_System_Character_Upgrade1_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_Upgrade1_001",
+              "@GUID": "{4036C724-3DB6-4389-AA6A-516E5D42D2A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "298336301",
+              "@Name": "Play_VO_Character_Haru_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Character_Upgrade_001",
+              "@GUID": "{CEC4F92A-9C5F-40BE-813C-1EA4E7E04682}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2531496462",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Gift_001",
+              "@GUID": "{83EB2ED4-C290-445D-9A54-5DF948976807}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2531496461",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Gift_002",
+              "@GUID": "{DC930F75-ECDB-40D4-9606-46DC02537EB1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2531496460",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Gift_003",
+              "@GUID": "{505C8914-BAEC-4753-87CD-1F91D6B8842B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2656592536",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_011",
+              "@GUID": "{B335E859-28A4-424E-8574-EA6C174C0B4C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2656592539",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_012",
+              "@GUID": "{2127562F-492B-40B6-9AFF-2445A04B882D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2656592538",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_013",
+              "@GUID": "{570D5641-284E-4D6C-B0CD-A4F7B6026638}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2606259649",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_021",
+              "@GUID": "{5FAA1216-E0C3-4D35-A6AE-951CD6EDB505}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2606259650",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_022",
+              "@GUID": "{3902C770-D3E3-4C9F-8B65-BD9F2B4E419E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2606259651",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_023",
+              "@GUID": "{C86F672A-386B-4757-BAC7-4BE3B2D606C1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2623037362",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_031",
+              "@GUID": "{5FF587CE-54AC-4852-994D-C6296A98311B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2623037361",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_032",
+              "@GUID": "{EF2D8B6B-113E-43C3-B05E-9373860BBB63}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2623037360",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Greet_033",
+              "@GUID": "{AE2E187C-B708-4B29-ACF6-38AEFDB7BDDE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "292733733",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_011",
+              "@GUID": "{7F56EA87-DF84-47A3-A4B0-EC2957B688DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "292733734",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_012",
+              "@GUID": "{C11AF684-F5E7-4EF2-A835-9D4AC3B2C7A0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "292733735",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_013",
+              "@GUID": "{45BBCEA0-D81C-42C3-95F6-9902865C9770}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "343066620",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_021",
+              "@GUID": "{4F87BD41-7B9C-4DB6-9440-85C3D0D0E959}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "343066623",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_022",
+              "@GUID": "{F6FD72BC-AFDD-485C-80B6-0F9A53EF91DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "343066622",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_023",
+              "@GUID": "{3F799FEF-0834-47A0-9258-2A556D81C8A0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "326288907",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_031",
+              "@GUID": "{77496AB8-784F-4BCD-8F15-5C4A709F0524}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "326288904",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_032",
+              "@GUID": "{F2C49E78-4CBF-45F5-BBEE-22D2506EB381}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "326288905",
+              "@Name": "Play_VO_Character_Haru_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_Interact_033",
+              "@GUID": "{A3309AF9-1330-49B9-8881-63DD53F5146E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3313892110",
+              "@Name": "Play_VO_Character_Haru_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Favor_RiderGift_001",
+              "@GUID": "{12A8AE56-266B-4EDC-99CE-5D10F3A418D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3726775261",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR",
+              "@GUID": "{199A6259-FBE0-4ADF-B72A-C153BE889275}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1179417039",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{596526F5-945E-4445-8453-9C70155D1AD3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1179417036",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{9B36FB47-766C-47C0-9379-7028E8D3F061}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1179417037",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{30913E01-F8AE-407D-A05F-5626DBF6189E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "747891478",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{D2FCEDD9-FD91-4C40-A1E9-3B3D326EBBF7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "747891477",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{7E879A06-18FA-4F29-8B91-3604FA14A7B9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "747891476",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{DEAE5EB3-1709-475B-80C0-CC872213E820}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4041269722",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Return_001",
+              "@GUID": "{06A5730B-377E-40AB-AFA6-99C8E70C2BBA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4041269721",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Return_002",
+              "@GUID": "{45D93B6C-642E-4B1C-BAB1-7DD5ECF86BD5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4041269720",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_ASMR_Return_003",
+              "@GUID": "{AE718EB0-A350-43D6-B7CE-01DFE6D4DCFE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2736861103",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_End_Complete_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_End_Complete_001",
+              "@GUID": "{CD8CD5F9-DFA7-441E-B072-C58D9DD6B717}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2736861100",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_End_Complete_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_End_Complete_002",
+              "@GUID": "{4A472E6F-6C13-4E5F-B2E9-4146676D5052}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2736861101",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_End_Complete_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_End_Complete_003",
+              "@GUID": "{861F27C6-DE85-47DB-846C-959DB405A86E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2788410090",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_End_Painting_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_End_Painting_001",
+              "@GUID": "{D0F9F353-21FB-4C62-84EE-CCB5DFE7083A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2788410089",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_End_Painting_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_End_Painting_002",
+              "@GUID": "{6B1A4993-4E9A-48BF-8E27-F4ACA7EF661A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2788410088",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_End_Painting_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_End_Painting_003",
+              "@GUID": "{74511E9F-72C2-45BF-92D8-9F7EF1E0AD46}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2101449924",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_001",
+              "@GUID": "{43A61D15-EE4C-4ACF-83AF-D30ACDDD24F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2101449927",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_002",
+              "@GUID": "{01E8F610-FAC1-446D-90A9-0BCE9E3766B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2101449926",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_003",
+              "@GUID": "{9EF036D8-C27A-4F8D-967D-F9393A032DA0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1126360196",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter01_Q1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter01_Q1",
+              "@GUID": "{0BEF1D2F-8E45-4A11-8532-BE5C0B168D94}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3569030776",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{9C1B1FD0-7D85-4BFF-BBB7-7156C56000B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3569030779",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{4441C1AB-18AC-4A9E-BBA6-7D66F21E73F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3569030778",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{5C2E7FCA-A24E-41CB-99E0-EE6EC0F710B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4142702398",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_001",
+              "@GUID": "{CC5B694C-9CC1-4FE2-B2C5-773C399B17EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4142702397",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_002",
+              "@GUID": "{F0790853-416E-49EA-8161-4006F4EBFD69}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4142702396",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_003",
+              "@GUID": "{CD1D962C-C584-4474-ABB4-A5CDDB405181}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1815467034",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter03_Q1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter03_Q1",
+              "@GUID": "{208D8FC4-C747-43C1-84DA-8ADA4B0DDC4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2713664491",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter05_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter05_001",
+              "@GUID": "{1DFB50AE-E630-4CBC-A2A7-0E87769B66E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2713664488",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter05_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter05_002",
+              "@GUID": "{6653EB0D-9DEA-4670-98E8-BDB7D6832A64}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2713664489",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter05_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter05_003",
+              "@GUID": "{C67D7526-CA79-4C92-86C0-4AC01BD3EFC3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1945497980",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter06_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter06_001",
+              "@GUID": "{BA3F5F6B-0318-4E0D-BBAA-BECCF447DCED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1945497983",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter06_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter06_002",
+              "@GUID": "{41B97881-FDE4-4F93-8C01-8E63C2105F1E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1945497982",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Inter06_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Inter06_003",
+              "@GUID": "{F2F452C3-D6CE-41EC-A38E-C705807126E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1895319488",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Start_001",
+              "@GUID": "{2579CDBA-950B-4108-BCAF-FAE5295C636D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1895319491",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Start_002",
+              "@GUID": "{5CD57D21-03C4-44A1-ABA5-86229CA3AEC9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1895319490",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Comp_Start_003",
+              "@GUID": "{88D341A0-B39D-4165-973D-03FF03EE46C5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "422638847",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Inter01_001",
+              "@GUID": "{C76135B6-9F73-4DEB-99EA-1C751E7479F2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "422638844",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Inter01_002",
+              "@GUID": "{F6867235-B9C9-4452-AB83-02ADC2805C4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "422638845",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Inter01_003",
+              "@GUID": "{CD0D66D0-331D-4910-8620-28B25F9E6AB4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "422638842",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Inter01_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Inter01_004",
+              "@GUID": "{7349B95B-5421-43B6-848E-8F4E190BA947}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1587018705",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_001",
+              "@GUID": "{E387FB53-8A3D-4D81-881B-BE86EF2DCFD7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1587018706",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_002",
+              "@GUID": "{78481E5B-D5DE-4801-9FE3-DEA14685EEDB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1587018707",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_003",
+              "@GUID": "{7BB0368D-DA71-4F18-A185-C34E4C560777}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4249882825",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{47755470-F8A4-4ED9-9243-4A016E86FE80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2476477396",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{F3BB168B-A5A6-4B9E-B2FD-A01D646A9286}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4036697875",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{69CC38B8-9C7A-4F7B-B984-11E4AAC889AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "630899848",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{456D118E-32E5-4926-898B-647EAF3D678F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "779005704",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_Date_001",
+              "@GUID": "{88E828F5-94E6-4763-AC83-69D1003CDDD8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "98942811",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{CBC3B441-920D-43A3-AC8F-B302ECA9067D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3102028951",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Login",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Login",
+              "@GUID": "{D049DFA2-2F0F-4605-865E-6121E5D98ECC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "491138987",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Promotion_001",
+              "@GUID": "{1222296D-3A35-4AFA-BF49-F6C83166A51A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "491138984",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Promotion_002",
+              "@GUID": "{31CAE70A-A874-4489-B27D-BE592D35C6B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "491138985",
+              "@Name": "Play_VO_Character_Haru_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_Lobby_Promotion_003",
+              "@GUID": "{3842DDF4-1AF2-4B02-94A8-84BF2945BA68}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901119",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_001",
+              "@GUID": "{CF0A5079-D931-4F36-A40C-3AF320F5130F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901116",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_002",
+              "@GUID": "{FD64A692-EBB6-41D9-8793-9741FBCD7CBF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901117",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_003",
+              "@GUID": "{5B678813-A580-4E93-9C14-6283954301FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901114",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_004",
+              "@GUID": "{B0EE3D2B-0FE0-4107-8321-09E625F4959E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901115",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_005",
+              "@GUID": "{62E3DBF3-C912-4190-9489-5ABDB705EFFE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901112",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_006",
+              "@GUID": "{3E1C1A4C-FFE0-48B6-9BD6-D4F79B60536D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901113",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_007",
+              "@GUID": "{CDCC13B9-C4AA-4D04-9104-B5AD84C2CC95}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901110",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_008",
+              "@GUID": "{9DE7EC10-1C1A-4862-BBF8-AFA918709E9E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "605901111",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_009",
+              "@GUID": "{C965FDF0-A4FD-4606-9BF7-807589D5C2D5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "622678673",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_010",
+              "@GUID": "{ABF8569C-DE68-40CA-9E73-C421585D9116}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "622678672",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_011",
+              "@GUID": "{62F19237-EE91-408E-AC8D-2D420A7E3523}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "622678675",
+              "@Name": "Play_VO_Character_Haru_System_LoveWord_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_LoveWord_012",
+              "@GUID": "{70CD8117-4B08-4B46-BE00-7999A97CEE76}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "206338263",
+              "@Name": "Play_VO_Character_Haru_System_PrePare_Stage",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_PrePare_Stage",
+              "@GUID": "{9C656332-2086-4289-980D-4CB42BD75249}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3884588956",
+              "@Name": "Play_VO_Character_Haru_System_PrePare_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Haru_System\\Play_VO_Character_Haru_System_PrePare_Team",
+              "@GUID": "{238F44A8-6BB0-42B0-BD00-A3144EF73759}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3635065264",
+              "@Name": "VO_Character_Haru_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_Change_01\\VO_Character_Haru_System_Character_Change_01",
+              "@GUID": "{F688422F-FCF5-456E-B039-9BAFD069D943}"
+            },
+            {
+              "@Id": "3635065267",
+              "@Name": "VO_Character_Haru_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_Change_02\\VO_Character_Haru_System_Character_Change_02",
+              "@GUID": "{00957CDA-2696-41FB-B68C-36855EDCD333}"
+            },
+            {
+              "@Id": "3635065266",
+              "@Name": "VO_Character_Haru_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_Change_03\\VO_Character_Haru_System_Character_Change_03",
+              "@GUID": "{2AD172CB-2675-405C-90B3-8E9B6005D22A}"
+            },
+            {
+              "@Id": "1628933009",
+              "@Name": "VO_Character_Haru_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_CoreActive_001\\VO_Character_Haru_System_Character_CoreActive_001",
+              "@GUID": "{EDD0048B-17DA-4E23-AC9A-2A69DA99775E}"
+            },
+            {
+              "@Id": "1614935818",
+              "@Name": "VO_Character_Haru_System_Character_get_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_get_001\\VO_Character_Haru_System_Character_get_001",
+              "@GUID": "{DA26EB33-901F-472A-AB58-C1C263D14C66}"
+            },
+            {
+              "@Id": "2490919585",
+              "@Name": "VO_Character_Haru_System_Character_get_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_get_B\\VO_Character_Haru_System_Character_get_B",
+              "@GUID": "{834619ED-5F5B-4941-98CE-510578B01CDE}"
+            },
+            {
+              "@Id": "3258743482",
+              "@Name": "VO_Character_Haru_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_get_B_Post\\VO_Character_Haru_System_Character_get_B_Post",
+              "@GUID": "{842741AD-2663-4E73-A049-2C48C85FA1E1}"
+            },
+            {
+              "@Id": "566561423",
+              "@Name": "VO_Character_Haru_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_get_B_Pre\\VO_Character_Haru_System_Character_get_B_Pre",
+              "@GUID": "{4783350B-655D-4337-B995-467049ADEF39}"
+            },
+            {
+              "@Id": "3114084436",
+              "@Name": "VO_Character_Haru_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_RisingStar_001\\VO_Character_Haru_System_Character_RisingStar_001",
+              "@GUID": "{47D5DA3E-9999-41C0-8C21-B8F66FF2C584}"
+            },
+            {
+              "@Id": "116137158",
+              "@Name": "VO_Character_Haru_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_Select_001\\VO_Character_Haru_System_Character_Select_001",
+              "@GUID": "{2C7B65A1-C19E-43FD-894A-2D7C90D2DB7B}"
+            },
+            {
+              "@Id": "1814144577",
+              "@Name": "VO_Character_Haru_System_Character_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_Team\\VO_Character_Haru_System_Character_Team",
+              "@GUID": "{ABC7951D-7ECD-419F-9244-0E8AEDEADCC5}"
+            },
+            {
+              "@Id": "2915640160",
+              "@Name": "VO_Character_Haru_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_UltimateUp_001\\VO_Character_Haru_System_Character_UltimateUp_001",
+              "@GUID": "{D12B0A00-B0D9-4845-BBBB-78C738398B54}"
+            },
+            {
+              "@Id": "648368363",
+              "@Name": "VO_Character_Haru_System_Character_Upgrade1_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_Upgrade1_001\\VO_Character_Haru_System_Character_Upgrade1_001",
+              "@GUID": "{9AD78B5B-2FD7-4DE1-9756-8C95F701E7D4}"
+            },
+            {
+              "@Id": "2243151782",
+              "@Name": "VO_Character_Haru_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Character_Upgrade_001\\VO_Character_Haru_System_Character_Upgrade_001",
+              "@GUID": "{406D290F-BDDA-4622-9125-4FCB077752AD}"
+            },
+            {
+              "@Id": "906228055",
+              "@Name": "VO_Character_Haru_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Gift_001\\VO_Character_Haru_System_Favor_Gift_001",
+              "@GUID": "{AD8C9A9E-5525-41A4-A6F8-2F1E92FBE683}"
+            },
+            {
+              "@Id": "906228052",
+              "@Name": "VO_Character_Haru_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Gift_002\\VO_Character_Haru_System_Favor_Gift_002",
+              "@GUID": "{B20D1DDD-173B-45EF-A688-320C3D9F32ED}"
+            },
+            {
+              "@Id": "906228053",
+              "@Name": "VO_Character_Haru_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Gift_003\\VO_Character_Haru_System_Favor_Gift_003",
+              "@GUID": "{AC6BA2FB-7595-4021-825F-C675565075C3}"
+            },
+            {
+              "@Id": "2522707383",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_011\\VO_Character_Haru_System_Favor_Greet_011",
+              "@GUID": "{BB2FD3E0-BFCE-4B02-A946-E14B87C2729B}"
+            },
+            {
+              "@Id": "2522707380",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_012\\VO_Character_Haru_System_Favor_Greet_012",
+              "@GUID": "{7485B624-0B1F-4560-AFC9-F773BD666F62}"
+            },
+            {
+              "@Id": "2522707381",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_013\\VO_Character_Haru_System_Favor_Greet_013",
+              "@GUID": "{65603252-D8B3-4C99-BE04-BCA2B6BDD409}"
+            },
+            {
+              "@Id": "2505929666",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_021\\VO_Character_Haru_System_Favor_Greet_021",
+              "@GUID": "{7A30D6E0-5A06-44D0-9F69-1989D8B4A325}"
+            },
+            {
+              "@Id": "2505929665",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_022\\VO_Character_Haru_System_Favor_Greet_022",
+              "@GUID": "{63C51B29-14B4-4836-8595-0ED115ECF8A9}"
+            },
+            {
+              "@Id": "2505929664",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_023\\VO_Character_Haru_System_Favor_Greet_023",
+              "@GUID": "{AB53CF29-66FF-41E4-9C42-EB98403B4CE0}"
+            },
+            {
+              "@Id": "2489152081",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_031\\VO_Character_Haru_System_Favor_Greet_031",
+              "@GUID": "{173CD2BD-F2A3-4C18-972E-1BB0F12E5E35}"
+            },
+            {
+              "@Id": "2489152082",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_032\\VO_Character_Haru_System_Favor_Greet_032",
+              "@GUID": "{1E5557EB-04FA-41AB-8CE7-E99ADDD392F8}"
+            },
+            {
+              "@Id": "2489152083",
+              "@Name": "VO_Character_Haru_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Greet_033\\VO_Character_Haru_System_Favor_Greet_033",
+              "@GUID": "{0F99A18A-F0D7-4862-AE71-D0C2EFB8E10B}"
+            },
+            {
+              "@Id": "3189081268",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_011\\VO_Character_Haru_System_Favor_Interact_011",
+              "@GUID": "{39AF9BB1-065E-4E39-ABE4-61374E4967F5}"
+            },
+            {
+              "@Id": "3189081271",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_012\\VO_Character_Haru_System_Favor_Interact_012",
+              "@GUID": "{4DD2B6D1-D56C-4B76-8E0D-EA137FD227F8}"
+            },
+            {
+              "@Id": "3189081270",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_013\\VO_Character_Haru_System_Favor_Interact_013",
+              "@GUID": "{7908CC54-20F5-4F0A-8412-082BC736135E}"
+            },
+            {
+              "@Id": "3138748413",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_021\\VO_Character_Haru_System_Favor_Interact_021",
+              "@GUID": "{030AD10D-2B8E-4C7C-A882-668DF2481324}"
+            },
+            {
+              "@Id": "3138748414",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_022\\VO_Character_Haru_System_Favor_Interact_022",
+              "@GUID": "{46218075-A4E7-441C-81D3-8E75344EDCE4}"
+            },
+            {
+              "@Id": "3138748415",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_023\\VO_Character_Haru_System_Favor_Interact_023",
+              "@GUID": "{EAB07055-1CDA-483D-A308-1337C8938C4B}"
+            },
+            {
+              "@Id": "3155525998",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_031\\VO_Character_Haru_System_Favor_Interact_031",
+              "@GUID": "{1A04742D-4B98-4C78-866B-05CDC97FB6DF}"
+            },
+            {
+              "@Id": "3155525997",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_032\\VO_Character_Haru_System_Favor_Interact_032",
+              "@GUID": "{E1FA2DA9-3146-4BCB-9AD7-D3B14A7A1325}"
+            },
+            {
+              "@Id": "3155525996",
+              "@Name": "VO_Character_Haru_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_Interact_033\\VO_Character_Haru_System_Favor_Interact_033",
+              "@GUID": "{FE1004EB-DBF5-45D6-97BC-7F3D87BFB7AC}"
+            },
+            {
+              "@Id": "4128080637",
+              "@Name": "VO_Character_Haru_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Favor_RiderGift_001\\VO_Character_Haru_System_Favor_RiderGift_001",
+              "@GUID": "{BB562A77-2230-4B7E-99F9-753862033F43}"
+            },
+            {
+              "@Id": "37675276",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR\\VO_Character_Haru_System_Lobby_ASMR",
+              "@GUID": "{727FB913-6861-40A7-95D3-BCB906E6C08C}"
+            },
+            {
+              "@Id": "829728438",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Inter01_001\\VO_Character_Haru_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{B1CED60B-0F10-4780-8480-C7DF9C69B3C5}"
+            },
+            {
+              "@Id": "829728437",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Inter01_002\\VO_Character_Haru_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{E35B534A-23C8-43E1-811A-6F26CF79B5A0}"
+            },
+            {
+              "@Id": "829728436",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Inter01_003\\VO_Character_Haru_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{ABDBCEBD-77C1-4526-86C2-F42DF553977B}"
+            },
+            {
+              "@Id": "4034436119",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Intro_001\\VO_Character_Haru_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{FF696F92-77C9-40D7-B993-02A090C47D1B}"
+            },
+            {
+              "@Id": "4034436116",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Intro_002\\VO_Character_Haru_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{AA650402-4C77-416A-9076-F6F5E98C4503}"
+            },
+            {
+              "@Id": "4034436117",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Intro_003\\VO_Character_Haru_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{25B77123-1EE2-4CA5-9876-890E4B4AE7AF}"
+            },
+            {
+              "@Id": "37297437",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Return_001\\VO_Character_Haru_System_Lobby_ASMR_Return_001",
+              "@GUID": "{0464866A-3123-490D-99E7-E5D260AD53BB}"
+            },
+            {
+              "@Id": "37297438",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Return_002\\VO_Character_Haru_System_Lobby_ASMR_Return_002",
+              "@GUID": "{1B3E4E00-EDFF-43C3-9EA7-46854E795266}"
+            },
+            {
+              "@Id": "37297439",
+              "@Name": "VO_Character_Haru_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_ASMR_Return_003\\VO_Character_Haru_System_Lobby_ASMR_Return_003",
+              "@GUID": "{CD611D7A-7C33-4C84-80FE-1E6B93DC8132}"
+            },
+            {
+              "@Id": "1900725488",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_End_Complete_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_End_Complete_001\\VO_Character_Haru_System_Lobby_Comp_End_Complete_001",
+              "@GUID": "{194C2197-7031-4675-B4AB-D3080F299850}"
+            },
+            {
+              "@Id": "1900725491",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_End_Complete_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_End_Complete_002\\VO_Character_Haru_System_Lobby_Comp_End_Complete_002",
+              "@GUID": "{2537B96B-827D-4657-9A77-789C4256E1C9}"
+            },
+            {
+              "@Id": "1900725490",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_End_Complete_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_End_Complete_003\\VO_Character_Haru_System_Lobby_Comp_End_Complete_003",
+              "@GUID": "{96DFC4C7-5A40-4C3C-92CB-144A6734DA83}"
+            },
+            {
+              "@Id": "1237032773",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_End_Painting_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_End_Painting_001\\VO_Character_Haru_System_Lobby_Comp_End_Painting_001",
+              "@GUID": "{0AA633C9-05D8-4F40-8723-40A1EAA14489}"
+            },
+            {
+              "@Id": "1237032774",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_End_Painting_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_End_Painting_002\\VO_Character_Haru_System_Lobby_Comp_End_Painting_002",
+              "@GUID": "{43614187-74FC-4063-9417-C97C006967A4}"
+            },
+            {
+              "@Id": "1237032775",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_End_Painting_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_End_Painting_003\\VO_Character_Haru_System_Lobby_Comp_End_Painting_003",
+              "@GUID": "{D8748DA1-E719-414E-9C81-33C8FD1DD71D}"
+            },
+            {
+              "@Id": "311251487",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_001\\VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_001",
+              "@GUID": "{7A2C8510-1E28-41DA-B18C-F89CF2A56E72}"
+            },
+            {
+              "@Id": "311251484",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_002\\VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_002",
+              "@GUID": "{C24C184C-3F8A-45ED-A079-41E911EC8AD0}"
+            },
+            {
+              "@Id": "311251485",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_003\\VO_Character_Haru_System_Lobby_Comp_Inter01_Answer_003",
+              "@GUID": "{E7CA838B-04A2-4FC1-A854-C2006838A713}"
+            },
+            {
+              "@Id": "3498918935",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter01_Q1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter01_Q1\\VO_Character_Haru_System_Lobby_Comp_Inter01_Q1",
+              "@GUID": "{0EAAFAB7-1596-420B-9F04-7E2ED0640EBB}"
+            },
+            {
+              "@Id": "3518275693",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter02_001\\VO_Character_Haru_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{221F09F6-7DDC-4A00-B172-AF5DEB8C4BF6}"
+            },
+            {
+              "@Id": "3518275694",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter02_002\\VO_Character_Haru_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{3410728F-934E-4846-BE99-958622C259CC}"
+            },
+            {
+              "@Id": "3518275695",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter02_003\\VO_Character_Haru_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{A835DC8E-0206-4E59-BFA6-77A513810E12}"
+            },
+            {
+              "@Id": "2104235537",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_001\\VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_001",
+              "@GUID": "{9FC0D3CD-2716-4FB2-BC61-282CE5AB175D}"
+            },
+            {
+              "@Id": "2104235538",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_002\\VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_002",
+              "@GUID": "{C5B4BD3B-888D-4EA6-BCF0-068A8BF5DBF9}"
+            },
+            {
+              "@Id": "2104235539",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_003\\VO_Character_Haru_System_Lobby_Comp_Inter03_Answer_003",
+              "@GUID": "{5D375E2D-34C0-4B8D-B1D3-08C2A7EAD724}"
+            },
+            {
+              "@Id": "4208917293",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter03_Q1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter03_Q1\\VO_Character_Haru_System_Lobby_Comp_Inter03_Q1",
+              "@GUID": "{73B073F5-B254-4873-AE3D-B71A95DF2AAB}"
+            },
+            {
+              "@Id": "1622026902",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter05_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter05_001\\VO_Character_Haru_System_Lobby_Comp_Inter05_001",
+              "@GUID": "{0E4E6ED1-F689-4432-B45B-0B4B9478EA9C}"
+            },
+            {
+              "@Id": "1622026901",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter05_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter05_002\\VO_Character_Haru_System_Lobby_Comp_Inter05_002",
+              "@GUID": "{D794D716-6B21-4538-A774-CA55119DECE1}"
+            },
+            {
+              "@Id": "1622026900",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter05_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter05_003\\VO_Character_Haru_System_Lobby_Comp_Inter05_003",
+              "@GUID": "{39C7EC09-3B85-42C4-AE8D-7DD85C26DFA9}"
+            },
+            {
+              "@Id": "4286555721",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter06_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter06_001\\VO_Character_Haru_System_Lobby_Comp_Inter06_001",
+              "@GUID": "{D1AF207D-8623-4939-8BE6-CC09B47498E0}"
+            },
+            {
+              "@Id": "4286555722",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter06_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter06_002\\VO_Character_Haru_System_Lobby_Comp_Inter06_002",
+              "@GUID": "{F14C6ECB-98D6-4F11-A0E4-845EE74100FD}"
+            },
+            {
+              "@Id": "4286555723",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Inter06_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Inter06_003\\VO_Character_Haru_System_Lobby_Comp_Inter06_003",
+              "@GUID": "{5B770996-65A9-4EDD-AA38-9C1DEF096053}"
+            },
+            {
+              "@Id": "141046065",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Start_001\\VO_Character_Haru_System_Lobby_Comp_Start_001",
+              "@GUID": "{74EDB12D-0172-4C44-9864-35D62AEC3D16}"
+            },
+            {
+              "@Id": "141046066",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Start_002\\VO_Character_Haru_System_Lobby_Comp_Start_002",
+              "@GUID": "{2761771B-B431-4C2B-A090-A229A644C9E5}"
+            },
+            {
+              "@Id": "141046067",
+              "@Name": "VO_Character_Haru_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Comp_Start_003\\VO_Character_Haru_System_Lobby_Comp_Start_003",
+              "@GUID": "{F5622A10-CCA1-45FD-AC61-9FC690C481B3}"
+            },
+            {
+              "@Id": "2709591724",
+              "@Name": "VO_Character_Haru_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Inter01_001\\VO_Character_Haru_System_Lobby_Inter01_001",
+              "@GUID": "{A7B4CB29-823D-4A89-B639-644E0DAE8488}"
+            },
+            {
+              "@Id": "2709591727",
+              "@Name": "VO_Character_Haru_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Inter01_002\\VO_Character_Haru_System_Lobby_Inter01_002",
+              "@GUID": "{05B020C1-83C9-437E-BABA-282562173DD8}"
+            },
+            {
+              "@Id": "2709591726",
+              "@Name": "VO_Character_Haru_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Inter01_003\\VO_Character_Haru_System_Lobby_Inter01_003",
+              "@GUID": "{1790FEAF-9168-4C78-BBF3-902FFA7C3211}"
+            },
+            {
+              "@Id": "2709591721",
+              "@Name": "VO_Character_Haru_System_Lobby_Inter01_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Inter01_004\\VO_Character_Haru_System_Lobby_Inter01_004",
+              "@GUID": "{E6DDACE7-31B1-46F8-9E60-9FECA4C153EE}"
+            },
+            {
+              "@Id": "1901998464",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_001\\VO_Character_Haru_System_Lobby_Invitation_001",
+              "@GUID": "{CD736648-214D-49DF-9EF3-4F7B9696C268}"
+            },
+            {
+              "@Id": "1901998467",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_002\\VO_Character_Haru_System_Lobby_Invitation_002",
+              "@GUID": "{F77D8AFA-12DE-438C-87DF-9F8E329486EA}"
+            },
+            {
+              "@Id": "1901998466",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_003\\VO_Character_Haru_System_Lobby_Invitation_003",
+              "@GUID": "{F784BD56-7A36-42D6-A520-F2ECCA637151}"
+            },
+            {
+              "@Id": "2954438122",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_Comp_001\\VO_Character_Haru_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{B0DF3D6D-C335-4992-9B10-32B5F2F33B46}"
+            },
+            {
+              "@Id": "3068986169",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Haru_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{CF645645-9E8B-43CF-B233-CA2059E34F18}"
+            },
+            {
+              "@Id": "3833267822",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Haru_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{3CD8EE35-0A34-4B67-B100-6B06E81BDAFC}"
+            },
+            {
+              "@Id": "570156681",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Haru_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{D6672CE9-5604-4BF1-B9DB-6509A65220AD}"
+            },
+            {
+              "@Id": "2355535759",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_Date_001\\VO_Character_Haru_System_Lobby_Invitation_Date_001",
+              "@GUID": "{CA061411-908E-42F4-AAF0-F5F3227EA5E5}"
+            },
+            {
+              "@Id": "2005834018",
+              "@Name": "VO_Character_Haru_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Invitation_Greet_001\\VO_Character_Haru_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{62733DEA-DF81-4F54-A8C8-53798DFF7F94}"
+            },
+            {
+              "@Id": "2075813960",
+              "@Name": "VO_Character_Haru_System_Lobby_Login",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Login\\VO_Character_Haru_System_Lobby_Login",
+              "@GUID": "{0F174993-9B11-4933-AEF1-54E5EFA9B385}"
+            },
+            {
+              "@Id": "678493100",
+              "@Name": "VO_Character_Haru_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Promotion_001\\VO_Character_Haru_System_Lobby_Promotion_001",
+              "@GUID": "{10ABC584-75D2-4294-B0A5-D3B98AA7D69B}"
+            },
+            {
+              "@Id": "678493103",
+              "@Name": "VO_Character_Haru_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Promotion_002\\VO_Character_Haru_System_Lobby_Promotion_002",
+              "@GUID": "{E30687AC-D5DE-4A6C-9644-7B08A2693D54}"
+            },
+            {
+              "@Id": "678493102",
+              "@Name": "VO_Character_Haru_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_Lobby_Promotion_003\\VO_Character_Haru_System_Lobby_Promotion_003",
+              "@GUID": "{DA4DCAF1-84D7-4E84-9D6C-9FA08967213E}"
+            },
+            {
+              "@Id": "3831740846",
+              "@Name": "VO_Character_Haru_System_LoveWord_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_001\\VO_Character_Haru_System_LoveWord_001",
+              "@GUID": "{C34EC07B-5B4C-491F-A1BF-940EFFE5610F}"
+            },
+            {
+              "@Id": "3831740845",
+              "@Name": "VO_Character_Haru_System_LoveWord_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_002\\VO_Character_Haru_System_LoveWord_002",
+              "@GUID": "{4987C3AC-7205-48D2-816E-A868CC14B408}"
+            },
+            {
+              "@Id": "3831740844",
+              "@Name": "VO_Character_Haru_System_LoveWord_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_003\\VO_Character_Haru_System_LoveWord_003",
+              "@GUID": "{1B5F9E06-2276-4731-84AE-7B883DD6F9F1}"
+            },
+            {
+              "@Id": "3831740843",
+              "@Name": "VO_Character_Haru_System_LoveWord_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_004\\VO_Character_Haru_System_LoveWord_004",
+              "@GUID": "{AD15090C-5208-4DD1-8777-BB0274ECAEEC}"
+            },
+            {
+              "@Id": "3831740842",
+              "@Name": "VO_Character_Haru_System_LoveWord_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_005\\VO_Character_Haru_System_LoveWord_005",
+              "@GUID": "{5856305F-DB84-4F26-9EAE-E8D143E15014}"
+            },
+            {
+              "@Id": "3831740841",
+              "@Name": "VO_Character_Haru_System_LoveWord_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_006\\VO_Character_Haru_System_LoveWord_006",
+              "@GUID": "{D0876E09-04E7-4B6E-96ED-7EC7C753D9D8}"
+            },
+            {
+              "@Id": "3831740840",
+              "@Name": "VO_Character_Haru_System_LoveWord_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_007\\VO_Character_Haru_System_LoveWord_007",
+              "@GUID": "{C10CA945-D5AF-4AD6-AB70-B2974EC718FA}"
+            },
+            {
+              "@Id": "3831740839",
+              "@Name": "VO_Character_Haru_System_LoveWord_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_008\\VO_Character_Haru_System_LoveWord_008",
+              "@GUID": "{ED792F10-4AF7-469C-895A-8A26E672C5E4}"
+            },
+            {
+              "@Id": "3831740838",
+              "@Name": "VO_Character_Haru_System_LoveWord_009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_009\\VO_Character_Haru_System_LoveWord_009",
+              "@GUID": "{A6CB29AA-171F-4B16-83AA-A23C04B1D270}"
+            },
+            {
+              "@Id": "3814963260",
+              "@Name": "VO_Character_Haru_System_LoveWord_010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_010\\VO_Character_Haru_System_LoveWord_010",
+              "@GUID": "{E7242349-AF3B-4401-A8FB-C2081F0CC5B2}"
+            },
+            {
+              "@Id": "3814963261",
+              "@Name": "VO_Character_Haru_System_LoveWord_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_011\\VO_Character_Haru_System_LoveWord_011",
+              "@GUID": "{367EF42E-BE21-448B-B4FA-AB3A386B3475}"
+            },
+            {
+              "@Id": "3814963262",
+              "@Name": "VO_Character_Haru_System_LoveWord_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_LoveWord_012\\VO_Character_Haru_System_LoveWord_012",
+              "@GUID": "{63CFF399-E598-4066-8B10-05D2C8EB0817}"
+            },
+            {
+              "@Id": "833971376",
+              "@Name": "VO_Character_Haru_System_PrePare_Stage",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_PrePare_Stage\\VO_Character_Haru_System_PrePare_Stage",
+              "@GUID": "{2D9101D9-1029-47C6-8BDC-441ECDC160F1}"
+            },
+            {
+              "@Id": "2625506053",
+              "@Name": "VO_Character_Haru_System_PrePare_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Haru_System\\VO_Character_Haru_System\\VO_Character_Haru_System_PrePare_Team\\VO_Character_Haru_System_PrePare_Team",
+              "@GUID": "{0AA2DBEC-D136-4102-92CA-261669D0794B}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,283 @@
+local FGameAssetID = UE.FGameAssetID
+local FLocText = UE.FLocText
+return {
+  count = 12,
+  rows = {
+    ["50001"] = {
+      Name = "50001",
+      ID = 50001,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50001_LOC_Name", "小黄"),
+      CharaID = 105,
+      Gender = 1,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50001_LOC_Personality", "大胆"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Prome01_Before.T_Cat_Prome01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Prome01_After.T_Cat_Prome01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Prome01.BP_Cat_Prome01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50001_LOC_IniSetting", "最初主动帮助凯尔的小猫，也因此成为了第一只卡蕾喵。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50001_LOC_FlowerSetting", "最爱的事情是在普罗米的围巾上打盹，围巾上总是有它的毛。"),
+      FlowerItemID = 1250016,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "001",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Prome01_Before.T_Cat_Prome01_Before"),
+      SkillID = 1
+    },
+    ["50002"] = {
+      Name = "50002",
+      ID = 50002,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50002_LOC_Name", "小福"),
+      CharaID = 101,
+      Gender = 2,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50002_LOC_Personality", "温和"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Nana01_Before.T_Cat_Nana01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Nana01_After.T_Cat_Nana01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Nana01.BP_Cat_Nana01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50002_LOC_IniSetting", "被一位RIDER收养，后来加入了喵卫队。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50002_LOC_FlowerSetting", "还是小奶猫时，它在暴雨夜被娜娜抱回灵泊巴士，从此拥有了归处。"),
+      FlowerItemID = 1250026,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "002",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Nana01_Before.T_Cat_Nana01_Before"),
+      SkillID = 2
+    },
+    ["50003"] = {
+      Name = "50003",
+      ID = 50003,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50003_LOC_Name", "奶茶"),
+      CharaID = 104,
+      Gender = 2,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50003_LOC_Personality", "顽皮"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Add01_Before.T_Cat_Add01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Add01_After.T_Cat_Add01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Add01.BP_Cat_Add01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50003_LOC_IniSetting", "平时活泼好动，一到冬天脸却会黑得像颗小煤球。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50003_LOC_FlowerSetting", "它和艾冻冻关系最好——尤其是在炸弹制作现场当暖手猫。"),
+      FlowerItemID = 1250036,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "003",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Add01_Before.T_Cat_Add01_Before"),
+      SkillID = 3
+    },
+    ["50004"] = {
+      Name = "50004",
+      ID = 50004,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50004_LOC_Name", "萌萌"),
+      CharaID = 102,
+      Gender = 2,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50004_LOC_Personality", "冷静"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_UC01_Before.T_Cat_UC01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_UC01_After.T_Cat_UC01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_UC01.BP_Cat_UC01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50004_LOC_IniSetting", "卡蕾喵中的音乐鉴赏家，最爱摇滚乐。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50004_LOC_FlowerSetting", "每当游希练吉他，它都会端坐旁听，仿佛在评审现场。"),
+      FlowerItemID = 1250046,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "004",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_UC01_Before.T_Cat_UC01_Before"),
+      SkillID = 4
+    },
+    ["50005"] = {
+      Name = "50005",
+      ID = 50005,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50005_LOC_Name", "可可"),
+      CharaID = 115,
+      Gender = 2,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50005_LOC_Personality", "温和"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Siro01_Before.T_Cat_Siro01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Siro01_After.T_Cat_Siro01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Siro01.BP_Cat_Siro01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50005_LOC_IniSetting", "极度怕冷，最爱阳光和人体温度。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50005_LOC_FlowerSetting", "常抱着它入睡，而它的呼噜声就是最好的助眠白噪音。"),
+      FlowerItemID = 1250056,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "005",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Siro01_Before.T_Cat_Siro01_Before"),
+      SkillID = 5
+    },
+    ["50006"] = {
+      Name = "50006",
+      ID = 50006,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50006_LOC_Name", "露娜"),
+      CharaID = 111,
+      Gender = 1,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50006_LOC_Personality", "温和"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Mehaya01_Before.T_Cat_Mehaya01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Mehaya01_After.T_Cat_Mehaya01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Jormungia01.BP_Cat_Jormungia01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50006_LOC_IniSetting", "机敏能干，黑色是它的隐身色。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50006_LOC_FlowerSetting", "似乎察觉到耶梦加身上的异样气息，总是对她格外在意。"),
+      FlowerItemID = 1250066,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "006",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Mehaya01_Before.T_Cat_Mehaya01_Before"),
+      SkillID = 1
+    },
+    ["50007"] = {
+      Name = "50007",
+      ID = 50007,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50007_LOC_Name", "汤圆"),
+      CharaID = 106,
+      Gender = 1,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50007_LOC_Personality", "冷静"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Akiko01_Before.T_Cat_Akiko01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Akiko01_After.T_Cat_Akiko01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Akiko01.BP_Cat_Akiko01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50007_LOC_IniSetting", "特米纳尔大学的流浪猫，被学生们照顾得很好。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50007_LOC_FlowerSetting", "平时懒洋洋，唯独会追着亚纪子的旗子跑个不停。"),
+      FlowerItemID = 1250076,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "007",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Akiko01_Before.T_Cat_Akiko01_Before"),
+      SkillID = 2
+    },
+    ["50008"] = {
+      Name = "50008",
+      ID = 50008,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50008_LOC_Name", "茶茶"),
+      CharaID = 125,
+      Gender = 2,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50008_LOC_Personality", "顽皮"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Lucinia01_Before.T_Cat_Lucinia01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Lucinia01_After.T_Cat_Lucinia01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Lucinia01.BP_Cat_Lucinia01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50008_LOC_IniSetting", "精力永远满格，最喜欢跳上跳下。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50008_LOC_FlowerSetting", "它尤其爱躺在鹿希尼亚的键盘上，凯尔那里收到了多抗议邮件。"),
+      FlowerItemID = 1250086,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "008",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Lucinia01_Before.T_Cat_Lucinia01_Before"),
+      SkillID = 3
+    },
+    ["50009"] = {
+      Name = "50009",
+      ID = 50009,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50009_LOC_Name", "奥利"),
+      CharaID = 120,
+      Gender = 1,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50009_LOC_Personality", "顽皮"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Jormungia01_Before.T_Cat_Jormungia01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Jormungia01_After.T_Cat_Jormungia01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Mehaya01.BP_Cat_Mehaya01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50009_LOC_IniSetting", "外表高贵优雅，灵魂却非常有趣。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50009_LOC_FlowerSetting", "曾受凯尔委托跟踪芽早，完美完成任务，是可靠的情报猫。"),
+      FlowerItemID = 1250096,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "009",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Jormungia01_Before.T_Cat_Jormungia01_Before"),
+      SkillID = 4
+    },
+    ["50010"] = {
+      Name = "50010",
+      ID = 50010,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50010_LOC_Name", "小玉"),
+      CharaID = 124,
+      Gender = 2,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50010_LOC_Personality", "大胆"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Riyuko01_Before.T_Cat_Riyuko01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Riyuko01_After.T_Cat_Riyuko01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Riyuko01.BP_Cat_Riyuko01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50010_LOC_IniSetting", "别看体型不小，跑起来却像一阵风。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50010_LOC_FlowerSetting", "最近和梨柚子关系很好——新闻换罐头，合作愉快。"),
+      FlowerItemID = 1250106,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "010",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Riyuko01_Before.T_Cat_Riyuko01_Before"),
+      SkillID = 5
+    },
+    ["50011"] = {
+      Name = "50011",
+      ID = 50011,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50011_LOC_Name", "汤姆"),
+      CharaID = 109,
+      Gender = 1,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50011_LOC_Personality", "大胆"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Mista01_Before.T_Cat_Mista01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Mista01_After.T_Cat_Mista01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Mista01.BP_Cat_Mista01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50011_LOC_IniSetting", "几乎不受噪音影响，是猫界奇迹。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50011_LOC_FlowerSetting", "当米思媞打鼓时，只有它会安静待在旁边，像在听现场演出。"),
+      FlowerItemID = 1250116,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "011",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Mista01_Before.T_Cat_Mista01_Before"),
+      SkillID = 1
+    },
+    ["50012"] = {
+      Name = "50012",
+      ID = 50012,
+      LOC_Name = FLocText("CatArchiveCfgClient", "50012_LOC_Name", "玛丽"),
+      CharaID = 112,
+      Gender = 2,
+      LOC_Personality = FLocText("CatArchiveCfgClient", "50012_LOC_Personality", "悠闲"),
+      ArchivePic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Moliere01_Before.T_Cat_Moliere01_Before"),
+      FlowerPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Moliere01_After.T_Cat_Moliere01_After"),
+      CatBP = FGameAssetID("/Game/SMG/Core/Cat/BP_Cat_Moliere01.BP_Cat_Moliere01"),
+      LOC_IniSetting = FLocText("CatArchiveCfgClient", "50012_LOC_IniSetting", "雪白毛发与异色双瞳，让它格外显眼。"),
+      LOC_FlowerSetting = FLocText("CatArchiveCfgClient", "50012_LOC_FlowerSetting", "莫利哀曾带它一起直播，结果流量暴涨，一夜成为了网红喵。"),
+      FlowerItemID = 1250126,
+      FlowerCondIDs = {
+        1002201,
+        1002301,
+        1002401,
+        1002501
+      },
+      IllustrationID = "012",
+      IllustrationPic = FGameAssetID("/Game/SMG/Art/UI/Texture/Dynamic/CatGuard/T_Cat_Moliere01_Before.T_Cat_Moliere01_Before"),
+      SkillID = 2
+    }
+  }
+}

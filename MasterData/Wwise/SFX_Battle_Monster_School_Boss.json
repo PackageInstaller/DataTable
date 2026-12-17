@@ -1,0 +1,973 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2402715161",
+        "@GUID": "{255E8B94-09AA-4323-BC5A-0D6EB21E14D7}",
+        "@Language": "SFX",
+        "@Hash": "3859127228",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Monster\\Boss\\SFX_Battle_Monster_School_Boss",
+        "ShortName": "SFX_Battle_Monster_School_Boss",
+        "Path": "SFX_Battle_Monster_School_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1668140769",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_2DSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_2DSkill",
+              "@GUID": "{937B7E81-340B-4575-B59E-CA1920532D79}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.527979",
+              "@DurationMax": "4.527979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "752969418",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_2DSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_2DSkill_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3765712760",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_2DTo3D",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_2DTo3D",
+              "@GUID": "{3101A729-4B9D-402C-9A77-6EDFDD682783}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.946104",
+              "@DurationMax": "2.946104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "375534383",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_2DTo3D.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_2DTo3D_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1063122898",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DBreak",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DBreak",
+              "@GUID": "{78271C87-16DE-490A-9C67-DB4A12716751}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.545958",
+              "@DurationMax": "1.545958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "496684621",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DBreak.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DBreak_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1246322179",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DBreakIn",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DBreakIn",
+              "@GUID": "{102B0398-6C55-4EAD-9DBF-1A264D15116B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.204563",
+              "@DurationMax": "1.204563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "304510824",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DBreakIn.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DBreakIn_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "225451006",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DBreakOut",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DBreakOut",
+              "@GUID": "{22CF3D0E-3FFB-4B8B-9D6A-DDA34328D0F8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.313417",
+              "@DurationMax": "1.313417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "976328469",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DBreakOut.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DBreakOut_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "224503441",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill01_BS",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill01_BS",
+              "@GUID": "{37B5B774-5D9C-4A9F-AF0B-C0F125D4DD9E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.68",
+              "@DurationMax": "3.786667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "130896846",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_BS_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_BS_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "633211696",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_BS_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_BS_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "915257625",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_BS_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_BS_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "970041678",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill01_HeadOut",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill01_HeadOut",
+              "@GUID": "{ABA6EE0D-E028-4F80-BFC2-8A78BF60DFA1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.093333",
+              "@DurationMax": "2.485333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "256431774",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_HeadOut_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_HeadOut_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "806258743",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_HeadOut_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_HeadOut_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "830817598",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_HeadOut_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill01_HeadOut_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2321978209",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill02_Attack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill02_Attack",
+              "@GUID": "{FC4325E5-B199-4EC8-9E9B-FDADDCF71EF1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.015114",
+              "@DurationMax": "2.692922",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "133477833",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_Attack_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_Attack_03_E05693D8.wem"
+                  },
+                  {
+                    "@Id": "194536544",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_Attack_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_Attack_02_A3432996.wem"
+                  },
+                  {
+                    "@Id": "1029069910",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_Attack_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_Attack_01_105CC33E.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1676264440",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill02_BS",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill02_BS",
+              "@GUID": "{EFE44749-C243-48E9-8484-C08B9B01E165}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.018667",
+              "@DurationMax": "3.909333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "210572233",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_BS_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_BS_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "455607392",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_BS_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_BS_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "572092138",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_BS_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_3DSkill02_BS_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3043597638",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_01",
+              "@GUID": "{33E3767C-7E3F-4675-8980-44F6A2C28CAB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.250854",
+              "@DurationMax": "3.250854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "633285301",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3043597637",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_02",
+              "@GUID": "{9A6233DC-572F-4A1F-9BDB-481A370ADB84}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.931583",
+              "@DurationMax": "2.931583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "316817393",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3043597636",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_03",
+              "@GUID": "{8365875E-9AF8-4933-B96B-D7A7703FDC41}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.490875",
+              "@DurationMax": "6.490875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "719679723",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_03.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_03_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3043597635",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_04",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_04",
+              "@GUID": "{33B97BF7-17A1-4BB7-A098-5C0D4B01148D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.156771",
+              "@DurationMax": "2.717979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "95864036",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "168598697",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "729123935",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2085221128",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DSkill_5",
+              "@GUID": "{541A6387-826C-4FBC-8E22-E3043993F6E6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.241396",
+              "@DurationMax": "7.241396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "981573451",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_5.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_5_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4091131048",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_3DUltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_3DUltraSkill",
+              "@GUID": "{097186D3-9A6E-426E-B5AE-64CEA657E5DA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.527292",
+              "@DurationMax": "6.527292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "380173354",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_Praefectus_3DUltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_Praefectus_3DUltraSkill_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4174640899",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_Angry",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_Angry",
+              "@GUID": "{E1D1BA83-810B-4469-86A4-3B83E7A49CF8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.207458",
+              "@DurationMax": "4.850688",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "29512258",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Angry_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Angry_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "69244095",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Angry_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Angry_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "750434514",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Angry_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Angry_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2783014291",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_ChangeState",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_ChangeState",
+              "@GUID": "{B2D6C2EB-E715-490A-9E70-7C5BEE4A66CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.156771",
+              "@DurationMax": "2.717979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "95864036",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "168598697",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "729123935",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4057182000",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_ChangeState_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_ChangeState_2",
+              "@GUID": "{FEF95768-AE6B-482C-9442-3FC5FA3B387A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.156771",
+              "@DurationMax": "2.717979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "95864036",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "168598697",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "729123935",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4057182001",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_ChangeState_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_ChangeState_3",
+              "@GUID": "{849A7534-375E-4CE0-8814-DDB4503D6F40}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.156771",
+              "@DurationMax": "2.717979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "95864036",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "168598697",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "729123935",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "409637505",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_CRT",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_CRT",
+              "@GUID": "{8803F8E7-19F9-436D-B00E-1129EF9DD631}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.751354",
+              "@DurationMax": "1.876833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "28025256",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_CRT_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_CRT_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "432481701",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_CRT_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_CRT_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "644969841",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_CRT_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_CRT_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "632086450",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_Energy_Storage",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_Energy_Storage",
+              "@GUID": "{884CD903-99DE-4B69-B1AE-72321222B8AC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.398875",
+              "@DurationMax": "2.78525",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "522060595",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Energy_Storage_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Energy_Storage_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "785269046",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Energy_Storage_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Energy_Storage_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "869231581",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Energy_Storage_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Energy_Storage_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2041605749",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_Four_Ray_JK",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_Four_Ray_JK",
+              "@GUID": "{D881606C-CECC-4D85-AE7F-2E878395B91A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.170417",
+              "@DurationMax": "2.520937",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "51545124",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Four_Ray_JK_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Four_Ray_JK_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "628755696",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Four_Ray_JK_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Four_Ray_JK_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "696001220",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Four_Ray_JK_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Four_Ray_JK_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3263091759",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_Head_Out",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_Head_Out",
+              "@GUID": "{A0E581B4-AB0E-4842-A230-3BD5301C216C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.412854",
+              "@DurationMax": "3.6545",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "53389895",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Head_Out_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Head_Out_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "507369665",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Head_Out_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Head_Out_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "980975221",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Head_Out_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Head_Out_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "225922531",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_Hit",
+              "@GUID": "{3BD4D2B4-E087-4C50-8DAE-0EF9954253E2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.06256",
+              "@DurationMax": "2.598663",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "102475257",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "259154211",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "285408516",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_SchoolBoss_BeHit.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_SchoolBoss_BeHit_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1070438229",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1989554458",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_Idle",
+              "@GUID": "{98D31A75-7EFE-4786-9189-010441026DB1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.581021",
+              "@DurationMax": "5.230271",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "135358506",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Idle_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Idle_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "405868610",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Idle_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Idle_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "952088266",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Idle_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_ChrEnemy_SchoolBoss_Idle_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2542906796",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_PreLaser",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_PreLaser",
+              "@GUID": "{7EDBD974-CF41-472F-A8E1-65A94B20C2A3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.771729",
+              "@DurationMax": "1.771729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "986687235",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_PreLaser.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_PreLaser_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1946149860",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_PreWave",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_PreWave",
+              "@GUID": "{E3652D94-1058-45AD-A599-DE690B54D3AC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.551667",
+              "@DurationMax": "2.551667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "650653044",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_PreWave.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_PreWave_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3783526914",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_SKillAlarm",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_SKillAlarm",
+              "@GUID": "{F85DF03A-703B-41EA-8D6F-CD8BD104FBE0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.998293",
+              "@DurationMax": "1.998293",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "300423788",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_SKillAlarmV2.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_Praefectus_SKillAlarmV2_D416A82C.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2547929194",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Praefectus_Twinkle_JK",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Praefectus_Twinkle_JK",
+              "@GUID": "{E312026F-A63F-49C0-8A46-FAB367FC54F4}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.247438",
+              "@DurationMax": "3.247438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "605734741",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_SchoolBoss_Twinkle_JK.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_SchoolBoss_Twinkle_JK_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3655257233",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_EyesRay",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Skill\\Play_SFX_Battle_Monster_School_Boss_EyesRay",
+              "@GUID": "{3F9D463E-3ECB-420E-ABF7-F6FB9A52CE44}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.156771",
+              "@DurationMax": "2.717979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "95864036",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "168598697",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "729123935",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1759556102",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_MouthRay",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Skill\\Play_SFX_Battle_Monster_School_Boss_MouthRay",
+              "@GUID": "{D3763EAF-4AA9-4165-8AA1-29CB7FAC33F7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.164604",
+              "@DurationMax": "1.164604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "875247237",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_Monster_School_Boss_MouthRay.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_Battle_Monster_School_Boss_MouthRay_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "187983393",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_SelfDestory",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Skill\\Play_SFX_Battle_Monster_School_Boss_SelfDestory",
+              "@GUID": "{555A42A6-4E14-4753-A458-0159437615B6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.474667",
+              "@DurationMax": "4.474667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1057220390",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_ChrEnemy_SchoolBoss_3DSkill_7_new.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_ChrEnemy_SchoolBoss_3DSkill_7_new_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3793294845",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_Sequence_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Sequence\\Play_SFX_Battle_Monster_School_Boss_Sequence_Death",
+              "@GUID": "{7D3545D9-0CA1-4A1F-85F8-585C2E79F118}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.991604",
+              "@DurationMax": "7.991604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "592433003",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Death_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4120519470",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_Sequence_Death_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Sequence\\Play_SFX_Battle_Monster_School_Boss_Sequence_Death_Short",
+              "@GUID": "{5AA6A5A0-8D31-4CD3-B678-7420AD21BD92}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.973441",
+              "@DurationMax": "5.973441",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "592433002",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Death_589BD70F.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3798163699",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_Sequence_Entrance",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Sequence\\Play_SFX_Battle_Monster_School_Boss_Sequence_Entrance",
+              "@GUID": "{3AFB3E50-F0B2-412B-98B4-42C71CF2F923}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.936375",
+              "@DurationMax": "5.936375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "763495772",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_Monster_School_Boss_Sequence_Enter.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_Monster_School_Boss_Sequence_Enter_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "756658326",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_Sequence_Expl",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Sequence\\Play_SFX_Battle_Monster_School_Boss_Sequence_Expl",
+              "@GUID": "{A52AFCE4-5DEE-4E7C-A80A-BD9A45120880}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.315146",
+              "@DurationMax": "2.315146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "450651226",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_SchoolBoss_BeHit_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_SchoolBoss_BeHit_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "979011937",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_Sequence_Trans_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Sequence\\Play_SFX_Battle_Monster_School_Boss_Sequence_Trans_01",
+              "@GUID": "{0C6C91E5-8DA1-4029-99F9-62E6285F4FB9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.671875",
+              "@DurationMax": "3.671875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "566990514",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_Monster_School_Boss_Sequence_Trans_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_Monster_School_Boss_Sequence_Trans_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1770983016",
+              "@Name": "Play_SFX_Battle_Monster_School_Boss_Summon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Skill\\Play_SFX_Battle_Monster_School_Boss_Summon",
+              "@GUID": "{1D4D17DC-98F8-4BD2-B9FF-BCDE49E4BAA6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.11527",
+              "@DurationMax": "1.224405",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "500011914",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_01_128BA616.wem"
+                  },
+                  {
+                    "@Id": "574727211",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_03_CA891AFA.wem"
+                  },
+                  {
+                    "@Id": "992364411",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_3DSkill_6_02_9BD718A7.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3574454570",
+              "@Name": "Play_SFX_ChrEnemy_SchoolBoss_Death_Boom",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Boss\\School_Boss\\Old\\Play_SFX_ChrEnemy_SchoolBoss_Death_Boom",
+              "@GUID": "{488056C8-63ED-4811-B1AD-559695D0DAD8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.78425",
+              "@DurationMax": "3.78425",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "513705092",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Death_Boom.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\Boss_SchoolBoss\\SFX_ChrEnemy_SchoolBoss_Death_Boom_CD8EDA95.wem"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "1136229671",
+            "@Name": "SFX_Battle_Slowmotion",
+            "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+            "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+          }
+        }
+      }
+    }
+  }
+}

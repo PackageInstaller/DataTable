@@ -1,0 +1,60 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "146254367",
+        "@GUID": "{F320EAA2-DE92-4159-A743-F9B78F82AD76}",
+        "@Language": "SFX",
+        "@Hash": "457927556",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CharaGacha\\BNK_VO_Tutorial_CharaGacha",
+        "ShortName": "BNK_VO_Tutorial_CharaGacha",
+        "Path": "BNK_VO_Tutorial_CharaGacha.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1098343582",
+              "@Name": "Play_VO_Tutorial_CharaGacha_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CharaGacha\\Play_VO_Tutorial_CharaGacha_001_Kyre",
+              "@GUID": "{2317A0B6-7ED6-4B42-AD80-236CDED7A160}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "199227263",
+              "@Name": "Play_VO_Tutorial_CharaGacha_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CharaGacha\\Play_VO_Tutorial_CharaGacha_002_Kyre",
+              "@GUID": "{15E8FD0E-3100-4746-8981-10D90579F29E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3061815935",
+              "@Name": "VO_Tutorial_CharaGacha_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CharaGacha\\VO_Tutorial_CharaGacha\\VO_Tutorial_CharaGacha_001_Kyre\\VO_Tutorial_CharaGacha_001_Kyre",
+              "@GUID": "{4686C5D6-D6BB-4F5D-AF3A-306672989955}"
+            },
+            {
+              "@Id": "3960932254",
+              "@Name": "VO_Tutorial_CharaGacha_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CharaGacha\\VO_Tutorial_CharaGacha\\VO_Tutorial_CharaGacha_002_Kyre\\VO_Tutorial_CharaGacha_002_Kyre",
+              "@GUID": "{8CF111E0-EAA5-4647-BDB9-757547DAD8A3}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

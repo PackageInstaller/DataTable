@@ -1,0 +1,1828 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3085759539",
+        "@GUID": "{6E48101E-3635-4C5B-8247-F6E23D9EE844}",
+        "@Language": "SFX",
+        "@Hash": "3107962998",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\BNK_VO_Character_Nana_System",
+        "ShortName": "BNK_VO_Character_Nana_System",
+        "Path": "BNK_VO_Character_Nana_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "686805233",
+              "@Name": "Play_VO_Character_Nana_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Change_01",
+              "@GUID": "{96367CCA-E7CA-4385-A99A-A489A9AA8656}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "686805234",
+              "@Name": "Play_VO_Character_Nana_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Change_02",
+              "@GUID": "{48CB662F-6538-4FF4-BFCF-0755B9C0D060}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "686805235",
+              "@Name": "Play_VO_Character_Nana_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Change_03",
+              "@GUID": "{F96E73CB-3982-459F-B826-401F0F941A09}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4083859414",
+              "@Name": "Play_VO_Character_Nana_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_CoreActive_001",
+              "@GUID": "{20C8E8FE-D8B2-4795-8452-83771099CF6E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "632102447",
+              "@Name": "Play_VO_Character_Nana_System_Character_get_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_get_001",
+              "@GUID": "{FBB5D5E2-CE78-4FD6-91AE-D2205F294209}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2532406252",
+              "@Name": "Play_VO_Character_Nana_System_Character_get_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_get_B",
+              "@GUID": "{15A3FF45-0A5E-4AB9-936E-70000730D093}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2986993025",
+              "@Name": "Play_VO_Character_Nana_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_get_B_Post",
+              "@GUID": "{94A11EAD-F702-4384-ADA9-F2EE0AA2FB58}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1281316710",
+              "@Name": "Play_VO_Character_Nana_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_get_B_Pre",
+              "@GUID": "{D020C835-D86B-4F41-AD7B-445E2E115F7A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1111658721",
+              "@Name": "Play_VO_Character_Nana_System_Character_Lobbytouch1_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Lobbytouch1_001",
+              "@GUID": "{EB0B289F-BD93-4CE5-AEF7-A14E0CE6B0E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "382384718",
+              "@Name": "Play_VO_Character_Nana_System_Character_Lobbytouch2_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Lobbytouch2_001",
+              "@GUID": "{A3537130-2927-4964-96C1-E39B0751FC31}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "812178655",
+              "@Name": "Play_VO_Character_Nana_System_Character_Lobbytouch3_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Lobbytouch3_001",
+              "@GUID": "{6565250B-6F97-499F-A997-EEB1FE6C358B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "430476215",
+              "@Name": "Play_VO_Character_Nana_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_RisingStar_001",
+              "@GUID": "{6ECF1DB0-7F9B-41FB-A5A2-63AA5D062E2E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3409410221",
+              "@Name": "Play_VO_Character_Nana_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Select_001",
+              "@GUID": "{ECB5E094-C1C4-4A43-BC95-164F32428309}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3409410222",
+              "@Name": "Play_VO_Character_Nana_System_Character_Select_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Select_002",
+              "@GUID": "{7A46E5C1-9795-483E-A615-9820E9249EAA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3671539627",
+              "@Name": "Play_VO_Character_Nana_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_UltimateUp_001",
+              "@GUID": "{94AD574B-E04E-4CD2-B5B4-3BBC13FBC6FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1111218212",
+              "@Name": "Play_VO_Character_Nana_System_Character_Upgrade1_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Upgrade1_001",
+              "@GUID": "{E37985C8-0E81-4BF6-8DF3-C33C4413AACF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1111218215",
+              "@Name": "Play_VO_Character_Nana_System_Character_Upgrade1_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Upgrade1_002",
+              "@GUID": "{C157ED3C-5A67-4DDB-91F5-73CA0DE0AE2A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "694305715",
+              "@Name": "Play_VO_Character_Nana_System_Character_Upgrade2_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Upgrade2_001",
+              "@GUID": "{BE7ADD65-3DD1-46EE-9A0C-46E66F2A82E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "694305712",
+              "@Name": "Play_VO_Character_Nana_System_Character_Upgrade2_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Upgrade2_002",
+              "@GUID": "{1E5F09E9-62F7-4077-8363-1C83AF3879BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1367013963",
+              "@Name": "Play_VO_Character_Nana_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Character_Upgrade_001",
+              "@GUID": "{E01FF6C4-E686-410C-A6D3-F9FBF58B0C0E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4266065116",
+              "@Name": "Play_VO_Character_Nana_System_Favor_CharacterBirthd0ay",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_CharacterBirthd0ay",
+              "@GUID": "{CB4C6E38-E379-4DE3-AB9C-36D03E57E801}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1050889072",
+              "@Name": "Play_VO_Character_Nana_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_CharacterBirthday",
+              "@GUID": "{43C06D89-6EBF-4F01-A5B6-8E1B91CF003E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2175337488",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Gift_001",
+              "@GUID": "{1DE9CD8A-16FE-4A45-BBB1-D6BDCCC47B66}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "289936756",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Gift_001_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Gift_001_001",
+              "@GUID": "{4976075A-5B4A-4827-A53B-77D6FCF3B3CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "289936759",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Gift_001_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Gift_001_002",
+              "@GUID": "{8C473438-753F-4C69-ABF8-DF4AC6794EA5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2175337491",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Gift_002",
+              "@GUID": "{94CB3579-E5C2-411E-BC3A-5E1AE6360355}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1073668675",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Gift_002_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Gift_002_001",
+              "@GUID": "{19B1CA8A-36DD-4FD2-AC35-6C5AAE948B3A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1073668672",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Gift_002_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Gift_002_002",
+              "@GUID": "{AFB71697-B5F4-4794-9C54-535397D957C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2175337490",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Gift_003",
+              "@GUID": "{9C126523-50D1-45EC-8087-95049612097A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2122971086",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_011",
+              "@GUID": "{BCEA6EFF-2837-4AE4-83E3-91C3E0443A7F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2122971085",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_012",
+              "@GUID": "{415C634D-C328-4637-BE81-7ECF06875AF6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2122971084",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_013",
+              "@GUID": "{8CB1F012-68A0-4547-AB27-9A899CA9D5B1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2139748771",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_021",
+              "@GUID": "{6581D1C3-221C-4B0D-A255-9434ED961952}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2139748768",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_022",
+              "@GUID": "{6120AC55-DD1F-4737-A76A-9795C40E84ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2139748769",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_023",
+              "@GUID": "{EEB12C8C-A019-4317-8156-51CFA8C47218}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2156526356",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_031",
+              "@GUID": "{FF25BA8D-3109-424C-A38B-66115E76B6B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2156526359",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_032",
+              "@GUID": "{05D8CB21-FC33-4191-8B8F-E04522AF15FE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2156526358",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Greet_033",
+              "@GUID": "{B2C46567-1CD6-4016-9780-274C512B44C7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2172988739",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_011",
+              "@GUID": "{9EA46118-ED4C-4190-B5BE-CFFF2AB5058B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2172988736",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_012",
+              "@GUID": "{9EA48C9E-6F9B-44BA-9743-B18C36FEF586}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2172988737",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_013",
+              "@GUID": "{C8DBF0E1-C6D8-49B7-B03A-CAAF75C1B6DE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2156211182",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_021",
+              "@GUID": "{D614136E-CCB2-461E-8C35-15095A0B75E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2156211181",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_022",
+              "@GUID": "{4D3163D9-BCFF-4742-BF76-9DB65731F4C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2156211180",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_023",
+              "@GUID": "{F0BB6484-9CE6-4061-82BC-79C525579095}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2139433597",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_031",
+              "@GUID": "{AF50D70B-459E-4285-8D78-902DE7934DB6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2139433598",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_032",
+              "@GUID": "{2BAB67D0-EB24-440C-B15F-D1E9AB10DF2D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2139433599",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_033",
+              "@GUID": "{061D0183-212A-403C-A4A2-B400C147A54D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1803452887",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_033_001",
+              "@GUID": "{9A2DD892-0CC7-4E2F-85FB-70EC0EBDE5ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1803452884",
+              "@Name": "Play_VO_Character_Nana_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_Interact_033_002",
+              "@GUID": "{BA8EC77A-D8E2-494F-BF0A-36454A8DF949}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1008527410",
+              "@Name": "Play_VO_Character_Nana_System_Favor_PlayerBirthd0ay",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_PlayerBirthd0ay",
+              "@GUID": "{9750D118-E84A-45CD-AD1C-335BD1E0F778}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3639088338",
+              "@Name": "Play_VO_Character_Nana_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_PlayerBirthday",
+              "@GUID": "{AF6E1306-5B33-413F-99FB-B99D8CDDF06D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1553040636",
+              "@Name": "Play_VO_Character_Nana_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Favor_RiderGift_001",
+              "@GUID": "{6C27CD99-1AC3-4E49-B216-EB16480D4ED2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3110159551",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR",
+              "@GUID": "{9EC0BBED-6954-4CD7-8196-014510862C6C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2279520525",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_001",
+              "@GUID": "{6FB821F1-0182-4F93-8D38-89A12E7935C0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2279520526",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_002",
+              "@GUID": "{3F643BF7-28B8-4CA7-B237-AB470F530CBC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2279520527",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_003",
+              "@GUID": "{B3C6017D-4BF1-49A0-861D-1BE78B59B233}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3879490336",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_001",
+              "@GUID": "{EB43C927-22FF-4186-AF21-4D8C0D7A7D14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3879490339",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_002",
+              "@GUID": "{93EE97C6-5974-4473-ADC7-062CAC2FABDB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3879490338",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_003",
+              "@GUID": "{1F2C1A27-34F8-4094-97E8-8ED81A5247FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1923542766",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Narration_Ending",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Narration_Ending",
+              "@GUID": "{3E2DB443-5D08-472A-BEF5-D20E8BDFEBC5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1248520160",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Return_001",
+              "@GUID": "{40D3CC6F-CEEF-473B-9706-E8062D1EEA84}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1248520163",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Return_002",
+              "@GUID": "{722C1953-64EB-4524-B263-40811EEADCA4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1248520162",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Confession_Return_003",
+              "@GUID": "{A628076B-E09F-4442-9C69-0D0E288AB42F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4041256657",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{6BC17775-74E4-45AB-9934-60CA5BE4772D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4041256658",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{5DBD1137-9631-46E6-869C-522F1079C4DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4041256659",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{0BA28CC9-C1D5-44DB-A114-233EE5919250}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2946284404",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{F5D729D7-32CF-4C6D-AA6B-D39A07A227CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2946284407",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{6225ECF4-2D87-4E31-BA82-2A0B32207F5A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2946284406",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{4DC395EE-889E-4F23-BFE6-2122D34FED4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2785400196",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Return_001",
+              "@GUID": "{F40BC683-8560-4BE7-83BE-B8ACF70F4A19}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2785400199",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Return_002",
+              "@GUID": "{A81E8D77-A098-4D4E-90BC-70F89EDF1003}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2785400198",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_ASMR_Return_003",
+              "@GUID": "{1B25B200-2974-48E0-9C4A-DD8AF6A74F27}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2203143725",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_End_001",
+              "@GUID": "{EFE61558-C006-4824-AECD-DF6B8AA6C113}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2203143726",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_End_002",
+              "@GUID": "{EA2C574D-54F9-4222-9432-20F3E2410E5B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2203143727",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_End_003",
+              "@GUID": "{83A8B182-DE0F-49BB-BFE7-A3BD37A8047C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1337516089",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter01_001",
+              "@GUID": "{69E11612-92D9-44ED-B80C-2431284F01BE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1337516090",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter01_002",
+              "@GUID": "{D8D07025-4CA0-4AB4-902D-03256B0B9022}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1337516091",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{0A95C9C0-D594-4289-9529-59334BC230B4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1767309894",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{7CB5DF6A-DD93-4236-8458-FBC9612F10C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1767309893",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{38B67068-0F23-4CCA-83FD-8E367F092E79}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1767309892",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{4A82A8F6-C6C2-4C05-9308-890C02D0EBA9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1767309891",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter02_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter02_004",
+              "@GUID": "{678B4438-1604-40CC-B206-CFDB55F9D504}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1767309890",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter02_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter02_005",
+              "@GUID": "{9FC22EF1-B6CF-4060-9F6D-B577D402AFF4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2622676183",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{0458E0D2-8342-42C6-9C2A-A41464FA7F1A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2622676180",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{68A34426-49C5-4561-9485-4B952DDDC065}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2622676181",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{111D47F0-AE45-4AED-B451-00AB29F79F86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3696273052",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_001",
+              "@GUID": "{049F1E8C-DFB1-41EA-B5E3-B1ACBCB200C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3696273055",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_002",
+              "@GUID": "{56F72110-427C-4424-A796-CE0C7B93498C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3696273054",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_003",
+              "@GUID": "{EA5F8AAC-A50D-4C59-865C-95131F786812}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3696273049",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_004",
+              "@GUID": "{70DBEC9B-3304-45A0-A1B0-7C365CC94103}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3696273048",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_005",
+              "@GUID": "{5930932B-0578-4BF5-BEEC-5BAAE074EEB1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2316904331",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card02_001",
+              "@GUID": "{CC03CA83-4729-4FCA-852F-B01159D5BE43}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2877681146",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Start_001",
+              "@GUID": "{A1295156-2CBC-4872-84EF-CA2828E458C0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2877681145",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Start_002",
+              "@GUID": "{734F74D0-EFAB-4C78-8F90-DC2C824DF8B4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2877681144",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Comp_Start_003",
+              "@GUID": "{E37ACDB0-3684-43A7-B831-E4584DBAA3C7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3725080465",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter01_001",
+              "@GUID": "{704C5995-F45A-4FD0-85CC-F9FA2B08BBB9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3725080466",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter01_002",
+              "@GUID": "{CCCC847D-C884-4F13-B24C-30658D75519E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3725080467",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter01_003",
+              "@GUID": "{8ED53A60-E838-48FC-BEA1-D21D0E756559}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2975018238",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter02_001",
+              "@GUID": "{0EB48545-5228-40E1-BF90-06B1C38556AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2975018237",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter02_002",
+              "@GUID": "{1A1F8327-18B0-40ED-91D8-5C42975811DE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2975018236",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter02_003",
+              "@GUID": "{2532F304-397F-4C99-918C-AA0C4FE4A013}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "289700943",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter03_001",
+              "@GUID": "{BD434085-A793-400B-AA1C-85E7BE9732D9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "289700940",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter03_002",
+              "@GUID": "{B43186D5-A899-42F1-8D8C-A032C4333C33}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "289700941",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Inter03_003",
+              "@GUID": "{32B5EF1D-AD0B-42DA-AE81-55DECA4B458B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3437530671",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_001",
+              "@GUID": "{F3F3F490-19AC-43B2-A35C-3570E79AAD15}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3437530668",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_002",
+              "@GUID": "{471415B5-E14B-4A2E-84AB-CAE3464F03CA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3437530669",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_003",
+              "@GUID": "{65B5AA94-5410-480E-922D-AB89FE4C87E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1802308231",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{EE82CDCA-2FB4-4C33-8EAA-DB4F5852E89F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1161592306",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{89D11B6D-D8C8-44D0-B3E3-07F028884956}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2736031613",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{9CAB1360-49E9-4E14-A853-0C2A4EDC711A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1846520234",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{971ECB59-8DCE-4EBF-8C8B-7841B15E39B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2103612230",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_Date_001",
+              "@GUID": "{3CD365D4-FCDC-4751-AB4C-BDEBBC5D03D7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2103612229",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_Date_002",
+              "@GUID": "{07EE19FC-5C91-42BA-AC08-6BB6DBE3C574}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2103612228",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_Date_003",
+              "@GUID": "{C245359D-D6F7-4D67-8947-1A0C2854105C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "621309789",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{A0A9934D-ECEF-4FD6-926B-83FB940E7D5E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "340506497",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Login",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Login",
+              "@GUID": "{98B2F4FA-A5DF-4A2F-BBAA-528CA5A7694C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1183967254",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Login_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Login_002",
+              "@GUID": "{AEE9259F-EB20-432D-8D3C-ADD581C2CF25}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1654460065",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Promotion_001",
+              "@GUID": "{94C3B8E6-62FF-44DE-861B-2FBF16ED0C75}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1654460066",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Promotion_002",
+              "@GUID": "{2BB5DC41-F343-4975-B096-714EA560FBC9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1654460067",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Promotion_003",
+              "@GUID": "{E6A050B4-6759-43AC-97DB-20D39D05E54E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577248750",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Rand01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Rand01_001",
+              "@GUID": "{9E26F768-FDD2-4BD3-909B-1E64132E37B4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577248749",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Rand01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Rand01_002",
+              "@GUID": "{7A78ECF0-AEE4-47DB-B07A-06E062B110CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577248748",
+              "@Name": "Play_VO_Character_Nana_System_Lobby_Rand01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_Lobby_Rand01_003",
+              "@GUID": "{9AEB8BCF-D10A-4D5F-8BCA-82745574A5D1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401177",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_001",
+              "@GUID": "{FAA8EAFE-2B1F-4FE8-97BA-63C8D3CD6352}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401178",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_002",
+              "@GUID": "{C028DD11-FBEA-493B-83A8-417DA6F2AB54}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401179",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_003",
+              "@GUID": "{1D30953C-2379-485B-BD82-134319366AEB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401180",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_004",
+              "@GUID": "{327339E5-1BFD-49B3-8CCA-D31E19E4067C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401181",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_005",
+              "@GUID": "{B9D2D90E-3A5A-4885-8D31-8676ED3958BA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401182",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_006",
+              "@GUID": "{30916A8D-DB67-4C6F-A438-B31F870513F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401183",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_007",
+              "@GUID": "{4ECCFD21-C52F-4930-99B8-A3AB4D23FF70}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401168",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_008",
+              "@GUID": "{52613E4C-3D07-45A2-8B72-6FA5D2E8C715}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901401169",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_009",
+              "@GUID": "{2CF9EF5D-2AD7-4B87-A80D-1AE7BEF9062E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "918178763",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_010",
+              "@GUID": "{A104C464-4FBB-43F0-AC11-538F8B0692D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "918178762",
+              "@Name": "Play_VO_Character_Nana_System_LoveWord_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_LoveWord_011",
+              "@GUID": "{E8C8958D-09EF-42AB-B113-47329C4B54B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "507728825",
+              "@Name": "Play_VO_Character_Nana_System_PrePare_Stage",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_PrePare_Stage",
+              "@GUID": "{ADED4300-0FDF-4B83-A1F9-70FF85059738}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2326413278",
+              "@Name": "Play_VO_Character_Nana_System_PrePare_Stage_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_PrePare_Stage_002",
+              "@GUID": "{7DEFD0F0-6663-4F27-862D-7499AB1592AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2255206554",
+              "@Name": "Play_VO_Character_Nana_System_PrePare_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_PrePare_Team",
+              "@GUID": "{B1C99C1C-C15C-40BC-AA8A-358BF9CFFD9E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3706498985",
+              "@Name": "Play_VO_Character_Nana_System_PrePare_Team_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Nana_System\\Play_VO_Character_Nana_System_PrePare_Team_002",
+              "@GUID": "{7E1AA4BA-4336-4FC5-A344-22E17E91F40E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1736229822",
+              "@Name": "VO_Character_Nana_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Change_01\\VO_Character_Nana_System_Character_Change_01",
+              "@GUID": "{51BA5099-1C3F-4E91-9955-A2FFA5C263BF}"
+            },
+            {
+              "@Id": "1736229821",
+              "@Name": "VO_Character_Nana_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Change_02\\VO_Character_Nana_System_Character_Change_02",
+              "@GUID": "{8165ABC0-DBE1-4E24-94D9-84BFC9C8D070}"
+            },
+            {
+              "@Id": "1736229820",
+              "@Name": "VO_Character_Nana_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Change_03\\VO_Character_Nana_System_Character_Change_03",
+              "@GUID": "{3F02D953-DCE6-4E04-BAF7-1168AB4E91E7}"
+            },
+            {
+              "@Id": "3235954731",
+              "@Name": "VO_Character_Nana_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_CoreActive_001\\VO_Character_Nana_System_Character_CoreActive_001",
+              "@GUID": "{1015DF80-BD6F-4015-B922-D0DAB535D8C7}"
+            },
+            {
+              "@Id": "3004366288",
+              "@Name": "VO_Character_Nana_System_Character_get_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_get_001\\VO_Character_Nana_System_Character_get_001",
+              "@GUID": "{C0E2C986-62DE-4EA4-8A3B-E0EB9602C6E3}"
+            },
+            {
+              "@Id": "3411438587",
+              "@Name": "VO_Character_Nana_System_Character_get_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_get_B\\VO_Character_Nana_System_Character_get_B",
+              "@GUID": "{58AE5723-86B2-4F4C-99FA-2966EC8663B2}"
+            },
+            {
+              "@Id": "1109546436",
+              "@Name": "VO_Character_Nana_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_get_B_Post\\VO_Character_Nana_System_Character_get_B_Post",
+              "@GUID": "{D2D8DE0B-CEAB-4218-9DA6-7DD60AD9F8B6}"
+            },
+            {
+              "@Id": "3419183713",
+              "@Name": "VO_Character_Nana_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_get_B_Pre\\VO_Character_Nana_System_Character_get_B_Pre",
+              "@GUID": "{E3B4E3D2-3E34-46D0-A4B4-BA68395EFD52}"
+            },
+            {
+              "@Id": "1094324230",
+              "@Name": "VO_Character_Nana_System_Character_Lobbytouch1_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Lobbytouch1_001\\VO_Character_Nana_System_Character_Lobbytouch1_001",
+              "@GUID": "{A49603B7-AF34-4335-9B87-547D74977731}"
+            },
+            {
+              "@Id": "664530425",
+              "@Name": "VO_Character_Nana_System_Character_Lobbytouch2_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Lobbytouch2_001\\VO_Character_Nana_System_Character_Lobbytouch2_001",
+              "@GUID": "{C551C418-CC4C-4074-BCBF-60BDBDE6518A}"
+            },
+            {
+              "@Id": "3753516712",
+              "@Name": "VO_Character_Nana_System_Character_Lobbytouch3_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Lobbytouch3_001\\VO_Character_Nana_System_Character_Lobbytouch3_001",
+              "@GUID": "{23AB6C59-1479-49D2-A9BE-32CB796A6F3C}"
+            },
+            {
+              "@Id": "3411389586",
+              "@Name": "VO_Character_Nana_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_RisingStar_001\\VO_Character_Nana_System_Character_RisingStar_001",
+              "@GUID": "{848F3AA6-8FD0-4B8D-B83A-B3701A91E15A}"
+            },
+            {
+              "@Id": "4161937804",
+              "@Name": "VO_Character_Nana_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Select_001\\VO_Character_Nana_System_Character_Select_001",
+              "@GUID": "{D1D16D7A-AE40-4A24-BE8F-43D9A6E5A175}"
+            },
+            {
+              "@Id": "4161937807",
+              "@Name": "VO_Character_Nana_System_Character_Select_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Select_002\\VO_Character_Nana_System_Character_Select_002",
+              "@GUID": "{7228857A-A10A-47AC-A282-D8E6702C1335}"
+            },
+            {
+              "@Id": "1475024286",
+              "@Name": "VO_Character_Nana_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_UltimateUp_001\\VO_Character_Nana_System_Character_UltimateUp_001",
+              "@GUID": "{268B2929-64DE-4BB2-8DCF-372BD57D9E5E}"
+            },
+            {
+              "@Id": "3982671161",
+              "@Name": "VO_Character_Nana_System_Character_Upgrade1_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Upgrade1_001\\VO_Character_Nana_System_Character_Upgrade1_001",
+              "@GUID": "{1346F347-35ED-4C69-8BA6-A7B7ABFF6966}"
+            },
+            {
+              "@Id": "3982671162",
+              "@Name": "VO_Character_Nana_System_Character_Upgrade1_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Upgrade1_002\\VO_Character_Nana_System_Character_Upgrade1_002",
+              "@GUID": "{884AC54D-E3CE-4308-8A77-14554A9F639B}"
+            },
+            {
+              "@Id": "117497670",
+              "@Name": "VO_Character_Nana_System_Character_Upgrade2_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Upgrade2_001\\VO_Character_Nana_System_Character_Upgrade2_001",
+              "@GUID": "{9EFB0460-99BC-47CC-B4A2-154A351295A8}"
+            },
+            {
+              "@Id": "117497669",
+              "@Name": "VO_Character_Nana_System_Character_Upgrade2_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Upgrade2_002\\VO_Character_Nana_System_Character_Upgrade2_002",
+              "@GUID": "{71211001-FA27-435F-B2F1-F814B6585318}"
+            },
+            {
+              "@Id": "1017444096",
+              "@Name": "VO_Character_Nana_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Character_Upgrade_001\\VO_Character_Nana_System_Character_Upgrade_001",
+              "@GUID": "{743AB409-A2F4-488A-8C07-4280C0657AB2}"
+            },
+            {
+              "@Id": "3844407073",
+              "@Name": "VO_Character_Nana_System_Favor_CharacterBirthd0ay",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_CharacterBirthd0ay\\VO_Character_Nana_System_Favor_CharacterBirthd0ay",
+              "@GUID": "{1A00DA80-92A8-4BB5-A1E2-4B872CCA1BB0}"
+            },
+            {
+              "@Id": "299465439",
+              "@Name": "VO_Character_Nana_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_CharacterBirthday\\VO_Character_Nana_System_Favor_CharacterBirthday",
+              "@GUID": "{9D4B3004-A3D7-4C71-922C-C0F4723261B4}"
+            },
+            {
+              "@Id": "3288990733",
+              "@Name": "VO_Character_Nana_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Gift_001\\VO_Character_Nana_System_Favor_Gift_001",
+              "@GUID": "{57DBEA0B-AF8D-4E84-BC40-B382CCAAF2E0}"
+            },
+            {
+              "@Id": "3292350729",
+              "@Name": "VO_Character_Nana_System_Favor_Gift_001_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Gift_001_001\\VO_Character_Nana_System_Favor_Gift_001_001",
+              "@GUID": "{FBBC5989-CE01-4AF3-AFD3-A30A09949AAB}"
+            },
+            {
+              "@Id": "3292350730",
+              "@Name": "VO_Character_Nana_System_Favor_Gift_001_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Gift_001_002\\VO_Character_Nana_System_Favor_Gift_001_002",
+              "@GUID": "{30F72F47-2D3E-4913-A801-81F17EF16C47}"
+            },
+            {
+              "@Id": "3288990734",
+              "@Name": "VO_Character_Nana_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Gift_002\\VO_Character_Nana_System_Favor_Gift_002",
+              "@GUID": "{E97F4F98-BBF5-459F-A42C-2E21D10F67BD}"
+            },
+            {
+              "@Id": "203364438",
+              "@Name": "VO_Character_Nana_System_Favor_Gift_002_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Gift_002_001\\VO_Character_Nana_System_Favor_Gift_002_001",
+              "@GUID": "{48A25F9D-E678-4C33-AB91-04A5859FC883}"
+            },
+            {
+              "@Id": "203364437",
+              "@Name": "VO_Character_Nana_System_Favor_Gift_002_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Gift_002_002\\VO_Character_Nana_System_Favor_Gift_002_002",
+              "@GUID": "{B58AA5B1-CB79-4F6F-8CD4-867027092E77}"
+            },
+            {
+              "@Id": "3288990735",
+              "@Name": "VO_Character_Nana_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Gift_003\\VO_Character_Nana_System_Favor_Gift_003",
+              "@GUID": "{1EEEBE3E-0DEF-498B-82A2-D7636F05A248}"
+            },
+            {
+              "@Id": "2692331393",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_011\\VO_Character_Nana_System_Favor_Greet_011",
+              "@GUID": "{7AB9B032-55B8-45B8-A835-679D5815A12D}"
+            },
+            {
+              "@Id": "2692331394",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_012\\VO_Character_Nana_System_Favor_Greet_012",
+              "@GUID": "{DCB4CFF0-BE95-4051-A973-179325121B3F}"
+            },
+            {
+              "@Id": "2692331395",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_013\\VO_Character_Nana_System_Favor_Greet_013",
+              "@GUID": "{D9270603-D138-4F20-96B6-A8157482FB2D}"
+            },
+            {
+              "@Id": "2742664280",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_021\\VO_Character_Nana_System_Favor_Greet_021",
+              "@GUID": "{B4D0A198-9FCA-4E28-9B15-8C03BE0A3277}"
+            },
+            {
+              "@Id": "2742664283",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_022\\VO_Character_Nana_System_Favor_Greet_022",
+              "@GUID": "{45E8D5A1-72C0-452B-B881-BA569F14B90B}"
+            },
+            {
+              "@Id": "2742664282",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_023\\VO_Character_Nana_System_Favor_Greet_023",
+              "@GUID": "{8254760A-CBE9-414B-9631-9D708694E255}"
+            },
+            {
+              "@Id": "2725886695",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_031\\VO_Character_Nana_System_Favor_Greet_031",
+              "@GUID": "{0AFF2061-FEBB-4361-86C4-AB700EC70E59}"
+            },
+            {
+              "@Id": "2725886692",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_032\\VO_Character_Nana_System_Favor_Greet_032",
+              "@GUID": "{231D7BD8-E341-468C-8FEC-6A614F41DB21}"
+            },
+            {
+              "@Id": "2725886693",
+              "@Name": "VO_Character_Nana_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Greet_033\\VO_Character_Nana_System_Favor_Greet_033",
+              "@GUID": "{F52C0531-9A79-4809-906D-BC0809D15399}"
+            },
+            {
+              "@Id": "2055178310",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_011\\VO_Character_Nana_System_Favor_Interact_011",
+              "@GUID": "{2209D976-9B9E-4DC1-9FEA-AC458BC1BEC9}"
+            },
+            {
+              "@Id": "2055178309",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_012\\VO_Character_Nana_System_Favor_Interact_012",
+              "@GUID": "{AEF7A7F3-F40E-4157-BCE1-062DD5758360}"
+            },
+            {
+              "@Id": "2055178308",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_013\\VO_Character_Nana_System_Favor_Interact_013",
+              "@GUID": "{B251DDE2-CB93-455B-B357-4069DDD32415}"
+            },
+            {
+              "@Id": "2071956027",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_021\\VO_Character_Nana_System_Favor_Interact_021",
+              "@GUID": "{9A03AD79-9BC1-48A1-8CFA-33234B330302}"
+            },
+            {
+              "@Id": "2071956024",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_022\\VO_Character_Nana_System_Favor_Interact_022",
+              "@GUID": "{E7BB0971-F666-41B6-B5D1-F891313D2610}"
+            },
+            {
+              "@Id": "2071956025",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_023\\VO_Character_Nana_System_Favor_Interact_023",
+              "@GUID": "{EEC99E8F-E35C-4ABD-A09B-DC005DE82A13}"
+            },
+            {
+              "@Id": "2088733612",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_031\\VO_Character_Nana_System_Favor_Interact_031",
+              "@GUID": "{0BC38B4F-6299-434A-8CFE-96F40644EFF6}"
+            },
+            {
+              "@Id": "2088733615",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_032\\VO_Character_Nana_System_Favor_Interact_032",
+              "@GUID": "{C8B2C82D-6EA1-438C-8318-8665A931304D}"
+            },
+            {
+              "@Id": "2088733614",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_033\\VO_Character_Nana_System_Favor_Interact_033",
+              "@GUID": "{0FAFC6C0-BE00-4A76-923B-C2E0BD1CBC38}"
+            },
+            {
+              "@Id": "3553992502",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_033_001\\VO_Character_Nana_System_Favor_Interact_033_001",
+              "@GUID": "{71C43044-7B71-4C70-89CB-1F39182F7AAF}"
+            },
+            {
+              "@Id": "3553992501",
+              "@Name": "VO_Character_Nana_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_Interact_033_002\\VO_Character_Nana_System_Favor_Interact_033_002",
+              "@GUID": "{36151724-E27B-495A-AAA8-BAD76B73F680}"
+            },
+            {
+              "@Id": "3191570729",
+              "@Name": "VO_Character_Nana_System_Favor_PlayerBirthd0ay",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_PlayerBirthd0ay\\VO_Character_Nana_System_Favor_PlayerBirthd0ay",
+              "@GUID": "{11BE539C-BC17-4C6C-BCBD-1BC170817D40}"
+            },
+            {
+              "@Id": "673201559",
+              "@Name": "VO_Character_Nana_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_PlayerBirthday\\VO_Character_Nana_System_Favor_PlayerBirthday",
+              "@GUID": "{4DEC6E20-1100-4597-BD31-04E86F489D73}"
+            },
+            {
+              "@Id": "3635622807",
+              "@Name": "VO_Character_Nana_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Favor_RiderGift_001\\VO_Character_Nana_System_Favor_RiderGift_001",
+              "@GUID": "{A253E5FF-8254-4974-A895-51E20BB452F7}"
+            },
+            {
+              "@Id": "1798488850",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR\\VO_Character_Nana_System_Lobby_ASMR",
+              "@GUID": "{CCFFA18C-38FD-4B2F-AA66-912AB39DD93A}"
+            },
+            {
+              "@Id": "3232401282",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_001\\VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_001",
+              "@GUID": "{52F05550-57D6-42C7-B57F-EDB3A5C10B81}"
+            },
+            {
+              "@Id": "3232401281",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_002\\VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_002",
+              "@GUID": "{2C9C0DAB-669C-4070-86E5-1D8612A7E71F}"
+            },
+            {
+              "@Id": "3232401280",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_003\\VO_Character_Nana_System_Lobby_ASMR_Confession_Inter01_003",
+              "@GUID": "{B0099DBB-4C53-4FA9-8D3F-D849856FED14}"
+            },
+            {
+              "@Id": "1658925891",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_001\\VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_001",
+              "@GUID": "{62DAAA38-2D8B-420A-BE44-C5D8481B0823}"
+            },
+            {
+              "@Id": "1658925888",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_002\\VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_002",
+              "@GUID": "{02BF2DBB-D645-4D76-B5AA-8A4F08D7EE9A}"
+            },
+            {
+              "@Id": "1658925889",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_003\\VO_Character_Nana_System_Lobby_ASMR_Confession_Intro_003",
+              "@GUID": "{27E179C5-E0AB-4E5B-A081-E442E01BD8E0}"
+            },
+            {
+              "@Id": "2013741979",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Narration_Ending",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Narration_Ending\\VO_Character_Nana_System_Lobby_ASMR_Confession_Narration_Ending",
+              "@GUID": "{4A69E643-B17B-405C-938B-97FFAE0D480B}"
+            },
+            {
+              "@Id": "3119243737",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Return_001\\VO_Character_Nana_System_Lobby_ASMR_Confession_Return_001",
+              "@GUID": "{B111BBE5-4F3E-4A83-95AE-A364665FCAFF}"
+            },
+            {
+              "@Id": "3119243738",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Return_002\\VO_Character_Nana_System_Lobby_ASMR_Confession_Return_002",
+              "@GUID": "{472571A5-E017-4251-8B0C-8A98FDC5BF73}"
+            },
+            {
+              "@Id": "3119243739",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Confession_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Confession_Return_003\\VO_Character_Nana_System_Lobby_ASMR_Confession_Return_003",
+              "@GUID": "{EE377B5D-6726-4786-8EFD-411320380F60}"
+            },
+            {
+              "@Id": "2199066268",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Inter01_001\\VO_Character_Nana_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{4D0BB89D-7DB4-4E9C-AC5F-864F25C4D460}"
+            },
+            {
+              "@Id": "2199066271",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Inter01_002\\VO_Character_Nana_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{FDF03225-4400-4798-8725-58307F6EBA03}"
+            },
+            {
+              "@Id": "2199066270",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Inter01_003\\VO_Character_Nana_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{9E2E96E6-4163-496F-B1EA-7F38BDE73BBE}"
+            },
+            {
+              "@Id": "3103607913",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Intro_001\\VO_Character_Nana_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{46821D68-F3D0-4C73-9EB8-869A6ACF3777}"
+            },
+            {
+              "@Id": "3103607914",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Intro_002\\VO_Character_Nana_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{B54574C5-E80C-48C9-BCA1-194F0D7ABED7}"
+            },
+            {
+              "@Id": "3103607915",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Intro_003\\VO_Character_Nana_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{C0FC2C9B-41E5-4F17-9A03-EAFBF99C340F}"
+            },
+            {
+              "@Id": "1777996787",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Return_001\\VO_Character_Nana_System_Lobby_ASMR_Return_001",
+              "@GUID": "{A24583F2-90F3-4B5B-8B39-670A3443FAE3}"
+            },
+            {
+              "@Id": "1777996784",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Return_002\\VO_Character_Nana_System_Lobby_ASMR_Return_002",
+              "@GUID": "{7713C6A3-98BF-4D95-ABD7-EDBA30792692}"
+            },
+            {
+              "@Id": "1777996785",
+              "@Name": "VO_Character_Nana_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_ASMR_Return_003\\VO_Character_Nana_System_Lobby_ASMR_Return_003",
+              "@GUID": "{4CDAFB40-2729-4B43-8487-73857E1AC5E2}"
+            },
+            {
+              "@Id": "1125195408",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_End_001\\VO_Character_Nana_System_Lobby_Comp_End_001",
+              "@GUID": "{074707B9-0B94-4AB4-A8C6-88DA4837FFDC}"
+            },
+            {
+              "@Id": "1125195411",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_End_002\\VO_Character_Nana_System_Lobby_Comp_End_002",
+              "@GUID": "{E5B995DC-9E23-41DE-B8A7-BA7AB0B80026}"
+            },
+            {
+              "@Id": "1125195410",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_End_003\\VO_Character_Nana_System_Lobby_Comp_End_003",
+              "@GUID": "{5A2904F2-D03C-43AE-8B10-8908D34DFA03}"
+            },
+            {
+              "@Id": "1854593360",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter01_001\\VO_Character_Nana_System_Lobby_Comp_Inter01_001",
+              "@GUID": "{1548BD81-1095-448A-B979-79D769EDD47C}"
+            },
+            {
+              "@Id": "1854593363",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter01_002\\VO_Character_Nana_System_Lobby_Comp_Inter01_002",
+              "@GUID": "{66C0CBE2-9700-40A0-A379-B5DD68139D6B}"
+            },
+            {
+              "@Id": "1854593362",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter01_003\\VO_Character_Nana_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{B6E7E267-EF69-4CEA-A38F-622CC20EBEB2}"
+            },
+            {
+              "@Id": "50767199",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter02_001\\VO_Character_Nana_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{156A6665-E172-4817-8F3A-22A541996260}"
+            },
+            {
+              "@Id": "50767196",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter02_002\\VO_Character_Nana_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{414F2544-EB16-408A-A888-6C4799781C26}"
+            },
+            {
+              "@Id": "50767197",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter02_003\\VO_Character_Nana_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{BD0C54E3-EAEA-43C7-A49B-154313D840E8}"
+            },
+            {
+              "@Id": "50767194",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter02_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter02_004\\VO_Character_Nana_System_Lobby_Comp_Inter02_004",
+              "@GUID": "{FB5494D4-A493-4FA6-BA2C-B9A5CE415BC9}"
+            },
+            {
+              "@Id": "50767195",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter02_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter02_005\\VO_Character_Nana_System_Lobby_Comp_Inter02_005",
+              "@GUID": "{2546BAF8-219A-4D88-9934-20F136A3908F}"
+            },
+            {
+              "@Id": "3915940558",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter03_001\\VO_Character_Nana_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{3FA3631C-4891-46D4-BA57-BC7B611437CB}"
+            },
+            {
+              "@Id": "3915940557",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter03_002\\VO_Character_Nana_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{9186DF5A-09A7-4474-A885-28E7B1938B29}"
+            },
+            {
+              "@Id": "3915940556",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter03_003\\VO_Character_Nana_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{497BBF77-695E-4D37-8623-E4C03D81D3FE}"
+            },
+            {
+              "@Id": "1509557715",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter_Card01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_001\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_001",
+              "@GUID": "{E607F84B-CA74-4BD9-85FF-8280F86E03C1}"
+            },
+            {
+              "@Id": "1509557712",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter_Card01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_002\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_002",
+              "@GUID": "{A872592D-DC9E-454D-9D1B-E162B63168C3}"
+            },
+            {
+              "@Id": "1509557713",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter_Card01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_003\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_003",
+              "@GUID": "{AA59B450-009B-4B8F-9D10-BC4F645B10F0}"
+            },
+            {
+              "@Id": "1509557718",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter_Card01_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_004\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_004",
+              "@GUID": "{397CB49B-19AE-4AE6-B865-CC3BE4CB3E12}"
+            },
+            {
+              "@Id": "1509557719",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter_Card01_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_005\\VO_Character_Nana_System_Lobby_Comp_Inter_Card01_005",
+              "@GUID": "{A1A1EB4C-8802-47E5-ABEB-A49A69881D37}"
+            },
+            {
+              "@Id": "3861725124",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Inter_Card02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Inter_Card02_001\\VO_Character_Nana_System_Lobby_Comp_Inter_Card02_001",
+              "@GUID": "{35E255E0-EE38-4A71-8CC4-0E3577CCBF63}"
+            },
+            {
+              "@Id": "840262607",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Start_001\\VO_Character_Nana_System_Lobby_Comp_Start_001",
+              "@GUID": "{3D1AAB96-6843-494C-86B4-02FB11562916}"
+            },
+            {
+              "@Id": "840262604",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Start_002\\VO_Character_Nana_System_Lobby_Comp_Start_002",
+              "@GUID": "{DDB17DB1-E24E-40BD-84C7-3725F8DAECB6}"
+            },
+            {
+              "@Id": "840262605",
+              "@Name": "VO_Character_Nana_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Comp_Start_003\\VO_Character_Nana_System_Lobby_Comp_Start_003",
+              "@GUID": "{CBCFDB55-1BE3-4440-9FE9-F01E1AF1CB77}"
+            },
+            {
+              "@Id": "1587043514",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter01_001\\VO_Character_Nana_System_Lobby_Inter01_001",
+              "@GUID": "{8C8A73B6-2327-4CD8-A4C6-D2906DEE7B9F}"
+            },
+            {
+              "@Id": "1587043513",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter01_002\\VO_Character_Nana_System_Lobby_Inter01_002",
+              "@GUID": "{ADED92B0-B742-43BC-9E4E-1F32464CA0E2}"
+            },
+            {
+              "@Id": "1587043512",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter01_003\\VO_Character_Nana_System_Lobby_Inter01_003",
+              "@GUID": "{4619A69C-5C25-4685-BCD9-D8B5D88D0D7C}"
+            },
+            {
+              "@Id": "3289116109",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter02_001\\VO_Character_Nana_System_Lobby_Inter02_001",
+              "@GUID": "{08735B2B-88FE-4DA8-BB45-BF82F998A2A8}"
+            },
+            {
+              "@Id": "3289116110",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter02_002\\VO_Character_Nana_System_Lobby_Inter02_002",
+              "@GUID": "{55DE1FBE-1D0F-4B89-BCDB-9BEDD8B3862E}"
+            },
+            {
+              "@Id": "3289116111",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter02_003\\VO_Character_Nana_System_Lobby_Inter02_003",
+              "@GUID": "{EF4FD0B0-D483-4C36-8FBD-9DE49FE93B35}"
+            },
+            {
+              "@Id": "2216349852",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter03_001\\VO_Character_Nana_System_Lobby_Inter03_001",
+              "@GUID": "{6716F355-E187-471C-9681-B70482242E3E}"
+            },
+            {
+              "@Id": "2216349855",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter03_002\\VO_Character_Nana_System_Lobby_Inter03_002",
+              "@GUID": "{DE81EC73-B0B8-40E1-83D8-23A6BE11D88A}"
+            },
+            {
+              "@Id": "2216349854",
+              "@Name": "VO_Character_Nana_System_Lobby_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Inter03_003\\VO_Character_Nana_System_Lobby_Inter03_003",
+              "@GUID": "{086B1565-6A41-4E17-9BB7-076637C5B7A2}"
+            },
+            {
+              "@Id": "3285795514",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_001\\VO_Character_Nana_System_Lobby_Invitation_001",
+              "@GUID": "{B8875DF2-1BCF-42D2-9A9F-9581FFCC7EFD}"
+            },
+            {
+              "@Id": "3285795513",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_002\\VO_Character_Nana_System_Lobby_Invitation_002",
+              "@GUID": "{2208FBB1-ED04-41CD-A86E-29EB959A9D9C}"
+            },
+            {
+              "@Id": "3285795512",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_003\\VO_Character_Nana_System_Lobby_Invitation_003",
+              "@GUID": "{F2D017FA-17DC-4BA2-9210-4E166F0F5479}"
+            },
+            {
+              "@Id": "936083156",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_Comp_001\\VO_Character_Nana_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{88E12129-8A9A-4225-A466-9E026F290103}"
+            },
+            {
+              "@Id": "771790779",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Nana_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{5C12307F-8303-4B5B-B4DC-79709BB8083C}"
+            },
+            {
+              "@Id": "999884500",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Nana_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{80C4248C-AA87-4841-A32F-738BAC2F43E3}"
+            },
+            {
+              "@Id": "791905751",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Nana_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{4F32C399-C6E7-415A-9CCD-691BAF511EB9}"
+            },
+            {
+              "@Id": "2538580377",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_Date_001\\VO_Character_Nana_System_Lobby_Invitation_Date_001",
+              "@GUID": "{9DF9E23B-78A5-4188-8150-0645F6F0EDA7}"
+            },
+            {
+              "@Id": "2538580378",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_Date_002\\VO_Character_Nana_System_Lobby_Invitation_Date_002",
+              "@GUID": "{720DA14E-2C3F-4E32-A21E-76A3038F0951}"
+            },
+            {
+              "@Id": "2538580379",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_Date_003\\VO_Character_Nana_System_Lobby_Invitation_Date_003",
+              "@GUID": "{FF3F100F-54BD-444B-BA27-ACE1F2999EA4}"
+            },
+            {
+              "@Id": "3742919176",
+              "@Name": "VO_Character_Nana_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Invitation_Greet_001\\VO_Character_Nana_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{5720251D-61CF-430C-8057-3C3C6C670719}"
+            },
+            {
+              "@Id": "3082969478",
+              "@Name": "VO_Character_Nana_System_Lobby_Login",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Login\\VO_Character_Nana_System_Lobby_Login",
+              "@GUID": "{168ADBDC-8A78-488A-A409-18D73B489E78}"
+            },
+            {
+              "@Id": "149532221",
+              "@Name": "VO_Character_Nana_System_Lobby_Login_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Login_002\\VO_Character_Nana_System_Lobby_Login_002",
+              "@GUID": "{6528893E-17A8-4533-8354-F3FEA7F4CCDC}"
+            },
+            {
+              "@Id": "859978870",
+              "@Name": "VO_Character_Nana_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Promotion_001\\VO_Character_Nana_System_Lobby_Promotion_001",
+              "@GUID": "{BD40CB43-A07B-4190-BF81-A58ECBF8094A}"
+            },
+            {
+              "@Id": "859978869",
+              "@Name": "VO_Character_Nana_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Promotion_002\\VO_Character_Nana_System_Lobby_Promotion_002",
+              "@GUID": "{C6246C90-1461-409D-B3EF-DFD088F49C24}"
+            },
+            {
+              "@Id": "859978868",
+              "@Name": "VO_Character_Nana_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Promotion_003\\VO_Character_Nana_System_Lobby_Promotion_003",
+              "@GUID": "{E59E4860-246C-4081-9F1D-1F46820E8DC7}"
+            },
+            {
+              "@Id": "2171406419",
+              "@Name": "VO_Character_Nana_System_Lobby_Rand01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Rand01_001\\VO_Character_Nana_System_Lobby_Rand01_001",
+              "@GUID": "{4596C15C-F916-4DD4-8C41-8CFDFA4E7D9A}"
+            },
+            {
+              "@Id": "2171406416",
+              "@Name": "VO_Character_Nana_System_Lobby_Rand01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Rand01_002\\VO_Character_Nana_System_Lobby_Rand01_002",
+              "@GUID": "{5C856A2A-F6E2-4F41-B69F-E08995BA56EB}"
+            },
+            {
+              "@Id": "2171406417",
+              "@Name": "VO_Character_Nana_System_Lobby_Rand01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_Lobby_Rand01_003\\VO_Character_Nana_System_Lobby_Rand01_003",
+              "@GUID": "{B58DD5F3-0AD1-4A76-B388-BD5C044F16DE}"
+            },
+            {
+              "@Id": "695512692",
+              "@Name": "VO_Character_Nana_System_LoveWord_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_001\\VO_Character_Nana_System_LoveWord_001",
+              "@GUID": "{2DC74259-1BDD-42C0-8F9B-36B2659B5275}"
+            },
+            {
+              "@Id": "695512695",
+              "@Name": "VO_Character_Nana_System_LoveWord_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_002\\VO_Character_Nana_System_LoveWord_002",
+              "@GUID": "{57B43256-9835-4F45-8697-BF756023D744}"
+            },
+            {
+              "@Id": "695512694",
+              "@Name": "VO_Character_Nana_System_LoveWord_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_003\\VO_Character_Nana_System_LoveWord_003",
+              "@GUID": "{CC487946-B976-4DA1-8699-EE48632C0509}"
+            },
+            {
+              "@Id": "695512689",
+              "@Name": "VO_Character_Nana_System_LoveWord_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_004\\VO_Character_Nana_System_LoveWord_004",
+              "@GUID": "{8FBEF7F6-880C-468E-AC8C-306CA4545741}"
+            },
+            {
+              "@Id": "695512688",
+              "@Name": "VO_Character_Nana_System_LoveWord_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_005\\VO_Character_Nana_System_LoveWord_005",
+              "@GUID": "{DC830449-5607-4EF0-AF74-1E9F6CD1EB17}"
+            },
+            {
+              "@Id": "695512691",
+              "@Name": "VO_Character_Nana_System_LoveWord_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_006\\VO_Character_Nana_System_LoveWord_006",
+              "@GUID": "{AE8F1525-11A0-404B-B4A4-26A90FE29424}"
+            },
+            {
+              "@Id": "695512690",
+              "@Name": "VO_Character_Nana_System_LoveWord_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_007\\VO_Character_Nana_System_LoveWord_007",
+              "@GUID": "{D6B608C7-4972-47B5-8D6A-4DF0C4CBA75E}"
+            },
+            {
+              "@Id": "695512701",
+              "@Name": "VO_Character_Nana_System_LoveWord_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_008\\VO_Character_Nana_System_LoveWord_008",
+              "@GUID": "{40CB30A3-3C95-491F-A85E-22B07ED42062}"
+            },
+            {
+              "@Id": "695512700",
+              "@Name": "VO_Character_Nana_System_LoveWord_009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_009\\VO_Character_Nana_System_LoveWord_009",
+              "@GUID": "{589817B3-4FC7-4497-BBC6-1105AE5A5E8D}"
+            },
+            {
+              "@Id": "678734978",
+              "@Name": "VO_Character_Nana_System_LoveWord_010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_010\\VO_Character_Nana_System_LoveWord_010",
+              "@GUID": "{578F1FEE-D07F-469C-A3AA-345B42BE9FF9}"
+            },
+            {
+              "@Id": "678734979",
+              "@Name": "VO_Character_Nana_System_LoveWord_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_LoveWord_011\\VO_Character_Nana_System_LoveWord_011",
+              "@GUID": "{04F12C3B-2629-4BF2-99D8-8C39121AF249}"
+            },
+            {
+              "@Id": "3911189478",
+              "@Name": "VO_Character_Nana_System_PrePare_Stage",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_PrePare_Stage\\VO_Character_Nana_System_PrePare_Stage",
+              "@GUID": "{FA9DF997-8A64-4DC1-9442-16E56B4A4DD1}"
+            },
+            {
+              "@Id": "1985119837",
+              "@Name": "VO_Character_Nana_System_PrePare_Stage_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_PrePare_Stage_002\\VO_Character_Nana_System_PrePare_Stage_002",
+              "@GUID": "{1DFF3D0A-89AD-4B00-861C-D7461F9D152A}"
+            },
+            {
+              "@Id": "3893623047",
+              "@Name": "VO_Character_Nana_System_PrePare_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_PrePare_Team\\VO_Character_Nana_System_PrePare_Team",
+              "@GUID": "{E3F7C1D0-7DC5-4991-B001-8DCAC694EE08}"
+            },
+            {
+              "@Id": "2739001356",
+              "@Name": "VO_Character_Nana_System_PrePare_Team_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Nana_System\\VO_Character_Nana_System\\VO_Character_Nana_System_PrePare_Team_002\\VO_Character_Nana_System_PrePare_Team_002",
+              "@GUID": "{1BC2BA5F-5420-4CF7-AD31-93E2935DED4E}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

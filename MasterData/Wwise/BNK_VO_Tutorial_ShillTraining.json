@@ -1,0 +1,86 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1007663226",
+        "@GUID": "{4EED99BA-A900-4A1C-9A6C-50FC6D5B85F1}",
+        "@Language": "SFX",
+        "@Hash": "633553930",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ShillTraining\\BNK_VO_Tutorial_ShillTraining",
+        "ShortName": "BNK_VO_Tutorial_ShillTraining",
+        "Path": "BNK_VO_Tutorial_ShillTraining.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1166051535",
+              "@Name": "Play_VO_Tutorial_ShillTraining_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ShillTraining\\Play_VO_Tutorial_ShillTraining_001_Kyre",
+              "@GUID": "{29DC6F8D-A52E-486C-9BAA-66BD3FCD340A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "711341550",
+              "@Name": "Play_VO_Tutorial_ShillTraining_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ShillTraining\\Play_VO_Tutorial_ShillTraining_002_Kyre",
+              "@GUID": "{59FB60A5-5ABF-4FA3-8B89-5FE36D4E18A0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4179963721",
+              "@Name": "Play_VO_Tutorial_ShillTraining_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ShillTraining\\Play_VO_Tutorial_ShillTraining_003_Kyre",
+              "@GUID": "{2065390D-D4FF-4CA6-A0F5-6AF213FBA4B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2589381688",
+              "@Name": "Play_VO_Tutorial_ShillTraining_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ShillTraining\\Play_VO_Tutorial_ShillTraining_004_Kyre",
+              "@GUID": "{830F5126-9872-4F02-8435-2841D6BEA59E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2453085360",
+              "@Name": "VO_Tutorial_ShillTraining_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ShillTraining\\VO_Tutorial_ShillTraining\\VO_Tutorial_ShillTraining_001_Kyre\\VO_Tutorial_ShillTraining_001_Kyre",
+              "@GUID": "{0E6A03EF-F33E-41B9-98F6-D151BC845219}"
+            },
+            {
+              "@Id": "3136997965",
+              "@Name": "VO_Tutorial_ShillTraining_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ShillTraining\\VO_Tutorial_ShillTraining\\VO_Tutorial_ShillTraining_002_Kyre\\VO_Tutorial_ShillTraining_002_Kyre",
+              "@GUID": "{2930F63B-8C0A-49FC-9A36-E20D53EA8F7B}"
+            },
+            {
+              "@Id": "3544794786",
+              "@Name": "VO_Tutorial_ShillTraining_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ShillTraining\\VO_Tutorial_ShillTraining\\VO_Tutorial_ShillTraining_003_Kyre\\VO_Tutorial_ShillTraining_003_Kyre",
+              "@GUID": "{C62ED1DB-5018-458A-A7F0-C582BAA159F2}"
+            },
+            {
+              "@Id": "2976524711",
+              "@Name": "VO_Tutorial_ShillTraining_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ShillTraining\\VO_Tutorial_ShillTraining\\VO_Tutorial_ShillTraining_004_Kyre\\VO_Tutorial_ShillTraining_004_Kyre",
+              "@GUID": "{7A30EA8D-6D9E-49C2-8661-DDC313282B81}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

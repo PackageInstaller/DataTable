@@ -1,0 +1,530 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2954191746",
+        "@GUID": "{B1F9D850-29F4-4BA7-BC04-DA65E69E906E}",
+        "@Language": "SFX",
+        "@Hash": "1866783992",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Shikibu",
+        "ShortName": "SFX_System_Character_Shikibu",
+        "Path": "SFX_System_Character_Shikibu.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "726521103",
+              "@Name": "Play_SFX_System_Shikibu_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Gacha_Click",
+              "@GUID": "{71EAB497-B711-48BA-98EB-6C0EA3C5EE3B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.87925",
+              "@DurationMax": "1.87925",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "674881802",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2835869999",
+              "@Name": "Play_SFX_System_Shikibu_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Gacha_Post",
+              "@GUID": "{ABD604FA-634D-47F1-8BA8-E547333A40F9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.030938",
+              "@DurationMax": "7.030938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "345895187",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1667192364",
+              "@Name": "Play_SFX_System_Shikibu_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Gacha_Pre",
+              "@GUID": "{E3CD6EC3-0DC3-4C30-ABE4-766EA60CA1B5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.364959",
+              "@DurationMax": "9.364959",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "537558908",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2791412076",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_CharacterSelect",
+              "@GUID": "{ECC545C6-7A9F-47AD-B64C-17B25ED2D276}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.713833",
+              "@DurationMax": "5.713833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "633814962",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Shikibu_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Shikibu_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "658055509",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Motorshow_1",
+              "@GUID": "{8AADDD03-A7CC-4D71-A243-90B966BE1449}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.768322",
+              "@DurationMax": "6.768322",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "491311749",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Motorshow_1_0C3439A5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "658055510",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Motorshow_2",
+              "@GUID": "{2EA32C81-5FCC-4993-B3F0-BA05636A9749}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.814316",
+              "@DurationMax": "6.814316",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "901198928",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Motorshow_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Motorshow_2_3E73BEC8.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "822988743",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Motorshow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Motorshow_SpecialIdle",
+              "@GUID": "{457EEE5F-2B95-48D3-81BA-E698CDC3D026}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.414007",
+              "@DurationMax": "6.414007",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "931393434",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Motorshow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Motorshow_SpecialIdle_EACD7630.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1138884786",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_1",
+              "@GUID": "{A97EC7DA-6E02-49C5-AF19-1603CC406AFE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.73875",
+              "@DurationMax": "2.73875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "895814321",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Shikibu_Lobby_Overview_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Shikibu_Lobby_Overview_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "745237881",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_1_2",
+              "@GUID": "{7352B274-6DE3-4AD3-A396-2C0E76CCF3A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.114667",
+              "@DurationMax": "3.114667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "410633134",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_1_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_1_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "745237887",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_1_4",
+              "@GUID": "{9A9A00B7-353E-475A-A079-C10CE04E239B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.2465",
+              "@DurationMax": "5.2465",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "325973903",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1138884785",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_2",
+              "@GUID": "{8BD75D2E-0AA7-47C5-93AA-E62947BD760A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.52175",
+              "@DurationMax": "2.52175",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "534270398",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Shikibu_Lobby_Overview_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Shikibu_Lobby_Overview_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "745090693",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_2_1",
+              "@GUID": "{22A0F914-A37A-4A11-84A3-1ABBBFE01E74}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.473579",
+              "@DurationMax": "3.473579",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "856503498",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_2_1_A946F675.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "745090695",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_2_3",
+              "@GUID": "{95ACFF6A-2D02-4A85-A9AB-FE27AA1993C4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.049438",
+              "@DurationMax": "3.049438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "572039895",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_2_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1138884784",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_3",
+              "@GUID": "{711B5D39-B1A7-45B0-BED7-85E50EEA037B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.73675",
+              "@DurationMax": "2.73675",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "459278850",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Shikibu_Lobby_Overview_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Shikibu_Lobby_Overview_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3966143340",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_3_1",
+              "@GUID": "{01119D1E-8ADE-4D4C-88D7-B159EF972F15}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.401583",
+              "@DurationMax": "2.401583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "581644183",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3966143343",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_3_2",
+              "@GUID": "{0BC13BC8-A8E8-4AD1-9626-28E23765FC15}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.39325",
+              "@DurationMax": "2.39325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "969008839",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_3_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_3_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1138884791",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_4",
+              "@GUID": "{3F7288E0-5539-4DF3-A545-674C7A23203E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.6635",
+              "@DurationMax": "2.6635",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "68802258",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Shikibu_Lobby_Overview_4.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Shikibu_Lobby_Overview_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1138884790",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_5",
+              "@GUID": "{0C1EE55E-B300-4836-BC66-BCFA0A9CDB29}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.760583",
+              "@DurationMax": "2.760583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1005155038",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Shikibu_Lobby_Overview_5.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Shikibu_Lobby_Overview_5_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1138884789",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_6",
+              "@GUID": "{57099DEF-6D25-46D3-B79B-64E6BCB8FC7E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.776",
+              "@DurationMax": "2.776",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "18158609",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Shikibu_Lobby_Overview_6.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Shikibu_Lobby_Overview_6_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1138884788",
+              "@Name": "Play_SFX_System_Shikibu_Lobby_Overview_7",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Shikibu\\Play_SFX_System_Shikibu_Lobby_Overview_7",
+              "@GUID": "{6F88B1D5-4DDF-476F-8CE0-B16ECC2D9629}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.397896",
+              "@DurationMax": "3.397896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "145776885",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Shikibu_Lobby_Overview_7.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Shikibu_Lobby_Overview_7_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

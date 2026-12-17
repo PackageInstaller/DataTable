@@ -1,0 +1,136 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Riyuko_Low.BP_Vehicle_Riyuko_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Riyuko_Low_Display.BP_Vehicle_Riyuko_Low_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T17/Model/SK_T17_Ctrl.SK_T17_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T17/Model/SK_T17_Classic.SK_T17_Classic",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "VehicleGeneralNiagaraConfigs": "/Game/SMG/Art/Effect/Vehicle/UpLevel/NS_Motor_UpLevel_001.NS_Motor_UpLevel_001",
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Classic.AM_Riyuko_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Classic.AM_Riyuko_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.1e-05,
+      -1.613998,
+      -0.822109
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -0.013519,
+      1.272934,
+      5.05677
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -25.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -40.0,
+    10.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Riyuko_Low.T_Dynamic_Motor_Riyuko_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Riyuko_Low.T_Dynamic_GachaMotor_S_Riyuko_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -70.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      30.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      10.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Riyuko_AllAttack_VFX.LS_Riyuko_AllAttack_VFX"
+}

@@ -1,0 +1,47 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGLevelEventSettings",
+  "count": 2,
+  "rows": {
+    "1": {
+      "EventID": 1,
+      "bDisable": false,
+      "WaveIndex": -1,
+      "Group": 0,
+      "DelayTime": 0.0,
+      "ActionType": "ESMGEventActionType::MissionStart",
+      "EventParam_0": "",
+      "EventParam_1": "",
+      "EventParam_2": "",
+      "EventParam_3": "",
+      "EventParam_4": "",
+      "EventParam_5": "",
+      "EventParam_6": "",
+      "EventParam_7": "",
+      "EventParam_8": "",
+      "EventParam_9": "",
+      "EventParam_10": "",
+      "EventParam_11": ""
+    },
+    "2": {
+      "EventID": 2,
+      "bDisable": false,
+      "WaveIndex": -1,
+      "Group": 0,
+      "DelayTime": 0.0,
+      "ActionType": "ESMGEventActionType::SpawnEnemy",
+      "EventParam_0": "9901",
+      "EventParam_1": "X=0, Y=0, Z=0",
+      "EventParam_2": "1",
+      "EventParam_3": "0.5",
+      "EventParam_4": "0",
+      "EventParam_5": "1",
+      "EventParam_6": "0",
+      "EventParam_7": "",
+      "EventParam_8": "",
+      "EventParam_9": "",
+      "EventParam_10": "",
+      "EventParam_11": ""
+    }
+  }
+}

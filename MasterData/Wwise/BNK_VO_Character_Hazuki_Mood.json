@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3284271803",
+        "@GUID": "{3727B7FA-1BEE-4388-A4FA-3270AB5C601B}",
+        "@Language": "SFX",
+        "@Hash": "3407075940",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\BNK_VO_Character_Hazuki_Mood",
+        "ShortName": "BNK_VO_Character_Hazuki_Mood",
+        "Path": "BNK_VO_Character_Hazuki_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2660237854",
+              "@Name": "Play_VO_Character_Hazuki_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_But",
+              "@GUID": "{2237201B-693D-4CCB-B81D-80C7A2376CB0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2458906595",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Bye",
+              "@GUID": "{CCEAB85F-154C-4BCA-8745-4E4CAAEEE1F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4116576467",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Comfort",
+              "@GUID": "{4A1141CD-5D83-48DA-92AE-ACF2AEC54737}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2592980477",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Cuz",
+              "@GUID": "{F4848DB8-A164-452A-B8BB-3FFD82383F0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3790745446",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Echo",
+              "@GUID": "{4EC77B99-C063-4D09-9A2C-14D1F1353505}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "920120624",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Guess",
+              "@GUID": "{C4863134-23A1-4BAE-B9C3-0DCC7CDC819A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1540936195",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Hello_A",
+              "@GUID": "{CC35A612-332E-4FCB-B1BF-B821C82335B9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1540936192",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Hello_B",
+              "@GUID": "{9A923E73-A0F1-46E6-B7E5-94B2749B2648}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2235116836",
+              "@Name": "Play_VO_Character_Hazuki_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_HowAbout",
+              "@GUID": "{F5E66E69-FEBA-4EE0-A7B1-50C8AF1E2DB4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3288574264",
+              "@Name": "Play_VO_Character_Hazuki_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_LookThis_A",
+              "@GUID": "{7594AD26-A20E-4DA0-8912-8F672C2E9861}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3288574267",
+              "@Name": "Play_VO_Character_Hazuki_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_LookThis_B",
+              "@GUID": "{E4A12029-CEF2-47D9-9967-9394FC073FF2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4126957441",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Nani_A",
+              "@GUID": "{21A01F48-B634-4B70-B311-61BA86EC2345}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4126957442",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Nani_B",
+              "@GUID": "{ED674F8C-B15A-4A45-846E-458D508AB781}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2825754720",
+              "@Name": "Play_VO_Character_Hazuki_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_No",
+              "@GUID": "{EADB6118-E62C-4B5A-AF47-BF203B8E7BE6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2223431511",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Now",
+              "@GUID": "{2CEB8151-2CC3-4D5A-923F-0821009DE1F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2808976919",
+              "@Name": "Play_VO_Character_Hazuki_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_OK",
+              "@GUID": "{40A73D46-1EC2-404F-B2DF-2E0E5FD7B677}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1869117049",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Past_A",
+              "@GUID": "{28BC74AA-0273-445D-B7FD-70DCC276F725}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1869117050",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Past_B",
+              "@GUID": "{56DC27E6-ACFB-4B44-869C-44AFE69BA495}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2607645687",
+              "@Name": "Play_VO_Character_Hazuki_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_So",
+              "@GUID": "{42E50EBD-4970-475B-B263-512A48078E7F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2143067991",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Soga",
+              "@GUID": "{F58D2A8C-5AD5-4965-B8E6-0E188831BEB9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "328305835",
+              "@Name": "Play_VO_Character_Hazuki_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_What",
+              "@GUID": "{0EE2E1AB-5060-4525-B7FD-F4422E45F076}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2119661322",
+              "@Name": "Play_VO_Character_Hazuki_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\Play_VO_Character_Hazuki_Mood_Yes",
+              "@GUID": "{1A5A4D81-4CB3-41BB-8A22-028454CFE5CC}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3834724773",
+              "@Name": "VO_Character_Hazuki_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_But\\VO_Character_Hazuki_Mood_But",
+              "@GUID": "{C3F5BC5D-0C70-4186-BCAE-540B3493EFFB}"
+            },
+            {
+              "@Id": "3767614432",
+              "@Name": "VO_Character_Hazuki_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Bye\\VO_Character_Hazuki_Mood_Bye",
+              "@GUID": "{6DD75289-6A1F-4125-96EC-9B834A0CE265}"
+            },
+            {
+              "@Id": "2601040340",
+              "@Name": "VO_Character_Hazuki_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Comfort\\VO_Character_Hazuki_Mood_Comfort",
+              "@GUID": "{61EEDC8D-9902-4523-9E1B-79D983ADCB3E}"
+            },
+            {
+              "@Id": "3499422614",
+              "@Name": "VO_Character_Hazuki_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Cuz\\VO_Character_Hazuki_Mood_Cuz",
+              "@GUID": "{97845200-0C22-4E15-AD89-4FDE70540422}"
+            },
+            {
+              "@Id": "3619927763",
+              "@Name": "VO_Character_Hazuki_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Echo\\VO_Character_Hazuki_Mood_Echo",
+              "@GUID": "{418F9046-010C-47A1-A2DE-643D2EB2BEFF}"
+            },
+            {
+              "@Id": "4184802255",
+              "@Name": "VO_Character_Hazuki_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Guess\\VO_Character_Hazuki_Mood_Guess",
+              "@GUID": "{C6FE0B00-AE86-4179-BC82-C0304EB4B284}"
+            },
+            {
+              "@Id": "3848382460",
+              "@Name": "VO_Character_Hazuki_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Hello_A\\VO_Character_Hazuki_Mood_Hello_A",
+              "@GUID": "{CDD680EA-DBEA-4F0F-BB66-A2EF083D1776}"
+            },
+            {
+              "@Id": "3848382463",
+              "@Name": "VO_Character_Hazuki_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Hello_B\\VO_Character_Hazuki_Mood_Hello_B",
+              "@GUID": "{209DC12E-D956-41FA-93A4-098DA7A41CA3}"
+            },
+            {
+              "@Id": "518287277",
+              "@Name": "VO_Character_Hazuki_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_HowAbout\\VO_Character_Hazuki_Mood_HowAbout",
+              "@GUID": "{4E5FB230-908C-4825-A4DB-F274907DAF58}"
+            },
+            {
+              "@Id": "1242506069",
+              "@Name": "VO_Character_Hazuki_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_LookThis_A\\VO_Character_Hazuki_Mood_LookThis_A",
+              "@GUID": "{37E15A8F-ACB9-4589-8FE5-039B9B6108CE}"
+            },
+            {
+              "@Id": "1242506070",
+              "@Name": "VO_Character_Hazuki_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_LookThis_B\\VO_Character_Hazuki_Mood_LookThis_B",
+              "@GUID": "{950FCC05-F483-49B1-9B9F-C9F050D155A2}"
+            },
+            {
+              "@Id": "102469728",
+              "@Name": "VO_Character_Hazuki_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Nani_A\\VO_Character_Hazuki_Mood_Nani_A",
+              "@GUID": "{43170708-857F-43C9-A615-6F09E9442154}"
+            },
+            {
+              "@Id": "102469731",
+              "@Name": "VO_Character_Hazuki_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Nani_B\\VO_Character_Hazuki_Mood_Nani_B",
+              "@GUID": "{4C2E32E0-BE46-43B4-B4DB-173FC0E9324E}"
+            },
+            {
+              "@Id": "1439324125",
+              "@Name": "VO_Character_Hazuki_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_No\\VO_Character_Hazuki_Mood_No",
+              "@GUID": "{9238EEF7-6904-47D7-8315-448B8F40D4E3}"
+            },
+            {
+              "@Id": "3934802064",
+              "@Name": "VO_Character_Hazuki_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Now\\VO_Character_Hazuki_Mood_Now",
+              "@GUID": "{EE2C5DAA-C58B-4C65-8F2E-FD927E5189A0}"
+            },
+            {
+              "@Id": "1456101678",
+              "@Name": "VO_Character_Hazuki_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_OK\\VO_Character_Hazuki_Mood_OK",
+              "@GUID": "{1B514BF1-77D3-4A0C-8C00-0A3767D81CE1}"
+            },
+            {
+              "@Id": "1300540848",
+              "@Name": "VO_Character_Hazuki_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Past_A\\VO_Character_Hazuki_Mood_Past_A",
+              "@GUID": "{87C511F4-DA29-4F4E-9518-22129A1F2B67}"
+            },
+            {
+              "@Id": "1300540851",
+              "@Name": "VO_Character_Hazuki_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Past_B\\VO_Character_Hazuki_Mood_Past_B",
+              "@GUID": "{CC58BDFC-28CB-4C35-93FC-30D2D319515B}"
+            },
+            {
+              "@Id": "1791654062",
+              "@Name": "VO_Character_Hazuki_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_So\\VO_Character_Hazuki_Mood_So",
+              "@GUID": "{56061E6C-F465-43A7-86A8-C38D983AF115}"
+            },
+            {
+              "@Id": "3001669782",
+              "@Name": "VO_Character_Hazuki_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Soga\\VO_Character_Hazuki_Mood_Soga",
+              "@GUID": "{236A95D5-F634-45B9-8E47-7324325A9511}"
+            },
+            {
+              "@Id": "2374879694",
+              "@Name": "VO_Character_Hazuki_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_What\\VO_Character_Hazuki_Mood_What",
+              "@GUID": "{B20E9A19-C0C7-4EE6-A9A9-BCB120DDC63D}"
+            },
+            {
+              "@Id": "3299077089",
+              "@Name": "VO_Character_Hazuki_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood\\VO_Character_Hazuki_Mood_Yes\\VO_Character_Hazuki_Mood_Yes",
+              "@GUID": "{CB054623-5BCC-421C-82B1-8C2460DA631D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

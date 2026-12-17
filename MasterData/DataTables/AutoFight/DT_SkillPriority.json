@@ -1,0 +1,557 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGSkillPriorityGroup",
+  "count": 9,
+  "rows": {
+    "Test": {
+      "DefaultPriority": 0.0,
+      "Priorities": [
+        {
+          "Priority": 1.0,
+          "Rules": [
+            {
+              "Name": "LowHpCheck"
+            }
+          ]
+        }
+      ]
+    },
+    "HealRule": {
+      "DefaultPriority": 3.0,
+      "Priorities": [
+        {
+          "Priority": -3.0,
+          "Rules": [
+            {
+              "Name": "HighHP"
+            }
+          ]
+        },
+        {
+          "Priority": 99.0,
+          "Rules": [
+            {
+              "Name": "LowHP"
+            }
+          ]
+        },
+        {
+          "Priority": 1.0,
+          "Rules": [
+            {
+              "Name": "GeneralAttack"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-1"
+            }
+          ]
+        },
+        {
+          "Priority": 5.0,
+          "Rules": [
+            {
+              "Name": "MoreEnemySelect"
+            }
+          ]
+        },
+        {
+          "Priority": 4.0,
+          "Rules": [
+            {
+              "Name": "BPDamage"
+            }
+          ]
+        },
+        {
+          "Priority": -2.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-2"
+            }
+          ]
+        },
+        {
+          "Priority": 5.0,
+          "Rules": [
+            {
+              "Name": "BPDamage-2"
+            }
+          ]
+        },
+        {
+          "Priority": 4.0,
+          "Rules": [
+            {
+              "Name": "LowHP_0"
+            }
+          ]
+        },
+        {
+          "Priority": -15.0,
+          "Rules": [
+            {
+              "Name": "SuperDamage-50"
+            },
+            {
+              "Name": "SuperDamage-90"
+            }
+          ]
+        }
+      ]
+    },
+    "DamageRule": {
+      "DefaultPriority": 3.0,
+      "Priorities": [
+        {
+          "Priority": -15.0,
+          "Rules": [
+            {
+              "Name": "SuperDamage-50"
+            },
+            {
+              "Name": "SuperDamage-90"
+            }
+          ]
+        },
+        {
+          "Priority": 10.0,
+          "Rules": [
+            {
+              "Name": "GeneralAttack"
+            }
+          ]
+        },
+        {
+          "Priority": 4.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-1"
+            }
+          ]
+        },
+        {
+          "Priority": 1.0,
+          "Rules": [
+            {
+              "Name": "HighHP"
+            }
+          ]
+        },
+        {
+          "Priority": -3.0,
+          "Rules": [
+            {
+              "Name": "LowHP"
+            }
+          ]
+        },
+        {
+          "Priority": 5.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-2"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "NonBreak"
+            }
+          ]
+        },
+        {
+          "Priority": 6.0,
+          "Rules": [
+            {
+              "Name": "BPDamage-2"
+            }
+          ]
+        }
+      ]
+    },
+    "BuffRule": {
+      "DefaultPriority": 3.0,
+      "Priorities": [
+        {
+          "Priority": 3.0,
+          "Rules": [
+            {
+              "Name": "MoreEnemySelect"
+            }
+          ]
+        },
+        {
+          "Priority": 2.0,
+          "Rules": [
+            {
+              "Name": "HighHP"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-1"
+            }
+          ]
+        },
+        {
+          "Priority": 3.0,
+          "Rules": [
+            {
+              "Name": "BPDamage"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "GeneralAttack"
+            }
+          ]
+        },
+        {
+          "Priority": 2.0,
+          "Rules": [
+            {
+              "Name": "BPDamage-2"
+            }
+          ]
+        },
+        {
+          "Priority": -15.0,
+          "Rules": [
+            {
+              "Name": "SuperDamage-50"
+            },
+            {
+              "Name": "SuperDamage-90"
+            }
+          ]
+        }
+      ]
+    },
+    "PureBuffRule": {
+      "DefaultPriority": 40.0,
+      "Priorities": [
+        {
+          "Priority": 3.0,
+          "Rules": [
+            {
+              "Name": "MoreEnemySelect"
+            }
+          ]
+        },
+        {
+          "Priority": 2.0,
+          "Rules": [
+            {
+              "Name": "HighHP"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-1"
+            }
+          ]
+        },
+        {
+          "Priority": 3.0,
+          "Rules": [
+            {
+              "Name": "BPDamage"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "GeneralAttack"
+            }
+          ]
+        },
+        {
+          "Priority": 2.0,
+          "Rules": [
+            {
+              "Name": "BPDamage-2"
+            }
+          ]
+        },
+        {
+          "Priority": -36.0,
+          "Rules": [
+            {
+              "Name": "yeyue"
+            }
+          ]
+        }
+      ]
+    },
+    "PureHealRule": {
+      "DefaultPriority": 0.0,
+      "Priorities": [
+        {
+          "Priority": -20.0,
+          "Rules": [
+            {
+              "Name": "HighHP"
+            }
+          ]
+        },
+        {
+          "Priority": 99.0,
+          "Rules": [
+            {
+              "Name": "LowHP"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "GeneralAttack"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-1"
+            }
+          ]
+        },
+        {
+          "Priority": 4.0,
+          "Rules": [
+            {
+              "Name": "LowHP_0"
+            }
+          ]
+        },
+        {
+          "Priority": -2.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-2"
+            }
+          ]
+        }
+      ]
+    },
+    "RIYUKO": {
+      "DefaultPriority": 3.0,
+      "Priorities": [
+        {
+          "Priority": 3.0,
+          "Rules": [
+            {
+              "Name": "MoreEnemySelect"
+            }
+          ]
+        },
+        {
+          "Priority": 2.0,
+          "Rules": [
+            {
+              "Name": "HighHP"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-1"
+            }
+          ]
+        },
+        {
+          "Priority": 3.0,
+          "Rules": [
+            {
+              "Name": "BPDamage"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "GeneralAttack"
+            }
+          ]
+        },
+        {
+          "Priority": 2.0,
+          "Rules": [
+            {
+              "Name": "BPDamage-2"
+            }
+          ]
+        },
+        {
+          "Priority": -30.0,
+          "Rules": [
+            {
+              "Name": "RIYUKO1"
+            }
+          ]
+        },
+        {
+          "Priority": -30.0,
+          "Rules": [
+            {
+              "Name": "RIYUKO2"
+            }
+          ]
+        }
+      ]
+    },
+    "RIYUKO_ultra": {
+      "DefaultPriority": 40.0,
+      "Priorities": [
+        {
+          "Priority": 3.0,
+          "Rules": [
+            {
+              "Name": "MoreEnemySelect"
+            }
+          ]
+        },
+        {
+          "Priority": 2.0,
+          "Rules": [
+            {
+              "Name": "HighHP"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-1"
+            }
+          ]
+        },
+        {
+          "Priority": 3.0,
+          "Rules": [
+            {
+              "Name": "BPDamage"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "GeneralAttack"
+            }
+          ]
+        },
+        {
+          "Priority": 2.0,
+          "Rules": [
+            {
+              "Name": "BPDamage-2"
+            }
+          ]
+        },
+        {
+          "Priority": -30.0,
+          "Rules": [
+            {
+              "Name": "RIYUKO1_0"
+            }
+          ]
+        }
+      ]
+    },
+    "MonsterCard": {
+      "DefaultPriority": 99.0,
+      "Priorities": [
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "SuperDamage"
+            }
+          ]
+        },
+        {
+          "Priority": 10.0,
+          "Rules": [
+            {
+              "Name": "GeneralAttack"
+            }
+          ]
+        },
+        {
+          "Priority": 4.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-1"
+            }
+          ]
+        },
+        {
+          "Priority": 1.0,
+          "Rules": [
+            {
+              "Name": "HighHP"
+            }
+          ]
+        },
+        {
+          "Priority": -3.0,
+          "Rules": [
+            {
+              "Name": "LowHP"
+            }
+          ]
+        },
+        {
+          "Priority": 5.0,
+          "Rules": [
+            {
+              "Name": "BPBreak-2"
+            }
+          ]
+        },
+        {
+          "Priority": -1.0,
+          "Rules": [
+            {
+              "Name": "NonBreak"
+            }
+          ]
+        },
+        {
+          "Priority": 6.0,
+          "Rules": [
+            {
+              "Name": "BPDamage-2"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

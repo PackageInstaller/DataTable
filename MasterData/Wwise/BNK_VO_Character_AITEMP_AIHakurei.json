@@ -1,0 +1,43 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "538459005",
+        "@GUID": "{C7F179B3-03FE-4FD5-96D8-78793A02C825}",
+        "@Language": "SFX",
+        "@Hash": "397579600",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHakurei\\BNK_VO_Character_AITEMP_AIHakurei",
+        "ShortName": "BNK_VO_Character_AITEMP_AIHakurei",
+        "Path": "BNK_VO_Character_AITEMP_AIHakurei.bnk",
+        "IncludedEvents": {
+          "Event": {
+            "@Id": "3965441732",
+            "@Name": "Play_VO_Character_AITEMP_AIHakurei_MainStory_4011002",
+            "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHakurei\\Play_VO_Character_AITEMP_AIHakurei_MainStory_4011002",
+            "@GUID": "{2A9E97BA-2875-4CF2-B5D1-4CE56A8FEEDB}",
+            "@DurationType": "Unknown"
+          }
+        },
+        "ExternalSources": {
+          "Source": {
+            "@Id": "1796606993",
+            "@Name": "VO_Character_AITEMP_AIHakurei_MainStory_4011002",
+            "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHakurei\\VO_Character_AITEMP_AIHakurei\\VO_Character_AITEMP_AIHakurei_MainStory_4011002\\VO_Character_AITEMP_AIHakurei_MainStory_4011002",
+            "@GUID": "{CBA4B611-5779-45AD-8EB3-A4A9D3FA2676}"
+          }
+        }
+      }
+    }
+  }
+}

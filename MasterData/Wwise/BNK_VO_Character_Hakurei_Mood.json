@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3679912638",
+        "@GUID": "{356C5279-A4AC-4A49-9EE3-482C11E8EFB2}",
+        "@Language": "SFX",
+        "@Hash": "1873909945",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\BNK_VO_Character_Hakurei_Mood",
+        "ShortName": "BNK_VO_Character_Hakurei_Mood",
+        "Path": "BNK_VO_Character_Hakurei_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2418196821",
+              "@Name": "Play_VO_Character_Hakurei_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_But",
+              "@GUID": "{CBE94BAE-0762-4C8B-837E-D25FF23F262B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2351086256",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Bye",
+              "@GUID": "{D6F55ECF-EEE1-4496-A363-79083712CFE3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3857716292",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Comfort",
+              "@GUID": "{626A397C-BF88-43B4-AA46-636F8D6288C6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2082791494",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Cuz",
+              "@GUID": "{BBE83A22-E373-41EB-ACFB-6DB797FBD49B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2063952867",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Echo",
+              "@GUID": "{B0BE44B8-9AF4-4373-8503-031C717CF98E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3344110559",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Guess",
+              "@GUID": "{6CB02C45-DDD3-4A40-8B39-3E4A551DF402}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "811890380",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Hello_A",
+              "@GUID": "{0FE2D8F8-C200-43E1-A6F9-A2EF11285C77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "811890383",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Hello_B",
+              "@GUID": "{12B5F71B-1067-4628-BA16-31D7B6AB3806}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1613813789",
+              "@Name": "Play_VO_Character_Hakurei_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_HowAbout",
+              "@GUID": "{5817DD6C-36BA-4250-B208-10F2A31FD77F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3111735429",
+              "@Name": "Play_VO_Character_Hakurei_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_LookThis_A",
+              "@GUID": "{F4C9B7CD-8D45-4E0C-BFDD-0C163A79763A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3111735430",
+              "@Name": "Play_VO_Character_Hakurei_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_LookThis_B",
+              "@GUID": "{8D70FC8A-E2D4-4AE1-86BF-A58A41D145A8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "797342160",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Nani_A",
+              "@GUID": "{3EA94BC4-8B15-458E-8141-571663B31901}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "797342163",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Nani_B",
+              "@GUID": "{7DD84A44-D489-4CB2-B6B4-6EC6B6374578}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "24357933",
+              "@Name": "Play_VO_Character_Hakurei_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_No",
+              "@GUID": "{56CB20C2-4A60-4FAD-8612-1288D1A3C5AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1981287072",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Now",
+              "@GUID": "{CAB2D37A-F681-46CE-9012-EC903B7E5BFE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "41135550",
+              "@Name": "Play_VO_Character_Hakurei_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_OK",
+              "@GUID": "{C1611D0F-3681-46C2-9C7F-4F4B43FF12CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2123295168",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Past_A",
+              "@GUID": "{7DD80E0D-5C67-453C-8C58-2E48EB5525BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2123295171",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Past_B",
+              "@GUID": "{F38013BC-299D-4344-BB77-65607A8A280C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4134771358",
+              "@Name": "Play_VO_Character_Hakurei_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_So",
+              "@GUID": "{14D20318-D24D-41B4-B2B3-EF34037C09A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4183158150",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Soga",
+              "@GUID": "{C769B615-0B63-42FC-BAE0-C2A4E472E5A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2482600350",
+              "@Name": "Play_VO_Character_Hakurei_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_What",
+              "@GUID": "{5B73593A-EA40-4D9E-8E89-12475245F847}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2414106641",
+              "@Name": "Play_VO_Character_Hakurei_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\Play_VO_Character_Hakurei_Mood_Yes",
+              "@GUID": "{9923F430-12DF-46FB-88C3-32561D0A6285}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2145241088",
+              "@Name": "VO_Character_Hakurei_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_But\\VO_Character_Hakurei_Mood_But",
+              "@GUID": "{F2B9EC22-6ED2-4251-83C2-86FE8613A27C}"
+            },
+            {
+              "@Id": "1943909877",
+              "@Name": "VO_Character_Hakurei_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Bye\\VO_Character_Hakurei_Mood_Bye",
+              "@GUID": "{4F6EDA4C-5411-4781-BBCF-178C0690BDF0}"
+            },
+            {
+              "@Id": "636490405",
+              "@Name": "VO_Character_Hakurei_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Comfort\\VO_Character_Hakurei_Mood_Comfort",
+              "@GUID": "{2B45AC34-F4B8-404E-BA31-672912042F0E}"
+            },
+            {
+              "@Id": "1943762563",
+              "@Name": "VO_Character_Hakurei_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Cuz\\VO_Character_Hakurei_Mood_Cuz",
+              "@GUID": "{6C632342-1A95-4B4C-A855-7F3826B6068C}"
+            },
+            {
+              "@Id": "3034694000",
+              "@Name": "VO_Character_Hakurei_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Echo\\VO_Character_Hakurei_Mood_Echo",
+              "@GUID": "{81D48C99-4CC3-442C-A5A0-58111C25E351}"
+            },
+            {
+              "@Id": "2729908778",
+              "@Name": "VO_Character_Hakurei_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Guess\\VO_Character_Hakurei_Mood_Guess",
+              "@GUID": "{69867626-E193-406E-B7D2-67661B885B49}"
+            },
+            {
+              "@Id": "274911553",
+              "@Name": "VO_Character_Hakurei_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Hello_A\\VO_Character_Hakurei_Mood_Hello_A",
+              "@GUID": "{615CEDB4-406A-4730-A059-946B757A0961}"
+            },
+            {
+              "@Id": "274911554",
+              "@Name": "VO_Character_Hakurei_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Hello_B\\VO_Character_Hakurei_Mood_Hello_B",
+              "@GUID": "{7B8A2E38-B128-40DB-9590-84C6D086C30A}"
+            },
+            {
+              "@Id": "494776670",
+              "@Name": "VO_Character_Hakurei_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_HowAbout\\VO_Character_Hakurei_Mood_HowAbout",
+              "@GUID": "{6DFC857A-F17F-4182-A37D-0DA103DF3A3B}"
+            },
+            {
+              "@Id": "1321187438",
+              "@Name": "VO_Character_Hakurei_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_LookThis_A\\VO_Character_Hakurei_Mood_LookThis_A",
+              "@GUID": "{05CA7B18-E256-4656-98E2-0977C84090B9}"
+            },
+            {
+              "@Id": "1321187437",
+              "@Name": "VO_Character_Hakurei_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_LookThis_B\\VO_Character_Hakurei_Mood_LookThis_B",
+              "@GUID": "{116F5944-305E-4981-B51C-B307FFBB5C5B}"
+            },
+            {
+              "@Id": "286046783",
+              "@Name": "VO_Character_Hakurei_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Nani_A\\VO_Character_Hakurei_Mood_Nani_A",
+              "@GUID": "{3E0CEDCA-8497-4814-9238-ACF7A07ECD70}"
+            },
+            {
+              "@Id": "286046780",
+              "@Name": "VO_Character_Hakurei_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Nani_B\\VO_Character_Hakurei_Mood_Nani_B",
+              "@GUID": "{535BD35C-5E91-4D33-AC9E-1F1A4A37F1CC}"
+            },
+            {
+              "@Id": "2335654210",
+              "@Name": "VO_Character_Hakurei_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_No\\VO_Character_Hakurei_Mood_No",
+              "@GUID": "{9770002E-41C5-4917-9FB5-763E804BC6FF}"
+            },
+            {
+              "@Id": "1778104977",
+              "@Name": "VO_Character_Hakurei_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Now\\VO_Character_Hakurei_Mood_Now",
+              "@GUID": "{471D9A98-A263-4D0A-A733-7041C95367AF}"
+            },
+            {
+              "@Id": "2318876657",
+              "@Name": "VO_Character_Hakurei_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_OK\\VO_Character_Hakurei_Mood_OK",
+              "@GUID": "{C5CC25F8-EDD3-4978-A7B8-ED0D37226E8C}"
+            },
+            {
+              "@Id": "1846076459",
+              "@Name": "VO_Character_Hakurei_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Past_A\\VO_Character_Hakurei_Mood_Past_A",
+              "@GUID": "{1963307B-9DEC-4C58-B330-1ED21C65EF28}"
+            },
+            {
+              "@Id": "1846076456",
+              "@Name": "VO_Character_Hakurei_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Past_B\\VO_Character_Hakurei_Mood_Past_B",
+              "@GUID": "{889C15D0-ED45-46F9-8DDF-7B806E1FA7EF}"
+            },
+            {
+              "@Id": "1849103337",
+              "@Name": "VO_Character_Hakurei_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_So\\VO_Character_Hakurei_Mood_So",
+              "@GUID": "{28A0EFCD-9263-45B9-B700-32F4C6473A73}"
+            },
+            {
+              "@Id": "317064101",
+              "@Name": "VO_Character_Hakurei_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Soga\\VO_Character_Hakurei_Mood_Soga",
+              "@GUID": "{F69E895B-9394-4441-9956-9933828077A1}"
+            },
+            {
+              "@Id": "3411017737",
+              "@Name": "VO_Character_Hakurei_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_What\\VO_Character_Hakurei_Mood_What",
+              "@GUID": "{8B6713B0-89CA-4908-A8B8-190EDB524D9D}"
+            },
+            {
+              "@Id": "2411858772",
+              "@Name": "VO_Character_Hakurei_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood\\VO_Character_Hakurei_Mood_Yes\\VO_Character_Hakurei_Mood_Yes",
+              "@GUID": "{C3DDE29A-4CD9-4162-A26D-7BED8B2F25D7}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

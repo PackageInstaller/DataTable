@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "347441506",
+        "@GUID": "{B16140B4-3316-4F99-BC96-DFEA526D8DF6}",
+        "@Language": "Japanese",
+        "@Hash": "2217078199",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Siro_ASMR",
+        "ShortName": "SFX_System_Character_Siro_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Siro_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4185904373",
+              "@Name": "Play_SFX_System_Siro_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Siro_ASMR\\Play_SFX_System_Siro_ASMR",
+              "@GUID": "{DBCC5541-7D66-4C8A-8DF4-B748907DEF40}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1205.848022",
+              "@DurationMax": "1205.848022",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "609914727",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_Siro_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_Siro_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "295454810",
+              "@Name": "Play_SFX_System_Siro_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Siro_ASMR\\Play_SFX_System_Siro_ASMR_Loop",
+              "@GUID": "{7129E650-725A-455B-88D7-233AFC69B24B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "53.627209",
+              "@DurationMax": "53.627209",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "544125963",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Siro_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Siro_ASMR_Loop_1F8BB0EC.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

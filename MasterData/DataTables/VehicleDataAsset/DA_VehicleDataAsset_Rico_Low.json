@@ -1,0 +1,141 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Rico_Low.BP_Vehicle_Rico_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Rico_Low_Display.BP_Vehichle_Rico_Low_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T13/Model/SK_T13_Ctrl.SK_T13_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T13/Model/SK_T13.SK_T13",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_03.MI_T0X_Tyre_03",
+        "/Game/SMG/Art/Vehicle/T0X/T13/Model/MI_T13_Main.MI_T13_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T13/Model/MI_T13_Tr.MI_T13_Tr"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Motorshow_Classic.AM_Rico_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Motorshow_Classic.AM_Rico_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -3.1e-05,
+      -6.038788,
+      -49.537315
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -6.034367,
+      -31.912262
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -10.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -20.0,
+    -10.0,
+    1.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Rico_Low.T_Dynamic_Motor_Rico_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Rico_Low.T_Dynamic_GachaMotor_S_Rico_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.287399,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Rico_AllAttack_VFX.LS_Rico_AllAttack_VFX"
+}

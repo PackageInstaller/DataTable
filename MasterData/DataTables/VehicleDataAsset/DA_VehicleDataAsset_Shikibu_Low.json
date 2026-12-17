@@ -1,0 +1,87 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Shikibu_Low.BP_Vehicle_Shikibu_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Shikibu_Low_Display.BP_Vehicle_Shikibu_Low_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T06/Model/SK_T06_Ctrl.SK_T06_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T06/Model/SK_T06_Classic.SK_T06_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_03.MI_T0X_Tyre_03",
+        "/Game/SMG/Art/Vehicle/T0X/T06/Model/MI_T06_Main.MI_T06_Main"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "VehicleGeneralNiagaraConfigs": "/Game/SMG/Art/Effect/Vehicle/UpLevel/NS_Motor_UpLevel_001.NS_Motor_UpLevel_001",
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Shikibu/Lobby/AM_Shikibu_Lobby_Motorshow_Classic.AM_Shikibu_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Shikibu/Lobby/AM_Shikibu_Lobby_Motorshow_Classic.AM_Shikibu_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.1e-05,
+      -1.613998,
+      -0.822109
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -0.013519,
+      1.272934,
+      5.05677
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -25.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -45.0,
+    5.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Shikibu_Low.T_Dynamic_Motor_Shikibu_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Shikibu_Low.T_Dynamic_GachaMotor_S_Shikibu_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        -25.000032,
+        9.999601,
+        -15.690963
+      ],
+      "RelativeRotation": [
+        -16.437094,
+        -183.230515,
+        84.802742
+      ],
+      "CollectionType": []
+    }
+  },
+  "TargetRotation": {
+    "Socket_MiddleCollection": [
+      0.0,
+      -29.253702,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Shikibu_AllAttack_VFX.LS_Shikibu_AllAttack_VFX"
+}

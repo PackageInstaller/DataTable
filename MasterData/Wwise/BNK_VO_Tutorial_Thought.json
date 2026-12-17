@@ -1,0 +1,86 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1849162849",
+        "@GUID": "{451638FC-D759-40E8-962F-5A8A2435908C}",
+        "@Language": "SFX",
+        "@Hash": "1865615184",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Thought\\BNK_VO_Tutorial_Thought",
+        "ShortName": "BNK_VO_Tutorial_Thought",
+        "Path": "BNK_VO_Tutorial_Thought.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2650817018",
+              "@Name": "Play_VO_Tutorial_Thought_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Thought\\Play_VO_Tutorial_Thought_001_Kyre",
+              "@GUID": "{AF192371-269F-48AD-A340-2C490EE17EBF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2967719291",
+              "@Name": "Play_VO_Tutorial_Thought_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Thought\\Play_VO_Tutorial_Thought_002_Kyre",
+              "@GUID": "{B3A86391-7314-4F11-A28C-C04CB0FCD971}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3378075976",
+              "@Name": "Play_VO_Tutorial_Thought_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Thought\\Play_VO_Tutorial_Thought_003_Kyre",
+              "@GUID": "{B988765F-303B-4450-95FA-1567F36C7009}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1746172542",
+              "@Name": "Play_VO_Tutorial_Thought_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Thought\\Play_VO_Tutorial_Thought_005_Kyre",
+              "@GUID": "{D575874D-4904-4577-9B83-54FA561C1F0D}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1001167361",
+              "@Name": "VO_Tutorial_Thought_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Thought\\VO_Tutorial_Thought\\VO_Tutorial_Thought_001_Kyre\\VO_Tutorial_Thought_001_Kyre",
+              "@GUID": "{D78190B3-DD33-43A7-8165-3F568FD370C6}"
+            },
+            {
+              "@Id": "3812191844",
+              "@Name": "VO_Tutorial_Thought_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Thought\\VO_Tutorial_Thought\\VO_Tutorial_Thought_002_Kyre\\VO_Tutorial_Thought_002_Kyre",
+              "@GUID": "{2311DDB2-F123-4C89-8C7B-9AE7B612E82D}"
+            },
+            {
+              "@Id": "1703762151",
+              "@Name": "VO_Tutorial_Thought_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Thought\\VO_Tutorial_Thought\\VO_Tutorial_Thought_003_Kyre\\VO_Tutorial_Thought_003_Kyre",
+              "@GUID": "{9CA8D7CF-9B60-4E94-8B38-09ADBAE6C492}"
+            },
+            {
+              "@Id": "2288795789",
+              "@Name": "VO_Tutorial_Thought_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Thought\\VO_Tutorial_Thought\\VO_Tutorial_Thought_005_Kyre\\VO_Tutorial_Thought_005_Kyre",
+              "@GUID": "{92B5E783-C65F-4816-9EBB-139376D2B8C8}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1541482190",
+        "@GUID": "{0DA0F937-017E-4E30-9C0B-081A0920B186}",
+        "@Language": "Japanese",
+        "@Hash": "3195257369",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Prome_ASMR",
+        "ShortName": "SFX_System_Character_Prome_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Prome_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4234029011",
+              "@Name": "Play_SFX_System_Prome_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Prome_ASMR\\Play_SFX_System_Prome_ASMR",
+              "@GUID": "{0CDFC5F8-027D-405E-A606-833BC964A9E0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "894.998108",
+              "@DurationMax": "894.998108",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "55958440",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_Prome_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_Prome_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "179780576",
+              "@Name": "Play_SFX_System_Prome_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Prome_ASMR\\Play_SFX_System_Prome_ASMR_Loop",
+              "@GUID": "{8038D4A2-63A0-4F0B-9216-42A7171F28A9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "58.",
+              "@DurationMax": "58.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "494036093",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Prome_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Prome_ASMR_Loop_6F46F32C.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

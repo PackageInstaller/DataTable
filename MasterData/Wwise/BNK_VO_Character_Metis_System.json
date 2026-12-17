@@ -1,0 +1,1295 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "307012211",
+        "@GUID": "{ACF0D3FD-D45B-4F8A-B8CC-B3507D13459F}",
+        "@Language": "SFX",
+        "@Hash": "779589230",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\BNK_VO_Character_Metis_System",
+        "ShortName": "BNK_VO_Character_Metis_System",
+        "Path": "BNK_VO_Character_Metis_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1279688899",
+              "@Name": "Play_VO_Character_Metis_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Character_Change_01",
+              "@GUID": "{D393C4CA-2139-432D-875C-50CD2CD26F89}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1279688896",
+              "@Name": "Play_VO_Character_Metis_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Character_Change_02",
+              "@GUID": "{474A3462-CA89-4488-903F-51F4AF85DDE7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1279688897",
+              "@Name": "Play_VO_Character_Metis_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Character_Change_03",
+              "@GUID": "{CBAD08A5-61F2-4743-80D4-F1637BB45B56}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2006874199",
+              "@Name": "Play_VO_Character_Metis_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Character_get_B_Post",
+              "@GUID": "{774A8F9B-50AE-4C3A-9301-09995F8B8253}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3996120980",
+              "@Name": "Play_VO_Character_Metis_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Character_get_B_Pre",
+              "@GUID": "{9C803549-497D-44EB-ADFE-FE9855F35EAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "521845671",
+              "@Name": "Play_VO_Character_Metis_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Character_Select_001",
+              "@GUID": "{5404D6A2-DD92-46DC-81E1-A846BCE9D332}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1720223736",
+              "@Name": "Play_VO_Character_Metis_System_Comp_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Comp_Inter01_001",
+              "@GUID": "{47AF3821-D353-4EF6-9F09-9AE5D6AB3F75}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1720223739",
+              "@Name": "Play_VO_Character_Metis_System_Comp_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Comp_Inter01_002",
+              "@GUID": "{191AEAAB-E273-4F7B-9648-A8CE481E8FD0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1720223738",
+              "@Name": "Play_VO_Character_Metis_System_Comp_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Comp_Inter01_003",
+              "@GUID": "{109157C7-E0B5-4578-BA85-F2307266E180}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3437967034",
+              "@Name": "Play_VO_Character_Metis_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_CharacterBirthday",
+              "@GUID": "{B536295E-FB19-468B-8A25-2597BE9BACC6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "910506866",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Gift_001",
+              "@GUID": "{31536484-2570-48D3-8275-CCB20ABC89A7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "910506865",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Gift_002",
+              "@GUID": "{9887A514-51CB-4DD8-8F76-6A723E459404}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "910506864",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Gift_003",
+              "@GUID": "{3459780A-4F77-4E32-A249-14AECCFEAA18}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2976439852",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_011",
+              "@GUID": "{E5FCCB67-F93C-43E2-946F-355B3232FFF1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2976439855",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_012",
+              "@GUID": "{1A1CBC81-66D1-46AF-95C1-56F47A64960E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2976439854",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_013",
+              "@GUID": "{2740A622-53AB-42B3-B297-E6EE2171AD86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2926106965",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_021",
+              "@GUID": "{639C0F59-2BDD-40FC-B7EF-8E22E5C59739}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2926106966",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_022",
+              "@GUID": "{B927D199-4C58-4D9E-8A1E-E66C191BB700}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2926106967",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_023",
+              "@GUID": "{8A0A9480-09B6-4F18-8C7D-688105FE4C26}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2942884550",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_031",
+              "@GUID": "{6133E3E3-DDFB-4C6A-BF76-E3C942244CDE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2942884549",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_032",
+              "@GUID": "{89DC4F51-E4D3-40CD-8C29-96BD29FA888E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2942884548",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Greet_033",
+              "@GUID": "{ACE4FCA9-2930-4910-AB5C-92D1440EC619}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4161515781",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_011_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_011_001",
+              "@GUID": "{05C6A581-B04B-42CA-ACCA-42B3E5047AC4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4161515782",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_011_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_011_002",
+              "@GUID": "{22C948C9-4720-47AE-ABA8-B941E823EB81}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3631927858",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_012",
+              "@GUID": "{F4864EF9-F6CB-4E38-84D5-7E0647DBC577}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3631927859",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_013",
+              "@GUID": "{DBCED621-726E-45CB-AC87-D0B31026F434}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3532209443",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_013_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_013_001",
+              "@GUID": "{74778C50-508F-4B88-A035-81BC9CC4F07E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3532209440",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_013_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_013_002",
+              "@GUID": "{EFA8ED6A-53D7-480F-B62B-D0D18BA5152A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3682260616",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_021",
+              "@GUID": "{702E464C-37EE-41BC-98A5-1D3EBF22A972}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3682260619",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_022",
+              "@GUID": "{BBDFBDFD-FB61-4759-8832-532396DD73B9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3682260618",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_023",
+              "@GUID": "{4126A7B8-2449-4676-BF09-3375667917E1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3799481183",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_031_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_031_001",
+              "@GUID": "{CA543C85-0901-4156-B0A3-0D7FA736913C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3799481180",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_031_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_031_002",
+              "@GUID": "{210B0B79-9D60-42A1-89A4-D66486B23C17}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3665483028",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_032",
+              "@GUID": "{8E22E166-EC99-486A-ACB9-886693EB909B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1308340048",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_032_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_032_001",
+              "@GUID": "{03AC8850-4B0B-409F-B4B2-9F82ADF3466A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1308340051",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_032_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_032_002",
+              "@GUID": "{69BB75E2-F9BD-4548-BF8B-4DBFC413C323}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4098961249",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_033_001",
+              "@GUID": "{5163AB55-C03C-434C-B836-C73294F86C49}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4098961250",
+              "@Name": "Play_VO_Character_Metis_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_Interact_033_002",
+              "@GUID": "{5A0698DC-D56F-4622-80F6-A7413A4B9482}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2556461684",
+              "@Name": "Play_VO_Character_Metis_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_PlayerBirthday",
+              "@GUID": "{327A36D6-96A0-4315-B3C8-F0B8C187D12C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4011948400",
+              "@Name": "Play_VO_Character_Metis_System_Favor_PlayerBirthday_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_PlayerBirthday_001",
+              "@GUID": "{B563E82D-C85C-4DA9-BA89-86665CF50C65}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4011948403",
+              "@Name": "Play_VO_Character_Metis_System_Favor_PlayerBirthday_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_PlayerBirthday_002",
+              "@GUID": "{6E9F656C-A6DA-483F-B0A3-73DDA4005DA6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1432126538",
+              "@Name": "Play_VO_Character_Metis_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_RiderGift_001",
+              "@GUID": "{1026A25E-9B7F-4AC1-BD90-802C093922F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1432126537",
+              "@Name": "Play_VO_Character_Metis_System_Favor_RiderGift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Favor_RiderGift_002",
+              "@GUID": "{B14502AB-B306-4FEF-9A7A-DC50AC2B76D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2564675217",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR",
+              "@GUID": "{0DD9FF3A-42F7-4761-BE41-37527F3CACA7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "771932539",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{6D5086F9-F91D-4A2D-B4B4-48A31E3FD777}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "771932536",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{85B060B0-542F-43E8-974E-D06EFA58D928}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "771932537",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{21D11317-A470-42A1-977A-F0017DB79466}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2026475426",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{A9B3CC0A-4D34-486A-B223-F8A801534233}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2026475425",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{7A49A188-7D30-4522-831C-919A74639622}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2026475424",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{F1A290A2-39F4-484B-BCF3-34E26EC8F7A7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3907648374",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Return_001",
+              "@GUID": "{23722474-4791-4A7B-940D-388F83C30F9D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3907648373",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Return_002",
+              "@GUID": "{D75DBE7B-3DF0-4320-9D07-257300D3EE94}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3907648372",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_ASMR_Return_003",
+              "@GUID": "{51A5FEBE-B470-48CA-82A3-19DB68068DDA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "358531571",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_End_001",
+              "@GUID": "{71013A7B-C42E-42EE-BF2B-8FD6D9BF80E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "358531568",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_End_002",
+              "@GUID": "{8ED22E7D-8404-46BD-A294-A19820FD0959}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "358531569",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_End_003",
+              "@GUID": "{75D4CB74-4EB6-4485-BC78-9C887969B570}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1372014025",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter01_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter01_End_001",
+              "@GUID": "{F5D74AA1-1171-44E2-B511-2A779D1C3248}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1372014026",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter01_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter01_End_002",
+              "@GUID": "{59D5D874-FF0F-4694-84B7-1F017D312349}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1372014027",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter01_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter01_End_003",
+              "@GUID": "{03A8AD1C-B442-453D-B696-84D272C5EB47}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3064939518",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter01_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter01_Start_001",
+              "@GUID": "{4892A2F3-A251-4851-B3BB-B014D3D102BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3064939517",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter01_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter01_Start_002",
+              "@GUID": "{53790514-3C54-4517-8E60-387DDB7D7B3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3064939516",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter01_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter01_Start_003",
+              "@GUID": "{E432C4A6-A77D-44DD-A23D-90BF85769A62}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "472331894",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter02_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter02_End_001",
+              "@GUID": "{8634BA03-A3C3-4B8F-84FE-3256CFEFC97B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "472331893",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter02_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter02_End_002",
+              "@GUID": "{F3728526-F3A7-45BA-B93D-9993A136CEE0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "878042179",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_001",
+              "@GUID": "{8B31F361-B28B-4D3B-B583-B3D78CDAD228}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "878042176",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_002",
+              "@GUID": "{D5AA8E71-F5EF-4B5F-B8ED-00BB5F659EEB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "878042177",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_003",
+              "@GUID": "{AC83AADE-1F4D-42AA-A9A3-16284F64C7FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3207364049",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Start_001",
+              "@GUID": "{A39F2DA7-DB04-438A-BA6F-5994094DAC38}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3207364050",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Start_002",
+              "@GUID": "{930C5F68-C888-4128-9F6B-E054D92514F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3207364051",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter02_Start_003",
+              "@GUID": "{0A2E35D5-68B6-4275-BAE0-6AB33F115287}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3768457266",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_001",
+              "@GUID": "{3B395B86-C93A-4485-A30D-EC035D165DF0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3768457265",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_002",
+              "@GUID": "{4C9F8178-1C4D-4AB3-8C2B-E37C4B182C4C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3768457264",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_003",
+              "@GUID": "{11259269-ADD6-45CD-A7AE-2703AD8E7691}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2608309428",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Start_001",
+              "@GUID": "{C79503AA-C383-4D95-AB74-C924BDA5FC8B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2608309431",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Start_002",
+              "@GUID": "{0742D685-F65F-405D-BEA9-02FF56411425}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2608309430",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Inter03_Start_003",
+              "@GUID": "{537FCF8C-230E-4D42-9E0F-561A799EA4C4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2368179468",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Start_001",
+              "@GUID": "{56975994-9568-40E1-9A8E-50D11BF9FD60}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2368179471",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Start_002",
+              "@GUID": "{139C8741-6CEE-42A6-A2E5-580ADEB432C5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2368179470",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Comp_Start_003",
+              "@GUID": "{17D5F2AF-A8CF-4290-8C12-8E2FB2328D03}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1634330739",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Inter01_001",
+              "@GUID": "{34428A7A-8116-414F-849A-D3A0486E2782}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1634330736",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Inter01_002",
+              "@GUID": "{272AECFF-8466-4725-A4BA-DD56DBC71D68}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1634330737",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Inter01_003",
+              "@GUID": "{8BE1AA55-187B-49D8-B80F-48DAD1079E72}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2051243236",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Inter02_001",
+              "@GUID": "{2F14492C-3A7C-4D2E-9DC6-707140B2650F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2051243239",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Inter02_002",
+              "@GUID": "{783594E2-F7A0-4A1E-8F87-B5750248C8C4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2051243238",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Inter02_003",
+              "@GUID": "{9B434470-A492-4DAB-AC38-6325FF67C03D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3150669365",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_001",
+              "@GUID": "{330C68B2-021E-40B1-BA33-941DC6BC1FA2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3150669366",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_002",
+              "@GUID": "{12CAE301-FB82-49A3-8077-D50758DB6FCD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3150669367",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_003",
+              "@GUID": "{142F05C8-4F93-4747-A584-540065FAD629}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "875934845",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{F3549A3A-D17D-4E94-8BBC-CAD779A63195}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2641419640",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{B2F05AED-5DB1-469B-83AA-01BD93EFB882}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3844937383",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{7824A068-DB70-4F20-99A6-404020705D1B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2687750556",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{8787754C-C108-4201-847E-5F052127315F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3155547300",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_Date_001",
+              "@GUID": "{B2E9B7A4-7838-4E34-BFCF-61AD1E94DD81}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1725164231",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{2C7A4CE9-C9EF-43E5-93FA-BBBDF87C0047}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1691742455",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Promotion_001",
+              "@GUID": "{CBF2D156-8ED0-4428-BEDD-993B0C5C1302}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1691742452",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Promotion_002",
+              "@GUID": "{A133510A-A37A-4028-BD03-AD92C2F988F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1691742453",
+              "@Name": "Play_VO_Character_Metis_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Metis_System\\Play_VO_Character_Metis_System_Lobby_Promotion_003",
+              "@GUID": "{77C79A29-7529-49F6-82A2-4DB50FA02FA5}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2442871926",
+              "@Name": "VO_Character_Metis_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Character_Change_01\\VO_Character_Metis_System_Character_Change_01",
+              "@GUID": "{3993B8F0-963F-4B81-B10F-9631BDD95266}"
+            },
+            {
+              "@Id": "2442871925",
+              "@Name": "VO_Character_Metis_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Character_Change_02\\VO_Character_Metis_System_Character_Change_02",
+              "@GUID": "{622A8478-04EA-455E-A091-09979F367E77}"
+            },
+            {
+              "@Id": "2442871924",
+              "@Name": "VO_Character_Metis_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Character_Change_03\\VO_Character_Metis_System_Character_Change_03",
+              "@GUID": "{C9E919D8-B5BE-4DC8-97A1-73A7F593D598}"
+            },
+            {
+              "@Id": "1730345196",
+              "@Name": "VO_Character_Metis_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Character_get_B_Post\\VO_Character_Metis_System_Character_get_B_Post",
+              "@GUID": "{72061874-E844-424E-8FF4-23FDC22B21AC}"
+            },
+            {
+              "@Id": "2614412041",
+              "@Name": "VO_Character_Metis_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Character_get_B_Pre\\VO_Character_Metis_System_Character_get_B_Pre",
+              "@GUID": "{933FC492-5C7C-411D-978E-5DAD86314281}"
+            },
+            {
+              "@Id": "262413060",
+              "@Name": "VO_Character_Metis_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Character_Select_001\\VO_Character_Metis_System_Character_Select_001",
+              "@GUID": "{8942A56B-7345-454D-A30F-356E93725C9B}"
+            },
+            {
+              "@Id": "3616149047",
+              "@Name": "VO_Character_Metis_System_Comp_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Comp_Inter01_001\\VO_Character_Metis_System_Comp_Inter01_001",
+              "@GUID": "{80091C90-B551-4EF8-B1DA-BF46FAAD5D29}"
+            },
+            {
+              "@Id": "3616149044",
+              "@Name": "VO_Character_Metis_System_Comp_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Comp_Inter01_002\\VO_Character_Metis_System_Comp_Inter01_002",
+              "@GUID": "{1E298556-9611-4AF0-92E7-EE055AC76904}"
+            },
+            {
+              "@Id": "3616149045",
+              "@Name": "VO_Character_Metis_System_Comp_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Comp_Inter01_003\\VO_Character_Metis_System_Comp_Inter01_003",
+              "@GUID": "{B4354294-2B4F-4D7A-A008-9F4EE01263B5}"
+            },
+            {
+              "@Id": "1739112391",
+              "@Name": "VO_Character_Metis_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_CharacterBirthday\\VO_Character_Metis_System_Favor_CharacterBirthday",
+              "@GUID": "{FAFBA149-9D7E-4149-B3FE-36C0C498C68F}"
+            },
+            {
+              "@Id": "561403685",
+              "@Name": "VO_Character_Metis_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Gift_001\\VO_Character_Metis_System_Favor_Gift_001",
+              "@GUID": "{612611E3-164A-4236-BF67-BCC1713B8816}"
+            },
+            {
+              "@Id": "561403686",
+              "@Name": "VO_Character_Metis_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Gift_002\\VO_Character_Metis_System_Favor_Gift_002",
+              "@GUID": "{A3F3896A-49C3-4F93-BB03-71023445240C}"
+            },
+            {
+              "@Id": "561403687",
+              "@Name": "VO_Character_Metis_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Gift_003\\VO_Character_Metis_System_Favor_Gift_003",
+              "@GUID": "{007BDEF1-5AFA-420B-9D03-2048EA09C55D}"
+            },
+            {
+              "@Id": "1472887673",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_011\\VO_Character_Metis_System_Favor_Greet_011",
+              "@GUID": "{53AC1C74-FF45-4AE0-BD89-575CFF4A8CDD}"
+            },
+            {
+              "@Id": "1472887674",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_012\\VO_Character_Metis_System_Favor_Greet_012",
+              "@GUID": "{45769F53-2FC3-4B1D-9ADF-9DB2B493F6B7}"
+            },
+            {
+              "@Id": "1472887675",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_013\\VO_Character_Metis_System_Favor_Greet_013",
+              "@GUID": "{79CDEC54-9C8F-45BF-B650-F222FAD5C857}"
+            },
+            {
+              "@Id": "1523220528",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_021\\VO_Character_Metis_System_Favor_Greet_021",
+              "@GUID": "{0F3AE5A3-BE4C-434D-BD88-47AE534CE7F1}"
+            },
+            {
+              "@Id": "1523220531",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_022\\VO_Character_Metis_System_Favor_Greet_022",
+              "@GUID": "{D2981F64-B306-4304-8C9C-51245111F7D0}"
+            },
+            {
+              "@Id": "1523220530",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_023\\VO_Character_Metis_System_Favor_Greet_023",
+              "@GUID": "{070F6179-62C1-4F82-AC5E-6225B28C2E7D}"
+            },
+            {
+              "@Id": "1506442847",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_031\\VO_Character_Metis_System_Favor_Greet_031",
+              "@GUID": "{2F3739F9-DC04-4422-8CFD-42A612BF777F}"
+            },
+            {
+              "@Id": "1506442844",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_032\\VO_Character_Metis_System_Favor_Greet_032",
+              "@GUID": "{E5D975F1-F6B9-4E19-ADCF-48C44DD9C62A}"
+            },
+            {
+              "@Id": "1506442845",
+              "@Name": "VO_Character_Metis_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Greet_033\\VO_Character_Metis_System_Favor_Greet_033",
+              "@GUID": "{E277AC85-2297-48E4-AAD2-DE19A3B4A581}"
+            },
+            {
+              "@Id": "3257426134",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_011_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_011_001\\VO_Character_Metis_System_Favor_Interact_011_001",
+              "@GUID": "{CF22A826-84AA-4AAF-AC5C-1AFB198C76B9}"
+            },
+            {
+              "@Id": "3257426133",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_011_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_011_002\\VO_Character_Metis_System_Favor_Interact_011_002",
+              "@GUID": "{CDDD0C60-FE06-4C82-9CC6-4B068D811E42}"
+            },
+            {
+              "@Id": "3034039437",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_012\\VO_Character_Metis_System_Favor_Interact_012",
+              "@GUID": "{D7DEBFA8-2A28-4C62-A01F-73578D6A6AF9}"
+            },
+            {
+              "@Id": "3034039436",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_013\\VO_Character_Metis_System_Favor_Interact_013",
+              "@GUID": "{E6CBF980-20EB-4443-9315-F37337C62068}"
+            },
+            {
+              "@Id": "1621651320",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_013_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_013_001\\VO_Character_Metis_System_Favor_Interact_013_001",
+              "@GUID": "{4B6663E9-AC6C-49F4-A1B7-FED55D35DA02}"
+            },
+            {
+              "@Id": "1621651323",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_013_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_013_002\\VO_Character_Metis_System_Favor_Interact_013_002",
+              "@GUID": "{6277A5E4-4520-4414-B0A3-60233F45A857}"
+            },
+            {
+              "@Id": "3050817123",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_021\\VO_Character_Metis_System_Favor_Interact_021",
+              "@GUID": "{1E875989-6EBE-4947-B67C-F38D2C79D76C}"
+            },
+            {
+              "@Id": "3050817120",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_022\\VO_Character_Metis_System_Favor_Interact_022",
+              "@GUID": "{84222647-A983-4C30-BB90-33FC20FAC925}"
+            },
+            {
+              "@Id": "3050817121",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_023\\VO_Character_Metis_System_Favor_Interact_023",
+              "@GUID": "{253A5642-C707-4535-8CDF-21748F26BB70}"
+            },
+            {
+              "@Id": "4231967632",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_031_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_031_001\\VO_Character_Metis_System_Favor_Interact_031_001",
+              "@GUID": "{A2647E8C-6AD5-44A7-9E1A-E92CE13EF098}"
+            },
+            {
+              "@Id": "4231967635",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_031_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_031_002\\VO_Character_Metis_System_Favor_Interact_031_002",
+              "@GUID": "{679ED6DC-EFD1-4037-9A11-0DD1143450E2}"
+            },
+            {
+              "@Id": "3067594711",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_032\\VO_Character_Metis_System_Favor_Interact_032",
+              "@GUID": "{88B54513-76C1-4A5D-A095-E9320065B328}"
+            },
+            {
+              "@Id": "2852598943",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_032_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_032_001\\VO_Character_Metis_System_Favor_Interact_032_001",
+              "@GUID": "{1B7562F2-0866-4FD8-A7FA-20DFF26DBA81}"
+            },
+            {
+              "@Id": "2852598940",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_032_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_032_002\\VO_Character_Metis_System_Favor_Interact_032_002",
+              "@GUID": "{4A0E2B6A-137C-475E-B7BD-5E171C355200}"
+            },
+            {
+              "@Id": "2422805006",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_033_001\\VO_Character_Metis_System_Favor_Interact_033_001",
+              "@GUID": "{7F99C6A0-6C8C-4224-B70B-D756AB86BEE8}"
+            },
+            {
+              "@Id": "2422805005",
+              "@Name": "VO_Character_Metis_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_Interact_033_002\\VO_Character_Metis_System_Favor_Interact_033_002",
+              "@GUID": "{D618E7EE-1DB0-44F0-9BB1-491AE4A586E9}"
+            },
+            {
+              "@Id": "1057876351",
+              "@Name": "VO_Character_Metis_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_PlayerBirthday\\VO_Character_Metis_System_Favor_PlayerBirthday",
+              "@GUID": "{47C86B67-765B-46BE-8B6A-39B5F8E21993}"
+            },
+            {
+              "@Id": "2660511959",
+              "@Name": "VO_Character_Metis_System_Favor_PlayerBirthday_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_PlayerBirthday_001\\VO_Character_Metis_System_Favor_PlayerBirthday_001",
+              "@GUID": "{CD6722D6-6DB1-4ECD-B7B0-D11E6CA151AE}"
+            },
+            {
+              "@Id": "2660511956",
+              "@Name": "VO_Character_Metis_System_Favor_PlayerBirthday_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_PlayerBirthday_002\\VO_Character_Metis_System_Favor_PlayerBirthday_002",
+              "@GUID": "{AD9C4F70-95F9-4ECF-A4E7-5F3C3831A8B8}"
+            },
+            {
+              "@Id": "3645887087",
+              "@Name": "VO_Character_Metis_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_RiderGift_001\\VO_Character_Metis_System_Favor_RiderGift_001",
+              "@GUID": "{FBE2BDAB-41EA-4139-81E2-659E5B059ED9}"
+            },
+            {
+              "@Id": "3645887084",
+              "@Name": "VO_Character_Metis_System_Favor_RiderGift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Favor_RiderGift_002\\VO_Character_Metis_System_Favor_RiderGift_002",
+              "@GUID": "{1FD4509C-2A10-40A2-8BEA-ACBE4B4B3F5D}"
+            },
+            {
+              "@Id": "1366457786",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR\\VO_Character_Metis_System_Lobby_ASMR",
+              "@GUID": "{4064715C-FAAC-4222-9A66-2E996B1893E2}"
+            },
+            {
+              "@Id": "497179364",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Inter01_001\\VO_Character_Metis_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{E81ACE40-0C64-4284-AE16-5F75A1495A06}"
+            },
+            {
+              "@Id": "497179367",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Inter01_002\\VO_Character_Metis_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{6DA7890F-F7B1-481B-9324-EB4D90762DF9}"
+            },
+            {
+              "@Id": "497179366",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Inter01_003\\VO_Character_Metis_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{DB4FB8FD-4B17-4C25-AD0F-7FC775F52706}"
+            },
+            {
+              "@Id": "1471691361",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Intro_001\\VO_Character_Metis_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{4F7680D3-6405-4665-AFD9-064F91C5E077}"
+            },
+            {
+              "@Id": "1471691362",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Intro_002\\VO_Character_Metis_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{E1401CC0-2AEE-447E-9107-468623318C2F}"
+            },
+            {
+              "@Id": "1471691363",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Intro_003\\VO_Character_Metis_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{BCDABB56-5031-40B1-BDF8-2A5923699635}"
+            },
+            {
+              "@Id": "951767067",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Return_001\\VO_Character_Metis_System_Lobby_ASMR_Return_001",
+              "@GUID": "{EA2E2373-9845-441E-88BA-2BB11AF9E87A}"
+            },
+            {
+              "@Id": "951767064",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Return_002\\VO_Character_Metis_System_Lobby_ASMR_Return_002",
+              "@GUID": "{4D151766-9152-411D-9E74-B530E21B3F77}"
+            },
+            {
+              "@Id": "951767065",
+              "@Name": "VO_Character_Metis_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_ASMR_Return_003\\VO_Character_Metis_System_Lobby_ASMR_Return_003",
+              "@GUID": "{112113B7-5098-46E1-9340-5DED217FFB21}"
+            },
+            {
+              "@Id": "267929976",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_End_001\\VO_Character_Metis_System_Lobby_Comp_End_001",
+              "@GUID": "{23FA66B5-10E1-4950-AD7A-55AFE2D493FD}"
+            },
+            {
+              "@Id": "267929979",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_End_002\\VO_Character_Metis_System_Lobby_Comp_End_002",
+              "@GUID": "{AD9D4CEF-B026-4563-A04C-3DE9199FC731}"
+            },
+            {
+              "@Id": "267929978",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_End_003\\VO_Character_Metis_System_Lobby_Comp_End_003",
+              "@GUID": "{7956E81A-DA8F-40BD-A443-DCD6C23E2091}"
+            },
+            {
+              "@Id": "1988729394",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter01_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter01_End_001\\VO_Character_Metis_System_Lobby_Comp_Inter01_End_001",
+              "@GUID": "{85119000-27D2-481F-929B-EA301AE8D920}"
+            },
+            {
+              "@Id": "1988729393",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter01_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter01_End_002\\VO_Character_Metis_System_Lobby_Comp_Inter01_End_002",
+              "@GUID": "{C03EB375-1DFB-404D-BCDF-E81EB25E632D}"
+            },
+            {
+              "@Id": "1988729392",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter01_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter01_End_003\\VO_Character_Metis_System_Lobby_Comp_Inter01_End_003",
+              "@GUID": "{6D99ABE5-5240-4E18-B65E-829469F0E886}"
+            },
+            {
+              "@Id": "475525477",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter01_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter01_Start_001\\VO_Character_Metis_System_Lobby_Comp_Inter01_Start_001",
+              "@GUID": "{28DDA065-BC83-4CD3-BFE7-7607BC47A5CA}"
+            },
+            {
+              "@Id": "475525478",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter01_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter01_Start_002\\VO_Character_Metis_System_Lobby_Comp_Inter01_Start_002",
+              "@GUID": "{7763CE6B-43B1-416A-B7F8-72C0F91693C7}"
+            },
+            {
+              "@Id": "475525479",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter01_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter01_Start_003\\VO_Character_Metis_System_Lobby_Comp_Inter01_Start_003",
+              "@GUID": "{8119C45B-5FF6-4E81-A596-C426CE7B8FF4}"
+            },
+            {
+              "@Id": "1868555957",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter02_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter02_End_001\\VO_Character_Metis_System_Lobby_Comp_Inter02_End_001",
+              "@GUID": "{B76AD28E-DBA9-4544-9BE8-BCB910C36FF6}"
+            },
+            {
+              "@Id": "1868555958",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter02_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter02_End_002\\VO_Character_Metis_System_Lobby_Comp_Inter02_End_002",
+              "@GUID": "{A3349806-3768-4226-A984-2636AC450B9A}"
+            },
+            {
+              "@Id": "504132096",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_001\\VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_001",
+              "@GUID": "{96979693-8E26-4EAF-BEDE-CA174044C070}"
+            },
+            {
+              "@Id": "504132099",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_002\\VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_002",
+              "@GUID": "{F480CEA3-2487-4F3C-BCFF-08E77249AB2B}"
+            },
+            {
+              "@Id": "504132098",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_003\\VO_Character_Metis_System_Lobby_Comp_Inter02_Inter_003",
+              "@GUID": "{527C6AE7-A78C-418D-9529-021C42FB2051}"
+            },
+            {
+              "@Id": "72497874",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter02_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter02_Start_001\\VO_Character_Metis_System_Lobby_Comp_Inter02_Start_001",
+              "@GUID": "{62E40F09-19E5-4C24-82E4-90382CE88D24}"
+            },
+            {
+              "@Id": "72497873",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter02_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter02_Start_002\\VO_Character_Metis_System_Lobby_Comp_Inter02_Start_002",
+              "@GUID": "{B2B2F154-1B15-46B5-96F7-0D1A75CE15F2}"
+            },
+            {
+              "@Id": "72497872",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter02_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter02_Start_003\\VO_Character_Metis_System_Lobby_Comp_Inter02_Start_003",
+              "@GUID": "{C0C1A05D-EDCE-492B-BF48-98CD91C09EF8}"
+            },
+            {
+              "@Id": "3812734297",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_001\\VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_001",
+              "@GUID": "{96E717C5-2A16-4E85-8590-E360CCE8BA72}"
+            },
+            {
+              "@Id": "3812734298",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_002\\VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_002",
+              "@GUID": "{BC1C6EEC-0A9E-48C4-8259-18091C9C52DE}"
+            },
+            {
+              "@Id": "3812734299",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_003\\VO_Character_Metis_System_Lobby_Comp_Inter03_Inter_003",
+              "@GUID": "{AA5FD6B5-DD00-4EB6-92C7-0D8A6601533D}"
+            },
+            {
+              "@Id": "364476543",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter03_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter03_Start_001\\VO_Character_Metis_System_Lobby_Comp_Inter03_Start_001",
+              "@GUID": "{DC3F951C-C496-4336-AA6B-03C9F5BE539E}"
+            },
+            {
+              "@Id": "364476540",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter03_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter03_Start_002\\VO_Character_Metis_System_Lobby_Comp_Inter03_Start_002",
+              "@GUID": "{B827857A-F039-4966-9639-74AE0A4FA560}"
+            },
+            {
+              "@Id": "364476541",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Inter03_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Inter03_Start_003\\VO_Character_Metis_System_Lobby_Comp_Inter03_Start_003",
+              "@GUID": "{BFC1A2A0-4680-4A36-A8FF-145AF4E79A34}"
+            },
+            {
+              "@Id": "872738759",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Start_001\\VO_Character_Metis_System_Lobby_Comp_Start_001",
+              "@GUID": "{7C7EBE32-A678-4DA5-8021-06B0F82AB866}"
+            },
+            {
+              "@Id": "872738756",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Start_002\\VO_Character_Metis_System_Lobby_Comp_Start_002",
+              "@GUID": "{8A4F027A-7776-4631-ADBD-C4AC5A5079E1}"
+            },
+            {
+              "@Id": "872738757",
+              "@Name": "VO_Character_Metis_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Comp_Start_003\\VO_Character_Metis_System_Lobby_Comp_Start_003",
+              "@GUID": "{C0BE998F-D97F-48A7-A991-911E39F19308}"
+            },
+            {
+              "@Id": "1208441042",
+              "@Name": "VO_Character_Metis_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Inter01_001\\VO_Character_Metis_System_Lobby_Inter01_001",
+              "@GUID": "{AA5A1F69-8F6E-46F1-A712-6D3169475B68}"
+            },
+            {
+              "@Id": "1208441041",
+              "@Name": "VO_Character_Metis_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Inter01_002\\VO_Character_Metis_System_Lobby_Inter01_002",
+              "@GUID": "{8EBBE2BE-7346-4B19-A165-4B1427A5EC48}"
+            },
+            {
+              "@Id": "1208441040",
+              "@Name": "VO_Character_Metis_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Inter01_003\\VO_Character_Metis_System_Lobby_Inter01_003",
+              "@GUID": "{FB2A10B0-7716-4912-8D0D-A99232C2F1DB}"
+            },
+            {
+              "@Id": "3462963045",
+              "@Name": "VO_Character_Metis_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Inter02_001\\VO_Character_Metis_System_Lobby_Inter02_001",
+              "@GUID": "{4DC9304C-B582-48AB-A5CB-6E71E134E431}"
+            },
+            {
+              "@Id": "3462963046",
+              "@Name": "VO_Character_Metis_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Inter02_002\\VO_Character_Metis_System_Lobby_Inter02_002",
+              "@GUID": "{D987946A-960C-4199-BC90-F086DB1BF9B0}"
+            },
+            {
+              "@Id": "3462963047",
+              "@Name": "VO_Character_Metis_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Inter02_003\\VO_Character_Metis_System_Lobby_Inter02_003",
+              "@GUID": "{6077E6F5-65A3-44A5-A7F4-DA7483FAAA51}"
+            },
+            {
+              "@Id": "961114562",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_001\\VO_Character_Metis_System_Lobby_Invitation_001",
+              "@GUID": "{082498D2-6F47-4B80-ABEE-631F05F3C952}"
+            },
+            {
+              "@Id": "961114561",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_002\\VO_Character_Metis_System_Lobby_Invitation_002",
+              "@GUID": "{151A0606-A2E1-4783-BE8C-D06246D93297}"
+            },
+            {
+              "@Id": "961114560",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_003\\VO_Character_Metis_System_Lobby_Invitation_003",
+              "@GUID": "{0998B079-BD5D-4C70-9D51-CBA98DBB86FE}"
+            },
+            {
+              "@Id": "3470616476",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_Comp_001\\VO_Character_Metis_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{E1EB1473-446B-44CE-A6EB-B522B96F17DC}"
+            },
+            {
+              "@Id": "3144517859",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Metis_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{1B666BE2-8B51-4C42-9CA2-7666E945A2F8}"
+            },
+            {
+              "@Id": "1521053676",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Metis_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{4A14D828-1D72-4EDE-8600-5F6C4D3E5BD8}"
+            },
+            {
+              "@Id": "829112863",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Metis_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{29846212-B719-4FE9-9694-68ADFCDB6C26}"
+            },
+            {
+              "@Id": "3809417473",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_Date_001\\VO_Character_Metis_System_Lobby_Invitation_Date_001",
+              "@GUID": "{BE3AA68D-41BA-485B-A5E5-29474E437C4C}"
+            },
+            {
+              "@Id": "2374807584",
+              "@Name": "VO_Character_Metis_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Invitation_Greet_001\\VO_Character_Metis_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{D45CF284-7322-4AD5-8BB4-F61E8621621A}"
+            },
+            {
+              "@Id": "1231191278",
+              "@Name": "VO_Character_Metis_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Promotion_001\\VO_Character_Metis_System_Lobby_Promotion_001",
+              "@GUID": "{EB45EB44-73B2-4ACF-B2B3-1DC47D76CCE0}"
+            },
+            {
+              "@Id": "1231191277",
+              "@Name": "VO_Character_Metis_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Promotion_002\\VO_Character_Metis_System_Lobby_Promotion_002",
+              "@GUID": "{766EB0B9-EEF4-4E42-99CB-817DE24BFC2D}"
+            },
+            {
+              "@Id": "1231191276",
+              "@Name": "VO_Character_Metis_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Metis_System\\VO_Character_Metis_System\\VO_Character_Metis_System_Lobby_Promotion_003\\VO_Character_Metis_System_Lobby_Promotion_003",
+              "@GUID": "{B30B6C54-DB3F-4E38-A762-E09787A5166C}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

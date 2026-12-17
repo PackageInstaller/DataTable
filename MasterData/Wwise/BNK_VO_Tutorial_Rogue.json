@@ -1,0 +1,463 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "250322548",
+        "@GUID": "{AD862964-E5EE-41CD-91BF-89AC2AFFE421}",
+        "@Language": "SFX",
+        "@Hash": "404785975",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\BNK_VO_Tutorial_Rogue",
+        "ShortName": "BNK_VO_Tutorial_Rogue",
+        "Path": "BNK_VO_Tutorial_Rogue.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2714235357",
+              "@Name": "Play_VO_Tutorial_Rogue_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_001_Kyre",
+              "@GUID": "{DD48C70C-B366-42E4-87F4-F73EE9CDBFF5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1335375040",
+              "@Name": "Play_VO_Tutorial_Rogue_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_002_Kyre",
+              "@GUID": "{7ECDACC5-0794-47C4-B5D7-96934452E355}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2530885267",
+              "@Name": "Play_VO_Tutorial_Rogue_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_003_Kyre",
+              "@GUID": "{5F807906-6EFA-45CE-A991-66628ECC1061}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3793878710",
+              "@Name": "Play_VO_Tutorial_Rogue_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_004_Kyre",
+              "@GUID": "{C5475BB9-CC81-4309-8DBE-AA0C53A312F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1851167569",
+              "@Name": "Play_VO_Tutorial_Rogue_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_005_Kyre",
+              "@GUID": "{F901C1F6-9921-406E-B6D9-6A29945AE558}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "367121332",
+              "@Name": "Play_VO_Tutorial_Rogue_006_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_006_Kyre",
+              "@GUID": "{712CE9DE-599D-46AA-BB79-D71F48932DDF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1188220087",
+              "@Name": "Play_VO_Tutorial_Rogue_007_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_007_Kyre",
+              "@GUID": "{DF586149-831F-4A4A-A327-5ACD58AF8F79}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1661499914",
+              "@Name": "Play_VO_Tutorial_Rogue_008_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_008_Kyre",
+              "@GUID": "{E7BAE659-20A4-41CE-AE28-2C9E72B11438}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3853843797",
+              "@Name": "Play_VO_Tutorial_Rogue_009_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_009_Kyre",
+              "@GUID": "{45256B48-3077-4FE2-BEFF-184B50F69D81}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "734072527",
+              "@Name": "Play_VO_Tutorial_Rogue_010_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_010_Kyre",
+              "@GUID": "{A431A42D-61D0-4275-9669-9E0FD8EA3663}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "652368460",
+              "@Name": "Play_VO_Tutorial_Rogue_011_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_011_Kyre",
+              "@GUID": "{D0AAC42E-0407-441F-B361-54026AB7DED3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3747984713",
+              "@Name": "Play_VO_Tutorial_Rogue_012_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_012_Kyre",
+              "@GUID": "{F5BEC2E0-C769-4EB2-ADBA-1A22726F1723}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "279362542",
+              "@Name": "Play_VO_Tutorial_Rogue_013_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_013_Kyre",
+              "@GUID": "{B8BBF59E-0567-4B39-B018-838ED5DD778D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1699663211",
+              "@Name": "Play_VO_Tutorial_Rogue_014_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_014_Kyre",
+              "@GUID": "{4D4F93BB-B7B2-4116-A72C-54F7378DD8BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2157402680",
+              "@Name": "Play_VO_Tutorial_Rogue_015_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_015_Kyre",
+              "@GUID": "{0E9D162B-B980-42D1-8673-E147150CFF2B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3423836789",
+              "@Name": "Play_VO_Tutorial_Rogue_016_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_016_Kyre",
+              "@GUID": "{DBEF98C4-5B7F-46FA-938A-41CF7950533D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1189916202",
+              "@Name": "Play_VO_Tutorial_Rogue_017_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_017_Kyre",
+              "@GUID": "{DC3B084E-28CB-48B1-B8DF-EC47FB3DF762}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "387047767",
+              "@Name": "Play_VO_Tutorial_Rogue_018_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_018_Kyre",
+              "@GUID": "{8DDE125A-0280-4F47-8545-F676FC3829EC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3436458836",
+              "@Name": "Play_VO_Tutorial_Rogue_019_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_019_Kyre",
+              "@GUID": "{95DB29A0-A64E-408A-9542-1B9F751C7FD3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3309110932",
+              "@Name": "Play_VO_Tutorial_Rogue_020_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_020_Kyre",
+              "@GUID": "{B2A55E34-BC28-4259-9842-751A66C79B98}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "259596695",
+              "@Name": "Play_VO_Tutorial_Rogue_021_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_021_Kyre",
+              "@GUID": "{07756E2D-0510-409F-847F-78BC0A67683F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2811963158",
+              "@Name": "Play_VO_Tutorial_Rogue_022_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_022_Kyre",
+              "@GUID": "{4AB5A96D-1A48-4BA7-81F3-650ED6E66593}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1664874801",
+              "@Name": "Play_VO_Tutorial_Rogue_023_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_023_Kyre",
+              "@GUID": "{D7D5FCC9-A0A3-49CA-B1A4-C5207788A12E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1149082272",
+              "@Name": "Play_VO_Tutorial_Rogue_024_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_024_Kyre",
+              "@GUID": "{50A984F4-25E7-4FCA-BA63-0A573A191CC8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2015004147",
+              "@Name": "Play_VO_Tutorial_Rogue_025_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_025_Kyre",
+              "@GUID": "{E488BAE5-D7C6-4130-B4C7-5C0C07B4709B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2240791762",
+              "@Name": "Play_VO_Tutorial_Rogue_026_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_026_Kyre",
+              "@GUID": "{9DBEBB10-4822-40D7-AEE9-3EDCCA6B68DA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1785611965",
+              "@Name": "Play_VO_Tutorial_Rogue_027_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_027_Kyre",
+              "@GUID": "{F5B79689-C962-4896-BEF1-5AA04B7C39B7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "524917388",
+              "@Name": "Play_VO_Tutorial_Rogue_028_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_028_Kyre",
+              "@GUID": "{714AF353-0D41-442C-A9CC-0BAFB46D78B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1031078927",
+              "@Name": "Play_VO_Tutorial_Rogue_029_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_029_Kyre",
+              "@GUID": "{ABF54666-E2D8-4602-BED0-B6F6328E0125}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1101896225",
+              "@Name": "Play_VO_Tutorial_Rogue_030_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_030_Kyre",
+              "@GUID": "{5666C371-AE2A-4125-856B-41D7BF36DD7A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3195875398",
+              "@Name": "Play_VO_Tutorial_Rogue_031_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_031_Kyre",
+              "@GUID": "{2B59B28C-8C77-4535-B99F-E04591381909}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1433325447",
+              "@Name": "Play_VO_Tutorial_Rogue_032_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_032_Kyre",
+              "@GUID": "{167C38A3-B902-496D-88BE-6BCC31E3737C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3488462980",
+              "@Name": "Play_VO_Tutorial_Rogue_033_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Rogue\\Play_VO_Tutorial_Rogue_033_Kyre",
+              "@GUID": "{D0CCFA2C-5254-4ECF-AC6E-4C5538E1D84A}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3710685678",
+              "@Name": "VO_Tutorial_Rogue_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_001_Kyre\\VO_Tutorial_Rogue_001_Kyre",
+              "@GUID": "{29B2D5D8-D2BC-49F8-917C-459E95A935DB}"
+            },
+            {
+              "@Id": "4165395663",
+              "@Name": "VO_Tutorial_Rogue_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_002_Kyre\\VO_Tutorial_Rogue_002_Kyre",
+              "@GUID": "{430E081E-560F-40AC-A9B2-049332AF93D6}"
+            },
+            {
+              "@Id": "4083691596",
+              "@Name": "VO_Tutorial_Rogue_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_003_Kyre\\VO_Tutorial_Rogue_003_Kyre",
+              "@GUID": "{34939404-C9A6-4BBC-9AEB-6AF69338BA51}"
+            },
+            {
+              "@Id": "2560192629",
+              "@Name": "VO_Tutorial_Rogue_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_004_Kyre\\VO_Tutorial_Rogue_004_Kyre",
+              "@GUID": "{43E215E3-A052-48CC-817D-1A181832516A}"
+            },
+            {
+              "@Id": "326272042",
+              "@Name": "VO_Tutorial_Rogue_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_005_Kyre\\VO_Tutorial_Rogue_005_Kyre",
+              "@GUID": "{1A9CD55F-EFEC-4E41-86DC-1E79205ACAB3}"
+            },
+            {
+              "@Id": "836019051",
+              "@Name": "VO_Tutorial_Rogue_006_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_006_Kyre\\VO_Tutorial_Rogue_006_Kyre",
+              "@GUID": "{FDEBE3A3-537C-4B44-87BD-C46EF81F806F}"
+            },
+            {
+              "@Id": "1293758520",
+              "@Name": "VO_Tutorial_Rogue_007_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_007_Kyre\\VO_Tutorial_Rogue_007_Kyre",
+              "@GUID": "{5A6DC27B-91C4-41B8-A71E-A1E3187E9FB9}"
+            },
+            {
+              "@Id": "4015181041",
+              "@Name": "VO_Tutorial_Rogue_008_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_008_Kyre\\VO_Tutorial_Rogue_008_Kyre",
+              "@GUID": "{5D921ADA-D6E1-438D-B6A5-EDDB501D8790}"
+            },
+            {
+              "@Id": "1291862742",
+              "@Name": "VO_Tutorial_Rogue_009_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_009_Kyre\\VO_Tutorial_Rogue_009_Kyre",
+              "@GUID": "{FF40C77C-B834-4B1C-8EA7-C259C7EF89B6}"
+            },
+            {
+              "@Id": "1512623004",
+              "@Name": "VO_Tutorial_Rogue_010_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_010_Kyre\\VO_Tutorial_Rogue_010_Kyre",
+              "@GUID": "{7E5C7F66-8831-418E-BA93-2617BC447A2B}"
+            },
+            {
+              "@Id": "1641710047",
+              "@Name": "VO_Tutorial_Rogue_011_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_011_Kyre\\VO_Tutorial_Rogue_011_Kyre",
+              "@GUID": "{3290CBED-9A2E-4EFC-A88A-BBC0934B8129}"
+            },
+            {
+              "@Id": "2128084606",
+              "@Name": "VO_Tutorial_Rogue_012_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_012_Kyre\\VO_Tutorial_Rogue_012_Kyre",
+              "@GUID": "{86E9801F-28F9-46DC-B82B-BD9566029BBD}"
+            },
+            {
+              "@Id": "1720287513",
+              "@Name": "VO_Tutorial_Rogue_013_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_013_Kyre\\VO_Tutorial_Rogue_013_Kyre",
+              "@GUID": "{5E802EEF-3B9C-438D-93A2-F1D3F18395D0}"
+            },
+            {
+              "@Id": "3759988040",
+              "@Name": "VO_Tutorial_Rogue_014_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_014_Kyre\\VO_Tutorial_Rogue_014_Kyre",
+              "@GUID": "{56CA2015-ED3F-489D-A28E-6E878748CDB7}"
+            },
+            {
+              "@Id": "3349631355",
+              "@Name": "VO_Tutorial_Rogue_015_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_015_Kyre\\VO_Tutorial_Rogue_015_Kyre",
+              "@GUID": "{630A7899-D5E1-4F2D-B06C-D750C3804EEA}"
+            },
+            {
+              "@Id": "3032729082",
+              "@Name": "VO_Tutorial_Rogue_016_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_016_Kyre\\VO_Tutorial_Rogue_016_Kyre",
+              "@GUID": "{BF13C130-90CD-425B-8AEE-FBD796F77303}"
+            },
+            {
+              "@Id": "4284091269",
+              "@Name": "VO_Tutorial_Rogue_017_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_017_Kyre\\VO_Tutorial_Rogue_017_Kyre",
+              "@GUID": "{1F417C12-60EA-4B63-A97C-D8F9D5A53813}"
+            },
+            {
+              "@Id": "3919741988",
+              "@Name": "VO_Tutorial_Rogue_018_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_018_Kyre\\VO_Tutorial_Rogue_018_Kyre",
+              "@GUID": "{D92DA35D-1A36-4A00-8ABD-A336163B750B}"
+            },
+            {
+              "@Id": "2235769767",
+              "@Name": "VO_Tutorial_Rogue_019_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_019_Kyre\\VO_Tutorial_Rogue_019_Kyre",
+              "@GUID": "{3A07F527-50D2-4752-9FDC-66DF8A8A23C8}"
+            },
+            {
+              "@Id": "3963086967",
+              "@Name": "VO_Tutorial_Rogue_020_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_020_Kyre\\VO_Tutorial_Rogue_020_Kyre",
+              "@GUID": "{7A3B1F39-32A9-4B78-90D0-D6598048110C}"
+            },
+            {
+              "@Id": "2717530740",
+              "@Name": "VO_Tutorial_Rogue_021_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_021_Kyre\\VO_Tutorial_Rogue_021_Kyre",
+              "@GUID": "{11DC416F-EADC-4D82-BE5A-90916EBC0EC5}"
+            },
+            {
+              "@Id": "1073294353",
+              "@Name": "VO_Tutorial_Rogue_022_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_022_Kyre\\VO_Tutorial_Rogue_022_Kyre",
+              "@GUID": "{A011E04B-0F4A-4D51-B499-D35B6B2C79F1}"
+            },
+            {
+              "@Id": "1849217654",
+              "@Name": "VO_Tutorial_Rogue_023_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_023_Kyre\\VO_Tutorial_Rogue_023_Kyre",
+              "@GUID": "{5976DCB2-31CF-4C0D-ACA8-17AA8D97B3F0}"
+            },
+            {
+              "@Id": "1794589011",
+              "@Name": "VO_Tutorial_Rogue_024_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_024_Kyre\\VO_Tutorial_Rogue_024_Kyre",
+              "@GUID": "{13D2284F-06C1-4A89-9F4E-98F743351DDE}"
+            },
+            {
+              "@Id": "174621056",
+              "@Name": "VO_Tutorial_Rogue_025_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_025_Kyre\\VO_Tutorial_Rogue_025_Kyre",
+              "@GUID": "{0B160FFB-DA51-41F3-8C75-FD65B0476B52}"
+            },
+            {
+              "@Id": "1235608221",
+              "@Name": "VO_Tutorial_Rogue_026_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_026_Kyre\\VO_Tutorial_Rogue_026_Kyre",
+              "@GUID": "{37D3ED3B-2BC3-4DE8-99DF-1E033AFBAB9B}"
+            },
+            {
+              "@Id": "2020376626",
+              "@Name": "VO_Tutorial_Rogue_027_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_027_Kyre\\VO_Tutorial_Rogue_027_Kyre",
+              "@GUID": "{348FE819-A9E8-4968-903A-AC7190E00F08}"
+            },
+            {
+              "@Id": "15041263",
+              "@Name": "VO_Tutorial_Rogue_028_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_028_Kyre\\VO_Tutorial_Rogue_028_Kyre",
+              "@GUID": "{80839202-9EA8-494A-B5E6-9D5C861CEFEC}"
+            },
+            {
+              "@Id": "304605676",
+              "@Name": "VO_Tutorial_Rogue_029_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_029_Kyre\\VO_Tutorial_Rogue_029_Kyre",
+              "@GUID": "{653D8A7B-DF00-40E9-9890-57F618E49F80}"
+            },
+            {
+              "@Id": "751760794",
+              "@Name": "VO_Tutorial_Rogue_030_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_030_Kyre\\VO_Tutorial_Rogue_030_Kyre",
+              "@GUID": "{8D811B58-F16A-47FB-96FC-94CBEC8044E2}"
+            },
+            {
+              "@Id": "1949831077",
+              "@Name": "VO_Tutorial_Rogue_031_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_031_Kyre\\VO_Tutorial_Rogue_031_Kyre",
+              "@GUID": "{758CEF40-4C63-4D27-940D-ECF2A5014DE4}"
+            },
+            {
+              "@Id": "1425727848",
+              "@Name": "VO_Tutorial_Rogue_032_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_032_Kyre\\VO_Tutorial_Rogue_032_Kyre",
+              "@GUID": "{86540740-1CD7-47B2-A35E-9D37414902A8}"
+            },
+            {
+              "@Id": "1015370907",
+              "@Name": "VO_Tutorial_Rogue_033_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue\\VO_Tutorial_Rogue_033_Kyre\\VO_Tutorial_Rogue_033_Kyre",
+              "@GUID": "{B3C81ACC-E812-4240-A301-331C32F8FB38}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

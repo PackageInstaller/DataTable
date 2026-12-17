@@ -1,0 +1,133 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Mauriat_Low.BP_Vehicle_Mauriat_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Mauriat_Low_Display.BP_Vehicle_Mauriat_Low_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T14/Model/SK_T14_Ctrl.SK_T14_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T14/Model/SK_T14_Classic.SK_T14_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T14/Model/MI_T14_Main_Classic.MI_T14_Main_Classic",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MaterialPerm/MI_T0X_Tyre_01_Dis.MI_T0X_Tyre_01_Dis"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Motorshow_Classic.AM_Mauriat_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Motorshow_Classic.AM_Mauriat_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      5.624359,
+      -16.545135
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -0.817772,
+      -3.378761
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -36.0,
+    -20.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Mauriat_Low.T_Dynamic_Motor_Mauriat_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Mauriat_Low.T_Dynamic_GachaMotor_S_Mauriat_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -70.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -50.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Mauriat_AllAttack_VFX.LS_Mauriat_AllAttack_VFX"
+}

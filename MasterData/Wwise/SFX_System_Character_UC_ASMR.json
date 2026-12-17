@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2543056677",
+        "@GUID": "{EC98E037-3D6C-4D23-B421-A1F19D2136AE}",
+        "@Language": "Japanese",
+        "@Hash": "2367456748",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_UC_ASMR",
+        "ShortName": "SFX_System_Character_UC_ASMR",
+        "Path": "Japanese\\SFX_System_Character_UC_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4208594306",
+              "@Name": "Play_SFX_System_UC_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_ASMR\\Play_SFX_System_UC_ASMR",
+              "@GUID": "{ECA28556-735E-47E9-B8A5-218A5939394A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "886.256226",
+              "@DurationMax": "886.256226",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "805722756",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_UC_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_UC_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3879440419",
+              "@Name": "Play_SFX_System_UC_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_ASMR\\Play_SFX_System_UC_ASMR_Loop",
+              "@GUID": "{EA1FCEAC-0AD5-41CB-9BF0-30DDA4D269AE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "64.970352",
+              "@DurationMax": "64.970352",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "847977784",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\Mus_System_UC_ASMR_Background.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\Mus_System_UC_ASMR_Background_39CDA483.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

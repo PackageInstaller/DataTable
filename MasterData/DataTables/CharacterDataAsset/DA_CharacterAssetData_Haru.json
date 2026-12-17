@@ -1,0 +1,748 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 110,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Haru.BP_Haru_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Haru_Display.BP_Haru_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Haru_Display.BP_Haru_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.486817,
+        -15.737366
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.256002,
+        -82.910423
+      ],
+      "OffsetLevelUpCamera": [
+        18.0,
+        8.0,
+        4.0
+      ],
+      "CharaFavLocation": [
+        -152.0,
+        4.0,
+        -140.737366
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "Carrot",
+      "Mesh": "/Game/SMG/Art/Character/Human/Haru/Weapon/SK_Haru_Carrot.SK_Haru_Carrot",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::BattleAndLobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "MainWeapon_Right",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Rabbit",
+      "Mesh": "/Game/SMG/Art/Character/Human/Haru/Weapon/SK_Rabbit.SK_Rabbit",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Rabbit_01",
+      "Mesh": "/Game/SMG/Art/Character/Human/Haru/Weapon/SK_Rabbit.SK_Rabbit",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Rabbit_02",
+      "Mesh": "/Game/SMG/Art/Character/Human/Haru/Weapon/SK_Rabbit.SK_Rabbit",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Claydoll_01",
+      "Mesh": "/Game/SMG/Art/Character/Human/Haru/Prop/SK_Haru_Claydoll_01.SK_Haru_Claydoll_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Pencil",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Prop/SK_Prome_Pencil.SK_Prome_Pencil",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AS_Lobby_Haru_GotoWar_Face.AS_Lobby_Haru_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AS_Lobby_Haru_GotoWar_Cloth.AS_Lobby_Haru_GotoWar_Cloth",
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AS_Lobby_Haru_GotoWar_Motor.AS_Lobby_Haru_GotoWar_Motor",
+      "NonMontageLoopCount": 1
+    },
+    "Fire": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AM_Haru_Idle_Cloth.AM_Haru_Idle_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Aiming_Cloth.AS_Haru_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Aiming_Weapon.AS_Haru_Aiming_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Cloth.AS_Haru_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Weapon.AS_Haru_Reload_1_Weapon",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Motor.AS_Haru_Reload_1_Motor"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Cloth.AS_Haru_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Weapon.AS_Haru_Reload_1_Weapon",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Motor.AS_Haru_Reload_1_Motor"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AM_Haru_Preskill_Face.AM_Haru_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AM_Haru_Preskill_Cloth.AM_Haru_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AM_Haru_Preskill_Motor.AM_Haru_Preskill_Motor"
+      },
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Cloth.AS_Haru_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Weapon.AS_Haru_Reload_1_Weapon",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Motor.AS_Haru_Reload_1_Motor"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DriveShow": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_SpecialIdle_Cloth.AS_Haru_SpecialIdle_Cloth",
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_RidingShow_Face.AS_Haru_RidingShow_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_RidingShow_Cloth.AS_Haru_RidingShow_Cloth",
+          "AdditionalMeshAnim": {
+            "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_RidingShow_Motor.AS_Haru_RidingShow_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_SpecialIdle_Cloth.AS_Haru_SpecialIdle_Cloth",
+          "AdditionalMeshAnim": {}
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Cloth.AS_Haru_Reload_1_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Weapon.AS_Haru_Reload_1_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Reload_1_Motor.AS_Haru_Reload_1_Motor"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AM_Haru_Dead_Cloth.AM_Haru_Dead_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitTwitch": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_HitTwitch_Cloth.AS_Haru_HitTwitch_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_HitBack_Motor.AS_Haru_HitBack_Motor"
+      },
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Show_Cloth.AS_Haru_Show_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_HitBack_Cloth.AS_Haru_HitBack_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_HitBack_Motor.AS_Haru_HitBack_Motor"
+      },
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Haru.LS_WaveEnd_HandKeyed_Sabbisu_Haru"
+      }
+    ],
+    "CommonAnimationConfig": {
+      "HoldingLoop": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Holding_Loop_Face.AS_Haru_Holding_Loop_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Holding_Loop_Cloth.AS_Haru_Holding_Loop_Cloth",
+        "AdditionalMeshAnim": {
+          "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Holding_Loop_Motor.AS_Haru_Holding_Loop_Motor",
+          "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Holding_Loop_Weapon.AS_Haru_Holding_Loop_Weapon"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "FullBody",
+        "NonMontageAdditionalAnimSlot": "FullBody",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 99,
+        "bStopAllMontageOnPlay": false
+      },
+      "HoldingEnd": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Holding_End_Face.AS_Haru_Holding_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Holding_End_Cloth.AS_Haru_Holding_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Holding_End_Motor.AS_Haru_Holding_End_Motor",
+          "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Holding_End_Weapon.AS_Haru_Holding_End_Weapon"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "FullBody",
+        "NonMontageAdditionalAnimSlot": "FullBody",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": false
+      },
+      "Counter1": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_1_Face.AS_Haru_Counter_1_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_1_Cloth.AS_Haru_Counter_1_Cloth",
+        "AdditionalMeshAnim": {
+          "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_1_Motor.AS_Haru_Counter_1_Motor",
+          "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_1_Weapon.AS_Haru_Counter_1_Weapon"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "FullBody",
+        "NonMontageAdditionalAnimSlot": "FullBody",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": false
+      },
+      "Counter2": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_1_Face.AS_Haru_Counter_1_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_1_Cloth.AS_Haru_Counter_1_Cloth",
+        "AdditionalMeshAnim": {
+          "Vehicle": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_2_Motor.AS_Haru_Counter_2_Motor",
+          "Weapon": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_2_Weapon.AS_Haru_Counter_2_Weapon"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "FullBody",
+        "NonMontageAdditionalAnimSlot": "FullBody",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AS_Lobby_Haru_Formations_Face.AS_Lobby_Haru_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AS_Lobby_Haru_Formations_Cloth.AS_Lobby_Haru_Formations_Cloth"
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_CharacterSelect.LS_Haru_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_CharacterSelect_Face.AM_Haru_Lobby_CharacterSelect_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_CharacterSelect_Cloth.AM_Haru_Lobby_CharacterSelect_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_CharacterSelect_Rabbit.AM_Haru_Lobby_CharacterSelect_Rabbit"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_1_3.LS_Haru_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_3_Face.AM_Haru_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_3_Cloth.AM_Haru_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_3_Rabbit.AM_Haru_Lobby_Overview_1_3_Rabbit"
+      }
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_1_2.LS_Haru_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_2_Face.AM_Haru_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_2_Cloth.AM_Haru_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_2_Rabbit.AM_Haru_Lobby_Overview_1_2_Rabbit"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_1_3.LS_Haru_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_3_Face.AM_Haru_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_3_Cloth.AM_Haru_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_3_Rabbit.AM_Haru_Lobby_Overview_1_3_Rabbit"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_1_2.LS_Haru_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_2_Face.AM_Haru_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_2_Cloth.AM_Haru_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_2_Rabbit.AM_Haru_Lobby_Overview_1_2_Rabbit"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_1_4.LS_Haru_Lobby_Overview_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_4_Face_Montage.AM_Haru_Lobby_Overview_1_4_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_4_Cloth_Montage.AM_Haru_Lobby_Overview_1_4_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_4_Rabbit.AM_Haru_Lobby_Overview_1_4_Rabbit"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_3_1.LS_Haru_Lobby_Overview_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_3_1_Face.AM_Haru_Lobby_Overview_3_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_3_1_Cloth.AM_Haru_Lobby_Overview_3_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_3_1_Rabbit.AM_Haru_Lobby_Overview_3_1_Rabbit"
+      }
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_3_2.LS_Haru_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_3_2_Face.AM_Haru_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_3_2_Cloth.AM_Haru_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_3_2_Rabbit.AM_Haru_Lobby_Overview_3_2_Rabbit"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_2_1.LS_Haru_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_2_1_Face.AM_Haru_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_2_1_Cloth.AM_Haru_Lobby_Overview_2_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_2_1_Rabbit.AM_Haru_Lobby_Overview_2_1_Rabbit"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_2_3.LS_Haru_Lobby_Overview_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_2_3_Face.AM_Haru_Lobby_Overview_2_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_2_3_Cloth.AM_Haru_Lobby_Overview_2_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_2_3_Rabbit.AM_Haru_Lobby_Overview_2_3_Rabbit"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/LS_Haru_Lobby_Overview_1_Idle.LS_Haru_Lobby_Overview_1_Idle"
+      },
+      "AkVoiceID": "Play_VO_Character_Haru_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_Idle_Face.AM_Haru_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_Idle_Cloth.AM_Haru_Lobby_Overview_1_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Overview_1_Idle_Rabbit.AM_Haru_Lobby_Overview_1_Idle_Rabbit"
+      }
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Idle_Face.AS_Haru_Lobby_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Idle_Cloth.AS_Haru_Lobby_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Idle_Rabbit.AS_Haru_Lobby_Idle_Rabbit"
+      }
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        -0.0,
+        0.0,
+        -0.996195,
+        0.087156
+      ],
+      "Translation": [
+        235.997543,
+        58.999832,
+        116.0
+      ]
+    }
+  },
+  "CharaFavIdleAnimSets": {
+    "DefaultClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Mini_Haru2026_Idle_Cloth.AS_Mini_Haru2026_Idle_Cloth",
+    "Start": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_Start_Face.AS_Haru_Favor_Idle_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_Start_Cloth.AS_Haru_Favor_Idle_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit_01": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_Start_Rabbit_01.AS_Haru_Favor_Idle_Start_Rabbit_01",
+        "Rabbit_02": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_Start_Rabbit_02.AS_Haru_Favor_Idle_Start_Rabbit_02"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "Loop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_loop_Face.AS_Haru_Favor_Idle_2_loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_loop_Cloth.AS_Haru_Favor_Idle_2_loop_Cloth",
+      "NonMontageBlendInTime": 0.6,
+      "NonMontageBlendOutTime": 0.2
+    },
+    "End": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_End2_Face.AS_Haru_Favor_Idle_2_End2_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_End2_Cloth.AS_Haru_Favor_Idle_2_End2_Cloth",
+      "NonMontageLoopCount": 1
+    },
+    "SpecialStart": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_Start_Face.AS_Haru_Favor_Idle_2_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_Start_Cloth.AS_Haru_Favor_Idle_2_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit_01": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_Start_Rabbit_01.AS_Haru_Favor_Idle_2_Start_Rabbit_01",
+        "Rabbit_02": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_Start_Rabbit_02.AS_Haru_Favor_Idle_2_Start_Rabbit_02"
+      },
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageLoopCount": 1
+    },
+    "SpecialLoop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_Loop_Face.AS_Haru_Favor_Idle_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_Loop_Cloth.AS_Haru_Favor_Idle_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit_01": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_Loop_Rabbit_01.AS_Haru_Favor_Idle_Loop_Rabbit_01",
+        "Rabbit_02": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_Loop_Rabbit_02.AS_Haru_Favor_Idle_Loop_Rabbit_02"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "SpecialEnd": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_End_Face.AS_Haru_Favor_Idle_2_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_End_Cloth.AS_Haru_Favor_Idle_2_End_Cloth",
+      "AdditionalMeshAnim": {
+        "Rabbit_01": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_End_Rabbit_01.AS_Haru_Favor_Idle_2_End_Rabbit_01",
+        "Rabbit_02": "/Game/SMG/Art/Mini/DLG/Dating/Haru_Dating/optimize/Favor_Idle/AS_Haru_Favor_Idle_2_End_Rabbit_02.AS_Haru_Favor_Idle_2_End_Rabbit_02"
+      },
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1
+    },
+    "bPlayEndBeforeCycleInteraction": true
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/LS_Haru_LevelCompleteAnim.LS_Haru_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Haru/Animation/GaCha/AS_GaCha_Start_Haru_Cloth.AS_GaCha_Start_Haru_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Haru/Animation/GaCha/AS_GaCha_Start_Haru_Motor.AS_GaCha_Start_Haru_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T05/Model/SK_T05.SK_T05",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Haru/Animation/GaCha/LS_Haru_Gacha.LS_Haru_Gacha"
+    }
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_List_Haru.T_Hud_Card_Chara_List_Haru",
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara/T_Dynamic_GachaChara_Haru.T_Dynamic_GachaChara_Haru",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Haru.T_Dynamic_GachaChara_S_Haru"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Haru.T_Dynamic_CharaList_Haru",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Haru.T_Hud_Bubble_Head_Haru",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Haru.T_Dynamic_Chara_Loading_Haru",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Haru.T_Dynamic_CharaList_Haru",
+    "Card_SmallSkillIcon": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_04.T_HUD_Image_Cardsurface_04",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Haru_930.T_Hud_Card_Chara_Big_Haru_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Haru.T_Dynamic_Skill_Base_Haru",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Haru.T_Dynamic_Skill_Passive_Haru",
+    "Card_Selected": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Haru_930.T_Hud_Card_Chara_Haru_930",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Haru.MI_HUD_RoleLine_Haru",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Haru.T_Dynamic_CharaFav_Anecdote_Haru",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Haru_01.T_Dynamic_CharaFav_Anecdote_Haru_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Haru.T_Dynamic_Chara_Name_Haru",
+    "CharaDatingEntryImg": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_Haru.T_Dynamic_Dating_Role_Haru",
+    "CharaDatingCityWalkImg": "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_Haru.T_Dynamic_Activity_CityWalk_Role_Haru",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Haru.T_Illustration_Chara_Body_Haru",
+      "DiffuseColor": [
+        1.25,
+        1.2,
+        -0.114285,
+        0.165078
+      ],
+      "RecordColor": [
+        0.24,
+        -0.03,
+        -0.15,
+        1.0
+      ],
+      "AchieveColor": [
+        0.114,
+        0.246,
+        0.41,
+        0.265
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Haru.T_Illustration_Chara_Motor_Haru",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_ShuiPing.T_Dynamic_Chara_Constellation_ShuiPing"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role06.T_Chara_Skin_Role06"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.913194,
+      0.539039,
+      0.782803,
+      1.0
+    ],
+    "BillboardColor_02": [
+      1.0,
+      0.929598,
+      0.964425,
+      1.0
+    ]
+  },
+  "OffsetReferenceRootToZero": [
+    0.0,
+    0.486817,
+    -15.737366
+  ],
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.256002,
+    -82.910423
+  ],
+  "OffsetLevelUpCamera": [
+    18.0,
+    8.0,
+    4.0
+  ],
+  "CharaFavLocation": [
+    -152.0,
+    4.0,
+    -140.737366
+  ],
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1"
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Haru.SFX_System_Character_Haru"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Haru_Gacha_Click"
+  },
+  "AudioBattleSuccess": {
+    "Name": "Play_VOX_System_Character_Win_Haru"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_Haru_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Haru"
+  }
+}

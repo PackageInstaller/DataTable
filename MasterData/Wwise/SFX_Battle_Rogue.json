@@ -1,0 +1,411 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "192433496",
+        "@GUID": "{E5DD91D4-F9F5-4DFB-AF3C-7583DA3092A9}",
+        "@Language": "SFX",
+        "@Hash": "2463443619",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Rogue",
+        "ShortName": "SFX_Battle_Rogue",
+        "Path": "SFX_Battle_Rogue.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "707862658",
+              "@Name": "Play_SFX_Battle_Rogue_Robot_Combination",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Robot_Combination",
+              "@GUID": "{AFBF62B0-ABFE-48CF-AB71-D23AF75C59A2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.938271",
+              "@DurationMax": "3.938271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "871331252",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Robot_Combination.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Robot_Combination_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2893655474",
+              "@Name": "Play_SFX_Battle_Rogue_Robot_Move",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Robot_Move",
+              "@GUID": "{2D1F9E6E-D860-42C6-975F-343B861747F4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.307604",
+              "@DurationMax": "1.307604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "824581458",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Robot_Move.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Robot_Move_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2516011694",
+              "@Name": "Play_SFX_Battle_Rogue_Skill1_Laser",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\Play_SFX_Battle_Rogue_Skill1_Laser",
+              "@GUID": "{CD7A530B-C4C1-4720-A2A5-82C0AF96E74A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.659",
+              "@DurationMax": "1.792562",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "71312264",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill1_Laser_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill1_Laser_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "489899688",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill1_Laser_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill1_Laser_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "906760070",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill1_Laser_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill1_Laser_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4245646244",
+              "@Name": "Play_SFX_Battle_Rogue_Skill2_Expol",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\Play_SFX_Battle_Rogue_Skill2_Expol",
+              "@GUID": "{58E90A96-498A-4E05-89CB-D9C17DDDA653}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.298542",
+              "@DurationMax": "1.645",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "220905395",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill2_Expol_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill2_Expol_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "852523458",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill2_Expol_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill2_Expol_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "979758706",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill2_Expol_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill2_Expol_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1749333973",
+              "@Name": "Play_SFX_Battle_Rogue_Skill3_Missile",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\Play_SFX_Battle_Rogue_Skill3_Missile",
+              "@GUID": "{A98A6DD1-4978-4374-8EC2-54DDE15B949A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.619979",
+              "@DurationMax": "3.619979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "778785062",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill3_Missile.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill3_Missile_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2097067370",
+              "@Name": "Play_SFX_Battle_Rogue_Skill4_XHNF",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\Play_SFX_Battle_Rogue_Skill4_XHNF",
+              "@GUID": "{C11CEE08-0A4B-4497-AF21-E846226F9718}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.1285",
+              "@DurationMax": "2.1285",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "873226963",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill4_XHNF.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill4_XHNF_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1707917559",
+              "@Name": "Play_SFX_Battle_Rogue_Skill5_NLXL",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\Play_SFX_Battle_Rogue_Skill5_NLXL",
+              "@GUID": "{B0991CF5-5F9E-45DD-AF43-11FFDD8E6B9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.344833",
+              "@DurationMax": "3.344833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "791371829",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill5_NLXL.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill5_NLXL_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1710687924",
+              "@Name": "Play_SFX_Battle_Rogue_Skill6_DL",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\Play_SFX_Battle_Rogue_Skill6_DL",
+              "@GUID": "{3AC8672A-0CF1-4FBA-B4CC-E018946CA395}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.790187",
+              "@DurationMax": "2.406854",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "72205425",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill6_DL_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill6_DL_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "565893826",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill6_DL_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill6_DL_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "675188056",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill6_DL_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill6_DL_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3932006461",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_BaoZha",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_BaoZha",
+              "@GUID": "{5858E7E7-1139-49C8-94A4-3D59EEA34EF8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.144917",
+              "@DurationMax": "2.144917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "312861453",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_BaoZha.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_BaoZha_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2734149741",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_DiaoLing",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_DiaoLing",
+              "@GUID": "{E7F8CE11-EAE8-45FD-96DE-1C50858C149D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.336354",
+              "@DurationMax": "2.336354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "933735227",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_DiaoLing.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_DiaoLing_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1299659370",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_HuDun",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_HuDun",
+              "@GUID": "{6FD90080-DC2D-4BF8-899D-AB3BA99C03D8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.073604",
+              "@DurationMax": "2.073604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1014025989",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_HuDun.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_HuDun_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3512628833",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_JingZhun",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_JingZhun",
+              "@GUID": "{FF141DC1-348E-4AE6-8653-109857BF3040}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.621396",
+              "@DurationMax": "1.621396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1066214791",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_JingZhun.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_JingZhun_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2224958221",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_QiangLiFanJi",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_QiangLiFanJi",
+              "@GUID": "{25DFFE25-C5E9-429B-BB08-09562D77D3F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.514292",
+              "@DurationMax": "2.514292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "175175829",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_QiangLiFanJi.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_QiangLiFanJi_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "233971651",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_Ranse",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_Ranse",
+              "@GUID": "{1F3017FB-0818-474E-8A77-5F2411FEE7E8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.601375",
+              "@DurationMax": "1.601375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "479470257",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_Ranse.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_Ranse_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2657097361",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_XuRuo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_XuRuo",
+              "@GUID": "{06003148-FCDA-4E9F-93B8-41A4B5F5A78B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.075896",
+              "@DurationMax": "2.075896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "42416892",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_XuRuo.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_XuRuo_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2575383570",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_YinBao",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_YinBao",
+              "@GUID": "{EF07E439-F4F7-4DD1-93F8-DDB972A206CA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.561104",
+              "@DurationMax": "1.566563",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "45525123",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YinBao_1.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YinBao_1_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1048650739",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YinBao_2.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YinBao_2_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2509154957",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_YuanQi",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_YuanQi",
+              "@GUID": "{96820CC9-17D6-4795-8FEE-3EC1CA5EFE7A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.980292",
+              "@DurationMax": "1.980292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "917139666",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YuanQi.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YuanQi_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3542308259",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_YuanQi_QiangLi",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_YuanQi_QiangLi",
+              "@GUID": "{6EE63A11-440C-4E65-AF8C-0C186FFA3E47}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.72225",
+              "@DurationMax": "2.144917",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "205930458",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YuanQi_QiangLi_1.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YuanQi_QiangLi_1_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "420263766",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YuanQi_QiangLi_2.wav",
+                    "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_YuanQi_QiangLi_2_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1856891419",
+              "@Name": "Play_SFX_Battle_Rogue_Skill_ZhuoShao",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Rogue\\New\\Play_SFX_Battle_Rogue_Skill_ZhuoShao",
+              "@GUID": "{4BA5B3E1-3650-416B-B648-1D98192B40BA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.360271",
+              "@DurationMax": "2.360271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "317495608",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_ZhuoShao.wav",
+                  "Path": "SFX\\SFX_Battle\\Rogue\\SFX_Battle_Rogue_Skill_ZhuoShao_CD8EDA95.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

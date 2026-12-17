@@ -1,0 +1,1044 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "701417075",
+        "@GUID": "{564F71F4-6B98-427F-95AF-C1004E0721E6}",
+        "@Language": "Japanese",
+        "@Hash": "1572998037",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei",
+        "ShortName": "VOX_Battle_Character_Hakurei",
+        "Path": "Japanese\\VOX_Battle_Character_Hakurei.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "887667310",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Birth",
+              "@GUID": "{2F954724-4F77-4BC7-A2CE-AEC50E7DA52A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.838542",
+              "@DurationMax": "3.838542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "587680651",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Birth.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Birth_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1907138422",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Birth_001",
+              "@GUID": "{8DB60CD8-88AD-44B3-8D5C-3CC7E4318016}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.338542",
+              "@DurationMax": "2.338542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "587680651",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Birth.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Birth_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3715116688",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_Birth_CP_001",
+              "@GUID": "{8F17317D-7AFA-4B0B-B27B-6A3061EDCD39}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.186646",
+              "@DurationMax": "3.186646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "381775577",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "64421335",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_Birth_Member_CP_001",
+              "@GUID": "{B92EF23F-9EB6-4810-A4A8-CA64A866C817}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.486938",
+              "@DurationMax": "5.486938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "290295709",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3536439645",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_Chat_CP_001",
+              "@GUID": "{8F2DAF4E-229C-4369-B66B-C92672B96B11}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.06625",
+              "@DurationMax": "2.06625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1054351054",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3536439646",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_Chat_CP_002",
+              "@GUID": "{5D1D28D6-4290-4DDE-88D3-51B7A0A348FC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.786521",
+              "@DurationMax": "1.786521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "623920479",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "843268499",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Death",
+              "@GUID": "{46F2E306-D8EC-4DB8-A289-11485E2A82ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.592604",
+              "@DurationMax": "1.631542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "269741643",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "880564415",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2170517443",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Death_001",
+              "@GUID": "{147C932A-6235-42D7-99CD-777C3EA5CD4B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.631542",
+              "@DurationMax": "1.631542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "269741643",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2170517440",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Death_002",
+              "@GUID": "{CA985733-6A2B-483D-A4D7-5B5D9CDAF29C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.592604",
+              "@DurationMax": "1.592604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "880564415",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "898607892",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_FinallyKill",
+              "@GUID": "{8E52C8DA-D851-4342-8B3C-CB404C931051}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.1145",
+              "@DurationMax": "1.1145",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "932249150",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1124590928",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_FinallyKill_001",
+              "@GUID": "{C02BEABD-C845-45CE-91C7-E3C484117F36}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.1145",
+              "@DurationMax": "1.1145",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "932249150",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1116148588",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_FullAttack",
+              "@GUID": "{A6A6F070-6988-4228-AF41-26F609E43012}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.495438",
+              "@DurationMax": "1.758813",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "963660465",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1027394847",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "808298264",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_FullAttack_001",
+              "@GUID": "{7D92E490-1A10-4397-AE1B-19AAAF39C4CF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.758813",
+              "@DurationMax": "1.758813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "963660465",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "808298267",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_FullAttack_002",
+              "@GUID": "{F80F71A9-4A04-4B5A-BE33-77518ADBB960}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.495438",
+              "@DurationMax": "0.495438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1027394847",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3340249966",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_FullAttack_CP_001",
+              "@GUID": "{7587D357-BC1B-4BE9-BA9D-C308457F51A7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.711083",
+              "@DurationMax": "4.711083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "565048180",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3340249965",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_FullAttack_CP_002",
+              "@GUID": "{8E49B1CE-87D1-4EF5-BDB6-4D6DA7A44ADF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.314896",
+              "@DurationMax": "2.314896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "794967841",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3786811976",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Hint_001",
+              "@GUID": "{528EE1AD-5BDB-46FF-976C-894010964508}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.340437",
+              "@DurationMax": "2.340437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "158610472",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "301432028",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Hurt",
+              "@GUID": "{512B5CF8-7899-4B49-9950-EAE6104674F5}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.108833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "63619573",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "740376643",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hurt_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2404886792",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Hurt_001",
+              "@GUID": "{3D54472F-6289-4829-B825-A7A74BF62881}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.108833",
+              "@DurationMax": "1.108833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "63619573",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2404886795",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Hurt_002",
+              "@GUID": "{794970F8-D58B-451F-A10C-4902C04D7202}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.675396",
+              "@DurationMax": "0.675396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "740376643",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1947380886",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Injury",
+              "@GUID": "{59F0B34F-19DE-4751-B68D-019C7D495B06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.319813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "782176437",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1677142094",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Injury_001",
+              "@GUID": "{4AA1A300-C9A4-47CF-93AE-C70EA5237130}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.319813",
+              "@DurationMax": "1.319813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "782176437",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2625471112",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_Injury_CP_001",
+              "@GUID": "{A754E22F-5FB6-44D6-BB9A-8089D6C50BD9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.494854",
+              "@DurationMax": "2.494854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "603905571",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "867740118",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_NormalKill",
+              "@GUID": "{B7FDAD14-73C0-4A53-9AE5-32E53B8AFA65}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.428937",
+              "@DurationMax": "0.428937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "868427297",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "183899150",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_NormalKill_001",
+              "@GUID": "{EEC554DA-6AA3-40E0-8F38-344832B3929D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.428937",
+              "@DurationMax": "0.428937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "868427297",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3007523688",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Reload",
+              "@GUID": "{16AB66B5-BA4B-4195-BEE7-F1C3075707C8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.970833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "171134765",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "283682192",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3241675164",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Reload_001",
+              "@GUID": "{AB72F2DC-04D0-407E-829C-FEEF70CA2860}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.970833",
+              "@DurationMax": "1.970833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "171134765",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3241675167",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Reload_002",
+              "@GUID": "{C3599539-63D5-4E9C-94EE-5C8E7441B78C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.969167",
+              "@DurationMax": "1.969167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "283682192",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2584476099",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Skill_Long",
+              "@GUID": "{AA835819-60C5-4CDA-855A-BA5C279E963A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.246083",
+              "@DurationMax": "1.246083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "734000901",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "908223475",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Skill_Long_001",
+              "@GUID": "{77BAAB0B-E180-4712-AC06-832CACDFD4D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.246083",
+              "@DurationMax": "1.246083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "734000901",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1702804733",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Skill_Short",
+              "@GUID": "{AEA56339-07EE-4128-B35E-3C1F78ECC935}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.447458",
+              "@DurationMax": "0.909187",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "611211333",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "736541933",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Short_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4253335481",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Skill_Short_001",
+              "@GUID": "{2468C43C-2009-4858-8807-126C9B0B27C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "4253335482",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Skill_Short_002",
+              "@GUID": "{5CEA1D1A-2A4C-4A2C-969F-520D4EA23197}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.909187",
+              "@DurationMax": "0.909187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "611211333",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "939754072",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Song",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Song",
+              "@GUID": "{286D702C-A860-4570-8FC4-CFF62D216EE7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.436835",
+              "@DurationMax": "1.559008",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "365458423",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_001_F10798A6.wem"
+                  },
+                  {
+                    "@Id": "664372783",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_002_2DB0A06E.wem"
+                  },
+                  {
+                    "@Id": "895331235",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_003_922B1BDD.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3576285516",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Song_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Song_001",
+              "@GUID": "{0E1853DD-B1A8-4909-AD9D-103E7F829240}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.559008",
+              "@DurationMax": "1.559008",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "365458423",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_001_F10798A6.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3576285519",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Song_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Song_002",
+              "@GUID": "{0C922003-484A-44CE-A849-3C4FB02F9D29}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.508433",
+              "@DurationMax": "1.508433",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "664372783",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_002_2DB0A06E.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3576285518",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Song_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Song_003",
+              "@GUID": "{2CFA06D9-641C-42F1-9910-A490B13DF38C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.436835",
+              "@DurationMax": "1.436835",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "895331235",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Song_003_922B1BDD.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2667097104",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_SpecialAttack",
+              "@GUID": "{DBED52E6-69B1-4B36-BF56-20A1513E9527}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.155542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "493502534",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_SpecialAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_SpecialAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "758080125",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_SpecialAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_SpecialAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2112503156",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_SpecialAttack_001",
+              "@GUID": "{AB9675AD-3CF2-4ADD-9F8C-8103AD7F116C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.053229",
+              "@DurationMax": "2.053229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "758080125",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2112503159",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_SpecialAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_SpecialAttack_002",
+              "@GUID": "{C277F85B-682D-4F81-B3BE-8C605895BB07}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.155542",
+              "@DurationMax": "2.155542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "493502534",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_SpecialAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_SpecialAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1686755023",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Switch",
+              "@GUID": "{45DF82E9-7128-41BC-85F0-B4A7A8186084}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.743812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "330700125",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1752086887",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Switch_001",
+              "@GUID": "{D757FC15-46FF-4FD0-9DFB-75BEE1DAED8C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.743812",
+              "@DurationMax": "1.743812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "330700125",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3429395015",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_Switch_CP_001",
+              "@GUID": "{EDC8C0A5-8B3A-42A8-80B0-00F594E934D0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.959271",
+              "@DurationMax": "2.959271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1046717208",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3429395012",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\CP\\Play_VOX_Battle_Character_Hakurei_Switch_CP_002",
+              "@GUID": "{0C1C7B84-ED60-44EE-8AAE-DCDB787EE103}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.198437",
+              "@DurationMax": "2.198437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "811108228",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1905582659",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_UltraSkill_Long",
+              "@GUID": "{47EE7DCE-DD4A-43CA-9470-456359A09564}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.719208",
+              "@DurationMax": "3.719208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "465236225",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "762401907",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_UltraSkill_Long_001",
+              "@GUID": "{2DC3CF90-E4C5-4D78-ACDA-C0126BF0D3B5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.719208",
+              "@DurationMax": "3.719208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "465236225",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "839171709",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_UltraSkill_Short",
+              "@GUID": "{DA5A4AE2-A807-4A3F-904A-5CA9E5C28967}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.002729",
+              "@DurationMax": "1.636958",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "145455968",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Skill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "691740001",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3469302073",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_UltraSkill_Short_001",
+              "@GUID": "{A17C0249-6472-4A1F-9630-0C1908E3B907}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.002729",
+              "@DurationMax": "1.002729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "691740001",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3469302074",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_UltraSkill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_UltraSkill_Short_002",
+              "@GUID": "{5B62B7AB-A36C-4584-B674-589D38B2AF9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "39604808",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_Battle_Character_Hakurei_Wave",
+              "@GUID": "{458BCC7C-04E0-411F-AD4F-4F9A723550F9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.136333",
+              "@DurationMax": "2.831292",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "492096181",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "635065718",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "819848153",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2922991292",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Wave_001",
+              "@GUID": "{8C2C6F73-A027-4E3A-8AC2-21011C81A89C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.831292",
+              "@DurationMax": "1.831292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "492096181",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2922991295",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Wave_002",
+              "@GUID": "{97A98645-5D99-46F4-8B22-3FD4FD968720}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.548958",
+              "@DurationMax": "1.548958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "819848153",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2922991294",
+              "@Name": "Play_VOX_Battle_Character_Hakurei_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_Battle_Character_Hakurei_Wave_003",
+              "@GUID": "{987B0A05-B8ED-4919-A78E-B3B3440B6F20}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.136333",
+              "@DurationMax": "1.136333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "635065718",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_Battle_Character_Hakurei_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "665386022",
+              "@Name": "Play_VOX_System_Character_Win_Hakurei",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\Old\\Play_VOX_System_Character_Win_Hakurei",
+              "@GUID": "{7FAED5DB-12AC-4136-B26F-FCDEBE026B79}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.421917",
+              "@DurationMax": "3.421917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "672182097",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_System_Character_Win_Hakurei_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_System_Character_Win_Hakurei_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2317950238",
+              "@Name": "Play_VOX_System_Character_Win_Hakurei_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hakurei\\Hakurei\\New\\Play_VOX_System_Character_Win_Hakurei_001",
+              "@GUID": "{FEC6A655-402C-4CD3-9E5F-430231AA0931}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.421917",
+              "@DurationMax": "3.421917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "672182097",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hakurei\\VOX_System_Character_Win_Hakurei_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hakurei\\VOX_System_Character_Win_Hakurei_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

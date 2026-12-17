@@ -1,0 +1,1841 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "191191246",
+        "@GUID": "{BFC37685-C56A-49F8-8AF6-2A314A854EC7}",
+        "@Language": "SFX",
+        "@Hash": "175951494",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\BNK_VO_Character_Moliere_System",
+        "ShortName": "BNK_VO_Character_Moliere_System",
+        "Path": "BNK_VO_Character_Moliere_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2554857242",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Change_01",
+              "@GUID": "{B11C4E2E-9E99-4B84-9CB6-F2BB13156C6A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2554857241",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Change_02",
+              "@GUID": "{45BCBC68-2351-4254-83AD-760E7E9C3C03}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2554857240",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Change_03",
+              "@GUID": "{A8D2344D-D9F0-4FB3-8D0A-5F9B02F2847D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2506788431",
+              "@Name": "Play_VO_Character_Moliere_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_CoreActive_001",
+              "@GUID": "{76017E5C-FB58-406D-875B-6DFE3D1E7F77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "683515463",
+              "@Name": "Play_VO_Character_Moliere_System_Character_get_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_get_B",
+              "@GUID": "{D8AC8389-CD27-48DB-A20E-F24B16D8FB4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4066688206",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Lobby_Inter01_001",
+              "@GUID": "{C798FB40-66F5-4C2B-B223-82BF348B60AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4066688205",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Lobby_Inter01_002",
+              "@GUID": "{ADB6B39B-25BD-4E43-A408-04DC68E93329}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4066688204",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Lobby_Inter01_003",
+              "@GUID": "{9199B625-C186-421E-B9CB-66F4AC98CAE5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "500994913",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Lobby_Inter02_001",
+              "@GUID": "{9EFD227C-34C5-4435-B2EA-E9A2AA1D8C20}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "500994914",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Lobby_Inter02_002",
+              "@GUID": "{2E6E32C5-74AB-43B4-9123-083E51E7EEE8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "500994915",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Lobby_Inter02_003",
+              "@GUID": "{54C25009-CA0A-440F-82EA-ACA1F34D54E2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2791816108",
+              "@Name": "Play_VO_Character_Moliere_System_Character_LobbyRandom01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_LobbyRandom01_001",
+              "@GUID": "{29D38335-5C3A-461B-93E7-A069A49B5D28}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2791816111",
+              "@Name": "Play_VO_Character_Moliere_System_Character_LobbyRandom01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_LobbyRandom01_002",
+              "@GUID": "{A4950845-2C25-40A2-A483-C2D64AF4EBC3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2791816110",
+              "@Name": "Play_VO_Character_Moliere_System_Character_LobbyRandom01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_LobbyRandom01_003",
+              "@GUID": "{CAFACA90-EFC7-4877-A7BA-B862F47DBAE9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3135525147",
+              "@Name": "Play_VO_Character_Moliere_System_Character_LobbyRandom02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_LobbyRandom02_001",
+              "@GUID": "{5D6B8DF1-6DD4-4881-838D-866838C80F1B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3135525144",
+              "@Name": "Play_VO_Character_Moliere_System_Character_LobbyRandom02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_LobbyRandom02_002",
+              "@GUID": "{F3F040CE-F56A-4C65-ABC8-F12BBAC03953}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3135525145",
+              "@Name": "Play_VO_Character_Moliere_System_Character_LobbyRandom02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_LobbyRandom02_003",
+              "@GUID": "{E9E8BB67-BB29-420A-9E79-4C89BE09E82A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "161380790",
+              "@Name": "Play_VO_Character_Moliere_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_RisingStar_001",
+              "@GUID": "{E9CAB679-68E6-430C-BFBB-701BE13389FC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2573217096",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Select_001",
+              "@GUID": "{7AE9644D-A999-4787-A51B-B12CDE1FACAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "5196786",
+              "@Name": "Play_VO_Character_Moliere_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_UltimateUp_001",
+              "@GUID": "{E7B249D8-CB65-48D5-ABAA-DE5352507270}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1793407652",
+              "@Name": "Play_VO_Character_Moliere_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Character_Upgrade_001",
+              "@GUID": "{770A59E9-02D8-40E2-9916-93FE77A8989D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1325470857",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Gift_001",
+              "@GUID": "{81772BDF-98DC-48BD-BFAE-6E14D6F56B10}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1325470858",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Gift_002",
+              "@GUID": "{D1EFA7AA-606F-46D7-9054-D0D4201EB60A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1325470859",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Gift_003",
+              "@GUID": "{7E7200F7-A8E5-4870-80DD-0E858ED25CEF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2342261997",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_011",
+              "@GUID": "{9D7D8F3A-BBA3-4C6E-9F9F-43077797B712}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2342261998",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_012",
+              "@GUID": "{66E2EEC5-9329-471A-93EE-7622665B2D71}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2342261999",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_013",
+              "@GUID": "{9F2D9ECB-BDFC-49C1-A9EB-FA82E99059DE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2392594852",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_021",
+              "@GUID": "{CF8C89FA-BC45-4F72-BAC5-FCE46497DF2E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2392594855",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_022",
+              "@GUID": "{E8E64CCD-CE68-4FC0-8B2B-C83BE3A980DD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2392594854",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_023",
+              "@GUID": "{6F8C964D-85F1-438A-B874-8007872FCF9D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2375817267",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_031",
+              "@GUID": "{C1A85A52-8A9E-45B2-AB66-C8C5B4EC8A79}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2375817264",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_032",
+              "@GUID": "{BDAC44F4-B97A-4FDE-9DA7-95B8A895D297}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2375817265",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Greet_033",
+              "@GUID": "{A5FB0FEC-5CE0-43DD-AEBF-67442BF1AF0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1388621610",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_011",
+              "@GUID": "{D6E5F36B-26D2-4218-8D47-8591010522CE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "722811642",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_011_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_011_001",
+              "@GUID": "{7CA0541D-BBFC-4B84-8B3C-6AFFE4F1AEA2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "722811641",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_011_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_011_002",
+              "@GUID": "{B5572A47-A783-4D91-A170-20C932066FE0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1388621609",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_012",
+              "@GUID": "{23BA175F-4CFD-4BBB-A343-A22C17961985}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1388621608",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_013",
+              "@GUID": "{FABB5247-488D-4973-82FA-6D5F8BB9F702}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1776575452",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_013_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_013_001",
+              "@GUID": "{EA1BF924-8ABA-4CB7-9004-8359F32D8E73}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1776575455",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_013_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_013_002",
+              "@GUID": "{0CAEFD25-4E06-43A0-A8AB-33CC607A889D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1405399199",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_021",
+              "@GUID": "{828E6132-F189-43C6-83CA-2A670A3D4EB4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4090972471",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_021_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_021_001",
+              "@GUID": "{51128153-4FEB-4210-8E66-B303E9D0D412}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4090972468",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_021_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_021_002",
+              "@GUID": "{5ED26C34-D072-45B1-9379-C776FB325783}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1405399196",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_022",
+              "@GUID": "{DC8FBE57-8E91-41EA-90F9-17F67DA7511A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3322805832",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_022_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_022_001",
+              "@GUID": "{E835B8C6-303F-48AB-AC36-F401B4769F88}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3322805835",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_022_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_022_002",
+              "@GUID": "{C1B5176D-99C6-417A-BC8A-F27532F52A23}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1405399197",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_023",
+              "@GUID": "{D2159865-3A8A-48E6-A3AF-0C734B191CC9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "425311513",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_023_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_023_001",
+              "@GUID": "{55063D3A-7BD9-4DFB-8691-7FC789F98957}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "425311514",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_023_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_023_002",
+              "@GUID": "{03DBAC5B-298E-405C-9997-940EFAEC5C99}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1422176880",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_031",
+              "@GUID": "{7F5D562F-8A32-41CA-81B0-5713FC55B9A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "734896916",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_031_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_031_001",
+              "@GUID": "{3B65510D-5F6E-4156-BBB5-07ED8BA1DE5C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "734896919",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_031_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_031_002",
+              "@GUID": "{62BA4A32-66B1-4E5C-9B6F-9B0F947C841E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "734896918",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_031_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_031_003",
+              "@GUID": "{6C0AC63A-EFE6-436B-A843-5374805DBA39}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1422176883",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_032",
+              "@GUID": "{07B97A84-71A0-498F-B253-3E32D25D09A7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1073383139",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_032_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_032_001",
+              "@GUID": "{A50B9F1D-E252-4EAF-B139-C5F42FFCE92A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1073383136",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_032_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_032_002",
+              "@GUID": "{790E8FB4-D0ED-4100-A162-C3BB0F7EE1CA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1422176882",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_033",
+              "@GUID": "{FA096062-850A-4BBA-9B92-2EB52C1407BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2040845490",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_033_001",
+              "@GUID": "{ED90C1FF-7ADE-4EDB-A0F9-7109EAAB4E92}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2040845489",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_Interact_033_002",
+              "@GUID": "{C71CD915-D135-414F-B074-823F9D5E91B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3251014102",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_RankUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_RankUp_001",
+              "@GUID": "{56C3A752-1E40-4344-A504-57CE746248CE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3251014101",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_RankUp_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_RankUp_002",
+              "@GUID": "{49AB1498-8E68-483D-90B4-0C3BE4F3A590}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3251014100",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_RankUp_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_RankUp_003",
+              "@GUID": "{0F25029A-118D-48EC-8854-92C3AD7B2D4B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "879096731",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_RiderGift_001",
+              "@GUID": "{A9F18568-872E-4769-AD5D-363E5C568691}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1773417851",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_RiderGift_001_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_RiderGift_001_001",
+              "@GUID": "{9CE53718-4168-4C09-A32A-2CA5E73313EC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1773417848",
+              "@Name": "Play_VO_Character_Moliere_System_Favor_RiderGift_001_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Favor_RiderGift_001_002",
+              "@GUID": "{13426259-D3D0-4B4B-9607-63FF546CCA51}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2901627054",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR",
+              "@GUID": "{A542B23B-2EF9-4D07-8B07-9A175E3F4B10}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1049123728",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{3E4317B6-BAF4-4490-A44E-AF21E84B5943}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1049123731",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{D13A4BDE-0DB6-42D5-B1EA-86A47040BFE0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1049123730",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{2A994E87-64B8-4008-98A4-7AA58D23140F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3236669341",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{5CAB0568-F24C-44DE-82F6-CCCC5B18E8B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3236669342",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{B79F7F5D-70A8-494A-AA53-707DB3581247}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3236669343",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{C7F2FA25-98A5-4A3F-915A-BD806B8293E6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2956576823",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Return_001",
+              "@GUID": "{1E9B8365-4030-4450-83C5-0D16DDD1558A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2956576820",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Return_002",
+              "@GUID": "{A187F708-931D-41F3-B7DE-0F791622FE09}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2956576821",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_ASMR_Return_003",
+              "@GUID": "{AFCC54BE-C2D3-4E4A-BC33-CB79775EC9B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1999683792",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Begin_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Begin_001",
+              "@GUID": "{A1CA5FAC-6C59-4480-AA29-47451A5858FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1999683795",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Begin_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Begin_002",
+              "@GUID": "{7BB106A5-074C-49F0-9B95-1BB28DB50F3F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1999683794",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Begin_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Begin_003",
+              "@GUID": "{342DE6EC-834B-43D9-BD74-6E75F24CB272}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2066916444",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_End_001",
+              "@GUID": "{0373049C-0911-4B6E-8B8E-10E7C5C4C113}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2066916447",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_End_002",
+              "@GUID": "{30FA8879-0C84-457C-8324-EC45D2CA08B6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2066916446",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_End_003",
+              "@GUID": "{BEAD17AD-76EA-4713-BA1F-90B4876D7CD9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2329839164",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_001",
+              "@GUID": "{3B97C0C4-6D0D-453B-8F63-88074311A9F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3453989672",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_001_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_001_001",
+              "@GUID": "{D53C6DA9-E133-4F69-90E5-D4783B515375}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3453989675",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_001_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_001_002",
+              "@GUID": "{0FA5E5ED-33A2-4EC1-A2ED-568964F202BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2329839167",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_002",
+              "@GUID": "{02CB659A-B0AA-4F57-8348-751A3F1CEC84}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1650163479",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_002_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_002_001",
+              "@GUID": "{DED98040-8E41-4579-8CF5-DAF00AD44C86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1650163476",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_002_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_002_002",
+              "@GUID": "{1B19821B-42AE-4065-8EFF-02F2E7CD72F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2329839166",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{313B42B3-0E22-48BF-BB07-698AA06A8280}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "794797190",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_003_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_003_001",
+              "@GUID": "{E5FAB83E-300E-414E-8A43-381D9319E24F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "794797189",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_003_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter01_003_002",
+              "@GUID": "{55280A4D-CE5E-4492-9CA5-9EC462B5C36C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2673548203",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{705EB86A-8DF0-416E-BAEC-81EDB3ECE8D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2673548200",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{338285A7-EC6B-4C49-BF8E-CF54E299F01C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2673548201",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{297F79CC-2AF6-4C08-A75E-767988A97F95}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3614999258",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{E7D292E3-E47B-4278-AD18-1950ACCF6114}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3614999257",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{CD90EC81-0A24-4DE9-A004-2173F7CDD813}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3614999256",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{DB15CD94-955B-4B28-92AF-21ED07D5A526}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1414155622",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter01_001",
+              "@GUID": "{E775042A-1F2B-4647-B4E2-7CCCF9D85CD2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1414155621",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter01_002",
+              "@GUID": "{7A476327-79B5-414B-81DE-294DF01A406B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1414155620",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter01_003",
+              "@GUID": "{768E72A3-6E61-4FAB-BA77-ED45073A477C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "984361689",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter02_001",
+              "@GUID": "{C33668EB-360C-436C-81B9-F6180515A548}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "984361690",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter02_002",
+              "@GUID": "{719E9D72-A500-4365-8E46-9804DE3B90D3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "984361691",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter02_003",
+              "@GUID": "{8D0136F5-53CE-4654-B405-FDA7533841FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3881856008",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter03_001",
+              "@GUID": "{3171A3D3-28B2-4EE3-BA57-B9B4B936FF93}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3881856011",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter03_002",
+              "@GUID": "{0E2890DB-D0B2-4017-B5C7-0A88458BEB14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3881856010",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Inter03_003",
+              "@GUID": "{065C43FE-3076-458B-988B-02F13BA1E781}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4207292742",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_001",
+              "@GUID": "{953AF3D7-59A4-4A5B-BC88-A0AF3F31FB81}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4207292741",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_002",
+              "@GUID": "{1BB6D3A4-A964-45DC-B2F8-52D637F144A4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4207292740",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_003",
+              "@GUID": "{2AB94D55-739B-408F-85C3-E02C99D125A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4101983088",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{F719A1AB-5E19-4E6D-B14D-EA4B790ABEE4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3011602343",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{07725126-F534-40EF-A7A8-11F2B4CE7C86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1562477616",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{7350FF81-D29A-439C-840C-2A2FA851820C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2438843043",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{359103C3-D64A-46DD-8DA5-C10F227FE3F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1356220061",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_Date_001",
+              "@GUID": "{6E378542-176B-4373-972F-F5BA7EECD0BA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1356220062",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_Date_002",
+              "@GUID": "{729CAE74-0B89-45AE-B06D-F6B16D1C6A53}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1356220063",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_Date_003",
+              "@GUID": "{DE23D581-3E6D-4BFF-A363-C8447FBF3E12}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3213440540",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{121E73CA-38D5-43C5-A161-93FAC769422B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1101147138",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Login",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Login",
+              "@GUID": "{0A128D26-C363-468C-BB3A-16521278D2FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3893549626",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Promotion_001",
+              "@GUID": "{A5926D04-7264-4C50-BDFB-75A8772F3B57}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3893549625",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Promotion_002",
+              "@GUID": "{87789C2A-0694-44A5-A9D8-750315C563FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3893549624",
+              "@Name": "Play_VO_Character_Moliere_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_Lobby_Promotion_003",
+              "@GUID": "{8EBCA011-C349-4F22-840F-002F51B3F826}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964896",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_001",
+              "@GUID": "{65C2220D-65B6-4E75-BC4E-48BF6264D1C7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964899",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_002",
+              "@GUID": "{BAC4BBB6-A4F2-41DA-96D8-8844AAF17CBD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964898",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_003",
+              "@GUID": "{437A3495-91B5-4466-B4B3-69FCB5F98539}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964901",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_004",
+              "@GUID": "{3284F678-BB67-415B-B348-19DF64DA8C18}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964900",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_005",
+              "@GUID": "{7CEBC7A6-2677-4AF3-B3F8-2A2659827DCE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964903",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_006",
+              "@GUID": "{6EB46525-6BDB-4600-A4F0-2EE987DA5987}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964902",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_007",
+              "@GUID": "{FEF98046-2092-41E6-A253-A53D5110F28C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964905",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_008",
+              "@GUID": "{CC9FA542-5201-49EA-994F-81B3A74281B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2720964904",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_009",
+              "@GUID": "{98E5A2A5-96D5-473D-A15A-3E65D252E463}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704187214",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_010",
+              "@GUID": "{507415DB-9D44-477A-8EEA-D48290EE03F6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704187215",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_011",
+              "@GUID": "{147CB1A4-94A1-401D-84A5-9643CEA0B2C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704187212",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_012",
+              "@GUID": "{EF2C3962-35D9-43F8-99D0-240A87985B62}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704187213",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_013",
+              "@GUID": "{0B655081-5CD4-49A8-9B6B-68424278A78A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704187210",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_014",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_014",
+              "@GUID": "{42203D10-2FF7-411E-81E5-9868884597A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704187211",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_015",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_015",
+              "@GUID": "{640A5C41-48B3-4184-93AC-BBB4B05E7A0E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704187208",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_016",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_016",
+              "@GUID": "{D7296A7A-2B73-4C2D-BED7-E573F0118EBE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704187209",
+              "@Name": "Play_VO_Character_Moliere_System_LoveWord_017",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_LoveWord_017",
+              "@GUID": "{4CFEE7DA-DC7D-47EC-B85B-8A0422A44589}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1422805226",
+              "@Name": "Play_VO_Character_Moliere_System_PrePare_Stage",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_PrePare_Stage",
+              "@GUID": "{FBDB072F-EED9-4FFE-AEE1-D652777CB9FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2331954531",
+              "@Name": "Play_VO_Character_Moliere_System_PrePare_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Moliere_System\\Play_VO_Character_Moliere_System_PrePare_Team",
+              "@GUID": "{CCD51902-B78A-465B-AF10-8A3BA1BC0857}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1988785103",
+              "@Name": "VO_Character_Moliere_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Change_01\\VO_Character_Moliere_System_Character_Change_01",
+              "@GUID": "{03394500-95D5-4028-A2C7-D3550EA7349C}"
+            },
+            {
+              "@Id": "1988785100",
+              "@Name": "VO_Character_Moliere_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Change_02\\VO_Character_Moliere_System_Character_Change_02",
+              "@GUID": "{65EE2A5A-670A-4F12-AA1A-71D3A6E759C2}"
+            },
+            {
+              "@Id": "1988785101",
+              "@Name": "VO_Character_Moliere_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Change_03\\VO_Character_Moliere_System_Character_Change_03",
+              "@GUID": "{8D92ACAC-5CDE-404B-9F75-5A125327A2C6}"
+            },
+            {
+              "@Id": "68081024",
+              "@Name": "VO_Character_Moliere_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_CoreActive_001\\VO_Character_Moliere_System_Character_CoreActive_001",
+              "@GUID": "{289C7664-74EE-43E6-A580-49527966D897}"
+            },
+            {
+              "@Id": "3152608934",
+              "@Name": "VO_Character_Moliere_System_Character_get_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_get_B\\VO_Character_Moliere_System_Character_get_B",
+              "@GUID": "{9976C4D4-F834-49DF-BCA4-92E7C136B3FE}"
+            },
+            {
+              "@Id": "624511359",
+              "@Name": "VO_Character_Moliere_System_Character_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Lobby_Inter01_001\\VO_Character_Moliere_System_Character_Lobby_Inter01_001",
+              "@GUID": "{E56D3861-33C6-45D2-A2C6-7D62D2C38187}"
+            },
+            {
+              "@Id": "624511356",
+              "@Name": "VO_Character_Moliere_System_Character_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Lobby_Inter01_002\\VO_Character_Moliere_System_Character_Lobby_Inter01_002",
+              "@GUID": "{D4C742DA-4BBC-471F-9799-A100BDCC0BC8}"
+            },
+            {
+              "@Id": "624511357",
+              "@Name": "VO_Character_Moliere_System_Character_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Lobby_Inter01_003\\VO_Character_Moliere_System_Character_Lobby_Inter01_003",
+              "@GUID": "{67C8D54E-7882-47E7-97DF-9C52C263FC40}"
+            },
+            {
+              "@Id": "4151312112",
+              "@Name": "VO_Character_Moliere_System_Character_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Lobby_Inter02_001\\VO_Character_Moliere_System_Character_Lobby_Inter02_001",
+              "@GUID": "{8EDA633F-EFE8-4547-A83D-E98422297030}"
+            },
+            {
+              "@Id": "4151312115",
+              "@Name": "VO_Character_Moliere_System_Character_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Lobby_Inter02_002\\VO_Character_Moliere_System_Character_Lobby_Inter02_002",
+              "@GUID": "{F65BD12B-4983-4705-A349-F1B3581FE88F}"
+            },
+            {
+              "@Id": "4151312114",
+              "@Name": "VO_Character_Moliere_System_Character_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Lobby_Inter02_003\\VO_Character_Moliere_System_Character_Lobby_Inter02_003",
+              "@GUID": "{2BCF6E03-3A3B-424B-91B1-65A10B19EF5C}"
+            },
+            {
+              "@Id": "430251501",
+              "@Name": "VO_Character_Moliere_System_Character_LobbyRandom01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_LobbyRandom01_001\\VO_Character_Moliere_System_Character_LobbyRandom01_001",
+              "@GUID": "{DF6CDC56-0319-44E8-8C50-5AD37D16FC09}"
+            },
+            {
+              "@Id": "430251502",
+              "@Name": "VO_Character_Moliere_System_Character_LobbyRandom01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_LobbyRandom01_002\\VO_Character_Moliere_System_Character_LobbyRandom01_002",
+              "@GUID": "{19AD09D8-67E4-4C7F-A336-36970773960B}"
+            },
+            {
+              "@Id": "430251503",
+              "@Name": "VO_Character_Moliere_System_Character_LobbyRandom01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_LobbyRandom01_003\\VO_Character_Moliere_System_Character_LobbyRandom01_003",
+              "@GUID": "{0F2711BC-C0C1-4B5D-89A8-78A1537BC4B8}"
+            },
+            {
+              "@Id": "854822490",
+              "@Name": "VO_Character_Moliere_System_Character_LobbyRandom02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_LobbyRandom02_001\\VO_Character_Moliere_System_Character_LobbyRandom02_001",
+              "@GUID": "{13E0632F-39DB-495E-B896-F470A8598BC5}"
+            },
+            {
+              "@Id": "854822489",
+              "@Name": "VO_Character_Moliere_System_Character_LobbyRandom02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_LobbyRandom02_002\\VO_Character_Moliere_System_Character_LobbyRandom02_002",
+              "@GUID": "{BEC7502C-9CCC-4565-8C8E-EFA6C95C03C8}"
+            },
+            {
+              "@Id": "854822488",
+              "@Name": "VO_Character_Moliere_System_Character_LobbyRandom02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_LobbyRandom02_003\\VO_Character_Moliere_System_Character_LobbyRandom02_003",
+              "@GUID": "{61C90576-B1F8-4324-8319-DF7767B585FE}"
+            },
+            {
+              "@Id": "380264573",
+              "@Name": "VO_Character_Moliere_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_RisingStar_001\\VO_Character_Moliere_System_Character_RisingStar_001",
+              "@GUID": "{2ED1C271-3D1E-4AE7-94C0-BAC4023B9168}"
+            },
+            {
+              "@Id": "1397230739",
+              "@Name": "VO_Character_Moliere_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Select_001\\VO_Character_Moliere_System_Character_Select_001",
+              "@GUID": "{9232D38C-ABDA-40C5-81C6-E88479A52632}"
+            },
+            {
+              "@Id": "923640625",
+              "@Name": "VO_Character_Moliere_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_UltimateUp_001\\VO_Character_Moliere_System_Character_UltimateUp_001",
+              "@GUID": "{B2A02D44-B9C3-4CA4-A065-1F7307F88663}"
+            },
+            {
+              "@Id": "2876622845",
+              "@Name": "VO_Character_Moliere_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Character_Upgrade_001\\VO_Character_Moliere_System_Character_Upgrade_001",
+              "@GUID": "{F6067699-68EF-4D28-8739-AF7B1B1B26F9}"
+            },
+            {
+              "@Id": "4016504990",
+              "@Name": "VO_Character_Moliere_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Gift_001\\VO_Character_Moliere_System_Favor_Gift_001",
+              "@GUID": "{72527826-A717-494A-B4D9-307FD963BB01}"
+            },
+            {
+              "@Id": "4016504989",
+              "@Name": "VO_Character_Moliere_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Gift_002\\VO_Character_Moliere_System_Favor_Gift_002",
+              "@GUID": "{C72AC022-C994-4ADD-9833-6BC885F23ED8}"
+            },
+            {
+              "@Id": "4016504988",
+              "@Name": "VO_Character_Moliere_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Gift_003\\VO_Character_Moliere_System_Favor_Gift_003",
+              "@GUID": "{4933EFE8-7B67-4562-9964-E6DBB9B773F4}"
+            },
+            {
+              "@Id": "2942947496",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_011\\VO_Character_Moliere_System_Favor_Greet_011",
+              "@GUID": "{C3154B2B-56B5-4601-A762-12CE8F389F75}"
+            },
+            {
+              "@Id": "2942947499",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_012\\VO_Character_Moliere_System_Favor_Greet_012",
+              "@GUID": "{C3354513-FEF2-4223-AF63-BC75917258BA}"
+            },
+            {
+              "@Id": "2942947498",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_013\\VO_Character_Moliere_System_Favor_Greet_013",
+              "@GUID": "{BB2106FF-7AE3-49A2-AF20-2A10D82BB86E}"
+            },
+            {
+              "@Id": "2892614609",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_021\\VO_Character_Moliere_System_Favor_Greet_021",
+              "@GUID": "{0C8F0115-7B40-4368-B4E5-E22E49AA3B14}"
+            },
+            {
+              "@Id": "2892614610",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_022\\VO_Character_Moliere_System_Favor_Greet_022",
+              "@GUID": "{11987592-B444-45A5-9318-63AD88FB79CE}"
+            },
+            {
+              "@Id": "2892614611",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_023\\VO_Character_Moliere_System_Favor_Greet_023",
+              "@GUID": "{D0F595A3-6C7F-4AA8-B0D6-D14E9194086A}"
+            },
+            {
+              "@Id": "2909392194",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_031\\VO_Character_Moliere_System_Favor_Greet_031",
+              "@GUID": "{651713DE-12DF-40B6-9E6D-47D261C720EC}"
+            },
+            {
+              "@Id": "2909392193",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_032\\VO_Character_Moliere_System_Favor_Greet_032",
+              "@GUID": "{FF4B560C-00A4-4A1F-B820-5DC57CA36571}"
+            },
+            {
+              "@Id": "2909392192",
+              "@Name": "VO_Character_Moliere_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Greet_033\\VO_Character_Moliere_System_Favor_Greet_033",
+              "@GUID": "{C1CA75A5-2692-4D7B-9B7B-633B5A1D7B47}"
+            },
+            {
+              "@Id": "1446699829",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_011\\VO_Character_Moliere_System_Favor_Interact_011",
+              "@GUID": "{CDB2B849-83D3-469E-A100-0BE8956769BC}"
+            },
+            {
+              "@Id": "2857406273",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_011_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_011_001\\VO_Character_Moliere_System_Favor_Interact_011_001",
+              "@GUID": "{4BD6E650-CE14-4529-BA7F-7DBC3D08B240}"
+            },
+            {
+              "@Id": "2857406274",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_011_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_011_002\\VO_Character_Moliere_System_Favor_Interact_011_002",
+              "@GUID": "{433F2D46-4963-474F-8819-A8E8A930F741}"
+            },
+            {
+              "@Id": "1446699830",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_012\\VO_Character_Moliere_System_Favor_Interact_012",
+              "@GUID": "{812E66C4-9B13-480F-91E4-1FACE189FB0B}"
+            },
+            {
+              "@Id": "1446699831",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_013\\VO_Character_Moliere_System_Favor_Interact_013",
+              "@GUID": "{E1B1BEBF-41FD-4A30-863E-D3DD8C653DA4}"
+            },
+            {
+              "@Id": "2324960831",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_013_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_013_001\\VO_Character_Moliere_System_Favor_Interact_013_001",
+              "@GUID": "{1C336C56-B59A-474E-85DB-534BB5160BAF}"
+            },
+            {
+              "@Id": "2324960828",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_013_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_013_002\\VO_Character_Moliere_System_Favor_Interact_013_002",
+              "@GUID": "{7C136155-C2B4-4B67-B821-D60BF87DF517}"
+            },
+            {
+              "@Id": "1497032588",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_021\\VO_Character_Moliere_System_Favor_Interact_021",
+              "@GUID": "{CEBD6B83-99A9-4A8C-9395-004EC32D15BE}"
+            },
+            {
+              "@Id": "3034235512",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_021_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_021_001\\VO_Character_Moliere_System_Favor_Interact_021_001",
+              "@GUID": "{0B9FD11B-F9E3-4F4B-8DF3-97B244404AE5}"
+            },
+            {
+              "@Id": "3034235515",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_021_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_021_002\\VO_Character_Moliere_System_Favor_Interact_021_002",
+              "@GUID": "{848A67CB-F2C6-457F-A035-866B19D7398E}"
+            },
+            {
+              "@Id": "1497032591",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_022\\VO_Character_Moliere_System_Favor_Interact_022",
+              "@GUID": "{41D91B5D-32D9-4A7F-AC58-99F56F507A96}"
+            },
+            {
+              "@Id": "2410265511",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_022_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_022_001\\VO_Character_Moliere_System_Favor_Interact_022_001",
+              "@GUID": "{AB8AA7A6-E1B2-425B-AD6B-699CD64C9EA3}"
+            },
+            {
+              "@Id": "2410265508",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_022_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_022_002\\VO_Character_Moliere_System_Favor_Interact_022_002",
+              "@GUID": "{79B9859F-1DE1-4842-A15C-F2291D318903}"
+            },
+            {
+              "@Id": "1497032590",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_023\\VO_Character_Moliere_System_Favor_Interact_023",
+              "@GUID": "{2E111836-2737-44A2-BED9-8C6B264572FA}"
+            },
+            {
+              "@Id": "375043030",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_023_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_023_001\\VO_Character_Moliere_System_Favor_Interact_023_001",
+              "@GUID": "{554DC553-C40C-43A0-872A-2F67673AC16C}"
+            },
+            {
+              "@Id": "375043029",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_023_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_023_002\\VO_Character_Moliere_System_Favor_Interact_023_002",
+              "@GUID": "{2F4BBB8E-C7D5-4F39-BE8B-04455330FAA4}"
+            },
+            {
+              "@Id": "1480255003",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_031\\VO_Character_Moliere_System_Favor_Interact_031",
+              "@GUID": "{D9FA0C6A-BFBC-47EA-9DEA-D0076B430C9E}"
+            },
+            {
+              "@Id": "3766865915",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_031_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_031_001\\VO_Character_Moliere_System_Favor_Interact_031_001",
+              "@GUID": "{32E031EF-213B-48CC-B0C5-5ED55693F606}"
+            },
+            {
+              "@Id": "3766865912",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_031_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_031_002\\VO_Character_Moliere_System_Favor_Interact_031_002",
+              "@GUID": "{334FF755-23B4-4F27-96B7-3A50888858FB}"
+            },
+            {
+              "@Id": "3766865913",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_031_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_031_003\\VO_Character_Moliere_System_Favor_Interact_031_003",
+              "@GUID": "{43AB8C91-1B43-430D-8837-7B623A336B27}"
+            },
+            {
+              "@Id": "1480255000",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_032\\VO_Character_Moliere_System_Favor_Interact_032",
+              "@GUID": "{91F8C062-E1A2-4A48-9370-F152DE38FD1E}"
+            },
+            {
+              "@Id": "1275724684",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_032_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_032_001\\VO_Character_Moliere_System_Favor_Interact_032_001",
+              "@GUID": "{2440F4BC-4AE5-446C-A40E-9128AC06BB6C}"
+            },
+            {
+              "@Id": "1275724687",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_032_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_032_002\\VO_Character_Moliere_System_Favor_Interact_032_002",
+              "@GUID": "{5B199F80-9294-4B8D-AB09-33EE0FA4AF0C}"
+            },
+            {
+              "@Id": "1480255001",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_033\\VO_Character_Moliere_System_Favor_Interact_033",
+              "@GUID": "{5D1837C5-D86F-4CC5-A466-BB4DC6B731B3}"
+            },
+            {
+              "@Id": "1189423229",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_033_001\\VO_Character_Moliere_System_Favor_Interact_033_001",
+              "@GUID": "{00FFEEE7-B870-4970-AD93-C0ECEBA82228}"
+            },
+            {
+              "@Id": "1189423230",
+              "@Name": "VO_Character_Moliere_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_Interact_033_002\\VO_Character_Moliere_System_Favor_Interact_033_002",
+              "@GUID": "{D32B38F3-E3DB-4A4B-A9CE-70C7E86CC0C1}"
+            },
+            {
+              "@Id": "3885396473",
+              "@Name": "VO_Character_Moliere_System_Favor_RankUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_RankUp_001\\VO_Character_Moliere_System_Favor_RankUp_001",
+              "@GUID": "{D18494C6-EE72-4597-A27D-00CB39589790}"
+            },
+            {
+              "@Id": "3885396474",
+              "@Name": "VO_Character_Moliere_System_Favor_RankUp_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_RankUp_002\\VO_Character_Moliere_System_Favor_RankUp_002",
+              "@GUID": "{BC876556-C727-477E-9649-70620159BA45}"
+            },
+            {
+              "@Id": "3885396475",
+              "@Name": "VO_Character_Moliere_System_Favor_RankUp_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_RankUp_003\\VO_Character_Moliere_System_Favor_RankUp_003",
+              "@GUID": "{88202198-0358-4D77-AEBE-925A0C5CE290}"
+            },
+            {
+              "@Id": "966180286",
+              "@Name": "VO_Character_Moliere_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_RiderGift_001\\VO_Character_Moliere_System_Favor_RiderGift_001",
+              "@GUID": "{7E059FEA-C488-491B-BEC4-B773D191FD2F}"
+            },
+            {
+              "@Id": "2839794694",
+              "@Name": "VO_Character_Moliere_System_Favor_RiderGift_001_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_RiderGift_001_001\\VO_Character_Moliere_System_Favor_RiderGift_001_001",
+              "@GUID": "{D84CA9A6-AAC7-453A-AC7B-511AB9FA3501}"
+            },
+            {
+              "@Id": "2839794693",
+              "@Name": "VO_Character_Moliere_System_Favor_RiderGift_001_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Favor_RiderGift_001_002\\VO_Character_Moliere_System_Favor_RiderGift_001_002",
+              "@GUID": "{D44D08D4-6A5C-4D2B-AB64-92BC8351DC3B}"
+            },
+            {
+              "@Id": "3752013421",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR\\VO_Character_Moliere_System_Lobby_ASMR",
+              "@GUID": "{86391E64-88B7-495B-A3DB-9EED2445B352}"
+            },
+            {
+              "@Id": "2543294143",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Inter01_001\\VO_Character_Moliere_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{4B7EA38C-6BF2-4E0D-B49E-5BAF30400569}"
+            },
+            {
+              "@Id": "2543294140",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Inter01_002\\VO_Character_Moliere_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{12CFE5C9-0899-40D9-8B3E-56EDA9843AE0}"
+            },
+            {
+              "@Id": "2543294141",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Inter01_003\\VO_Character_Moliere_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{5D1BFA9A-4BDB-4C3F-BAB5-9AC5F8A7FC01}"
+            },
+            {
+              "@Id": "3206677510",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Intro_001\\VO_Character_Moliere_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{73FB67FC-25FF-4017-B2E8-CE895B0AE9ED}"
+            },
+            {
+              "@Id": "3206677509",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Intro_002\\VO_Character_Moliere_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{BCD9510F-78AF-4CAC-9F0B-6F1244E29048}"
+            },
+            {
+              "@Id": "3206677508",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Intro_003\\VO_Character_Moliere_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{F7ECE754-74C9-45DF-A055-BC7AE3FE1E43}"
+            },
+            {
+              "@Id": "381998762",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Return_001\\VO_Character_Moliere_System_Lobby_ASMR_Return_001",
+              "@GUID": "{54DC647D-16B1-44B2-95CA-E4F70ED875E1}"
+            },
+            {
+              "@Id": "381998761",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Return_002\\VO_Character_Moliere_System_Lobby_ASMR_Return_002",
+              "@GUID": "{9E25BA17-6668-4853-B6CD-C16AD4AC8554}"
+            },
+            {
+              "@Id": "381998760",
+              "@Name": "VO_Character_Moliere_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_ASMR_Return_003\\VO_Character_Moliere_System_Lobby_ASMR_Return_003",
+              "@GUID": "{113430AB-6DB2-4A70-97A1-2643DF3B5B2F}"
+            },
+            {
+              "@Id": "2524058223",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Begin_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Begin_001\\VO_Character_Moliere_System_Lobby_Comp_Begin_001",
+              "@GUID": "{00EBA658-77A9-4405-BA9C-9296136D155E}"
+            },
+            {
+              "@Id": "2524058220",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Begin_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Begin_002\\VO_Character_Moliere_System_Lobby_Comp_Begin_002",
+              "@GUID": "{71F9FF89-AA14-41E6-9778-A2A073D23E06}"
+            },
+            {
+              "@Id": "2524058221",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Begin_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Begin_003\\VO_Character_Moliere_System_Lobby_Comp_Begin_003",
+              "@GUID": "{FFFD6F88-BC85-4E6B-8DC5-A408338CC48C}"
+            },
+            {
+              "@Id": "2432343407",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_End_001\\VO_Character_Moliere_System_Lobby_Comp_End_001",
+              "@GUID": "{ED679513-1A28-4E91-B3E8-CFF3AE4CF96A}"
+            },
+            {
+              "@Id": "2432343404",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_End_002\\VO_Character_Moliere_System_Lobby_Comp_End_002",
+              "@GUID": "{606DD6FB-F7B8-44E0-B0CB-5341173E0093}"
+            },
+            {
+              "@Id": "2432343405",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_End_003\\VO_Character_Moliere_System_Lobby_Comp_End_003",
+              "@GUID": "{753EE097-AA22-4EC5-AD79-E03AD25FEFC5}"
+            },
+            {
+              "@Id": "1995217911",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_001\\VO_Character_Moliere_System_Lobby_Comp_Inter01_001",
+              "@GUID": "{99449A83-DCB9-4A53-BFF0-6A340B8342F9}"
+            },
+            {
+              "@Id": "3229545855",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_001_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_001_001\\VO_Character_Moliere_System_Lobby_Comp_Inter01_001_001",
+              "@GUID": "{FE50512A-3E98-49E5-B7F3-936767491C62}"
+            },
+            {
+              "@Id": "3229545852",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_001_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_001_002\\VO_Character_Moliere_System_Lobby_Comp_Inter01_001_002",
+              "@GUID": "{B9F3641D-EA8E-4D18-8678-661A81178ED1}"
+            },
+            {
+              "@Id": "1995217908",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_002\\VO_Character_Moliere_System_Lobby_Comp_Inter01_002",
+              "@GUID": "{660E63E7-B234-4E44-84F8-C124E74437E0}"
+            },
+            {
+              "@Id": "2461379312",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_002_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_002_001\\VO_Character_Moliere_System_Lobby_Comp_Inter01_002_001",
+              "@GUID": "{71446ABE-6C0E-47A8-B5F5-04A1FAD6D29F}"
+            },
+            {
+              "@Id": "2461379315",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_002_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_002_002\\VO_Character_Moliere_System_Lobby_Comp_Inter01_002_002",
+              "@GUID": "{7FC71B10-2EF9-48C4-99BF-67512B7A5127}"
+            },
+            {
+              "@Id": "1995217909",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_003\\VO_Character_Moliere_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{C860C9C2-BFAC-400E-86EE-6946B5D54F12}"
+            },
+            {
+              "@Id": "3337533825",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_003_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_003_001\\VO_Character_Moliere_System_Lobby_Comp_Inter01_003_001",
+              "@GUID": "{2F5E1231-1B06-44DE-AE75-34F54F06D58D}"
+            },
+            {
+              "@Id": "3337533826",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter01_003_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter01_003_002\\VO_Character_Moliere_System_Lobby_Comp_Inter01_003_002",
+              "@GUID": "{BDA696CC-0C59-40B7-95B9-604963368814}"
+            },
+            {
+              "@Id": "1651508744",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter02_001\\VO_Character_Moliere_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{9B82CFC8-067D-4C6B-81E0-7FD27C6ECA55}"
+            },
+            {
+              "@Id": "1651508747",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter02_002\\VO_Character_Moliere_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{222C1288-48D4-48C3-973A-07ED0F733B8D}"
+            },
+            {
+              "@Id": "1651508746",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter02_003\\VO_Character_Moliere_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{57602C3C-5962-4774-B50D-66C145B482DA}"
+            },
+            {
+              "@Id": "3048981721",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter03_001\\VO_Character_Moliere_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{ED763523-2C97-467F-9096-D1780783469C}"
+            },
+            {
+              "@Id": "3048981722",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter03_002\\VO_Character_Moliere_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{4C6F84C0-0E88-4E9A-B1A3-0CE583B66831}"
+            },
+            {
+              "@Id": "3048981723",
+              "@Name": "VO_Character_Moliere_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Comp_Inter03_003\\VO_Character_Moliere_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{868DF3A6-1C76-4B50-983C-E10FD6E4BCDB}"
+            },
+            {
+              "@Id": "2387695663",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter01_001\\VO_Character_Moliere_System_Lobby_Inter01_001",
+              "@GUID": "{5050A7C0-B7F9-49BA-9A71-3CC62E9DADBC}"
+            },
+            {
+              "@Id": "2387695660",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter01_002\\VO_Character_Moliere_System_Lobby_Inter01_002",
+              "@GUID": "{A39F03AA-2C14-4E97-B71B-1FDF47F0E0C2}"
+            },
+            {
+              "@Id": "2387695661",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter01_003\\VO_Character_Moliere_System_Lobby_Inter01_003",
+              "@GUID": "{98F5581D-DB7D-4F9A-AD4A-2BF2AF3C91C1}"
+            },
+            {
+              "@Id": "2043986592",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter02_001\\VO_Character_Moliere_System_Lobby_Inter02_001",
+              "@GUID": "{4DD9F401-B283-4E39-941B-C942B18F5A4E}"
+            },
+            {
+              "@Id": "2043986595",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter02_002\\VO_Character_Moliere_System_Lobby_Inter02_002",
+              "@GUID": "{2951105F-04DD-4BD5-91A3-0CE7D31E822F}"
+            },
+            {
+              "@Id": "2043986594",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter02_003\\VO_Character_Moliere_System_Lobby_Inter02_003",
+              "@GUID": "{120C3D69-AA37-4DE4-84E6-70707BC1F48F}"
+            },
+            {
+              "@Id": "4079209073",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter03_001\\VO_Character_Moliere_System_Lobby_Inter03_001",
+              "@GUID": "{6ED72616-333D-44B1-913D-04D7B8FC1CD2}"
+            },
+            {
+              "@Id": "4079209074",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter03_002\\VO_Character_Moliere_System_Lobby_Inter03_002",
+              "@GUID": "{0CA9756C-CA95-41E7-817F-DD5E323F50E9}"
+            },
+            {
+              "@Id": "4079209075",
+              "@Name": "VO_Character_Moliere_System_Lobby_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Inter03_003\\VO_Character_Moliere_System_Lobby_Inter03_003",
+              "@GUID": "{F109C06B-ACA9-4EE7-8DFA-4B0DB081849D}"
+            },
+            {
+              "@Id": "3300416321",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_001\\VO_Character_Moliere_System_Lobby_Invitation_001",
+              "@GUID": "{5039282C-8D4D-4262-9CC9-56C4981A38EA}"
+            },
+            {
+              "@Id": "3300416322",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_002\\VO_Character_Moliere_System_Lobby_Invitation_002",
+              "@GUID": "{3B454072-EC44-4F34-89DD-F06DF0D5D014}"
+            },
+            {
+              "@Id": "3300416323",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_003\\VO_Character_Moliere_System_Lobby_Invitation_003",
+              "@GUID": "{417CCFE9-5494-4433-A3A4-54CCB4F92163}"
+            },
+            {
+              "@Id": "1717479705",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_Comp_001\\VO_Character_Moliere_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{B4C0E40D-4F85-49DA-836A-5B45217F8509}"
+            },
+            {
+              "@Id": "3403725348",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Moliere_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{2282E8D0-B9E5-4BE8-8F99-5752D38E4675}"
+            },
+            {
+              "@Id": "2393838467",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Moliere_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{86518C82-8B10-4EC0-A1B7-855B2C38F49F}"
+            },
+            {
+              "@Id": "3581776568",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Moliere_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{2C5AD792-A3CA-498B-8EE2-C0F523F33E07}"
+            },
+            {
+              "@Id": "826151128",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_Date_001\\VO_Character_Moliere_System_Lobby_Invitation_Date_001",
+              "@GUID": "{A5F92D06-370D-4BC7-838C-F0842BF65669}"
+            },
+            {
+              "@Id": "826151131",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_Date_002\\VO_Character_Moliere_System_Lobby_Invitation_Date_002",
+              "@GUID": "{CE2F5CE5-A9F0-4400-8C98-CBF8F6DBEB37}"
+            },
+            {
+              "@Id": "826151130",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_Date_003\\VO_Character_Moliere_System_Lobby_Invitation_Date_003",
+              "@GUID": "{67FE20A8-CA6A-42EC-B1D1-83EA3FE0E549}"
+            },
+            {
+              "@Id": "1173268587",
+              "@Name": "VO_Character_Moliere_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Invitation_Greet_001\\VO_Character_Moliere_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{1779A725-B155-4F4E-BD5A-BC2C74E0E29D}"
+            },
+            {
+              "@Id": "1133991175",
+              "@Name": "VO_Character_Moliere_System_Lobby_Login",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Login\\VO_Character_Moliere_System_Lobby_Login",
+              "@GUID": "{D484AD4F-746D-4E33-A91F-1E9CF4172479}"
+            },
+            {
+              "@Id": "3496985211",
+              "@Name": "VO_Character_Moliere_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Promotion_001\\VO_Character_Moliere_System_Lobby_Promotion_001",
+              "@GUID": "{4F59FD42-C4A8-494E-B8D4-59CD26F15768}"
+            },
+            {
+              "@Id": "3496985208",
+              "@Name": "VO_Character_Moliere_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Promotion_002\\VO_Character_Moliere_System_Lobby_Promotion_002",
+              "@GUID": "{DF0FFB58-AEED-4D8B-AD66-5F3B632C6D8C}"
+            },
+            {
+              "@Id": "3496985209",
+              "@Name": "VO_Character_Moliere_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_Lobby_Promotion_003\\VO_Character_Moliere_System_Lobby_Promotion_003",
+              "@GUID": "{FE5BFDBA-9E3D-42D8-AE69-DFE6E303D9E4}"
+            },
+            {
+              "@Id": "938358575",
+              "@Name": "VO_Character_Moliere_System_LoveWord_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_001\\VO_Character_Moliere_System_LoveWord_001",
+              "@GUID": "{CC7E788B-20AA-4EFB-9DC6-8DE319F4E619}"
+            },
+            {
+              "@Id": "938358572",
+              "@Name": "VO_Character_Moliere_System_LoveWord_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_002\\VO_Character_Moliere_System_LoveWord_002",
+              "@GUID": "{9801890D-6150-4393-A981-6A90B0BE7E51}"
+            },
+            {
+              "@Id": "938358573",
+              "@Name": "VO_Character_Moliere_System_LoveWord_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_003\\VO_Character_Moliere_System_LoveWord_003",
+              "@GUID": "{F477B42C-26AB-4590-A28B-4E32AA0F3C11}"
+            },
+            {
+              "@Id": "938358570",
+              "@Name": "VO_Character_Moliere_System_LoveWord_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_004\\VO_Character_Moliere_System_LoveWord_004",
+              "@GUID": "{0E6EE7A6-FFF4-4B4D-9FF9-A4A5288736C0}"
+            },
+            {
+              "@Id": "938358571",
+              "@Name": "VO_Character_Moliere_System_LoveWord_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_005\\VO_Character_Moliere_System_LoveWord_005",
+              "@GUID": "{4B1BEE37-74DE-406A-B675-C2CD305D35EB}"
+            },
+            {
+              "@Id": "938358568",
+              "@Name": "VO_Character_Moliere_System_LoveWord_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_006\\VO_Character_Moliere_System_LoveWord_006",
+              "@GUID": "{DD13BD7F-CE46-47E8-89F5-8621564AD138}"
+            },
+            {
+              "@Id": "938358569",
+              "@Name": "VO_Character_Moliere_System_LoveWord_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_007\\VO_Character_Moliere_System_LoveWord_007",
+              "@GUID": "{2A034F1B-11C9-4844-ADC9-B98BD33ABD7D}"
+            },
+            {
+              "@Id": "938358566",
+              "@Name": "VO_Character_Moliere_System_LoveWord_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_008\\VO_Character_Moliere_System_LoveWord_008",
+              "@GUID": "{9FCF33EA-40F4-4637-8CC0-F35B2E29E11C}"
+            },
+            {
+              "@Id": "938358567",
+              "@Name": "VO_Character_Moliere_System_LoveWord_009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_009\\VO_Character_Moliere_System_LoveWord_009",
+              "@GUID": "{9BAB86B9-0235-4A27-A665-EB38725FBFEE}"
+            },
+            {
+              "@Id": "955136129",
+              "@Name": "VO_Character_Moliere_System_LoveWord_010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_010\\VO_Character_Moliere_System_LoveWord_010",
+              "@GUID": "{F6A592AF-4B66-4282-81C2-B87EB6A2C3EB}"
+            },
+            {
+              "@Id": "955136128",
+              "@Name": "VO_Character_Moliere_System_LoveWord_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_011\\VO_Character_Moliere_System_LoveWord_011",
+              "@GUID": "{B70792B6-37C7-46B1-A0EE-7BE82C77BE55}"
+            },
+            {
+              "@Id": "955136131",
+              "@Name": "VO_Character_Moliere_System_LoveWord_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_012\\VO_Character_Moliere_System_LoveWord_012",
+              "@GUID": "{CE8B0D79-4190-4724-A85E-FDDB759E01F7}"
+            },
+            {
+              "@Id": "955136130",
+              "@Name": "VO_Character_Moliere_System_LoveWord_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_013\\VO_Character_Moliere_System_LoveWord_013",
+              "@GUID": "{D6081C74-8052-460B-BA47-9EF42DF6CDED}"
+            },
+            {
+              "@Id": "955136133",
+              "@Name": "VO_Character_Moliere_System_LoveWord_014",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_014\\VO_Character_Moliere_System_LoveWord_014",
+              "@GUID": "{74C40286-15BA-4D98-8085-172EC140AA7D}"
+            },
+            {
+              "@Id": "955136132",
+              "@Name": "VO_Character_Moliere_System_LoveWord_015",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_015\\VO_Character_Moliere_System_LoveWord_015",
+              "@GUID": "{8F7A0164-772F-4394-B7F6-22A5245EA556}"
+            },
+            {
+              "@Id": "955136135",
+              "@Name": "VO_Character_Moliere_System_LoveWord_016",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_016\\VO_Character_Moliere_System_LoveWord_016",
+              "@GUID": "{F75D9203-D8F7-4F43-BF06-CC7EB525CA52}"
+            },
+            {
+              "@Id": "955136134",
+              "@Name": "VO_Character_Moliere_System_LoveWord_017",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_LoveWord_017\\VO_Character_Moliere_System_LoveWord_017",
+              "@GUID": "{0966299F-7616-48CE-BB7B-B2AEFA0E52E6}"
+            },
+            {
+              "@Id": "922891815",
+              "@Name": "VO_Character_Moliere_System_PrePare_Stage",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_PrePare_Stage\\VO_Character_Moliere_System_PrePare_Stage",
+              "@GUID": "{8C4216BC-41A5-4ECF-98A7-2B5A7A26549D}"
+            },
+            {
+              "@Id": "2650581484",
+              "@Name": "VO_Character_Moliere_System_PrePare_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System\\VO_Character_Moliere_System_PrePare_Team\\VO_Character_Moliere_System_PrePare_Team",
+              "@GUID": "{9429ADF0-480C-45F3-9337-70BB3635F7B1}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

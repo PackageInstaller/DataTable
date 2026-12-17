@@ -1,0 +1,17 @@
+{
+  "class": "/Script/Engine.StringTable",
+  "namespace": "STAISkills",
+  "count": 10,
+  "entries": {
+    "Single_DMG": "单体",
+    "AoE_DMG": "群体",
+    "Perk": "被动",
+    "Heal": "治疗",
+    "Summon": "召唤",
+    "Others": "其他",
+    "Charge": "蓄力",
+    "Locked": "锁定",
+    "Buff": "增益",
+    "Coordination": "协同"
+  }
+}

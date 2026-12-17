@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "993353708",
+        "@GUID": "{CBA2F67F-8C0B-4EA0-8ABB-8B57A771C33B}",
+        "@Language": "Japanese",
+        "@Hash": "897426816",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Giselle_ASMR",
+        "ShortName": "SFX_System_Character_Giselle_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Giselle_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2295668697",
+              "@Name": "Play_SFX_System_Giselle_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Giselle_ASMR\\Play_SFX_System_Giselle_ASMR",
+              "@GUID": "{AD5FECD9-95C1-47EF-B1D9-FB55DD56276F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "926.914551",
+              "@DurationMax": "926.914551",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "637195115",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_Giselle_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_Giselle_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3170407750",
+              "@Name": "Play_SFX_System_Giselle_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Giselle_ASMR\\Play_SFX_System_Giselle_ASMR_Loop",
+              "@GUID": "{6534A589-6FC9-47E8-BD76-8566B09FFBCE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "100.",
+              "@DurationMax": "100.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "105323459",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Giselle_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System_Giselle_ASMR_Loop_19155343.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

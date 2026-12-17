@@ -1,0 +1,70 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 9,
+  "rows": {
+    "ConsciousnessAbyss_EnterDailyChallenge_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，显影行动开始了，从这里进入吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "ConsciousnessAbyss_IntroduceDailyChallengeRule_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "挑战需要消耗翘曲核心，一天可以挑战多次，但只取领航员当天造成的最高伤害。打不完也没关系，癔兽的剩余生命值会保留到第二天。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "ConsciousnessAbyss_IntroduceDailyChallengeRewards_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每次挑战后，无论结果如何，都可以获得挑战奖励。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "ConsciousnessAbyss_IntroduceDailyChallengeRewardProgress_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "对癔兽造成的伤害越高，拿到的难度挑战奖励就越多！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "ConsciousnessAbyss_StartDailyChallenge_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "准备出击，领航员！",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "ConsciousnessAbyss_IntroduceConsciousnessSeaEntrance_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，快看！<TutorialTextSP>通路</>出现了！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Tower_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "ConsciousnessAbyss_StartConsciousnessSeaBattle_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "开始战斗吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Tower_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "ConsciousnessAbyss_StartBossRushBattle_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，叫上最厉害的RIDER，是时候跟它们正面交锋了！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "ConsciousnessAbyss_IntroduceBossRushRanking_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "排行榜功能已解锁，快去看看吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_004_Kyre",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

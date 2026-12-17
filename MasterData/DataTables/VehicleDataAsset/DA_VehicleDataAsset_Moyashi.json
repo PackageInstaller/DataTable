@@ -1,0 +1,586 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Moyashi.BP_Vehicle_Moyashi_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Moyashi_Display.BP_Vehicle_Moyashi_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "T11_Skill_01",
+      "Mesh": "/Game/SMG/Art/Character/Human/Moyashi/Weapon/SK_T11_Skill.SK_T11_Skill",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "T11_Skill_02",
+      "Mesh": "/Game/SMG/Art/Character/Human/Moyashi/Weapon/SK_T11_Skill.SK_T11_Skill",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T11/Model/SK_T11_Ctrl.SK_T11_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T11/Model/SK_T11.SK_T11",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T11/Model/MI_T11_Tr.MI_T11_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_04.MI_T0X_Tyre_04",
+        "/Game/SMG/Art/Vehicle/T0X/T11/Model/MI_T11_Main.MI_T11_Main"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Light_001.NS_Moyashi_Vehicle_loop_Light_001",
+          "SocketName": "root",
+          "RelativeLoc": [
+            2.829384,
+            70.412956,
+            94.527962
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Glow_low.NS_Moyashi_Vehicle_loop_Glow_low",
+          "SocketName": "L_wheelSide_main_jnt",
+          "RelativeLoc": [
+            3.251644,
+            -16.799824,
+            30.459347
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Glow_low.NS_Moyashi_Vehicle_loop_Glow_low",
+          "SocketName": "R_wheelSide_main_jnt",
+          "RelativeLoc": [
+            6.70108,
+            16.067406,
+            -33.036499
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Word_low.NS_Moyashi_Vehicle_loop_Word_low",
+          "SocketName": "L_wheelSide_main_jnt",
+          "RelativeLoc": [
+            0.63305,
+            -9.335983,
+            28.001953
+          ],
+          "RelativeRot": [
+            0.247806,
+            2.061705,
+            -97.819733
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Word_low.NS_Moyashi_Vehicle_loop_Word_low",
+          "SocketName": "R_wheelSide_main_jnt",
+          "RelativeLoc": [
+            0.274368,
+            5.053555,
+            -29.873558
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_Show_Elec_low.NS_Moyashi_Vehicle_Show_Elec_low",
+          "SocketName": "R_wheelSide_main_jnt",
+          "RelativeLoc": [
+            0.886484,
+            0.86606,
+            -23.969015
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_Show_Elec_low.NS_Moyashi_Vehicle_Show_Elec_low",
+          "SocketName": "L_wheelSide_main_jnt",
+          "RelativeLoc": [
+            4.953022,
+            -6.004492,
+            31.751602
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Show/NS_Moyashi_Vehicle_loop_Light_002.NS_Moyashi_Vehicle_loop_Light_002",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            79.781136,
+            50.204483,
+            -13.434631
+          ],
+          "RelativeRot": [
+            0.0,
+            15.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_light003.NS_Moyashi_Vehicle_loop_light003",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -3.776321,
+            -70.374016,
+            63.489544
+          ],
+          "RelativeRot": [
+            0.0,
+            0.000359,
+            -3.052409
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Show/NS_Moyashi_Vehicle_loop_Light_001.NS_Moyashi_Vehicle_loop_Light_001",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -2.307426,
+            -13.977919,
+            31.18191
+          ],
+          "RelativeRot": [
+            90.0,
+            35.2644,
+            35.2644
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T11/Model/SK_T11_Ctrl.SK_T11_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T11/Model/SK_T11.SK_T11",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T11/Model/MI_T11_Tr.MI_T11_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_4.MI_T0X_Tyre_4",
+        "/Game/SMG/Art/Vehicle/T0X/T11/Model/MI_T11_Main.MI_T11_Main"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Light_001.NS_Moyashi_Vehicle_loop_Light_001",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -4.115017,
+            45.686306,
+            96.691299
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Glow_2.NS_Moyashi_Vehicle_loop_Glow_2",
+          "SocketName": "L_wheelSide_main_jnt",
+          "RelativeLoc": [
+            3.251644,
+            -16.799824,
+            30.459347
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Glow_2.NS_Moyashi_Vehicle_loop_Glow_2",
+          "SocketName": "R_wheelSide_main_jnt",
+          "RelativeLoc": [
+            6.70108,
+            16.067406,
+            -33.036499
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Word_001.NS_Moyashi_Vehicle_loop_Word_001",
+          "SocketName": "L_wheelSide_main_jnt",
+          "RelativeLoc": [
+            0.633048,
+            -9.335976,
+            28.001957
+          ],
+          "RelativeRot": [
+            0.247806,
+            2.061705,
+            -97.819733
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_loop_Word_001.NS_Moyashi_Vehicle_loop_Word_001",
+          "SocketName": "R_wheelSide_main_jnt",
+          "RelativeLoc": [
+            0.274368,
+            5.053555,
+            -29.873558
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_Show_Elec.NS_Moyashi_Vehicle_Show_Elec",
+          "SocketName": "L_wheelSide_main_jnt",
+          "RelativeLoc": [
+            4.953022,
+            -6.004492,
+            31.751602
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_Moyashi_Vehicle_Show_Elec.NS_Moyashi_Vehicle_Show_Elec",
+          "SocketName": "R_wheelSide_main_jnt",
+          "RelativeLoc": [
+            0.886484,
+            0.86606,
+            -23.969015
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Show/NS_Moyashi_Vehicle_loop_Light_002.NS_Moyashi_Vehicle_loop_Light_002",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            79.781136,
+            50.204483,
+            -13.434631
+          ],
+          "RelativeRot": [
+            0.0,
+            15.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Advanced/NS_JN_MotorShow_Sparke_01.NS_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000114,
+            -104.469818,
+            46.97863
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Moyashi/NS_Show/NS_Moyashi_Vehicle_loop_Light_003.NS_Moyashi_Vehicle_loop_Light_003",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -2.307426,
+            -13.977919,
+            31.18191
+          ],
+          "RelativeRot": [
+            90.0,
+            35.2644,
+            35.2644
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Motorshow_1_Montage.AM_Moyashi_Lobby_Motorshow_1_Montage",
+      "AdditionalMeshAnim": {
+        "T11_Skill_01": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_MotorShow_T11_Skill_01.AM_Moyashi_Lobby_MotorShow_T11_Skill_01",
+        "T11_Skill_02": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_MotorShow_T11_Skill_02.AM_Moyashi_Lobby_MotorShow_T11_Skill_02"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Motorshow_2_Montage.AM_Moyashi_Lobby_Motorshow_2_Montage",
+      "AdditionalMeshAnim": {
+        "T11_Skill_01": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_MotorShow_T11_Skill_01.AM_Moyashi_Lobby_MotorShow_T11_Skill_01",
+        "T11_Skill_02": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_MotorShow_T11_Skill_02.AM_Moyashi_Lobby_MotorShow_T11_Skill_02"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_MotorShow_SpecialIdle_Montage.AM_Moyashi_Lobby_MotorShow_SpecialIdle_Montage",
+        "AdditionalMeshAnim": {
+          "T11_Skill_01": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_MotorShow_SpecialIdle_Skill_02_Montage.AM_Moyashi_Lobby_MotorShow_SpecialIdle_Skill_02_Montage",
+          "T11_Skill_02": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_MotorShow_SpecialIdle_Skill_01_Montage.AM_Moyashi_Lobby_MotorShow_SpecialIdle_Skill_01_Montage"
+        },
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Moyashi.SFX_System_Character_Moyashi"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      0.022606,
+      -40.4505
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      0.022652,
+      -13.250664
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -12.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -28.0,
+    20.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Moyashi.T_Dynamic_Motor_Moyashi",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Moyashi.T_Dynamic_GachaMotor_S_Moyashi"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -130.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -30.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -50.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Moyashi_AllAttack_VFX.LS_Moyashi_AllAttack_VFX"
+}

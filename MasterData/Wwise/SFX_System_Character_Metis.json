@@ -1,0 +1,380 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4068001105",
+        "@GUID": "{0B030E94-B47E-4476-971E-8552E477751E}",
+        "@Language": "SFX",
+        "@Hash": "1582820184",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Metis",
+        "ShortName": "SFX_System_Character_Metis",
+        "Path": "SFX_System_Character_Metis.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1139377448",
+              "@Name": "Play_SFX_System_Metis_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Gacha_Click",
+              "@GUID": "{7D030B8C-3272-4AC0-88C7-D23B84825D5D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.841438",
+              "@DurationMax": "0.841438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "512963243",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3615792782",
+              "@Name": "Play_SFX_System_Metis_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Gacha_Post",
+              "@GUID": "{54BC4E98-FE39-494D-B095-2A84431EEC05}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.203792",
+              "@DurationMax": "11.203792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "34696268",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1021213667",
+              "@Name": "Play_SFX_System_Metis_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Gacha_Pre",
+              "@GUID": "{7E54B8CD-F9FB-4862-9DE9-D6F92AE478A7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.367354",
+              "@DurationMax": "4.367354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "362573040",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3892211031",
+              "@Name": "Play_SFX_System_Metis_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_CharacterSelect",
+              "@GUID": "{E027D25B-3FA9-495B-B2BD-41243FE9573D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.416721",
+              "@DurationMax": "10.416721",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "710138731",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_CharacterSelect_63EB17AB.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3456146778",
+              "@Name": "Play_SFX_System_Metis_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Motorshow_1",
+              "@GUID": "{A14F7D0C-D27D-40AF-B56E-340EC286D27A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.435843",
+              "@DurationMax": "7.435843",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "448336603",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Motorshow.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Motorshow_50E76E5E.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3456146777",
+              "@Name": "Play_SFX_System_Metis_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Motorshow_2",
+              "@GUID": "{9B26C4EE-6193-4FA9-AF64-4976FD74F504}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.435843",
+              "@DurationMax": "7.435843",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "448336603",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Motorshow.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Motorshow_50E76E5E.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1726130060",
+              "@Name": "Play_SFX_System_Metis_Lobby_Motorshow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Motorshow_SpecialIdle",
+              "@GUID": "{E032FEC0-49DD-4D78-99D0-D296342C4C1A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.44975",
+              "@DurationMax": "7.44975",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "138594206",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Motorshow_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Motorshow_Idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1593623312",
+              "@Name": "Play_SFX_System_Metis_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Overview_1_2",
+              "@GUID": "{A67F9B98-7E75-41C6-B2B1-569716A7F4D6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.818729",
+              "@DurationMax": "3.818729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "984944818",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_1_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_1_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1593623313",
+              "@Name": "Play_SFX_System_Metis_Lobby_Overview_1_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Overview_1_3",
+              "@GUID": "{E2741B07-1485-4B3C-B35F-76A44F67D64A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.694309",
+              "@DurationMax": "6.694309",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1036795846",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_1_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_1_3_A6765A14.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1593623318",
+              "@Name": "Play_SFX_System_Metis_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Overview_1_4",
+              "@GUID": "{7F7A62B5-0D87-4F8F-A08A-57000D452A4D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.501",
+              "@DurationMax": "4.501",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "21461636",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1593182060",
+              "@Name": "Play_SFX_System_Metis_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Overview_2_1",
+              "@GUID": "{8A89D4D5-68BA-489A-AB23-519CB084915C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.591437",
+              "@DurationMax": "4.591437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "764575847",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_2_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1593182062",
+              "@Name": "Play_SFX_System_Metis_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Overview_2_3",
+              "@GUID": "{A60A5D67-60F4-4DFC-A8A2-665F6AA5F211}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.863091",
+              "@DurationMax": "5.863091",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "173061932",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_2_3_114AD528.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2667096709",
+              "@Name": "Play_SFX_System_Metis_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Overview_3_1",
+              "@GUID": "{8E86321E-7ED2-40A5-9E91-273115B3D8EF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.725187",
+              "@DurationMax": "4.725187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "465591169",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2667096710",
+              "@Name": "Play_SFX_System_Metis_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Metis\\Play_SFX_System_Metis_Lobby_Overview_3_2",
+              "@GUID": "{16723B2C-4DE0-4EBB-A746-7C46FA0662FB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.134521",
+              "@DurationMax": "4.134521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "337413586",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_3_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Metis_Lobby_Overview_3_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

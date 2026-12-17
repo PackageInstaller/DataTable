@@ -1,0 +1,775 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3123103385",
+        "@GUID": "{7B87A081-844F-4434-BB13-9FD44605A2F9}",
+        "@Language": "SFX",
+        "@Hash": "383202136",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\BNK_VO_CharacterStory_Zola001",
+        "ShortName": "BNK_VO_CharacterStory_Zola001",
+        "Path": "BNK_VO_CharacterStory_Zola001.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3074799689",
+              "@Name": "Play_VO_CharacterStory_Zola001_001_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_001_Zola",
+              "@GUID": "{222F802D-C61F-4714-BD58-C12F865F99B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "637499800",
+              "@Name": "Play_VO_CharacterStory_Zola001_002_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_002_Zola",
+              "@GUID": "{A0C9E979-2F81-4263-B894-055BA5A28BA6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "191323335",
+              "@Name": "Play_VO_CharacterStory_Zola001_003_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_003_Zola",
+              "@GUID": "{4EFF4526-DBFE-4BBD-9F21-F0BFEC2B6B09}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3614742110",
+              "@Name": "Play_VO_CharacterStory_Zola001_004_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_004_Zola",
+              "@GUID": "{DCAF87B6-BD13-4D8B-91A2-176D7200D9FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3216051533",
+              "@Name": "Play_VO_CharacterStory_Zola001_005_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_005_Zola",
+              "@GUID": "{4063C178-1953-44BA-81AB-060F1490E9A5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3012582988",
+              "@Name": "Play_VO_CharacterStory_Zola001_006_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_006_Zola",
+              "@GUID": "{25D240DB-BFC2-4107-BE1B-280B881437CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2608086203",
+              "@Name": "Play_VO_CharacterStory_Zola001_007_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_007_Zola",
+              "@GUID": "{AFB85844-4924-47A6-86F5-41781F7B4090}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1163196818",
+              "@Name": "Play_VO_CharacterStory_Zola001_008_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_008_Zola",
+              "@GUID": "{F812276F-0872-4426-8BAD-73C0BE20A20F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1911334132",
+              "@Name": "Play_VO_CharacterStory_Zola001_009_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_009_Siro",
+              "@GUID": "{293085FC-C549-413F-8ABF-392A00B4593A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2687930238",
+              "@Name": "Play_VO_CharacterStory_Zola001_010_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_010_Siro",
+              "@GUID": "{533B377C-1223-47F9-8925-B00C0254DE0B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3080163821",
+              "@Name": "Play_VO_CharacterStory_Zola001_011_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_011_Siro",
+              "@GUID": "{0544536F-291E-4B98-840A-E2E0E31E2BB4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "166367004",
+              "@Name": "Play_VO_CharacterStory_Zola001_012_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_012_Siro",
+              "@GUID": "{71A6E5FF-22A1-41E4-993A-BE70B2000994}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "724319147",
+              "@Name": "Play_VO_CharacterStory_Zola001_013_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_013_Siro",
+              "@GUID": "{1D399E4E-2964-4C61-8F1D-1C00FDB47396}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3661303466",
+              "@Name": "Play_VO_CharacterStory_Zola001_014_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_014_Siro",
+              "@GUID": "{5A3A72F7-BDF8-4BE2-A623-C0DEA233FDE4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4050977193",
+              "@Name": "Play_VO_CharacterStory_Zola001_015_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_015_Siro",
+              "@GUID": "{A9D9EE57-9AD6-4526-AADF-49613DD367DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2424864168",
+              "@Name": "Play_VO_CharacterStory_Zola001_016_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_016_Siro",
+              "@GUID": "{CC4E7997-F8B5-4B24-B525-430E8ED4E3C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1169653943",
+              "@Name": "Play_VO_CharacterStory_Zola001_017_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_017_Siro",
+              "@GUID": "{7D1EB730-5328-4FB8-9B3E-8D105BFB817A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1492805510",
+              "@Name": "Play_VO_CharacterStory_Zola001_018_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_018_Siro",
+              "@GUID": "{0F8FB719-A5A5-4C97-A172-6B850D5133CE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "769359381",
+              "@Name": "Play_VO_CharacterStory_Zola001_019_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_019_Siro",
+              "@GUID": "{62D54347-93A8-4663-B49E-88D71012CB0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3734458405",
+              "@Name": "Play_VO_CharacterStory_Zola001_020_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_020_Siro",
+              "@GUID": "{97C27E72-A7AC-40DD-83A1-0FBD6D849B37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3677858271",
+              "@Name": "Play_VO_CharacterStory_Zola001_021_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_021_Zola",
+              "@GUID": "{4146A7C9-9255-4D81-86BB-F4BB1360636C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1349489586",
+              "@Name": "Play_VO_CharacterStory_Zola001_022_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_022_Zola",
+              "@GUID": "{ADD5006A-2FF3-458A-869C-1EBB76A7F3F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1316741377",
+              "@Name": "Play_VO_CharacterStory_Zola001_023_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_023_Zola",
+              "@GUID": "{2B931295-68ED-4D9D-B852-7B1EB6E68D3E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1307130596",
+              "@Name": "Play_VO_CharacterStory_Zola001_024_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_024_Zola",
+              "@GUID": "{2D512B98-72D9-4119-BEDD-778B96653F20}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "902633811",
+              "@Name": "Play_VO_CharacterStory_Zola001_025_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_025_Zola",
+              "@GUID": "{4C586C39-3E2C-4FC2-A153-6DB551FFC3A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4121025106",
+              "@Name": "Play_VO_CharacterStory_Zola001_026_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_026_NPC01",
+              "@GUID": "{3300DB05-1E83-4FE5-886C-D61BAB2C9212}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3311438475",
+              "@Name": "Play_VO_CharacterStory_Zola001_027_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_027_NPC01",
+              "@GUID": "{1A80EBFB-D0F6-4F4B-8E51-3952D17305A4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3227427600",
+              "@Name": "Play_VO_CharacterStory_Zola001_028_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_028_NPC01",
+              "@GUID": "{124887A1-5A4A-40C9-B0D5-5AB81BDA23DA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1456499753",
+              "@Name": "Play_VO_CharacterStory_Zola001_029_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_029_NPC01",
+              "@GUID": "{FFB62369-D2DD-4193-BA33-61EC286600D4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1897749722",
+              "@Name": "Play_VO_CharacterStory_Zola001_031_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_031_NPC01",
+              "@GUID": "{1DD14259-73A4-415B-BD41-C0A0A528D4FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1012933468",
+              "@Name": "Play_VO_CharacterStory_Zola001_033_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_033_Zola",
+              "@GUID": "{1906596E-B72F-4524-A324-A269B938564D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3806976975",
+              "@Name": "Play_VO_CharacterStory_Zola001_034_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_034_NPC01",
+              "@GUID": "{331BAAFB-5E2A-4E77-AFDA-E6176D430396}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "673681450",
+              "@Name": "Play_VO_CharacterStory_Zola001_035_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_035_Zola",
+              "@GUID": "{996FDDAF-68FF-413E-99E7-6714A7C23C0E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3544156695",
+              "@Name": "Play_VO_CharacterStory_Zola001_036_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_036_Zola",
+              "@GUID": "{D40CBA89-F86C-4A71-BD70-8C46F57054E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1086201440",
+              "@Name": "Play_VO_CharacterStory_Zola001_037_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_037_NPC01",
+              "@GUID": "{617AE688-D8A2-4102-901E-E3148FC150A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "499821781",
+              "@Name": "Play_VO_CharacterStory_Zola001_038_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_038_Zola",
+              "@GUID": "{7006F5EC-6065-4A55-9ABD-F5A57CC463C5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "435695734",
+              "@Name": "Play_VO_CharacterStory_Zola001_040_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_040_Zola",
+              "@GUID": "{CBCED6B3-65C7-4010-9E30-B85AE6919DA2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "25872773",
+              "@Name": "Play_VO_CharacterStory_Zola001_041_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_041_Zola",
+              "@GUID": "{4FB147F2-E61C-432B-9757-8C530FD65D65}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2911872475",
+              "@Name": "Play_VO_CharacterStory_Zola001_046_NPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_046_NPC02",
+              "@GUID": "{1142791D-E41D-4644-9BC1-DE1A89BA4882}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2025248754",
+              "@Name": "Play_VO_CharacterStory_Zola001_047_NPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_047_NPC02",
+              "@GUID": "{798CAC1B-3571-4305-B2FD-373167D8E553}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2209105054",
+              "@Name": "Play_VO_CharacterStory_Zola001_048_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_048_Zola",
+              "@GUID": "{46FDC315-4EAF-4DEA-83D6-A9D1ABDDB504}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1810414477",
+              "@Name": "Play_VO_CharacterStory_Zola001_049_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_049_Zola",
+              "@GUID": "{693AFAA1-D4F8-4208-A705-A0AD199FD5FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1360040116",
+              "@Name": "Play_VO_CharacterStory_Zola001_051_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_051_Zola",
+              "@GUID": "{29325B45-3288-4353-BBBD-366D3541A0F1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2089260405",
+              "@Name": "Play_VO_CharacterStory_Zola001_052_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_052_Zola",
+              "@GUID": "{8E502833-9EB2-49D8-BB14-5CB3E87F59E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2482831142",
+              "@Name": "Play_VO_CharacterStory_Zola001_053_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_053_Zola",
+              "@GUID": "{6C4B62CD-1A93-4F38-A933-BFA4FC909D1C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3359602671",
+              "@Name": "Play_VO_CharacterStory_Zola001_054_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_054_Zola",
+              "@GUID": "{54EF2ACE-2E4C-44C6-8D4C-6D2959DD68D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3758876512",
+              "@Name": "Play_VO_CharacterStory_Zola001_055_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_055_Zola",
+              "@GUID": "{99A6D890-7085-403D-A3EA-F5F5C9F4E79A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1369547985",
+              "@Name": "Play_VO_CharacterStory_Zola001_056_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_056_Zola",
+              "@GUID": "{B979BD65-38A4-4C99-8489-C528591BB91E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2921809660",
+              "@Name": "Play_VO_CharacterStory_Zola001_057_NPC03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_057_NPC03",
+              "@GUID": "{53397E1F-AFCF-4976-8333-779818A6E879}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3439364735",
+              "@Name": "Play_VO_CharacterStory_Zola001_058_NPC03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_058_NPC03",
+              "@GUID": "{F687BD87-D48D-458D-938C-BFDE81F31C8B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1892623420",
+              "@Name": "Play_VO_CharacterStory_Zola001_060_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_060_Zola",
+              "@GUID": "{51AF7BC4-F7CE-42D0-8CCA-A5A885544564}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2654942781",
+              "@Name": "Play_VO_CharacterStory_Zola001_061_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_061_NPC01",
+              "@GUID": "{D6A984CB-98CD-477D-9390-B91B1486E07B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2202097594",
+              "@Name": "Play_VO_CharacterStory_Zola001_062_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_062_NPC01",
+              "@GUID": "{7FC800BD-4FE4-44EC-B065-E43F18295644}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3943321149",
+              "@Name": "Play_VO_CharacterStory_Zola001_063_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_063_Zola",
+              "@GUID": "{57FC765A-45B0-4CC6-B150-A3535CA628CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2793798208",
+              "@Name": "Play_VO_CharacterStory_Zola001_064_NPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_064_NPC01",
+              "@GUID": "{C2DC94AF-5259-4EC1-A415-46C77C451CE0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "924502391",
+              "@Name": "Play_VO_CharacterStory_Zola001_065_Zola",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_065_Zola",
+              "@GUID": "{8D6B413B-EE2E-4D08-AFBE-747A26FB83AA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4121884853",
+              "@Name": "Play_VO_CharacterStory_Zola001_066_NPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Zola001\\Play_VO_CharacterStory_Zola001_066_NPC02",
+              "@GUID": "{EA710F43-693F-43DF-AA19-19D4B7A8C3A1}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1845434686",
+              "@Name": "VO_CharacterStory_Zola001_001_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_001_Zola\\VO_CharacterStory_Zola001_001_Zola",
+              "@GUID": "{AB6D290D-F300-4954-8337-884D01465F65}"
+            },
+            {
+              "@Id": "838778779",
+              "@Name": "VO_CharacterStory_Zola001_002_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_002_Zola\\VO_CharacterStory_Zola001_002_Zola",
+              "@GUID": "{5F302DA9-3E22-473C-B520-AD3DC0DF0EF2}"
+            },
+            {
+              "@Id": "1243275564",
+              "@Name": "VO_CharacterStory_Zola001_003_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_003_Zola\\VO_CharacterStory_Zola001_003_Zola",
+              "@GUID": "{838B3D1A-435C-4370-B76C-7F70E3C5399F}"
+            },
+            {
+              "@Id": "934326953",
+              "@Name": "VO_CharacterStory_Zola001_004_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_004_Zola\\VO_CharacterStory_Zola001_004_Zola",
+              "@GUID": "{7F202922-B09B-41FB-BA6D-7CE35815FB39}"
+            },
+            {
+              "@Id": "1338926970",
+              "@Name": "VO_CharacterStory_Zola001_005_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_005_Zola\\VO_CharacterStory_Zola001_005_Zola",
+              "@GUID": "{07BACE81-B3F0-468A-A2C9-8524BB8F481C}"
+            },
+            {
+              "@Id": "2758663079",
+              "@Name": "VO_CharacterStory_Zola001_006_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_006_Zola\\VO_CharacterStory_Zola001_006_Zola",
+              "@GUID": "{970A627A-5B39-42AB-BA39-0A1D812BACB1}"
+            },
+            {
+              "@Id": "3163159928",
+              "@Name": "VO_CharacterStory_Zola001_007_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_007_Zola\\VO_CharacterStory_Zola001_007_Zola",
+              "@GUID": "{FA27F4B5-257A-4F8D-B84D-BF629AE0304C}"
+            },
+            {
+              "@Id": "3574392101",
+              "@Name": "VO_CharacterStory_Zola001_008_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_008_Zola\\VO_CharacterStory_Zola001_008_Zola",
+              "@GUID": "{5799EC15-0B94-405A-9E76-7AA8F6B4CFAB}"
+            },
+            {
+              "@Id": "4144128015",
+              "@Name": "VO_CharacterStory_Zola001_009_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_009_Siro\\VO_CharacterStory_Zola001_009_Siro",
+              "@GUID": "{EA6D8D2B-CDF7-41F2-BDA9-266919EBA0C2}"
+            },
+            {
+              "@Id": "960759061",
+              "@Name": "VO_CharacterStory_Zola001_010_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_010_Siro\\VO_CharacterStory_Zola001_010_Siro",
+              "@GUID": "{46A02AE9-1B4A-4583-9C36-393169BEB131}"
+            },
+            {
+              "@Id": "1684205190",
+              "@Name": "VO_CharacterStory_Zola001_011_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_011_Siro\\VO_CharacterStory_Zola001_011_Siro",
+              "@GUID": "{1C25D097-6D17-4BA8-A4D2-B3FA8AE98665}"
+            },
+            {
+              "@Id": "2315615347",
+              "@Name": "VO_CharacterStory_Zola001_012_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_012_Siro\\VO_CharacterStory_Zola001_012_Siro",
+              "@GUID": "{8E1B64C4-1CAF-4117-B016-9E83A5D713D7}"
+            },
+            {
+              "@Id": "3623328068",
+              "@Name": "VO_CharacterStory_Zola001_013_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_013_Siro\\VO_CharacterStory_Zola001_013_Siro",
+              "@GUID": "{4C0A40FE-F9D3-41FA-8C14-C339AF00F579}"
+            },
+            {
+              "@Id": "2291605873",
+              "@Name": "VO_CharacterStory_Zola001_014_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_014_Siro\\VO_CharacterStory_Zola001_014_Siro",
+              "@GUID": "{78E705F9-CFEF-4A05-B831-3B92388EF0AA}"
+            },
+            {
+              "@Id": "3184119890",
+              "@Name": "VO_CharacterStory_Zola001_015_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_015_Siro\\VO_CharacterStory_Zola001_015_Siro",
+              "@GUID": "{2269CA4B-96E9-4A80-BD87-A468DD354225}"
+            },
+            {
+              "@Id": "160809407",
+              "@Name": "VO_CharacterStory_Zola001_016_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_016_Siro\\VO_CharacterStory_Zola001_016_Siro",
+              "@GUID": "{302FD5EB-900E-41B4-93A8-13E427347F79}"
+            },
+            {
+              "@Id": "3675439376",
+              "@Name": "VO_CharacterStory_Zola001_017_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_017_Siro\\VO_CharacterStory_Zola001_017_Siro",
+              "@GUID": "{D4724B4E-8DA4-43D2-BBA5-C09C8238B2FF}"
+            },
+            {
+              "@Id": "3271563501",
+              "@Name": "VO_CharacterStory_Zola001_018_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_018_Siro\\VO_CharacterStory_Zola001_018_Siro",
+              "@GUID": "{37C821CF-CE0E-465B-9E20-D9C28050F067}"
+            },
+            {
+              "@Id": "2879329918",
+              "@Name": "VO_CharacterStory_Zola001_019_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_019_Siro\\VO_CharacterStory_Zola001_019_Siro",
+              "@GUID": "{A6DC57A8-5E45-4C5F-B906-B5E6C4B634AC}"
+            },
+            {
+              "@Id": "2810485550",
+              "@Name": "VO_CharacterStory_Zola001_020_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_020_Siro\\VO_CharacterStory_Zola001_020_Siro",
+              "@GUID": "{3A348CF6-A736-4BCB-BA12-B37B0B2CB293}"
+            },
+            {
+              "@Id": "2552409688",
+              "@Name": "VO_CharacterStory_Zola001_021_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_021_Zola\\VO_CharacterStory_Zola001_021_Zola",
+              "@GUID": "{AFC0B09E-EEC7-47BF-958D-5ED39A9DA7FF}"
+            },
+            {
+              "@Id": "376972041",
+              "@Name": "VO_CharacterStory_Zola001_022_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_022_Zola\\VO_CharacterStory_Zola001_022_Zola",
+              "@GUID": "{92F7FA8B-87E7-4846-A040-E5792A706E4E}"
+            },
+            {
+              "@Id": "823045594",
+              "@Name": "VO_CharacterStory_Zola001_023_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_023_Zola\\VO_CharacterStory_Zola001_023_Zola",
+              "@GUID": "{FAAD7606-EF8B-4AF5-B787-0F455CDDDEDA}"
+            },
+            {
+              "@Id": "4205122939",
+              "@Name": "VO_CharacterStory_Zola001_024_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_024_Zola\\VO_CharacterStory_Zola001_024_Zola",
+              "@GUID": "{C4DB5CF1-C9A8-4625-A506-8512055728F7}"
+            },
+            {
+              "@Id": "314755340",
+              "@Name": "VO_CharacterStory_Zola001_025_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_025_Zola\\VO_CharacterStory_Zola001_025_Zola",
+              "@GUID": "{952CE2F1-2640-48B2-AA59-B46A50C71ABA}"
+            },
+            {
+              "@Id": "1626292003",
+              "@Name": "VO_CharacterStory_Zola001_026_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_026_NPC01\\VO_CharacterStory_Zola001_026_NPC01",
+              "@GUID": "{72E73BBC-491D-443E-9300-B45DB79FE5E8}"
+            },
+            {
+              "@Id": "3787238698",
+              "@Name": "VO_CharacterStory_Zola001_027_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_027_NPC01\\VO_CharacterStory_Zola001_027_NPC01",
+              "@GUID": "{1C791669-7C3E-4A67-8977-66CAA71D1722}"
+            },
+            {
+              "@Id": "1940370545",
+              "@Name": "VO_CharacterStory_Zola001_028_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_028_NPC01\\VO_CharacterStory_Zola001_028_NPC01",
+              "@GUID": "{DBB83674-F5CF-4E96-8D33-C450DA181DAE}"
+            },
+            {
+              "@Id": "2826994264",
+              "@Name": "VO_CharacterStory_Zola001_029_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_029_NPC01\\VO_CharacterStory_Zola001_029_NPC01",
+              "@GUID": "{381C8588-8B1F-4DE2-911D-34C1C31EB459}"
+            },
+            {
+              "@Id": "2752908175",
+              "@Name": "VO_CharacterStory_Zola001_031_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_031_NPC01\\VO_CharacterStory_Zola001_031_NPC01",
+              "@GUID": "{DD1A8B3D-9369-4D62-9496-209AB701F653}"
+            },
+            {
+              "@Id": "887802839",
+              "@Name": "VO_CharacterStory_Zola001_033_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_033_Zola\\VO_CharacterStory_Zola001_033_Zola",
+              "@GUID": "{D5FCECAB-9957-423E-AB3D-9C3670B1857E}"
+            },
+            {
+              "@Id": "3074480794",
+              "@Name": "VO_CharacterStory_Zola001_034_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_034_NPC01\\VO_CharacterStory_Zola001_034_NPC01",
+              "@GUID": "{B69FB45E-A30A-4F8C-9D13-B64B71145EB4}"
+            },
+            {
+              "@Id": "3440587421",
+              "@Name": "VO_CharacterStory_Zola001_035_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_035_Zola\\VO_CharacterStory_Zola001_035_Zola",
+              "@GUID": "{328B36CA-828B-45EF-8AA3-7F04A2AA60D5}"
+            },
+            {
+              "@Id": "2185512476",
+              "@Name": "VO_CharacterStory_Zola001_036_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_036_Zola\\VO_CharacterStory_Zola001_036_Zola",
+              "@GUID": "{60145DC0-F773-4084-A51D-63FAD51930A0}"
+            },
+            {
+              "@Id": "3019603869",
+              "@Name": "VO_CharacterStory_Zola001_037_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_037_NPC01\\VO_CharacterStory_Zola001_037_NPC01",
+              "@GUID": "{FC603AB4-5112-4150-94B6-19CC78118FC0}"
+            },
+            {
+              "@Id": "1441025058",
+              "@Name": "VO_CharacterStory_Zola001_038_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_038_Zola\\VO_CharacterStory_Zola001_038_Zola",
+              "@GUID": "{D7472EC6-8C16-4AB4-88AF-9DA47D639567}"
+            },
+            {
+              "@Id": "3535624953",
+              "@Name": "VO_CharacterStory_Zola001_040_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_040_Zola\\VO_CharacterStory_Zola001_040_Zola",
+              "@GUID": "{8B3EC0A7-F245-4C0C-B248-2F5517CF1ADB}"
+            },
+            {
+              "@Id": "434970954",
+              "@Name": "VO_CharacterStory_Zola001_041_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_041_Zola\\VO_CharacterStory_Zola001_041_Zola",
+              "@GUID": "{C002D12D-51AD-402C-ADAF-6FB7B2EFD56C}"
+            },
+            {
+              "@Id": "1217993214",
+              "@Name": "VO_CharacterStory_Zola001_046_NPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_046_NPC02\\VO_CharacterStory_Zola001_046_NPC02",
+              "@GUID": "{82144674-08E8-47D7-84E2-410A0BB960D8}"
+            },
+            {
+              "@Id": "3828693799",
+              "@Name": "VO_CharacterStory_Zola001_047_NPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_047_NPC02\\VO_CharacterStory_Zola001_047_NPC02",
+              "@GUID": "{164C9E43-A886-421B-BFD7-1483A73BAA74}"
+            },
+            {
+              "@Id": "2669578065",
+              "@Name": "VO_CharacterStory_Zola001_048_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_048_Zola\\VO_CharacterStory_Zola001_048_Zola",
+              "@GUID": "{53A14B3D-6631-479E-A913-57393E7D354D}"
+            },
+            {
+              "@Id": "3487606274",
+              "@Name": "VO_CharacterStory_Zola001_049_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_049_Zola\\VO_CharacterStory_Zola001_049_Zola",
+              "@GUID": "{0753DA79-2525-432D-BCCF-3F910AA819E3}"
+            },
+            {
+              "@Id": "2142926459",
+              "@Name": "VO_CharacterStory_Zola001_051_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_051_Zola\\VO_CharacterStory_Zola001_051_Zola",
+              "@GUID": "{D70AF74C-499A-413E-A772-E7A9FB56C604}"
+            },
+            {
+              "@Id": "3509135134",
+              "@Name": "VO_CharacterStory_Zola001_052_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_052_Zola\\VO_CharacterStory_Zola001_052_Zola",
+              "@GUID": "{AF84F874-2175-462B-BD3B-72BCBB603BE6}"
+            },
+            {
+              "@Id": "3110444557",
+              "@Name": "VO_CharacterStory_Zola001_053_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_053_Zola\\VO_CharacterStory_Zola001_053_Zola",
+              "@GUID": "{7B9ECB76-9514-44DA-91C3-5F04CDF2CD18}"
+            },
+            {
+              "@Id": "490213208",
+              "@Name": "VO_CharacterStory_Zola001_054_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_054_Zola\\VO_CharacterStory_Zola001_054_Zola",
+              "@GUID": "{90231D3E-9B82-4B18-B544-7256E867D381}"
+            },
+            {
+              "@Id": "510173831",
+              "@Name": "VO_CharacterStory_Zola001_055_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_055_Zola\\VO_CharacterStory_Zola001_055_Zola",
+              "@GUID": "{13375548-0B6C-4CB8-830D-B3DA97CC8CF5}"
+            },
+            {
+              "@Id": "3055816410",
+              "@Name": "VO_CharacterStory_Zola001_056_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_056_Zola\\VO_CharacterStory_Zola001_056_Zola",
+              "@GUID": "{8529C9E8-CD3F-4113-8C0F-328F200ACCEB}"
+            },
+            {
+              "@Id": "3225847581",
+              "@Name": "VO_CharacterStory_Zola001_057_NPC03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_057_NPC03\\VO_CharacterStory_Zola001_057_NPC03",
+              "@GUID": "{1739E587-522C-4B44-893C-DB9E6EEA23A1}"
+            },
+            {
+              "@Id": "1786303134",
+              "@Name": "VO_CharacterStory_Zola001_058_NPC03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_058_NPC03\\VO_CharacterStory_Zola001_058_NPC03",
+              "@GUID": "{D2E82C92-CAE6-403F-9F82-8CFFEFEE21F8}"
+            },
+            {
+              "@Id": "112117939",
+              "@Name": "VO_CharacterStory_Zola001_060_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_060_Zola\\VO_CharacterStory_Zola001_060_Zola",
+              "@GUID": "{2CD73B25-2E0E-44D0-BA36-05FFBF284326}"
+            },
+            {
+              "@Id": "931015132",
+              "@Name": "VO_CharacterStory_Zola001_061_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_061_NPC01\\VO_CharacterStory_Zola001_061_NPC01",
+              "@GUID": "{7E268208-A238-4A81-B749-578786C53506}"
+            },
+            {
+              "@Id": "3749232875",
+              "@Name": "VO_CharacterStory_Zola001_062_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_062_NPC01\\VO_CharacterStory_Zola001_062_NPC01",
+              "@GUID": "{40E15E41-15C0-418D-B960-6EE15F1565A1}"
+            },
+            {
+              "@Id": "1649851446",
+              "@Name": "VO_CharacterStory_Zola001_063_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_063_Zola\\VO_CharacterStory_Zola001_063_Zola",
+              "@GUID": "{10F2961A-EABF-4002-BB49-9192F5C59078}"
+            },
+            {
+              "@Id": "2459649201",
+              "@Name": "VO_CharacterStory_Zola001_064_NPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_064_NPC01\\VO_CharacterStory_Zola001_064_NPC01",
+              "@GUID": "{0416DCDB-40E0-4313-ACC7-879953ABB5F8}"
+            },
+            {
+              "@Id": "3715713328",
+              "@Name": "VO_CharacterStory_Zola001_065_Zola",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_065_Zola\\VO_CharacterStory_Zola001_065_Zola",
+              "@GUID": "{EA1C4DA7-752B-4CFB-94C9-B4E57F93B7BC}"
+            },
+            {
+              "@Id": "2746065668",
+              "@Name": "VO_CharacterStory_Zola001_066_NPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001\\VO_CharacterStory_Zola001_066_NPC02\\VO_CharacterStory_Zola001_066_NPC02",
+              "@GUID": "{BB4CF65F-EA2C-4286-A9BE-5CF1CD75D636}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

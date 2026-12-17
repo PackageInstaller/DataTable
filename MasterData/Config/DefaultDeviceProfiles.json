@@ -1,0 +1,10 @@
+{
+  "DeviceProfile": {
+    "*TextureLODGroups": "Group"
+  },
+  "/Script/Engine.TextureLODSettings": {
+    "@TextureLODGroups": "Group",
+    "TextureLODGroups": "(Group=TEXTUREGROUP_World,MinLODSize=128,MaxLODSize=1024,LODBias=0,MinMagFilter=aniso,MipFilter=point,MipGenSettings=TMGS_SimpleAverage)",
+    "+TextureLODGroups": "(Group=TEXTUREGROUP_Project15,MinLODSize=1,MaxLODSize=2048,LODBias=0,MinMagFilter=aniso,MipFilter=point,MipGenSettings=TMGS_SimpleAverage,Downscale=1)"
+  }
+}

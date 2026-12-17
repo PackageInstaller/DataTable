@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2490843811",
+        "@GUID": "{7CD59187-74E6-42ED-82E5-7C59BC692D72}",
+        "@Language": "Japanese",
+        "@Hash": "1115552713",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Hazuki_ASMR",
+        "ShortName": "SFX_System_Character_Hazuki_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Hazuki_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1801754080",
+              "@Name": "Play_SFX_System_Hazuki_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki_ASMR\\Play_SFX_System_Hazuki_ASMR",
+              "@GUID": "{668BE4BE-7310-4DAA-9591-F83C14DF7412}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "928.938965",
+              "@DurationMax": "928.938965",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "877887703",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_Hazuki_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_Hazuki_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2909503409",
+              "@Name": "Play_SFX_System_Hazuki_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki_ASMR\\Play_SFX_System_Hazuki_ASMR_Loop",
+              "@GUID": "{5DEC4CE4-42C5-4336-864D-48E3610C5EF5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "60.037106",
+              "@DurationMax": "60.037106",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1065727448",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_ASMR_Loop_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

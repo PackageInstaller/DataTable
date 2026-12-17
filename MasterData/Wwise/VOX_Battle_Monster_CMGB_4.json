@@ -1,0 +1,364 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "814773387",
+        "@GUID": "{B8D2130A-2590-4CDC-AE99-796D5A2651BC}",
+        "@Language": "SFX",
+        "@Hash": "3374149523",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\VOX_Battle_Monster_CMGB_4",
+        "ShortName": "VOX_Battle_Monster_CMGB_4",
+        "Path": "VOX_Battle_Monster_CMGB_4.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1168872050",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_A",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_A",
+              "@GUID": "{1DA1512D-3929-40C9-804D-6F3811E82896}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.166479",
+              "@DurationMax": "1.721167",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "22006157",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_03A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_03A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "843034821",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_02A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_02A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "964717392",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_01A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_01A_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1168872049",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_B",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_B",
+              "@GUID": "{D3ECB523-B299-4069-8275-4A5B7AED1CBE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.272521",
+              "@DurationMax": "1.49275",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "5955770",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_03B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_03B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "324701508",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_02B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_02B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "891793392",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_01B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_BreakIn_Vo_01B_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3715458512",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_A",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_A",
+              "@GUID": "{D683C8B6-BA43-4D55-A6D7-F3175F7864E7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.288833",
+              "@DurationMax": "1.541708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "128136706",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_02A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_02A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "373885373",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_03A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_03A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "936757493",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_01A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_01A_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3715458515",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_B",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_B",
+              "@GUID": "{017772F6-865C-43E4-88DB-848595C0B78A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.231729",
+              "@DurationMax": "1.525396",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "550711087",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_02B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_02B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "761650943",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_03B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_03B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "869232025",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_01B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Death_Vo_01B_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3688858396",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_A",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_A",
+              "@GUID": "{AF2450FB-59B5-4D40-BF79-D8C41995B76E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.280667",
+              "@DurationMax": "1.566167",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "168769621",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_03A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_03A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "214118707",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_02A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_02A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "583186933",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_01A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_01A_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3688858399",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_B",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_B",
+              "@GUID": "{E935D1C4-E137-450C-A3BB-4B2471C5F592}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.174625",
+              "@DurationMax": "1.615125",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "237263343",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_01B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_01B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "829726160",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_02B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_02B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "989105847",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_03B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Entrance_Vo_03B_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "553911659",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_Hurt_Vo_A",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_Hurt_Vo_A",
+              "@GUID": "{17F637A4-7E63-4577-8D25-C1523A92F8B8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.832021",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "315436393",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_03A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_03A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "513470713",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_01A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_01A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "722285838",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_02A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_02A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "914172908",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_04A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_04A_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "553911656",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_Hurt_Vo_B",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_Hurt_Vo_B",
+              "@GUID": "{92E8065D-18C8-4054-86BD-CE466FC43BDD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.677042",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "133274499",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_03B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_03B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "175491783",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_04B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_04B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "865725011",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_01B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_01B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "999855771",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_02B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_Hit_Vo_02B_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2361129332",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_HurtStrong_Vo_A",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_HurtStrong_Vo_A",
+              "@GUID": "{378D0B14-799E-47D7-BF96-ABE3F2C43A46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.970708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "76757952",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_01A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_01A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "609140706",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_04A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_04A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "805095491",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_02A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_02A_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "881328474",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_03A.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_03A_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2361129335",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMGB_4_HurtStrong_Vo_B",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\02Band\\CMGB_4\\Play_SFX_Battle_ChrEnemy_CMGB_4_HurtStrong_Vo_B",
+              "@GUID": "{7818B088-57C2-4B10-BBEB-D1CE398702D2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.905438",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "368166085",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_01B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_01B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "590038393",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_03B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_03B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "627630491",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_02B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_02B_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1035872571",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_04B.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMGB_4\\SFX_Battle_ChrEnemy_CMGB_4_HitStrong_Vo_04B_C1F52A07.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

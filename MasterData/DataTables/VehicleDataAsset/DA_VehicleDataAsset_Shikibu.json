@@ -1,0 +1,340 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Shikibu.BP_Vehicle_Shikibu_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Shikibu_Display.BP_Vehicle_Shikibu_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T06/Model/SK_T06_Ctrl.SK_T06_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T06/Model/SK_T06.SK_T06",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_03.MI_T0X_Tyre_03",
+        "/Game/SMG/Art/Vehicle/T0X/T06/Model/MI_T06_Main.MI_T06_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T06/Model/MI_T06_Main.MI_T06_Main"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Show/NS_Shikibu_Vehicle_Show_MouthFire_Low_2.NS_Shikibu_Vehicle_Show_MouthFire_Low_2",
+          "SocketName": "Effect_Motor_01",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Show/NS_Shikibu_Vehicle_Show_Fire_Low_2.NS_Shikibu_Vehicle_Show_Fire_Low_2",
+          "SocketName": "Effect_Motor_Fire_R_01",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Show/NS_Shikibu_Vehicle_Show_Fire_Low_2.NS_Shikibu_Vehicle_Show_Fire_Low_2",
+          "SocketName": "Effect_Motor_Fire_L_02",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Show/NS_Shikibu_Vehicle_Show_Fire_Low_2.NS_Shikibu_Vehicle_Show_Fire_Low_2",
+          "SocketName": "Effect_Motor_Fire_R_02",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Show/NS_Shikibu_Vehicle_Show_Fire_Low_2.NS_Shikibu_Vehicle_Show_Fire_Low_2",
+          "SocketName": "Effect_Motor_Fire_L_01",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T06/Model/SK_T06_Ctrl.SK_T06_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T06/Model/SK_T06.SK_T06",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_04.MI_T0X_Tyre_04",
+        "/Game/SMG/Art/Vehicle/T0X/T06/Model/MI_T06_Main.MI_T06_Main"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Advanced/NS_Shikibu_Vehicle_001.NS_Shikibu_Vehicle_001",
+          "SocketName": "Effect_Motor_01",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Advanced/NS_Shikibu_Vehicle_002.NS_Shikibu_Vehicle_002",
+          "SocketName": "Effect_Motor_02",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Advanced/NS_Shikibu_Vehicle_003.NS_Shikibu_Vehicle_003",
+          "SocketName": "Effect_Motor_Fire_L_01",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Advanced/NS_Shikibu_Vehicle_003.NS_Shikibu_Vehicle_003",
+          "SocketName": "Effect_Motor_Fire_L_02",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Advanced/NS_Shikibu_Vehicle_003.NS_Shikibu_Vehicle_003",
+          "SocketName": "Effect_Motor_Fire_R_01",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Advanced/NS_Shikibu_Vehicle_003.NS_Shikibu_Vehicle_003",
+          "SocketName": "Effect_Motor_Fire_R_02",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Shikibu/NS_Resident/NS_Shikibu_JN_MotorShow_Sparke_01.NS_Shikibu_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000175,
+            -104.472717,
+            38.152409
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "VehicleGeneralNiagaraConfigs": "/Game/SMG/Art/Effect/Vehicle/UpLevel/NS_Motor_UpLevel_001.NS_Motor_UpLevel_001",
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Shikibu/Lobby/AM_Shikibu_Lobby_Motorshow_1_Montage.AM_Shikibu_Lobby_Motorshow_1_Montage"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Shikibu/Lobby/AM_Shikibu_Lobby_Motorshow_2_Montage.AM_Shikibu_Lobby_Motorshow_2_Montage"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Shikibu/Lobby/AM_Shikibu_Lobby_Motorshow_SpecialIdle_Montage.AM_Shikibu_Lobby_Motorshow_SpecialIdle_Montage",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Shikibu.SFX_System_Character_Shikibu"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -25.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -40.0,
+    5.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Shikibu.T_Dynamic_Motor_Shikibu",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Shikibu.T_Dynamic_GachaMotor_S_Shikibu"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        -25.000032,
+        9.999601,
+        -15.690963
+      ],
+      "RelativeRotation": [
+        -16.437094,
+        -183.230515,
+        84.802742
+      ],
+      "CollectionType": []
+    }
+  },
+  "TargetRotation": {
+    "Socket_MiddleCollection": [
+      0.0,
+      -29.253702,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Shikibu_AllAttack_VFX.LS_Shikibu_AllAttack_VFX"
+}

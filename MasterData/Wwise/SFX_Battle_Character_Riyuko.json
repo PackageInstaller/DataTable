@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2294858513",
+        "@GUID": "{6C36A77D-CD89-47FD-B2D9-F4F2D7A76F63}",
+        "@Language": "SFX",
+        "@Hash": "2890599824",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko",
+        "ShortName": "SFX_Battle_Character_Riyuko",
+        "Path": "SFX_Battle_Character_Riyuko.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "656338810",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_FullAttack",
+              "@GUID": "{631F8AF3-7CFF-4A21-BBAC-F22BD2502770}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.152",
+              "@DurationMax": "7.152",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "411707565",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_FullAttack_V2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_FullAttack_V2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "919007233",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_GunFire_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_GunFire_01",
+              "@GUID": "{89EBF62B-A5F7-409C-81C5-34883B96982D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.433333",
+              "@DurationMax": "1.700938",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "50050375",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_1_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "383991563",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_1_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "919007234",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_GunFire_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_GunFire_02",
+              "@GUID": "{813A89E7-CA11-4E1B-96B9-F3E4CE6CF16C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.866667",
+              "@DurationMax": "2.008354",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "304675281",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1020787772",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_2_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "919007235",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_GunFire_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_GunFire_03",
+              "@GUID": "{759CA706-9016-4836-B231-1D30D59143D3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.056708",
+              "@DurationMax": "2.2",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "280613378",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_3_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_3_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "977429933",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_3_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_GunFire_3_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3902751711",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_NormalSkill",
+              "@GUID": "{7E57BF81-313A-4D82-9DA9-BF707C5F6B06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.326167",
+              "@DurationMax": "4.326167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "702761084",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_NormalSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_NormalSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1461227942",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_SpecialAttack",
+              "@GUID": "{2A42BD3A-A00E-40D1-8342-929583AA2228}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.935044",
+              "@DurationMax": "4.935044",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "478256979",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_SpecialAttack_C8FA8E25.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3282989484",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill",
+              "@GUID": "{6AE669A8-0E46-4CA1-A8F8-9472F2832B34}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.359563",
+              "@DurationMax": "8.359563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1044065847",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_UltraSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3161206705",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Long",
+              "@GUID": "{91699909-8B1B-4D2C-A8C7-9739ECA052F2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.",
+              "@DurationMax": "10.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "715634512",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Long_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2070285991",
+              "@Name": "Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Cast\\Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Short",
+              "@GUID": "{5DC8D4CA-5B27-4300-BBD9-70D3BD633CD0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.434077",
+              "@DurationMax": "7.434077",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "523352873",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Long_F9DAC085.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2237525172",
+              "@Name": "Play_SFX_Battle_Character_Foley_Riyuko_Reload_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Foley\\Play_SFX_Battle_Character_Foley_Riyuko_Reload_1",
+              "@GUID": "{875653C6-5946-41A8-8B3A-4106944CBBE9}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.012771",
+              "@DurationMax": "3.012771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "97052312",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Foley_Riyuko_Reload_1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Foley_Riyuko_Reload_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2237525175",
+              "@Name": "Play_SFX_Battle_Character_Foley_Riyuko_Reload_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Foley\\Play_SFX_Battle_Character_Foley_Riyuko_Reload_2",
+              "@GUID": "{F44617F6-C8E1-40AA-8E6D-1258D1591F8B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.189563",
+              "@DurationMax": "3.189563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "878780286",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Foley_Riyuko_Reload_2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Foley_Riyuko_Reload_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3585686169",
+              "@Name": "Play_SFX_Battle_Character_Hit_Riyuko_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Hit\\Play_SFX_Battle_Character_Hit_Riyuko_GunFire",
+              "@GUID": "{5B0EC92C-5A36-43FA-AF2B-8C8CD959C5A0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.338354",
+              "@DurationMax": "0.820063",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "33654031",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_1_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "325420594",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_2_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "439040145",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_3_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_3_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "585835468",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "603605787",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_1_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "619255797",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_3_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_GunFire_3_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "148985883",
+              "@Name": "Play_SFX_Battle_Character_Hit_Riyuko_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Hit\\Play_SFX_Battle_Character_Hit_Riyuko_NormalSkill",
+              "@GUID": "{6D2AF9E6-E3D6-43C5-B033-8C1D74E70ED2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.357458",
+              "@DurationMax": "1.377875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "55499068",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_NormalSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_NormalSkill_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "399327292",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_NormalSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_NormalSkill_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4124816820",
+              "@Name": "Play_SFX_Battle_Character_Hit_Riyuko_SkillD",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Hit\\Play_SFX_Battle_Character_Hit_Riyuko_SkillD",
+              "@GUID": "{F02786AA-0347-4DC3-AC31-563483B5DB79}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.846896",
+              "@DurationMax": "1.042875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "158363471",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_SkillD_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_SkillD_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "608728622",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_SkillD_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_SkillD_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "743897113",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_SkillD_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_SkillD_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "375459794",
+              "@Name": "Play_SFX_Battle_Character_Hit_Riyuko_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Hit\\Play_SFX_Battle_Character_Hit_Riyuko_SpecialAttack",
+              "@GUID": "{0DB99FC9-5E88-43F8-B5DD-2197A8F0A4B4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.000667",
+              "@DurationMax": "1.000667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "743597175",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1672167560",
+              "@Name": "Play_SFX_Battle_Character_Hit_Riyuko_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Riyuko\\Hit\\Play_SFX_Battle_Character_Hit_Riyuko_UltraSkill",
+              "@GUID": "{0206CA9C-AC8B-473E-BCAD-507A8A7CE776}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.314708",
+              "@DurationMax": "1.382417",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "338385975",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_UltraSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_UltraSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "642822344",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_UltraSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Riyuko\\SFX_Battle_Character_Hit_Riyuko_UltraSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

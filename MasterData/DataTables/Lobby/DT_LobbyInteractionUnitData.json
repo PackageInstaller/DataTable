@@ -1,0 +1,3544 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGLobbyInteractionUnitData",
+  "count": 103,
+  "rows": {
+    "1": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Nana_System_Character_Lobbytouch2_001"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Lobby_Nana_Idle_03_Face.AM_Lobby_Nana_Idle_03_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Lobby_Nana_Idle_03_M.AM_Lobby_Nana_Idle_03_M",
+        "AdditionalMeshAnim": {
+          "Card": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Lobby_Nana_Idle_03_Card.AM_Lobby_Nana_Idle_03_Card"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.5,
+        "NonMontageBlendOutTime": 0.5,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "2": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Prome_System_Character_Lobbytouch1_001"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_show01_Face.AM_Prome_Lobby_show01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_show01_Cloth.AM_Prome_Lobby_show01_Cloth",
+        "AdditionalMeshAnim": {
+          "Cup": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_show01_Cup.AM_Prome_Lobby_show01_Cup"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.5,
+        "NonMontageBlendOutTime": 0.5,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "10500": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Comp_End_end_Face.AM_Prome_Lobby_Comp_End_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Comp_End_end_Cloth.AM_Prome_Lobby_Comp_End_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Cup": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Comp_End_end_Cup.AM_Prome_Lobby_Comp_End_end_Cup",
+          "Markpen": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Comp_End_end_Markpen.AM_Prome_Lobby_Comp_End_end_Markpen"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "10501": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Prome_System_Lobby_Inter01_001",
+        "Play_VO_Character_Prome_System_Lobby_Inter01_002",
+        "Play_VO_Character_Prome_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter01_Face.AM_Prome_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter01_Cloth.AM_Prome_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Cup": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter01_Cup.AM_Prome_Lobby_Inter01_Cup"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.5,
+        "NonMontageBlendOutTime": 0.5,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "10502": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Prome_System_Lobby_Inter02_001",
+        "Play_VO_Character_Prome_System_Lobby_Inter02_002",
+        "Play_VO_Character_Prome_System_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter02_Face.AM_Prome_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter02_Cloth.AM_Prome_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Cup": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter02_Cup.AM_Prome_Lobby_Inter02_Cup"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "10503": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Prome_System_Lobby_Inter03_001",
+        "Play_VO_Character_Prome_System_Lobby_Inter03_002",
+        "Play_VO_Character_Prome_System_Lobby_Inter03_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter03_Face.AM_Prome_Lobby_Inter03_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter03_Cloth.AM_Prome_Lobby_Inter03_Cloth",
+        "AdditionalMeshAnim": {
+          "Cup": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter03_Cup.AM_Prome_Lobby_Inter03_Cup",
+          "Markpen": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter03_Markpen.AM_Prome_Lobby_Inter03_Markpen",
+          "Paint": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Inter03_Paint.AM_Prome_Lobby_Inter03_Paint"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "10401": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_Idle_Face_Shake.AM_Add_Lobby_Overview_1_Idle_Face_Shake",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_Idle_Cloth_Shake.AM_Add_Lobby_Overview_1_Idle_Cloth_Shake",
+        "AdditionalMeshAnim": {},
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "10402": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_ADD_System_Character_Change"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AS_Add_Lobby_Overview_1_Idle_Face_Blush.AS_Add_Lobby_Overview_1_Idle_Face_Blush",
+        "HairAnim": "None",
+        "ClothAnim": "None",
+        "AdditionalMeshAnim": {},
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "additive",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": false
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "117701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Hakurei_System_Lobby_Inter01_01_001",
+        "Play_VO_Character_Hakurei_System_Lobby_Inter01_01_002",
+        "Play_VO_Character_Hakurei_System_Lobby_Inter01_01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Inter01_01_SK_Hakurei_Face_Montage.AM_Hakurei_Lobby_Inter01_01_SK_Hakurei_Face_Montage",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Inter01_01_SK_Hakurei_Cloth_Montage.AM_Hakurei_Lobby_Inter01_01_SK_Hakurei_Cloth_Montage",
+        "AdditionalMeshAnim": {},
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.2,
+        "NonMontageBlendOutTime": 0.6,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "117702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Hakurei_System_Lobby_Inter01_02_001",
+        "Play_VO_Character_Hakurei_System_Lobby_Inter01_02_002",
+        "Play_VO_Character_Hakurei_System_Lobby_Inter01_02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Inter01_02_SK_Hakurei_Face_Montage.AM_Hakurei_Lobby_Inter01_02_SK_Hakurei_Face_Montage",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Inter01_02_SK_Hakurei_Cloth_Montage.AM_Hakurei_Lobby_Inter01_02_SK_Hakurei_Cloth_Montage",
+        "AdditionalMeshAnim": {},
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.2,
+        "NonMontageBlendOutTime": 0.6,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "117703": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Hakurei_System_Lobby_Inter02_001",
+        "Play_VO_Character_Hakurei_System_Lobby_Inter02_002",
+        "Play_VO_Character_Hakurei_System_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Inter02_SK_Hakurei_Face_Montage.AM_Hakurei_Lobby_Inter02_SK_Hakurei_Face_Montage",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Inter02_SK_Hakurei_Cloth_Montage.AM_Hakurei_Lobby_Inter02_SK_Hakurei_Cloth_Montage",
+        "AdditionalMeshAnim": {},
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.2,
+        "NonMontageBlendOutTime": 0.25,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "106701": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Idle02_SK_Akiko_Face.AM_Akiko_Lobby_Idle02_SK_Akiko_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Idle02_SK_Akiko_Cloth.AM_Akiko_Lobby_Idle02_SK_Akiko_Cloth",
+        "AdditionalMeshAnim": {
+          "Note": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Idle02_SK_Akiko_Note_Skin.AM_Akiko_Lobby_Idle02_SK_Akiko_Note_Skin",
+          "Note1": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Idle02_SK_Akiko_Note_Skin1.AM_Akiko_Lobby_Idle02_SK_Akiko_Note_Skin1"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "106702": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Idle05_SK_Akiko_Face.AM_Akiko_Lobby_Idle05_SK_Akiko_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Idle05_SK_Akiko_Cloth.AM_Akiko_Lobby_Idle05_SK_Akiko_Cloth",
+        "AdditionalMeshAnim": {
+          "Note": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Idle05_SK_Akiko_Note_Skin.AM_Akiko_Lobby_Idle05_SK_Akiko_Note_Skin",
+          "Pen": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Idle05_SK_Akiko_Pen_Skin.AM_Akiko_Lobby_Idle05_SK_Akiko_Pen_Skin"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateB",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "106703": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Akiko_System_Lobby_Inter02_001",
+        "Play_VO_Character_Akiko_System_Lobby_Inter02_002",
+        "Play_VO_Character_Akiko_System_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Inter02_SK_Akiko_Face.AM_Akiko_Lobby_Inter02_SK_Akiko_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Inter02_SK_Akiko_Cloth.AM_Akiko_Lobby_Inter02_SK_Akiko_Cloth",
+        "AdditionalMeshAnim": {
+          "Note": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Inter02_SK_Akiko_Note_Skin.AM_Akiko_Lobby_Inter02_SK_Akiko_Note_Skin",
+          "Pen": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Inter02_SK_Akiko_Pen_Skin.AM_Akiko_Lobby_Inter02_SK_Akiko_Pen_Skin"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateB",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "106704": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Akiko_System_Lobby_Inter01_001",
+        "Play_VO_Character_Akiko_System_Lobby_Inter01_002",
+        "Play_VO_Character_Akiko_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Inter01_SK_Akiko_Face.AM_Akiko_Lobby_Inter01_SK_Akiko_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Inter01_SK_Akiko_Cloth.AM_Akiko_Lobby_Inter01_SK_Akiko_Cloth",
+        "AdditionalMeshAnim": {
+          "Note": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Inter01_SK_Akiko_Note_Skin1.AM_Akiko_Lobby_Inter01_SK_Akiko_Note_Skin1",
+          "Note1": "/Game/SMG/Art/Character/Human/Akiko/Animation/Lobby/AM_Akiko_Lobby_Inter01_SK_Akiko_Note_Skin.AM_Akiko_Lobby_Inter01_SK_Akiko_Note_Skin"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "101701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Nana_System_Lobby_Inter03_001",
+        "Play_VO_Character_Nana_System_Lobby_Inter03_002",
+        "Play_VO_Character_Nana_System_Lobby_Inter03_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Inter03_Face.AM_Nana_Lobby_Inter03_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Inter03_Cloth.AM_Nana_Lobby_Inter03_Cloth",
+        "AdditionalMeshAnim": {
+          "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "101601": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Nana_System_Lobby_Comp_Inter02_005",
+        "Play_VO_Character_Nana_System_Lobby_Comp_Inter02_004"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter02_end02_Face.AM_Nana_Lobby_Comp_Inter02_end02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter02_end02_Cloth.AM_Nana_Lobby_Comp_Inter02_End02_Cloth",
+        "AdditionalMeshAnim": {
+          "Card": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter02_end02_Card.AM_Nana_Lobby_Comp_Inter02_end02_Card",
+          "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "101602": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Nana_System_Lobby_Comp_Inter02_004"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter02_end_Face.AM_Nana_Lobby_Comp_Inter02_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter02_end_Cloth.AM_Nana_Lobby_Comp_Inter02_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Card": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter02_end_Card.AM_Nana_Lobby_Comp_Inter02_end_Card",
+          "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "101603": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_001",
+        "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_002",
+        "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_003",
+        "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_004",
+        "Play_VO_Character_Nana_System_Lobby_Comp_Inter_Card01_005"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter03_end_Face.AM_Nana_Lobby_Comp_Inter03_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter03_end_Cloth.AM_Nana_Lobby_Comp_Inter03_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Card": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_Inter03_end_Card.AM_Nana_Lobby_Comp_Inter03_end_Card",
+          "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "101702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Nana_System_Lobby_Inter01_001",
+        "Play_VO_Character_Nana_System_Lobby_Inter01_002",
+        "Play_VO_Character_Nana_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Rand05_Face.AM_Nana_Lobby_Rand05_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Rand05_Cloth.AM_Nana_Lobby_Rand05_Cloth",
+        "AdditionalMeshAnim": {
+          "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "101703": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Nana_System_Lobby_Inter02_001",
+        "Play_VO_Character_Nana_System_Lobby_Inter02_002",
+        "Play_VO_Character_Nana_System_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Rand02_Face.AM_Nana_Lobby_Rand02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Rand02_Cloth.AM_Nana_Lobby_Rand02_Cloth",
+        "AdditionalMeshAnim": {
+          "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "10100": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_End02_End_Face.AM_Nana_Lobby_Comp_End02_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Comp_End02_End_Cloth.AM_Nana_Lobby_Comp_End02_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "119701": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Inter02_Face.AM_Ruci_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Inter02_Cloth.AM_Ruci_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Inter02_Bed.AM_Ruci_Lobby_Inter02_Bed"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "119702": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Inter04_Face.AM_Ruci_Lobby_Inter04_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Inter04_Cloth.AM_Ruci_Lobby_Inter04_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Inter04_Bed.AM_Ruci_Lobby_Inter04_Bed"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "103701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter05_001",
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter05_002",
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter05_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter05_Face.AM_Zola_Lobby_Comp_Inter05_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter05_Cloth.AM_Zola_Lobby_Comp_Inter05_Cloth",
+        "AdditionalMeshAnim": {
+          "CoffeeSet": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter05_CoffeeSet.AM_Zola_Lobby_Comp_Inter05_CoffeeSet",
+          "Folder1": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter05_Folder_01.AM_Zola_Lobby_Comp_Inter05_Folder_01",
+          "Folder2": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter05_Folder_02.AM_Zola_Lobby_Comp_Inter05_Folder_02"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "103702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter06_001",
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter06_002",
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter06_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter06_Face.AM_Zola_Lobby_Comp_Inter06_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter06_Cloth.AM_Zola_Lobby_Comp_Inter06_Cloth",
+        "AdditionalMeshAnim": {
+          "CoffeeSet": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter06_CoffeeSet.AM_Zola_Lobby_Comp_Inter06_CoffeeSet",
+          "Folder1": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter06_Folder_01.AM_Zola_Lobby_Comp_Inter06_Folder_01",
+          "Folder2": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter06_Folder_02.AM_Zola_Lobby_Comp_Inter06_Folder_02"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "103703": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Inter01_Face.AM_Zola_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Inter01_Cloth.AM_Zola_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "CoffeeSet": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Inter01_CoffeeSet.AM_Zola_Lobby_Inter01_CoffeeSet",
+          "Folder": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Inter01_Folder.AM_Zola_Lobby_Inter01_Folder",
+          "Bubble1": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Inter01_Bubble_01.AM_Zola_Lobby_Inter01_Bubble_01",
+          "Bubble2": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Inter01_Bubble_02.AM_Zola_Lobby_Inter01_Bubble_02"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "103704": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter01_004",
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter02_004",
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter03_004"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Idle_Face.AM_Zola_Lobby_Comp_Idle_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Idle_Cloth_Miss.AM_Zola_Lobby_Comp_Idle_Cloth_Miss",
+        "AdditionalMeshAnim": {
+          "CoffeeSet": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Idle_CoffeeSet.AM_Zola_Lobby_Comp_Idle_CoffeeSet",
+          "Folder1": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Idle_Folder_01.AM_Zola_Lobby_Comp_Idle_Folder_01",
+          "Folder2": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Idle_Folder_02.AM_Zola_Lobby_Comp_Idle_Folder_02"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "103705": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter01_001",
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter01_002",
+        "Play_VO_Character_Zola_System_Lobby_Comp_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter04_start_Face.AM_Zola_Lobby_Comp_Inter04_start_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter04_start_Cloth.AM_Zola_Lobby_Comp_Inter04_start_Cloth",
+        "AdditionalMeshAnim": {
+          "CoffeeSet": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter04_start_CoffeeSet.AM_Zola_Lobby_Comp_Inter04_start_CoffeeSet",
+          "Folder1": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter04_start_Folder_01.AM_Zola_Lobby_Comp_Inter04_start_Folder_01",
+          "Folder2": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Comp_Inter04_start_Folder_02.AM_Zola_Lobby_Comp_Inter04_start_Folder_02"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "109701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Mista_System_Lobby_Inter01_001",
+        "Play_VO_Character_Mista_System_Lobby_Inter01_002",
+        "Play_VO_Character_Mista_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter01_Face.AM_Mista_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter01_Barefoot_Cloth.AM_Mista_Lobby_Inter01_Barefoot_Cloth",
+        "AdditionalMeshAnim": {
+          "NS": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter01_NS.AM_Mista_Lobby_Inter01_NS"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "109702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Mista_System_Lobby_Inter02_001",
+        "Play_VO_Character_Mista_System_Lobby_Inter02_002",
+        "Play_VO_Character_Mista_System_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/LS_Mista_Lobby_Inter02.LS_Mista_Lobby_Inter02"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_Face.AM_Mista_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_Barefoot_Cloth.AM_Mista_Lobby_Inter02_Barefoot_Cloth",
+        "AdditionalMeshAnim": {
+          "NS": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_NS.AM_Mista_Lobby_Inter02_NS"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "109703": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Mista_System_Lobby_Inter02_001"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/LS_Mista_Lobby_Inter02.LS_Mista_Lobby_Inter02"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_Face.AM_Mista_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_Barefoot_Cloth.AM_Mista_Lobby_Inter02_Barefoot_Cloth",
+        "AdditionalMeshAnim": {
+          "NS": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_NS.AM_Mista_Lobby_Inter02_NS"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "109704": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Mista_System_Lobby_Inter02_002"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/LS_Mista_Lobby_Inter02.LS_Mista_Lobby_Inter02"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_Face.AM_Mista_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_Barefoot_Cloth.AM_Mista_Lobby_Inter02_Barefoot_Cloth",
+        "AdditionalMeshAnim": {
+          "NS": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_NS.AM_Mista_Lobby_Inter02_NS"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "109705": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Mista_System_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/LS_Mista_Lobby_Inter02.LS_Mista_Lobby_Inter02"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_Face.AM_Mista_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_Barefoot_Cloth.AM_Mista_Lobby_Inter02_Barefoot_Cloth",
+        "AdditionalMeshAnim": {
+          "NS": "/Game/SMG/Art/Character/Human/Mista/Animation/Accompany/AM_Mista_Lobby_Inter02_NS.AM_Mista_Lobby_Inter02_NS"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "NewRow_0": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "None",
+        "HairAnim": "None",
+        "ClothAnim": "None",
+        "AdditionalMeshAnim": {},
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "104011": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_ADD_System_Lobby_Inter01_001",
+        "Play_VO_Character_ADD_System_Lobby_Inter01_002",
+        "Play_VO_Character_ADD_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/LS_Add_Lobby_Inter01.LS_Add_Lobby_Inter01"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter01_Face.AM_Add_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter01_Cloth.AM_Add_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Paint": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter01_Paint.AM_Add_Lobby_Inter01_Paint",
+          "Pencil": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter01_Pencil.AM_Add_Lobby_Inter01_Pencil",
+          "Pet": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter01_Pet.AM_Add_Lobby_Inter01_Pet",
+          "Seat": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter01_Seat.AM_Add_Lobby_Inter01_Seat"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "104012": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_ADD_System_Lobby_Inter02_001",
+        "Play_VO_Character_ADD_System_Lobby_Inter02_002",
+        "Play_VO_Character_ADD_System_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/LS_Add_Lobby_Inter02.LS_Add_Lobby_Inter02"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter02_Face.AM_Add_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter02_Cloth.AM_Add_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Paint": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter02_Paint.AM_Add_Lobby_Inter02_Paint",
+          "Pencil": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter02_Pencil.AM_Add_Lobby_Inter02_Pencil",
+          "Pet": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter02_Pet.AM_Add_Lobby_Inter02_Pet",
+          "Seat": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Inter02_Seat.AM_Add_Lobby_Inter02_Seat"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "104013": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_ADD_System_Lobby_Comp_Intro_001",
+        "Play_VO_Character_ADD_System_Lobby_Comp_Intro_002",
+        "Play_VO_Character_ADD_System_Lobby_Comp_Intro_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/LS_Add_Lobby_Comp_Inter04.LS_Add_Lobby_Comp_Inter04"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter04_Face.AM_Add_Lobby_Comp_Inter04_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter04_Cloth.AM_Add_Lobby_Comp_Inter04_Cloth",
+        "AdditionalMeshAnim": {
+          "Paint": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter04_Paint.AM_Add_Lobby_Comp_Inter04_Paint",
+          "Pencil": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter04_Pencil.AM_Add_Lobby_Comp_Inter04_Pencil",
+          "Pet": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter04_Pet.AM_Add_Lobby_Comp_Inter04_Pet",
+          "Seat": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter04_Seat.AM_Add_Lobby_Comp_Inter04_Seat"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "104014": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_ADD_System_Lobby_Comp_Intro05_001",
+        "Play_VO_Character_ADD_System_Lobby_Comp_Intro05_002",
+        "Play_VO_Character_ADD_System_Lobby_Comp_Intro05_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/LS_Add_Lobby_Comp_Inter05.LS_Add_Lobby_Comp_Inter05"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter05_Face.AM_Add_Lobby_Comp_Inter05_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter05_Cloth.AM_Add_Lobby_Comp_Inter05_Cloth",
+        "AdditionalMeshAnim": {
+          "Paint": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter05_Paint.AM_Add_Lobby_Comp_Inter05_Paint",
+          "Pencil": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter05_Pencil.AM_Add_Lobby_Comp_Inter05_Pencil",
+          "Pet": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter05_Pet.AM_Add_Lobby_Comp_Inter05_Pet",
+          "Seat": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Comp_Inter05_Seat.AM_Add_Lobby_Comp_Inter05_Seat"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "102701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_UC_System_Lobby_Comp_TakeOff_001"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_TakeOff_Face.AS_UC_Lobby_Comp_TakeOff_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_TakeOff_Cloth.AS_UC_Lobby_Comp_TakeOff_Cloth",
+        "AdditionalMeshAnim": {
+          "Bopian": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_TakeOff_Bopian.AS_UC_Lobby_Comp_TakeOff_Bopian",
+          "Bubble": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_TakeOff_Bubble.AS_UC_Lobby_Comp_TakeOff_Bubble",
+          "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_TakeOff_Guitar.AS_UC_Lobby_Comp_TakeOff_Guitar",
+          "Headphone": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_TakeOff_Headphone.AS_UC_Lobby_Comp_TakeOff_Headphone",
+          "MiniSpeaker": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_TakeOff_MinSpeaker.AS_UC_Lobby_Comp_TakeOff_MinSpeaker",
+          "Drinks": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_TakeOff_Drinks.AS_UC_Lobby_Comp_TakeOff_Drinks"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "102702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_UC_System_Lobby_Comp_PutOn_001"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_PutOn_Face.AS_UC_Lobby_Comp_PutOn_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_PutOn_Cloth.AS_UC_Lobby_Comp_PutOn_Cloth",
+        "AdditionalMeshAnim": {
+          "Bopian": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_PutOn_Bopian.AS_UC_Lobby_Comp_PutOn_Bopian",
+          "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_PutOn_Guitar.AS_UC_Lobby_Comp_PutOn_Guitar",
+          "Headphone": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_PutOn_Headphone.AS_UC_Lobby_Comp_PutOn_Headphone",
+          "MiniSpeaker": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_PutOn_MinSpeaker.AS_UC_Lobby_Comp_PutOn_MinSpeaker",
+          "Drinks": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_PutOn_Drinks.AS_UC_Lobby_Comp_PutOn_Drinks"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "102703": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Adjust_Face.AS_UC_Lobby_Adjust_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Adjust_Cloth.AS_UC_Lobby_Adjust_Cloth",
+        "AdditionalMeshAnim": {
+          "Bopian": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Adjust_Bopian.AS_UC_Lobby_Adjust_Bopian",
+          "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Adjust_Guitar.AS_UC_Lobby_Adjust_Guitar",
+          "Headphone": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Adjust_Headphone.AS_UC_Lobby_Adjust_Headphone",
+          "MiniSpeaker": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Adjust_MinSpeaker.AS_UC_Lobby_Adjust_MinSpeaker",
+          "Drinks": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Adjust_Drinks.AS_UC_Lobby_Adjust_Drinks"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "102704": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter01_Face.AS_UC_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter01_Cloth.AS_UC_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Bopian": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter01_Bopian.AS_UC_Lobby_Inter01_Bopian",
+          "MiniSpeaker": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter01_MinSpeaker.AS_UC_Lobby_Inter01_MinSpeaker",
+          "Headphone": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter01_Headphone.AS_UC_Lobby_Inter01_Headphone",
+          "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter01_Guitar.AS_UC_Lobby_Inter01_Guitar",
+          "Drinks": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter01_Drinks.AS_UC_Lobby_Inter01_Drinks"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "102705": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter02_Face.AS_UC_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter02_Cloth.AS_UC_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "MiniSpeaker": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter02_MinSpeaker.AS_UC_Lobby_Inter02_MinSpeaker",
+          "Headphone": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter02_Headphone.AS_UC_Lobby_Inter02_Headphone",
+          "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter02_Guitar.AS_UC_Lobby_Inter02_Guitar",
+          "Bopian": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter02_Bopian.AS_UC_Lobby_Inter02_Bopian",
+          "Drinks": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Inter02_Drinks.AS_UC_Lobby_Inter02_Drinks"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "102706": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/LS_UC_Lobby_Comp_Inter02_end.LS_UC_Lobby_Comp_Inter02_end"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_Inter02_end_Face.AS_UC_Lobby_Comp_Inter02_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_Inter02_end_Cloth.AS_UC_Lobby_Comp_Inter02_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Bopian": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_Inter02_end_Bopian.AS_UC_Lobby_Comp_Inter02_end_Bopian",
+          "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_Inter02_end_Guitar.AS_UC_Lobby_Comp_Inter02_end_Guitar",
+          "Headphone": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_Inter02_end_Headphone.AS_UC_Lobby_Comp_Inter02_end_Headphone",
+          "MiniSpeaker": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_Inter02_end_MinSpeaker.AS_UC_Lobby_Comp_Inter02_end_MinSpeaker",
+          "Drinks": "/Game/SMG/Art/Character/Human/UC/Animation/Accompany/AS_UC_Lobby_Comp_Inter02_end_Drinks.AS_UC_Lobby_Comp_Inter02_end_Drinks"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_001",
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_002",
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/LS_Mauriat_Lobby_Inter01.LS_Mauriat_Lobby_Inter01"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Face.AS_Mauriat_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter01_Cloth.AS_Moliere_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Phone.AS_Mauriat_Lobby_Inter01_Phone",
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Bed.AS_Mauriat_Lobby_Inter01_Bed"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_001",
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_002",
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Face.AS_Mauriat_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter02_Cloth.AS_Moliere_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Phone.AS_Mauriat_Lobby_Inter02_Phone",
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Bed.AS_Mauriat_Lobby_Inter02_Bed"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112703": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/LS_Moliere_Lobby_Comp_Inter02_end.LS_Moliere_Lobby_Comp_Inter02_end"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Comp_Inter02_end_Face.AS_Moliere_Lobby_Comp_Inter02_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Comp_Inter02_end_Cloth.AS_Moliere_Lobby_Comp_Inter02_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Comp_Inter02_end_Phone.AS_Moliere_Lobby_Comp_Inter02_end_Phone",
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Comp_Inter02_end_Bed_01_Skin.AS_Moliere_Lobby_Comp_Inter02_end_Bed_01_Skin"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112704": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/LS_Mauriat_Lobby_Comp_Inter01_end.LS_Mauriat_Lobby_Comp_Inter01_end"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Comp_Inter01_end_Face.AS_Mauriat_Lobby_Comp_Inter01_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Comp_Inter01_end_Cloth.AS_Mauriat_Lobby_Comp_Inter01_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Comp_Inter01_end_Bed.AS_Mauriat_Lobby_Comp_Inter01_end_Bed",
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Comp_Inter01_end_Phone.AS_Mauriat_Lobby_Comp_Inter01_end_Phone"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112706": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/LS_Moliere_Lobby_Comp_Inter03_end.LS_Moliere_Lobby_Comp_Inter03_end"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Comp_Inter03_end_Face.AS_Moliere_Lobby_Comp_Inter03_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Comp_Inter03_end_Cloth.AS_Moliere_Lobby_Comp_Inter03_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Comp_Inter03_end_Phone.AS_Moliere_Lobby_Comp_Inter03_end_Phone",
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Comp_Inter03_end_Bed_01.AS_Moliere_Lobby_Comp_Inter03_end_Bed_01"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112707": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "None",
+        "HairAnim": "None",
+        "ClothAnim": "None",
+        "AdditionalMeshAnim": {},
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "115011": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Siro_System_Lobby_Inter01_001",
+        "Play_VO_Character_Siro_System_Lobby_Inter01_002",
+        "Play_VO_Character_Siro_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter01_Face.AM_Siro_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter01_Cloth.AM_Siro_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone_02": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter01_Phone_02.AM_Siro_Lobby_Inter01_Phone_02",
+          "Snack": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter01_Snack.AM_Siro_Lobby_Inter01_Snack",
+          "Pocky_02": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter01_Pocky_02.AM_Siro_Lobby_Inter01_Pocky_02"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "115012": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Siro_System_Lobby_Comp_Inter04_001",
+        "Play_VO_Character_Siro_System_Lobby_Comp_Inter04_002",
+        "Play_VO_Character_Siro_System_Lobby_Comp_Inter04_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter02_Face.AM_Siro_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter02_Cloth.AM_Siro_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone_02": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter02_Phone_02.AM_Siro_Lobby_Inter02_Phone_02",
+          "Snack": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter02_Snack.AM_Siro_Lobby_Inter02_Snack",
+          "Pocky_02": "/Game/SMG/Art/Character/Human/Siro/Animation/Accompany/AM_Siro_Lobby_Inter02_Pocky_02.AM_Siro_Lobby_Inter02_Pocky_02"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112705": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_001",
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_002",
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Face.AS_Mauriat_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter02_Cloth.AS_Moliere_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Bed.AS_Mauriat_Lobby_Inter02_Bed",
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Phone.AS_Mauriat_Lobby_Inter02_Phone"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112708": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_001",
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_002",
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Face.AS_Mauriat_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter01_Cloth.AS_Moliere_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Phone.AS_Mauriat_Lobby_Inter01_Phone",
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Bed.AS_Mauriat_Lobby_Inter01_Bed"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "111701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Jormungia_System_Lobby_Inter01_001",
+        "Play_VO_Character_Jormungia_System_Lobby_Inter01_002",
+        "Play_VO_Character_Jormungia_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Inter_Face.AS_Jormungia_Lobby_Inter_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Inter_Cloth.AS_Jormungia_Lobby_Inter_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Inter_Bed.AS_Jormungia_Lobby_Inter_Bed",
+          "Perfumebox": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Inter_Perfumebox.AS_Jormungia_Lobby_Inter_Perfumebox"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "111702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Jormungia_System_Comp_Inter01_001",
+        "Play_VO_Character_Jormungia_System_Comp_Inter01_002",
+        "Play_VO_Character_Jormungia_System_Comp_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/LS_Jormungia_Lobby_Comp_Inter.LS_Jormungia_Lobby_Comp_Inter"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter_Face.AS_Jormungia_Lobby_Comp_Inter_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter_Cloth.AS_Jormungia_Lobby_Comp_Inter_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter_Bed.AS_Jormungia_Lobby_Comp_Inter_Bed",
+          "Perfumebox": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter_Perfumebox.AS_Jormungia_Lobby_Comp_Inter_Perfumebox",
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter_Navigator_Male_Cloth.AS_Jormungia_Lobby_Comp_Inter_Navigator_Male_Cloth",
+          "Perfume": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter_Perfume.AS_Jormungia_Lobby_Comp_Inter_Perfume"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "111703": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_001",
+        "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_002",
+        "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/LS_Jormungia_Lobby_Comp_Inter02_end.LS_Jormungia_Lobby_Comp_Inter02_end"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter02_end_Face.AS_Jormungia_Lobby_Comp_Inter02_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter02_end_Cloth.AS_Jormungia_Lobby_Comp_Inter02_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter02_end_Bed.AS_Jormungia_Lobby_Comp_Inter02_end_Bed",
+          "Perfumebox": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter02_end_Perfumebox.AS_Jormungia_Lobby_Comp_Inter02_end_Perfumebox",
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter02_end_Navigator_Male_Cloth.AS_Jormungia_Lobby_Comp_Inter02_end_Navigator_Male_Cloth",
+          "Perfume": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter02_end_Perfume.AS_Jormungia_Lobby_Comp_Inter02_end_Perfume"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "111704": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_001",
+        "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_002",
+        "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/LS_Jormungia_Lobby_Comp_Inter03_end.LS_Jormungia_Lobby_Comp_Inter03_end"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter03_end_Face.AS_Jormungia_Lobby_Comp_Inter03_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter03_end_Cloth.AS_Jormungia_Lobby_Comp_Inter03_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter03_end_Bed.AS_Jormungia_Lobby_Comp_Inter03_end_Bed",
+          "Perfumebox": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter03_end_Perfumebox.AS_Jormungia_Lobby_Comp_Inter03_end_Perfumebox",
+          "Perfume": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Accompany/AS_Jormungia_Lobby_Comp_Inter03_end_Perfume.AS_Jormungia_Lobby_Comp_Inter03_end_Perfume"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "127701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Metis_System_Lobby_Inter01_001",
+        "Play_VO_Character_Metis_System_Lobby_Inter01_002",
+        "Play_VO_Character_Metis_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Inter_Start_Face.AS_Metis_Lobby_Inter_Start_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Inter_Start_Cloth.AS_Metis_Lobby_Inter_Start_Cloth",
+        "AdditionalMeshAnim": {
+          "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Inter_Start_Puppet.AS_Metis_Lobby_Inter_Start_Puppet"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateH",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "127702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Metis_System_Lobby_Comp_Inter_001",
+        "Play_VO_Character_Metis_System_Lobby_Comp_Inter_002",
+        "Play_VO_Character_Metis_System_Lobby_Comp_Inter_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter_Face.AS_Metis_Lobby_Comp_Inter_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter_Cloth.AS_Metis_Lobby_Comp_Inter_Cloth",
+        "AdditionalMeshAnim": {
+          "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter_Puppet.AS_Metis_Lobby_Comp_Inter_Puppet"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "127703": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter01_StartLoopEnd_Face.AS_Metis_Lobby_Comp_Inter01_StartLoopEnd_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter01_StartLoopEnd_Cloth.AS_Metis_Lobby_Comp_Inter01_StartLoopEnd_Cloth",
+        "AdditionalMeshAnim": {
+          "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter01_StartLoopEnd_Puppet.AS_Metis_Lobby_Comp_Inter01_StartLoopEnd_Puppet"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateB",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "127704": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter02_StartLoopEnd_Face.AS_Metis_Lobby_Comp_Inter02_StartLoopEnd_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter02_StartLoopEnd_Cloth.AS_Metis_Lobby_Comp_Inter02_StartLoopEnd_Cloth",
+        "AdditionalMeshAnim": {
+          "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter02_StartLoopEnd_Puppet.AS_Metis_Lobby_Comp_Inter02_StartLoopEnd_Puppet"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateC",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "127705": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter03_StartLoopEnd_Face.AS_Metis_Lobby_Comp_Inter03_StartLoopEnd_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter03_StartLoopEnd_Cloth.AS_Metis_Lobby_Comp_Inter03_StartLoopEnd_Cloth",
+        "AdditionalMeshAnim": {
+          "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Comp_Inter03_StartLoopEnd_Puppet.AS_Metis_Lobby_Comp_Inter03_StartLoopEnd_Puppet"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateD",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "127706": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Metis_System_Lobby_Inter01_001",
+        "Play_VO_Character_Metis_System_Lobby_Inter01_002",
+        "Play_VO_Character_Metis_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Inter_End_Face.AS_Metis_Lobby_Inter_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Inter_End_Cloth.AS_Metis_Lobby_Inter_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Inter_End_Puppet.AS_Metis_Lobby_Inter_End_Puppet"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "110701": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Inter01_Face.AS_Haru_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Inter01_Cloth.AS_Haru_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Inter01_Rabbit.AS_Haru_Lobby_Inter01_Rabbit"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "110702": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Comp_Inter05_Face.AS_Haru_Lobby_Comp_Inter05_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Comp_Inter05_Cloth.AS_Haru_Lobby_Comp_Inter05_Cloth",
+        "AdditionalMeshAnim": {
+          "Claydoll_01": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Comp_Inter05_Claydoll_01.AS_Haru_Lobby_Comp_Inter05_Claydoll_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "110703": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Comp_Inter06_Face.AS_Haru_Lobby_Comp_Inter06_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Comp_Inter06_Cloth.AS_Haru_Lobby_Comp_Inter06_Cloth",
+        "AdditionalMeshAnim": {
+          "Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Comp_Inter06_Rabbit.AS_Haru_Lobby_Comp_Inter06_Rabbit",
+          "Claydoll_01": "/Game/SMG/Art/Character/Human/Haru/Animation/Accompany/AS_Haru_Lobby_Comp_Inter06_Claydoll_01.AS_Haru_Lobby_Comp_Inter06_Claydoll_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "122011": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Accompany/AS_Chifuyu_Lobby_Inter01_Face.AS_Chifuyu_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Accompany/AS_Chifuyu_Lobby_Inter01_Cloth.AS_Chifuyu_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Handcuffs": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Accompany/AS_Chifuyu_Lobby_Inter01_Handcuffs.AS_Chifuyu_Lobby_Inter01_Handcuffs"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "122012": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Accompany/AS_Chifuyu_Lobby_Inter02_Face.AS_Chifuyu_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Accompany/AS_Chifuyu_Lobby_Inter02_Cloth.AS_Chifuyu_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Handcuffs": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Accompany/AS_Chifuyu_Lobby_Inter02_Handcuffs.AS_Chifuyu_Lobby_Inter02_Handcuffs"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "124011": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Riyuko_System_Lobby_Inter01_001",
+        "Play_VO_Character_Riyuko_System_Lobby_Inter01_002",
+        "Play_VO_Character_Riyuko_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Inter01_Face.AS_Riyuko_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Inter01_Cloth.AS_Riyuko_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Bear": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Inter01_Bear.AS_Riyuko_Lobby_Inter01_Bear",
+          "T17Camera": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Inter01_Camera.AS_Riyuko_Lobby_Inter01_Camera"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "124012": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_001",
+        "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_002",
+        "Play_VO_Character_Riyuko_System_Lobby_Comp_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_Inter02_Face.AS_Riyuko_Lobby_Comp_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_Inter02_Cloth.AS_Riyuko_Lobby_Comp_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Bear": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_Inter02_Bear.AS_Riyuko_Lobby_Comp_Inter02_Bear",
+          "Book": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_Inter02_Book.AS_Riyuko_Lobby_Comp_Inter02_Book",
+          "T17Camera": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_Inter02_Camera.AS_Riyuko_Lobby_Comp_Inter02_Camera",
+          "Pencil": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_Inter02_Pencil.AS_Riyuko_Lobby_Comp_Inter02_Pencil"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "107701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Hazuki_System_Lobby_Inter01_001",
+        "Play_VO_Character_Hazuki_System_Lobby_Inter01_002",
+        "Play_VO_Character_Hazuki_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AS_Hazuki_Lobby_Inter01_Face.AS_Hazuki_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AS_Hazuki_Lobby_Inter01_Cloth.AS_Hazuki_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AS_Hazuki_Lobby_Inter01_Navigator_Male_Cloth.AS_Hazuki_Lobby_Inter01_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "107702": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/LS_Hazuki_Comp_Inter01_End.LS_Hazuki_Comp_Inter01_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter01_End_Face.AM_Hazuki_Comp_Inter01_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter01_End_Cloth.AM_Hazuki_Comp_Inter01_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter01_End_Navigator_Male_Cloth.AM_Hazuki_Comp_Inter01_End_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "107703": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/LS_Hazuki_Comp_Inter02_QTE.LS_Hazuki_Comp_Inter02_QTE"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter02_QTE_Face.AM_Hazuki_Comp_Inter02_QTE_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter02_QTE_Cloth.AM_Hazuki_Comp_Inter02_QTE_Cloth",
+        "AdditionalMeshAnim": {
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter02_QTE_Navigator_Male_Cloth.AM_Hazuki_Comp_Inter02_QTE_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "107704": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/LS_Hazuki_Comp_Inter03_QTE.LS_Hazuki_Comp_Inter03_QTE"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter03_QTE_Face.AM_Hazuki_Comp_Inter03_QTE_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter03_QTE_Cloth.AM_Hazuki_Comp_Inter03_QTE_Cloth",
+        "AdditionalMeshAnim": {
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter03_QTE_Navigator_Male_Cloth.AM_Hazuki_Comp_Inter03_QTE_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "107705": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/LS_Hazuki_Comp_Inter01_QTE.LS_Hazuki_Comp_Inter01_QTE"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter01_QTE_Face.AM_Hazuki_Comp_Inter01_QTE_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter01_QTE_Cloth.AM_Hazuki_Comp_Inter01_QTE_Cloth",
+        "AdditionalMeshAnim": {
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter01_QTE_Navigator_Male_Cloth.AM_Hazuki_Comp_Inter01_QTE_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "107706": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/LS_Hazuki_Comp_Inter02_End.LS_Hazuki_Comp_Inter02_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter02_End_Face.AM_Hazuki_Comp_Inter02_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter02_End_Cloth.AM_Hazuki_Comp_Inter02_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter02_End_Navigator_Male_Cloth.AM_Hazuki_Comp_Inter02_End_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "107707": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/LS_Hazuki_Comp_Inter03_End.LS_Hazuki_Comp_Inter03_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter03_End_Face.AM_Hazuki_Comp_Inter03_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter03_End_Cloth.AM_Hazuki_Comp_Inter03_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AM_Hazuki_Comp_Inter03_END_Navigator_Male_Cloth.AM_Hazuki_Comp_Inter03_End_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": false,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "123701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Yang_System_Lobby_Inter01_001",
+        "Play_VO_Character_Yang_System_Lobby_Inter01_002",
+        "Play_VO_Character_Yang_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Inter01_Cloth.AS_Yang_Lobby_Inter01_Cloth",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Inter01_Cloth.AS_Yang_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Bingfa": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Inter01_Bingfa_01.AS_Yang_Lobby_Inter01_Bingfa_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "123702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Yang_System_Lobby_Comp_Inter04_001",
+        "Play_VO_Character_Yang_System_Lobby_Comp_Inter04_002",
+        "Play_VO_Character_Yang_System_Lobby_Comp_Inter04_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter04_Face.AS_Yang_Lobby_Comp_Inter04_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter04_Cloth.AS_Yang_Lobby_Comp_Inter04_Cloth",
+        "AdditionalMeshAnim": {
+          "Bird": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter04_Bird.AS_Yang_Lobby_Comp_Inter04_Bird"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "123703": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AM_Yang_Lobby_Comp_Inter01_end_Face.AM_Yang_Lobby_Comp_Inter01_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AM_Yang_Lobby_Comp_Inter01_end_Cloth.AM_Yang_Lobby_Comp_Inter01_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Bird": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AM_Yang_Lobby_Comp_Inter01_end_Bird.AM_Yang_Lobby_Comp_Inter01_end_Bird"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "123704": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter03_end_Face.AS_Yang_Lobby_Comp_Inter03_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter03_end_Cloth.AS_Yang_Lobby_Comp_Inter03_end_Cloth",
+        "AdditionalMeshAnim": {
+          "Bird": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter03_end_Bird.AS_Yang_Lobby_Comp_Inter03_end_Bird",
+          "Feather": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter03_end_Feather.AS_Yang_Lobby_Comp_Inter03_end_Feather",
+          "Navigator_Male_Body": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter03_end_Navigator_Male_Body.AS_Yang_Lobby_Comp_Inter03_end_Navigator_Male_Body",
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter03_end_Navigator_Male_Cloth.AS_Yang_Lobby_Comp_Inter03_end_Navigator_Male_Cloth",
+          "Navigator_Male_Face": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter03_end_Navigator_Male_Face.AS_Yang_Lobby_Comp_Inter03_end_Navigator_Male_Face",
+          "Navigator_Male_Hair": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AS_Yang_Lobby_Comp_Inter03_end_Navigator_Male_Hair.AS_Yang_Lobby_Comp_Inter03_end_Navigator_Male_Hair"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "123705": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AM_Yang_Lobby_Comp_Inter01_end_Face.AM_Yang_Lobby_Comp_Inter01_end_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AM_Yang_Lobby_Comp_Inter01_end_Cloth_fail.AM_Yang_Lobby_Comp_Inter01_end_Cloth_fail",
+        "AdditionalMeshAnim": {
+          "Bird": "/Game/SMG/Art/Character/Human/Yang/Animation/Accompany/AM_Yang_Lobby_Comp_Inter01_end_Bird.AM_Yang_Lobby_Comp_Inter01_end_Bird"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "120701": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moyashi_System_Lobby_Inter01_001",
+        "Play_VO_Character_Moyashi_System_Lobby_Inter01_002"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Inter01_Face.AS_Moyashi_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Inter01_Cloth.AS_Moyashi_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Phase": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Inter01_Phase.AS_Moyashi_Lobby_Inter01_Phase"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "120702": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moyashi_System_Lobby_Inter02_001",
+        "Play_VO_Character_Moyashi_System_Lobby_Inter02_002"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Inter02_Cloth.AS_Moyashi_Lobby_Inter02_Cloth",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Inter02_Cloth.AS_Moyashi_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Phase": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Inter02_Phase.AS_Moyashi_Lobby_Inter02_Phase"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125011": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Inter01_001",
+        "Play_VO_Character_Lucinia_System_Lobby_Inter01_002",
+        "Play_VO_Character_Lucinia_System_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Inter01.LS_Lucinia_Lobby_Inter01"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Inter01_Face.AS_Lucinia_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Inter01_Cloth.AS_Lucinia_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Inter01_Bag.AS_Lucinia_Lobby_Inter01_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Inter01_Chair.AS_Lucinia_Lobby_Inter01_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Inter01_Cup.AS_Lucinia_Lobby_Inter01_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Inter01_Weapon_01.AS_Lucinia_Lobby_Inter01_Weapon_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125012": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Inter02_002",
+        "Play_VO_Character_Lucinia_System_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AM_Lucinia_Lobby_Comp_Rand01_Face.AM_Lucinia_Lobby_Comp_Rand01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AM_Lucinia_Lobby_Comp_Rand01_Cloth.AM_Lucinia_Lobby_Comp_Rand01_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AM_Lucinia_Lobby_Comp_Rand01_Bag.AM_Lucinia_Lobby_Comp_Rand01_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AM_Lucinia_Lobby_Comp_Rand01_Chair.AM_Lucinia_Lobby_Comp_Rand01_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AM_Lucinia_Lobby_Comp_Rand01_Cup.AM_Lucinia_Lobby_Comp_Rand01_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AM_Lucinia_Lobby_Comp_Rand01_Weapon_01.AM_Lucinia_Lobby_Comp_Rand01_Weapon_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125013": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_001",
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_002"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Comp_Inter01_End.LS_Lucinia_Lobby_Comp_Inter01_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Face.AS_Lucinia_Lobby_Comp_Inter01_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Cloth.AS_Lucinia_Lobby_Comp_Inter01_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Bag.AS_Lucinia_Lobby_Comp_Inter01_End_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Chair.AS_Lucinia_Lobby_Comp_Inter01_End_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Cup.AS_Lucinia_Lobby_Comp_Inter01_End_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Weapon_01.AS_Lucinia_Lobby_Comp_Inter01_End_Weapon_01",
+          "Navigator_Male": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Navigator_Male_Cloth.AS_Lucinia_Lobby_Comp_Inter01_End_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125014": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Comp_Inter02_End.LS_Lucinia_Lobby_Comp_Inter02_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Face.AS_Lucinia_Lobby_Comp_Inter02_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Cloth.AS_Lucinia_Lobby_Comp_Inter02_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Bag.AS_Lucinia_Lobby_Comp_Inter02_End_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Chair.AS_Lucinia_Lobby_Comp_Inter02_End_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Cup.AS_Lucinia_Lobby_Comp_Inter02_End_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Weapon_01.AS_Lucinia_Lobby_Comp_Inter02_End_Weapon_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125015": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_001"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Comp_Inter03_End.LS_Lucinia_Lobby_Comp_Inter03_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter03_End_Face.AS_Lucinia_Lobby_Comp_Inter03_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter03_End_Cloth.AS_Lucinia_Lobby_Comp_Inter03_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter03_End_Bag.AS_Lucinia_Lobby_Comp_Inter03_End_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter03_End_Chair.AS_Lucinia_Lobby_Comp_Inter03_End_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter03_End_Cup.AS_Lucinia_Lobby_Comp_Inter03_End_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter03_End_Weapon_01.AS_Lucinia_Lobby_Comp_Inter03_End_Weapon_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.5,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateG",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125016": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_002"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Comp_Rand01_End.LS_Lucinia_Lobby_Comp_Rand01_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand01_End_Face.AS_Lucinia_Lobby_Comp_Rand01_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand01_End_Cloth.AS_Lucinia_Lobby_Comp_Rand01_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand01_End_Bag.AS_Lucinia_Lobby_Comp_Rand01_End_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand01_End_Chair.AS_Lucinia_Lobby_Comp_Rand01_End_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand01_End_Cup.AS_Lucinia_Lobby_Comp_Rand01_End_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand01_End_Weapon_01.AS_Lucinia_Lobby_Comp_Rand01_End_Weapon_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateG",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125017": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_001",
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_002",
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Comp_Rand02_End.LS_Lucinia_Lobby_Comp_Rand02_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand02_End_Face.AS_Lucinia_Lobby_Comp_Rand02_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand02_End_Cloth.AS_Lucinia_Lobby_Comp_Rand02_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand02_End_Bag.AS_Lucinia_Lobby_Comp_Rand02_End_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand02_End_Chair.AS_Lucinia_Lobby_Comp_Rand02_End_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand02_End_Cup.AS_Lucinia_Lobby_Comp_Rand02_End_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Rand02_End_Weapon_01.AS_Lucinia_Lobby_Comp_Rand02_End_Weapon_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateG",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125019": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_001",
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_002"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Comp_Inter01_End.LS_Lucinia_Lobby_Comp_Inter01_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Face.AS_Lucinia_Lobby_Comp_Inter01_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Cloth.AS_Lucinia_Lobby_Comp_Inter01_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Bag.AS_Lucinia_Lobby_Comp_Inter01_End_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Chair.AS_Lucinia_Lobby_Comp_Inter01_End_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Cup.AS_Lucinia_Lobby_Comp_Inter01_End_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Weapon_01.AS_Lucinia_Lobby_Comp_Inter01_End_Weapon_01",
+          "Navigator_Male": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter01_End_Navigator_Male_Cloth.AS_Lucinia_Lobby_Comp_Inter01_End_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateG",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125020": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Comp_Inter02_End.LS_Lucinia_Lobby_Comp_Inter02_End"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Face.AS_Lucinia_Lobby_Comp_Inter02_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Cloth.AS_Lucinia_Lobby_Comp_Inter02_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Bag.AS_Lucinia_Lobby_Comp_Inter02_End_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Chair.AS_Lucinia_Lobby_Comp_Inter02_End_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Cup.AS_Lucinia_Lobby_Comp_Inter02_End_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Inter02_End_Weapon_01.AS_Lucinia_Lobby_Comp_Inter02_End_Weapon_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateG",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "125018": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_001",
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_002",
+        "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/LS_Lucinia_Lobby_Comp_Start.LS_Lucinia_Lobby_Comp_Start"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Start_Face.AS_Lucinia_Lobby_Comp_Start_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Start_Cloth.AS_Lucinia_Lobby_Comp_Start_Cloth",
+        "AdditionalMeshAnim": {
+          "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Start_Bag.AS_Lucinia_Lobby_Comp_Start_Bag",
+          "Chair": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Start_Chair.AS_Lucinia_Lobby_Comp_Start_Chair",
+          "Cup": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Start_Cup.AS_Lucinia_Lobby_Comp_Start_Cup",
+          "Weapon_01": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Accompany/AS_Lucinia_Lobby_Comp_Start_Weapon_01.AS_Lucinia_Lobby_Comp_Start_Weapon_01"
+        },
+        "bAdditionalMeshCollision": true,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateG",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112751": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_001"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Face.AS_Mauriat_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter02_Cloth.AS_Moliere_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Bed.AS_Mauriat_Lobby_Inter02_Bed",
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Phone.AS_Mauriat_Lobby_Inter02_Phone"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112752": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_002"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Face.AS_Mauriat_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter02_Cloth.AS_Moliere_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Bed.AS_Mauriat_Lobby_Inter02_Bed",
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Phone.AS_Mauriat_Lobby_Inter02_Phone"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112753": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter02_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Face.AS_Mauriat_Lobby_Inter02_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter02_Cloth.AS_Moliere_Lobby_Inter02_Cloth",
+        "AdditionalMeshAnim": {
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Bed.AS_Mauriat_Lobby_Inter02_Bed",
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter02_Phone.AS_Mauriat_Lobby_Inter02_Phone"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112781": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_001"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Face.AS_Mauriat_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter01_Cloth.AS_Moliere_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Phone.AS_Mauriat_Lobby_Inter01_Phone",
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Bed.AS_Mauriat_Lobby_Inter01_Bed"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112782": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_002"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Face.AS_Mauriat_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter01_Cloth.AS_Moliere_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Phone.AS_Mauriat_Lobby_Inter01_Phone",
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Bed.AS_Mauriat_Lobby_Inter01_Bed"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "112783": {
+      "AkVoiceIDArray": [
+        "Play_VO_Character_Moliere_System_Character_Lobby_Inter01_003"
+      ],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Face.AS_Mauriat_Lobby_Inter01_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Inter01_Cloth.AS_Moliere_Lobby_Inter01_Cloth",
+        "AdditionalMeshAnim": {
+          "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Phone.AS_Mauriat_Lobby_Inter01_Phone",
+          "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Inter01_Bed.AS_Mauriat_Lobby_Inter01_Bed"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 0,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::StateA",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    },
+    "124013": {
+      "AkVoiceIDArray": [],
+      "VoiceID": "None",
+      "AuxiliarySequence": {
+        "Sequence": "None"
+      },
+      "AuxiliarySequence_LoopAnimTime": 0.0,
+      "AnimationClip": {
+        "BodyAnim": "None",
+        "FaceAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_End01_End_Face.AS_Riyuko_Lobby_Comp_End01_End_Face",
+        "HairAnim": "None",
+        "ClothAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_End01_End_Cloth.AS_Riyuko_Lobby_Comp_End01_End_Cloth",
+        "AdditionalMeshAnim": {
+          "Bear": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_End01_End_Bear.AS_Riyuko_Lobby_Comp_End01_End_Bear",
+          "Book": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_End01_End__Book.AS_Riyuko_Lobby_Comp_End01_End__Book",
+          "T17Camera": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_End01_End_Camera.AS_Riyuko_Lobby_Comp_End01_End_Camera",
+          "Pencil": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_End01_End__Pencil.AS_Riyuko_Lobby_Comp_End01_End__Pencil",
+          "Navigator_Male_Cloth": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Accompany/AS_Riyuko_Lobby_Comp_End01_End_Navigator_Male_Cloth.AS_Riyuko_Lobby_Comp_End01_End_Navigator_Male_Cloth"
+        },
+        "bAdditionalMeshCollision": false,
+        "bRandomAnimation": false,
+        "RandomCharacterAnimationClips": [],
+        "NonMontageAnimSlot": "DefaultSlot",
+        "NonMontageAdditionalAnimSlot": "DefaultSlot",
+        "NonMontageBlendInTime": 0.0,
+        "NonMontageBlendOutTime": 0.0,
+        "NonMontageLoopCount": 1,
+        "bStopAllMontageOnPlay": true
+      },
+      "bNeedBackIdle": true,
+      "EndState": "ESMGLobbyCharaIdleType::Default",
+      "bKeepCameraStateOnFinish": true,
+      "bOnlyAnimNotify": false,
+      "AnimNotifies": []
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGSkillPriorityRuleGroupData",
+  "count": 22,
+  "rows": {
+    "LowHpCheck": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleHP",
+          "DataObject": "SMGSkillPriorityRuleHP_1"
+        }
+      ]
+    },
+    "NanaBuff": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBuff",
+          "DataObject": "SMGSkillPriorityRuleBuff_1"
+        }
+      ]
+    },
+    "GAStart": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleGeneralAttack",
+          "DataObject": "SMGSkillPriorityRuleGeneralAttack_1"
+        }
+      ]
+    },
+    "HPtest": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleHP",
+          "DataObject": "SMGSkillPriorityRuleHP_0"
+        }
+      ]
+    },
+    "LowOverSkill": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleOverSkillDamage",
+          "DataObject": "SMGSkillPriorityRuleOverSkillDamage_1"
+        }
+      ]
+    },
+    "MoreEnemySelect": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleTargetPicker",
+          "DataObject": "SMGSkillPriorityRuleTargetPicker_1"
+        }
+      ]
+    },
+    "HighHP": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleHP",
+          "DataObject": "SMGSkillPriorityRuleHP_2"
+        }
+      ]
+    },
+    "LowHP_0": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleHP",
+          "DataObject": "SMGSkillPriorityRuleHP_4"
+        }
+      ]
+    },
+    "LowHP": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleHP",
+          "DataObject": "SMGSkillPriorityRuleHP_3"
+        }
+      ]
+    },
+    "GeneralAttack": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleGeneralAttack",
+          "DataObject": "SMGSkillPriorityRuleGeneralAttack_0"
+        }
+      ]
+    },
+    "BPDamage": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBPDamage",
+          "DataObject": "SMGSkillPriorityRuleBPDamage_0"
+        }
+      ]
+    },
+    "BPDamage-2": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBPDamage",
+          "DataObject": "SMGSkillPriorityRuleBPDamage_1"
+        }
+      ]
+    },
+    "BPBreak-1": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBPBreakCount",
+          "DataObject": "SMGSkillPriorityRuleBPBreakCount_0"
+        }
+      ]
+    },
+    "BPBreak-2": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBPBreakCount",
+          "DataObject": "SMGSkillPriorityRuleBPBreakCount_2"
+        }
+      ]
+    },
+    "NonBreak": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBPBreakCount",
+          "DataObject": "SMGSkillPriorityRuleBPBreakCount_1"
+        }
+      ]
+    },
+    "RIYUKO1": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBuff",
+          "DataObject": "SMGSkillPriorityRuleBuff_0"
+        }
+      ]
+    },
+    "bufftest": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBuff",
+          "DataObject": "SMGSkillPriorityRuleBuff_3"
+        }
+      ]
+    },
+    "RIYUKO2": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBuff",
+          "DataObject": "SMGSkillPriorityRuleBuff_4"
+        }
+      ]
+    },
+    "RIYUKO1_0": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBuff",
+          "DataObject": "SMGSkillPriorityRuleBuff_5"
+        }
+      ]
+    },
+    "SuperDamage-50": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleOverSkillDamage",
+          "DataObject": "SMGSkillPriorityRuleOverSkillDamage_2"
+        }
+      ]
+    },
+    "SuperDamage-90": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleOverSkillDamage",
+          "DataObject": "SMGSkillPriorityRuleOverSkillDamage_0"
+        }
+      ]
+    },
+    "yeyue": {
+      "Rules": [
+        {
+          "DataClass": "/Script/SMG.SMGSkillPriorityRuleBuff",
+          "DataObject": "SMGSkillPriorityRuleBuff_2"
+        }
+      ]
+    }
+  }
+}

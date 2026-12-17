@@ -1,0 +1,1399 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "448335570",
+        "@GUID": "{CFC98E71-AA24-443E-BE8C-2F19613CC3F6}",
+        "@Language": "SFX",
+        "@Hash": "311905559",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\BNK_VO_Character_Yang_System",
+        "ShortName": "BNK_VO_Character_Yang_System",
+        "Path": "BNK_VO_Character_Yang_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "430470062",
+              "@Name": "Play_VO_Character_Yang_System_Character_Change_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_Change_001",
+              "@GUID": "{3A67E790-FA7C-44F2-B287-5298C9AA619A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "430470061",
+              "@Name": "Play_VO_Character_Yang_System_Character_Change_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_Change_002",
+              "@GUID": "{C9DF4D12-0FD8-459B-AEB8-27D18BE6178B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "430470060",
+              "@Name": "Play_VO_Character_Yang_System_Character_Change_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_Change_003",
+              "@GUID": "{B873C79F-970A-453A-876B-D15C5C5F8D61}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2811772228",
+              "@Name": "Play_VO_Character_Yang_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_Change_01",
+              "@GUID": "{A9B4C41E-881A-47E4-915C-AA2FC1337DF8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2811772231",
+              "@Name": "Play_VO_Character_Yang_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_Change_02",
+              "@GUID": "{FDA4E99C-AE80-4595-9984-D9E60F35445E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2811772230",
+              "@Name": "Play_VO_Character_Yang_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_Change_03",
+              "@GUID": "{85790698-041A-4CD2-A5E4-E505ECEC814A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "938342878",
+              "@Name": "Play_VO_Character_Yang_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_get_B_Post",
+              "@GUID": "{590D714B-F428-4626-B537-A8CA712D753D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1811895859",
+              "@Name": "Play_VO_Character_Yang_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_get_B_Pre",
+              "@GUID": "{7A71F737-0A1E-45FA-AA04-2B0337815FC6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "506505834",
+              "@Name": "Play_VO_Character_Yang_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Character_Select_001",
+              "@GUID": "{E1EEC9FF-2777-4C33-A328-8E0A068306F8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1877853125",
+              "@Name": "Play_VO_Character_Yang_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_CharacterBirthday",
+              "@GUID": "{B38A1C3C-FC2A-4919-9FFB-DC6AABE30D85}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1352418923",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Gift_001",
+              "@GUID": "{B1B52BAA-705C-4FF9-BB8D-5245731C5C51}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1352418920",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Gift_002",
+              "@GUID": "{02D2BB51-9A83-497E-A19F-44E6BDFB8721}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1352418921",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Gift_003",
+              "@GUID": "{844D1937-41C8-441D-99A8-15B59DE21399}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2679814043",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_011",
+              "@GUID": "{C118AF91-858C-4749-BE44-F464827EA977}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2679814040",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_012",
+              "@GUID": "{A7718743-F6A3-4134-A005-81AF7ACE34ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2679814041",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_013",
+              "@GUID": "{71DDA30A-6F14-4616-B357-54B012BB3CA8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2663036454",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_021",
+              "@GUID": "{49EDAB33-6591-466B-B4E7-FEFA71471197}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2663036453",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_022",
+              "@GUID": "{9AB9595D-5B60-4CDC-A533-638DB6CDB1F8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2663036452",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_023",
+              "@GUID": "{BE082D9A-A0FC-43F5-A50D-82F4CFD6B4C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2646258869",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_031",
+              "@GUID": "{CD3700C1-A90F-4CC6-B012-078AB9F90122}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2646258870",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_032",
+              "@GUID": "{530C0FCE-1F86-4415-9980-7E7BEF8E47A5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2646258871",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Greet_033",
+              "@GUID": "{44703B27-11C0-4B44-8043-DC886ED6B8BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2957381376",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_011",
+              "@GUID": "{C9FE30DA-39DC-415A-B3EC-8B60C8D4377A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2957381379",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_012",
+              "@GUID": "{C4FCEFB8-2148-425F-B2DB-71AC51255781}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2957381378",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_013",
+              "@GUID": "{E3D3B6DD-C8DE-4CE5-9BD5-2211790B8F96}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2907048521",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_021",
+              "@GUID": "{B3C8DF3F-6FAF-4FF0-AE75-00417A22CE57}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2907048522",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_022",
+              "@GUID": "{241FB67F-5B33-4D1D-B09C-688A1CFFA5D9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2907048523",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_023",
+              "@GUID": "{04D2F5A6-67F1-46AD-B01E-984F558CAD74}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2923826234",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_031",
+              "@GUID": "{5FE2D337-2F8F-420B-8282-FFCC2B33384C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2923826233",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_032",
+              "@GUID": "{8468CFB3-4B2C-49FD-9628-E61B2692183E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2923826232",
+              "@Name": "Play_VO_Character_Yang_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_Interact_033",
+              "@GUID": "{AA6A34DF-772C-4E95-BCB3-175C54B457A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2165661341",
+              "@Name": "Play_VO_Character_Yang_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_PlayerBirthday",
+              "@GUID": "{FCEB75D0-2C24-413A-810B-D9065A3F0D4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2259797961",
+              "@Name": "Play_VO_Character_Yang_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Favor_RiderGift_001",
+              "@GUID": "{E665C080-9A7B-4AB6-AC78-0A47FEEEF863}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "104947696",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR",
+              "@GUID": "{F7E565AB-E1D6-4869-9F9E-E44D15B6510E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1548690370",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{FB1D97E9-3A02-4E4E-80D4-1770D8892FB3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1548690369",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{DE4D5457-E141-4597-A92D-8FC110474B17}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1548690368",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{F5100015-68F7-499E-A306-C99A9F1C1205}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1039848067",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{B2F336E0-556F-470B-B091-00560B113ADA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1039848064",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{4D65ABE7-5F7C-4613-8034-98935987E8DC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1039848065",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{99208F0B-57E3-48B6-966B-27A1A7C35B8D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3631308825",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Return_001",
+              "@GUID": "{262EF8D5-9473-4B21-8F0A-516DB8077DB0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3631308826",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Return_002",
+              "@GUID": "{CC325979-708F-47DE-A44B-D5D0DD8716B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3631308827",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_ASMR_Return_003",
+              "@GUID": "{C7C041DC-0F62-4ABE-8037-CB498D073871}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1019395210",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_End_001",
+              "@GUID": "{869A0F1B-A929-4119-9CC2-E0DBBEF3064F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1019395209",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_End_002",
+              "@GUID": "{BD0F1310-86BB-4CC2-97CB-AD29179AF629}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1019395208",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_End_003",
+              "@GUID": "{C94CC6E6-BD21-4A35-9012-CA270C1310B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "904816691",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A1_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A1_001",
+              "@GUID": "{B785AB16-C6C7-44BD-A412-DC0D901017B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "904816688",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A1_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A1_002",
+              "@GUID": "{C6465481-57CE-4DC7-A710-0CDD9947500F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "904816689",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A1_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A1_003",
+              "@GUID": "{AF53B252-E482-43A2-A6E0-E457AB7AA8E2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1321729188",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A2_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A2_001",
+              "@GUID": "{463B78D2-B8BB-4E96-A114-B5F7473C1E77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1321729191",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A2_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter01_A2_002",
+              "@GUID": "{E682B828-FF57-45C6-8488-9A90F8A5DB37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1872662627",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter01_Q001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter01_Q001",
+              "@GUID": "{C4B75753-6784-4B32-AA17-DF8D2A812690}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1872662624",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter01_Q002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter01_Q002",
+              "@GUID": "{1B80AF3B-2D8B-41CB-857E-CC3AD9C00165}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1872662625",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter01_Q003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter01_Q003",
+              "@GUID": "{7799B2D1-E500-406A-BF38-E7C5A934B44B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3301017473",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{DD66D689-9A31-494D-A196-4E00319D9C6D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3301017474",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{29C8AE74-052C-4FCF-BBD4-733E8C8AC7AF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3301017475",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{5F16D9DD-EA23-4AE1-87FE-B146BD6B5D5F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3301017476",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter02_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter02_004",
+              "@GUID": "{A9D3FDDA-6DA5-4F85-84AD-175F303216EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2424862960",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{6CDE4D3E-9E51-446C-9A9E-CA50782CEEF8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2424862963",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{AD2C242C-B496-4AAB-811B-B437D867756A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2424862962",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{915355BF-D634-4FA2-B432-E56A5457F6BA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2424862965",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter03_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter03_004",
+              "@GUID": "{E9050B3B-68EE-4593-A1C6-C4E023263E51}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1995069027",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter04_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter04_001",
+              "@GUID": "{87AD2D11-818D-4506-BF84-07972DB24905}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1995069024",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter04_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter04_002",
+              "@GUID": "{E9E0A547-5A2B-4F36-B0D3-3DF6077636F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1995069025",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Inter04_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Inter04_003",
+              "@GUID": "{69A87F5C-635C-4D69-AA1F-26E6E35E9231}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3551179917",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Start_001",
+              "@GUID": "{726875A5-B01E-4A5D-A8D8-D102473E40C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3551179918",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Start_002",
+              "@GUID": "{D740BA49-32C2-4188-A23C-449BCC0DDF5F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3551179919",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Start_003",
+              "@GUID": "{E4DCC979-4C89-4CAE-8354-7B4ADE947610}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3551179912",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Comp_Start_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Comp_Start_004",
+              "@GUID": "{DCB3CB28-014B-45E2-B604-38FE344982C6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4192545392",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Inter01_001",
+              "@GUID": "{2051C9AA-E6DF-46AF-A596-41D23E04E88B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4192545395",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Inter01_002",
+              "@GUID": "{91A211F7-7D8D-4585-A9F9-757CFBBD883A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4192545394",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Inter01_003",
+              "@GUID": "{417BCE29-856F-49F1-AB23-91C16B4794E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1410664836",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_001",
+              "@GUID": "{0B0478FD-1313-426E-A67B-183063D78EE7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1410664839",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_002",
+              "@GUID": "{2BCA682E-F96D-4DF5-B938-27540D045AD1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1410664838",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_003",
+              "@GUID": "{851D4960-092C-41C5-8C6A-8D5CC66A8A98}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3775315806",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{39198211-D3C4-4AC4-BF59-161D9560D31F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1553116765",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{E259AF21-9F79-48C6-AC12-8A9553C6C80D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2679862786",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{0A4853AE-B709-485C-855F-67AA4B4A8157}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "81284813",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{1B78B205-16A8-4926-BB75-415EE337B0F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3025533435",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_Date_001",
+              "@GUID": "{7B929E15-ECE6-4D12-BA93-04F3D8E1074E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3025533432",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_Date_002",
+              "@GUID": "{5FAF85F8-F6C6-4772-A727-DE022FC70003}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3025533433",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_Date_003",
+              "@GUID": "{10CB4D7E-DAE8-40CD-8777-122099A7596C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2727732398",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{5F090DAE-08C8-4892-B59E-6468DEB862E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1735492760",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Promotion_001",
+              "@GUID": "{42C2EF16-FC80-464B-B0AE-7017A776A955}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1735492763",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Promotion_002",
+              "@GUID": "{183FF7BB-E7F8-42A0-BD4F-BB0CEBCC4CE5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1735492762",
+              "@Name": "Play_VO_Character_Yang_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_Lobby_Promotion_003",
+              "@GUID": "{DD7A3FA0-71FD-4D85-868D-72B5A2F80903}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687282",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_001",
+              "@GUID": "{162C55DF-A37C-4AF7-8245-A02C86D95C48}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687281",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_002",
+              "@GUID": "{E9C4C268-1331-41E1-B8E8-B96E201830DE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687280",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_003",
+              "@GUID": "{82214DD8-DE19-4D41-9558-35BB5F801CCB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687287",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_004",
+              "@GUID": "{7A2F6BB0-AC74-4AD0-97CA-CF7A2ED6FCC7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687286",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_005",
+              "@GUID": "{3CDDEF25-DFDB-4953-980D-70E3F4EBD581}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687285",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_006",
+              "@GUID": "{F4858CF0-1303-4325-AA38-3E5083DC5B38}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687284",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_007",
+              "@GUID": "{64C461A3-84B1-4FB2-91A2-809DC4E23F8C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687291",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_008",
+              "@GUID": "{9F6053A0-1A66-4DB2-8AC0-7943637ADD98}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4223687290",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_009",
+              "@GUID": "{1F6AEC2C-6DDF-4A85-8642-2609160700E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909568",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_010",
+              "@GUID": "{234C8A2A-B6B6-4096-89AA-5FF0B91786A5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909569",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_011",
+              "@GUID": "{090771BD-5799-4302-A994-E0D66D6E1510}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909570",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_012",
+              "@GUID": "{806E354A-58E6-42B7-A63F-B09EA4368848}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909571",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_013",
+              "@GUID": "{201B3BB9-1502-4517-ABA0-08A107DEC049}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909572",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_014",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_014",
+              "@GUID": "{52B3D235-A05D-41BB-BEB2-B25CB2DB034B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909573",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_015",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_015",
+              "@GUID": "{8D264185-90F6-4F2F-B3D9-18BADAF5FF13}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909574",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_016",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_016",
+              "@GUID": "{5E21F5E5-59A1-48F6-B675-81B4E55A5071}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909575",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_017",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_017",
+              "@GUID": "{E41D370D-A165-4FC5-BA77-1A2EC9DF1504}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909576",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_018",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_018",
+              "@GUID": "{59FC2E9F-888D-4A82-804E-26F568A91AB0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4206909577",
+              "@Name": "Play_VO_Character_Yang_System_LoveWord_019",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Yang_System\\Play_VO_Character_Yang_System_LoveWord_019",
+              "@GUID": "{661A3BDE-BCB3-4150-92F4-5B4942FDB0B7}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3150305003",
+              "@Name": "VO_Character_Yang_System_Character_Change_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_Change_001\\VO_Character_Yang_System_Character_Change_001",
+              "@GUID": "{0B6D7259-F9E5-4855-B081-1727FC3D7D3A}"
+            },
+            {
+              "@Id": "3150305000",
+              "@Name": "VO_Character_Yang_System_Character_Change_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_Change_002\\VO_Character_Yang_System_Character_Change_002",
+              "@GUID": "{57B808B8-986B-4416-9554-F6F2A34E810C}"
+            },
+            {
+              "@Id": "3150305001",
+              "@Name": "VO_Character_Yang_System_Character_Change_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_Change_003\\VO_Character_Yang_System_Character_Change_003",
+              "@GUID": "{21101AF7-B3C4-47FF-90A6-B376671CCA1C}"
+            },
+            {
+              "@Id": "1286798847",
+              "@Name": "VO_Character_Yang_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_Change_01\\VO_Character_Yang_System_Character_Change_01",
+              "@GUID": "{EF91E0B4-92CD-441E-B188-174B90299841}"
+            },
+            {
+              "@Id": "1286798844",
+              "@Name": "VO_Character_Yang_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_Change_02\\VO_Character_Yang_System_Character_Change_02",
+              "@GUID": "{E4CBDCDA-46A5-415E-A59A-FEDCB4271D8C}"
+            },
+            {
+              "@Id": "1286798845",
+              "@Name": "VO_Character_Yang_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_Change_03\\VO_Character_Yang_System_Character_Change_03",
+              "@GUID": "{67204BD1-ABB0-4E56-84E2-F766A3B05EFA}"
+            },
+            {
+              "@Id": "3385227091",
+              "@Name": "VO_Character_Yang_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_get_B_Post\\VO_Character_Yang_System_Character_get_B_Post",
+              "@GUID": "{8237E450-39C4-43FF-89B1-38CE0BCEB40C}"
+            },
+            {
+              "@Id": "2123653984",
+              "@Name": "VO_Character_Yang_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_get_B_Pre\\VO_Character_Yang_System_Character_get_B_Pre",
+              "@GUID": "{BFCFDE30-9BBC-424F-99FF-A77C49951CCD}"
+            },
+            {
+              "@Id": "3203762947",
+              "@Name": "VO_Character_Yang_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Character_Select_001\\VO_Character_Yang_System_Character_Select_001",
+              "@GUID": "{2DA1D553-44E4-41DF-AC66-944F2D05B767}"
+            },
+            {
+              "@Id": "1673607422",
+              "@Name": "VO_Character_Yang_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_CharacterBirthday\\VO_Character_Yang_System_Favor_CharacterBirthday",
+              "@GUID": "{DB398ADF-B0A8-4DC1-AE20-14CD1E68CCE3}"
+            },
+            {
+              "@Id": "3335713998",
+              "@Name": "VO_Character_Yang_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Gift_001\\VO_Character_Yang_System_Favor_Gift_001",
+              "@GUID": "{3CCC22D5-1E0B-484B-9DCC-AC11B0811191}"
+            },
+            {
+              "@Id": "3335713997",
+              "@Name": "VO_Character_Yang_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Gift_002\\VO_Character_Yang_System_Favor_Gift_002",
+              "@GUID": "{38FA10E2-628C-4B94-A88B-E47C1FC35BA3}"
+            },
+            {
+              "@Id": "3335713996",
+              "@Name": "VO_Character_Yang_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Gift_003\\VO_Character_Yang_System_Favor_Gift_003",
+              "@GUID": "{BD697BC2-81D5-4AC8-98E6-B4C5F7AA70D8}"
+            },
+            {
+              "@Id": "182401112",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_011\\VO_Character_Yang_System_Favor_Greet_011",
+              "@GUID": "{04EF2765-BB70-4A57-A2A7-D89619388BB3}"
+            },
+            {
+              "@Id": "182401115",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_012\\VO_Character_Yang_System_Favor_Greet_012",
+              "@GUID": "{69A044CB-B119-4B50-8331-65B04BF4FE3A}"
+            },
+            {
+              "@Id": "182401114",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_013\\VO_Character_Yang_System_Favor_Greet_013",
+              "@GUID": "{2E19E412-2722-4F11-8AE8-8CF190F3A0D0}"
+            },
+            {
+              "@Id": "132068225",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_021\\VO_Character_Yang_System_Favor_Greet_021",
+              "@GUID": "{1BEF0F2F-A5AD-4675-AA12-2E36C9FB9B7D}"
+            },
+            {
+              "@Id": "132068226",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_022\\VO_Character_Yang_System_Favor_Greet_022",
+              "@GUID": "{5CD64D97-F36A-4893-972F-98F5DC39EA69}"
+            },
+            {
+              "@Id": "132068227",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_023\\VO_Character_Yang_System_Favor_Greet_023",
+              "@GUID": "{BB56EB4E-8801-4F4C-A2F2-30C9F73DEE20}"
+            },
+            {
+              "@Id": "148845938",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_031\\VO_Character_Yang_System_Favor_Greet_031",
+              "@GUID": "{F0FF99E8-BD9C-459A-AB48-7420044CCEA2}"
+            },
+            {
+              "@Id": "148845937",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_032\\VO_Character_Yang_System_Favor_Greet_032",
+              "@GUID": "{D1C6C390-A369-4304-A5D1-4629D39EA06E}"
+            },
+            {
+              "@Id": "148845936",
+              "@Name": "VO_Character_Yang_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Greet_033\\VO_Character_Yang_System_Favor_Greet_033",
+              "@GUID": "{0FFBB9AA-0693-437B-84B0-EE0BF9FFBFD4}"
+            },
+            {
+              "@Id": "3885840101",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_011\\VO_Character_Yang_System_Favor_Interact_011",
+              "@GUID": "{35353D73-BD9F-4DC5-8867-BDBB5FDA3346}"
+            },
+            {
+              "@Id": "3885840102",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_012\\VO_Character_Yang_System_Favor_Interact_012",
+              "@GUID": "{3E7F792B-BC0D-407F-9C7D-DCA91026F4F6}"
+            },
+            {
+              "@Id": "3885840103",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_013\\VO_Character_Yang_System_Favor_Interact_013",
+              "@GUID": "{4567A62D-E9D9-47CA-90B0-70B74DF478E4}"
+            },
+            {
+              "@Id": "3936172988",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_021\\VO_Character_Yang_System_Favor_Interact_021",
+              "@GUID": "{0612119B-7B9F-4084-890D-0D71FF3159E3}"
+            },
+            {
+              "@Id": "3936172991",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_022\\VO_Character_Yang_System_Favor_Interact_022",
+              "@GUID": "{B44C590A-4074-4E59-A957-9D8894FB295A}"
+            },
+            {
+              "@Id": "3936172990",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_023\\VO_Character_Yang_System_Favor_Interact_023",
+              "@GUID": "{D5264998-8691-4775-ADCA-D52A731CB7F1}"
+            },
+            {
+              "@Id": "3919395275",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_031\\VO_Character_Yang_System_Favor_Interact_031",
+              "@GUID": "{B144872B-C644-47C5-A4B4-69FAE6EF2438}"
+            },
+            {
+              "@Id": "3919395272",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_032\\VO_Character_Yang_System_Favor_Interact_032",
+              "@GUID": "{1B71AA5E-CA0E-428D-8B25-DE1BBABB8E60}"
+            },
+            {
+              "@Id": "3919395273",
+              "@Name": "VO_Character_Yang_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_Interact_033\\VO_Character_Yang_System_Favor_Interact_033",
+              "@GUID": "{B2C9EC47-DCAE-4A2F-96C1-35343A6902E6}"
+            },
+            {
+              "@Id": "3354084240",
+              "@Name": "VO_Character_Yang_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_PlayerBirthday\\VO_Character_Yang_System_Favor_PlayerBirthday",
+              "@GUID": "{565003EA-29B2-45BD-BA97-62D9628E2573}"
+            },
+            {
+              "@Id": "3243469262",
+              "@Name": "VO_Character_Yang_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Favor_RiderGift_001\\VO_Character_Yang_System_Favor_RiderGift_001",
+              "@GUID": "{019CAAEB-68A2-4367-B1E2-5BFA30AB9EEE}"
+            },
+            {
+              "@Id": "2545206813",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR\\VO_Character_Yang_System_Lobby_ASMR",
+              "@GUID": "{56B17451-DDEB-49AF-B97C-2F00AF15B00C}"
+            },
+            {
+              "@Id": "1515601295",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Inter01_001\\VO_Character_Yang_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{14814070-0756-4F3B-80C0-036D4EE5A434}"
+            },
+            {
+              "@Id": "1515601292",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Inter01_002\\VO_Character_Yang_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{555716B9-8C30-43C9-8B3B-7B65B6D528AB}"
+            },
+            {
+              "@Id": "1515601293",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Inter01_003\\VO_Character_Yang_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{05A0473E-2C41-4C4A-83A2-5BD16D108209}"
+            },
+            {
+              "@Id": "1494906070",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Intro_001\\VO_Character_Yang_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{5F745761-3FEF-407F-AFDB-A8DCE9C98FA2}"
+            },
+            {
+              "@Id": "1494906069",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Intro_002\\VO_Character_Yang_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{A68FE169-0CD8-4DDE-9FE2-9B1C76029A45}"
+            },
+            {
+              "@Id": "1494906068",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Intro_003\\VO_Character_Yang_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{D0775F18-E036-432C-AADB-9AA9580AC455}"
+            },
+            {
+              "@Id": "73344922",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Return_001\\VO_Character_Yang_System_Lobby_ASMR_Return_001",
+              "@GUID": "{82CCC1FB-7C7C-40F4-B7A6-6D56C5C350B7}"
+            },
+            {
+              "@Id": "73344921",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Return_002\\VO_Character_Yang_System_Lobby_ASMR_Return_002",
+              "@GUID": "{2556FDDE-64C4-4F74-B742-DA01324875E0}"
+            },
+            {
+              "@Id": "73344920",
+              "@Name": "VO_Character_Yang_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_ASMR_Return_003\\VO_Character_Yang_System_Lobby_ASMR_Return_003",
+              "@GUID": "{008D0637-DFB8-4C7B-B3EC-3BE0D0B2065F}"
+            },
+            {
+              "@Id": "1400674015",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_End_001\\VO_Character_Yang_System_Lobby_Comp_End_001",
+              "@GUID": "{E7778FC0-898E-4DC4-906E-39988A062506}"
+            },
+            {
+              "@Id": "1400674012",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_End_002\\VO_Character_Yang_System_Lobby_Comp_End_002",
+              "@GUID": "{516DF4B9-A333-47AD-84ED-4AD4B638318B}"
+            },
+            {
+              "@Id": "1400674013",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_End_003\\VO_Character_Yang_System_Lobby_Comp_End_003",
+              "@GUID": "{9125CC28-E406-438C-A45D-6FE02BB7AB6E}"
+            },
+            {
+              "@Id": "830441840",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter01_A1_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter01_A1_001\\VO_Character_Yang_System_Lobby_Comp_Inter01_A1_001",
+              "@GUID": "{1FDFCDA0-8DCB-4C81-BB0C-377D8EF64B0D}"
+            },
+            {
+              "@Id": "830441843",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter01_A1_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter01_A1_002\\VO_Character_Yang_System_Lobby_Comp_Inter01_A1_002",
+              "@GUID": "{05FF8020-5781-41AA-8EEC-DFF436FCBFEC}"
+            },
+            {
+              "@Id": "830441842",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter01_A1_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter01_A1_003\\VO_Character_Yang_System_Lobby_Comp_Inter01_A1_003",
+              "@GUID": "{A61AD686-EB86-46D3-8256-863E851379CB}"
+            },
+            {
+              "@Id": "1598608383",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter01_A2_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter01_A2_001\\VO_Character_Yang_System_Lobby_Comp_Inter01_A2_001",
+              "@GUID": "{DA65B0C8-8DD9-4260-B402-595D858A9783}"
+            },
+            {
+              "@Id": "1598608380",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter01_A2_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter01_A2_002\\VO_Character_Yang_System_Lobby_Comp_Inter01_A2_002",
+              "@GUID": "{35655575-D062-43B9-9CB3-9443EBCBD3C3}"
+            },
+            {
+              "@Id": "20200012",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter01_Q001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter01_Q001\\VO_Character_Yang_System_Lobby_Comp_Inter01_Q001",
+              "@GUID": "{925C72B1-57BB-4C74-8E5C-D0D251C877B7}"
+            },
+            {
+              "@Id": "20200015",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter01_Q002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter01_Q002\\VO_Character_Yang_System_Lobby_Comp_Inter01_Q002",
+              "@GUID": "{E96C4114-D460-4439-ACA4-51B54D5B7177}"
+            },
+            {
+              "@Id": "20200014",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter01_Q003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter01_Q003\\VO_Character_Yang_System_Lobby_Comp_Inter01_Q003",
+              "@GUID": "{494D0F74-FB9F-4AB0-B072-FD60ADF549E4}"
+            },
+            {
+              "@Id": "2761428280",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter02_001\\VO_Character_Yang_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{E6BBA889-8302-4404-9220-9768D1484C8C}"
+            },
+            {
+              "@Id": "2761428283",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter02_002\\VO_Character_Yang_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{932BDBE4-939F-4CFD-9C63-6DF9538E8FBB}"
+            },
+            {
+              "@Id": "2761428282",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter02_003\\VO_Character_Yang_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{1143CE0D-90B3-4F60-835D-6C38C4D64E31}"
+            },
+            {
+              "@Id": "2761428285",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter02_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter02_004\\VO_Character_Yang_System_Lobby_Comp_Inter02_004",
+              "@GUID": "{A8CC3EC9-9CF4-492A-982C-A9CE755C8AED}"
+            },
+            {
+              "@Id": "3191222089",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter03_001\\VO_Character_Yang_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{F89E29EC-7B42-4E82-A52A-76F00D68B934}"
+            },
+            {
+              "@Id": "3191222090",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter03_002\\VO_Character_Yang_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{A3BB05BE-3EDC-4783-B2FB-BAC8245FED11}"
+            },
+            {
+              "@Id": "3191222091",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter03_003\\VO_Character_Yang_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{C205755D-67E7-4C6F-B88D-B1A8F6426447}"
+            },
+            {
+              "@Id": "3191222092",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter03_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter03_004\\VO_Character_Yang_System_Lobby_Comp_Inter03_004",
+              "@GUID": "{64A8BD28-7C32-4CED-9B8B-97EDF14AD002}"
+            },
+            {
+              "@Id": "2847513050",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter04_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter04_001\\VO_Character_Yang_System_Lobby_Comp_Inter04_001",
+              "@GUID": "{37CAB3CD-9CF4-42CA-B655-D3F368F56CEC}"
+            },
+            {
+              "@Id": "2847513049",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter04_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter04_002\\VO_Character_Yang_System_Lobby_Comp_Inter04_002",
+              "@GUID": "{3188C41B-A0C1-4913-AB5C-240E1A88A660}"
+            },
+            {
+              "@Id": "2847513048",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Inter04_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Inter04_003\\VO_Character_Yang_System_Lobby_Comp_Inter04_003",
+              "@GUID": "{ECCB7529-B1DB-4EC6-A49C-342314E0EA0F}"
+            },
+            {
+              "@Id": "3449061248",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Start_001\\VO_Character_Yang_System_Lobby_Comp_Start_001",
+              "@GUID": "{C465D88C-AF61-4797-94C7-D33FFB64399C}"
+            },
+            {
+              "@Id": "3449061251",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Start_002\\VO_Character_Yang_System_Lobby_Comp_Start_002",
+              "@GUID": "{1DAEA486-8795-4A07-B69A-D10C8B2F08B6}"
+            },
+            {
+              "@Id": "3449061250",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Start_003\\VO_Character_Yang_System_Lobby_Comp_Start_003",
+              "@GUID": "{21B1037F-72FA-40E9-A99D-27D1C3509B9F}"
+            },
+            {
+              "@Id": "3449061253",
+              "@Name": "VO_Character_Yang_System_Lobby_Comp_Start_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Comp_Start_004\\VO_Character_Yang_System_Lobby_Comp_Start_004",
+              "@GUID": "{1030F3DC-576A-4076-A64B-53C4F9D9CC1D}"
+            },
+            {
+              "@Id": "4077485247",
+              "@Name": "VO_Character_Yang_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Inter01_001\\VO_Character_Yang_System_Lobby_Inter01_001",
+              "@GUID": "{1C5CEE1E-34B7-4FA3-B785-B727678DC34D}"
+            },
+            {
+              "@Id": "4077485244",
+              "@Name": "VO_Character_Yang_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Inter01_002\\VO_Character_Yang_System_Lobby_Inter01_002",
+              "@GUID": "{CCEDDBC2-FA06-4067-BC92-3C5CDBA60BE4}"
+            },
+            {
+              "@Id": "4077485245",
+              "@Name": "VO_Character_Yang_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Inter01_003\\VO_Character_Yang_System_Lobby_Inter01_003",
+              "@GUID": "{1D7366CC-A111-4BF6-B817-7AA759E7EC9D}"
+            },
+            {
+              "@Id": "539577489",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_001\\VO_Character_Yang_System_Lobby_Invitation_001",
+              "@GUID": "{DE36E2A8-8617-43C9-99C6-30F538C6B1BF}"
+            },
+            {
+              "@Id": "539577490",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_002\\VO_Character_Yang_System_Lobby_Invitation_002",
+              "@GUID": "{F21958AE-268B-4715-BEA8-9B3EE5DB7F59}"
+            },
+            {
+              "@Id": "539577491",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_003\\VO_Character_Yang_System_Lobby_Invitation_003",
+              "@GUID": "{352AE9D2-35CF-41CD-9C34-9A137141AE87}"
+            },
+            {
+              "@Id": "215368329",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_Comp_001\\VO_Character_Yang_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{A5D37015-4BA5-4619-96B9-C247947CB945}"
+            },
+            {
+              "@Id": "2178156436",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Yang_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{5C582A97-8924-4803-B552-D61103BE635A}"
+            },
+            {
+              "@Id": "3914779603",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Yang_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{9CABCF44-7700-40C1-987C-DE9467146977}"
+            },
+            {
+              "@Id": "2219910984",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Yang_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{2D3C16AD-161F-40D6-946B-4554E6A9B0F9}"
+            },
+            {
+              "@Id": "3421499080",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_Date_001\\VO_Character_Yang_System_Lobby_Invitation_Date_001",
+              "@GUID": "{6F607F8A-63BA-436F-ADE7-649865ECFCF3}"
+            },
+            {
+              "@Id": "3421499083",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_Date_002\\VO_Character_Yang_System_Lobby_Invitation_Date_002",
+              "@GUID": "{D4AD7874-AD7F-470B-A66B-4382008AC907}"
+            },
+            {
+              "@Id": "3421499082",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_Date_003\\VO_Character_Yang_System_Lobby_Invitation_Date_003",
+              "@GUID": "{377EAC93-A3C7-4740-A43A-97A60D2F89BA}"
+            },
+            {
+              "@Id": "3596207387",
+              "@Name": "VO_Character_Yang_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Invitation_Greet_001\\VO_Character_Yang_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{22EF7A6C-FF70-437C-A739-25E0C6F97A67}"
+            },
+            {
+              "@Id": "2651338091",
+              "@Name": "VO_Character_Yang_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Promotion_001\\VO_Character_Yang_System_Lobby_Promotion_001",
+              "@GUID": "{C85A3257-9C29-4405-ACC7-B02531E7A599}"
+            },
+            {
+              "@Id": "2651338088",
+              "@Name": "VO_Character_Yang_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Promotion_002\\VO_Character_Yang_System_Lobby_Promotion_002",
+              "@GUID": "{4C0A2BA2-5031-4F12-9929-21039AB0B39A}"
+            },
+            {
+              "@Id": "2651338089",
+              "@Name": "VO_Character_Yang_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_Lobby_Promotion_003\\VO_Character_Yang_System_Lobby_Promotion_003",
+              "@GUID": "{B9F57BC3-2959-4ABB-A6B2-9456F337B593}"
+            },
+            {
+              "@Id": "1688415743",
+              "@Name": "VO_Character_Yang_System_LoveWord_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_001\\VO_Character_Yang_System_LoveWord_001",
+              "@GUID": "{3618B253-C8C2-44C6-9D90-045AC4088DF2}"
+            },
+            {
+              "@Id": "1688415740",
+              "@Name": "VO_Character_Yang_System_LoveWord_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_002\\VO_Character_Yang_System_LoveWord_002",
+              "@GUID": "{88ECE36D-D6A0-4F93-AE1B-1531CE6177B9}"
+            },
+            {
+              "@Id": "1688415741",
+              "@Name": "VO_Character_Yang_System_LoveWord_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_003\\VO_Character_Yang_System_LoveWord_003",
+              "@GUID": "{C9670688-DDE8-4713-B045-2751879AE1C8}"
+            },
+            {
+              "@Id": "1688415738",
+              "@Name": "VO_Character_Yang_System_LoveWord_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_004\\VO_Character_Yang_System_LoveWord_004",
+              "@GUID": "{9BAA3290-5202-4AB5-864E-239900ACCF20}"
+            },
+            {
+              "@Id": "1688415739",
+              "@Name": "VO_Character_Yang_System_LoveWord_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_005\\VO_Character_Yang_System_LoveWord_005",
+              "@GUID": "{A074171A-52E2-45F0-992C-AC1E75C7A13A}"
+            },
+            {
+              "@Id": "1688415736",
+              "@Name": "VO_Character_Yang_System_LoveWord_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_006\\VO_Character_Yang_System_LoveWord_006",
+              "@GUID": "{413F8D12-33A7-4570-9859-B3B5C40AE6DC}"
+            },
+            {
+              "@Id": "1688415737",
+              "@Name": "VO_Character_Yang_System_LoveWord_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_007\\VO_Character_Yang_System_LoveWord_007",
+              "@GUID": "{FA9B0B5E-3553-46FE-95A2-4AEF65790E37}"
+            },
+            {
+              "@Id": "1688415734",
+              "@Name": "VO_Character_Yang_System_LoveWord_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_008\\VO_Character_Yang_System_LoveWord_008",
+              "@GUID": "{3B4035E7-28EE-493E-825E-1F6B602DB49B}"
+            },
+            {
+              "@Id": "1688415735",
+              "@Name": "VO_Character_Yang_System_LoveWord_009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_009\\VO_Character_Yang_System_LoveWord_009",
+              "@GUID": "{69FC3D3E-1EF8-4D54-A8B9-0225C43A26A4}"
+            },
+            {
+              "@Id": "1705193297",
+              "@Name": "VO_Character_Yang_System_LoveWord_010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_010\\VO_Character_Yang_System_LoveWord_010",
+              "@GUID": "{28728A57-EFE4-4E45-AAB7-4114EA3100F5}"
+            },
+            {
+              "@Id": "1705193296",
+              "@Name": "VO_Character_Yang_System_LoveWord_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_011\\VO_Character_Yang_System_LoveWord_011",
+              "@GUID": "{92038FFA-EC63-45D1-97B7-D174D608F2A8}"
+            },
+            {
+              "@Id": "1705193299",
+              "@Name": "VO_Character_Yang_System_LoveWord_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_012\\VO_Character_Yang_System_LoveWord_012",
+              "@GUID": "{2B859338-934D-4648-94F1-24127667AB1A}"
+            },
+            {
+              "@Id": "1705193298",
+              "@Name": "VO_Character_Yang_System_LoveWord_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_013\\VO_Character_Yang_System_LoveWord_013",
+              "@GUID": "{64882488-80FD-4F94-9571-BCDA6A7FDE4D}"
+            },
+            {
+              "@Id": "1705193301",
+              "@Name": "VO_Character_Yang_System_LoveWord_014",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_014\\VO_Character_Yang_System_LoveWord_014",
+              "@GUID": "{122187C7-E180-4CFA-A0A5-36DF3C576DAC}"
+            },
+            {
+              "@Id": "1705193300",
+              "@Name": "VO_Character_Yang_System_LoveWord_015",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_015\\VO_Character_Yang_System_LoveWord_015",
+              "@GUID": "{9A35127D-CB43-4514-822A-0204B7AC0A00}"
+            },
+            {
+              "@Id": "1705193303",
+              "@Name": "VO_Character_Yang_System_LoveWord_016",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_016\\VO_Character_Yang_System_LoveWord_016",
+              "@GUID": "{039BB5E6-65DE-4FD9-A18B-0E1E089970FB}"
+            },
+            {
+              "@Id": "1705193302",
+              "@Name": "VO_Character_Yang_System_LoveWord_017",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_017\\VO_Character_Yang_System_LoveWord_017",
+              "@GUID": "{CC9A59D2-EA41-4980-82F3-A84945774421}"
+            },
+            {
+              "@Id": "1705193305",
+              "@Name": "VO_Character_Yang_System_LoveWord_018",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_018\\VO_Character_Yang_System_LoveWord_018",
+              "@GUID": "{D6080C6A-A9DD-49D9-B83A-F36582320BD0}"
+            },
+            {
+              "@Id": "1705193304",
+              "@Name": "VO_Character_Yang_System_LoveWord_019",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Yang_System\\VO_Character_Yang_System\\VO_Character_Yang_System_LoveWord_019\\VO_Character_Yang_System_LoveWord_019",
+              "@GUID": "{85739F1E-F417-479D-B53B-B1A276C2FE36}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1515 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.ImpactData",
+  "count": 116,
+  "rows": {
+    "BulletDefault": {
+      "DevName": "玩家默认子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_0"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "BulletHitPlayerDefault": {
+      "DevName": "怪打玩家默认命中",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_4"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "RPGDefault": {
+      "DevName": "玩家火箭类武器默认命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_1"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "BulletShotgun": {
+      "DevName": "玩家散弹枪类武器默认命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_0"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "HomingLaserHitPlayer": {
+      "DevName": "怪物激光类技能默认命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_6"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "TailMissileHitPlayer": {
+      "DevName": "怪物放大水球类技能命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_5"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "GlooBombHitPlayer": {
+      "DevName": "怪物吐黄水类的技能命中玩家（箱子）",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_7"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "nana_starimpact": {
+      "DevName": "已经不用",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_8"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "Mokoto_EndlessFire": {
+      "DevName": "已经不用",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_8"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "Hachaku_Charge": {
+      "DevName": "已经不用",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_9"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "RPG_Motoko": {
+      "DevName": "主角ADD火箭命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_10"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "RPG_MotokoGrenade": {
+      "DevName": "主角ADD小技能（手雷）命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_11"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "WhaleMissileHitPlayer": {
+      "DevName": "鲸鱼水球命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_12"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "BoneJellyFishLaserHitPlayer": {
+      "DevName": "骨头水母技能命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_14"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "PlayerSkill_Mid": {
+      "DevName": "玩家技能通用（中等强度）命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_25"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "PlayerSkill_Large": {
+      "DevName": "玩家技能通用（高等强度）命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_26"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "BulletDefault_MidImpact": {
+      "DevName": "玩家子弹通用（中等强度）命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_16"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "BoneJellyFishTailHitPlayer": {
+      "DevName": "骨水母尾巴骨刺技能命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_16"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "EliteJK_ProtractorHitPlayer": {
+      "DevName": "精英JK量角器技能命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_21"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "EliteJK_RulerBladeHitPlayer": {
+      "DevName": "精英JK尺子技能命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_22"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "ComJK_NearAtkHitPlayer": {
+      "DevName": "普通JK近战技能砍中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_13"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "SiroBullet": {
+      "DevName": "主角世罗子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_15"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "UCBullet": {
+      "DevName": "主角UC子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_17"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "HazukiSpecialAttack": {
+      "DevName": "主角夜月特殊技能命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_18"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "HazukiAttack": {
+      "DevName": "主角夜月技能",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_19"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "ZolaBullet": {
+      "DevName": "主角佐拉散弹枪子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_20"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "ZolaSpecial": {
+      "DevName": "主角佐拉特殊攻击命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_23"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "AkikoBullet": {
+      "DevName": "亚纪子子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_24"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "SchoolImpact": {
+      "DevName": "书包蛙等校园怪物纸团技能命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_2"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "PromeSpecial": {
+      "DevName": "主角普罗米特殊攻击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_3"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "PromeBullet": {
+      "DevName": "主角普罗米子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_27"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "AI_to_AI_HP+": {
+      "DevName": "词条buff类：通用给敌兵加血",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_28"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "AI_to_AI_BP+": {
+      "DevName": "词条buff类：通用给敌兵加韧性",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_29"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "AI_to_AI_BP-": {
+      "DevName": "词条buff类：通用给敌兵扣韧性",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_30"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "AI_to_AI_ATK+": {
+      "DevName": "词条buff类：通用敌兵给敌兵加攻击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_32"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "RougeWither": {
+      "DevName": "肉鸽用凋零特效",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_33"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "RougeExplode": {
+      "DevName": "肉鸽用爆炸特效",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_34"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "RougeLeakage": {
+      "DevName": "肉鸽用泄露特效",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_35"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "ShikibuBullet": {
+      "DevName": "主角紫式部子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_31"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "AtkShield": {
+      "DevName": "立体声王座削减护盾",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_36"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "AddAtkBuff": {
+      "DevName": "词条buff类：添加攻击buff",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_37"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "AddHealBuff": {
+      "DevName": "词条buff类：立体声王座削减护盾",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_38"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "MoyashiBullet": {
+      "DevName": "主角芽早子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_39"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "HakureiBullet": {
+      "DevName": "主角白玲子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_40"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "ADDspecialAttack": {
+      "DevName": "主角艾冻冻特殊攻击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_41"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "WhaleNormalCounter": {
+      "DevName": "鲸鱼普通反击技能命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_43"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "WhaleSpecialCounter": {
+      "DevName": "鲸鱼特殊反击技能命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_44"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "WhaleNormalAttack": {
+      "DevName": "鲸鱼激光击命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_45"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "WhaleGroupAccelerate": {
+      "DevName": "鲸鱼群体加速技能作用到怪物身上",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_42"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "SPBeHitInBreak": {
+      "DevName": "精英JK蓄力被打断后break期间受击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_46"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "InBreakHitOthers": {
+      "DevName": "精英JK蓄力中断溅射伤害",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_47"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "HPBeHitInBreak": {
+      "DevName": "课桌蓄力被打断后break期间受击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_48"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "ComJK_LargeAtkHitPlayer": {
+      "DevName": "普通JK蓄力近战击中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_49"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "HPBreakToPlayer": {
+      "DevName": "玩家受到治疗",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_50"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "bandboom": {
+      "DevName": "乐队造星人爆炸",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_51"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "AddHealPlayer": {
+      "DevName": "玩家治疗玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_52"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "RuciBullet": {
+      "DevName": "主角露西子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_53"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "RuciBulletSpecial": {
+      "DevName": "主角露西特殊子弹命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_54"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "RicoBullet": {
+      "DevName": "主角丽可子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_55"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "MauriatBullet": {
+      "DevName": "主角莫里哀子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_56"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "AddTOOBuff": {
+      "DevName": "词条buff类：添加攻击buff",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_57"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::None",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "airhitsound": {
+      "DevName": "空中打击音效",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_58"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "RougeYuanqi": {
+      "DevName": "肉鸽用元气特效",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_59"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "MistaSpecial": {
+      "DevName": "mista pecial",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_61"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "BulletHaru": {
+      "DevName": "哈鲁子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_60"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "FireFire": {
+      "DevName": "肉鸽用引爆灼烧",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_62"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "BreakerHit": {
+      "DevName": "黑板重击JK",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_63"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "BreakerBP": {
+      "DevName": "break连锁削韧",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_64"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "EMGB2_Blast": {
+      "DevName": "break连锁削韧-",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_65"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "EMCR1_Blast": {
+      "DevName": "路障炮击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_66"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "CMCR_Laser": {
+      "DevName": "气泡激光",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_67"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "GiselleBullet": {
+      "DevName": "吉赛尔子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_68"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "EMCR_Exile": {
+      "DevName": "路障炮击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_69"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::None",
+      "DefaultHitFlashData": {
+        "Name": "Default"
+      }
+    },
+    "JormungiaBullet": {
+      "DevName": "耶梦佳子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_70"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "RiyukoBullet": {
+      "DevName": "梨柚子子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_71"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "JormungiaSpecialBullet": {
+      "DevName": "耶梦佳特殊攻击子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_72"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "MAZE_Test_Explosion_huge": {
+      "DevName": "Maze轮胎自爆的夸张炸",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_73"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Dark)"
+      }
+    },
+    "MAZE_Test_Electro_huge": {
+      "DevName": "Maze轮胎雷电的夸张电",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_74"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Default"
+      }
+    },
+    "AddWardBuff": {
+      "DevName": "词条buff类：添加攻击buff",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_75"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::None",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "YangBullet": {
+      "DevName": "杨子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_76"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "DeskChargeEnd": {
+      "DevName": "小怪在课桌手里爆炸",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_81"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "LuciniaBullet": {
+      "DevName": "鹿希尼亚子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_77"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "PlayerSkill_Quicky": {
+      "DevName": "玩家技能通用（快速）命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_26"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Quicky"
+      }
+    },
+    "LuciniaSpecial": {
+      "DevName": "鹿希尼亚特殊",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_78"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "BandBossLaser": {
+      "DevName": "boss莫里哀棱镜激光",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_79"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Dark)"
+      }
+    },
+    "RiyukoBulletSpecial": {
+      "DevName": "梨柚子特殊攻击子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_80"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "MazeAbsorb": {
+      "DevName": "Maze吸收融合",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_82"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "MazeBeam": {
+      "DevName": "Maze作茧激光",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_83"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Dark)"
+      }
+    },
+    "RiyukoPassiveBullet": {
+      "DevName": "梨柚子被动子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_84"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "DeskProjectile": {
+      "DevName": "课桌子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_85"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "MonsterHealth": {
+      "DevName": "怪物通用治疗",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_87"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "BandHitBoss": {
+      "DevName": "乐队小怪炸boss",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_86"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "HaruSpecialSkill": {
+      "DevName": "哈鲁特殊攻击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_88"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "MeitsBullet": {
+      "DevName": "墨提斯子弹",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_89"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "PlayerSkill_Dot": {
+      "DevName": "玩家子弹通用（与dot同）命中怪物",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_91"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "None"
+      }
+    },
+    "HaruCounter1": {
+      "DevName": "哈鲁小反击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_92"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "HaruCounter2": {
+      "DevName": "哈鲁大反击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_93"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "LuciniaSpecialBot": {
+      "DevName": "鹿希尼亚机器人",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_90"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "CycleBossA_skill01": {
+      "DevName": "循环BossA_Skill1命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_44"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "CycleBossB_PassiveSkill02": {
+      "DevName": "循环BossB_被动2-绑架命中表现",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_69"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::None",
+      "DefaultHitFlashData": {
+        "Name": "Default"
+      }
+    },
+    "MonsterBigHit": {
+      "DevName": "怪物通用大受击",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_94"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Dark)"
+      }
+    },
+    "UCVehicleDmgHit": {
+      "DevName": "UC机车协攻",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_95"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Dark)"
+      }
+    },
+    "EMG1_BoxExplosionHit": {
+      "DevName": "爆炸箱命中箱潜王",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_81"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "ADDVehicleDmgHit": {
+      "DevName": "ADD机车协攻",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_96"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Dark)"
+      }
+    },
+    "WhaleP1TailStrikeHitPlayer": {
+      "DevName": "鲸鱼一阶段甩尾命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_WhaleP1TailStrike"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "SiroVehicleDmgHit1": {
+      "DevName": "世罗机车导弹协攻",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_97"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "SiroVehicleDmgHit2": {
+      "DevName": "世罗机车刀片协攻",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_98"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Rocket)"
+      }
+    },
+    "LuciniaVehicleDmgHit": {
+      "DevName": "鹿希尼亚机车协攻",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_99"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Small(SMG)"
+      }
+    },
+    "WhaleP2TailStrikeHitPlayer": {
+      "DevName": "鲸鱼二阶段甩尾命中玩家",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_100"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "RougeYYDL": {
+      "DevName": "肉鸽用以逸待劳特效",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_101"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "RiyukoStarFiveHit": {
+      "DevName": "梨柚子星级五受击特效",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_101"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Low",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "YellowPaint": {
+      "DevName": "黄色箱子染色",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_102"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "PromePassiveHit": {
+      "DevName": "普罗米被动音效",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_103"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    },
+    "MAZE_Test_Explosion_Chara": {
+      "DevName": "Maze轮胎自爆的夸张炸",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_104"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Dark)"
+      }
+    },
+    "MAZE_Test_Explosion_Most": {
+      "DevName": "Maze轮胎自爆的夸张炸",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_105"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::High",
+      "DefaultHitFlashData": {
+        "Name": "Large(Dark)"
+      }
+    },
+    "Zuma": {
+      "DevName": "黄色箱子染色",
+      "Impacts": [
+        {
+          "DataClass": "/Script/SMG.ParticlePlayer",
+          "DataObject": "ParticlePlayer_106"
+        }
+      ],
+      "VisualImpactLevel": "EVisualImpactLevel::Mid",
+      "DefaultHitFlashData": {
+        "Name": "Mid(Shotgun)"
+      }
+    }
+  }
+}

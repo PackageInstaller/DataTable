@@ -1,0 +1,1002 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3845970387",
+        "@GUID": "{6E0C6512-06A5-43CC-AAE5-52CC88F7C4AA}",
+        "@Language": "Japanese",
+        "@Hash": "1608655721",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome",
+        "ShortName": "VOX_Battle_Character_Prome",
+        "Path": "Japanese\\VOX_Battle_Character_Prome.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "886621242",
+              "@Name": "Play_VOX_Battle_Character_Prome_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Birth",
+              "@GUID": "{2ABF3A20-82BB-4520-A396-0824554B83D1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.157896",
+              "@DurationMax": "3.420917",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "440380928",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "797978955",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "136696842",
+              "@Name": "Play_VOX_Battle_Character_Prome_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Birth_001",
+              "@GUID": "{607FE04B-AB31-4E15-A3F2-79C57BC707A1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.920917",
+              "@DurationMax": "1.920917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "797978955",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4184834548",
+              "@Name": "Play_VOX_Battle_Character_Prome_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_Birth_CP_001",
+              "@GUID": "{43F1761B-1C61-4BF3-A45C-91231B9DBD86}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.676417",
+              "@DurationMax": "5.676417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "471866280",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "737006731",
+              "@Name": "Play_VOX_Battle_Character_Prome_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_Birth_Member_CP_001",
+              "@GUID": "{81F454F2-5F5D-4570-9BC4-0C6DF215F456}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.141979",
+              "@DurationMax": "3.141979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "538327322",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1270717737",
+              "@Name": "Play_VOX_Battle_Character_Prome_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_Chat_CP_001",
+              "@GUID": "{929EAF6A-D66A-4F05-AF8A-CE67F6ED1AAE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.008708",
+              "@DurationMax": "4.008708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "694435468",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1270717738",
+              "@Name": "Play_VOX_Battle_Character_Prome_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_Chat_CP_002",
+              "@GUID": "{2913EBF9-AEAA-4AA5-981A-44808B74249E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.521375",
+              "@DurationMax": "4.521375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "594242719",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4172089583",
+              "@Name": "Play_VOX_Battle_Character_Prome_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Death",
+              "@GUID": "{12FDB1EB-8698-4CB1-A609-15481DD6DC35}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.880813",
+              "@DurationMax": "2.588875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "269829703",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Death_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "931400347",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Death_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3113456071",
+              "@Name": "Play_VOX_Battle_Character_Prome_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Death_001",
+              "@GUID": "{592F695E-B0B6-454A-BEFD-9B3C6A222D0E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.588875",
+              "@DurationMax": "2.588875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "931400347",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3113456068",
+              "@Name": "Play_VOX_Battle_Character_Prome_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Death_002",
+              "@GUID": "{9ED1F918-0840-4312-8870-EDB5ECE6108C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.880813",
+              "@DurationMax": "1.880813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "269829703",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1772610440",
+              "@Name": "Play_VOX_Battle_Character_Prome_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_FinallyKill",
+              "@GUID": "{FBABAEAB-DCEF-4486-9D87-B898081F4691}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.811958",
+              "@DurationMax": "0.811958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "689923541",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2371246460",
+              "@Name": "Play_VOX_Battle_Character_Prome_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_FinallyKill_001",
+              "@GUID": "{4B311EF5-3DA7-4599-89C5-45D4BF24C523}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.811958",
+              "@DurationMax": "0.811958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "689923541",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1946976152",
+              "@Name": "Play_VOX_Battle_Character_Prome_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_FullAttack",
+              "@GUID": "{2EA78CC0-40F3-4A1F-91DA-A5651CD973B6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.533188",
+              "@DurationMax": "2.130104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "115215226",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "377961459",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "465286412",
+              "@Name": "Play_VOX_Battle_Character_Prome_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_FullAttack_001",
+              "@GUID": "{12309414-3133-4931-8EDA-6226C8BA669B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.533188",
+              "@DurationMax": "1.533188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "115215226",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "465286415",
+              "@Name": "Play_VOX_Battle_Character_Prome_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_FullAttack_002",
+              "@GUID": "{14AF8283-684D-473C-8065-2E8EC43947F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.130104",
+              "@DurationMax": "2.130104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "377961459",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "693142930",
+              "@Name": "Play_VOX_Battle_Character_Prome_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_FullAttack_CP_001",
+              "@GUID": "{80487FEA-6925-44DB-BE72-73CCDE30E16A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.818708",
+              "@DurationMax": "1.818708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "710006645",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "693142929",
+              "@Name": "Play_VOX_Battle_Character_Prome_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_FullAttack_CP_002",
+              "@GUID": "{B01CC28B-BCBB-442C-B873-E9BD7B62121C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.444833",
+              "@DurationMax": "2.444833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "485721914",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2711448908",
+              "@Name": "Play_VOX_Battle_Character_Prome_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Hint_001",
+              "@GUID": "{CB2F2483-32B9-42FB-B017-3D88AB4D040B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.774442",
+              "@DurationMax": "1.774442",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "684619027",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hint_001_564EC613.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3167716888",
+              "@Name": "Play_VOX_Battle_Character_Prome_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Hurt",
+              "@GUID": "{17A98D41-CD35-48E8-8B5E-438CA7389277}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.988042",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "264498887",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "365246065",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "771643147",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "222864268",
+              "@Name": "Play_VOX_Battle_Character_Prome_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Hurt_001",
+              "@GUID": "{0A79C0E3-886A-4811-BD33-C4EFE9EC0E66}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.587375",
+              "@DurationMax": "0.587375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "264498887",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "222864271",
+              "@Name": "Play_VOX_Battle_Character_Prome_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Hurt_002",
+              "@GUID": "{BB6E92A0-7218-466C-AA9D-91B4AD737AD2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.833917",
+              "@DurationMax": "0.833917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "365246065",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "222864270",
+              "@Name": "Play_VOX_Battle_Character_Prome_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Hurt_003",
+              "@GUID": "{88441BF2-F75A-4E0E-9B34-EB1870108C5B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.988042",
+              "@DurationMax": "0.988042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "771643147",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "301496178",
+              "@Name": "Play_VOX_Battle_Character_Prome_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Injury",
+              "@GUID": "{EBC9873F-9BA2-4C23-BE6F-6ED3F73137E1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.455562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "305962600",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2744117682",
+              "@Name": "Play_VOX_Battle_Character_Prome_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Injury_001",
+              "@GUID": "{F300F527-8242-4C58-BB2F-E42649C47558}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.455562",
+              "@DurationMax": "1.455562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "305962600",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2877923772",
+              "@Name": "Play_VOX_Battle_Character_Prome_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_Injury_CP_001",
+              "@GUID": "{C335135A-E707-4FDB-A962-D8F2B6B01A6C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.529583",
+              "@DurationMax": "3.529583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "240441369",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4076420178",
+              "@Name": "Play_VOX_Battle_Character_Prome_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_NormalKill",
+              "@GUID": "{95246C1E-9439-42C5-8DAA-3E52F59C554E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.064292",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "610454144",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "979570758",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_NormalKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3461057618",
+              "@Name": "Play_VOX_Battle_Character_Prome_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_NormalKill_001",
+              "@GUID": "{456AB962-7E5A-46A0-943C-8C3E584B6B49}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.0345",
+              "@DurationMax": "1.0345",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "979570758",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3461057617",
+              "@Name": "Play_VOX_Battle_Character_Prome_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_NormalKill_002",
+              "@GUID": "{C5C053FA-7C18-4A12-B13B-3FFAED3B5F4C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.064292",
+              "@DurationMax": "1.064292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "610454144",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "816754228",
+              "@Name": "Play_VOX_Battle_Character_Prome_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Reload",
+              "@GUID": "{B8BA5A70-4F11-45D4-B8D1-9E0895D99A81}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.147729",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "268720778",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "406361072",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1522334640",
+              "@Name": "Play_VOX_Battle_Character_Prome_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Reload_001",
+              "@GUID": "{E904F6E3-C666-44CC-A199-C622E3A1A7F2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.147729",
+              "@DurationMax": "1.147729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "268720778",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1522334643",
+              "@Name": "Play_VOX_Battle_Character_Prome_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Reload_002",
+              "@GUID": "{143378E9-CC4D-4571-9CAF-C60EC8FB8C8C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.959896",
+              "@DurationMax": "0.959896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "406361072",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "884352999",
+              "@Name": "Play_VOX_Battle_Character_Prome_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Skill_Long",
+              "@GUID": "{1A238622-A8F2-4E20-B351-84DC5E6EE956}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.168625",
+              "@DurationMax": "1.168625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "41594628",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1924076591",
+              "@Name": "Play_VOX_Battle_Character_Prome_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Skill_Long_001",
+              "@GUID": "{CF29C5D1-D9B8-4992-8482-97F9E5F8812D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.168625",
+              "@DurationMax": "1.168625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "41594628",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3527501369",
+              "@Name": "Play_VOX_Battle_Character_Prome_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Skill_Short",
+              "@GUID": "{88F6357B-9DE0-4BD9-9AF6-6E71D123C35A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.150979",
+              "@DurationMax": "1.150979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "477953134",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "857143901",
+              "@Name": "Play_VOX_Battle_Character_Prome_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Skill_Short_001",
+              "@GUID": "{5E1C5762-5666-4BDA-A934-0F106E9D0B86}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.150979",
+              "@DurationMax": "1.150979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "477953134",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1523258164",
+              "@Name": "Play_VOX_Battle_Character_Prome_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_SpecialAttack",
+              "@GUID": "{068C9382-24D5-4DD2-866D-E531EDA59ADB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.648188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250402015",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2138747056",
+              "@Name": "Play_VOX_Battle_Character_Prome_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_SpecialAttack_001",
+              "@GUID": "{C6BDB9BD-FAE3-481F-8035-D850C44D89E8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.648188",
+              "@DurationMax": "1.648188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250402015",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2138747059",
+              "@Name": "Play_VOX_Battle_Character_Prome_SpecialAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_SpecialAttack_002",
+              "@GUID": "{A68FB2F7-6D59-4826-B001-C04E2B9E8401}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.648188",
+              "@DurationMax": "1.648188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250402015",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1402642715",
+              "@Name": "Play_VOX_Battle_Character_Prome_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Switch",
+              "@GUID": "{46010BFF-4969-4875-945D-F07AA7AF6644}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.112021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "784495172",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1155939067",
+              "@Name": "Play_VOX_Battle_Character_Prome_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Switch_001",
+              "@GUID": "{3F167A26-0B53-48FF-813D-F333F279C646}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.112021",
+              "@DurationMax": "1.112021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "784495172",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4007048139",
+              "@Name": "Play_VOX_Battle_Character_Prome_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_Switch_CP_001",
+              "@GUID": "{FC5A29FE-1658-4BC3-AFC5-CADFF3D55D33}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.746896",
+              "@DurationMax": "3.746896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "10903360",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4007048136",
+              "@Name": "Play_VOX_Battle_Character_Prome_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\CP\\Play_VOX_Battle_Character_Prome_Switch_CP_002",
+              "@GUID": "{1CC7F514-650E-4322-B11D-B0C4589FA12B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.188896",
+              "@DurationMax": "5.188896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250044631",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4047822071",
+              "@Name": "Play_VOX_Battle_Character_Prome_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_UltraSkill_Long",
+              "@GUID": "{03120C91-AFCB-432C-98DB-708EF1FE1F88}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.748375",
+              "@DurationMax": "3.748375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "336335356",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3294250623",
+              "@Name": "Play_VOX_Battle_Character_Prome_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_UltraSkill_Long_001",
+              "@GUID": "{F9C2089D-B2B9-4D9C-8246-E48D33B22373}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.748375",
+              "@DurationMax": "3.748375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "336335356",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "753953609",
+              "@Name": "Play_VOX_Battle_Character_Prome_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_UltraSkill_Short",
+              "@GUID": "{2B59F785-1F1F-4999-B8AC-88EB2DFB678B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.764375",
+              "@DurationMax": "3.460729",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "894574388",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "933052475",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Short_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1937867757",
+              "@Name": "Play_VOX_Battle_Character_Prome_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_UltraSkill_Short_001",
+              "@GUID": "{088A15B8-83B1-431E-8B00-4D55495161F0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.764375",
+              "@DurationMax": "1.764375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "894574388",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1937867758",
+              "@Name": "Play_VOX_Battle_Character_Prome_UltraSkill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_UltraSkill_Short_002",
+              "@GUID": "{70782775-6BB1-4D38-927B-7170178239C8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.460729",
+              "@DurationMax": "3.460729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "933052475",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_UltraSkill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1046560300",
+              "@Name": "Play_VOX_Battle_Character_Prome_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_Battle_Character_Prome_Wave",
+              "@GUID": "{BB062FD1-E0C9-4CEB-A9D8-B6CAB2921BE0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.881021",
+              "@DurationMax": "2.623875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "246254334",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "915645856",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1020740885",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2144737368",
+              "@Name": "Play_VOX_Battle_Character_Prome_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Wave_001",
+              "@GUID": "{B34134C1-9807-45CD-B8CA-1EAA0CC41D62}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.186813",
+              "@DurationMax": "1.186813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "246254334",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2144737371",
+              "@Name": "Play_VOX_Battle_Character_Prome_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Wave_002",
+              "@GUID": "{28743C9B-7C66-4113-8B54-896B4636165E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.881021",
+              "@DurationMax": "0.881021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "915645856",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2144737370",
+              "@Name": "Play_VOX_Battle_Character_Prome_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_Battle_Character_Prome_Wave_003",
+              "@GUID": "{A9DC9D7E-E13E-4BE5-97D7-1825B2DBDFB0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.623875",
+              "@DurationMax": "1.623875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1020740885",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_Battle_Character_Prome_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2561937234",
+              "@Name": "Play_VOX_System_Character_Win_Prome",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\Old\\Play_VOX_System_Character_Win_Prome",
+              "@GUID": "{A1744126-B392-49A0-95B8-FE11AFF54686}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.632688",
+              "@DurationMax": "2.632688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "328816002",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_System_Character_Win_Prome_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_System_Character_Win_Prome_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "228626258",
+              "@Name": "Play_VOX_System_Character_Win_Prome_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Prome\\Prome\\New\\Play_VOX_System_Character_Win_Prome_001",
+              "@GUID": "{2A2F14C5-BFF3-4C5F-A001-12A0CBFB4701}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.632688",
+              "@DurationMax": "2.632688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "328816002",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Prome\\VOX_System_Character_Win_Prome_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Prome\\VOX_System_Character_Win_Prome_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

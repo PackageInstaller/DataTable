@@ -1,0 +1,623 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 119,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Ruci.BP_Ruci_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Ruci_Display.BP_Ruci_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Ruci_Display.BP_Ruci_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.165433,
+        6.665451
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.577386,
+        -105.31324
+      ],
+      "OffsetLevelUpCamera": [
+        15.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -157.0,
+        4.0,
+        -137.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "WhipInBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/Ruci/Weapon/SK_Ruci_Whip.SK_Ruci_Whip",
+      "MeshVariants": [],
+      "AnimInstanceClass": "/Game/SMG/Art/Character/Human/Ruci/Weapon/ABP_Ruci_Whip.ABP_Ruci_Whip_C",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "whip_L",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Cup",
+      "Mesh": "/Game/SMG/Art/Character/Human/Ruci/Prop/SK_Ruci_Cup.SK_Ruci_Cup",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Weapon_Whip",
+      "Mesh": "/Game/SMG/Art/Character/Human/Ruci/Weapon/SK_Ruci_Whip.SK_Ruci_Whip",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "KnifeInBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/Ruci/Weapon/SK_Ruci_Knife.SK_Ruci_Knife",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "MainWeapon_Right",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bed",
+      "Mesh": "/Game/SMG/Art/Env/MiniProps/Mesh/SK_Mini_Bed_01.SK_Mini_Bed_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Watch",
+      "Mesh": "/Game/SMG/Art/Character/Human/Ruci/Weapon/SK_Ruci_Watch.SK_Ruci_Watch",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AS_Ruci_Lobby_GotoWar_Face.AS_Ruci_Lobby_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AS_Ruci_Lobby_GotoWar_Cloth.AS_Ruci_Lobby_GotoWar_Cloth"
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AS_Ruci_Lobby_GotoWar_Motor.AS_Ruci_Lobby_GotoWar_Motor"
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Fire_01_Face.AS_Ruci_Fire_01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Fire_01_Cloth.AS_Ruci_Fire_01_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Fire_01_Weapon_Gun.AS_Ruci_Fire_01_Weapon_Gun",
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Idle_Weapon_Whip_Small.AS_Ruci_Idle_Weapon_Whip_Small"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Aiming_Face.AS_Ruci_Aiming_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Aiming_Cloth.AS_Ruci_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Aiming_Weapon_Whip.AS_Ruci_Aiming_Weapon_Whip",
+        "Weapon": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Aiming_Weapon_Gun.AS_Ruci_Aiming_Weapon_Gun"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_1_Face.AS_Ruci_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_1_Cloth.AS_Ruci_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_1_Weapon_Gun.AS_Ruci_Reload_1_Weapon_Gun",
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Idle_Weapon_Whip_Small.AS_Ruci_Idle_Weapon_Whip_Small"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_1_Face.AS_Ruci_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_1_Cloth.AS_Ruci_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_1_Weapon_Gun.AS_Ruci_Reload_1_Weapon_Gun",
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Idle_Weapon_Whip_Small.AS_Ruci_Idle_Weapon_Whip_Small"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AM_Ruci_Preskill_Face.AM_Ruci_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AM_Ruci_Preskill_Cloth.AM_Ruci_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AM_Ruci_Preskill_Motor.AM_Ruci_Preskill_Motor",
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AM_Ruci_Preskill_Whip.AM_Ruci_Preskill_Whip"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_2_Face.AS_Ruci_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_2_Cloth.AS_Ruci_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_2_Weapon_Gun.AS_Ruci_Reload_2_Weapon_Gun",
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_Reload_2_Weapon_Whip.AS_Ruci_Reload_2_Weapon_Whip"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AM_Ruci_Dead_Face_Montage.AM_Ruci_Dead_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AM_Ruci_Dead_Cloth_Montage.AM_Ruci_Dead_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AM_Ruci_Dead_Weapon_Whip_Montage.AM_Ruci_Dead_Weapon_Whip_Montage"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitTwitch": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitTwitch_Face.AS_Ruci_HitTwitch_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitTwitch_Cloth.AS_Ruci_HitTwitch_Cloth",
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitBackBig_Face.AS_Ruci_HitBackBig_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitBackBig_Cloth.AS_Ruci_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitBackBig_Motor.AS_Ruci_HitBackBig_Motor",
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitBackBig_Weapon_Whip.AS_Ruci_HitBackBig_Weapon_Whip"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitBackBig_Face.AS_Ruci_HitBackBig_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitBackBig_Cloth.AS_Ruci_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitBackBig_Motor.AS_Ruci_HitBackBig_Motor",
+        "WhipInBattle": "/Game/SMG/Art/Character/Human/Ruci/Animation/BattleWave/AS_Ruci_HitBackBig_Weapon_Whip.AS_Ruci_HitBackBig_Weapon_Whip"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Ruci.LS_WaveEnd_HandKeyed_Sabbisu_Ruci"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AS_Ruci_Lobby_Formations_Face.AS_Ruci_Lobby_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AS_Ruci_Lobby_Formations_Cloth.AS_Ruci_Lobby_Formations_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AS_Ruci_Lobby_Formations_Weapon_Whip.AS_Ruci_Lobby_Formations_Weapon_Whip"
+      }
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_CharacterSelect.LS_Ruci_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_CharacterSelect_Face_Montage.AM_Ruci_Lobby_CharacterSelect_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_CharacterSelect_Cloth_Montage.AM_Ruci_Lobby_CharacterSelect_Cloth_Montage"
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_1_3.LS_Ruci_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Face_Montage.AM_Ruci_Lobby_Overview_1_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Cloth_Montage.AM_Ruci_Lobby_Overview_1_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Cup": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Cup_Montage.AM_Ruci_Lobby_Overview_1_3_Cup_Montage",
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Weapon_Whip_Montage.AM_Ruci_Lobby_Overview_1_3_Weapon_Whip_Montage"
+      }
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_3_2.LS_Ruci_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Face_Montage.AM_Ruci_Lobby_Overview_3_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Cloth_Montage.AM_Ruci_Lobby_Overview_3_2_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Weapon_Whip_Montage.AM_Ruci_Lobby_Overview_3_2_Weapon_Whip_Montage",
+        "Cup": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AS_Ruci_Lobby_Overview_3_2_Cup.AS_Ruci_Lobby_Overview_3_2_Cup"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_1_3.LS_Ruci_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Face_Montage.AM_Ruci_Lobby_Overview_1_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Cloth_Montage.AM_Ruci_Lobby_Overview_1_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Cup": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Cup_Montage.AM_Ruci_Lobby_Overview_1_3_Cup_Montage",
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Weapon_Whip_Montage.AM_Ruci_Lobby_Overview_1_3_Weapon_Whip_Montage"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_1_2.LS_Ruci_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_2_Face_Montage.AM_Ruci_Lobby_Overview_1_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_2_Cloth_Montage.AM_Ruci_Lobby_Overview_1_2_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_2_Weapon_Whip1_Montage.AM_Ruci_Lobby_Overview_1_2_Weapon_Whip1_Montage"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_1_4.LS_Ruci_Lobby_Overview_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_4_Face.AM_Ruci_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_4_Cloth.AM_Ruci_Lobby_Overview_1_4_Cloth",
+      "AdditionalMeshAnim": {
+        "Motor": "None"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_3_1.LS_Ruci_Lobby_Overview_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_1_Face_Montage.AM_Ruci_Lobby_Overview_3_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_1_Cloth_Montage.AM_Ruci_Lobby_Overview_3_1_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Cup": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_1_Cup_Montage.AM_Ruci_Lobby_Overview_3_1_Cup_Montage",
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_1_Weapon_Whip_Montage.AM_Ruci_Lobby_Overview_3_1_Weapon_Whip_Montage"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_3_2.LS_Ruci_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Face_Montage.AM_Ruci_Lobby_Overview_3_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Cloth_Montage.AM_Ruci_Lobby_Overview_3_2_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Weapon_Whip_Montage.AM_Ruci_Lobby_Overview_3_2_Weapon_Whip_Montage",
+        "Cup": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Cup_Montage.AM_Ruci_Lobby_Overview_3_2_Cup_Montage"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_2_1.LS_Ruci_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_1_Face_Montage.AM_Ruci_Lobby_Overview_2_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_1_Cloth_Montage.AM_Ruci_Lobby_Overview_2_1_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_1_Weapon_Whip1_Montage.AM_Ruci_Lobby_Overview_2_1_Weapon_Whip1_Montage"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_2_3.LS_Ruci_Lobby_Overview_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Ruci_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_3_Face_Montage.AM_Ruci_Lobby_Overview_2_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_3_Cloth_Montage.AM_Ruci_Lobby_Overview_2_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_3_Weapon_Whip_Montage.AM_Ruci_Lobby_Overview_2_3_Weapon_Whip_Montage",
+        "Cup": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_3_Cup_Montage.AM_Ruci_Lobby_Overview_2_3_Cup_Montage"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_1_Idle.LS_Ruci_Lobby_Overview_1_Idle"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_Idle_Face_Montage.AM_Ruci_Lobby_Overview_1_Idle_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_Idle_Cloth_Montage.AM_Ruci_Lobby_Overview_1_Idle_Cloth_Montage"
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_2_1.LS_Ruci_Lobby_Overview_2_1"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_1_Face_Montage.AM_Ruci_Lobby_Overview_2_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_1_Cloth_Montage.AM_Ruci_Lobby_Overview_2_1_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_2_1_Weapon_Whip1_Montage.AM_Ruci_Lobby_Overview_2_1_Weapon_Whip1_Montage"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_1_3.LS_Ruci_Lobby_Overview_1_3"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Face_Montage.AM_Ruci_Lobby_Overview_1_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Cloth_Montage.AM_Ruci_Lobby_Overview_1_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Cup": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Cup_Montage.AM_Ruci_Lobby_Overview_1_3_Cup_Montage",
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_1_3_Weapon_Whip_Montage.AM_Ruci_Lobby_Overview_1_3_Weapon_Whip_Montage"
+      }
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/LS_Ruci_Lobby_Overview_3_2.LS_Ruci_Lobby_Overview_3_2"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Face_Montage.AM_Ruci_Lobby_Overview_3_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Cloth_Montage.AM_Ruci_Lobby_Overview_3_2_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon_Whip": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Overview_3_2_Weapon_Whip_Montage.AM_Ruci_Lobby_Overview_3_2_Weapon_Whip_Montage",
+        "Cup": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AS_Ruci_Lobby_Overview_3_2_Cup.AS_Ruci_Lobby_Overview_3_2_Cup"
+      }
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Idle_Face.AM_Ruci_Lobby_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Idle_Cloth.AM_Ruci_Lobby_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Bed": "/Game/SMG/Art/Character/Human/Ruci/Animation/Accompany/AM_Ruci_Lobby_Idle_Bed.AM_Ruci_Lobby_Idle_Bed"
+      }
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        0.043453,
+        -0.003802,
+        0.995247,
+        0.087073
+      ],
+      "Translation": [
+        177.999237,
+        -25.999954,
+        122.0
+      ]
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/UltraSkill/LS_NanaNew_LevelCompleteAnim.LS_NanaNew_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Ruci/Animation/GaCha/AS_GaCha_Start_Ruci_Cloth.AS_GaCha_Start_Ruci_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Ruci/Animation/GaCha/AS_GaCha_Start_Ruci_Motor.AS_GaCha_Start_Ruci_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T16/Model/SK_T16.SK_T16",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Ruci/Animation/GaCha/LS_Ruci_Gacha.LS_Ruci_Gacha"
+    },
+    "GachaSceneType": "ESMGGachaSceneType::Night"
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_List_Ruci_930.T_Hud_Card_Chara_List_Ruci_930",
+    "GachaIcons": {
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Ruci.T_Dynamic_GachaChara_S_Ruci"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Ruci.T_Dynamic_CharaList_Ruci",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Ruci.T_Hud_Bubble_Head_Ruci",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Ruci.T_Dynamic_Chara_Loading_Ruci",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Ruci.T_Dynamic_CharaList_Ruci",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Ruci_930.T_Hud_Card_Chara_Big_Ruci_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Ruci.T_Dynamic_Skill_Base_Ruci",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Ruci.T_Dynamic_Skill_Passive_Ruci",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Ruci.MI_HUD_RoleLine_Ruci",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Ruci.T_Dynamic_CharaFav_Anecdote_Ruci",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Ruci_01.T_Dynamic_CharaFav_Anecdote_Ruci_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Ruci.T_Dynamic_Chara_Name_Ruci",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Ruci.T_Illustration_Chara_Body_Ruci",
+      "RecordColor": [
+        0.21,
+        -0.01,
+        -0.371429,
+        1.0
+      ],
+      "AchieveColor": [
+        0.105,
+        0.23,
+        0.44,
+        1.05
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Daomengzhe.T_Illustration_Chara_Motor_Daomengzhe",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_TianXie.T_Dynamic_Chara_Constellation_TianXie"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role11.T_Chara_Skin_Role11"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.274677,
+      0.165132,
+      0.262251,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.088656,
+      0.304987,
+      0.361307,
+      1.0
+    ]
+  },
+  "OffsetReferenceRootToZero": [
+    0.0,
+    0.165433,
+    6.665451
+  ],
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.577386,
+    -105.31324
+  ],
+  "OffsetLevelUpCamera": [
+    15.0,
+    0.0,
+    10.0
+  ],
+  "CharaFavLocation": [
+    -157.0,
+    4.0,
+    -137.0
+  ],
+  "CharaFavEyeHeight": -100.0,
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1"
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Ruci.SFX_System_Character_Ruci"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Ruci_Gacha_Click"
+  },
+  "AudioBattleSuccess": {
+    "Name": "Play_VOX_System_Character_Win_Ruci"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_Ruci_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Ruci"
+  }
+}

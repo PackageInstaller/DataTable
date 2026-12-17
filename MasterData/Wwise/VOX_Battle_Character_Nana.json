@@ -1,0 +1,1236 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "267616600",
+        "@GUID": "{5C905D48-5D2F-459A-9EA6-3B8827D48A47}",
+        "@Language": "Japanese",
+        "@Hash": "3117706939",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana",
+        "ShortName": "VOX_Battle_Character_Nana",
+        "Path": "Japanese\\VOX_Battle_Character_Nana.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3710220411",
+              "@Name": "Play_VOX_Battle_Character_Nana_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Birth",
+              "@GUID": "{296F422F-1E03-4C0A-9E1A-867C5B939989}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.837167",
+              "@DurationMax": "4.423375",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "129761223",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "175678221",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1463691035",
+              "@Name": "Play_VOX_Battle_Character_Nana_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Birth_001",
+              "@GUID": "{007446F4-EEFD-4033-A1C4-0C564009DD02}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.337167",
+              "@DurationMax": "1.337167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "129761223",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1463691032",
+              "@Name": "Play_VOX_Battle_Character_Nana_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Birth_002",
+              "@GUID": "{32B7671E-CBF8-4DFA-BA74-37CF2600C387}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.923375",
+              "@DurationMax": "2.923375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "175678221",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "666833707",
+              "@Name": "Play_VOX_Battle_Character_Nana_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_Birth_CP_001",
+              "@GUID": "{0137E877-F813-4A0C-B0E6-FD117F2447AC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.673292",
+              "@DurationMax": "2.673292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "362004158",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2846888894",
+              "@Name": "Play_VOX_Battle_Character_Nana_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_Birth_Member_CP_001",
+              "@GUID": "{1587A2BE-8B7D-464A-9F82-2C2286631513}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.037542",
+              "@DurationMax": "5.037542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1017498499",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2441939684",
+              "@Name": "Play_VOX_Battle_Character_Nana_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_Chat_CP_001",
+              "@GUID": "{1B1E928A-3A3E-456D-A9EE-B6812C080582}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.097063",
+              "@DurationMax": "4.097063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1028100435",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2441939687",
+              "@Name": "Play_VOX_Battle_Character_Nana_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_Chat_CP_002",
+              "@GUID": "{24E71231-AD9A-4653-8CB5-EEDB37479DE5}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.046417",
+              "@DurationMax": "5.046417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "74769985",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3453750366",
+              "@Name": "Play_VOX_Battle_Character_Nana_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Death",
+              "@GUID": "{DFFD6C68-B723-47BF-A473-73B4AA9230F9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.708292",
+              "@DurationMax": "3.623083",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "198957391",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Death_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "983188691",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Death_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1606390246",
+              "@Name": "Play_VOX_Battle_Character_Nana_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Death_001",
+              "@GUID": "{1CE5DD88-E418-44A2-A0ED-359A9109D30C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.708292",
+              "@DurationMax": "1.708292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "983188691",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1606390245",
+              "@Name": "Play_VOX_Battle_Character_Nana_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Death_002",
+              "@GUID": "{59FDBD49-4C5A-4BAA-8B32-2C686C3A9BF9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.623083",
+              "@DurationMax": "3.623083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "198957391",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1451910317",
+              "@Name": "Play_VOX_Battle_Character_Nana_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_FinallyKill",
+              "@GUID": "{AD3DB7D6-A419-41F5-B8CA-2255FDC309A4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.731625",
+              "@DurationMax": "1.731625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "306228992",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4071180649",
+              "@Name": "Play_VOX_Battle_Character_Nana_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_FinallyKill_001",
+              "@GUID": "{8AA82CC8-B392-4C88-94CE-A50EFFAB7424}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.731625",
+              "@DurationMax": "1.731625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "306228992",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1655073703",
+              "@Name": "Play_VOX_Battle_Character_Nana_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_FullAttack",
+              "@GUID": "{36EBE116-ED03-4833-89A9-4A6822187180}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.377833",
+              "@DurationMax": "3.656042",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "298452044",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "669868381",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "683143773",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3522571887",
+              "@Name": "Play_VOX_Battle_Character_Nana_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_FullAttack_001",
+              "@GUID": "{E61CA527-152D-4180-B4EE-B29EA26C535B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.377833",
+              "@DurationMax": "3.377833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "669868381",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3522571884",
+              "@Name": "Play_VOX_Battle_Character_Nana_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_FullAttack_002",
+              "@GUID": "{6234933D-2F89-4C0F-9BE0-81257FCBB4E0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.383938",
+              "@DurationMax": "3.383938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "298452044",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3522571885",
+              "@Name": "Play_VOX_Battle_Character_Nana_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_FullAttack_003",
+              "@GUID": "{36F582FC-E1CE-43C2-836A-49D69C2F3D0A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.656042",
+              "@DurationMax": "3.656042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "683143773",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1270400495",
+              "@Name": "Play_VOX_Battle_Character_Nana_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_FullAttack_CP_001",
+              "@GUID": "{C981E66E-52FD-4F1E-B998-56F000BC9C30}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.5875",
+              "@DurationMax": "3.5875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "187959315",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1270400492",
+              "@Name": "Play_VOX_Battle_Character_Nana_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_FullAttack_CP_002",
+              "@GUID": "{3F3C7808-6086-46C8-8DD1-1A0E200B3132}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.127833",
+              "@DurationMax": "3.127833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "97857484",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1270400493",
+              "@Name": "Play_VOX_Battle_Character_Nana_FullAttack_CP_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_FullAttack_CP_003",
+              "@GUID": "{70C24161-28CA-42EE-B491-E5BAFDE39124}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.156167",
+              "@DurationMax": "1.156167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "121333088",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_CP_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_FullAttack_CP_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1318420571",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hint_001",
+              "@GUID": "{886831D3-837C-4016-9335-A053F87846E9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.606708",
+              "@DurationMax": "1.606708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "224373308",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3252578371",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Hurt",
+              "@GUID": "{79D326C3-3A69-4E78-9C16-D6E9901C1C7C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.823958",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "83501369",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_004.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_004_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "218610235",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_009.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_009_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "393883871",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "398069262",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_006.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_006_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "518879921",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_007.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_007_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "529583387",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "552370431",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "649569055",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_005.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_005_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1029034435",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_008.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_008_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2722970227",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_001",
+              "@GUID": "{B4AA5F31-C6C0-40E4-9C6E-2D2860EECD04}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.580708",
+              "@DurationMax": "0.580708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "529583387",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2722970224",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_002",
+              "@GUID": "{C1F96C24-A912-4749-8CF3-AD220BD4DA59}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.425833",
+              "@DurationMax": "0.425833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "552370431",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2722970225",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_003",
+              "@GUID": "{C7B349F2-780F-4AEF-B22F-379968EF08AA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.415917",
+              "@DurationMax": "0.415917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "393883871",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2722970230",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_004",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_004",
+              "@GUID": "{470474C8-3412-4EBD-BD28-1708059B139A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.469",
+              "@DurationMax": "0.469",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "83501369",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_004.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_004_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2722970231",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_005",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_005",
+              "@GUID": "{69852654-5373-4A89-B5C8-D29DE8A43417}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.552417",
+              "@DurationMax": "0.552417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "649569055",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_005.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_005_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2722970228",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_006",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_006",
+              "@GUID": "{F4D3F69C-5A81-40F9-8B02-5EB44DB90231}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.609854",
+              "@DurationMax": "0.609854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "398069262",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_006.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_006_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2722970229",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_007",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_007",
+              "@GUID": "{1F879F44-FE0F-4F57-BDC5-3F6209A6E586}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.823958",
+              "@DurationMax": "1.823958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "518879921",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_007.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_007_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2722970234",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_008",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_008",
+              "@GUID": "{52884589-1ACA-4234-9EA3-D9DC456E5ACE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.733833",
+              "@DurationMax": "0.733833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1029034435",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_008.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_008_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2722970235",
+              "@Name": "Play_VOX_Battle_Character_Nana_Hurt_009",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Hurt_009",
+              "@GUID": "{14E833E7-01DA-4C50-8504-19C960BFB827}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.298792",
+              "@DurationMax": "1.298792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "218610235",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_009.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Hurt_009_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1849415701",
+              "@Name": "Play_VOX_Battle_Character_Nana_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Injury",
+              "@GUID": "{385FB393-78A6-4450-8F8E-771A9A00166B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.941146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "381451106",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3353305697",
+              "@Name": "Play_VOX_Battle_Character_Nana_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Injury_001",
+              "@GUID": "{01E49855-6C05-466C-928B-B5191AD78595}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.941146",
+              "@DurationMax": "2.941146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "381451106",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2191020413",
+              "@Name": "Play_VOX_Battle_Character_Nana_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_Injury_CP_001",
+              "@GUID": "{EA074AC5-69CD-4838-8367-BF4C9A2474F3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.773042",
+              "@DurationMax": "1.773042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1022987744",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1944090617",
+              "@Name": "Play_VOX_Battle_Character_Nana_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_NormalKill",
+              "@GUID": "{3B130CD6-71B7-4A95-B846-96CBE918253A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.731625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "42621896",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_NormalKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "756233485",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_NormalKill_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2913714845",
+              "@Name": "Play_VOX_Battle_Character_Nana_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_NormalKill_001",
+              "@GUID": "{D09C6E75-2456-4A42-9F97-73B1641F30C4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.636729",
+              "@DurationMax": "0.636729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "42621896",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2913714846",
+              "@Name": "Play_VOX_Battle_Character_Nana_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_NormalKill_002",
+              "@GUID": "{6DC21524-A565-4C3F-BCE6-E636A18D7788}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.731625",
+              "@DurationMax": "1.731625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "756233485",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "126549615",
+              "@Name": "Play_VOX_Battle_Character_Nana_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Reload",
+              "@GUID": "{E7810D14-FF8F-45C9-BB2B-ECB36A8C6351}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.118542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "720983050",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "958704105",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2277203783",
+              "@Name": "Play_VOX_Battle_Character_Nana_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Reload_001",
+              "@GUID": "{894C1A3A-B0DB-4D4E-ACB5-BDC910F9772C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.118542",
+              "@DurationMax": "1.118542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "720983050",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2277203780",
+              "@Name": "Play_VOX_Battle_Character_Nana_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Reload_002",
+              "@GUID": "{AF18279B-0456-4032-94E1-0350D8EC9FA1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.749583",
+              "@DurationMax": "0.749583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "958704105",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "803621208",
+              "@Name": "Play_VOX_Battle_Character_Nana_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Skill_Long",
+              "@GUID": "{82CCC288-ACFE-4140-A6CF-B3BE4789FDD4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.673076",
+              "@DurationMax": "1.673076",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "985129235",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Long_001_54EBB05B.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1311899724",
+              "@Name": "Play_VOX_Battle_Character_Nana_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Skill_Long_001",
+              "@GUID": "{2F832870-0D75-412D-A965-E79A7A5254F3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.673076",
+              "@DurationMax": "1.673076",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "985129235",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Long_001_54EBB05B.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1715742232",
+              "@Name": "Play_VOX_Battle_Character_Nana_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Skill_Short",
+              "@GUID": "{A410C871-A917-4A0B-84CF-8B60F6FE2156}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.38128",
+              "@DurationMax": "0.943833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "24650961",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Short_002_AD0D9554.wem"
+                  },
+                  {
+                    "@Id": "403048496",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2171028364",
+              "@Name": "Play_VOX_Battle_Character_Nana_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Skill_Short_001",
+              "@GUID": "{E8BA8534-D3C4-465B-B70B-889A0E617E67}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.943833",
+              "@DurationMax": "0.943833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "403048496",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2171028367",
+              "@Name": "Play_VOX_Battle_Character_Nana_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Skill_Short_002",
+              "@GUID": "{C11F6F47-D891-40C1-ADB7-722507F6E9C9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.38128",
+              "@DurationMax": "0.38128",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "24650961",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Skill_Short_002_AD0D9554.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2769714713",
+              "@Name": "Play_VOX_Battle_Character_Nana_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_SpecialAttack",
+              "@GUID": "{24FCC5A1-398F-4358-8828-0C437B0E0B87}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.582292",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "60643795",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_SpecialAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_SpecialAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "133178552",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_SpecialAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_SpecialAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2346860669",
+              "@Name": "Play_VOX_Battle_Character_Nana_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_SpecialAttack_001",
+              "@GUID": "{8634B3B7-1CB2-49AA-9F4C-5E3E6B10B6CB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.582292",
+              "@DurationMax": "1.582292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "133178552",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2346860670",
+              "@Name": "Play_VOX_Battle_Character_Nana_SpecialAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_SpecialAttack_002",
+              "@GUID": "{63CA01CA-02A1-47B5-86B0-4FD2A015432F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.304521",
+              "@DurationMax": "1.304521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "60643795",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_SpecialAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_SpecialAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2501358156",
+              "@Name": "Play_VOX_Battle_Character_Nana_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Switch",
+              "@GUID": "{58A3A3EA-0E1A-4C42-AA4F-A2AFB43C7BFB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.692812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "757370378",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1354964664",
+              "@Name": "Play_VOX_Battle_Character_Nana_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Switch_001",
+              "@GUID": "{00510300-1066-493C-95AF-C996AAA851F5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.692812",
+              "@DurationMax": "1.692812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "757370378",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2969024846",
+              "@Name": "Play_VOX_Battle_Character_Nana_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_Switch_CP_001",
+              "@GUID": "{0ED48A61-E930-4005-9C88-21287C48541A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.316125",
+              "@DurationMax": "2.316125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1025755272",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2969024845",
+              "@Name": "Play_VOX_Battle_Character_Nana_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\CP\\Play_VOX_Battle_Character_Nana_Switch_CP_002",
+              "@GUID": "{343E4FA0-4117-4485-A41E-2A004FFFE50A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.85075",
+              "@DurationMax": "2.85075",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "605983668",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1670287462",
+              "@Name": "Play_VOX_Battle_Character_Nana_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_UltraSkill_Long",
+              "@GUID": "{5EE13FA3-C39F-4F2D-8388-EB6722901207}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.83325",
+              "@DurationMax": "2.83325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "935220483",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4064107230",
+              "@Name": "Play_VOX_Battle_Character_Nana_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_UltraSkill_Long_001",
+              "@GUID": "{F6819FE3-CD55-41E8-A553-718CA15F05C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.83325",
+              "@DurationMax": "2.83325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "935220483",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3208865034",
+              "@Name": "Play_VOX_Battle_Character_Nana_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_UltraSkill_Short",
+              "@GUID": "{E6C39BF7-A5D4-4A84-8901-94540B1461D9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.562937",
+              "@DurationMax": "1.201062",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "263938166",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "879929696",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Short_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "270692250",
+              "@Name": "Play_VOX_Battle_Character_Nana_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_UltraSkill_Short_001",
+              "@GUID": "{9886388B-DF8C-4B4C-A409-709B304C2929}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.201062",
+              "@DurationMax": "1.201062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "263938166",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "270692249",
+              "@Name": "Play_VOX_Battle_Character_Nana_UltraSkill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_UltraSkill_Short_002",
+              "@GUID": "{D1ECDAEE-E5C0-4FD9-991D-4638005D0F84}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.562937",
+              "@DurationMax": "0.562937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "879929696",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_UltraSkill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1068413667",
+              "@Name": "Play_VOX_Battle_Character_Nana_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_Battle_Character_Nana_Wave",
+              "@GUID": "{D97FD274-977E-4DBD-BDF6-DDA300B0B05A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.521792",
+              "@DurationMax": "3.079",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "144302855",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "300853599",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "614163697",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1382059987",
+              "@Name": "Play_VOX_Battle_Character_Nana_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Wave_001",
+              "@GUID": "{05626985-B10E-4848-9CC7-845B25A33A7E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.028417",
+              "@DurationMax": "1.028417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "300853599",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1382059984",
+              "@Name": "Play_VOX_Battle_Character_Nana_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Wave_002",
+              "@GUID": "{97A7CF6F-19EE-4E34-8928-6FD7D6F058C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.521792",
+              "@DurationMax": "0.521792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "144302855",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1382059985",
+              "@Name": "Play_VOX_Battle_Character_Nana_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_Battle_Character_Nana_Wave_003",
+              "@GUID": "{C7242A04-4850-4E98-84AB-755AEA11C914}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.079",
+              "@DurationMax": "2.079",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "614163697",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_Battle_Character_Nana_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3774855987",
+              "@Name": "Play_VOX_System_Character_Win_Nana",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\Old\\Play_VOX_System_Character_Win_Nana",
+              "@GUID": "{7CA1B548-67CD-44DE-8FB5-8EDA972A0C82}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.526688",
+              "@DurationMax": "4.526688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354492908",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_System_Character_Win_Nana_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_System_Character_Win_Nana_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "615757347",
+              "@Name": "Play_VOX_System_Character_Win_Nana_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Nana\\Nana\\New\\Play_VOX_System_Character_Win_Nana_001",
+              "@GUID": "{8265AD5E-0985-412E-ADFF-F5B1433C7D6D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.526688",
+              "@DurationMax": "4.526688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354492908",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Nana\\VOX_System_Character_Win_Nana_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Nana\\VOX_System_Character_Win_Nana_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

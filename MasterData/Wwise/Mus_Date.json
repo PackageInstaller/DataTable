@@ -1,0 +1,623 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3579675453",
+        "@GUID": "{639A8920-CD3A-4385-9035-2D34AF0D070E}",
+        "@Language": "SFX",
+        "@Hash": "1438742693",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_Date",
+        "ShortName": "Mus_Date",
+        "Path": "Mus_Date.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3236480401",
+              "@Name": "Mute_Mus_Date",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Mute_Mus_Date",
+              "@GUID": "{D2C7F199-372F-4F4C-ACAD-8B687CD521BB}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1444481412",
+              "@Name": "Play_Mus_Citywalk",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Citywalk",
+              "@GUID": "{5C508AE6-D329-4DC9-8A88-50F58C2CE604}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "183414666",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R01_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R01_BPM83_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "259427608",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R03_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R03_BPM83_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "341675789",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R02_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R02_BPM83_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "607165159",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R00_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R00_BPM83_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "183414666",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R01_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R01_BPM83_F69A0B32.wem",
+                    "PrefetchSize": "2707"
+                  },
+                  {
+                    "@Id": "259427608",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R03_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R03_BPM83_F69A0B32.wem",
+                    "PrefetchSize": "3054"
+                  },
+                  {
+                    "@Id": "341675789",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R02_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R02_BPM83_F69A0B32.wem",
+                    "PrefetchSize": "2753"
+                  },
+                  {
+                    "@Id": "607165159",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R00_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R00_BPM83_F69A0B32.wem",
+                    "PrefetchSize": "2618"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "298684390",
+              "@Name": "Play_Mus_Date",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date",
+              "@GUID": "{994A2C0B-B544-475B-B83F-EFC6FA19E827}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "748798899",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                  "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748798899",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                  "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem",
+                  "PrefetchSize": "497"
+                }
+              }
+            },
+            {
+              "@Id": "1522375092",
+              "@Name": "Play_Mus_Date_AmusemenPark",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_AmusemenPark",
+              "@GUID": "{C38C2C44-C2AD-4C72-A4FA-7311865DF553}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "851945863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_DLG_Joy_LightHearted-NewVersion-1114.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_DLG_Joy_LightHearted-NewVersion-1114_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "859545210",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Brisk_BPM117.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Brisk_BPM117_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "851945863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_DLG_Joy_LightHearted-NewVersion-1114.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_DLG_Joy_LightHearted-NewVersion-1114_F69A0B32.wem",
+                    "PrefetchSize": "1502"
+                  },
+                  {
+                    "@Id": "859545210",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Brisk_BPM117.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Brisk_BPM117_F69A0B32.wem",
+                    "PrefetchSize": "2336"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "297445927",
+              "@Name": "Play_Mus_Date_AmusemenParkWinter",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_AmusemenParkWinter",
+              "@GUID": "{1B884C93-1283-43A6-90DD-6261902A8DE8}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "748798899",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                  "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "324271866",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Kaleido_Story_DateAmusement_John_114BPM_34_LOOP_v5.wav",
+                    "Path": "SFX\\Music_Temp\\Kaleido_Story_DateAmusement_John_114BPM_34_LOOP_v5_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "748798899",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem",
+                    "PrefetchSize": "497"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3657920768",
+              "@Name": "Play_Mus_Date_Aquarium",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_Aquarium",
+              "@GUID": "{78412D4C-C875-4C3B-808D-B98024B2BED9}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "625244548",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Serenity_BPM57.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Serenity_BPM57_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "724750013",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Relaxed_BPM84.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Relaxed_BPM84_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "746408836",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Night_BPM69.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Night_BPM69_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "748798899",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "749387527",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Contemplative_BPM74.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Contemplative_BPM74_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "786253147",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Gentle_BPM63.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Gentle_BPM63_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "929107931",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Quiet_BPM81.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Quiet_BPM81_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "999313696",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Gentle_BPM65.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Gentle_BPM65_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "625244548",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Serenity_BPM57.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Serenity_BPM57_F69A0B32.wem",
+                    "PrefetchSize": "572"
+                  },
+                  {
+                    "@Id": "724750013",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Relaxed_BPM84.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Relaxed_BPM84_F69A0B32.wem",
+                    "PrefetchSize": "3274"
+                  },
+                  {
+                    "@Id": "746408836",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Night_BPM69.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Night_BPM69_F69A0B32.wem",
+                    "PrefetchSize": "989"
+                  },
+                  {
+                    "@Id": "748798899",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem",
+                    "PrefetchSize": "497"
+                  },
+                  {
+                    "@Id": "749387527",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Contemplative_BPM74.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Contemplative_BPM74_F69A0B32.wem",
+                    "PrefetchSize": "270"
+                  },
+                  {
+                    "@Id": "786253147",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Gentle_BPM63.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Gentle_BPM63_F69A0B32.wem",
+                    "PrefetchSize": "591"
+                  },
+                  {
+                    "@Id": "929107931",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Quiet_BPM81.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Quiet_BPM81_F69A0B32.wem",
+                    "PrefetchSize": "315"
+                  },
+                  {
+                    "@Id": "999313696",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Gentle_BPM65.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_Drama_Moods_Neutral_Gentle_BPM65_F69A0B32.wem",
+                    "PrefetchSize": "481"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "924019985",
+              "@Name": "Play_Mus_Date_Fail",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_Fail",
+              "@GUID": "{CD29EDD4-6E09-47DC-94F4-D10E649D98ED}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "748798899",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                  "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748798899",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                  "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem",
+                  "PrefetchSize": "497"
+                }
+              }
+            },
+            {
+              "@Id": "3913542711",
+              "@Name": "Play_Mus_Date_Outdoor",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_Outdoor",
+              "@GUID": "{657A6438-B55C-42AA-B847-15471DE999D6}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "304645906",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Tavern_a minor_BPM82.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Tavern_a minor_BPM82_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "304645906",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Tavern_a minor_BPM82.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Tavern_a minor_BPM82_F69A0B32.wem",
+                  "PrefetchSize": "733"
+                }
+              }
+            },
+            {
+              "@Id": "2753898586",
+              "@Name": "Play_Mus_Date_Result",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_Result",
+              "@GUID": "{14F6AB2E-4E45-49D1-83A2-84825EDE3175}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "748798899",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                  "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748798899",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76.wav",
+                  "Path": "SFX\\Music\\Drama\\Joy\\Mus_Drama_Moods_Joy_Warm_BPM76_F69A0B32.wem",
+                  "PrefetchSize": "497"
+                }
+              }
+            },
+            {
+              "@Id": "1835764334",
+              "@Name": "Play_Mus_Date_RetroStreet",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_RetroStreet",
+              "@GUID": "{318B1F60-FBAC-4B59-A881-650B728B5654}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "328528289",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Daytime OldJazz v2 Loop.wav",
+                    "Path": "SFX\\Music_Temp\\Daytime OldJazz v2 Loop_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "583174622",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Night Time OldJazz v2 Loop.wav",
+                    "Path": "SFX\\Music_Temp\\Night Time OldJazz v2 Loop_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "815224770",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Excited OldJazz v2 Loop.wav",
+                    "Path": "SFX\\Music_Temp\\Excited OldJazz v2 Loop_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "328528289",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Daytime OldJazz v2 Loop.wav",
+                    "Path": "SFX\\Music_Temp\\Daytime OldJazz v2 Loop_F69A0B32.wem",
+                    "PrefetchSize": "2169"
+                  },
+                  {
+                    "@Id": "583174622",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Night Time OldJazz v2 Loop.wav",
+                    "Path": "SFX\\Music_Temp\\Night Time OldJazz v2 Loop_F69A0B32.wem",
+                    "PrefetchSize": "1486"
+                  },
+                  {
+                    "@Id": "815224770",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Excited OldJazz v2 Loop.wav",
+                    "Path": "SFX\\Music_Temp\\Excited OldJazz v2 Loop_F69A0B32.wem",
+                    "PrefetchSize": "2189"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "857181781",
+              "@Name": "Play_Mus_Date_ShoppingPlaza",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_ShoppingPlaza",
+              "@GUID": "{48EC97F8-2774-4CAE-93BD-40F98EA77578}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "183414666",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R01_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R01_BPM83_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "259427608",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R03_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R03_BPM83_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "341675789",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R02_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R02_BPM83_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "607165159",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R00_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R00_BPM83_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "851945863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_DLG_Joy_LightHearted-NewVersion-1114.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_DLG_Joy_LightHearted-NewVersion-1114_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "953740224",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_Date_Plaza_BPM90.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_Date_Plaza_BPM90_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "183414666",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R01_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R01_BPM83_F69A0B32.wem",
+                    "PrefetchSize": "2707"
+                  },
+                  {
+                    "@Id": "259427608",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R03_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R03_BPM83_F69A0B32.wem",
+                    "PrefetchSize": "3054"
+                  },
+                  {
+                    "@Id": "341675789",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R02_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R02_BPM83_F69A0B32.wem",
+                    "PrefetchSize": "2753"
+                  },
+                  {
+                    "@Id": "607165159",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R00_BPM83.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Library\\Mus_DLG_Joy_Casual_R00_BPM83_F69A0B32.wem",
+                    "PrefetchSize": "2618"
+                  },
+                  {
+                    "@Id": "851945863",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Joy\\Mus_DLG_Joy_LightHearted-NewVersion-1114.wav",
+                    "Path": "SFX\\Music\\Drama\\Joy\\Mus_DLG_Joy_LightHearted-NewVersion-1114_F69A0B32.wem",
+                    "PrefetchSize": "1502"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2932289391",
+              "@Name": "Play_Mus_Date_SuperSuccess",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Play_Mus_Date_SuperSuccess",
+              "@GUID": "{4B6A244B-140A-4316-9DFC-B58A70D2CD69}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "296434451",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_Date_SuperSuccess_BPM165.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_Date_SuperSuccess_BPM165_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "296434451",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_Date_SuperSuccess_BPM165.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_Date_SuperSuccess_BPM165_F69A0B32.wem",
+                  "PrefetchSize": "3800"
+                }
+              }
+            },
+            {
+              "@Id": "2341172326",
+              "@Name": "Stop_Mus_Date_DLG",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Stop_Mus_Date_DLG",
+              "@GUID": "{5D06FB6A-B0F9-4D10-9CD4-C06D7E823F01}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2000490",
+              "@Name": "Unmute_Mus_Date",
+              "@ObjectPath": "\\Events\\Music\\Music_Date\\Unmute_Mus_Date",
+              "@GUID": "{B57EA9CD-DB06-4790-92F5-2FBD6515B602}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "3964657321",
+            "@Name": "Music_DLG_Dynamic_Rhythm",
+            "@ObjectPath": "\\Game Parameters\\Music\\Music_DLG_Dynamic_Rhythm",
+            "@GUID": "{7BD311B9-FA84-4B43-9B21-EEC333539F3D}"
+          }
+        },
+        "SwitchGroups": {
+          "SwitchGroup": {
+            "@Id": "3964657321",
+            "@Name": "Music_DLG_Dynamic_Rhythm",
+            "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm",
+            "@GUID": "{EDDEE518-7BC3-431D-B9F9-B08F8363EA7F}",
+            "Switches": {
+              "Switch": [
+                {
+                  "@Id": "422662156",
+                  "@Name": "Music_DLG_Dynamic_Rhythm_0",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm\\Music_DLG_Dynamic_Rhythm_0",
+                  "@GUID": "{DE39FB00-E31E-4996-8712-8A4BA39A2398}"
+                },
+                {
+                  "@Id": "422662157",
+                  "@Name": "Music_DLG_Dynamic_Rhythm_1",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm\\Music_DLG_Dynamic_Rhythm_1",
+                  "@GUID": "{EFF01835-0A58-43B0-BD3B-896855ED8DD4}"
+                },
+                {
+                  "@Id": "422662158",
+                  "@Name": "Music_DLG_Dynamic_Rhythm_2",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm\\Music_DLG_Dynamic_Rhythm_2",
+                  "@GUID": "{847B1DA5-4566-493B-9651-4A74C8539838}"
+                },
+                {
+                  "@Id": "422662159",
+                  "@Name": "Music_DLG_Dynamic_Rhythm_3",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm\\Music_DLG_Dynamic_Rhythm_3",
+                  "@GUID": "{6CC31789-5CA1-46BD-8BFA-80590035620C}"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

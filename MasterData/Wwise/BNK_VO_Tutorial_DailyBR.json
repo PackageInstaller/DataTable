@@ -1,0 +1,99 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "98633709",
+        "@GUID": "{8428556E-4670-4DE5-BBB2-45DADD674183}",
+        "@Language": "SFX",
+        "@Hash": "3002613557",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DailyBR\\BNK_VO_Tutorial_DailyBR",
+        "ShortName": "BNK_VO_Tutorial_DailyBR",
+        "Path": "BNK_VO_Tutorial_DailyBR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4081789210",
+              "@Name": "Play_VO_Tutorial_DailyBR_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DailyBR\\Play_VO_Tutorial_DailyBR_001_Kyre",
+              "@GUID": "{1C92DF67-C17D-4A0F-8424-5F47177C84C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "50432027",
+              "@Name": "Play_VO_Tutorial_DailyBR_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DailyBR\\Play_VO_Tutorial_DailyBR_002_Kyre",
+              "@GUID": "{C10B819C-EF68-4234-95A3-828F1231C503}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "460788968",
+              "@Name": "Play_VO_Tutorial_DailyBR_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DailyBR\\Play_VO_Tutorial_DailyBR_003_Kyre",
+              "@GUID": "{D1E48CB4-8839-4E75-94B4-ACFE7B81BC69}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3087221049",
+              "@Name": "Play_VO_Tutorial_DailyBR_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DailyBR\\Play_VO_Tutorial_DailyBR_004_Kyre",
+              "@GUID": "{BD07EB0B-D088-43FE-88E0-1520091911B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3495017886",
+              "@Name": "Play_VO_Tutorial_DailyBR_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DailyBR\\Play_VO_Tutorial_DailyBR_005_Kyre",
+              "@GUID": "{535955B4-58F2-4E9F-B8BA-E6C40455939E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3774004749",
+              "@Name": "VO_Tutorial_DailyBR_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR_001_Kyre\\VO_Tutorial_DailyBR_001_Kyre",
+              "@GUID": "{3397EFA1-18E2-40F7-9ED4-E5645B046649}"
+            },
+            {
+              "@Id": "2389235312",
+              "@Name": "VO_Tutorial_DailyBR_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR_002_Kyre\\VO_Tutorial_DailyBR_002_Kyre",
+              "@GUID": "{49033135-01AE-4BF4-B89B-046052A059FA}"
+            },
+            {
+              "@Id": "284051715",
+              "@Name": "VO_Tutorial_DailyBR_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR_003_Kyre\\VO_Tutorial_DailyBR_003_Kyre",
+              "@GUID": "{B562575B-3DE1-4FE7-8B81-A045957ACC0A}"
+            },
+            {
+              "@Id": "1122587686",
+              "@Name": "VO_Tutorial_DailyBR_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR_004_Kyre\\VO_Tutorial_DailyBR_004_Kyre",
+              "@GUID": "{D03450CD-96F7-47E0-87F3-3B6E271CD480}"
+            },
+            {
+              "@Id": "2486376321",
+              "@Name": "VO_Tutorial_DailyBR_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR\\VO_Tutorial_DailyBR_005_Kyre\\VO_Tutorial_DailyBR_005_Kyre",
+              "@GUID": "{C4A42E78-1AB5-420E-BA10-05CD3F924D9C}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

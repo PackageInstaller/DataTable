@@ -1,0 +1,647 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2008169479",
+        "@GUID": "{BBCACA2C-EBA5-40D2-90B5-B45D860CA247}",
+        "@Language": "SFX",
+        "@Hash": "1110687746",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_Battle\\Mus_Battle_Global",
+        "ShortName": "Mus_Battle_Global",
+        "Path": "Mus_Battle_Global.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1990377607",
+              "@Name": "Mute_Mus_Battle",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Mute_Mus_Battle",
+              "@GUID": "{A44AD91D-FAF4-475A-BAC7-8F0303FBE74D}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "872180117",
+              "@Name": "Set_State_Mus_Battle_Boss_Stage_01",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Important\\Set_State_Mus_Battle_Boss_Stage_01",
+              "@GUID": "{2FF334EA-1DA5-407D-A407-33C33E2D3592}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2270420772",
+                  "@Name": "Mus_Battle_Boss_Stage_01",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_01",
+                  "@GUID": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}"
+                }
+              }
+            },
+            {
+              "@Id": "872180118",
+              "@Name": "Set_State_Mus_Battle_Boss_Stage_02",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Important\\Set_State_Mus_Battle_Boss_Stage_02",
+              "@GUID": "{D9D8B3D8-9994-431D-9C52-7DCEAA55CCC0}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2270420775",
+                  "@Name": "Mus_Battle_Boss_Stage_02",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_02",
+                  "@GUID": "{CB71338C-D385-491E-8DA2-FDF030248568}"
+                }
+              }
+            },
+            {
+              "@Id": "872180119",
+              "@Name": "Set_State_Mus_Battle_Boss_Stage_03",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Important\\Set_State_Mus_Battle_Boss_Stage_03",
+              "@GUID": "{3FC7515C-92E8-429A-AD3A-A0DB56895D2E}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2270420774",
+                  "@Name": "Mus_Battle_Boss_Stage_03",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_03",
+                  "@GUID": "{C2E0548C-254B-46FE-B47E-4F9EC318662E}"
+                }
+              }
+            },
+            {
+              "@Id": "872180112",
+              "@Name": "Set_State_Mus_Battle_Boss_Stage_04",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Important\\Set_State_Mus_Battle_Boss_Stage_04",
+              "@GUID": "{1EF37D79-6462-4B82-8A3C-7305A7C23080}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2270420769",
+                  "@Name": "Mus_Battle_Boss_Stage_04",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_04",
+                  "@GUID": "{9A917EEE-B396-4CA2-BC33-537264D725A9}"
+                }
+              }
+            },
+            {
+              "@Id": "872180113",
+              "@Name": "Set_State_Mus_Battle_Boss_Stage_05",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Important\\Set_State_Mus_Battle_Boss_Stage_05",
+              "@GUID": "{1904142D-0192-4CFB-8AF0-8707494EA680}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2270420768",
+                  "@Name": "Mus_Battle_Boss_Stage_05",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_05",
+                  "@GUID": "{88AF2CD4-3D4B-45F2-B071-B7573F0F2DFD}"
+                }
+              }
+            },
+            {
+              "@Id": "2326944005",
+              "@Name": "Set_State_Mus_Battle_Debut",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Debut",
+              "@GUID": "{88236015-1653-4EE3-B12F-F440D0F6D31D}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "3036565673",
+                  "@Name": "Mus_Battle_00_Debut",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_00_Debut",
+                  "@GUID": "{6DC67303-458B-4D31-84EA-E9AD69A48566}"
+                }
+              }
+            },
+            {
+              "@Id": "4110514917",
+              "@Name": "Set_State_Mus_Battle_EnemySkills_01",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_EnemySkills\\Set_State_Mus_Battle_EnemySkills_01",
+              "@GUID": "{EEB9D1C5-FB59-4F48-B0B0-E063201064A0}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2529096786",
+                  "@Name": "Mus_Battle_EnemySkills_01",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_01",
+                  "@GUID": "{211C2EA5-008A-4988-B172-2661BDD742F7}"
+                }
+              }
+            },
+            {
+              "@Id": "4110514918",
+              "@Name": "Set_State_Mus_Battle_EnemySkills_02",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_EnemySkills\\Set_State_Mus_Battle_EnemySkills_02",
+              "@GUID": "{0AD699FD-7E6D-4FEC-B949-ECEBC98F9489}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2529096785",
+                  "@Name": "Mus_Battle_EnemySkills_02",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_02",
+                  "@GUID": "{300FB2E7-63B3-4772-84D2-476F45E08AE5}"
+                }
+              }
+            },
+            {
+              "@Id": "4110514919",
+              "@Name": "Set_State_Mus_Battle_EnemySkills_03",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_EnemySkills\\Set_State_Mus_Battle_EnemySkills_03",
+              "@GUID": "{50BEC562-CFB4-43B0-B6B8-85A4C08FA340}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2529096784",
+                  "@Name": "Mus_Battle_EnemySkills_03",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_03",
+                  "@GUID": "{3BFAB7E9-BA2A-4C62-9A7F-537691F874FB}"
+                }
+              }
+            },
+            {
+              "@Id": "4110514912",
+              "@Name": "Set_State_Mus_Battle_EnemySkills_04",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_EnemySkills\\Set_State_Mus_Battle_EnemySkills_04",
+              "@GUID": "{2EA2EAFE-3C74-419D-9433-ED154888B22A}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2529096791",
+                  "@Name": "Mus_Battle_EnemySkills_04",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_04",
+                  "@GUID": "{124BB920-ADE2-4FE6-AD63-00103EB7972C}"
+                }
+              }
+            },
+            {
+              "@Id": "4110514913",
+              "@Name": "Set_State_Mus_Battle_EnemySkills_05",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_EnemySkills\\Set_State_Mus_Battle_EnemySkills_05",
+              "@GUID": "{00253DF8-74D5-4DEB-8AB3-F5D3CB8AD415}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2529096790",
+                  "@Name": "Mus_Battle_EnemySkills_05",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_05",
+                  "@GUID": "{2A73ED27-8D24-4FA0-A3A6-9A928BC8ACA4}"
+                }
+              }
+            },
+            {
+              "@Id": "3618276588",
+              "@Name": "Set_State_Mus_Battle_Wave_01",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_01",
+              "@GUID": "{19311A76-01C0-43A1-8C70-94173BA66D87}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "4174855441",
+                  "@Name": "Mus_Battle_01_Wave_01",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_01_Wave_01",
+                  "@GUID": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}"
+                }
+              }
+            },
+            {
+              "@Id": "163060354",
+              "@Name": "Set_State_Mus_Battle_Wave_01_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_01_End",
+              "@GUID": "{B706B376-6F33-4024-8435-AF6D8124F716}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "822009107",
+                  "@Name": "Mus_Battle_01_Wave_01_End",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_01_Wave_01_End",
+                  "@GUID": "{5B789379-262F-4E86-ACC4-097B303CE91E}"
+                }
+              }
+            },
+            {
+              "@Id": "3618276591",
+              "@Name": "Set_State_Mus_Battle_Wave_02",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_02",
+              "@GUID": "{63555744-0A51-4B00-A1C7-F9F2AA7171C2}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "2728596813",
+                  "@Name": "Mus_Battle_02_Wave_02",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_02_Wave_02",
+                  "@GUID": "{52FF60F6-5EAD-4D54-B833-07E20F17ADED}"
+                }
+              }
+            },
+            {
+              "@Id": "354379313",
+              "@Name": "Set_State_Mus_Battle_Wave_02_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_02_End",
+              "@GUID": "{814FB2DC-66C4-4D3D-952F-A031B0D7FEF5}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "3536964559",
+                  "@Name": "Mus_Battle_02_Wave_02_End",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_02_Wave_02_End",
+                  "@GUID": "{9F72E088-FB94-4E76-8C05-5B2C79B78580}"
+                }
+              }
+            },
+            {
+              "@Id": "3618276590",
+              "@Name": "Set_State_Mus_Battle_Wave_03",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_03",
+              "@GUID": "{EC86AE5F-7542-4B18-90E4-292AF82819C6}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "1479555957",
+                  "@Name": "Mus_Battle_03_Wave_03",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_03_Wave_03",
+                  "@GUID": "{A706CE33-1401-4904-A3D3-7EBCF801180B}"
+                }
+              }
+            },
+            {
+              "@Id": "2211064020",
+              "@Name": "Set_State_Mus_Battle_Wave_03_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_03_End",
+              "@GUID": "{8681ACDA-7DC5-4054-B2DE-0D76FB24AF38}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "172076535",
+                  "@Name": "Mus_Battle_03_Wave_03_End",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_03_Wave_03_End",
+                  "@GUID": "{BDACBBBF-7C2B-43DD-AE49-A724B867C50E}"
+                }
+              }
+            },
+            {
+              "@Id": "3618276585",
+              "@Name": "Set_State_Mus_Battle_Wave_04",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_04",
+              "@GUID": "{951831FB-DC57-4D06-B2D1-11C5BF280A3D}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "1998457313",
+                  "@Name": "Mus_Battle_04_Wave_04",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_04_Wave_04",
+                  "@GUID": "{7E4AAE5B-8114-48D1-A584-78DC13B798C3}"
+                }
+              }
+            },
+            {
+              "@Id": "2492338827",
+              "@Name": "Set_State_Mus_Battle_Wave_04_End",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_04_End",
+              "@GUID": "{9DDE619B-305C-4FFA-8B65-62B13314BB21}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "1247652995",
+                  "@Name": "Mus_Battle_04_Wave_04_End",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_04_Wave_04_End",
+                  "@GUID": "{BACEFCA7-FE9B-4DE4-9F4E-D28F56E88B6A}"
+                }
+              }
+            },
+            {
+              "@Id": "3618276584",
+              "@Name": "Set_State_Mus_Battle_Wave_05",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Sections\\Set_State_Mus_Battle_Wave_05",
+              "@GUID": "{A29EABF0-10A0-4D20-B23A-182521CC3FCE}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "17045233",
+                  "@Name": "Mus_Battle_05_Wave_05",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_05_Wave_05",
+                  "@GUID": "{C5AACDE4-49F7-428E-8F19-A7ACB594A0D2}"
+                }
+              }
+            },
+            {
+              "@Id": "3186641448",
+              "@Name": "Set_State_Mus_Battle_Win_Screen",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Important\\Set_State_Mus_Battle_Win_Screen",
+              "@GUID": "{86E8ECEF-927E-4406-9092-A79732F21B51}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "1338615727",
+                  "@Name": "Mus_Battle_Win_Screen",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Win_Screen",
+                  "@GUID": "{0F29D4CA-8818-43E8-8D9F-C46791BD1559}"
+                }
+              }
+            },
+            {
+              "@Id": "970355306",
+              "@Name": "Set_State_Mus_Battle_Win_Stinger",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Music_Battle_Important\\Set_State_Mus_Battle_Win_Stinger",
+              "@GUID": "{6FD7AD31-9112-4932-AE93-66FBEBF47C5D}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "3211513479",
+                  "@Name": "Mus_Battle_Win_Stinger",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Win_Stinger",
+                  "@GUID": "{09A23CD9-1D42-4F5D-B13A-B7848E1D1C96}"
+                }
+              }
+            },
+            {
+              "@Id": "2037286166",
+              "@Name": "Stop_Mus_Battle",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Stop_Mus_Battle",
+              "@GUID": "{D499479A-53C0-4A6C-A0F6-D01B1DACBBA8}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "968002122",
+              "@Name": "Stop_Mus_Battle_Boss",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Stop_Mus_Battle_Boss",
+              "@GUID": "{CD357F72-5DEA-41A2-AA94-EF84CC07DA17}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "3839093948",
+                  "@Name": "Mus_Battle_Idle_On",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+                  "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}"
+                }
+              }
+            },
+            {
+              "@Id": "2980743410",
+              "@Name": "Stop_Mus_Battle_SlowDown",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_Global\\Stop_Mus_Battle_SlowDown",
+              "@GUID": "{15E8B44B-610E-4814-9D05-7C29E140A604}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "3839093948",
+                  "@Name": "Mus_Battle_Idle_On",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+                  "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}"
+                }
+              }
+            }
+          ]
+        },
+        "StateGroups": {
+          "StateGroup": [
+            {
+              "@Id": "17045233",
+              "@Name": "Mus_Battle_05_Wave_05",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_05_Wave_05",
+              "@GUID": "{C5AACDE4-49F7-428E-8F19-A7ACB594A0D2}",
+              "States": {}
+            },
+            {
+              "@Id": "172076535",
+              "@Name": "Mus_Battle_03_Wave_03_End",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_03_Wave_03_End",
+              "@GUID": "{BDACBBBF-7C2B-43DD-AE49-A724B867C50E}",
+              "States": {}
+            },
+            {
+              "@Id": "822009107",
+              "@Name": "Mus_Battle_01_Wave_01_End",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_01_Wave_01_End",
+              "@GUID": "{5B789379-262F-4E86-ACC4-097B303CE91E}",
+              "States": {}
+            },
+            {
+              "@Id": "1247652995",
+              "@Name": "Mus_Battle_04_Wave_04_End",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_04_Wave_04_End",
+              "@GUID": "{BACEFCA7-FE9B-4DE4-9F4E-D28F56E88B6A}",
+              "States": {}
+            },
+            {
+              "@Id": "1338615727",
+              "@Name": "Mus_Battle_Win_Screen",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Win_Screen",
+              "@GUID": "{0F29D4CA-8818-43E8-8D9F-C46791BD1559}",
+              "States": {}
+            },
+            {
+              "@Id": "1479555957",
+              "@Name": "Mus_Battle_03_Wave_03",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_03_Wave_03",
+              "@GUID": "{A706CE33-1401-4904-A3D3-7EBCF801180B}",
+              "States": {}
+            },
+            {
+              "@Id": "1998457313",
+              "@Name": "Mus_Battle_04_Wave_04",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_04_Wave_04",
+              "@GUID": "{7E4AAE5B-8114-48D1-A584-78DC13B798C3}",
+              "States": {}
+            },
+            {
+              "@Id": "2270420768",
+              "@Name": "Mus_Battle_Boss_Stage_05",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_05",
+              "@GUID": "{88AF2CD4-3D4B-45F2-B071-B7573F0F2DFD}",
+              "States": {}
+            },
+            {
+              "@Id": "2270420769",
+              "@Name": "Mus_Battle_Boss_Stage_04",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_04",
+              "@GUID": "{9A917EEE-B396-4CA2-BC33-537264D725A9}",
+              "States": {}
+            },
+            {
+              "@Id": "2270420772",
+              "@Name": "Mus_Battle_Boss_Stage_01",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_01",
+              "@GUID": "{D8CB8D52-BA09-4803-BB0F-1414733C00F2}",
+              "States": {}
+            },
+            {
+              "@Id": "2270420774",
+              "@Name": "Mus_Battle_Boss_Stage_03",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_03",
+              "@GUID": "{C2E0548C-254B-46FE-B47E-4F9EC318662E}",
+              "States": {}
+            },
+            {
+              "@Id": "2270420775",
+              "@Name": "Mus_Battle_Boss_Stage_02",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Boss_Stage_02",
+              "@GUID": "{CB71338C-D385-491E-8DA2-FDF030248568}",
+              "States": {}
+            },
+            {
+              "@Id": "2529096784",
+              "@Name": "Mus_Battle_EnemySkills_03",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_03",
+              "@GUID": "{3BFAB7E9-BA2A-4C62-9A7F-537691F874FB}",
+              "States": {}
+            },
+            {
+              "@Id": "2529096785",
+              "@Name": "Mus_Battle_EnemySkills_02",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_02",
+              "@GUID": "{300FB2E7-63B3-4772-84D2-476F45E08AE5}",
+              "States": {}
+            },
+            {
+              "@Id": "2529096786",
+              "@Name": "Mus_Battle_EnemySkills_01",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_01",
+              "@GUID": "{211C2EA5-008A-4988-B172-2661BDD742F7}",
+              "States": {}
+            },
+            {
+              "@Id": "2529096790",
+              "@Name": "Mus_Battle_EnemySkills_05",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_05",
+              "@GUID": "{2A73ED27-8D24-4FA0-A3A6-9A928BC8ACA4}",
+              "States": {}
+            },
+            {
+              "@Id": "2529096791",
+              "@Name": "Mus_Battle_EnemySkills_04",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_EnemySkills\\Mus_Battle_EnemySkills_04",
+              "@GUID": "{124BB920-ADE2-4FE6-AD63-00103EB7972C}",
+              "States": {}
+            },
+            {
+              "@Id": "2728596813",
+              "@Name": "Mus_Battle_02_Wave_02",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_02_Wave_02",
+              "@GUID": "{52FF60F6-5EAD-4D54-B833-07E20F17ADED}",
+              "States": {}
+            },
+            {
+              "@Id": "3036565673",
+              "@Name": "Mus_Battle_00_Debut",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_00_Debut",
+              "@GUID": "{6DC67303-458B-4D31-84EA-E9AD69A48566}",
+              "States": {}
+            },
+            {
+              "@Id": "3211513479",
+              "@Name": "Mus_Battle_Win_Stinger",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Important\\Mus_Battle_Win_Stinger",
+              "@GUID": "{09A23CD9-1D42-4F5D-B13A-B7848E1D1C96}",
+              "States": {}
+            },
+            {
+              "@Id": "3536964559",
+              "@Name": "Mus_Battle_02_Wave_02_End",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_02_Wave_02_End",
+              "@GUID": "{9F72E088-FB94-4E76-8C05-5B2C79B78580}",
+              "States": {}
+            },
+            {
+              "@Id": "3839093948",
+              "@Name": "Mus_Battle_Idle_On",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+              "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}",
+              "States": {}
+            },
+            {
+              "@Id": "4174855441",
+              "@Name": "Mus_Battle_01_Wave_01",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\Mus_Battle_01_Wave_01",
+              "@GUID": "{6BE0F0AA-1692-4A69-876E-97ED425C6370}",
+              "States": {}
+            }
+          ]
+        }
+      }
+    }
+  }
+}

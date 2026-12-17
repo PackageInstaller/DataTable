@@ -1,0 +1,1080 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1344357769",
+        "@GUID": "{F4888267-A83B-4751-9D38-525D157230AC}",
+        "@Language": "Japanese",
+        "@Hash": "2457119841",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle",
+        "ShortName": "VOX_Battle_Character_Giselle",
+        "Path": "Japanese\\VOX_Battle_Character_Giselle.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3821931228",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Birth",
+              "@GUID": "{E375AB00-8B76-40B9-BAB7-3D718ADA06C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.454896",
+              "@DurationMax": "3.835208",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "292308648",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Birth_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "745222174",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Birth_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3012105992",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Birth_001",
+              "@GUID": "{982701F4-5C40-440E-ADDC-7F877201F44B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.835208",
+              "@DurationMax": "3.835208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "745222174",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3012105995",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Birth_002",
+              "@GUID": "{BCB29C4F-4326-425F-831F-E37D143E9533}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.454896",
+              "@DurationMax": "3.454896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "292308648",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "68447601",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Death",
+              "@GUID": "{AF7415B8-89E2-42A9-BE0F-680017B5E132}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.107229",
+              "@DurationMax": "2.013542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "678097004",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "784056004",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3860470469",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Death_001",
+              "@GUID": "{D29AA4E6-B37E-4EB3-9478-F8F27F0DE96B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.107229",
+              "@DurationMax": "1.107229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "678097004",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3860470470",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Death_002",
+              "@GUID": "{E057A680-DC2B-4E44-8688-3F4CE95D8821}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.013542",
+              "@DurationMax": "2.013542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "784056004",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "321207486",
+              "@Name": "Play_VOX_Battle_Character_Giselle_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_FinallyKill",
+              "@GUID": "{894B714E-BD95-4138-BF7B-3B10E4B5A17E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.912083",
+              "@DurationMax": "1.089604",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "186348959",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FinallyKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FinallyKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "668192077",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FinallyKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FinallyKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "16466694",
+              "@Name": "Play_VOX_Battle_Character_Giselle_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_FinallyKill_001",
+              "@GUID": "{09F30D6B-E7AE-45B3-AC8C-12496B311192}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.089604",
+              "@DurationMax": "1.089604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "668192077",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "16466693",
+              "@Name": "Play_VOX_Battle_Character_Giselle_FinallyKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_FinallyKill_002",
+              "@GUID": "{6A7AB939-230B-439F-A7BB-E30FD6238A7F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.912083",
+              "@DurationMax": "0.912083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "186348959",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FinallyKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FinallyKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "77958194",
+              "@Name": "Play_VOX_Battle_Character_Giselle_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_FullAttack",
+              "@GUID": "{D3BA6E41-0208-4607-A98D-E41F515C1C11}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.005729",
+              "@DurationMax": "2.294563",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "448887012",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "673083270",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1029614555",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1568878578",
+              "@Name": "Play_VOX_Battle_Character_Giselle_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_FullAttack_001",
+              "@GUID": "{D49E1008-3B7D-4E7E-8933-A913119FB339}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.294563",
+              "@DurationMax": "2.294563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1029614555",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1568878577",
+              "@Name": "Play_VOX_Battle_Character_Giselle_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_FullAttack_002",
+              "@GUID": "{01D695AF-813A-4B35-ADF8-3DEA48987FF5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.065146",
+              "@DurationMax": "1.065146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "673083270",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1568878576",
+              "@Name": "Play_VOX_Battle_Character_Giselle_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_FullAttack_003",
+              "@GUID": "{E1ED086F-D6A0-4B3D-A6A6-ABE694006C2E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.005729",
+              "@DurationMax": "1.005729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "448887012",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "253625066",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Hint_001",
+              "@GUID": "{A18EB2C7-3E55-4BBB-B244-3669C167746A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.772104",
+              "@DurationMax": "0.772104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "961177847",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3566909922",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Hurt",
+              "@GUID": "{AFFE4372-A443-4F62-B173-09799D95A062}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.6955",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "437433243",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "627415892",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "687445025",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "942850474",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_004.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_004_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3866545378",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Hurt_001",
+              "@GUID": "{F97E76B8-7B1B-4DE3-800E-3B4FAAADB35A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.6955",
+              "@DurationMax": "0.6955",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "687445025",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3866545377",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Hurt_002",
+              "@GUID": "{6BD73D54-5750-4C8E-B67C-7D9152ED4936}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.565417",
+              "@DurationMax": "0.565417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "437433243",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3866545376",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Hurt_003",
+              "@GUID": "{B18F3217-899B-48A9-83D6-20834F3D0C1F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.611354",
+              "@DurationMax": "0.611354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "627415892",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3866545383",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Hurt_004",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Hurt_004",
+              "@GUID": "{5D54961A-D483-4273-8CCD-156E44B8E6B7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.611354",
+              "@DurationMax": "0.611354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "942850474",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_004.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Hurt_004_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "683882772",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Injury",
+              "@GUID": "{0886BEA6-14FD-4C01-88F1-0A12ABB3B848}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "4.543812",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "134482811",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Injury_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Injury_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "859858106",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Injury_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Injury_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2170966864",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Injury_001",
+              "@GUID": "{C1CA7087-96EA-436E-A20B-D2CBA80A7BC8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.543812",
+              "@DurationMax": "4.543812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "134482811",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2170966867",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Injury_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Injury_002",
+              "@GUID": "{8C3C6B44-8B6D-4E50-9B81-5071FA46DD8D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.230646",
+              "@DurationMax": "2.230646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "859858106",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Injury_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Injury_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2344810968",
+              "@Name": "Play_VOX_Battle_Character_Giselle_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_NormalKill",
+              "@GUID": "{AB47D56A-C549-4CC2-8701-ED5FFB7CCE35}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.899854",
+              "@DurationMax": "1.346563",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "61567556",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "134725297",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "256430254",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "222902476",
+              "@Name": "Play_VOX_Battle_Character_Giselle_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_NormalKill_001",
+              "@GUID": "{D741B7F3-DF73-4C62-87C4-7698A7D7B9A2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.000542",
+              "@DurationMax": "1.000542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "61567556",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "222902479",
+              "@Name": "Play_VOX_Battle_Character_Giselle_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_NormalKill_002",
+              "@GUID": "{DC3C4992-14DE-4AAD-9522-C383E4FA8229}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.899854",
+              "@DurationMax": "0.899854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "256430254",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "222902478",
+              "@Name": "Play_VOX_Battle_Character_Giselle_NormalKill_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_NormalKill_003",
+              "@GUID": "{A2324377-CF88-4DCB-954F-A4ACA9067407}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.346563",
+              "@DurationMax": "1.346563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "134725297",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_NormalKill_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "297814354",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Reload",
+              "@GUID": "{9ACA6F10-E47D-4C4B-BC6D-4AF726CA3E6E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.676375",
+              "@DurationMax": "2.7205",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "530656694",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "530744348",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "730638106",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "297167186",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Reload_001",
+              "@GUID": "{BA935983-14A4-4E5A-9D15-85818BEFCE32}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.7205",
+              "@DurationMax": "2.7205",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "530744348",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "297167185",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Reload_002",
+              "@GUID": "{3FD784C9-A4DD-4676-996D-944BF26B05CB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.676375",
+              "@DurationMax": "2.676375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "730638106",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "297167184",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Reload_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Reload_003",
+              "@GUID": "{1D82B583-C777-49A0-9207-DE1FA8E5AC17}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.676375",
+              "@DurationMax": "2.676375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "530656694",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Reload_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2798732677",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Skill_Long",
+              "@GUID": "{59FF0C4E-999B-40DB-BD45-38F95FE188B5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.326917",
+              "@DurationMax": "1.644208",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "376379964",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Long_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Long_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "772526895",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Long_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Long_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4021804241",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Skill_Long_001",
+              "@GUID": "{90B6486C-4AF7-4125-B16F-AA13CC795284}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.326917",
+              "@DurationMax": "1.326917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "772526895",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4021804242",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Skill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Skill_Long_002",
+              "@GUID": "{F9DE6F86-9A58-40D8-ABAD-3CA57C313727}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.644208",
+              "@DurationMax": "1.644208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "376379964",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Long_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Long_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2634960611",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Skill_Short",
+              "@GUID": "{0F5D8607-71FE-41BF-802D-2C05B2EA46E1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.698146",
+              "@DurationMax": "1.120917",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "270776849",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "449659604",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3709725651",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Skill_Short_001",
+              "@GUID": "{6D2A30B5-9AF7-4656-AB78-0FE006D003AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.698146",
+              "@DurationMax": "0.698146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "449659604",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3709725648",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Skill_Short_002",
+              "@GUID": "{D2786FA8-9137-46FC-A4E9-AE69D4BBE2FC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.120917",
+              "@DurationMax": "1.120917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "270776849",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3773214606",
+              "@Name": "Play_VOX_Battle_Character_Giselle_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_SpecialAttack",
+              "@GUID": "{1BBD1BAC-D04C-448E-A7D6-5DA82E84117D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.989479",
+              "@DurationMax": "0.989479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "860077527",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3204119510",
+              "@Name": "Play_VOX_Battle_Character_Giselle_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_SpecialAttack_001",
+              "@GUID": "{B5B3E0D4-C22D-480A-93F1-5525D5F67FF4}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.989479",
+              "@DurationMax": "0.989479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "860077527",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3426629029",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Switch",
+              "@GUID": "{ABD22190-7648-4F5B-935C-D7766D007E4B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.881187",
+              "@DurationMax": "2.043937",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "320112982",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "476196606",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "623895678",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "860247473",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Switch_001",
+              "@GUID": "{FF56EC66-C915-414E-9B6A-049680587F6A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.881187",
+              "@DurationMax": "0.881187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "320112982",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "860247474",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Switch_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Switch_002",
+              "@GUID": "{47E1BA5C-617A-4AF3-BC32-A4876806DF6D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.043937",
+              "@DurationMax": "2.043937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "476196606",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "860247475",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Switch_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Switch_003",
+              "@GUID": "{58DD89AC-A0A1-4F14-AE80-EA9AE6812D59}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.739792",
+              "@DurationMax": "1.739792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "623895678",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Switch_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "863416189",
+              "@Name": "Play_VOX_Battle_Character_Giselle_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_UltraSkill_Long",
+              "@GUID": "{281CCF44-3DA8-452D-965A-25E00CEA9E0F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.238708",
+              "@DurationMax": "6.238708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "526295417",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1571379769",
+              "@Name": "Play_VOX_Battle_Character_Giselle_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_UltraSkill_Long_001",
+              "@GUID": "{91FC340D-9DCF-4054-AE90-238CB4376097}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.238708",
+              "@DurationMax": "6.238708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "526295417",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1823445243",
+              "@Name": "Play_VOX_Battle_Character_Giselle_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_UltraSkill_Short",
+              "@GUID": "{AB60E502-1373-496A-BCBC-C3262E562C97}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.108833",
+              "@DurationMax": "3.108833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "20349970",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "292636571",
+              "@Name": "Play_VOX_Battle_Character_Giselle_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_UltraSkill_Short_001",
+              "@GUID": "{0B949D7B-AEE2-4DCF-8448-3ACA727C3425}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.108833",
+              "@DurationMax": "3.108833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "20349970",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2272286514",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\Old\\Play_VOX_Battle_Character_Giselle_Wave",
+              "@GUID": "{4EA5E916-4933-4DE3-8AAA-481567A50450}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.995792",
+              "@DurationMax": "4.24625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "41077416",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "748663286",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "921539235",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3639585522",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Wave_001",
+              "@GUID": "{02403EB9-1067-413E-B69B-466AA7D5283A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.995792",
+              "@DurationMax": "0.995792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "921539235",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3639585521",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Wave_002",
+              "@GUID": "{230C5D3D-6B2D-4077-950B-42921041A46C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.715958",
+              "@DurationMax": "1.715958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "41077416",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3639585520",
+              "@Name": "Play_VOX_Battle_Character_Giselle_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_Battle_Character_Giselle_Wave_003",
+              "@GUID": "{32F01307-3C67-49D8-A2BF-97BCA3D9CCE9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.24625",
+              "@DurationMax": "4.24625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748663286",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_Battle_Character_Giselle_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2213127444",
+              "@Name": "Play_VOX_System_Character_Win_Giselle_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_System_Character_Win_Giselle_001",
+              "@GUID": "{02BD3672-0C9E-4C81-91A6-0E2EF5BAB799}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.767125",
+              "@DurationMax": "6.767125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "300579738",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_System_Character_Win_Giselle_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_System_Character_Win_Giselle_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2213127447",
+              "@Name": "Play_VOX_System_Character_Win_Giselle_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_System_Character_Win_Giselle_002",
+              "@GUID": "{31424E6B-985A-4329-ADEC-BFCDB5A9D6A2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.385708",
+              "@DurationMax": "4.385708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "781518068",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_System_Character_Win_Giselle_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_System_Character_Win_Giselle_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2213127446",
+              "@Name": "Play_VOX_System_Character_Win_Giselle_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Giselle\\Giselle\\New\\Play_VOX_System_Character_Win_Giselle_003",
+              "@GUID": "{F0CB0F41-12E3-45AC-8E00-310A22C0D825}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.900792",
+              "@DurationMax": "3.900792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "303446425",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Giselle\\VOX_System_Character_Win_Giselle_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Giselle\\VOX_System_Character_Win_Giselle_003_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

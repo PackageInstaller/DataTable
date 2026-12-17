@@ -1,0 +1,21 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGPlayerFormationTable",
+  "count": 2,
+  "rows": {
+    "Mid": {
+      "PlayersTrackIndex": [
+        1,
+        0,
+        2
+      ]
+    },
+    "Left": {
+      "PlayersTrackIndex": [
+        0,
+        1,
+        2
+      ]
+    }
+  }
+}

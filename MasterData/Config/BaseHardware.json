@@ -1,0 +1,14 @@
+{
+  "GPU_NVIDIA": {
+    "SuggestedDriverVersion": "\"581.57\"",
+    "+Blacklist": "(DriverVersion=\"<581.57\", Reason=\"These driver versions have known stability issues, please update to the latest driver\")"
+  },
+  "GPU_AMD": {
+    "SuggestedDriverVersion": "\"24.3.1\"",
+    "+Blacklist": "(DriverVersion=\"<2-19-2024\", Reason=\"Driver crashes creating PSOs\", RHI=\"D3D12\")"
+  },
+  "GPU_Intel": {
+    "SuggestedDriverVersion": "\"101.5333\"",
+    "+Blacklist": "(DriverVersion=\"<101.5333\", Reason=\"These driver versions have known stability issues and missing features\", RHI=\"D3D12\")"
+  }
+}

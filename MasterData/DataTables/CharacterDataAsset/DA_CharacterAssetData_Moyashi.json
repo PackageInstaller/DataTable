@@ -1,0 +1,695 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 120,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Moyashi.BP_Moyashi_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Moyashi_Display.BP_Moyashi_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Moyashi_Display.BP_Moyashi_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        25.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -151.0,
+        4.0,
+        -135.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "Drinks",
+      "Mesh": "/Game/SMG/Art/Env/MiniProps/Mesh/SK_Drinks_01.SK_Drinks_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "T11_Skill",
+      "Mesh": "/Game/SMG/Art/Character/Human/Moyashi/Weapon/SK_T11_Skill.SK_T11_Skill",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Saozhou",
+      "Mesh": "/Game/SMG/Art/Character/Human/Moyashi/Weapon/SK_Moyashi_Weapon.SK_Moyashi_Weapon",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::BattleAndLobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Cake",
+      "Mesh": "/Game/SMG/Art/Character/Human/Moyashi/Prop/SK_Moyashi_Cake.SK_Moyashi_Cake",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "CakeInBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/Moyashi/Prop/SK_Moyashi_Cake.SK_Moyashi_Cake",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "WP_Gun_R",
+      "RelativeTransform": {
+        "Rotation": [
+          -0.179407,
+          0.477156,
+          0.087131,
+          0.855888
+        ],
+        "Translation": [
+          0.0,
+          -3.0,
+          -4.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Mister",
+      "Mesh": "/Game/SMG/Art/Env/MiniProps/Mesh/SK_Mini_Mister_01.SK_Mini_Mister_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Phase",
+      "Mesh": "/Game/SMG/Art/Env/Lobby/Mesh/SK_Lobby_Phase_01.SK_Lobby_Phase_01",
+      "MeshVariants": [
+        "/Game/SMG/Art/Env/Lobby/Mesh/SK_Lobby_Phase_01.SK_Lobby_Phase_01",
+        "/Game/SMG/Art/Env/Lobby/Mesh/SK_Lobby_Phase_02.SK_Lobby_Phase_02",
+        "/Game/SMG/Art/Env/Lobby/Mesh/SK_Lobby_Phase_03.SK_Lobby_Phase_03"
+      ],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AS_Lobby_Moyashi_GotoWar_Face.AS_Lobby_Moyashi_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AS_Lobby_Moyashi_GotoWar_Cloth.AS_Lobby_Moyashi_GotoWar_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AS_Lobby_Moyashi_GotoWar_Weapon.AS_Lobby_Moyashi_GotoWar_Weapon"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AS_Lobby_Moyashi_GotoWar_Motor.AS_Lobby_Moyashi_GotoWar_Motor"
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Fire_01_Face.AS_Moyashi_Fire_01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Fire_01_Cloth.AS_Moyashi_Fire_01_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Fire_01_Weapon.AS_Moyashi_Fire_01_Weapon"
+      },
+      "NonMontageAnimSlot": "BasePose",
+      "NonMontageBlendInTime": 0.25,
+      "NonMontageBlendOutTime": 0.25,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Aiming_Face.AS_Moyashi_Aiming_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Aiming_Cloth.AS_Moyashi_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Aiming_Weapon.AS_Moyashi_Aiming_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_1_Face.AS_Moyashi_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_1_Cloth.AS_Moyashi_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_1_Weapon.AS_Moyashi_Reload_1_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_1_Face.AS_Moyashi_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_1_Cloth.AS_Moyashi_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_1_Weapon.AS_Moyashi_Reload_1_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AM_Moyashi_Preskill_Face.AM_Moyashi_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AM_Moyashi_Preskill_Cloth.AM_Moyashi_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AM_Moyashi_Preskill_Motor.AM_Moyashi_Preskill_Motor",
+        "Weapon": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AM_Moyashi_Preskill_Weapon.AM_Moyashi_Preskill_Weapon",
+        "CakeInBattle": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AM_Moyashi_Preskill_Cake.AM_Moyashi_Preskill_Cake"
+      },
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_2_Face.AS_Moyashi_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_2_Cloth.AS_Moyashi_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Reload_2_Weapon.AS_Moyashi_Reload_2_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "DriveShow": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_RidingShow_Face.AS_Moyashi_RidingShow_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_RidingShow_Cloth.AS_Moyashi_RidingShow_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AM_Moyashi_Dead_Face.AM_Moyashi_Dead_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AM_Moyashi_Dead_Cloth.AM_Moyashi_Dead_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Dead_Weapon.AS_Moyashi_Dead_Weapon",
+        "VehicleSP": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Dead_Motor.AS_Moyashi_Dead_Motor"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitTwitch": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_Hit_Cloth.AS_Moyashi_Hit_Cloth",
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_HitBack_Face.AS_Moyashi_HitBack_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_HitBack_Cloth.AS_Moyashi_HitBack_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_HitBack_Face.AS_Moyashi_HitBack_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_HitBack_Cloth.AS_Moyashi_HitBack_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_HitBack_Weapon1.AS_Moyashi_HitBack_Weapon1",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_HitBack_Motor_M.AS_Moyashi_HitBack_Motor_M"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Moyashi.LS_WaveEnd_HandKeyed_Sabbisu_Moyashi"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AS_Lobby_Moyashi_Formations_Face.AS_Lobby_Moyashi_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AS_Lobby_Moyashi_Formations_Cloth.AS_Lobby_Moyashi_Formations_Cloth"
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_CharacterSelect.LS_Moyashi_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_CharacterSelect_Face.AM_Moyashi_Lobby_CharacterSelect_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_CharacterSelect_Cloth.AM_Moyashi_Lobby_CharacterSelect_Cloth",
+      "AdditionalMeshAnim": {
+        "Drinks": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_CharacterSelect_Drinks.AM_Moyashi_Lobby_CharacterSelect_Drinks",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_CharacterSelect_Cake.AM_Moyashi_Lobby_CharacterSelect_Cake"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_1_3.LS_Moyashi_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Face.AM_Moyashi_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Cloth.AM_Moyashi_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Weapon.AM_Moyashi_Lobby_Overview_1_3_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Cake.AM_Moyashi_Lobby_Overview_1_3_Cake"
+      }
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_1_2.LS_Moyashi_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Face.AM_Moyashi_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Cloth.AM_Moyashi_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Weapon.AM_Moyashi_Lobby_Overview_1_2_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Cake.AM_Moyashi_Lobby_Overview_1_2_Cake"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_1_3.LS_Moyashi_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Face.AM_Moyashi_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Cloth.AM_Moyashi_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Weapon.AM_Moyashi_Lobby_Overview_1_3_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Cake.AM_Moyashi_Lobby_Overview_1_3_Cake"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_1_2.LS_Moyashi_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Face.AM_Moyashi_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Cloth.AM_Moyashi_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Weapon.AM_Moyashi_Lobby_Overview_1_2_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Cake.AM_Moyashi_Lobby_Overview_1_2_Cake"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_1_4.LS_Moyashi_Lobby_Overview_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_4_Face.AM_Moyashi_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_4_Cloth.AM_Moyashi_Lobby_Overview_1_4_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_4_Weapon.AM_Moyashi_Lobby_Overview_1_4_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_4_SK_Cake.AM_Moyashi_Lobby_Overview_1_4_SK_Cake"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_3_1.LS_Moyashi_Lobby_Overview_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_1_Face.AM_Moyashi_Lobby_Overview_3_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_1_Cloth.AM_Moyashi_Lobby_Overview_3_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_1_Cake.AM_Moyashi_Lobby_Overview_3_1_Cake",
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_1_Weapon.AM_Moyashi_Lobby_Overview_3_1_Weapon",
+        "T11_Skill": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_1_T11_Skill.AM_Moyashi_Lobby_Overview_3_1_T11_Skill"
+      }
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_3_2.LS_Moyashi_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_2_Face.AM_Moyashi_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_2_Cloth.AM_Moyashi_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_2_Weapon.AM_Moyashi_Lobby_Overview_3_2_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_2_Cake.AM_Moyashi_Lobby_Overview_3_2_Cake",
+        "T11_Skill": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_3_2_T11_Skill.AM_Moyashi_Lobby_Overview_3_2_T11_Skill"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_2_1.LS_Moyashi_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_1_Face.AM_Moyashi_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_1_Cloth.AM_Moyashi_Lobby_Overview_2_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_1_Cake.AM_Moyashi_Lobby_Overview_2_1_Cake"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_2_3.LS_Moyashi_Lobby_Overview_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_3_Face.AM_Moyashi_Lobby_Overview_2_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_3_Cloth.AM_Moyashi_Lobby_Overview_2_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_3_Weapon.AM_Moyashi_Lobby_Overview_2_3_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_3_Cake.AM_Moyashi_Lobby_Overview_2_3_Cake"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_1_Idle.LS_Moyashi_Lobby_Overview_1_Idle"
+      },
+      "AkVoiceID": "Play_VO_Character_Mehaya_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_Idle_Face.AM_Moyashi_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_Idle_Cloth.AM_Moyashi_Lobby_Overview_1_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_Idle_Cake.AM_Moyashi_Lobby_Overview_1_Idle_Cake"
+      }
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_2_1.LS_Moyashi_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_1_Face.AM_Moyashi_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_1_Cloth.AM_Moyashi_Lobby_Overview_2_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_2_1_Cake.AM_Moyashi_Lobby_Overview_2_1_Cake"
+      }
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_1_3.LS_Moyashi_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Face.AM_Moyashi_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Cloth.AM_Moyashi_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Weapon.AM_Moyashi_Lobby_Overview_1_3_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_3_Cake.AM_Moyashi_Lobby_Overview_1_3_Cake"
+      }
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_Lobby_Overview_1_2.LS_Moyashi_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Moyashi_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Face.AM_Moyashi_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Cloth.AM_Moyashi_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Saozhou": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Weapon.AM_Moyashi_Lobby_Overview_1_2_Weapon",
+        "Cake": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/AM_Moyashi_Lobby_Overview_1_2_Cake.AM_Moyashi_Lobby_Overview_1_2_Cake"
+      }
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Idle_Face.AS_Moyashi_Lobby_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Idle_Cloth.AS_Moyashi_Lobby_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Phase": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Accompany/AS_Moyashi_Lobby_Idle_Phase.AS_Moyashi_Lobby_Idle_Phase"
+      }
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        -0.0,
+        0.0,
+        -0.999048,
+        0.043619
+      ],
+      "Translation": [
+        193.99791,
+        33.000031,
+        141.0
+      ]
+    }
+  },
+  "CharaFavIdleAnimSets": {
+    "DefaultClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Mini_Moyashi2026_Idle_Cloth.AS_Mini_Moyashi2026_Idle_Cloth",
+    "Loop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_2_loop_Face.AS_Moyashi_Favor_Idle_2_loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_2_loop_Cloth.AS_Moyashi_Favor_Idle_2_loop_Cloth",
+      "NonMontageBlendOutTime": 0.2
+    },
+    "SpecialStart": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_2_Start_Face.AS_Moyashi_Favor_Idle_2_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_2_Start_Cloth.AS_Moyashi_Favor_Idle_2_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "T11_Skill": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_2_Start_T11_Skill.AS_Moyashi_Favor_Idle_2_Start_T11_Skill"
+      },
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageLoopCount": 1
+    },
+    "SpecialLoop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_Loop_Face.AS_Moyashi_Favor_Idle_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_Loop_Cloth.AS_Moyashi_Favor_Idle_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "T11_Skill": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_Loop_T11_Skill.AS_Moyashi_Favor_Idle_Loop_T11_Skill"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "SpecialEnd": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_2_End_Face.AS_Moyashi_Favor_Idle_2_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_2_End_Cloth.AS_Moyashi_Favor_Idle_2_End_Cloth",
+      "AdditionalMeshAnim": {
+        "T11_Skill": "/Game/SMG/Art/Mini/DLG/Dating/Moyashi_Dating/optimize/Favor_Idle/AS_Moyashi_Favor_Idle_2_End_T11_Skill.AS_Moyashi_Favor_Idle_2_End_T11_Skill"
+      },
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/Lobby/LS_Moyashi_LevelCompleteAnim.LS_Moyashi_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Moyashi/Animation/GaCha/AS_GaCha_Start_Moyashi_Cloth.AS_GaCha_Start_Moyashi_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Moyashi/Animation/GaCha/AS_GaCha_Start_Moyashi_Motor.AS_GaCha_Start_Moyashi_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T11/Model/SK_T11.SK_T11",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Moyashi/Animation/GaCha/LS_Moyashi_Gacha.LS_Moyashi_Gacha"
+    }
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_List_Moyashi.T_Hud_Card_Chara_List_Moyashi",
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara/T_Dynamic_GachaChara_Moyashi.T_Dynamic_GachaChara_Moyashi",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Moyashi.T_Dynamic_GachaChara_S_Moyashi"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Moyashi.T_Dynamic_CharaList_Moyashi",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Moyashi.T_Hud_Bubble_Head_Moyashi",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Moyashi.T_Dynamic_Chara_Loading_Moyashi",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Moyashi.T_Dynamic_CharaList_Moyashi",
+    "Card_SmallSkillIcon": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_07.T_HUD_Image_Cardsurface_07",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Moyashi_930.T_Hud_Card_Chara_Big_Moyashi_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Moyashi.T_Dynamic_Skill_Base_Moyashi",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Moyashi.T_Dynamic_Skill_Passive_Moyashi",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Moyashi.MI_HUD_RoleLine_Moyashi",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Yazao.T_Dynamic_CharaFav_Anecdote_Yazao",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Yazao_01.T_Dynamic_CharaFav_Anecdote_Yazao_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Mehaya.T_Dynamic_Chara_Name_Mehaya",
+    "CharaDatingEntryImg": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_Yazao.T_Dynamic_Dating_Role_Yazao",
+    "CharaDatingCityWalkImg": "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_Yazao.T_Dynamic_Activity_CityWalk_Role_Yazao",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Yazao.T_Illustration_Chara_Body_Yazao",
+      "RecordColor": [
+        0.206,
+        0.01,
+        -0.36,
+        1.0
+      ],
+      "AchieveColor": [
+        0.107,
+        0.232,
+        0.46,
+        1.055
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Yazao.T_Illustration_Chara_Motor_Yazao",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_ShuiPing.T_Dynamic_Chara_Constellation_ShuiPing"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role02.T_Chara_Skin_Role02"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.474429,
+      0.625,
+      0.436198,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.618055,
+      0.522009,
+      0.56885,
+      1.0
+    ]
+  },
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.742819,
+    -98.647789
+  ],
+  "OffsetLevelUpCamera": [
+    25.0,
+    0.0,
+    10.0
+  ],
+  "CharaFavLocation": [
+    -151.0,
+    4.0,
+    -135.0
+  ],
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1"
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Moyashi.SFX_System_Character_Moyashi"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Moyashi_Gacha_Click"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_Moyashi_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Moyashi"
+  }
+}

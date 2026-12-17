@@ -1,0 +1,891 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Haru.BP_Vehicle_Haru_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Haru_Display.BP_Vehicle_Haru_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Motorshow",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T05/Model/SK_T05.SK_T05",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "AdditionalMeshPivot",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Motorshow_Rabbit",
+      "Mesh": "/Game/SMG/Art/Character/Human/Haru/Weapon/SK_Rabbit.SK_Rabbit",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "AdditionalMeshPivot",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T05/Model/SK_T05_Ctrl.SK_T05_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T05/Model/SK_T05.SK_T05",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_03.MI_T0X_Tyre_03",
+        "/Game/SMG/Art/Vehicle/T0X/T05/Model/MI_T05_Main.MI_T05_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T05/Model/MI_T05_TR.MI_T05_Tr"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_whell_Low.NS_Haru_Vehicle_Show_whell_Low",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -1.4e-05,
+            180.0,
+            -180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_whell_Low.NS_Haru_Vehicle_Show_whell_Low",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_Light_Low_02.NS_Haru_Vehicle_Show_Light_Low_02",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            13.28,
+            -26.799999,
+            -15.8
+          ],
+          "RelativeRot": [
+            0.402059,
+            -60.671272,
+            0.12187
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_Light_Low_02.NS_Haru_Vehicle_Show_Light_Low_02",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            13.28,
+            -26.799999,
+            15.8
+          ],
+          "RelativeRot": [
+            0.402059,
+            -60.671272,
+            0.12187
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_tiezhi_Low_06.NS_Haru_Vehicle_Show_tiezhi_Low_06",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            34.73658,
+            -25.188665,
+            -13.22953
+          ],
+          "RelativeRot": [
+            0.0,
+            -25.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_light_RB_Low_06.NS_Haru_Vehicle_Show_light_RB_Low_06",
+          "SocketName": "R_outAcc",
+          "RelativeLoc": [
+            17.421886,
+            -5.619389,
+            -0.16639
+          ],
+          "RelativeRot": [
+            -24.995661,
+            -0.002326,
+            0.004138
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_light_RS_Low_06.NS_Haru_Vehicle_Show_light_RS_Low_06",
+          "SocketName": "R_inAcc",
+          "RelativeLoc": [
+            15.410016,
+            -5.034164,
+            -2.199326
+          ],
+          "RelativeRot": [
+            -14.993153,
+            0.004817,
+            0.201769
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_light_Low_04.NS_Haru_Vehicle_Show_light_Low_04",
+          "SocketName": "R_outAcc",
+          "RelativeLoc": [
+            -17.237822,
+            -0.609232,
+            0.857974
+          ],
+          "RelativeRot": [
+            12.145531,
+            174.920502,
+            -179.563156
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_light_Low_04.NS_Haru_Vehicle_Show_light_Low_04",
+          "SocketName": "R_inAcc",
+          "RelativeLoc": [
+            -18.41404,
+            -0.107758,
+            -4.202022
+          ],
+          "RelativeRot": [
+            2.971146,
+            176.96196,
+            4.337118
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_light_Low_04.NS_Haru_Vehicle_Show_light_Low_04",
+          "SocketName": "L_inAcc",
+          "RelativeLoc": [
+            18.413971,
+            -0.099995,
+            -4.229996
+          ],
+          "RelativeRot": [
+            2.97,
+            4.0,
+            -4.3
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_light_Low_04.NS_Haru_Vehicle_Show_light_Low_04",
+          "SocketName": "L_outAcc",
+          "RelativeLoc": [
+            17.082796,
+            -0.6987,
+            0.835305
+          ],
+          "RelativeRot": [
+            12.145,
+            12.0,
+            -176.494492
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_light_LB_Low_07.NS_Haru_Vehicle_Show_light_LB_Low_07",
+          "SocketName": "L_outAcc",
+          "RelativeLoc": [
+            -17.411575,
+            -5.559338,
+            -0.497531
+          ],
+          "RelativeRot": [
+            -24.99,
+            180.002213,
+            -0.002894
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_light_LS_Low_07.NS_Haru_Vehicle_Show_light_LS_Low_07",
+          "SocketName": "L_inAcc",
+          "RelativeLoc": [
+            -13.762659,
+            -5.030705,
+            -3.080162
+          ],
+          "RelativeRot": [
+            -17.71463,
+            180.001053,
+            -0.001192
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_Wing_Low_03.NS_Haru_Vehicle_Show_Wing_Low_03",
+          "SocketName": "L_ear",
+          "RelativeLoc": [
+            -32.098507,
+            1.946394,
+            14.531637
+          ],
+          "RelativeRot": [
+            49.98988,
+            110.002609,
+            10.009414
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced_Low/NS_Haru_Vehicle_Show_Wing_Low_03.NS_Haru_Vehicle_Show_Wing_Low_03",
+          "SocketName": "R_ear",
+          "RelativeLoc": [
+            30.616478,
+            -1.957111,
+            -12.657387
+          ],
+          "RelativeRot": [
+            80.000587,
+            130.006134,
+            -139.997986
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T05/Model/SK_T05_Ctrl.SK_T05_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T05/Model/SK_T05.SK_T05",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_03.MI_T0X_Tyre_03",
+        "/Game/SMG/Art/Vehicle/T0X/T05/Model/MI_T05_Main.MI_T05_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T05/Model/MI_T05_Doll.MI_T05_Doll",
+        "/Game/SMG/Art/Vehicle/T0X/T05/Model/MI_T05_TR.MI_T05_Tr"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_Wing_03.NS_Haru_Vehicle_Show_Wing_03",
+          "SocketName": "L_ear",
+          "RelativeLoc": [
+            -32.098507,
+            1.946394,
+            14.531637
+          ],
+          "RelativeRot": [
+            49.98988,
+            110.002609,
+            10.009414
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_Wing_03.NS_Haru_Vehicle_Show_Wing_03",
+          "SocketName": "R_ear",
+          "RelativeLoc": [
+            30.616478,
+            -1.957111,
+            -12.657387
+          ],
+          "RelativeRot": [
+            80.000587,
+            130.006134,
+            -139.997986
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_tiezhi_005.NS_Haru_Vehicle_Show_tiezhi_005",
+          "SocketName": "None",
+          "RelativeLoc": [
+            12.519135,
+            67.035568,
+            95.15554
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Show/NS_Haru_Vehicle_Show_whell.NS_Haru_Vehicle_Show_whell",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -1.4e-05,
+            180.0,
+            -180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Show/NS_Haru_Vehicle_Show_whell.NS_Haru_Vehicle_Show_whell",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light_RB_06.NS_Haru_Vehicle_Show_light_RB_06",
+          "SocketName": "R_outAcc",
+          "RelativeLoc": [
+            17.421886,
+            -5.619389,
+            -0.16639
+          ],
+          "RelativeRot": [
+            -24.995661,
+            -0.002326,
+            0.004138
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light_RS_06.NS_Haru_Vehicle_Show_light_RS_06",
+          "SocketName": "R_inAcc",
+          "RelativeLoc": [
+            15.410016,
+            -5.034164,
+            -2.199326
+          ],
+          "RelativeRot": [
+            -14.993153,
+            0.004817,
+            0.201769
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light.NS_Haru_Vehicle_Show_light",
+          "SocketName": "L_ear",
+          "RelativeLoc": [
+            -12.628828,
+            0.109057,
+            3.03294
+          ],
+          "RelativeRot": [
+            0.316197,
+            85.694366,
+            89.97905
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light.NS_Haru_Vehicle_Show_light",
+          "SocketName": "R_ear",
+          "RelativeLoc": [
+            13.003993,
+            -0.434148,
+            -3.295976
+          ],
+          "RelativeRot": [
+            0.317768,
+            91.288086,
+            -91.54425
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light_04.NS_Haru_Vehicle_Show_light_04",
+          "SocketName": "R_outAcc",
+          "RelativeLoc": [
+            -17.237822,
+            -0.609232,
+            0.857974
+          ],
+          "RelativeRot": [
+            12.145531,
+            174.920502,
+            -179.563156
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light_04.NS_Haru_Vehicle_Show_light_04",
+          "SocketName": "R_inAcc",
+          "RelativeLoc": [
+            -18.41404,
+            -0.107758,
+            -4.202022
+          ],
+          "RelativeRot": [
+            2.971146,
+            176.96196,
+            4.337118
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light_04.NS_Haru_Vehicle_Show_light_04",
+          "SocketName": "L_inAcc",
+          "RelativeLoc": [
+            18.413971,
+            -0.099995,
+            -4.229996
+          ],
+          "RelativeRot": [
+            2.97,
+            4.0,
+            -4.3
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light_04.NS_Haru_Vehicle_Show_light_04",
+          "SocketName": "L_outAcc",
+          "RelativeLoc": [
+            17.082796,
+            -0.6987,
+            0.835305
+          ],
+          "RelativeRot": [
+            12.145,
+            12.0,
+            -176.494492
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light_LB_07.NS_Haru_Vehicle_Show_light_LB_07",
+          "SocketName": "L_outAcc",
+          "RelativeLoc": [
+            -17.411575,
+            -5.559338,
+            -0.497531
+          ],
+          "RelativeRot": [
+            -24.99,
+            180.002213,
+            -0.002894
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_light_LS_07.NS_Haru_Vehicle_Show_light_LS_07",
+          "SocketName": "L_inAcc",
+          "RelativeLoc": [
+            -13.762659,
+            -5.030705,
+            -3.080162
+          ],
+          "RelativeRot": [
+            -17.71463,
+            180.001053,
+            -0.001192
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_Light_01.NS_Haru_Vehicle_Show_Light_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            29.024843,
+            -29.231287,
+            -0.003235
+          ],
+          "RelativeRot": [
+            90.0,
+            54.735622,
+            54.735626
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/NS_Resident/NS_Haru_JN_MotorShow_Sparke_01.NS_Haru_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            7.6e-05,
+            -98.625595,
+            26.019573
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_Light_05.NS_Haru_Vehicle_Show_Light_05",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -9.949383,
+            22.679203,
+            -17.672371
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_Light_05.NS_Haru_Vehicle_Show_Light_05",
+          "SocketName": "body",
+          "RelativeLoc": [
+            9.94,
+            22.679171,
+            -17.672295
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_tiezhi_06.NS_Haru_Vehicle_Show_tiezhi_06",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            34.73658,
+            -25.188665,
+            -13.22953
+          ],
+          "RelativeRot": [
+            0.0,
+            -25.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_Light_02.NS_Haru_Vehicle_Show_Light_02",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            13.28,
+            -26.799999,
+            -15.8
+          ],
+          "RelativeRot": [
+            0.402059,
+            -60.671272,
+            0.12187
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_Light_02.NS_Haru_Vehicle_Show_Light_02",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            13.28,
+            -26.799999,
+            15.8
+          ],
+          "RelativeRot": [
+            0.402059,
+            -60.671272,
+            0.12187
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Haru/Ns_Advanced/NS_Haru_Vehicle_Show_tiezhi_08.NS_Haru_Vehicle_Show_tiezhi_08",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -83.189774,
+            -15.120567,
+            -40.167419
+          ],
+          "RelativeRot": [
+            -66.690147,
+            -77.637238,
+            93.614487
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Motorshow_1_Montage.AM_Haru_Lobby_Motorshow_1_Montage",
+      "AdditionalMeshAnim": {
+        "Motorshow_Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Motorshow_Rabbit_Montage_1.AM_Haru_Lobby_Motorshow_Rabbit_Montage_1"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Motorshow_2_Montage.AM_Haru_Lobby_Motorshow_2_Montage",
+      "AdditionalMeshAnim": {
+        "Motorshow_Rabbit": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_Motorshow_Rabbit_Montage.AM_Haru_Lobby_Motorshow_Rabbit_Montage"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Haru/Animation/Lobby/AM_Haru_Lobby_MotorShow_SpecialIdle.AM_Haru_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Haru.SFX_System_Character_Haru"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.1e-05,
+      -0.213837,
+      -0.812275
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      -0.213799,
+      6.156158
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -22.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -50.0,
+    4.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Haru.T_Dynamic_Motor_Haru",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Haru.T_Dynamic_GachaMotor_S_Haru"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        3
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -100.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -30.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Haru_AllAttack_VFX.LS_Haru_AllAttack_VFX"
+}

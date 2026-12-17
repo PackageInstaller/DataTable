@@ -1,0 +1,1464 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2968736617",
+        "@GUID": "{FF810FD2-8987-41A9-8B82-817DECB1918E}",
+        "@Language": "SFX",
+        "@Hash": "1456865643",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\BNK_VO_Character_Jormungia_System",
+        "ShortName": "BNK_VO_Character_Jormungia_System",
+        "Path": "BNK_VO_Character_Jormungia_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3325031309",
+              "@Name": "Play_VO_Character_Jormungia_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Character_Change_01",
+              "@GUID": "{4DA07983-C9E7-4F52-8595-3AF89BD8C3F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3325031310",
+              "@Name": "Play_VO_Character_Jormungia_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Character_Change_02",
+              "@GUID": "{34B63709-8D5A-463E-8CD9-4EEC1812D20C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3325031311",
+              "@Name": "Play_VO_Character_Jormungia_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Character_Change_03",
+              "@GUID": "{EAB2EA42-19D8-46EC-BD22-AE5B75A8E4DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "877793997",
+              "@Name": "Play_VO_Character_Jormungia_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Character_get_B_Post",
+              "@GUID": "{80C92572-8EF0-4AE5-817E-82BBB3A310FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "761689554",
+              "@Name": "Play_VO_Character_Jormungia_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Character_get_B_Pre",
+              "@GUID": "{E949E377-9446-408D-94D4-CA60639948F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3262077417",
+              "@Name": "Play_VO_Character_Jormungia_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Character_Select_001",
+              "@GUID": "{1C96B070-90AC-40C7-8FAD-73779D080DEE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2056987554",
+              "@Name": "Play_VO_Character_Jormungia_System_Comp_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Comp_Inter01_001",
+              "@GUID": "{4421DA72-6B8C-49AB-AC4E-4CE7E8095496}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2056987553",
+              "@Name": "Play_VO_Character_Jormungia_System_Comp_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Comp_Inter01_002",
+              "@GUID": "{C35B39F0-D9AC-44EC-8D33-1AC318317D64}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2056987552",
+              "@Name": "Play_VO_Character_Jormungia_System_Comp_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Comp_Inter01_003",
+              "@GUID": "{15E6E0FB-5E66-46D0-B18D-1452711F8DCB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3573838868",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_CharacterBirthday",
+              "@GUID": "{B36237FB-6449-4B16-9BBA-A04313B6BD84}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2671596716",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Gift_001",
+              "@GUID": "{10F0580B-1A58-4CAE-90BF-2166FC700A86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2671596719",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Gift_002",
+              "@GUID": "{1EF35F2C-2582-49E7-AD0B-051DDFA92F91}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2671596718",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Gift_003",
+              "@GUID": "{5C128DB3-15EB-4B53-9250-EAFB2EB42F3B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2880145258",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_011",
+              "@GUID": "{885A6104-86A0-4286-B178-4B7FF3C04073}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2880145257",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_012",
+              "@GUID": "{B56DC9BB-1C8A-4C3E-B8F5-695FA29A30B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2880145256",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_013",
+              "@GUID": "{58EE3CC4-14C9-424F-93CE-2765F4178693}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2896922847",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_021",
+              "@GUID": "{E30E6053-9892-43C8-AA8A-604095EA461B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2896922844",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_022",
+              "@GUID": "{E82898A3-FC11-4304-857A-9FD7B76F0799}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2896922845",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_023",
+              "@GUID": "{CEFFDACD-729B-45C1-BAAB-C3D2B86E7547}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2913700528",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_031",
+              "@GUID": "{7E662AAD-B123-4F07-BA8D-57794A1F975C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2913700531",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_032",
+              "@GUID": "{0C6551DD-0461-4070-8D93-BCA24EF212D7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2913700530",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Greet_033",
+              "@GUID": "{9C43B76F-8867-49CD-A199-D2F1BF99FD1F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3002913591",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_011",
+              "@GUID": "{EB49D4BA-C91F-4B3E-B907-963A2AF9CBE1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3002913588",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_012",
+              "@GUID": "{7066AEE7-ED39-4102-9B83-915C9815969C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3002913589",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_013",
+              "@GUID": "{99094CF5-137E-4FAE-922C-F35AE808803C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3443621697",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_013_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_013_001",
+              "@GUID": "{7A08F089-C58E-48D6-8865-EA6E68C66CFE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3443621698",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_013_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_013_002",
+              "@GUID": "{A707F617-A4EA-42D4-9205-8468A0CE8D1B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2174534786",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_021_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_021_001",
+              "@GUID": "{45910158-8C6C-46FB-BA7D-E2AC6430A322}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2174534785",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_021_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_021_002",
+              "@GUID": "{BB0C69A8-0532-4345-B0C6-A9A04B229293}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2986135873",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_022",
+              "@GUID": "{91DE6318-D31E-4D1B-9D80-A26731C4DBDA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2986135872",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_023",
+              "@GUID": "{987B7C69-FF84-43CB-A422-4570239A9128}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2969358289",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_031",
+              "@GUID": "{465A88BB-4487-4F0F-9D44-270BCAC11295}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2969358290",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_032",
+              "@GUID": "{2B4A50EF-EF9D-47B3-9B58-15DB3D2A0CD9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2081247107",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_033_001",
+              "@GUID": "{01D51BC2-4BB4-4817-B914-20B01EBB321E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2081247104",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_Interact_033_002",
+              "@GUID": "{3DE7B84F-C725-4157-99C0-54B6C277A37C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2142354670",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_PlayerBirthday",
+              "@GUID": "{F03DF28A-6A8E-474D-A563-61F44D11110E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1512721024",
+              "@Name": "Play_VO_Character_Jormungia_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Favor_RiderGift_001",
+              "@GUID": "{B76493CB-774E-4068-977F-A84F2B9587E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1443028891",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR",
+              "@GUID": "{593A69F3-E65B-468F-A866-362538557700}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2290534261",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{681D1C4F-9864-4613-A77A-9F71A5A94FB1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2290534262",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{6D14358E-0302-4B01-85CE-CEAE8CF4A154}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2290534263",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{F26A7F39-38ED-4973-9ECD-5B5D852A9AF6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1963525976",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{6DCEB876-D717-41D4-8C19-BCEF334EBBC4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1963525979",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{E87EDAE3-79B8-4403-8EE3-ABABC0CF150F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1963525978",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{2362641F-FC31-4191-A01B-95C40FC16B70}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577879112",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Return_001",
+              "@GUID": "{F816314A-061A-4553-BB04-CFB090694C86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577879115",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Return_002",
+              "@GUID": "{CDBA4927-13CF-44A0-B5E9-80F373ADE1F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577879114",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_ASMR_Return_003",
+              "@GUID": "{798E537B-D70B-4280-85E9-461AA4BE9096}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "256188969",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_End_001",
+              "@GUID": "{D679C535-41DE-4912-81F2-A389E4A5BEAA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "256188970",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_End_002",
+              "@GUID": "{828750A4-E660-4EFE-93F2-8BF65CCDB7FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "256188971",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_End_003",
+              "@GUID": "{01A8B0E8-F7C8-4EFF-B291-8A8238CB9488}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1850162016",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_001",
+              "@GUID": "{4BBB622B-C387-493D-9EA3-06083DB00749}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1850162019",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_002",
+              "@GUID": "{2E8F209D-8FB4-41DD-A0E9-B584772CEC37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1850162018",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_003",
+              "@GUID": "{330E0FED-8079-49A3-85D0-DFD114539197}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2723288963",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_001",
+              "@GUID": "{CC3A177D-A409-401C-91B7-5EF38277AD0B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2723288960",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_002",
+              "@GUID": "{B4986255-25BB-4964-92F9-FBE8B305B16C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2723288961",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_003",
+              "@GUID": "{BDFF14B3-411D-473C-B45D-4BD42E534884}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2723288966",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_004",
+              "@GUID": "{4413455E-B241-48BA-861F-150C384C0533}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2723288967",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_005",
+              "@GUID": "{9EF73EE0-2A93-4E3D-9FE5-05FECDD01287}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2723288964",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_006",
+              "@GUID": "{7180D9DE-02DC-42C4-9B35-B20117021D01}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3454619292",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_001",
+              "@GUID": "{BB8E2982-0420-453E-A02F-F1DDFC35272F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3454619295",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_002",
+              "@GUID": "{FD28531E-6B29-41FA-9853-70D8573C7AC5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3454619294",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_003",
+              "@GUID": "{D308D4C9-03B6-464B-B94E-4BB9FF5A7D6B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3454619289",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_004",
+              "@GUID": "{88435EF4-8991-4393-B3C8-F9904F3AFEF2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3454619288",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_005",
+              "@GUID": "{8B8AA201-92C5-4524-AB17-2DFBB42B17CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3454619291",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_006",
+              "@GUID": "{407089E4-93C0-40E5-A633-CD977419906A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4190279420",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_001",
+              "@GUID": "{20DF1FEF-C47E-459E-BB97-98B1011EBE7F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4190279423",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_002",
+              "@GUID": "{3B34C76A-163E-4613-9E01-47FE7588D1BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4190279422",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_003",
+              "@GUID": "{58BD0591-AD38-4EFA-8AC9-7939811115D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2943870755",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_001",
+              "@GUID": "{A0A099D0-E7BC-407E-A483-CC09CA88179F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2943870752",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_002",
+              "@GUID": "{B40C37C9-4188-4656-9286-0E2E9868B74A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2943870753",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_003",
+              "@GUID": "{9ADC4E21-B752-41BD-9F20-AB92EB2B1F11}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3445376449",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_001",
+              "@GUID": "{F8F3A164-FFA6-41A1-8C4A-41FEEC506F90}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3445376450",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_002",
+              "@GUID": "{5FC21DAE-8DC6-4F42-B63C-6BFF38AAFDFC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3445376451",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_003",
+              "@GUID": "{61574E6A-C1E4-4ED1-9AAB-B7770FF176D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2660499782",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_001",
+              "@GUID": "{552D0673-D7C8-481D-A999-834741CA5A91}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2660499781",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_002",
+              "@GUID": "{89ADF88E-F0A0-4B1F-9A84-8B61D3F277E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2660499780",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_003",
+              "@GUID": "{38D54F1F-F060-42F0-9835-E5AF990D786E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2942198238",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Start_001",
+              "@GUID": "{91FC3536-65E5-49A1-B4CB-7DC2B1D40D84}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2942198237",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Start_002",
+              "@GUID": "{73E1BA96-5663-4A06-ADA3-C3D935DFC3BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2942198236",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Comp_Start_003",
+              "@GUID": "{6951733D-FDE3-4FDF-B6BD-059BDB7AB528}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2837750989",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Inter01_001",
+              "@GUID": "{4A54C73A-F8FA-4786-87B8-D090642DEC37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2837750990",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Inter01_002",
+              "@GUID": "{A3D34B7E-067A-452A-A823-F057722835F8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2837750991",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Inter01_003",
+              "@GUID": "{61B56BAF-F48C-4D1C-8B49-D84F729E84D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3867889195",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_001",
+              "@GUID": "{7BCDEA2A-A3EA-4C34-93DD-6380A6A36CA6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3867889192",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_002",
+              "@GUID": "{8AEB7202-77B9-48FE-91A0-D2EE108204A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3867889193",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_003",
+              "@GUID": "{2A2C17E4-643F-4293-B932-7EB03BA56C21}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "421758931",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{37E690C2-9B45-4286-A0B8-B83C239F6236}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1248631758",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{50C7825A-0BB6-426F-BBD9-C9E911BC8EBD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3358043545",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{B259E7A3-155D-43A7-91A4-DE91D35D92E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2773166598",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{74C49F4C-2639-41A5-82A2-A06D564EAE06}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "646058858",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_Date_001",
+              "@GUID": "{3A89384A-2E11-4762-8130-D69C44A51E3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "646058857",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_Date_002",
+              "@GUID": "{3481B3D4-9C82-4032-A84B-FA7CF66CA2D5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "646058856",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_Date_003",
+              "@GUID": "{24ECBD76-C270-4A03-A0F7-2A56E305A977}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "306796401",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{93ED7FA7-227D-445E-9FED-8C4EB34C550A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3715324261",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Promotion_001",
+              "@GUID": "{354170F7-9B27-451E-B4F7-8BFFE7703F54}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3715324262",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Promotion_002",
+              "@GUID": "{8DA0D896-B6F9-4952-A01A-5B40C2608C4E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3715324263",
+              "@Name": "Play_VO_Character_Jormungia_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_Lobby_Promotion_003",
+              "@GUID": "{DDD46BD7-1E46-4B91-9D2F-4C9CAD63D548}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132005",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_001",
+              "@GUID": "{94E25486-B0A0-4DC1-A83D-FE19A529B58D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132006",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_002",
+              "@GUID": "{E9C502C6-7082-4B21-AA19-9BF20ECCDA47}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132007",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_003",
+              "@GUID": "{2FDE413A-7EA6-4C6E-A33C-BBF421D61CAB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132000",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_004",
+              "@GUID": "{6CB56C67-9FFA-4B01-9C56-8A5F81FCEA87}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132001",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_005",
+              "@GUID": "{4EA8088D-692C-4645-B260-3D1741048080}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132002",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_006",
+              "@GUID": "{E31076A2-FB5B-459A-9529-757BA76F2637}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132003",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_007",
+              "@GUID": "{C1CA4743-F957-4DC6-AD02-1E26F21657B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132012",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_008",
+              "@GUID": "{ED6F1614-AF06-4711-80B9-ABC670E420A0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3933132013",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_009",
+              "@GUID": "{0F9B07C0-1057-4019-A054-787DE11DCB36}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3949909591",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_010",
+              "@GUID": "{57907FA1-7B20-4517-A553-CEB40FD381F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3949909590",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_011",
+              "@GUID": "{28EF4395-FE98-48F1-9C19-A2A0A06CACDB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3949909589",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_012",
+              "@GUID": "{9B31FCB1-53E4-45F3-8416-0EEFCD0554F6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3949909588",
+              "@Name": "Play_VO_Character_Jormungia_System_LoveWord_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Jormungia_System\\Play_VO_Character_Jormungia_System_LoveWord_013",
+              "@GUID": "{77938BAA-7099-4E24-ACA7-D0FD5A473E10}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3461850572",
+              "@Name": "VO_Character_Jormungia_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Character_Change_01\\VO_Character_Jormungia_System_Character_Change_01",
+              "@GUID": "{C67E1F0E-0E55-4481-8005-E7095B51AB46}"
+            },
+            {
+              "@Id": "3461850575",
+              "@Name": "VO_Character_Jormungia_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Character_Change_02\\VO_Character_Jormungia_System_Character_Change_02",
+              "@GUID": "{56977E3F-91A9-4FC7-8A3B-0A42B4A6F3BA}"
+            },
+            {
+              "@Id": "3461850574",
+              "@Name": "VO_Character_Jormungia_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Character_Change_03\\VO_Character_Jormungia_System_Character_Change_03",
+              "@GUID": "{05DC44D0-1F7C-4ECE-9C6B-A8663F35E011}"
+            },
+            {
+              "@Id": "3793049494",
+              "@Name": "VO_Character_Jormungia_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Character_get_B_Post\\VO_Character_Jormungia_System_Character_get_B_Post",
+              "@GUID": "{73B087C5-2EC8-4622-8226-26637284F603}"
+            },
+            {
+              "@Id": "4177288171",
+              "@Name": "VO_Character_Jormungia_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Character_get_B_Pre\\VO_Character_Jormungia_System_Character_get_B_Pre",
+              "@GUID": "{040608D0-F549-4901-A413-FD7855E7A0EB}"
+            },
+            {
+              "@Id": "3031099282",
+              "@Name": "VO_Character_Jormungia_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Character_Select_001\\VO_Character_Jormungia_System_Character_Select_001",
+              "@GUID": "{BBCA4A73-986D-4BEC-9B94-686CB9038A37}"
+            },
+            {
+              "@Id": "788909589",
+              "@Name": "VO_Character_Jormungia_System_Comp_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Comp_Inter01_001\\VO_Character_Jormungia_System_Comp_Inter01_001",
+              "@GUID": "{16EED242-3335-4E72-AD5E-84AD09024976}"
+            },
+            {
+              "@Id": "788909590",
+              "@Name": "VO_Character_Jormungia_System_Comp_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Comp_Inter01_002\\VO_Character_Jormungia_System_Comp_Inter01_002",
+              "@GUID": "{AEA705A8-362C-4CC6-8A20-E892124CF4B0}"
+            },
+            {
+              "@Id": "788909591",
+              "@Name": "VO_Character_Jormungia_System_Comp_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Comp_Inter01_003\\VO_Character_Jormungia_System_Comp_Inter01_003",
+              "@GUID": "{96EAB5D6-D3CA-42D2-ACE8-149EB336D477}"
+            },
+            {
+              "@Id": "3573012061",
+              "@Name": "VO_Character_Jormungia_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_CharacterBirthday\\VO_Character_Jormungia_System_Favor_CharacterBirthday",
+              "@GUID": "{7C024E88-F1FD-42E9-A0F2-B3532A57A086}"
+            },
+            {
+              "@Id": "1927303315",
+              "@Name": "VO_Character_Jormungia_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Gift_001\\VO_Character_Jormungia_System_Favor_Gift_001",
+              "@GUID": "{37A0BBF9-EFE7-4458-A173-EA438DC2770D}"
+            },
+            {
+              "@Id": "1927303312",
+              "@Name": "VO_Character_Jormungia_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Gift_002\\VO_Character_Jormungia_System_Favor_Gift_002",
+              "@GUID": "{CDAC52D0-092E-4D09-BCC6-A046EB905E86}"
+            },
+            {
+              "@Id": "1927303313",
+              "@Name": "VO_Character_Jormungia_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Gift_003\\VO_Character_Jormungia_System_Favor_Gift_003",
+              "@GUID": "{819DD2EC-A2BF-491D-95B2-F5AB168B63F7}"
+            },
+            {
+              "@Id": "3935648515",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_011\\VO_Character_Jormungia_System_Favor_Greet_011",
+              "@GUID": "{2DC0C104-0497-400E-A3E7-598DAF845FA3}"
+            },
+            {
+              "@Id": "3935648512",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_012\\VO_Character_Jormungia_System_Favor_Greet_012",
+              "@GUID": "{E8899E2F-6D54-43F6-923C-F1126C8B77A8}"
+            },
+            {
+              "@Id": "3935648513",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_013\\VO_Character_Jormungia_System_Favor_Greet_013",
+              "@GUID": "{E481EEF9-758F-4037-AD9B-FE080EB5BEFC}"
+            },
+            {
+              "@Id": "3918870958",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_021\\VO_Character_Jormungia_System_Favor_Greet_021",
+              "@GUID": "{D66361BB-B23E-4A5F-9B52-3BD1ED4F4FF9}"
+            },
+            {
+              "@Id": "3918870957",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_022\\VO_Character_Jormungia_System_Favor_Greet_022",
+              "@GUID": "{190F3BB0-16DF-4E3B-B9E3-07844F0B2B17}"
+            },
+            {
+              "@Id": "3918870956",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_023\\VO_Character_Jormungia_System_Favor_Greet_023",
+              "@GUID": "{1FFE7D56-2AE9-43DF-8B46-C2F45EF7F105}"
+            },
+            {
+              "@Id": "3902093373",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_031\\VO_Character_Jormungia_System_Favor_Greet_031",
+              "@GUID": "{A99D5F54-FE74-4D02-BC17-D338DDD05845}"
+            },
+            {
+              "@Id": "3902093374",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_032\\VO_Character_Jormungia_System_Favor_Greet_032",
+              "@GUID": "{24D5B6EE-CA1A-4BDB-ABF0-6C874E243530}"
+            },
+            {
+              "@Id": "3902093375",
+              "@Name": "VO_Character_Jormungia_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Greet_033\\VO_Character_Jormungia_System_Favor_Greet_033",
+              "@GUID": "{EB2BE3D9-6A6C-4DDA-8156-B14B8C96B9A9}"
+            },
+            {
+              "@Id": "490658680",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_011\\VO_Character_Jormungia_System_Favor_Interact_011",
+              "@GUID": "{E7C3ED39-723D-49F7-B560-D608B5B0946B}"
+            },
+            {
+              "@Id": "490658683",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_012\\VO_Character_Jormungia_System_Favor_Interact_012",
+              "@GUID": "{88CA3A6D-0E8F-49A7-B2DA-380D82A44097}"
+            },
+            {
+              "@Id": "490658682",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_013\\VO_Character_Jormungia_System_Favor_Interact_013",
+              "@GUID": "{69489D16-389C-4E14-9AF4-B6BF704B7F56}"
+            },
+            {
+              "@Id": "150979786",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_013_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_013_001\\VO_Character_Jormungia_System_Favor_Interact_013_001",
+              "@GUID": "{39FEDFE5-90A8-4734-8677-3DE8124890C5}"
+            },
+            {
+              "@Id": "150979785",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_013_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_013_002\\VO_Character_Jormungia_System_Favor_Interact_013_002",
+              "@GUID": "{EA902E27-C674-4D43-9051-D9A29AFEB9EA}"
+            },
+            {
+              "@Id": "656749301",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_021_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_021_001\\VO_Character_Jormungia_System_Favor_Interact_021_001",
+              "@GUID": "{DBE851C5-5B2B-4E92-AB3E-0BE90828A9B3}"
+            },
+            {
+              "@Id": "656749302",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_021_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_021_002\\VO_Character_Jormungia_System_Favor_Interact_021_002",
+              "@GUID": "{D5EC7A31-6543-4216-A908-5BA96FB979BA}"
+            },
+            {
+              "@Id": "440325794",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_022\\VO_Character_Jormungia_System_Favor_Interact_022",
+              "@GUID": "{C6132134-8719-44F0-8DBC-18CF6DE144FA}"
+            },
+            {
+              "@Id": "440325795",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_023\\VO_Character_Jormungia_System_Favor_Interact_023",
+              "@GUID": "{699F326C-95E4-4F78-BDFE-6F979167E72E}"
+            },
+            {
+              "@Id": "457103378",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_031\\VO_Character_Jormungia_System_Favor_Interact_031",
+              "@GUID": "{CA2C1AC2-36BC-4A7B-B8DF-79DF2DE5C054}"
+            },
+            {
+              "@Id": "457103377",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_032\\VO_Character_Jormungia_System_Favor_Interact_032",
+              "@GUID": "{5DD35CB8-53D1-4D93-8267-EFBA019F505D}"
+            },
+            {
+              "@Id": "2473011572",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_033_001\\VO_Character_Jormungia_System_Favor_Interact_033_001",
+              "@GUID": "{CECC6EDB-AECE-496F-A87D-5EFEFFD855FE}"
+            },
+            {
+              "@Id": "2473011575",
+              "@Name": "VO_Character_Jormungia_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_Interact_033_002\\VO_Character_Jormungia_System_Favor_Interact_033_002",
+              "@GUID": "{12A2FBD6-1E66-4827-899B-D7F5EAAD7A23}"
+            },
+            {
+              "@Id": "3042655061",
+              "@Name": "VO_Character_Jormungia_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_PlayerBirthday\\VO_Character_Jormungia_System_Favor_PlayerBirthday",
+              "@GUID": "{E20D0BAD-17DA-441B-A103-3A70A7CD3EE2}"
+            },
+            {
+              "@Id": "3497884465",
+              "@Name": "VO_Character_Jormungia_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Favor_RiderGift_001\\VO_Character_Jormungia_System_Favor_RiderGift_001",
+              "@GUID": "{D30EEF8C-057D-434D-A5B2-738F1ECC539B}"
+            },
+            {
+              "@Id": "115216520",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR\\VO_Character_Jormungia_System_Lobby_ASMR",
+              "@GUID": "{03046D5F-F5CF-44F0-B3A6-E95A7C1A98F3}"
+            },
+            {
+              "@Id": "4006889210",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Inter01_001\\VO_Character_Jormungia_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{A06A15BE-07DB-4168-BD13-92FB928B2AFD}"
+            },
+            {
+              "@Id": "4006889209",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Inter01_002\\VO_Character_Jormungia_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{B0C953F4-594D-4A0E-82E1-E3CB50D82BE9}"
+            },
+            {
+              "@Id": "4006889208",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Inter01_003\\VO_Character_Jormungia_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{3EB191C4-69BD-4F0B-8098-6A635C4EE6F7}"
+            },
+            {
+              "@Id": "2002379723",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Intro_001\\VO_Character_Jormungia_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{1C05492A-04C8-495D-AB38-972A52119BC1}"
+            },
+            {
+              "@Id": "2002379720",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Intro_002\\VO_Character_Jormungia_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{80EA8906-5456-447E-A9C0-DB43657FCFE9}"
+            },
+            {
+              "@Id": "2002379721",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Intro_003\\VO_Character_Jormungia_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{B5B24BF8-98B9-49BF-9798-BC8FC669129E}"
+            },
+            {
+              "@Id": "1516214449",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Return_001\\VO_Character_Jormungia_System_Lobby_ASMR_Return_001",
+              "@GUID": "{7065C330-297F-4001-B37E-72675DC3300B}"
+            },
+            {
+              "@Id": "1516214450",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Return_002\\VO_Character_Jormungia_System_Lobby_ASMR_Return_002",
+              "@GUID": "{7500CD98-58E6-4F3A-8CF1-9F5E06DEBB05}"
+            },
+            {
+              "@Id": "1516214451",
+              "@Name": "VO_Character_Jormungia_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_ASMR_Return_003\\VO_Character_Jormungia_System_Lobby_ASMR_Return_003",
+              "@GUID": "{3A8CF33F-31DE-4F8F-AFE2-CBD835493814}"
+            },
+            {
+              "@Id": "837696802",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_End_001\\VO_Character_Jormungia_System_Lobby_Comp_End_001",
+              "@GUID": "{87E3F94E-CBDF-4AD9-BE5E-EEB1429ED82D}"
+            },
+            {
+              "@Id": "837696801",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_End_002\\VO_Character_Jormungia_System_Lobby_Comp_End_002",
+              "@GUID": "{67D3ED80-2F06-4B53-955D-E8053CC24B74}"
+            },
+            {
+              "@Id": "837696800",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_End_003\\VO_Character_Jormungia_System_Lobby_Comp_End_003",
+              "@GUID": "{E67537C3-DCB6-4B59-B9F5-D7D818AE01FE}"
+            },
+            {
+              "@Id": "838776179",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_001\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_001",
+              "@GUID": "{FE833419-8CC6-4366-BC3B-521BE93A25C2}"
+            },
+            {
+              "@Id": "838776176",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_002\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_002",
+              "@GUID": "{4A202DE1-8083-4A34-8FF9-42C48496099B}"
+            },
+            {
+              "@Id": "838776177",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_003\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Confirm_003",
+              "@GUID": "{89831565-26FA-4B0B-A3FA-195F5B69FD25}"
+            },
+            {
+              "@Id": "3886468752",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_001\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_001",
+              "@GUID": "{49D3A8BA-2E87-4CB9-8D4D-43A1F571A515}"
+            },
+            {
+              "@Id": "3886468755",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_002\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_002",
+              "@GUID": "{5962B4EF-F5CC-493C-9064-3A10B059CCC4}"
+            },
+            {
+              "@Id": "3886468754",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_003\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_003",
+              "@GUID": "{C7D7E9D1-6617-42E7-BD0D-9377393B22C9}"
+            },
+            {
+              "@Id": "3886468757",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_004\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_004",
+              "@GUID": "{7B9C1B09-0524-47CF-8A47-E2F7B2EA4CFF}"
+            },
+            {
+              "@Id": "3886468756",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_005\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_005",
+              "@GUID": "{28BA5182-B906-419A-9C80-CCD15D7B25C8}"
+            },
+            {
+              "@Id": "3886468759",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_006\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_End_006",
+              "@GUID": "{AE966C4C-AD95-442A-A570-06DC7BD6160C}"
+            },
+            {
+              "@Id": "1767543759",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_001\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_001",
+              "@GUID": "{EF4F32B7-C18C-4376-9EA9-8A767E269146}"
+            },
+            {
+              "@Id": "1767543756",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_002\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_002",
+              "@GUID": "{D2FBBD8E-52A8-4D13-9DCF-F00E5607C301}"
+            },
+            {
+              "@Id": "1767543757",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_003\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_003",
+              "@GUID": "{E27B932B-C1E6-41A4-AA4B-CD555A584A90}"
+            },
+            {
+              "@Id": "1767543754",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_004\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_004",
+              "@GUID": "{63354D0F-404E-45B5-BCCB-4ECC83C23FBB}"
+            },
+            {
+              "@Id": "1767543755",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_005\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_005",
+              "@GUID": "{02F8DD0F-BE1F-49EC-9AEF-B0F22B28D4CF}"
+            },
+            {
+              "@Id": "1767543752",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_006\\VO_Character_Jormungia_System_Lobby_Comp_Inter01_Start_006",
+              "@GUID": "{0E28351F-65A6-433D-9605-02859485C238}"
+            },
+            {
+              "@Id": "729447047",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_001\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_001",
+              "@GUID": "{A0B2878A-A92A-4D8C-8028-17BC9E54F705}"
+            },
+            {
+              "@Id": "729447044",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_002\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_002",
+              "@GUID": "{DC8F12A7-A700-40AA-AD9F-E265C15E8337}"
+            },
+            {
+              "@Id": "729447045",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_003\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_End_003",
+              "@GUID": "{DE97D982-BD86-42D0-844F-77B85FBB8D78}"
+            },
+            {
+              "@Id": "1326354552",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_001\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_001",
+              "@GUID": "{1B910D34-5393-4C46-A967-2D67D5357AF3}"
+            },
+            {
+              "@Id": "1326354555",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_002\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_002",
+              "@GUID": "{77B5E658-5B9B-43CE-84AA-7D1CF3497EC7}"
+            },
+            {
+              "@Id": "1326354554",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_003\\VO_Character_Jormungia_System_Lobby_Comp_Inter02_Start_003",
+              "@GUID": "{D86C74D6-F3A2-4BA0-AF29-03CD2CDCC356}"
+            },
+            {
+              "@Id": "1943908674",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_001\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_001",
+              "@GUID": "{B14F2F41-FB40-4903-B193-BFD4676D12CD}"
+            },
+            {
+              "@Id": "1943908673",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_002\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_002",
+              "@GUID": "{7FEDBC47-F348-4529-81A3-76D93B69E48F}"
+            },
+            {
+              "@Id": "1943908672",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_003\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_End_003",
+              "@GUID": "{B907E2E7-72E1-4703-A0C9-67C69D78EFDB}"
+            },
+            {
+              "@Id": "3165704949",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_001\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_001",
+              "@GUID": "{29828B4A-68A2-4F7E-9F75-3C63C244B926}"
+            },
+            {
+              "@Id": "3165704950",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_002\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_002",
+              "@GUID": "{E7C5A584-D24E-4BC1-B0CA-D6E12FF1A771}"
+            },
+            {
+              "@Id": "3165704951",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_003\\VO_Character_Jormungia_System_Lobby_Comp_Inter03_Start_003",
+              "@GUID": "{047493B0-E141-4062-8DC8-1CCCF80A340B}"
+            },
+            {
+              "@Id": "1725716693",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Start_001\\VO_Character_Jormungia_System_Lobby_Comp_Start_001",
+              "@GUID": "{578F31CA-4F30-47A8-9E5F-2C2E182FCDD5}"
+            },
+            {
+              "@Id": "1725716694",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Start_002\\VO_Character_Jormungia_System_Lobby_Comp_Start_002",
+              "@GUID": "{FA2D3A39-851C-42F8-84BE-04EECBADA6ED}"
+            },
+            {
+              "@Id": "1725716695",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Comp_Start_003\\VO_Character_Jormungia_System_Lobby_Comp_Start_003",
+              "@GUID": "{EDD89EB6-68F6-4F90-B9D9-0B4A54361DE8}"
+            },
+            {
+              "@Id": "1627358328",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Inter01_001\\VO_Character_Jormungia_System_Lobby_Inter01_001",
+              "@GUID": "{A3DF16BB-2CBA-4F4D-89B2-2189FD821614}"
+            },
+            {
+              "@Id": "1627358331",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Inter01_002\\VO_Character_Jormungia_System_Lobby_Inter01_002",
+              "@GUID": "{2AD98179-BCC1-43BC-A141-AFEC78D7527C}"
+            },
+            {
+              "@Id": "1627358330",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Inter01_003\\VO_Character_Jormungia_System_Lobby_Inter01_003",
+              "@GUID": "{6897622A-DBC8-44A9-8849-6C5A07BDE0C2}"
+            },
+            {
+              "@Id": "558568028",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_001\\VO_Character_Jormungia_System_Lobby_Invitation_001",
+              "@GUID": "{FA388CD9-2DCD-4AB1-8815-4602E4A0A4BB}"
+            },
+            {
+              "@Id": "558568031",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_002\\VO_Character_Jormungia_System_Lobby_Invitation_002",
+              "@GUID": "{BF56090D-E28F-4035-A429-03B04AA20034}"
+            },
+            {
+              "@Id": "558568030",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_003\\VO_Character_Jormungia_System_Lobby_Invitation_003",
+              "@GUID": "{C9917282-1551-4073-A0AE-289CE8945F6E}"
+            },
+            {
+              "@Id": "3589625814",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_Comp_001\\VO_Character_Jormungia_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{DE404DA6-AE32-405F-BE7D-B60C8EA26986}"
+            },
+            {
+              "@Id": "2857064309",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Jormungia_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{92751D0A-AB8F-4CB6-A3A1-2562B262A614}"
+            },
+            {
+              "@Id": "1999061194",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Jormungia_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{E50811FA-D92C-4A3A-BBC6-29A3252E6AAF}"
+            },
+            {
+              "@Id": "679827941",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Jormungia_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{AD5A536A-EB42-4E76-9071-DF2A1D22A41B}"
+            },
+            {
+              "@Id": "1706998259",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_Date_001\\VO_Character_Jormungia_System_Lobby_Invitation_Date_001",
+              "@GUID": "{94ABFC48-C396-42D5-BE07-4496A935DADA}"
+            },
+            {
+              "@Id": "1706998256",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_Date_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_Date_002\\VO_Character_Jormungia_System_Lobby_Invitation_Date_002",
+              "@GUID": "{66026867-194A-4231-9685-77AF027AD8F8}"
+            },
+            {
+              "@Id": "1706998257",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_Date_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_Date_003\\VO_Character_Jormungia_System_Lobby_Invitation_Date_003",
+              "@GUID": "{7571038E-C3F7-4E48-A99D-4FDC38E71808}"
+            },
+            {
+              "@Id": "1990790326",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Invitation_Greet_001\\VO_Character_Jormungia_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{08FA4388-E655-4925-9942-1C7401AF0305}"
+            },
+            {
+              "@Id": "1888746496",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Promotion_001\\VO_Character_Jormungia_System_Lobby_Promotion_001",
+              "@GUID": "{665D0549-3A2C-4BFD-9E9C-46DF45FFB531}"
+            },
+            {
+              "@Id": "1888746499",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Promotion_002\\VO_Character_Jormungia_System_Lobby_Promotion_002",
+              "@GUID": "{1B6492B5-F810-4D99-8A81-36F84306F9CD}"
+            },
+            {
+              "@Id": "1888746498",
+              "@Name": "VO_Character_Jormungia_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_Lobby_Promotion_003\\VO_Character_Jormungia_System_Lobby_Promotion_003",
+              "@GUID": "{52B2D1B5-37B5-4D8A-BDBC-ECF1B00851F4}"
+            },
+            {
+              "@Id": "2072066746",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_001\\VO_Character_Jormungia_System_LoveWord_001",
+              "@GUID": "{0043F7CF-27B1-4E13-B89C-60D62DB7CB9A}"
+            },
+            {
+              "@Id": "2072066745",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_002\\VO_Character_Jormungia_System_LoveWord_002",
+              "@GUID": "{123C881C-BADC-47D7-A530-AC659D042D3E}"
+            },
+            {
+              "@Id": "2072066744",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_003\\VO_Character_Jormungia_System_LoveWord_003",
+              "@GUID": "{49E183D0-D733-4BEF-BA6A-A4491C4104AC}"
+            },
+            {
+              "@Id": "2072066751",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_004\\VO_Character_Jormungia_System_LoveWord_004",
+              "@GUID": "{2F7C4B91-36BA-46C7-9627-C6F08D60900B}"
+            },
+            {
+              "@Id": "2072066750",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_005\\VO_Character_Jormungia_System_LoveWord_005",
+              "@GUID": "{23CFD06D-A172-4E1D-B198-583C1B114EB9}"
+            },
+            {
+              "@Id": "2072066749",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_006\\VO_Character_Jormungia_System_LoveWord_006",
+              "@GUID": "{60D70AD9-2193-4FA9-86BF-E00D7C0A13CB}"
+            },
+            {
+              "@Id": "2072066748",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_007\\VO_Character_Jormungia_System_LoveWord_007",
+              "@GUID": "{C7B2B577-79D3-4BA4-9EC3-1C56A13D3B02}"
+            },
+            {
+              "@Id": "2072066739",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_008\\VO_Character_Jormungia_System_LoveWord_008",
+              "@GUID": "{F174002C-BED6-4551-A611-34EDFA6B84E7}"
+            },
+            {
+              "@Id": "2072066738",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_009\\VO_Character_Jormungia_System_LoveWord_009",
+              "@GUID": "{DB26AAD6-534F-40E1-9AF8-007FEF701907}"
+            },
+            {
+              "@Id": "2055289032",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_010\\VO_Character_Jormungia_System_LoveWord_010",
+              "@GUID": "{D590B002-2C1B-4043-AD9F-CE20494D265F}"
+            },
+            {
+              "@Id": "2055289033",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_011\\VO_Character_Jormungia_System_LoveWord_011",
+              "@GUID": "{930CF7B8-3F74-4BBB-A6B1-3924A45D9937}"
+            },
+            {
+              "@Id": "2055289034",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_012\\VO_Character_Jormungia_System_LoveWord_012",
+              "@GUID": "{19CE442F-28EF-4A53-86A2-4DBD2BF5DF06}"
+            },
+            {
+              "@Id": "2055289035",
+              "@Name": "VO_Character_Jormungia_System_LoveWord_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System\\VO_Character_Jormungia_System_LoveWord_013\\VO_Character_Jormungia_System_LoveWord_013",
+              "@GUID": "{F16FDC4D-CDD1-4C9E-A151-20EA6E599FB6}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Jormungia_Low.BP_Vehicle_Jormungia_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Jormungia_Low_Display.BP_Vehicle_Jormungia_Low_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T19/Model/SK_T19_Ctrl.SK_T19_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T19/Model/SK_T19_Classic.SK_T19_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Classic_Main_01.MI_T19_Classic_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Classic_Main_02.MI_T19_Classic_Main_02",
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Tr.MI_T19_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_07.MI_T0X_Tyre_07"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Lobby/AM_Jormungia_Lobby_Motorshow_Classic.AM_Jormungia_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Lobby/AM_Jormungia_Lobby_Motorshow_Classic.AM_Jormungia_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.890621,
+      -23.206367
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.890659,
+      4.230675
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -40.0,
+    -4.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Jormungia_Low.T_Dynamic_Motor_Jormungia_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Jormungia_Low.T_Dynamic_GachaMotor_S_Jormungia_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -20.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Jormaungia_All_Attack_Vfx.LS_Jormaungia_All_Attack_Vfx"
+}

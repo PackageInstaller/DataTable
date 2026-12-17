@@ -1,0 +1,240 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGTargetPickerPriorityUnitConfig",
+  "count": 8,
+  "rows": {
+    "Default": {
+      "WeakPointPriority": 1.0,
+      "ResistancePriority": 1.0,
+      "BPBreakPriority": 1.0,
+      "BPBrokenPriority": 1.0,
+      "KillPriority": 1.0,
+      "BuffPriorities": [],
+      "TagPriorities": [],
+      "OwnerBuffPriorities": [
+        {
+          "BuffID": {
+            "ID": 114108
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        }
+      ],
+      "OwnerTagPriorities": []
+    },
+    "HealRule": {
+      "WeakPointPriority": 5.0,
+      "ResistancePriority": 1.0,
+      "BPBreakPriority": 5.0,
+      "BPBrokenPriority": -2.0,
+      "KillPriority": 5.0,
+      "BuffPriorities": [],
+      "TagPriorities": [],
+      "OwnerBuffPriorities": [
+        {
+          "BuffID": {
+            "ID": 1141081
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 114108
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 1141083
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        }
+      ],
+      "OwnerTagPriorities": []
+    },
+    "DamageRule": {
+      "WeakPointPriority": 5.0,
+      "ResistancePriority": 3.0,
+      "BPBreakPriority": 5.0,
+      "BPBrokenPriority": 8.0,
+      "KillPriority": 5.0,
+      "BuffPriorities": [],
+      "TagPriorities": [],
+      "OwnerBuffPriorities": [
+        {
+          "BuffID": {
+            "ID": 1141081
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 114108
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 1141083
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        }
+      ],
+      "OwnerTagPriorities": []
+    },
+    "BuffRule": {
+      "WeakPointPriority": 5.0,
+      "ResistancePriority": 1.0,
+      "BPBreakPriority": 6.0,
+      "BPBrokenPriority": -2.0,
+      "KillPriority": 5.0,
+      "BuffPriorities": [],
+      "TagPriorities": [],
+      "OwnerBuffPriorities": [
+        {
+          "BuffID": {
+            "ID": 1141081
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 114108
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 1141083
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        }
+      ],
+      "OwnerTagPriorities": []
+    },
+    "PureHealRule": {
+      "WeakPointPriority": 0.0,
+      "ResistancePriority": 0.0,
+      "BPBreakPriority": 0.0,
+      "BPBrokenPriority": 0.0,
+      "KillPriority": 0.0,
+      "BuffPriorities": [],
+      "TagPriorities": [],
+      "OwnerBuffPriorities": [],
+      "OwnerTagPriorities": []
+    },
+    "RIYUKO": {
+      "WeakPointPriority": 5.0,
+      "ResistancePriority": 1.0,
+      "BPBreakPriority": 6.0,
+      "BPBrokenPriority": -2.0,
+      "KillPriority": 5.0,
+      "BuffPriorities": [],
+      "TagPriorities": [
+        {
+          "Tag": "TagName",
+          "DefaultPriority": 0.0
+        }
+      ],
+      "OwnerBuffPriorities": [
+        {
+          "BuffID": {
+            "ID": 1141081
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 114108
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 1141083
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        }
+      ],
+      "OwnerTagPriorities": []
+    },
+    "RIYUKO_ultra": {
+      "WeakPointPriority": 5.0,
+      "ResistancePriority": 1.0,
+      "BPBreakPriority": 6.0,
+      "BPBrokenPriority": -2.0,
+      "KillPriority": 5.0,
+      "BuffPriorities": [],
+      "TagPriorities": [],
+      "OwnerBuffPriorities": [
+        {
+          "BuffID": {
+            "ID": 1141081
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 114108
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 1141083
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        }
+      ],
+      "OwnerTagPriorities": []
+    },
+    "MonsterCard": {
+      "WeakPointPriority": 5.0,
+      "ResistancePriority": 3.0,
+      "BPBreakPriority": 5.0,
+      "BPBrokenPriority": 5.0,
+      "KillPriority": 5.0,
+      "BuffPriorities": [],
+      "TagPriorities": [],
+      "OwnerBuffPriorities": [
+        {
+          "BuffID": {
+            "ID": 1141081
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 114108
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        },
+        {
+          "BuffID": {
+            "ID": 1141083
+          },
+          "DefaultPriority": 0.0,
+          "ResistancePriority": -1.0
+        }
+      ],
+      "OwnerTagPriorities": []
+    }
+  }
+}

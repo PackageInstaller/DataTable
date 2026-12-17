@@ -1,0 +1,242 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1284242730",
+        "@GUID": "{8BEDC85E-6C2D-4A87-B6C1-CDE539CBEDBE}",
+        "@Language": "SFX",
+        "@Hash": "3760468017",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\BNK_VO_Character_MoyashiSP_System",
+        "ShortName": "BNK_VO_Character_MoyashiSP_System",
+        "Path": "BNK_VO_Character_MoyashiSP_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "341667352",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{78795FB0-E946-4599-8181-5BE43CCA527D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "341667355",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{E44B3863-5E89-4DC5-A214-F1C3FEDB9ABA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "341667354",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{3FD132BD-A185-4F49-A0A9-63916FF06B30}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2080401717",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{83A3EF73-BB83-4AF4-AFE9-91EDC4CCDC11}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2080401718",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{78BDA5E5-E8D0-4788-9DFA-23338BA84A21}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2080401719",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{1683DE3F-882F-41FD-8716-32D5C24984D4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1009886045",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Narration_Ending",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Narration_Ending",
+              "@GUID": "{68D99D9E-D053-4E69-868C-BD97A45E3B2A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "361022047",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Return_001",
+              "@GUID": "{D8D333CD-72AC-4893-AA88-F59332B3E5E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "361022044",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Return_002",
+              "@GUID": "{BFED5288-0F66-466B-954D-2D25A69EE3FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "361022045",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_ASMR_Return_003",
+              "@GUID": "{2F4B386C-D1E0-4263-88A3-16110E37F74E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1190042254",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_Invitation_001",
+              "@GUID": "{83DE6C00-20FA-454A-B7CA-4E5D16433D80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1190042253",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_Invitation_002",
+              "@GUID": "{BE6DF18D-CE6D-4D6A-89FF-61C71EDAC456}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1190042252",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_Invitation_003",
+              "@GUID": "{74B053D0-3CCC-4BD1-B172-5433A024A412}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1131065682",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_Promotion_001",
+              "@GUID": "{52258574-3E35-4B7E-88E1-45E71E6414E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1131065681",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_Promotion_002",
+              "@GUID": "{8CEC8D0C-0F75-48D1-943D-E3230F0914B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1131065680",
+              "@Name": "Play_VO_Character_MoyashiSP_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_MoyashiSP_System\\Play_VO_Character_MoyashiSP_System_Lobby_Promotion_003",
+              "@GUID": "{4DB504EB-40F4-4FC5-A625-2B6D7F286890}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1337872703",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_001\\VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{EF8D40B0-668F-44C4-B2BD-57C75EB1CC00}"
+            },
+            {
+              "@Id": "1337872700",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_002\\VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{1D42F87B-E536-49F6-A556-8024F01B9DC8}"
+            },
+            {
+              "@Id": "1337872701",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_003\\VO_Character_MoyashiSP_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{C9506867-57AC-457D-963E-FF8E3DB2CD6B}"
+            },
+            {
+              "@Id": "2731711110",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_001\\VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{66D33DDA-10AE-49B6-AA2E-2EEBEC25B43F}"
+            },
+            {
+              "@Id": "2731711109",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_002\\VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{0D2FCC21-A95F-406C-BF24-67AA95E1610C}"
+            },
+            {
+              "@Id": "2731711108",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_003\\VO_Character_MoyashiSP_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{04E0DED3-E16D-4BEA-A86C-4F663AE2243D}"
+            },
+            {
+              "@Id": "2411631628",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Narration_Ending",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Narration_Ending\\VO_Character_MoyashiSP_System_Lobby_ASMR_Narration_Ending",
+              "@GUID": "{6B6F1FED-0ABD-47E4-8D47-91534A94ACD6}"
+            },
+            {
+              "@Id": "96584234",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Return_001\\VO_Character_MoyashiSP_System_Lobby_ASMR_Return_001",
+              "@GUID": "{CFB48B9C-5826-4CC9-9FDC-365524AA0CC0}"
+            },
+            {
+              "@Id": "96584233",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Return_002\\VO_Character_MoyashiSP_System_Lobby_ASMR_Return_002",
+              "@GUID": "{705ADB76-D251-49E2-83B8-A3DE4CD4FB4D}"
+            },
+            {
+              "@Id": "96584232",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_ASMR_Return_003\\VO_Character_MoyashiSP_System_Lobby_ASMR_Return_003",
+              "@GUID": "{A0A1EAAA-5468-49AD-A57B-4D9A947868E2}"
+            },
+            {
+              "@Id": "2825449921",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_Invitation_001\\VO_Character_MoyashiSP_System_Lobby_Invitation_001",
+              "@GUID": "{CC6CA724-6862-4965-9702-9143EABF02CF}"
+            },
+            {
+              "@Id": "2825449922",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_Invitation_002\\VO_Character_MoyashiSP_System_Lobby_Invitation_002",
+              "@GUID": "{D0B80CE9-17BD-4B80-81DA-3BF004E0A2CF}"
+            },
+            {
+              "@Id": "2825449923",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_Invitation_003\\VO_Character_MoyashiSP_System_Lobby_Invitation_003",
+              "@GUID": "{915C25F2-E8E2-4ACF-AC5B-9A75589FBD5A}"
+            },
+            {
+              "@Id": "3394560507",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_Promotion_001\\VO_Character_MoyashiSP_System_Lobby_Promotion_001",
+              "@GUID": "{8A3DE29F-ED6E-4A73-B892-820F3A6636E3}"
+            },
+            {
+              "@Id": "3394560504",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_Promotion_002\\VO_Character_MoyashiSP_System_Lobby_Promotion_002",
+              "@GUID": "{EDC14986-12AD-4C59-8572-CD2DD5657DC3}"
+            },
+            {
+              "@Id": "3394560505",
+              "@Name": "VO_Character_MoyashiSP_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System\\VO_Character_MoyashiSP_System_Lobby_Promotion_003\\VO_Character_MoyashiSP_System_Lobby_Promotion_003",
+              "@GUID": "{F30BBCA1-C660-4B12-886A-A84CC4090391}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

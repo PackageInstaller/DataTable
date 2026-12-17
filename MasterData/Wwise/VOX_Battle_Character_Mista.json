@@ -1,0 +1,1030 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1929459552",
+        "@GUID": "{4FC09ACD-2FD6-4324-9F22-AE3E1F3FD3D3}",
+        "@Language": "Japanese",
+        "@Hash": "2516236990",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista",
+        "ShortName": "VOX_Battle_Character_Mista",
+        "Path": "Japanese\\VOX_Battle_Character_Mista.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2625763081",
+              "@Name": "Play_VOX_Battle_Character_Mista_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Birth",
+              "@GUID": "{2CF353D0-475E-4FEE-819D-7B21A607D07E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.052688",
+              "@DurationMax": "4.565562",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "620987080",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "699758748",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "636072237",
+              "@Name": "Play_VOX_Battle_Character_Mista_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Birth_001",
+              "@GUID": "{1AEFD38C-1AC7-4FC5-8A57-FB15111BB9CB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.552688",
+              "@DurationMax": "1.552688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "699758748",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "636072238",
+              "@Name": "Play_VOX_Battle_Character_Mista_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Birth_002",
+              "@GUID": "{D30C92EE-50DA-45A5-BCC0-B81FF6CA6BFC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.065562",
+              "@DurationMax": "3.065562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "620987080",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4067005081",
+              "@Name": "Play_VOX_Battle_Character_Mista_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\CP\\Play_VOX_Battle_Character_Mista_Birth_CP_001",
+              "@GUID": "{01DD87A0-AA9D-46BC-85B3-DE5F2FE159E3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.033438",
+              "@DurationMax": "4.033438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "473988499",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4067005082",
+              "@Name": "Play_VOX_Battle_Character_Mista_Birth_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\CP\\Play_VOX_Battle_Character_Mista_Birth_CP_002",
+              "@GUID": "{EA462A2F-C2AE-423C-9713-E8F1B2E3589B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.424625",
+              "@DurationMax": "3.424625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "402036860",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3140286068",
+              "@Name": "Play_VOX_Battle_Character_Mista_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\CP\\Play_VOX_Battle_Character_Mista_Birth_Member_CP_001",
+              "@GUID": "{3AEC5AB4-E357-4B38-B0AF-046854C2F1AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.141854",
+              "@DurationMax": "7.141854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1784818",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "819998116",
+              "@Name": "Play_VOX_Battle_Character_Mista_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Death",
+              "@GUID": "{BCF9D46C-96B2-4E55-AA21-285B7EA6778D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.490958",
+              "@DurationMax": "2.029792",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "485912519",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Death_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1044515019",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Death_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3837838816",
+              "@Name": "Play_VOX_Battle_Character_Mista_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Death_001",
+              "@GUID": "{DB73B651-B3BD-4A59-A60D-AF6FDC72C1C1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.490958",
+              "@DurationMax": "1.490958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1044515019",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3837838819",
+              "@Name": "Play_VOX_Battle_Character_Mista_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Death_002",
+              "@GUID": "{6668DFF7-924D-41FB-8759-9E6D8A1DA7A5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.029792",
+              "@DurationMax": "2.029792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "485912519",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1998203127",
+              "@Name": "Play_VOX_Battle_Character_Mista_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_FinallyKill",
+              "@GUID": "{35F8BE98-179D-4801-9245-E7A8F7215660}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.39875",
+              "@DurationMax": "1.39875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "322068071",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "892883583",
+              "@Name": "Play_VOX_Battle_Character_Mista_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_FinallyKill_001",
+              "@GUID": "{783F6EAF-EFFA-4914-8C9A-CCF383FAE474}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.39875",
+              "@DurationMax": "1.39875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "322068071",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1899453109",
+              "@Name": "Play_VOX_Battle_Character_Mista_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_FullAttack",
+              "@GUID": "{5B35CEB6-59DA-49DB-8E12-A761C2034E34}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.304375",
+              "@DurationMax": "2.640979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "278144906",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "574765785",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "861408355",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "545062593",
+              "@Name": "Play_VOX_Battle_Character_Mista_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_FullAttack_001",
+              "@GUID": "{150B7829-9D74-4F28-8A42-CD70161F32BB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.304375",
+              "@DurationMax": "2.304375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "278144906",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "545062594",
+              "@Name": "Play_VOX_Battle_Character_Mista_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_FullAttack_002",
+              "@GUID": "{6F43E3EE-CFBC-4CD3-9DD6-99C298075B0D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.640979",
+              "@DurationMax": "2.640979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "574765785",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "545062595",
+              "@Name": "Play_VOX_Battle_Character_Mista_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_FullAttack_003",
+              "@GUID": "{A2B6CF93-451C-4F5B-913A-BCD8BE5CC176}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.557833",
+              "@DurationMax": "2.557833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "861408355",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1682821405",
+              "@Name": "Play_VOX_Battle_Character_Mista_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\CP\\Play_VOX_Battle_Character_Mista_FullAttack_CP_001",
+              "@GUID": "{64199DAF-26E9-4137-85FA-60BA4A771561}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.211729",
+              "@DurationMax": "2.211729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "756376940",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1682821406",
+              "@Name": "Play_VOX_Battle_Character_Mista_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\CP\\Play_VOX_Battle_Character_Mista_FullAttack_CP_002",
+              "@GUID": "{53E7612E-FAA4-46C7-812A-0BEEF93822CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.083271",
+              "@DurationMax": "2.083271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "636605334",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4006830429",
+              "@Name": "Play_VOX_Battle_Character_Mista_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Hint_001",
+              "@GUID": "{452C4AD1-EDC0-4907-A57B-2B87C1851BED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.154604",
+              "@DurationMax": "4.154604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "880456761",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2433962641",
+              "@Name": "Play_VOX_Battle_Character_Mista_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Hurt",
+              "@GUID": "{B974E096-D46E-4644-8AB7-80CA9D1D7F2F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.201104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "228052522",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "447161926",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "831644890",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2676516773",
+              "@Name": "Play_VOX_Battle_Character_Mista_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Hurt_001",
+              "@GUID": "{2C52F37F-BDBF-4BBD-8CF9-78FF804153D7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.810021",
+              "@DurationMax": "0.810021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "228052522",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2676516774",
+              "@Name": "Play_VOX_Battle_Character_Mista_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Hurt_002",
+              "@GUID": "{C0E21450-F24B-4A10-A502-CF061A458954}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.070729",
+              "@DurationMax": "1.070729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "447161926",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2676516775",
+              "@Name": "Play_VOX_Battle_Character_Mista_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Hurt_003",
+              "@GUID": "{08ADD308-31CB-4620-AB51-99981611E92B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.201104",
+              "@DurationMax": "1.201104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "831644890",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2455932611",
+              "@Name": "Play_VOX_Battle_Character_Mista_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Injury",
+              "@GUID": "{FC4B42FD-A2EF-4906-8AE9-8D20F0863329}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.78875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "223017710",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2660059379",
+              "@Name": "Play_VOX_Battle_Character_Mista_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Injury_001",
+              "@GUID": "{FAA7BF0A-1B47-4355-A49A-C626603557FE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.78875",
+              "@DurationMax": "1.78875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "223017710",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3982872579",
+              "@Name": "Play_VOX_Battle_Character_Mista_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\CP\\Play_VOX_Battle_Character_Mista_Injury_CP_001",
+              "@GUID": "{89A7A611-7036-4974-AFB4-416508C2D39A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.023729",
+              "@DurationMax": "3.023729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "762203410",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2717418619",
+              "@Name": "Play_VOX_Battle_Character_Mista_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_NormalKill",
+              "@GUID": "{6A0E0736-2235-4942-BE43-6BDB24ED025F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.29575",
+              "@DurationMax": "1.39875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "322068071",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "999963873",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1765143323",
+              "@Name": "Play_VOX_Battle_Character_Mista_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_NormalKill_001",
+              "@GUID": "{0DAC9ECA-D082-498A-B2F3-0CF9BBB78B85}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.29575",
+              "@DurationMax": "1.29575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "999963873",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1765143320",
+              "@Name": "Play_VOX_Battle_Character_Mista_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_NormalKill_002",
+              "@GUID": "{29DB26DB-3E50-4E78-B368-BE5838F11566}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.39875",
+              "@DurationMax": "1.39875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "322068071",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2780909121",
+              "@Name": "Play_VOX_Battle_Character_Mista_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Reload",
+              "@GUID": "{03129AB9-3AB4-436C-B8EC-37C1867CB46A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.475",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "72914978",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Reload_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "282459591",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Reload_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1428194645",
+              "@Name": "Play_VOX_Battle_Character_Mista_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Reload_001",
+              "@GUID": "{02BCCDE0-1D79-4EB3-BBF7-DBDE3E95C862}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.247208",
+              "@DurationMax": "1.247208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "282459591",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1428194646",
+              "@Name": "Play_VOX_Battle_Character_Mista_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Reload_002",
+              "@GUID": "{08F717D2-8737-490F-92A6-54C2CB95822A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.475",
+              "@DurationMax": "1.475",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "72914978",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1629496402",
+              "@Name": "Play_VOX_Battle_Character_Mista_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Skill_Long",
+              "@GUID": "{E8D32D6D-F0A8-4E4B-B783-738F6BC0B22B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.898375",
+              "@DurationMax": "2.141146",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "236037288",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Long_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Long_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "724124655",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Long_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Long_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2449011794",
+              "@Name": "Play_VOX_Battle_Character_Mista_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Skill_Long_001",
+              "@GUID": "{117516F8-41F7-478E-BF34-45128019EB54}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.141146",
+              "@DurationMax": "2.141146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "236037288",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2449011793",
+              "@Name": "Play_VOX_Battle_Character_Mista_Skill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Skill_Long_002",
+              "@GUID": "{1D5536A4-449B-4183-8D8D-E2FA2FC1C306}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.898375",
+              "@DurationMax": "1.898375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "724124655",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Long_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Long_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3183243310",
+              "@Name": "Play_VOX_Battle_Character_Mista_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Skill_Short",
+              "@GUID": "{C314A5D6-0C7E-4386-8B9A-DC49ACFF55B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.572917",
+              "@DurationMax": "0.586979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "275318490",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1043476433",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Short_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1797016502",
+              "@Name": "Play_VOX_Battle_Character_Mista_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Skill_Short_001",
+              "@GUID": "{F86ECEFA-C631-4697-AB67-F36176F9A8E2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.572917",
+              "@DurationMax": "0.572917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "275318490",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1797016501",
+              "@Name": "Play_VOX_Battle_Character_Mista_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Skill_Short_002",
+              "@GUID": "{85D7C871-9FD4-4751-A89F-FB133B9EB32B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.586979",
+              "@DurationMax": "0.586979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1043476433",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2692544519",
+              "@Name": "Play_VOX_Battle_Character_Mista_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_SpecialAttack",
+              "@GUID": "{237D33C1-99CF-4B08-9519-0511C3F298D8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.003125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "784213788",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2365310735",
+              "@Name": "Play_VOX_Battle_Character_Mista_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_SpecialAttack_001",
+              "@GUID": "{CAFEC150-A316-498B-A304-E7F14804DF97}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.003125",
+              "@DurationMax": "1.003125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "784213788",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "120257474",
+              "@Name": "Play_VOX_Battle_Character_Mista_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Switch",
+              "@GUID": "{D946F29C-4994-4D9D-80BA-897D9860C727}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.823458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1042771100",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3559069442",
+              "@Name": "Play_VOX_Battle_Character_Mista_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Switch_001",
+              "@GUID": "{DC95BD89-1F25-4914-B14A-192821023B81}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.823458",
+              "@DurationMax": "1.823458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1042771100",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1480178348",
+              "@Name": "Play_VOX_Battle_Character_Mista_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\CP\\Play_VOX_Battle_Character_Mista_Switch_CP_001",
+              "@GUID": "{961F8BD1-861C-49FD-BD08-080DF459720D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.828146",
+              "@DurationMax": "3.828146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "25393507",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1480178351",
+              "@Name": "Play_VOX_Battle_Character_Mista_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\CP\\Play_VOX_Battle_Character_Mista_Switch_CP_002",
+              "@GUID": "{3798EF08-6FD2-4641-843C-E887698302DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.70425",
+              "@DurationMax": "2.70425",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "695595647",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3357926384",
+              "@Name": "Play_VOX_Battle_Character_Mista_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_UltraSkill_Long",
+              "@GUID": "{2A27872B-F610-4E24-8F53-E266CACFC60C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.672167",
+              "@DurationMax": "4.672167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "286771730",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1114664084",
+              "@Name": "Play_VOX_Battle_Character_Mista_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_UltraSkill_Long_001",
+              "@GUID": "{BA336826-84A1-4C58-8B52-E1DF34020855}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.672167",
+              "@DurationMax": "4.672167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "286771730",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1611570576",
+              "@Name": "Play_VOX_Battle_Character_Mista_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_UltraSkill_Short",
+              "@GUID": "{8A7AC70B-DC2F-4C2B-B058-8C173358D0AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.682105",
+              "@DurationMax": "1.682105",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "629264698",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_UltraSkill_Short_001_17FF41EE.wem"
+                }
+              }
+            },
+            {
+              "@Id": "953009908",
+              "@Name": "Play_VOX_Battle_Character_Mista_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_UltraSkill_Short_001",
+              "@GUID": "{1D70E51C-4722-4A58-BB80-B202726D8937}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.682105",
+              "@DurationMax": "1.682105",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "629264698",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_UltraSkill_Short_001_17FF41EE.wem"
+                }
+              }
+            },
+            {
+              "@Id": "321234461",
+              "@Name": "Play_VOX_Battle_Character_Mista_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_Battle_Character_Mista_Wave",
+              "@GUID": "{6A7E3969-10B6-4B92-AED1-9EFE8C620F61}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.224479",
+              "@DurationMax": "4.729709",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "601071516",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "792235278",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "926526447",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3711208089",
+              "@Name": "Play_VOX_Battle_Character_Mista_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Wave_001",
+              "@GUID": "{1500CCE9-33AE-4AF7-91DC-B524E17BA18B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.729708",
+              "@DurationMax": "3.729708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "926526447",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3711208090",
+              "@Name": "Play_VOX_Battle_Character_Mista_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Wave_002",
+              "@GUID": "{86CB0E43-1D0A-4D4D-A5D7-A6B9BC3A79C1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.224479",
+              "@DurationMax": "2.224479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "792235278",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3711208091",
+              "@Name": "Play_VOX_Battle_Character_Mista_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_Battle_Character_Mista_Wave_003",
+              "@GUID": "{C8B5E5B4-84E9-4215-B223-151070FBAF65}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.346167",
+              "@DurationMax": "2.346167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "601071516",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_Battle_Character_Mista_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2988499445",
+              "@Name": "Play_VOX_System_Character_Win_Mista",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\Old\\Play_VOX_System_Character_Win_Mista",
+              "@GUID": "{660D4A40-13ED-4FF2-802B-8A537C6046D6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.784771",
+              "@DurationMax": "2.784771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "174853374",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_System_Character_Win_Mista_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_System_Character_Win_Mista_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2594267009",
+              "@Name": "Play_VOX_System_Character_Win_Mista_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mista\\Mista\\New\\Play_VOX_System_Character_Win_Mista_001",
+              "@GUID": "{B334DC13-D1B8-4937-8024-B0DD7F20553C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.784771",
+              "@DurationMax": "2.784771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "174853374",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Mista\\VOX_System_Character_Win_Mista_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Mista\\VOX_System_Character_Win_Mista_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "/Script/SMGCloudStorage.SMGCloudStorageSettings": {
+    "StsUrl": "http://lb-43sursuc-ml3i8e5qyzovgsx4.clb.sg-tencentclb.com:25302/smg/sts/tmp_key",
+    "DefaultBucket": "ChunkResList",
+    "AppId": "1258344700",
+    "Region": "ap-nanjing",
+    "SignatureValidMinutes": "3",
+    "RequestTimeoutSeconds": "30.000000",
+    "bEnableUploadAcceleration": "False",
+    "UploadAccelerationSuffix": ".cos.accelerate.myqcloud.com",
+    "bEnableCdn": "True",
+    "FallbackCdnDomain": "",
+    "bForceHttps": "True"
+  }
+}

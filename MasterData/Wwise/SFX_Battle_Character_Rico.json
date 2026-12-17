@@ -1,0 +1,619 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2093655503",
+        "@GUID": "{973263D1-3BE1-400D-93D8-D645BDA26057}",
+        "@Language": "SFX",
+        "@Hash": "3421058439",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico",
+        "ShortName": "SFX_Battle_Character_Rico",
+        "Path": "SFX_Battle_Character_Rico.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "716027904",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_FullAttack",
+              "@GUID": "{E577B940-3069-4362-9AE3-0F4CD24E7F38}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.633125",
+              "@DurationMax": "9.633125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "94699952",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1534288027",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_GunFire",
+              "@GUID": "{2C63C24A-4A8D-47EB-A6DD-E5692A6BC7BB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.154625",
+              "@DurationMax": "2.031896",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "140020986",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_05.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "385869539",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "582103522",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "673451233",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "784732726",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_04.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "794094128",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_06.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_GunFire_06_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3513075406",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_NormalSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_NormalSkill_Fast",
+              "@GUID": "{D2056094-3ABF-4802-9277-932995BF4B1D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.988983",
+              "@DurationMax": "1.988983",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "35790604",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_NormalSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_NormalSkill_Fast_351A1E6B.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2477403374",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_NormalSkill_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_NormalSkill_Long",
+              "@GUID": "{76E4D855-330D-43C0-92DE-C9F5F51BCD53}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.164199",
+              "@DurationMax": "3.164199",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "153627641",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_NormalSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_NormalSkill_8FC12C77.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2480053362",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_NormalSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_NormalSkill_Short",
+              "@GUID": "{8F086DAC-7602-46CB-9FEB-1BDE7EE240BB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.319125",
+              "@DurationMax": "2.319125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "180389117",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_NormalSkill_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_NormalSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1745166380",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_SpecialAttack",
+              "@GUID": "{557468E6-7E11-4F51-A228-EFF41E7DF9A9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.501604",
+              "@DurationMax": "4.501604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "467137786",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3170451935",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Fast",
+              "@GUID": "{661467E1-785B-468B-88F7-A493EF157D2B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.679896",
+              "@DurationMax": "1.679896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "39678875",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "128370895",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Long",
+              "@GUID": "{E7E5E1E1-9A57-4013-9397-B647D7150B6B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.137938",
+              "@DurationMax": "10.137938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "789832294",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4115575119",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Fast",
+              "@GUID": "{D8515CAA-521F-4312-AF96-23F4E4F5541F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.778",
+              "@DurationMax": "1.778",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "5118817",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "536610239",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Long",
+              "@GUID": "{8000B0D4-8162-418E-A2E5-585F7FDE88B8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.781374",
+              "@DurationMax": "4.781374",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "262136591",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Long_C2824FFA.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4197776337",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Short",
+              "@GUID": "{4CD77A15-D756-49EA-8B6F-BA2445CD7912}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.951333",
+              "@DurationMax": "1.951333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "650090611",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Music_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1530564641",
+              "@Name": "Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Cast\\Play_SFX_Battle_Character_Cast_Rico_UltraSkill_Short",
+              "@GUID": "{16A8EBF1-94A7-488D-BC7E-CFD90E7C8858}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.648875",
+              "@DurationMax": "1.648875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "160879647",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Cast_Rico_UltraSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3916238408",
+              "@Name": "Play_SFX_Battle_Character_Foley_Rico_Reload_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Foley\\Play_SFX_Battle_Character_Foley_Rico_Reload_01",
+              "@GUID": "{01E5EE99-874A-418B-88BD-59CA9002D6DC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.560375",
+              "@DurationMax": "2.560375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "560174949",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Foley_Rico_Reload_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Foley_Rico_Reload_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3916238411",
+              "@Name": "Play_SFX_Battle_Character_Foley_Rico_Reload_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Foley\\Play_SFX_Battle_Character_Foley_Rico_Reload_02",
+              "@GUID": "{B9E29FEA-3802-4902-B54D-F842F16FB420}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.926437",
+              "@DurationMax": "4.926437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1071772972",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Foley_Rico_Reload_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Foley_Rico_Reload_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3624642956",
+              "@Name": "Play_SFX_Battle_Character_Hit_Rico_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Hit\\Play_SFX_Battle_Character_Hit_Rico_FullAttack",
+              "@GUID": "{5A166ADD-C044-4167-BBF4-1C2544B89439}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.5015",
+              "@DurationMax": "1.5015",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "162465006",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1221598023",
+              "@Name": "Play_SFX_Battle_Character_Hit_Rico_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Hit\\Play_SFX_Battle_Character_Hit_Rico_GunFire",
+              "@GUID": "{D55AD6E1-F37A-4765-8EE5-EEB7F906FBCE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.202375",
+              "@DurationMax": "1.577833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "190662956",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "313271276",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_06.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_06_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "467110570",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_04.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "494157439",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "552503674",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_05.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1027600502",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_GunFire_03_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2289763229",
+              "@Name": "Play_SFX_Battle_Character_Hit_Rico_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Hit\\Play_SFX_Battle_Character_Hit_Rico_NormalSkill",
+              "@GUID": "{5B3B3FA2-BD34-49CC-9630-2BFAE0E9CE61}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.111146",
+              "@DurationMax": "2.117604",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "553415968",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_NormalSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_NormalSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "915498445",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_NormalSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_NormalSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "562815886",
+              "@Name": "Play_SFX_Battle_Character_Hit_Rico_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Hit\\Play_SFX_Battle_Character_Hit_Rico_UltraSkill",
+              "@GUID": "{CC664C5C-A523-4FE6-A597-1FC874DE0477}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.35425",
+              "@DurationMax": "2.454042",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "746747501",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_UltraSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_UltraSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "814181005",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_UltraSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_UltraSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2909130134",
+              "@Name": "Play_SFX_Battle_Character_Hit_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Rico\\Hit\\Play_SFX_Battle_Character_Hit_SpecialAttack",
+              "@GUID": "{BCBDE402-7228-40C6-A274-305D657FCB00}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.111146",
+              "@DurationMax": "2.117604",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "553415968",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_NormalSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_NormalSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "915498445",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_NormalSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Rico\\SFX_Battle_Character_Hit_Rico_NormalSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

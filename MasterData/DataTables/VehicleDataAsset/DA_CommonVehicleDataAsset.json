@@ -1,0 +1,19 @@
+{
+  "class": "/Script/SMG.SMGCommonVehicleAssetList",
+  "FormationSlot_1": {
+    "MeshAnim": "/Game/SMG/Art/Character/Human/_Deprecated/ADD/Animation/Lobby/AS_Lobby_Formations_motor_A.AS_Lobby_Formations_motor_A",
+    "AlignmentOverride": "ESMGDisplayVehicleAlignmentRule::AlignToFrontWheel"
+  },
+  "FormationSlot_2": {
+    "MeshAnim": "/Game/SMG/Art/Character/Human/_Deprecated/ADD/Animation/Lobby/AS_Lobby_Formations_motor_B.AS_Lobby_Formations_motor_B",
+    "AlignmentOverride": "ESMGDisplayVehicleAlignmentRule::AlignToFrontWheel"
+  },
+  "FormationSlot_3": {
+    "MeshAnim": "/Game/SMG/Art/Character/Human/_Deprecated/ADD/Animation/Lobby/AS_Lobby_Formations_motor_C.AS_Lobby_Formations_motor_C",
+    "AlignmentOverride": "ESMGDisplayVehicleAlignmentRule::AlignToFrontWheel"
+  },
+  "FormationSlot_4": {
+    "MeshAnim": "/Game/SMG/Art/Character/Human/_Deprecated/ADD/Animation/Lobby/AS_Lobby_Formations_motor_D.AS_Lobby_Formations_motor_D",
+    "AlignmentOverride": "ESMGDisplayVehicleAlignmentRule::AlignToFrontWheel"
+  }
+}

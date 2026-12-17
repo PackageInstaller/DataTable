@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1137169738",
+        "@GUID": "{7A0022F6-E628-45B1-8C6A-8B1E7ECBA762}",
+        "@Language": "SFX",
+        "@Hash": "1641828335",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\BNK_VO_Character_Prome_Mood",
+        "ShortName": "BNK_VO_Character_Prome_Mood",
+        "Path": "BNK_VO_Character_Prome_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1900365061",
+              "@Name": "Play_VO_Character_Prome_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_But",
+              "@GUID": "{6E7BCF50-EA7B-4CCD-8016-348F5CB2A2A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1833254720",
+              "@Name": "Play_VO_Character_Prome_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Bye",
+              "@GUID": "{02D4E2E0-0DF5-48DC-930A-861DFC4922F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2998795828",
+              "@Name": "Play_VO_Character_Prome_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Comfort",
+              "@GUID": "{DF88AFBA-A3B8-46C8-BE03-CEDDFB8A550E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1564959990",
+              "@Name": "Play_VO_Character_Prome_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Cuz",
+              "@GUID": "{798F7B02-FA96-4633-896D-DEFD24C633AB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3031080371",
+              "@Name": "Play_VO_Character_Prome_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Echo",
+              "@GUID": "{3F59334A-7979-4B89-9E42-C2725652B873}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2607210287",
+              "@Name": "Play_VO_Character_Prome_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Guess",
+              "@GUID": "{882F99AF-6FA4-4F9D-AF47-ED3BE0032CC1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1024938140",
+              "@Name": "Play_VO_Character_Prome_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Hello_A",
+              "@GUID": "{7199F063-5686-4FA0-8BB4-609117C45F05}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1024938143",
+              "@Name": "Play_VO_Character_Prome_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Hello_B",
+              "@GUID": "{1C281C21-565D-43DA-9267-FE6161E1D773}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2022102413",
+              "@Name": "Play_VO_Character_Prome_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_HowAbout",
+              "@GUID": "{BF9995C8-7C0D-4913-B929-4870413920CC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2828658677",
+              "@Name": "Play_VO_Character_Prome_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_LookThis_A",
+              "@GUID": "{2A762228-7131-476B-B73E-348DFBEA6D43}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2828658678",
+              "@Name": "Play_VO_Character_Prome_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_LookThis_B",
+              "@GUID": "{139BBB20-4CFF-4BE2-954D-7E12F2EB3E06}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3096904064",
+              "@Name": "Play_VO_Character_Prome_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Nani_A",
+              "@GUID": "{C9A1B771-AE43-49C3-8A53-0836D27562B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3096904067",
+              "@Name": "Play_VO_Character_Prome_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Nani_B",
+              "@GUID": "{D8E82DF9-768B-40EC-A831-476924F98FDB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2906589373",
+              "@Name": "Play_VO_Character_Prome_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_No",
+              "@GUID": "{C0D0E054-96D0-4CA3-AB97-2E83204A953B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2000339440",
+              "@Name": "Play_VO_Character_Prome_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Now",
+              "@GUID": "{F3758E60-6296-40C8-A969-957C7F6C6DC3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2923366926",
+              "@Name": "Play_VO_Character_Prome_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_OK",
+              "@GUID": "{2764A51C-B86D-4EB0-ACAA-535B390FC1C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "8144",
+              "@Name": "Play_VO_Character_Prome_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Past_A",
+              "@GUID": "{A2125EB6-ADF4-4D29-BB42-BB79FA80388E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "8147",
+              "@Name": "Play_VO_Character_Prome_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Past_B",
+              "@GUID": "{8A06ED3C-8C92-49B9-9F5F-C4FAE02680B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3258919310",
+              "@Name": "Play_VO_Character_Prome_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_So",
+              "@GUID": "{5EA8744A-AA8C-410C-A504-14CEB9D40940}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2412925814",
+              "@Name": "Play_VO_Character_Prome_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Soga",
+              "@GUID": "{17F2AAE1-ED97-48C7-93D2-94B314907839}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1786135470",
+              "@Name": "Play_VO_Character_Prome_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_What",
+              "@GUID": "{2E774A23-3A1D-4133-9FB6-860497D7FC8A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1364614209",
+              "@Name": "Play_VO_Character_Prome_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Prome_Mood\\Play_VO_Character_Prome_Mood_Yes",
+              "@GUID": "{876C73C2-57C9-4D03-ABB7-CB2B81CC3172}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3178947740",
+              "@Name": "VO_Character_Prome_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_But\\VO_Character_Prome_Mood_But",
+              "@GUID": "{01E5FCA7-2E90-41D5-AA19-F8D3452050D0}"
+            },
+            {
+              "@Id": "3111837433",
+              "@Name": "VO_Character_Prome_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Bye\\VO_Character_Prome_Mood_Bye",
+              "@GUID": "{A2A015D3-8B4C-482A-8EA3-7954AD7CF6DF}"
+            },
+            {
+              "@Id": "980394057",
+              "@Name": "VO_Character_Prome_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Comfort\\VO_Character_Prome_Mood_Comfort",
+              "@GUID": "{1AB5963D-4C3B-4FA0-A7BE-658FF7B91E1D}"
+            },
+            {
+              "@Id": "3245808103",
+              "@Name": "VO_Character_Prome_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Cuz\\VO_Character_Prome_Mood_Cuz",
+              "@GUID": "{30B55E1D-8AEB-4ED7-A203-7AEE3BB243C1}"
+            },
+            {
+              "@Id": "4027782196",
+              "@Name": "VO_Character_Prome_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Echo\\VO_Character_Prome_Mood_Echo",
+              "@GUID": "{E27EDA7C-58D6-4815-8CE7-67A836E5F2FA}"
+            },
+            {
+              "@Id": "2588556926",
+              "@Name": "VO_Character_Prome_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Guess\\VO_Character_Prome_Mood_Guess",
+              "@GUID": "{F5536DB8-63D5-4C4D-A175-942BABE73B19}"
+            },
+            {
+              "@Id": "3480796101",
+              "@Name": "VO_Character_Prome_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Hello_A\\VO_Character_Prome_Mood_Hello_A",
+              "@GUID": "{E9B880EC-4008-458A-BE07-E74BE35E9A64}"
+            },
+            {
+              "@Id": "3480796102",
+              "@Name": "VO_Character_Prome_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Hello_B\\VO_Character_Prome_Mood_Hello_B",
+              "@GUID": "{AE99D697-3813-4E76-990B-F7978C298A99}"
+            },
+            {
+              "@Id": "2897625338",
+              "@Name": "VO_Character_Prome_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_HowAbout\\VO_Character_Prome_Mood_HowAbout",
+              "@GUID": "{5B96D024-DC8C-4F52-8AB0-852422334DC1}"
+            },
+            {
+              "@Id": "738270570",
+              "@Name": "VO_Character_Prome_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_LookThis_A\\VO_Character_Prome_Mood_LookThis_A",
+              "@GUID": "{5CED761D-91C4-429B-8131-4FB1A1CCC8C2}"
+            },
+            {
+              "@Id": "738270569",
+              "@Name": "VO_Character_Prome_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_LookThis_B\\VO_Character_Prome_Mood_LookThis_B",
+              "@GUID": "{0E5CA708-1591-49C7-B35D-E82FEF17F50B}"
+            },
+            {
+              "@Id": "635776267",
+              "@Name": "VO_Character_Prome_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Nani_A\\VO_Character_Prome_Mood_Nani_A",
+              "@GUID": "{6509F0DE-4213-4286-9C82-978166826BC4}"
+            },
+            {
+              "@Id": "635776264",
+              "@Name": "VO_Character_Prome_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Nani_B\\VO_Character_Prome_Mood_Nani_B",
+              "@GUID": "{84953158-F833-4E45-A4E5-D4408E2BBDC6}"
+            },
+            {
+              "@Id": "3616941382",
+              "@Name": "VO_Character_Prome_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_No\\VO_Character_Prome_Mood_No",
+              "@GUID": "{EAE6C573-420D-4B7A-851A-234897A2652D}"
+            },
+            {
+              "@Id": "2807868741",
+              "@Name": "VO_Character_Prome_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Now\\VO_Character_Prome_Mood_Now",
+              "@GUID": "{C686C218-8364-439C-BD52-9A051F537594}"
+            },
+            {
+              "@Id": "3600163837",
+              "@Name": "VO_Character_Prome_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_OK\\VO_Character_Prome_Mood_OK",
+              "@GUID": "{2B56B1FF-BFC9-4742-9256-EC7C60A7056F}"
+            },
+            {
+              "@Id": "175988383",
+              "@Name": "VO_Character_Prome_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Past_A\\VO_Character_Prome_Mood_Past_A",
+              "@GUID": "{6AA6FB98-77AC-44E1-8F7A-A303B0A70EAB}"
+            },
+            {
+              "@Id": "175988380",
+              "@Name": "VO_Character_Prome_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Past_B\\VO_Character_Prome_Mood_Past_B",
+              "@GUID": "{0D96FB7C-A59F-45B2-90E9-94B01FD85DD1}"
+            },
+            {
+              "@Id": "3533053221",
+              "@Name": "VO_Character_Prome_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_So\\VO_Character_Prome_Mood_So",
+              "@GUID": "{8FC50105-6AC1-47DC-B059-8A402A710535}"
+            },
+            {
+              "@Id": "3133128169",
+              "@Name": "VO_Character_Prome_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Soga\\VO_Character_Prome_Mood_Soga",
+              "@GUID": "{ECEF377A-BB66-493D-A1A5-695CE641CA96}"
+            },
+            {
+              "@Id": "3565089549",
+              "@Name": "VO_Character_Prome_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_What\\VO_Character_Prome_Mood_What",
+              "@GUID": "{EA0C4312-49B2-45B9-A7F7-E7E2DEB1EE72}"
+            },
+            {
+              "@Id": "2906121656",
+              "@Name": "VO_Character_Prome_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood\\VO_Character_Prome_Mood_Yes\\VO_Character_Prome_Mood_Yes",
+              "@GUID": "{2B8FDB43-0591-4137-9E2C-9EB45DD6B62C}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

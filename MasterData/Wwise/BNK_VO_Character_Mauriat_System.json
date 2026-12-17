@@ -1,0 +1,73 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3579757128",
+        "@GUID": "{71FDC437-8C11-4D19-959F-29094FC23735}",
+        "@Language": "SFX",
+        "@Hash": "4152632962",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Mauriat_System\\BNK_VO_Character_Mauriat_System",
+        "ShortName": "BNK_VO_Character_Mauriat_System",
+        "Path": "BNK_VO_Character_Mauriat_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3618605554",
+              "@Name": "Play_VO_Character_Mauriat_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Mauriat_System\\Play_VO_Character_Mauriat_System_Character_get_B_Post",
+              "@GUID": "{68BCC78B-198A-43B4-B3F2-6CCBDEFE452E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3463966151",
+              "@Name": "Play_VO_Character_Mauriat_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Mauriat_System\\Play_VO_Character_Mauriat_System_Character_get_B_Pre",
+              "@GUID": "{D7FE1099-AEE9-4878-B8E8-339151A20398}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3829204100",
+              "@Name": "Play_VO_Character_Mauriat_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Mauriat_System\\Play_VO_Character_Mauriat_System_Lobby_ASMR",
+              "@GUID": "{352326A9-5FEA-4B83-9CEA-974A44C06538}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3944858077",
+              "@Name": "VO_Character_Mauriat_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Mauriat_System\\VO_Character_Mauriat_System\\VO_Character_Mauriat_System_Character_get_B_Post\\VO_Character_Mauriat_System_Character_get_B_Post",
+              "@GUID": "{063DC2B4-0933-4F3F-AC93-6DCE55A7683A}"
+            },
+            {
+              "@Id": "1910330018",
+              "@Name": "VO_Character_Mauriat_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Mauriat_System\\VO_Character_Mauriat_System\\VO_Character_Mauriat_System_Character_get_B_Pre\\VO_Character_Mauriat_System_Character_get_B_Pre",
+              "@GUID": "{2642F92F-72E1-44D5-BDEF-B752D3A56F17}"
+            },
+            {
+              "@Id": "3322189867",
+              "@Name": "VO_Character_Mauriat_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Mauriat_System\\VO_Character_Mauriat_System\\VO_Character_Mauriat_System_Lobby_ASMR\\VO_Character_Mauriat_System_Lobby_ASMR",
+              "@GUID": "{2285A915-74D6-480A-AC96-C62B2C5C6BC2}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

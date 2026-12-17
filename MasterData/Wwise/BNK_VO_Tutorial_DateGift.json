@@ -1,0 +1,151 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4176315884",
+        "@GUID": "{B89258F9-E03C-46D8-8D18-B40E1386813D}",
+        "@Language": "SFX",
+        "@Hash": "2444592502",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\BNK_VO_Tutorial_DateGift",
+        "ShortName": "BNK_VO_Tutorial_DateGift",
+        "Path": "BNK_VO_Tutorial_DateGift.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "885335355",
+              "@Name": "Play_VO_Tutorial_DateGift_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_001_Kyre",
+              "@GUID": "{F50B811A-EEB8-4B26-87F8-1264372D5730}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "992787386",
+              "@Name": "Play_VO_Tutorial_DateGift_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_002_Kyre",
+              "@GUID": "{AB647F33-D01B-457A-8455-DD4681AD84F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2603702853",
+              "@Name": "Play_VO_Tutorial_DateGift_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_003_Kyre",
+              "@GUID": "{CA03A317-85BC-4E9E-A8AA-053FB1897816}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4127098716",
+              "@Name": "Play_VO_Tutorial_DateGift_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_004_Kyre",
+              "@GUID": "{32F2FB00-BEB4-49F8-B376-F715A27135B7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4214711967",
+              "@Name": "Play_VO_Tutorial_DateGift_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_005_Kyre",
+              "@GUID": "{CFC846D8-5DA3-42CC-8FDF-B4837FC1E076}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "872050238",
+              "@Name": "Play_VO_Tutorial_DateGift_006_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_006_Kyre",
+              "@GUID": "{049726EE-E920-46BA-82B1-039C18947C8A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4293289689",
+              "@Name": "Play_VO_Tutorial_DateGift_007_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_007_Kyre",
+              "@GUID": "{F52CD135-F0C3-496A-BA2C-28E2E9E88B34}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4008932976",
+              "@Name": "Play_VO_Tutorial_DateGift_008_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_008_Kyre",
+              "@GUID": "{EA72089A-AA15-4C42-8508-072AE7055CE4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1903749379",
+              "@Name": "Play_VO_Tutorial_DateGift_009_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_DateGift\\Play_VO_Tutorial_DateGift_009_Kyre",
+              "@GUID": "{6DC7744E-0A51-41E6-BDB3-BBD131AB9D48}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "501492550",
+              "@Name": "VO_Tutorial_DateGift_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_001_Kyre\\VO_Tutorial_DateGift_001_Kyre",
+              "@GUID": "{10C4FC0C-453E-433D-AE10-66E29B603CB2}"
+            },
+            {
+              "@Id": "3033909895",
+              "@Name": "VO_Tutorial_DateGift_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_002_Kyre\\VO_Tutorial_DateGift_002_Kyre",
+              "@GUID": "{FB6F4780-A7A7-4762-BF83-5E31DC3B9DAA}"
+            },
+            {
+              "@Id": "794080132",
+              "@Name": "VO_Tutorial_DateGift_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_003_Kyre\\VO_Tutorial_DateGift_003_Kyre",
+              "@GUID": "{93440C0E-1368-4967-B768-285C17F1B611}"
+            },
+            {
+              "@Id": "3565548461",
+              "@Name": "VO_Tutorial_DateGift_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_004_Kyre\\VO_Tutorial_DateGift_004_Kyre",
+              "@GUID": "{B212F550-9B1F-4259-A952-791E48FF3FEF}"
+            },
+            {
+              "@Id": "4014921986",
+              "@Name": "VO_Tutorial_DateGift_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_005_Kyre\\VO_Tutorial_DateGift_005_Kyre",
+              "@GUID": "{DF9CCCC2-9A72-4EBC-A187-2A0EAD034431}"
+            },
+            {
+              "@Id": "446863907",
+              "@Name": "VO_Tutorial_DateGift_006_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_006_Kyre\\VO_Tutorial_DateGift_006_Kyre",
+              "@GUID": "{78A71759-BD6A-44E4-A8F0-934275CC6330}"
+            },
+            {
+              "@Id": "2552047248",
+              "@Name": "VO_Tutorial_DateGift_007_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_007_Kyre\\VO_Tutorial_DateGift_007_Kyre",
+              "@GUID": "{6886CE4A-E4DE-4C9D-A9FD-9783B22D7465}"
+            },
+            {
+              "@Id": "2518531065",
+              "@Name": "VO_Tutorial_DateGift_008_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_008_Kyre\\VO_Tutorial_DateGift_008_Kyre",
+              "@GUID": "{1A09E348-7725-4067-90FB-AF65CBCC2223}"
+            },
+            {
+              "@Id": "2967801438",
+              "@Name": "VO_Tutorial_DateGift_009_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift\\VO_Tutorial_DateGift_009_Kyre\\VO_Tutorial_DateGift_009_Kyre",
+              "@GUID": "{FD1456B4-E0CA-42B2-B699-E92804684962}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

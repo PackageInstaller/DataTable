@@ -1,0 +1,87 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "360893610",
+        "@GUID": "{0888FE8B-1FD1-42CE-BFD0-34A1E364EDC5}",
+        "@Language": "SFX",
+        "@Hash": "3393797776",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Amb",
+        "ShortName": "SFX_Battle_Amb",
+        "Path": "SFX_Battle_Amb.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3190100106",
+              "@Name": "Play_SFX_Battle_Amb_Boss_Whale_Phase1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Amb\\Play_SFX_Battle_Amb_Boss_Whale_Phase1",
+              "@GUID": "{3776B9F0-7426-4C73-B57D-F8969A680247}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "76685964",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Amb\\Boss_Whale\\SFX_Battle_Amb_Boss_Whale_Phase1.wav",
+                  "Path": "SFX\\SFX_Battle\\Amb\\Boss_Whale\\SFX_Battle_Amb_Boss_Whale_Phase1_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3190100105",
+              "@Name": "Play_SFX_Battle_Amb_Boss_Whale_Phase2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Amb\\Play_SFX_Battle_Amb_Boss_Whale_Phase2",
+              "@GUID": "{2E34EA3D-BB32-4D9D-990C-579206D53867}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "264720366",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Amb\\Boss_Whale\\SFX_Battle_Amb_Boss_Whale_Phase2.wav",
+                  "Path": "SFX\\SFX_Battle\\Amb\\Boss_Whale\\SFX_Battle_Amb_Boss_Whale_Phase2_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2053443799",
+              "@Name": "Play_SFX_Battle_Boss_Whale_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Amb\\Play_SFX_Battle_Boss_Whale_Start",
+              "@GUID": "{E90C1A35-9623-4AC8-B3FC-F952A0B3A9F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.273938",
+              "@DurationMax": "6.273938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "119922248",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Amb\\Boss_Whale\\SFX_Battle_Boss_Whale_Start.wav",
+                  "Path": "SFX\\SFX_Battle\\Amb\\Boss_Whale\\SFX_Battle_Boss_Whale_Start_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3256716951",
+              "@Name": "Stop_SFX_Battle_Amb_Boss_Whale_Phase",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Amb\\Stop_SFX_Battle_Amb_Boss_Whale_Phase",
+              "@GUID": "{561B4535-5098-42CB-A998-8C1F30D29E20}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

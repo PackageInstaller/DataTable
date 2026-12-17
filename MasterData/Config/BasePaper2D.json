@@ -1,0 +1,6 @@
+{
+  "CoreRedirects": {
+    "+ClassRedirects": "(OldName=\"PaperSpriteSheet\", NewName=\"/Script/PaperSpritesheetImporter.PaperSpriteSheet\")",
+    "+PropertyRedirects": "(OldName=\"PaperRenderComponent.TestMaterial\", NewName=\"PaperRenderComponent.MaterialOverride\")"
+  }
+}

@@ -1,0 +1,671 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.ServerDataInfo",
+  "count": 83,
+  "rows": {
+    "8": {
+      "ServerId": 8,
+      "DisplayName": "预发布-8",
+      "Url": "tcp://formal.kaleidorider.qq.com:10080",
+      "ServerName": "8.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "76": {
+      "ServerId": 76,
+      "DisplayName": "rileyhan-dev",
+      "Url": "tcp://9.135.1.103:15432",
+      "ServerName": "76.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "10": {
+      "ServerId": 10,
+      "DisplayName": "压测服-10",
+      "Url": "tcp://formal.kaleidorider.qq.com:10100",
+      "ServerName": "10.80.0",
+      "Priority": 1,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "109": {
+      "ServerId": 109,
+      "DisplayName": "cheatingli-dev",
+      "Url": "tcp://21.6.115.231:15432",
+      "ServerName": "109.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "7": {
+      "ServerId": 7,
+      "DisplayName": "预发布-7-ct",
+      "Url": "tcp://formal.kaleidorider.qq.com:10070",
+      "ServerName": "7.80.0",
+      "Priority": 199,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "91": {
+      "ServerId": 91,
+      "DisplayName": "marczheng-dev",
+      "Url": "tcp://9.135.57.228:25432",
+      "ServerName": "91.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "128": {
+      "ServerId": 128,
+      "DisplayName": "dev-128(kermitliu)",
+      "Url": "tcp://9.134.151.70:15432",
+      "ServerName": "128.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "325": {
+      "ServerId": 325,
+      "DisplayName": "hangdongye-aw",
+      "Url": "tcp://101.226.147.200:23250",
+      "ServerName": "325.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "67": {
+      "ServerId": 67,
+      "DisplayName": "SMGIdc-test",
+      "Url": "tcp://114.222.114.177:10432",
+      "ServerName": "67.80.0",
+      "Priority": 200,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "335": {
+      "ServerId": 335,
+      "DisplayName": "yunfeiguo-aw",
+      "Url": "tcp://101.226.147.200:23350",
+      "ServerName": "335.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "70": {
+      "ServerId": 70,
+      "DisplayName": "devinding-dev",
+      "Url": "tcp://9.135.62.120:15432",
+      "ServerName": "70.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "336": {
+      "ServerId": 336,
+      "DisplayName": "chaohuluo-aw",
+      "Url": "tcp://101.226.147.200:23360",
+      "ServerName": "336.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "83": {
+      "ServerId": 83,
+      "DisplayName": "Daily-stable",
+      "Url": "tcp://114.222.114.177:11432",
+      "ServerName": "83.80.0",
+      "Priority": 199,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "313": {
+      "ServerId": 313,
+      "DisplayName": "michaelswu-aw",
+      "Url": "tcp://101.226.147.200:23130",
+      "ServerName": "313.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "5": {
+      "ServerId": 5,
+      "DisplayName": "战斗AI跑测-5",
+      "Url": "tcp://prod.kaleidorider.qq.com:10050",
+      "ServerName": "5.80.0",
+      "Priority": 1,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "327": {
+      "ServerId": 327,
+      "DisplayName": "azurezheng-aw",
+      "Url": "tcp://101.226.147.200:23270",
+      "ServerName": "327.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "84": {
+      "ServerId": 84,
+      "DisplayName": "Weekly-stable",
+      "Url": "tcp://114.222.114.177:11932",
+      "ServerName": "84.80.0",
+      "Priority": 198,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "330": {
+      "ServerId": 330,
+      "DisplayName": "qatest-Dev330-ct",
+      "Url": "tcp://101.226.147.200:13300",
+      "ServerName": "330.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "321": {
+      "ServerId": 321,
+      "DisplayName": "pomisun-aw",
+      "Url": "tcp://101.226.147.200:23210",
+      "ServerName": "321.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "66": {
+      "ServerId": 66,
+      "DisplayName": "taoyuan",
+      "Url": "tcp://9.134.131.76:15432",
+      "ServerName": "66.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "332": {
+      "ServerId": 332,
+      "DisplayName": "wynywang-aw",
+      "Url": "tcp://101.226.147.200:23320",
+      "ServerName": "332.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "324": {
+      "ServerId": 324,
+      "DisplayName": "LevelDesign-aw(324)",
+      "Url": "tcp://101.226.147.200:23240",
+      "ServerName": "324.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "105": {
+      "ServerId": 105,
+      "DisplayName": "galiocao-dev",
+      "Url": "tcp://21.6.149.193:15432",
+      "ServerName": "105.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "341": {
+      "ServerId": 341,
+      "DisplayName": "autreli-aw",
+      "Url": "tcp://101.226.147.200:23410",
+      "ServerName": "341.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "331": {
+      "ServerId": 331,
+      "DisplayName": "qatest-Dev331-ct",
+      "Url": "tcp://101.226.147.200:13310",
+      "ServerName": "331.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "401": {
+      "ServerId": 401,
+      "DisplayName": "qatest-Main401",
+      "Url": "tcp://101.226.147.200:14010",
+      "ServerName": "401.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "108": {
+      "ServerId": 108,
+      "DisplayName": "mikeypan-dev-108",
+      "Url": "tcp://9.134.147.105:15432",
+      "ServerName": "108.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "334": {
+      "ServerId": 334,
+      "DisplayName": "kyomusun-aw",
+      "Url": "tcp://101.226.147.200:23340",
+      "ServerName": "334.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "402": {
+      "ServerId": 402,
+      "DisplayName": "qatest-Main402-ct",
+      "Url": "tcp://101.226.147.200:14020",
+      "ServerName": "402.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "103": {
+      "ServerId": 103,
+      "DisplayName": "qatest-Main103-ct",
+      "Url": "tcp://lb-p0j6jm0c-ipmy1kf6jdcwg3nh.clb.sg-tencentclb.com:10103",
+      "ServerName": "103.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "447": {
+      "ServerId": 447,
+      "DisplayName": "elevens-yang-dev",
+      "Url": "tcp://21.6.28.74:15432",
+      "ServerName": "447.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "80": {
+      "ServerId": 80,
+      "DisplayName": "devinding-battle",
+      "Url": "tcp://9.135.62.120:25432",
+      "ServerName": "80.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "322": {
+      "ServerId": 322,
+      "DisplayName": "jesyyan-aw",
+      "Url": "tcp://101.226.147.200:23220",
+      "ServerName": "322.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "400": {
+      "ServerId": 400,
+      "DisplayName": "kermitliu-idc(idctest-400)",
+      "Url": "tcp://101.226.147.200:14000",
+      "ServerName": "400.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "201": {
+      "ServerId": 201,
+      "DisplayName": "qatest-Dev201",
+      "Url": "tcp://lb-p0j6jm0c-ipmy1kf6jdcwg3nh.clb.sg-tencentclb.com:10201",
+      "ServerName": "201.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "304": {
+      "ServerId": 304,
+      "DisplayName": "lotharhou-aw",
+      "Url": "tcp://101.226.147.200:23040",
+      "ServerName": "304.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "323": {
+      "ServerId": 323,
+      "DisplayName": "rczhang-aw(323)",
+      "Url": "tcp://101.226.147.200:23230",
+      "ServerName": "323.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "326": {
+      "ServerId": 326,
+      "DisplayName": "jetmo-aw",
+      "Url": "tcp://101.226.147.200:23260",
+      "ServerName": "326.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "333": {
+      "ServerId": 333,
+      "DisplayName": "chenyuhua-aw",
+      "Url": "tcp://101.226.147.200:23330",
+      "ServerName": "333.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "345": {
+      "ServerId": 345,
+      "DisplayName": "qihangcheng-aw",
+      "Url": "tcp://101.226.147.200:23450",
+      "ServerName": "345.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "101": {
+      "ServerId": 101,
+      "DisplayName": "qatest-Main101",
+      "Url": "tcp://lb-p0j6jm0c-ipmy1kf6jdcwg3nh.clb.sg-tencentclb.com:10101",
+      "ServerName": "101.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "337": {
+      "ServerId": 337,
+      "DisplayName": "puddinhuang-aw",
+      "Url": "tcp://101.226.147.200:23370",
+      "ServerName": "337.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "102": {
+      "ServerId": 102,
+      "DisplayName": "qatest-Main102-ct",
+      "Url": "tcp://lb-p0j6jm0c-ipmy1kf6jdcwg3nh.clb.sg-tencentclb.com:10102",
+      "ServerName": "102.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "338": {
+      "ServerId": 338,
+      "DisplayName": "oybouyang-aw",
+      "Url": "tcp://101.226.147.200:23380",
+      "ServerName": "338.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "340": {
+      "ServerId": 340,
+      "DisplayName": "leonczhang-340",
+      "Url": "tcp://101.226.147.200:23400",
+      "ServerName": "340.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "344": {
+      "ServerId": 344,
+      "DisplayName": "lingfeiwang-aw",
+      "Url": "tcp://101.226.147.200:23440",
+      "ServerName": "344.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "390": {
+      "ServerId": 390,
+      "DisplayName": "yiminchu-aw",
+      "Url": "tcp://101.226.147.200:23900",
+      "ServerName": "390.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "346": {
+      "ServerId": 346,
+      "DisplayName": "serenoshen-aw",
+      "Url": "tcp://101.226.147.200:23460",
+      "ServerName": "346.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "1": {
+      "ServerId": 1,
+      "DisplayName": "特米纳尔",
+      "Url": "tcp://formal.kaleidorider.qq.com:10010",
+      "ServerName": "1.80.0",
+      "Priority": 200,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "202": {
+      "ServerId": 202,
+      "DisplayName": "qatest-Dev202-ct",
+      "Url": "tcp://lb-p0j6jm0c-ipmy1kf6jdcwg3nh.clb.sg-tencentclb.com:10202",
+      "ServerName": "202.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "203": {
+      "ServerId": 203,
+      "DisplayName": "qatest-Dev203-ct",
+      "Url": "tcp://lb-p0j6jm0c-ipmy1kf6jdcwg3nh.clb.sg-tencentclb.com:10203",
+      "ServerName": "203.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "17": {
+      "ServerId": 17,
+      "DisplayName": "预发布-17-ct",
+      "Url": "tcp://lb-43sursuc-ml3i8e5qyzovgsx4.clb.sg-tencentclb.com:10170",
+      "ServerName": "17.80.0",
+      "Priority": 198,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "18": {
+      "ServerId": 18,
+      "DisplayName": "预发布-18",
+      "Url": "tcp://lb-43sursuc-ml3i8e5qyzovgsx4.clb.sg-tencentclb.com:10180",
+      "ServerName": "18.80.0",
+      "Priority": 198,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "320": {
+      "ServerId": 320,
+      "DisplayName": "jetmo-publish-aw",
+      "Url": "tcp://101.226.147.200:23200",
+      "ServerName": "320.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "104": {
+      "ServerId": 104,
+      "DisplayName": "qatest-Publish104",
+      "Url": "tcp://lb-p0j6jm0c-ipmy1kf6jdcwg3nh.clb.sg-tencentclb.com:10104",
+      "ServerName": "104.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "311": {
+      "ServerId": 311,
+      "DisplayName": "jsonji-aw",
+      "Url": "tcp://101.226.147.200:23110",
+      "ServerName": "311.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "403": {
+      "ServerId": 403,
+      "DisplayName": "qatest-Main403-ct",
+      "Url": "tcp://101.226.147.200:14030",
+      "ServerName": "403.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "328": {
+      "ServerId": 328,
+      "DisplayName": "qatest-Dev328",
+      "Url": "tcp://101.226.147.200:13280",
+      "ServerName": "328.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "329": {
+      "ServerId": 329,
+      "DisplayName": "qatest-Dev329-ct",
+      "Url": "tcp://101.226.147.200:13290",
+      "ServerName": "329.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "6": {
+      "ServerId": 6,
+      "DisplayName": "chinajoy-6",
+      "Url": "tcp://prod.kaleidorider.qq.com:10060",
+      "ServerName": "6.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "310": {
+      "ServerId": 310,
+      "DisplayName": "鸿蒙适配区",
+      "Url": "tcp://101.226.147.200:13100",
+      "ServerName": "310.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "301": {
+      "ServerId": 301,
+      "DisplayName": "robinrxu-301",
+      "Url": "tcp://101.226.147.200:23010",
+      "ServerName": "301.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "302": {
+      "ServerId": 302,
+      "DisplayName": "robinrxu-302",
+      "Url": "tcp://101.226.147.200:23020",
+      "ServerName": "302.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "303": {
+      "ServerId": 303,
+      "DisplayName": "robinrxu-303",
+      "Url": "tcp://101.226.147.200:23030",
+      "ServerName": "303.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "305": {
+      "ServerId": 305,
+      "DisplayName": "jockieguo-aw",
+      "Url": "tcp://101.226.147.200:23050",
+      "ServerName": "305.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "376": {
+      "ServerId": 376,
+      "DisplayName": "rileyhan-aw",
+      "Url": "tcp://101.226.147.200:23760",
+      "ServerName": "376.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "347": {
+      "ServerId": 347,
+      "DisplayName": "louisi-347",
+      "Url": "tcp://101.226.147.200:23470",
+      "ServerName": "347.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "77": {
+      "ServerId": 77,
+      "DisplayName": "louisi-77",
+      "Url": "tcp://21.6.29.239:25432",
+      "ServerName": "77.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "2": {
+      "ServerId": 2,
+      "DisplayName": "特米纳尔2",
+      "Url": "tcp://formal.kaleidorider.qq.com:10020",
+      "ServerName": "2.80.0",
+      "Priority": 1,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "82": {
+      "ServerId": 82,
+      "DisplayName": "ellenwei-dev",
+      "Url": "tcp://9.135.57.222:25432",
+      "ServerName": "82.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "300": {
+      "ServerId": 300,
+      "DisplayName": "策划AI-aw(300)",
+      "Url": "tcp://101.226.147.200:23000",
+      "ServerName": "300.80.0",
+      "Priority": 0,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "307": {
+      "ServerId": 307,
+      "DisplayName": "karonwang-aw(307)",
+      "Url": "tcp://101.226.147.200:23070",
+      "ServerName": "307.80.0",
+      "Priority": 0,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "112": {
+      "ServerId": 112,
+      "DisplayName": "richymeng-92",
+      "Url": "tcp://9.134.3.92:15432",
+      "ServerName": "112.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "308": {
+      "ServerId": 308,
+      "DisplayName": "elevensyang-308",
+      "Url": "tcp://101.226.147.200:23080",
+      "ServerName": "308.80.0",
+      "Priority": 0,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "116": {
+      "ServerId": 116,
+      "DisplayName": "richymeng-25",
+      "Url": "tcp://9.135.26.25:15432",
+      "ServerName": "116.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "168": {
+      "ServerId": 168,
+      "DisplayName": "richymeng-any-t3",
+      "Url": "tcp://richymeng-tlinux3.devcloud.woa.com:15432",
+      "ServerName": "168.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "86": {
+      "ServerId": 86,
+      "DisplayName": "jokerxliu",
+      "Url": "tcp://9.135.15.63:15431",
+      "ServerName": "86.81.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "404": {
+      "ServerId": 404,
+      "DisplayName": "idctest-404",
+      "Url": "tcp://101.226.147.200:14040",
+      "ServerName": "404.81.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "75": {
+      "ServerId": 75,
+      "DisplayName": "jockieguo-75",
+      "Url": "tcp://9.134.131.23:25432",
+      "ServerName": "75.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "9": {
+      "ServerId": 9,
+      "DisplayName": "跑测-9",
+      "Url": "tcp://formal.kaleidorider.qq.com:10090",
+      "ServerName": "9.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "88": {
+      "ServerId": 88,
+      "DisplayName": "richymeng-any-t4",
+      "Url": "tcp://ouou.devcloud.woa.com:15432",
+      "ServerName": "",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "309": {
+      "ServerId": 309,
+      "DisplayName": "minzhiwang-aw(309)",
+      "Url": "tcp://101.226.147.200:23090",
+      "ServerName": "309.80.0",
+      "Priority": 100,
+      "Status": "ESMGServerStatus::Normal"
+    },
+    "312": {
+      "ServerId": 312,
+      "DisplayName": "kermitliu-312",
+      "Url": "tcp://101.226.147.200:23120",
+      "ServerName": "312.80.0",
+      "Priority": 0,
+      "Status": "ESMGServerStatus::Normal"
+    }
+  }
+}

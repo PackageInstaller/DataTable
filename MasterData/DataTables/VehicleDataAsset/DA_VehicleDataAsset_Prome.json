@@ -1,0 +1,646 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Prome.BP_Vehicle_Prome_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Prome_Display.BP_Vehicle_Prome_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "MagicCube",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Model/SK_Prome_MagicCube.SK_Prome_MagicCube",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "AdditionalMeshPivot",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T07/Model/SK_T07_Ctrl.SK_T07_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T07/Model/SK_T07.SK_T07",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T07/Model/MI_T07_Shell.MI_T07_Shell",
+        "/Game/SMG/Art/Vehicle/T0X/T07/Model/MI_T07_Glass.MI_T07_Glass",
+        "/Game/SMG/Art/Vehicle/T0X/Common/Z2/MI_T0X_Tyre_02_Z2.MI_T0X_Tyre_02_Z2",
+        "/Game/SMG/Art/Vehicle/T0X/T07/Model/MI_T07_Metal.MI_T07_Metal"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Fire_Loop_01.NS_Prome_AT_Fire_Loop_01",
+          "SocketName": "rear_PedalB_r",
+          "RelativeLoc": [
+            -32.891811,
+            -6.426982,
+            11.623764
+          ],
+          "RelativeRot": [
+            35.0,
+            -110.0,
+            30.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Fire_Loop_01.NS_Prome_AT_Fire_Loop_01",
+          "SocketName": "rear_PedalB_r",
+          "RelativeLoc": [
+            0.101735,
+            -6.91413,
+            12.052328
+          ],
+          "RelativeRot": [
+            35.0,
+            -70.0,
+            30.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Shape_Loop_01.NS_Prome_AT_Shape_Loop_01",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Shape_Loop_01.NS_Prome_AT_Shape_Loop_01",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_Vehicle_loop_06.NS_Prome_Vehicle_loop_06",
+          "SocketName": "L_motor_mf_world_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_Vehicle_loop_06.NS_Prome_Vehicle_loop_06",
+          "SocketName": "R_motor_mf_world_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T07/Model/SK_T07_Ctrl.SK_T07_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T07/Model/SK_T07.SK_T07",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T07/Model/MI_T07_Shell.MI_T07_Shell",
+        "/Game/SMG/Art/Vehicle/T0X/T07/Model/MI_T07_Glass.MI_T07_Glass",
+        "/Game/SMG/Art/Vehicle/T0X/Common/Z2/MI_T0X_Tyre_02_Z2.MI_T0X_Tyre_02_Z2"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Fire_Loop_02.NS_Prome_AT_Fire_Loop_02",
+          "SocketName": "rear_PedalB_r",
+          "RelativeLoc": [
+            -32.891811,
+            -6.426982,
+            11.623764
+          ],
+          "RelativeRot": [
+            35.0,
+            -110.0,
+            30.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Fire_Loop_02.NS_Prome_AT_Fire_Loop_02",
+          "SocketName": "rear_PedalB_r",
+          "RelativeLoc": [
+            0.101735,
+            -6.91413,
+            12.052328
+          ],
+          "RelativeRot": [
+            35.0,
+            -70.0,
+            30.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Shape_Loop_01.NS_Prome_AT_Shape_Loop_01",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Shape_Loop_01.NS_Prome_AT_Shape_Loop_01",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_AT_Sparkles_Loop_01.NS_Prome_AT_Sparkles_Loop_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            31.0,
+            35.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -6.713654
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_Vehicle_loop_05.NS_Prome_Vehicle_loop_05",
+          "SocketName": "R_motor_mf_local_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_Vehicle_loop_05.NS_Prome_Vehicle_loop_05",
+          "SocketName": "L_motor_mf_world_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_Prome.NS_Prome",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            11.608694,
+            -8.228347,
+            0.000124
+          ],
+          "RelativeRot": [
+            -90.0,
+            -172.874969,
+            83.526329
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_Prome_2.NS_Prome_2",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_Prome_2.NS_Prome_2",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_Prome_4.NS_Prome_4",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -16.079382,
+            -0.16396,
+            0.032798
+          ],
+          "RelativeRot": [
+            -90.0,
+            20.139612,
+            -20.139435
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_Prome_Vehicle_15.NS_Prome_Vehicle_15",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_Elec_Loop_01.NS_Prome_Elec_Loop_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -0.001425,
+            -37.732098,
+            44.947048
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_Prome_Vehicle_14.NS_Prome_Vehicle_14",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -13.517068,
+            38.955772,
+            -40.932384
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_Prome_Vehicle_14.NS_Prome_Vehicle_14",
+          "SocketName": "body",
+          "RelativeLoc": [
+            13.055883,
+            38.954018,
+            -40.931484
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_Prome_Vehicle_15.NS_Prome_Vehicle_15",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_Elec_Loop_02.NS_Prome_Elec_Loop_02",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            -5.377496,
+            -2.663562,
+            -0.00053
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Advanced/NS_Prome_Elec_Loop_02.NS_Prome_Elec_Loop_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -0.159326,
+            -10.48452,
+            -0.000936
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Prome/Ns_Show/NS_JN_MotorShow_Sparke_01.NS_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000175,
+            -104.472717,
+            38.152409
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Motorshow_1_Montage.AM_Prome_Lobby_Motorshow_1_Montage",
+      "AdditionalMeshAnim": {
+        "MagicCube": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Motorshow_MagicCube_Montage.AM_Prome_Lobby_Motorshow_MagicCube_Montage"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Motorshow_2_Montage.AM_Prome_Lobby_Motorshow_2_Montage",
+      "AdditionalMeshAnim": {
+        "MagicCube": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Motorshow_MagicCube_Montage.AM_Prome_Lobby_Motorshow_MagicCube_Montage"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_MotorShow_SpecialIdle.AM_Prome_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Prome.SFX_System_Character_Prome"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.043083,
+      15.522797
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -1.955856,
+      8.295326
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -17.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -68.0,
+    5.0,
+    1.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Prome.T_Dynamic_Motor_Prome",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Prome.T_Dynamic_GachaMotor_S_Prome"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -100.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -20.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -40.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Prome_All_Attack_Vfx.LS_Prome_All_Attack_Vfx"
+}

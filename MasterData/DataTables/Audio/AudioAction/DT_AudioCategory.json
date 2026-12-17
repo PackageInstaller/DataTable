@@ -1,0 +1,17 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Audio/AudioAction/SAudioCategory.SAudioCategory",
+  "count": 2,
+  "rows": {
+    "1": {
+      "CategoryName": "EAudioCategory::NewEnumerator1",
+      "CategoryEnterEvent": "Music_InGame_Enter",
+      "CategoryLeaveEvent": "Music_InGame_Leave"
+    },
+    "2": {
+      "CategoryName": "EAudioCategory::NewEnumerator0",
+      "CategoryEnterEvent": "Music_System_Enter",
+      "CategoryLeaveEvent": "Music_System_Leave"
+    }
+  }
+}

@@ -1,0 +1,5553 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGAISkillSettings",
+  "count": 145,
+  "rows": {
+    "240000": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Ability_Death_Proc_GAValue.Ability_Death_Proc_GAValue_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "子表Part2占位",
+      "LOC_Desc": "敌人技能自表，ID从240000开始，建技能时自动查重，编表时候自动合并到主表",
+      "DevName": "总攻加满",
+      "TargetPicker": {
+        "ID": 1
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210344"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240001": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_ZumaConvert.Ability_ZumaConvert_C",
+      "Notice": "邻格染色",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "邻格染色",
+      "LOC_Desc": "邻格染色",
+      "DevName": "邻格染色",
+      "TargetPicker": {
+        "ID": 157
+      },
+      "bDeathWhisper": true,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "ZumaBlue"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240002": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Minion_VolatileDeath/Ability_Minion_VolatileDeath_210384.Ability_Minion_VolatileDeath_210384_C",
+      "Notice": "寄居箱（CMG1）_爆破玩法",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "箱群生存策略",
+      "LOC_Desc": "自杀时对周围敌方造成少量伤害。",
+      "DevName": "箱群生存策略",
+      "TargetPicker": {
+        "ID": 155
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210383"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.2
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240003": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_Electro.Ability_MazeMinion_Dead_Electro_C",
+      "Notice": "Maze闪电易伤",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "触电",
+      "LOC_Desc": "被击杀时，对「万径之王」施加<Chara_Pink_Regular_20>【触电】</>。\r\n被激活时，对己方全体施加<Chara_Pink_Regular_20>【触电】</>。\r\n同时，自身会在召唤后一定时间后激活。\r\n<Chara_Pink_Regular_20>【触电】</>：受到伤害提高。",
+      "DevName": "Maze闪电易伤",
+      "TargetPicker": {
+        "ID": 20
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230031"
+        },
+        "Impact": {
+          "Name": "MAZE_Test_Electro_huge"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240004": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_Energy.Ability_MazeMinion_Dead_Energy_C",
+      "Notice": "Maze被怪吸增费",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "「迷途·盈能」被激活，能量消耗增加",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "能量正负极",
+      "LOC_Desc": "被击杀时，则使己方下2张任意技能牌的能量消耗降低<Chara_Pink_Regular_20>1</>点；\r\n被激活时，则使己方下2张任意技能牌的能量消耗提高<Chara_Pink_Regular_20>1</>点。\r\n同时，自身会在召唤后一定时间后激活。",
+      "DevName": "Maze被怪吸增费",
+      "TargetPicker": {
+        "ID": 1
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230033"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240005": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_Heal.Ability_MazeMinion_Dead_Heal_C",
+      "Notice": "Maze回血",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "无言治愈",
+      "LOC_Desc": "被击杀时，使己方全体回复生命值。\r\n被激活时，使敌方全体回复生命值。\r\n同时，自身会在召唤后一定时间后激活。",
+      "DevName": "Maze回血",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230034"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240006": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_Energy_Ally.Ability_MazeMinion_Dead_Energy_Ally_C",
+      "Notice": "Maze被人吸减费",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "能量正负极",
+      "LOC_Desc": "被击杀时，则使己方下2张任意技能牌的能量消耗降低<Chara_Pink_Regular_20>1</>点；\r\n被激活时，则使己方下2张任意技能牌的能量消耗提高<Chara_Pink_Regular_20>1</>点。\r\n同时，自身会在召唤后一定时间后激活。",
+      "DevName": "Maze被人吸减费",
+      "TargetPicker": {
+        "ID": 1
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230032"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240007": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_New_Switch01.Ability_MazeBoss_New_Switch01_C",
+      "Notice": "Maze转场1",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "凌空迂回",
+      "LOC_Desc": "释放一定次数的技能后，腾至近地空中，进入不可选中状态，并持续进行召唤。",
+      "DevName": "Maze转场1",
+      "TargetPicker": {
+        "ID": 20
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearMonster": {
+          "Settlement": {
+            "Name": "240021"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "LockHp": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240008": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Core_In.Ability_MazeBoss_Core_In_C",
+      "Notice": "Maze化茧",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，重置自身当前韧性值至<Chara_Pink_Regular_20>12</>点；\r\n若在<Chara_Pink_Regular_20>【防御】</>状态结束前未被破韧，则激活所有召唤物，短暂免疫削韧并对己方全体造成致命伤害。",
+      "DevName": "Maze化茧",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210423"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/240008.lua"
+    },
+    "240009": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_ZumaDefence.Ability_ZumaDefence_C",
+      "Notice": "无效伤害",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "无效伤害",
+      "LOC_Desc": "无效伤害",
+      "DevName": "无效伤害",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240011": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_New_Switch02.Ability_MazeBoss_New_Switch02_C",
+      "Notice": "Maze转场2",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "Maze转场2",
+      "TargetPicker": {
+        "ID": 106
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "UnlockHp": {
+          "Settlement": {
+            "Name": "240012"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "240092"
+          },
+          "Impact": {
+            "Name": "BulletHitPlayerDefault"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240012": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_New_Switch03.Ability_MazeBoss_New_Switch03_C",
+      "Notice": "Maze转场3",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "Maze转场3",
+      "TargetPicker": {
+        "ID": 106
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240022"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/240010.lua"
+    },
+    "240013": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_ErasureConvert.Ability_ErasureConvert_C",
+      "Notice": "邻格染色",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "三消染色",
+      "LOC_Desc": "三消染色",
+      "DevName": "三消染色",
+      "TargetPicker": {
+        "ID": 103
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240014": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Core_BreakOut.Ability_MazeBoss_Core_BreakOut_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "MAZE核心break出",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240014"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240015": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_OffLockHp.Ability_MazeBoss_OffLockHp_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "MAZE取消锁血",
+      "TargetPicker": {
+        "ID": 20
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240012"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240016": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Skills/Ability_ReAlive_School.Ability_ReAlive_School_C",
+      "Notice": "课桌复活技能",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "课桌复活技能",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240016"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/240016.lua"
+    },
+    "240017": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeP2_BreakResetBP.Ability_MazeP2_BreakResetBP_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "Maze重置韧性",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/240009.lua"
+    },
+    "240018": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_CoreOutSummon.Ability_MazeBoss_CoreOutSummon_C",
+      "Notice": "MazeP3召唤反击",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "弹射召唤物进入战斗，不同种召唤物拥有不同的死亡效果。在阶段二时，若释放此技能前进入了破韧状态，则恢复所有韧性值。",
+      "DevName": "MazeP3召唤反击",
+      "TargetPicker": {
+        "ID": 147
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230016"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "MazeAbsorb": {
+          "Settlement": {
+            "Name": "230016"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240009.lua"
+    },
+    "240019": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_P2Absorb.Ability_MazeBoss_P2Absorb_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "自爆激活",
+      "LOC_Desc": "激活所有召唤物，使召唤物自身的激活效果生效。",
+      "DevName": "P2吸收融合",
+      "TargetPicker": {
+        "ID": 126
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "Clear": {
+          "Settlement": {
+            "Name": "240019"
+          },
+          "Impact": {
+            "Name": "MazeAbsorb"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240020": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_Explosion_Ally.Ability_MazeMinion_Dead_Explosion_Ally_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "引火炸身",
+      "LOC_Desc": "被击杀时，对击杀者造成少量伤害。同时，自身会在召唤后一定时间后激活。",
+      "DevName": "Maze炸弹炸友军",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240020"
+        },
+        "Impact": {
+          "Name": "MAZE_Test_Explosion_Chara"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240021": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_SelfDead.Ability_MazeMinion_SelfDead_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "Maze小怪自杀",
+      "TargetPicker": {
+        "ID": 106
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210428"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240022": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/GenericEnemy/Ability_CMG5_Sokoban_Block.Ability_CMG5_Sokoban_Block_C",
+      "Notice": "推箱阻塞",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "推箱阻塞",
+      "LOC_Desc": "推箱阻塞",
+      "DevName": "None",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240023": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MonthlyActivity/Ability_Monthly_WhaleCounter.Ability_Monthly_WhaleCounter_C",
+      "Notice": "反击加伤",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "反击加伤",
+      "LOC_Desc": "反击加伤",
+      "DevName": "反击加伤",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240024": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_Heal_Ally.Ability_MazeMinion_Dead_Heal_Ally_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "无言治愈",
+      "LOC_Desc": "被击杀时，使击杀者回复生命值。同时，自身会在召唤后一定时间后激活。",
+      "DevName": "Maze回血给友军",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240024"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240025": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_Electro_Ally.Ability_MazeMinion_Dead_Electro_Ally_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "触电",
+      "LOC_Desc": "被击杀时，对「万径之王」施加<Chara_Pink_Regular_20>【触电】</>。\r\n被激活时，对己方全体施加<Chara_Pink_Regular_20>【触电】</>。\r\n同时，自身会在召唤后一定时间后激活。\r\n<Chara_Pink_Regular_20>【触电】</>：受到伤害提高。",
+      "DevName": "Maze闪电易伤给友军",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240025"
+        },
+        "Impact": {
+          "Name": "MAZE_Test_Electro_huge"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240026": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Charging_P3.Ability_MazeBoss_Charging_P3_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "「万径之王」开始蓄力",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "砸地",
+      "LOC_Desc": "进行<Chara_Pink_Regular_20>【蓄力】</>，蓄力完成后对己方全体造成中量伤害。",
+      "DevName": "P2砸地",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240026"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "Lookat": {
+          "Settlement": {
+            "Name": "0_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "0_2"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240031": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P1Summon01.Ability_MazePrologue_P1Summon01_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "弹射召唤物入场，各召唤物拥有独特的死亡效果：\r\n「启行」：若被己方击杀，对敌方全体造成伤害；若被敌方击杀，对己方全体造成伤害。\r\n「迷途」：若被己方击杀，回复敌方全体生命值；若被敌方击杀，回复己方全体生命值。",
+      "DevName": "序章mazeP1召唤01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240032": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P1Summon02.Ability_MazePrologue_P1Summon02_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "序章mazeP1召唤02",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240033": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P1Charging.Ability_MazePrologue_P1Charging_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体",
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "「万径之王」开始蓄力",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "砸地",
+      "LOC_Desc": "进行<Chara_Pink_Regular_20>【蓄力】</>，蓄力完成后对己方全体造成大量伤害。",
+      "DevName": "序章MazeP1砸地",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240033"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240034": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P2Charging.Ability_MazePrologue_P2Charging_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "「万径之王」开始蓄力",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "砸地",
+      "LOC_Desc": "进行<Chara_Pink_Regular_20>【蓄力】</>，蓄力完成后对己方全体造成中量伤害。",
+      "DevName": "序章MazeP2砸地",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240034"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "Lookat": {
+          "Settlement": {
+            "Name": "0_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "0_2"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240035": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P1Summon03.Ability_MazePrologue_P1Summon03_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "序章MazeP1.5召唤小怪01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240036": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P1Summon04.Ability_MazePrologue_P1Summon04_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "序章MazeP1.5召唤小怪02",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240037": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P1Summon05.Ability_MazePrologue_P1Summon05_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "序章MazeP1.5召唤小怪03",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240038": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P1Summon06.Ability_MazePrologue_P1Summon06_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "序章MazeP1.5召唤小怪04",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240039": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P2Summon01.Ability_MazePrologue_P2Summon01_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "序章MazeP2召唤小怪01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240040": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P2Cocoon.Ability_MazePrologue_P2Cocoon_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，一段时间后<Chara_Pink_Regular_20>【防御】</>状态结束，激活所有召唤物并对己方全体造成致命伤害。",
+      "DevName": "序章Maze化茧",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240040"
+        },
+        "Impact": {
+          "Name": "MazeBeam"
+        },
+        "ImpactDelay": 0.1
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240041": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_CoreoutSummon.Ability_MazePrologue_CoreoutSummon_C",
+      "Notice": "MazeP3召唤反击",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "弹射召唤物进入战斗，不同种召唤物拥有不同的死亡效果。在阶段二时，若释放此技能前进入了破韧状态，则恢复所有韧性值。",
+      "DevName": "MazeP3召唤反击",
+      "TargetPicker": {
+        "ID": 147
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240041"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "MazeAbsorb": {
+          "Settlement": {
+            "Name": "0_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240012.lua"
+    },
+    "240042": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_BreakResetBP.Ability_MazePrologue_BreakResetBP_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "序章Maze重置韧性",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/240012.lua"
+    },
+    "240043": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P1Strike.Ability_MazePrologue_P1Strike_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "轰击",
+      "LOC_Desc": "对己方全体造成大量伤害。",
+      "DevName": "序章P1轰击",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240043"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240044": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_Stage2Heal.Ability_MazePrologue_Stage2Heal_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "序章Maze转场3",
+      "TargetPicker": {
+        "ID": 106
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240022"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/240010.lua"
+    },
+    "240045": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_Switch01Counter.Ability_MazePrologue_Switch01Counter_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "序章Maze转场1反击",
+      "TargetPicker": {
+        "ID": 20
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearMonster": {
+          "Settlement": {
+            "Name": "240021"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "LockHp": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240046": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_MoleTagAdd1.Ability_MoleTagAdd1_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "打地鼠加tag",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240047": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_MoleTagAdd2.Ability_MoleTagAdd2_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "打地鼠加tag",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240048": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_MoleAddTag3.Ability_MoleAddTag3_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "打地鼠加tag",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240049": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_Bus/Ability_BusJKCharge.Ability_BusJKCharge_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "锁定",
+        "单体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "蓄力斩击",
+      "LOC_Desc": "对1名己方造成少量伤害，该技能会优先攻击被标记的目标。",
+      "DevName": "公交虫JK蓄力",
+      "TargetPicker": {
+        "ID": 174
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "2103102"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "DMG": {
+          "Settlement": {
+            "Name": "2103102"
+          },
+          "Impact": {
+            "Name": "ComJK_NearAtkHitPlayer"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240050": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_CMG4_Bus_Explosion.Ability_CMG4_Bus_Explosion_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "公交虫无人车合体",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240051": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_CMG5_Bus_Explosion.Ability_CMG5_Bus_Explosion_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "公交虫无人机合体",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240052": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_Boss_Bus_Inhale_New.Ability_Boss_Bus_Inhale_New_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "迷失终途的吞噬",
+      "LOC_Desc": "召唤2名「禁止通行」，同时将其缓缓吸入并吞噬。若吞噬成功，则自身攻击力提高。",
+      "DevName": "公交虫吸入",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "EAT": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BUFF": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240053": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_ZumaIdle.Ability_ZumaIdle_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "邻格染色",
+      "LOC_Desc": "邻格染色",
+      "DevName": "染色怪待机表现",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240054": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_BreakBackP1.Ability_MazeBoss_BreakBackP1_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "None",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240055": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_BreakBackP2.Ability_MazeBoss_BreakBackP2_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "None",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240056": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_Bus/Ability_BusMinionSelfDead.Ability_BusMinionSelfDead_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "迷茫",
+      "LOC_Desc": "不会主动释放技能。当「迷巢」被破韧时，自身会撤离战场。",
+      "DevName": "公交虫小怪1自杀",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210428"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240057": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_Bus/Ability_BusFailed.Ability_BusFailed_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "公交虫吸取失败打断",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240058": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologueInterrupt.Ability_MazePrologueInterrupt_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "序章MAZE打断",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240059": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_Bus/Ability_BusJKSelfDead.Ability_BusJKSelfDead_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "公交虫JK自杀",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210428"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240060": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_Bus/Ability_BusMinionBeEaten.Ability_BusMinionBeEaten_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "公交虫小怪被吃",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "2103104"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240061": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_Bus/Ability_BusMinionEscape01.Ability_BusMinionEscape01_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "公交虫小怪逃离1",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "2103105"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240062": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_Bus/Ability_BusMinionEscape02.Ability_BusMinionEscape02_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "公交虫小怪逃离2",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "2103106"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240063": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_BusBoss_Melee_YSHX_RGY.Ability_BusBoss_Melee_YSHX_RGY_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "振飞冲撞",
+      "LOC_Desc": "对己方全体造成中量伤害，并召唤4名「黑尺·暗」，同时锁定1名己方。",
+      "DevName": "公交虫近战 Bus Melee RGY",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210271"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 4.2
+      },
+      "MultiSettlements": {
+        "ADDBUFF": {
+          "Settlement": {
+            "Name": "210310"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "2103101"
+          },
+          "Impact": {
+            "Name": "ComJK_NearAtkHitPlayer"
+          },
+          "ImpactDelay": 0.0
+        },
+        "ADDTAG": {
+          "Settlement": {
+            "Name": "2103108"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240064": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_Boss_Bus_Inhale_New_YSHX_RGY.Ability_Boss_Bus_Inhale_New_YSHX_RGY_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "公交虫吸入 RGY",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "EAT": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BUFF": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240065": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_Switch01.Ability_MazePrologue_Switch01_C",
+      "Notice": "Maze转场1",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "凌空迂回",
+      "LOC_Desc": "释放一定次数的技能后，腾至近地空中，进入不可选中状态，并持续进行召唤。",
+      "DevName": "序章Maze转场1",
+      "TargetPicker": {
+        "ID": 182
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240022"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearMonster": {
+          "Settlement": {
+            "Name": "240021"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "LockHp": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240010.lua"
+    },
+    "240066": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_Maze_Minion_GetReady.Ability_Maze_Minion_GetReady_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "轮胎蓄力开始",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240067": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_Maze_Minion_GetLit.Ability_Maze_Minion_GetLit_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "轮胎蓄力半途",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240068": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_Maze_Minion_BreakReady.Ability_Maze_Minion_BreakReady_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "轮胎Break蓄力开始",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240069": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_Maze_Minion_BreakLit.Ability_Maze_Minion_BreakLit_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "轮胎Break蓄力半途",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240070": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_Boss_Bus_Inhale_New_YSHX_RB.Ability_Boss_Bus_Inhale_New_YSHX_RB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "迷失终途的吞噬",
+      "LOC_Desc": "召唤2名「禁止通行」，同时将其缓缓吸入并吞噬。若吞噬成功，则自身攻击力提高。",
+      "DevName": "公交虫吸入 RB",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "EAT": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BUFF": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240071": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_BusBoss_Melee_YSHX_RB.Ability_BusBoss_Melee_YSHX_RB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "振飞冲撞",
+      "LOC_Desc": "对己方全体造成中量伤害，并召唤4名「黑尺·暗」，同时锁定1名己方。",
+      "DevName": "公交虫近战 Bus Melee RB",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210271"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 4.2
+      },
+      "MultiSettlements": {
+        "ADDBUFF": {
+          "Settlement": {
+            "Name": "210310"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "2103101"
+          },
+          "Impact": {
+            "Name": "MonsterBigHit"
+          },
+          "ImpactDelay": 0.0
+        },
+        "ADDTAG": {
+          "Settlement": {
+            "Name": "2103108"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240072": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_Boss_Bus_Inhale_New_YSHX_BYG.Ability_Boss_Bus_Inhale_New_YSHX_BYG_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "迷失终途的吞噬",
+      "LOC_Desc": "召唤2名「禁止通行」，同时将其缓缓吸入并吞噬。若吞噬成功，则自身攻击力提高。",
+      "DevName": "公交虫吸入 BYG",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "EAT": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BUFF": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240073": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_BusBoss_Melee_YSHX_BYG.Ability_BusBoss_Melee_YSHX_BYG_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "振飞冲撞",
+      "LOC_Desc": "对己方全体造成中量伤害，并召唤4名「黑尺·暗」，同时锁定1名己方。",
+      "DevName": "公交虫近战 Bus Melee BYG",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210271"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 4.2
+      },
+      "MultiSettlements": {
+        "ADDBUFF": {
+          "Settlement": {
+            "Name": "210310"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "2103101"
+          },
+          "Impact": {
+            "Name": "ComJK_NearAtkHitPlayer"
+          },
+          "ImpactDelay": 0.0
+        },
+        "ADDTAG": {
+          "Settlement": {
+            "Name": "2103108"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240074": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Easy/Ability_Maze_Easy_Summon01.Ability_Maze_Easy_Summon01_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "弹射召唤物入场，各召唤物拥有独特的死亡效果：\r\n「启行」：若被己方击杀，对敌方全体造成伤害；若被敌方击杀，对己方全体造成伤害。\r\n「迷途」：若被己方击杀，回复敌方全体生命值；若被敌方击杀，回复己方全体生命值。",
+      "DevName": "简单MazeP1召唤01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240075": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Easy/Ability_Maze_Easy_Charging01.Ability_Maze_Easy_Charging01_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "「万径之王」开始蓄力",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "砸地",
+      "LOC_Desc": "进行<Chara_Pink_Regular_20>【蓄力】</>，蓄力完成后对己方全体造成中量伤害。",
+      "DevName": "简单MazeP1砸地",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240075"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240076": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Easy/Ability_Maze_Easy_SkyStrike.Ability_Maze_Easy_SkyStrike_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "轰击",
+      "LOC_Desc": "对己方全体造成大量伤害。",
+      "DevName": "简单MazeP1轰击",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240076"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240077": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Easy/Ability_Maze_Easy_Cocoon.Ability_Maze_Easy_Cocoon_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，重置自身当前韧性值至<Chara_Pink_Regular_20>8</>点；\r\n若在<Chara_Pink_Regular_20>【防御】</>状态结束前未被破韧，则激活所有召唤物，短暂免疫削韧并对己方全体造成致命伤害。",
+      "DevName": "简单Maze化茧",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240040"
+        },
+        "Impact": {
+          "Name": "MazeBeam"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240011.lua"
+    },
+    "240078": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Easy/Ability_Maze_Easy_Summon03.Ability_Maze_Easy_Summon03_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "简单MazeP2召唤小怪01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240079": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Easy/Ability_Maze_Easy_P2Absorb.Ability_Maze_Easy_P2Absorb_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "自爆激活",
+      "LOC_Desc": "激活所有召唤物，使召唤物自身的激活效果生效。",
+      "DevName": "简单MazeP2自爆激活",
+      "TargetPicker": {
+        "ID": 126
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240019"
+        },
+        "Impact": {
+          "Name": "MazeAbsorb"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240080": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon01.Ability_Maze_Normal_Summon01_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "弹射召唤物入场，各召唤物拥有独特的死亡效果：\r\n「启行」：若被己方击杀，对敌方全体造成伤害；若被敌方击杀，对己方全体造成伤害。\r\n「迷途」：若被己方击杀，回复敌方全体生命值；若被敌方击杀，回复己方全体生命值。",
+      "DevName": "普通MazeP1召唤01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240081": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Charging01.Ability_Maze_Normal_Charging01_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "「万径之王」开始蓄力",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "砸地",
+      "LOC_Desc": "进行<Chara_Pink_Regular_20>【蓄力】</>，蓄力完成后对己方全体造成中量伤害。",
+      "DevName": "普通MazeP1砸地",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240081"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240082": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_SkyStrike.Ability_Maze_Normal_SkyStrike_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "轰击",
+      "LOC_Desc": "对己方全体造成大量伤害。",
+      "DevName": "普通MazeP1轰击",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240082"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240083": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Cocoon.Ability_Maze_Normal_Cocoon_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，重置自身当前韧性值至<Chara_Pink_Regular_20>14</>点；\r\n若在<Chara_Pink_Regular_20>【防御】</>状态结束前未被破韧，则激活所有召唤物，短暂免疫削韧并对己方全体造成致命伤害。",
+      "DevName": "普通Maze化茧",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240083"
+        },
+        "Impact": {
+          "Name": "MazeBeam"
+        },
+        "ImpactDelay": 0.1
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240083.lua"
+    },
+    "240084": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon03.Ability_Maze_Normal_Summon03_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP2召唤小怪01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240085": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_P2Absorb.Ability_Maze_Normal_P2Absorb_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "自爆激活",
+      "LOC_Desc": "激活所有召唤物，使召唤物自身的激活效果生效。",
+      "DevName": "普通MazeP2自爆激活",
+      "TargetPicker": {
+        "ID": 126
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240019"
+        },
+        "Impact": {
+          "Name": "MazeAbsorb"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240086": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_Boss_Bus_Inhale_New_RGB.Ability_Boss_Bus_Inhale_New_RGB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "迷失终途的吞噬",
+      "LOC_Desc": "召唤2名「禁止通行」，同时将其缓缓吸入并吞噬。若吞噬成功，则自身攻击力提高。",
+      "DevName": "公交虫吸入 RGB",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "EAT": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BUFF": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240087": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_BusBoss_Melee_RGB.Ability_BusBoss_Melee_RGB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "振飞冲撞",
+      "LOC_Desc": "对己方全体造成中量伤害，并召唤4名「黑尺·暗」，同时锁定1名己方。",
+      "DevName": "公交虫近战 Bus Melee RGB",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210271"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 4.2
+      },
+      "MultiSettlements": {
+        "ADDBUFF": {
+          "Settlement": {
+            "Name": "210310"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "2103101"
+          },
+          "Impact": {
+            "Name": "ComJK_NearAtkHitPlayer"
+          },
+          "ImpactDelay": 0.0
+        },
+        "ADDTAG": {
+          "Settlement": {
+            "Name": "2103108"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240088": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_Boss_Bus_Inhale_New_RGBY.Ability_Boss_Bus_Inhale_New_RGBY_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "迷失终途的吞噬",
+      "LOC_Desc": "召唤2名「禁止通行」，同时将其缓缓吸入并吞噬。若吞噬成功，则自身攻击力提高。",
+      "DevName": "公交虫吸入 RGBY",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "EAT": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BUFF": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240089": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Bus/Ability_BusBoss_Melee_RGBY.Ability_BusBoss_Melee_RGBY_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "振飞冲撞",
+      "LOC_Desc": "对己方全体造成中量伤害，并召唤4名「黑尺·暗」，同时锁定1名己方。",
+      "DevName": "公交虫近战 Bus Melee RGBY",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210271"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 4.2
+      },
+      "MultiSettlements": {
+        "ADDBUFF": {
+          "Settlement": {
+            "Name": "210310"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "2103101"
+          },
+          "Impact": {
+            "Name": "ComJK_NearAtkHitPlayer"
+          },
+          "ImpactDelay": 0.0
+        },
+        "ADDTAG": {
+          "Settlement": {
+            "Name": "2103108"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240090": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_P1Absorb.Ability_Maze_Normal_P1Absorb_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "自爆激活",
+      "LOC_Desc": "激活所有召唤物，使召唤物自身的激活效果生效。",
+      "DevName": "普通MazeP1吸收融合",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230016"
+        },
+        "Impact": {
+          "Name": "MazeAbsorb"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240091": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Switch01.Ability_Maze_Normal_Switch01_C",
+      "Notice": "普通Maze转场1",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "凌空迂回",
+      "LOC_Desc": "释放一定次数的技能后，腾至近地空中，进入不可选中状态，并持续进行召唤。",
+      "DevName": "普通Maze转场1",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearMonster": {
+          "Settlement": {
+            "Name": "240021"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "LockHp": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240092": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Switch02.Ability_Maze_Normal_Switch02_C",
+      "Notice": "普通Maze转场2",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "普通Maze转场2",
+      "TargetPicker": {
+        "ID": 106
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "UnlockHp": {
+          "Settlement": {
+            "Name": "240012"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "240092"
+          },
+          "Impact": {
+            "Name": "BulletHitPlayerDefault"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240093": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Switch03.Ability_Maze_Normal_Switch03_C",
+      "Notice": "普通Maze转场3",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "普通Maze转场3",
+      "TargetPicker": {
+        "ID": 106
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240022"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/240010.lua"
+    },
+    "240094": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Charging02.Ability_Maze_Normal_Charging02_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "「万径之王」开始蓄力",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "砸地",
+      "LOC_Desc": "进行<Chara_Pink_Regular_20>【蓄力】</>，蓄力完成后对己方全体造成中量伤害。",
+      "DevName": "普通MazeP2砸地",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240081"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240095": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_SkyStrike_YSLZ.Ability_Maze_Normal_SkyStrike_YSLZ_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "轰击",
+      "LOC_Desc": "对己方全体造成大量伤害。",
+      "DevName": "癔兽连战MazeP1轰击1",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240082"
+        },
+        "Impact": {
+          "Name": "MonsterBigHit"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240096": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon01_BlueYG.Ability_Maze_Normal_Summon01_BlueYG_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "弹射召唤物入场，各召唤物拥有独特的死亡效果：\r\n「启行」：若被己方击杀，对敌方全体造成伤害；若被敌方击杀，对己方全体造成伤害。\r\n「迷途」：若被己方击杀，回复敌方全体生命值；若被敌方击杀，回复己方全体生命值。",
+      "DevName": "普通MazeP1召唤01蓝黄绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240097": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon03_BlueYG.Ability_Maze_Normal_Summon03_BlueYG_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP2召唤小怪01蓝黄绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240098": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_explosion_Prologue.Ability_MazeMinion_Dead_explosion_Prologue_C",
+      "Notice": "Maze炸弹被吸入",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "引火炸身",
+      "LOC_Desc": "若在激活前被击杀，则对「万径之王」造成中量伤害。自身会在被召唤后一定时间后自动激活。",
+      "DevName": "序章Maze炸弹被吸入",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230020_0"
+        },
+        "Impact": {
+          "Name": "MAZE_Test_Explosion_Most"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "AddGA": {
+          "Settlement": {
+            "Name": "240044"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240099": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon01_GreenRB.Ability_Maze_Normal_Summon01_GreenRB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP1召唤01绿红蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240100": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon01_GreenYB.Ability_Maze_Normal_Summon01_GreenYB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP1召唤01绿黄蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240101": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon01_RGBY.Ability_Maze_Normal_Summon01_RGBY_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP1召唤01红黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240102": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon03_GreenRB.Ability_Maze_Normal_Summon03_GreenRB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP2召唤小怪01绿红蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240103": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon03_GreenYB.Ability_Maze_Normal_Summon03_GreenYB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP2召唤小怪01绿黄蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240104": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon03_RGBY.Ability_Maze_Normal_Summon03_RGBY_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP2召唤小怪01红蓝黄绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240105": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon01_RedBG.Ability_Maze_Normal_Summon01_RedBG_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP1召唤01红蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240106": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Summon03_RedBG.Ability_Maze_Normal_Summon03_RedBG_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "普通MazeP2召唤小怪01红蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240107": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/UniversalDeath_InPlace/Ability_Monthly002Death.Ability_Monthly002Death_C",
+      "Notice": "箱潜王-死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "月度活动箱子死亡",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200999"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240108": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/UniversalDeath_InPlace/Ability_Monthly006Death.Ability_Monthly006Death_C",
+      "Notice": "Maze-死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "月度活动maze死亡",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200999"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240109": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/UniversalDeath_InPlace/Ability_Monthly005Death.Ability_Monthly005Death_C",
+      "Notice": "王座-死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "月度活动王座死亡",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200999"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240110": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Cocoon_BlueYG.Ability_Maze_Normal_Cocoon_BlueYG_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，重置自身当前韧性值至<Chara_Pink_Regular_20>14</>点；\r\n若在<Chara_Pink_Regular_20>【防御】</>状态结束前未被破韧，则激活所有召唤物，短暂免疫削韧并对己方全体造成致命伤害。",
+      "DevName": "普通Maze化茧蓝黄绿",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240083"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240083.lua"
+    },
+    "240111": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Cocoon_GreenRB.Ability_Maze_Normal_Cocoon_GreenRB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，重置自身当前韧性值至<Chara_Pink_Regular_20>14</>点；\r\n若在<Chara_Pink_Regular_20>【防御】</>状态结束前未被破韧，则激活所有召唤物，短暂免疫削韧并对己方全体造成致命伤害。",
+      "DevName": "普通Maze化茧绿红蓝",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240083"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240083.lua"
+    },
+    "240112": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Cocoon_GreenYB.Ability_Maze_Normal_Cocoon_GreenYB_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，重置自身当前韧性值至<Chara_Pink_Regular_20>14</>点；\r\n若在<Chara_Pink_Regular_20>【防御】</>状态结束前未被破韧，则激活所有召唤物，短暂免疫削韧并对己方全体造成致命伤害。",
+      "DevName": "普通Maze化茧绿黄蓝",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240083"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240083.lua"
+    },
+    "240113": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Cocoon_RedBG.Ability_Maze_Normal_Cocoon_RedBG_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，重置自身当前韧性值至<Chara_Pink_Regular_20>14</>点；\r\n若在<Chara_Pink_Regular_20>【防御】</>状态结束前未被破韧，则激活所有召唤物，短暂免疫削韧并对己方全体造成致命伤害。",
+      "DevName": "普通Maze化茧红蓝绿",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240083"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240083.lua"
+    },
+    "240114": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Normal/Ability_Maze_Normal_Cocoon_RGBY.Ability_Maze_Normal_Cocoon_RGBY_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，重置自身当前韧性值至<Chara_Pink_Regular_20>14</>点；\r\n若在<Chara_Pink_Regular_20>【防御】</>状态结束前未被破韧，则激活所有召唤物，短暂免疫削韧并对己方全体造成致命伤害。",
+      "DevName": "普通Maze化茧红绿蓝黄",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240083"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240083.lua"
+    },
+    "240115": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_praeComSum.Ability_praeComSum_C",
+      "Notice": "主脑普通小怪击破",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "主脑普通小怪击破",
+      "LOC_Desc": "主脑普通小怪击破",
+      "DevName": "主脑普通小怪击破",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240115"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240116": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_Lurk_break.Ability_Lurk_break_C",
+      "Notice": "鲸鱼 潜行【break鲸鱼】",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "治疗"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "击杀全部「指水母」，使「鲸骸」韧性降低。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 2,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "潜入水下，召唤2名「螺刺胆」和3名「指水母」，随后缓慢恢复生命值。与自身连接的「指水母」需多次破韧才会被击杀，被击杀时恢复己方能量。当这些「指水母」全部被击杀时，自身韧性大幅降低。潜入结束时，若自身未进入破韧状态，则释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "沉潜伺服【break鲸鱼】",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "DiveStart": {
+          "Settlement": {
+            "Name": "240116"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DiveFinish": {
+          "Settlement": {
+            "Name": "240116_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DiveFinish_01": {
+          "Settlement": {
+            "Name": "240116_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240117": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Whale/Break/Ability_MiniBoss_Gnd_1_Heal_2_Break.Ability_MiniBoss_Gnd_1_Heal_2_Break_C",
+      "Notice": "鼓舞【break鲸鱼】",
+      "LOC_MonsterSkillTypeDisplays": [
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "下一次【浮窥】或【演员的凝视】伤害提高。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "团体展演",
+      "LOC_Desc": "使自身下一次释放<Chara_Pink_Regular_20>【浮窥】</>或<Chara_Pink_Regular_20>【演员的凝视】</>造成的伤害提高。",
+      "DevName": "鼓舞",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240117"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240118": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_Whale_Defense_break.Ability_Whale_Defense_break_C",
+      "Notice": "亡灵守护【break鲸鱼】",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "击杀全部「指水母」，使「鲸骸」韧性降低。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "进入守护状态，召唤1名「骨水母」、1名「螺刺胆」和2名「指水母」，并获得<Chara_Pink_Regular_20>【骸骨守护】</>。与自身连接的「指水母」需多次破韧才会被击杀，被击杀时恢复己方能量。当这些「指水母」全部被击杀时，自身韧性大幅降低。技能结束时，若自身未进入破韧状态，则释放<Chara_Pink_Regular_20>【亡灵收割】</>。\r\n\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力大幅提高。",
+      "DevName": "亡灵守护【break鲸鱼】",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "abilityend": {
+          "Settlement": {
+            "Name": "240118"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240119": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_AI_Death_BattlePause.Ability_AI_Death_BattlePause_C",
+      "Notice": "原地死亡通用-受战斗时停影响",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "原地死亡通用-受战斗时停影响",
+      "TargetPicker": {
+        "ID": 120
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240119"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240120": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/UniversalDeath_Fall/Ability_UniversalDeath_Fall_BattlePause.Ability_UniversalDeath_Fall_BattlePause_C",
+      "Notice": "通用掉地死亡-受战斗时停影响",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "通用掉地死亡-受战斗时停影响",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240120"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240121": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_CycleBossA_Skill03.Ability_CycleBossA_Skill03_C",
+      "Notice": "循环bossA-技能3",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "循环bossA-技能3",
+      "LOC_Desc": "循环bossA-技能3",
+      "DevName": "循环bossA-技能3",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240121"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240122": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_CycleBossA_Skill04.Ability_CycleBossA_Skill04_C",
+      "Notice": "循环bossA-技能4",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "循环bossA-技能4",
+      "LOC_Desc": "循环bossA-技能4",
+      "DevName": "循环bossA-技能4",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240122"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240123": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_CycleBossA_PassiveSkill01.Ability_CycleBossA_PassiveSkill01_C",
+      "Notice": "循环bossA-被动1-时间茧",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "循环bossA-被动1-时间茧",
+      "LOC_Desc": "循环bossA-被动1-时间茧",
+      "DevName": "循环bossA-被动1-时间茧",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240123"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240124": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_CycleBossB_Skill03.Ability_CycleBossB_Skill03_C",
+      "Notice": "循环bossB-技能3",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "循环bossB-技能3",
+      "LOC_Desc": "循环bossB-技能3",
+      "DevName": "循环bossB-技能3",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240124"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240125": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_CycleBossB_Skill04.Ability_CycleBossB_Skill04_C",
+      "Notice": "循环bossB-技能4",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "循环bossB-技能4",
+      "LOC_Desc": "循环bossB-技能4",
+      "DevName": "循环bossB-技能4",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240125"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240126": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_CycleBossB_PassiveSkill01.Ability_CycleBossB_PassiveSkill01_C",
+      "Notice": "循环bossB-被动1-时间茧",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "循环bossB-被动1-时间茧",
+      "LOC_Desc": "循环bossB-被动1-时间茧",
+      "DevName": "循环bossB-被动1-时间茧",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240126"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240127": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_CycleBossB_PassiveSkill02.Ability_CycleBossB_PassiveSkill02_C",
+      "Notice": "循环bossB-被动2-绑架",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "循环bossB-被动2-绑架",
+      "LOC_Desc": "循环bossB-被动2-绑架",
+      "DevName": "循环bossB-被动2-绑架",
+      "TargetPicker": {
+        "ID": 100
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240127"
+        },
+        "Impact": {
+          "Name": "CycleBossB_PassiveSkill02"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240128": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Easy/Ability_Maze_Easy_P1Absorb.Ability_Maze_Easy_P1Absorb_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "自爆激活",
+      "LOC_Desc": "激活所有召唤物，使召唤物自身的激活效果生效。",
+      "DevName": "简单MazeP1吸收融合",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230016"
+        },
+        "Impact": {
+          "Name": "MazeAbsorb"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240129": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Whale/Break/Ability_WhaleForceBreak.Ability_WhaleForceBreak_C",
+      "Notice": "break鲸鱼-自身进入break状态",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "break鲸鱼-自身进入break状态",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240129"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240130": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Whale/Break/Ability_ProjectileWhale1_Break_2.Ability_ProjectileWhale1_Break_2_C",
+      "Notice": "break鲸鱼-P1特殊反击【125%】",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "指水母未清除，施放【跃身击浪】！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "跃身击浪",
+      "LOC_Desc": "根据场上遗留的指水母数量，对己方全队造成大量伤害。",
+      "DevName": "跃身击浪",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240130"
+        },
+        "Impact": {
+          "Name": "WhaleMissileHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearWhaleDiveJellyfish": {
+          "Settlement": {
+            "Name": "240134_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240131": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Whale/Break/Ability_ProjectileWhale1_Break_3.Ability_ProjectileWhale1_Break_3_C",
+      "Notice": "break鲸鱼-P1特殊反击【150%】",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "指水母未清除，施放【跃身击浪】！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "跃身击浪",
+      "LOC_Desc": "根据场上遗留的指水母数量，对己方全队造成大量伤害。",
+      "DevName": "跃身击浪",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240131"
+        },
+        "Impact": {
+          "Name": "WhaleMissileHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "ClearWhaleDiveJellyfish": {
+          "Settlement": {
+            "Name": "240134_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240132": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Whale/Break/Ability_Projectile_Miniboss_Gnd_1_BallThrow_BreakWhale.Ability_Projectile_Miniboss_Gnd_1_BallThrow_BreakWhale_C",
+      "Notice": "鲸鱼-普攻【break鲸鱼】",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "演员的凝视",
+      "LOC_Desc": "对2名己方造成伤害。",
+      "DevName": "演员的凝视【break鲸鱼】",
+      "TargetPicker": {
+        "ID": 109
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240132"
+        },
+        "Impact": {
+          "Name": "WhaleMissileHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240133": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Whale/Break/Ability_ProjectileWhale2_BreakWhale.Ability_ProjectileWhale2_BreakWhale_C",
+      "Notice": "鲸鱼-主动反击【break鲸鱼】",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "浮窥",
+      "LOC_Desc": "当「鲸骸」未处于潜行状态时，若受到己方特技或绝技攻击，则立即对攻击者进行反击，造成伤害。",
+      "DevName": "浮窥【break鲸鱼】",
+      "TargetPicker": {
+        "ID": 115
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240133"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240134": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_BreakerDeath_CMS_GND_1.Ability_BreakerDeath_CMS_GND_1_C",
+      "Notice": "指水母自杀",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "指水母自杀",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240134"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240135": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Whale/Break/Ability_BreakWhaleClearJellyfish.Ability_BreakWhaleClearJellyfish_C",
+      "Notice": "break鲸鱼进入break清指水母【break鲸鱼】",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "break鲸鱼进入break清指水母【break鲸鱼】",
+      "TargetPicker": {
+        "ID": 189
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240135"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240136": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Minion_VolatileDeath/Ability_CMG2_Death_EMG1.Ability_CMG2_Death_EMG1_C",
+      "Notice": "侦察箱（CMG2）死亡自爆",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "箱群生存策略",
+      "LOC_Desc": "死亡时自爆，对周围敌方造成伤害。",
+      "DevName": "箱群生存策略【新】",
+      "TargetPicker": {
+        "ID": 157
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240136"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.2
+      },
+      "MultiSettlements": {
+        "boss_hit": {
+          "Settlement": {
+            "Name": "200110_0"
+          },
+          "Impact": {
+            "Name": "EMG1_BoxExplosionHit"
+          },
+          "ImpactDelay": 0.3
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240137": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Minion_VolatileDeath/Ability_CMG2R_Death_EMG1_01.Ability_CMG2R_Death_EMG1_01_C",
+      "Notice": "侦察箱红（CMG2R）_爆破玩法",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "集体意识",
+      "LOC_Desc": "任意方式死亡时自爆，对周围敌方单位造成伤害。",
+      "DevName": "爆炸箱自爆【新】",
+      "TargetPicker": {
+        "ID": 157
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240137"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.2
+      },
+      "MultiSettlements": {
+        "boss_hit": {
+          "Settlement": {
+            "Name": "200110_0"
+          },
+          "Impact": {
+            "Name": "EMG1_BoxExplosionHit"
+          },
+          "ImpactDelay": 0.3
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240138": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Minion_VolatileDeath/Ability_CMG2R_Death_EMG1_02.Ability_CMG2R_Death_EMG1_02_C",
+      "Notice": "侦察箱红（CMG2R）_爆破玩法",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "箱群生存策略",
+      "LOC_Desc": "死亡时自爆，对周围敌方造成伤害。",
+      "DevName": "箱群生存策略【新】",
+      "TargetPicker": {
+        "ID": 157
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240138"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.2
+      },
+      "MultiSettlements": {
+        "boss_hit": {
+          "Settlement": {
+            "Name": "200110_0"
+          },
+          "Impact": {
+            "Name": "EMG1_BoxExplosionHit"
+          },
+          "ImpactDelay": 0.3
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240139": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Death/Ability_CMS_GND1_Death_BreakWhale.Ability_CMS_GND1_Death_BreakWhale_C",
+      "Notice": "变种指水母（CMS_GND1）死亡回能",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "刺胞标本",
+      "LOC_Desc": "死亡后使己方获取3点能量。",
+      "DevName": "刺胞标本【break鲸鱼】",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240139"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240140": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_AI_Death_CMG2.Ability_AI_Death_CMG2_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "死亡对箱潜王造成伤害",
+      "TargetPicker": {
+        "ID": 120
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240140"
+        },
+        "Impact": {
+          "Name": "EMG1_BoxExplosionHit"
+        },
+        "ImpactDelay": 0.3
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240141": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_Area_EMG_Phase2.Ability_Area_EMG_Phase2_C",
+      "Notice": "箱潜王群攻+塞牌",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王将1张淤泥浆放入己方手牌。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "淤泥浆",
+      "LOC_Desc": "场上存在召唤物期间，自身受到技能攻击会累计计数。计数达到3次时，将1张<Chara_Pink_Regular_20>【淤泥浆】</>放入己方手牌，并对己方全体造成中量伤害，同时施加1层<Chara_Pink_Regular_20>【焦油】</>。",
+      "DevName": "淤泥浆",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240141"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/230038.lua"
+    },
+    "240142": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Minion_VolatileDeath/Ability_CMG1G_Death_EMG1_01.Ability_CMG1G_Death_EMG1_01_C",
+      "Notice": "寄居箱绿（CMG1G）_箱潜王召唤",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "集体意识",
+      "LOC_Desc": "任意方式死亡时自爆，对周围敌方单位造成伤害。",
+      "DevName": "自爆【寄居箱绿】",
+      "TargetPicker": {
+        "ID": 157
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240142"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.2
+      },
+      "MultiSettlements": {
+        "boss_hit": {
+          "Settlement": {
+            "Name": "0_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240143": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_FingerJellyfish_FirstBreakRecover.Ability_FingerJellyfish_FirstBreakRecover_C",
+      "Notice": "指水母首次break",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "指水母首次break",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240144"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "240144": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_explosion_Prologue_Coon.Ability_MazeMinion_Dead_explosion_Prologue_Coon_C",
+      "Notice": "Maze炸弹被吸入",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "引火炸身",
+      "LOC_Desc": "若在激活前被击杀，则对「万径之王」造成中量伤害。自身会在被召唤后一定时间后自动激活。",
+      "DevName": "序章Maze炸弹被吸入",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230020_1"
+        },
+        "Impact": {
+          "Name": "MAZE_Test_Explosion_Most"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "AddGA": {
+          "Settlement": {
+            "Name": "240044"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "240145": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_EMG_1_Mud_P2_Monthly12s.Ability_EMG_1_Mud_P2_Monthly12s_C",
+      "Notice": "箱潜王群攻+塞牌",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王将1张淤泥浆放入己方手牌。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "淤泥浆",
+      "LOC_Desc": "场上存在召唤物期间，自身受到技能攻击会累计计数。计数达到3次时，将1张<Chara_Pink_Regular_20>【淤泥浆】</>放入己方手牌，并对己方全体造成中量伤害，同时施加1层<Chara_Pink_Regular_20>【焦油】</>。",
+      "DevName": "淤泥浆",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240141"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/230038_2.lua"
+    },
+    "240146": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_EMG_1_Mud_P2_Monthly10s.Ability_EMG_1_Mud_P2_Monthly10s_C",
+      "Notice": "箱潜王群攻+塞牌",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王将1张淤泥浆放入己方手牌。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "淤泥浆",
+      "LOC_Desc": "场上存在召唤物期间，自身受到技能攻击会累计计数。计数达到3次时，将1张<Chara_Pink_Regular_20>【淤泥浆】</>放入己方手牌，并对己方全体造成中量伤害，同时施加1层<Chara_Pink_Regular_20>【焦油】</>。",
+      "DevName": "淤泥浆",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240141"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/230038_1.lua"
+    },
+    "240147": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_MazePrologue_P2Cocoon2.Ability_MazePrologue_P2Cocoon2_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "化茧成蝶",
+      "LOC_Desc": "进入<Chara_Pink_Regular_20>【防御】</>状态，一段时间后<Chara_Pink_Regular_20>【防御】</>状态结束，激活所有召唤物并对己方全体造成致命伤害。",
+      "DevName": "序章Maze化茧",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240040"
+        },
+        "Impact": {
+          "Name": "MazeBeam"
+        },
+        "ImpactDelay": 0.1
+      },
+      "MultiSettlements": {
+        "ClearSummon": {
+          "Settlement": {
+            "Name": "2103103"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/240011.lua"
+    },
+    "240148": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Whale/Ability_PhaseTwo_BreakWhale.Ability_PhaseTwo_BreakWhale_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "Break鲸鱼转阶段",
+      "TargetPicker": {
+        "ID": 14
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240148"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/210245.lua"
+    },
+    "240149": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Maze_Prologue/Ability_Maze_Minion_GetLitProlo.Ability_Maze_Minion_GetLitProlo_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "轮胎蓄力半途",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240149"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    }
+  }
+}

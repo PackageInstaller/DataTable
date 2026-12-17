@@ -1,0 +1,43 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/CommonLoadingScreen.LevelLoadingScreenSettings",
+  "count": 4,
+  "rows": {
+    "GameEntry": {
+      "bNeedLoadingScreen": false,
+      "LoadingConfig": {
+        "LoadingMovieName": "",
+        "LoadingScreenWidget": "None",
+        "LoadingScreenZOrder": 10000
+      },
+      "LoadingScreenWidgetName": ""
+    },
+    "Startup": {
+      "bNeedLoadingScreen": true,
+      "LoadingConfig": {
+        "LoadingMovieName": "",
+        "LoadingScreenWidget": "/Game/SMG/Art/UI/UIBP/Update/WBP_UpdatePanelTest.WBP_UpdatePanelTest_C",
+        "LoadingScreenZOrder": 10000
+      },
+      "LoadingScreenWidgetName": ""
+    },
+    "SMG_Outgame": {
+      "bNeedLoadingScreen": false,
+      "LoadingConfig": {
+        "LoadingMovieName": "",
+        "LoadingScreenWidget": "None",
+        "LoadingScreenZOrder": 10000
+      },
+      "LoadingScreenWidgetName": ""
+    },
+    "BattleLevel": {
+      "bNeedLoadingScreen": true,
+      "LoadingConfig": {
+        "LoadingMovieName": "",
+        "LoadingScreenWidget": "/Game/SMG/Art/UI/UIBP/Loading/WBP_Loading_CarCar.WBP_Loading_CarCar_C",
+        "LoadingScreenZOrder": 10000
+      },
+      "LoadingScreenWidgetName": ""
+    }
+  }
+}

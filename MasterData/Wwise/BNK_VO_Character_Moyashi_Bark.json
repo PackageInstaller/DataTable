@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1123566680",
+        "@GUID": "{B73412FF-6787-4EE8-92E5-2354FD26C21F}",
+        "@Language": "SFX",
+        "@Hash": "2031554765",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\BNK_VO_Character_Moyashi_Bark",
+        "ShortName": "BNK_VO_Character_Moyashi_Bark",
+        "Path": "BNK_VO_Character_Moyashi_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2012982703",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Afraid",
+              "@GUID": "{C347799B-EC94-444A-B0D6-2142317AFE42}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3094996184",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Aggrieved_A",
+              "@GUID": "{A4FC65D0-2219-4DE1-BA65-8529892DD226}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3094996187",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Aggrieved_B",
+              "@GUID": "{3A6BABD8-378E-4583-9913-4C0E02C2836E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3094996186",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Aggrieved_C",
+              "@GUID": "{D7ACFA5E-406C-4D8F-B2A2-B4F1BF2D97DC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "362807470",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Agree",
+              "@GUID": "{89EBA268-F935-4112-8914-3B44734F5151}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2855676454",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Amaze",
+              "@GUID": "{0FED7FEA-029C-4F46-987C-85FFED001679}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3853964281",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Angry",
+              "@GUID": "{F91B163D-0757-446A-AC3D-3DAA2DAF1920}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3252995440",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Cough",
+              "@GUID": "{BE30AC78-FE46-4492-A040-7AB6F4DC9D91}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "535251290",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Disagree",
+              "@GUID": "{5BE492C9-2E4A-44B1-BA9F-4367C3ADA5FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2867661174",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Disdain",
+              "@GUID": "{8C6DA204-C061-456F-BABB-79441D86A317}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3270165484",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Doubt",
+              "@GUID": "{B12F33FF-E133-432A-A7BC-FDE726B1AADF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "221632389",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Embarrassed",
+              "@GUID": "{DDD116D9-735F-408F-85D1-9A2394067492}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4160720847",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Exclaim",
+              "@GUID": "{65D61E5E-0212-4D33-A5B2-E34BBC2DE977}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3106874055",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Force_A",
+              "@GUID": "{09B23544-A0CE-489B-A0B5-F2AB09FB6C13}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3106874052",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Force_B",
+              "@GUID": "{C551BE21-E8CE-444B-9829-575477248900}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3106874053",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Force_C",
+              "@GUID": "{47E0F936-DC5A-4D00-B60B-2647C4B8B148}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2757826209",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Happy1",
+              "@GUID": "{DAA6E8C3-2C0A-4902-B4E9-4E80D458A4C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2757826210",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Happy2",
+              "@GUID": "{4F05F7E7-4FE3-49A3-9446-25AB8165623C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2757826211",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Happy3",
+              "@GUID": "{20634B1D-650D-4F58-9FBD-18B7AF4EB11B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2963518935",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Hesitate",
+              "@GUID": "{6D87F0BE-5A4E-4B52-908D-707CF0F0BE90}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1660578793",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Hit_A",
+              "@GUID": "{880DC574-886A-4483-B544-66E7A7455CA0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1660578794",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Hit_B",
+              "@GUID": "{74014957-15A0-4E40-89EC-25A4DF9A80F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1660578795",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Hit_C",
+              "@GUID": "{5C745961-2A1F-4DC2-83D2-60A373D5E4C5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1649196857",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Perfunctory",
+              "@GUID": "{2099B7CE-6B37-45A0-8826-6C9844A92F3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1655065272",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Relax_A",
+              "@GUID": "{892217B8-56D5-49CC-9BBF-8DA48B92272C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1655065275",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Relax_B",
+              "@GUID": "{E914EB2D-E420-4119-AA41-DED8EB326133}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1655065274",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Relax_C",
+              "@GUID": "{23DF87AF-3C10-4942-89F8-670BF003F4E1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2330741214",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Sad",
+              "@GUID": "{CB2AEBB0-F129-4CBD-8A8C-E0204C4F3388}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3701744770",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Scare",
+              "@GUID": "{692ADF46-95C5-4DCB-90D4-DD5873A41C81}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2213297868",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Shy",
+              "@GUID": "{8BE4A984-3BB0-4FD9-B902-977DE114E813}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1592030193",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Sign",
+              "@GUID": "{48213DA4-0E5A-475D-B6A0-D23B87036DAB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2529722107",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Surprise_A",
+              "@GUID": "{DF484948-0D72-4710-8A5F-4E7BC170AE1F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2529722104",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Surprise_B",
+              "@GUID": "{CF67156A-5670-4589-AB36-A13A30FE0AEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2529722105",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Surprise_C",
+              "@GUID": "{4826C677-0894-4425-97E9-25910FE4351E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2546348830",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Think",
+              "@GUID": "{C6F9460D-7BF2-437B-9CB4-53824D0B4992}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3186599085",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Worry_A",
+              "@GUID": "{B9F824BF-7E34-4D75-9C6E-673C65FE23E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3186599086",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Worry_B",
+              "@GUID": "{6B0BFB66-47CE-4503-A687-D5209F7238E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3186599087",
+              "@Name": "Play_VO_Character_Moyashi_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\Play_VO_Character_Moyashi_Bark_Mood_Worry_C",
+              "@GUID": "{C1D23243-1418-4BCE-98B9-18DEBAABF5F3}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3109335058",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Afraid\\VO_Character_Moyashi_Bark_Mood_Afraid",
+              "@GUID": "{96BF8582-2EEF-406E-AD9C-0FCF15BCE808}"
+            },
+            {
+              "@Id": "451934587",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Aggrieved_A\\VO_Character_Moyashi_Bark_Mood_Aggrieved_A",
+              "@GUID": "{536721E9-39D2-4CF3-8342-57848850AEA0}"
+            },
+            {
+              "@Id": "451934584",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Aggrieved_B\\VO_Character_Moyashi_Bark_Mood_Aggrieved_B",
+              "@GUID": "{52B41C13-006E-4B46-A863-85AFF23F6FE9}"
+            },
+            {
+              "@Id": "451934585",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Aggrieved_C\\VO_Character_Moyashi_Bark_Mood_Aggrieved_C",
+              "@GUID": "{BA4A718E-094C-4341-AE41-A105B1CB1A93}"
+            },
+            {
+              "@Id": "4222605917",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Agree\\VO_Character_Moyashi_Bark_Mood_Agree",
+              "@GUID": "{170069E0-DC43-48D0-BD64-858BC2728F48}"
+            },
+            {
+              "@Id": "3191906357",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Amaze\\VO_Character_Moyashi_Bark_Mood_Amaze",
+              "@GUID": "{591F1EBE-B30F-4C7E-888F-E870F7E144AD}"
+            },
+            {
+              "@Id": "1057732494",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Angry\\VO_Character_Moyashi_Bark_Mood_Angry",
+              "@GUID": "{2C372DD8-FA06-4B6C-9DB5-3437C1BD5DD8}"
+            },
+            {
+              "@Id": "2780393495",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Cough\\VO_Character_Moyashi_Bark_Mood_Cough",
+              "@GUID": "{8F3CAD47-FAFA-49A4-B275-B985B477274C}"
+            },
+            {
+              "@Id": "3392234319",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Disagree\\VO_Character_Moyashi_Bark_Mood_Disagree",
+              "@GUID": "{FEDECB83-E013-4E7F-BB51-BDF66F6C456A}"
+            },
+            {
+              "@Id": "3623877705",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Disdain\\VO_Character_Moyashi_Bark_Mood_Disdain",
+              "@GUID": "{6EC70CED-4BF7-41D9-8CBB-CEED74ED406A}"
+            },
+            {
+              "@Id": "1115093323",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Doubt\\VO_Character_Moyashi_Bark_Mood_Doubt",
+              "@GUID": "{3DFA3FC0-F32B-4A4C-8C24-3D617DDB06BD}"
+            },
+            {
+              "@Id": "3207701490",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Embarrassed\\VO_Character_Moyashi_Bark_Mood_Embarrassed",
+              "@GUID": "{A6F1442D-918D-4CFD-9CEE-014225ADB42E}"
+            },
+            {
+              "@Id": "72915304",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Exclaim\\VO_Character_Moyashi_Bark_Mood_Exclaim",
+              "@GUID": "{E4C0E3F8-4748-4FB8-8DFD-0118DFA5434A}"
+            },
+            {
+              "@Id": "4268101140",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Force_A\\VO_Character_Moyashi_Bark_Mood_Force_A",
+              "@GUID": "{63F2B1BA-A5A9-471C-BB39-BC06A78142D6}"
+            },
+            {
+              "@Id": "4268101143",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Force_B\\VO_Character_Moyashi_Bark_Mood_Force_B",
+              "@GUID": "{4FCF1018-68A0-44EF-99C9-EE9250725B4E}"
+            },
+            {
+              "@Id": "4268101142",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Force_C\\VO_Character_Moyashi_Bark_Mood_Force_C",
+              "@GUID": "{3EF9475C-DE18-4B1B-89BD-EF666C1EADD8}"
+            },
+            {
+              "@Id": "964786940",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Happy1\\VO_Character_Moyashi_Bark_Mood_Happy1",
+              "@GUID": "{95832AAC-0B26-4FE7-A715-655AEB93C117}"
+            },
+            {
+              "@Id": "964786943",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Happy2\\VO_Character_Moyashi_Bark_Mood_Happy2",
+              "@GUID": "{2417BAFB-B88F-49AF-8A76-7171407E2186}"
+            },
+            {
+              "@Id": "964786942",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Happy3\\VO_Character_Moyashi_Bark_Mood_Happy3",
+              "@GUID": "{46F6A06C-CAE6-47BD-99C4-FD3142D1E336}"
+            },
+            {
+              "@Id": "727795806",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Hesitate\\VO_Character_Moyashi_Bark_Mood_Hesitate",
+              "@GUID": "{B3EC8D6E-6CD5-4B2F-B91B-A888E15E563C}"
+            },
+            {
+              "@Id": "3452680354",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Hit_A\\VO_Character_Moyashi_Bark_Mood_Hit_A",
+              "@GUID": "{06F497FF-F10B-4997-90D9-B0B08BFE66C3}"
+            },
+            {
+              "@Id": "3452680353",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Hit_B\\VO_Character_Moyashi_Bark_Mood_Hit_B",
+              "@GUID": "{A74E8D64-8D65-464C-A82A-E5A31C737D6C}"
+            },
+            {
+              "@Id": "3452680352",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Hit_C\\VO_Character_Moyashi_Bark_Mood_Hit_C",
+              "@GUID": "{A44ABE67-70DC-4371-9B8A-E6B6E94AF600}"
+            },
+            {
+              "@Id": "643460090",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Perfunctory\\VO_Character_Moyashi_Bark_Mood_Perfunctory",
+              "@GUID": "{B3DB95BF-10F1-4917-B0CB-CAEA8F35D729}"
+            },
+            {
+              "@Id": "2586869739",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Relax_A\\VO_Character_Moyashi_Bark_Mood_Relax_A",
+              "@GUID": "{C063E2B1-19D6-4A1B-A086-2E8A8B07A835}"
+            },
+            {
+              "@Id": "2586869736",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Relax_B\\VO_Character_Moyashi_Bark_Mood_Relax_B",
+              "@GUID": "{D2D60345-8313-4FEE-8630-F2C988CCF9FC}"
+            },
+            {
+              "@Id": "2586869737",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Relax_C\\VO_Character_Moyashi_Bark_Mood_Relax_C",
+              "@GUID": "{CC4C1132-F813-4E9B-9357-131D3B9F7BCE}"
+            },
+            {
+              "@Id": "4046070969",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Sad\\VO_Character_Moyashi_Bark_Mood_Sad",
+              "@GUID": "{0639CC22-1319-44BB-BBF4-9D68BF6B2683}"
+            },
+            {
+              "@Id": "3792919509",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Scare\\VO_Character_Moyashi_Bark_Mood_Scare",
+              "@GUID": "{69EA1DEE-5EFF-4F63-AF4F-93F82C03E5DF}"
+            },
+            {
+              "@Id": "3895072459",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Shy\\VO_Character_Moyashi_Bark_Mood_Shy",
+              "@GUID": "{1257428E-C34A-40DB-A72B-ECB86CB75C49}"
+            },
+            {
+              "@Id": "792985064",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Sign\\VO_Character_Moyashi_Bark_Mood_Sign",
+              "@GUID": "{EB62BC28-C5F9-476C-A639-20FD23469667}"
+            },
+            {
+              "@Id": "2776100914",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Surprise_A\\VO_Character_Moyashi_Bark_Mood_Surprise_A",
+              "@GUID": "{659A50E7-654A-496A-83C4-BF72A1AE775D}"
+            },
+            {
+              "@Id": "2776100913",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Surprise_B\\VO_Character_Moyashi_Bark_Mood_Surprise_B",
+              "@GUID": "{924CDCDF-26F1-4A8C-B511-FB75D641AE0D}"
+            },
+            {
+              "@Id": "2776100912",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Surprise_C\\VO_Character_Moyashi_Bark_Mood_Surprise_C",
+              "@GUID": "{A6F800C8-A19C-4FD8-A262-13946AA8B224}"
+            },
+            {
+              "@Id": "2380697629",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Think\\VO_Character_Moyashi_Bark_Mood_Think",
+              "@GUID": "{DA56D09E-F891-4B0A-8210-4F2FEAE510F4}"
+            },
+            {
+              "@Id": "3918636070",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Worry_A\\VO_Character_Moyashi_Bark_Mood_Worry_A",
+              "@GUID": "{38C7B822-46C7-42AA-BE36-E50BDCDACB96}"
+            },
+            {
+              "@Id": "3918636069",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Worry_B\\VO_Character_Moyashi_Bark_Mood_Worry_B",
+              "@GUID": "{3E5CFACD-AB22-4F69-A46F-D4DB0DB9158A}"
+            },
+            {
+              "@Id": "3918636068",
+              "@Name": "VO_Character_Moyashi_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark\\VO_Character_Moyashi_Bark_Mood_Worry_C\\VO_Character_Moyashi_Bark_Mood_Worry_C",
+              "@GUID": "{FF6A513F-39A2-4598-942E-252ACF32B16E}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

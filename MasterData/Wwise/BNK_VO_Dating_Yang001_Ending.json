@@ -1,0 +1,489 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "636898877",
+        "@GUID": "{D336E537-4418-40EF-9634-FB4316D64FE6}",
+        "@Language": "SFX",
+        "@Hash": "2792333875",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\BNK_VO_Dating_Yang001_Ending",
+        "ShortName": "BNK_VO_Dating_Yang001_Ending",
+        "Path": "BNK_VO_Dating_Yang001_Ending.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1957618088",
+              "@Name": "Play_VO_Dating_Yang001_Ending_001_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_001_Yang",
+              "@GUID": "{C040651A-9B70-430C-9587-5937C1258996}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2363213897",
+              "@Name": "Play_VO_Dating_Yang001_Ending_002_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_002_Yang",
+              "@GUID": "{830AC165-3F40-4517-A0E8-847480832009}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1720271554",
+              "@Name": "Play_VO_Dating_Yang001_Ending_003_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_003_Yang",
+              "@GUID": "{8027AFA5-3793-4BC3-A47E-BC2ECC44D152}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "42227179",
+              "@Name": "Play_VO_Dating_Yang001_Ending_004_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_004_Yang",
+              "@GUID": "{66481A96-DAFC-404B-B743-42CF03834653}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "850023908",
+              "@Name": "Play_VO_Dating_Yang001_Ending_005_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_005_Yang",
+              "@GUID": "{FBE825B3-3BCE-4AB3-8FB5-1DAAB80A0DC1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "363007189",
+              "@Name": "Play_VO_Dating_Yang001_Ending_006_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_006_Yang",
+              "@GUID": "{3B9B13CB-1CB0-4390-BAFB-58EB8E99B9F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1218186638",
+              "@Name": "Play_VO_Dating_Yang001_Ending_007_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_007_Yang",
+              "@GUID": "{566021BF-ADAD-4960-BB2D-4554BD52CA69}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3410755255",
+              "@Name": "Play_VO_Dating_Yang001_Ending_008_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_008_Yang",
+              "@GUID": "{4557E821-02A0-49D6-B7ED-94D879798EC5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3729051072",
+              "@Name": "Play_VO_Dating_Yang001_Ending_009_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_009_Yang",
+              "@GUID": "{8CFD4DF2-95B2-4CBE-8BE1-D590B3B5B7BA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1175825982",
+              "@Name": "Play_VO_Dating_Yang001_Ending_010_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_010_Yang",
+              "@GUID": "{A52E7744-5312-4082-BCD3-BF4820FDBC71}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1755030469",
+              "@Name": "Play_VO_Dating_Yang001_Ending_011_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_011_Yang",
+              "@GUID": "{7DB09119-705C-467B-B202-FCFD4DACA6DE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "11937044",
+              "@Name": "Play_VO_Dating_Yang001_Ending_012_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_012_Yang",
+              "@GUID": "{93B13E1F-76C7-415E-A4DC-1687A146E032}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "654879387",
+              "@Name": "Play_VO_Dating_Yang001_Ending_013_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_013_Yang",
+              "@GUID": "{039CCD6A-C2AE-49C0-87EB-17C4FB712FF3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2322581298",
+              "@Name": "Play_VO_Dating_Yang001_Ending_014_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_014_Yang",
+              "@GUID": "{D29D1CCC-94B3-4435-93E4-ABA0EF56D3BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1514784569",
+              "@Name": "Play_VO_Dating_Yang001_Ending_015_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_015_Yang",
+              "@GUID": "{B9A0CB41-75B1-4E53-8442-D137BA53EEA2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2270067672",
+              "@Name": "Play_VO_Dating_Yang001_Ending_016_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_016_Yang",
+              "@GUID": "{AE817229-0978-4EEF-8993-CDAA0BD70809}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2494461935",
+              "@Name": "Play_VO_Dating_Yang001_Ending_017_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_017_Yang",
+              "@GUID": "{08DF4EE3-06D2-4F86-947F-3D3D86B7B9FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2899875990",
+              "@Name": "Play_VO_Dating_Yang001_Ending_018_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_018_Yang",
+              "@GUID": "{83F04FA0-5EB4-4825-B0DD-DB2A9E2E81DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3165743837",
+              "@Name": "Play_VO_Dating_Yang001_Ending_019_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_019_Yang",
+              "@GUID": "{A09F427E-5AA7-4256-8A9F-23A34CC0D572}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "841536289",
+              "@Name": "Play_VO_Dating_Yang001_Ending_020_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_020_Yang",
+              "@GUID": "{635931CC-4303-4A0B-8C73-0187603D2B49}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1122791930",
+              "@Name": "Play_VO_Dating_Yang001_Ending_021_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_021_Yang",
+              "@GUID": "{57F1165D-C169-4DDA-93F1-67E9B6E5C736}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1450048151",
+              "@Name": "Play_VO_Dating_Yang001_Ending_022_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_022_Yang",
+              "@GUID": "{41B9036A-B0C2-4CC1-877F-C582AAC67F13}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2139612448",
+              "@Name": "Play_VO_Dating_Yang001_Ending_023_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_023_Yang",
+              "@GUID": "{26F6E8B8-4C44-4AB7-903C-3A0058225AEB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "545001549",
+              "@Name": "Play_VO_Dating_Yang001_Ending_024_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_024_Yang",
+              "@GUID": "{B8259463-BA11-48C6-B044-A4FEF283E12C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1410626886",
+              "@Name": "Play_VO_Dating_Yang001_Ending_025_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_025_Yang",
+              "@GUID": "{034B4212-61DF-425A-8E57-2B1C3C26D35E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4110983267",
+              "@Name": "Play_VO_Dating_Yang001_Ending_026_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_026_Yang",
+              "@GUID": "{90DE660C-971B-4EA0-9899-AFEA2CD6BA6E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "300030172",
+              "@Name": "Play_VO_Dating_Yang001_Ending_027_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_027_Yang",
+              "@GUID": "{594BA864-B700-4F96-A008-6C23A427F3D5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4273016617",
+              "@Name": "Play_VO_Dating_Yang001_Ending_028_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_028_Yang",
+              "@GUID": "{208C06B2-D9DC-46F5-9296-C5AD4EA079F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3683366434",
+              "@Name": "Play_VO_Dating_Yang001_Ending_029_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_029_Yang",
+              "@GUID": "{5A1A32D1-137E-4160-9FBA-EDB10428CC34}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3123322896",
+              "@Name": "Play_VO_Dating_Yang001_Ending_030_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_030_Yang",
+              "@GUID": "{C31CDEF6-4735-48ED-AD2D-D2377B6EBE2A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2810833287",
+              "@Name": "Play_VO_Dating_Yang001_Ending_031_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_031_Yang",
+              "@GUID": "{1B9AFCB9-EB94-40FF-97E8-0C19A4CE0E53}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3918167402",
+              "@Name": "Play_VO_Dating_Yang001_Ending_032_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_032_Yang",
+              "@GUID": "{5F84D95C-BDE6-49F4-8C20-406A04719E4E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3599768401",
+              "@Name": "Play_VO_Dating_Yang001_Ending_033_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_033_Yang",
+              "@GUID": "{223444CC-B550-4DBA-B486-7812659C6552}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1984597644",
+              "@Name": "Play_VO_Dating_Yang001_Ending_034_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_034_Yang",
+              "@GUID": "{72EE0168-9A45-4646-AEFD-1F766100B8F1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1815665299",
+              "@Name": "Play_VO_Dating_Yang001_Ending_035_Yang",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Yang001_Ending\\Play_VO_Dating_Yang001_Ending_035_Yang",
+              "@GUID": "{E514C62C-A2DD-408A-8829-6AE90DAB1235}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2455430757",
+              "@Name": "VO_Dating_Yang001_Ending_001_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_001_Yang\\VO_Dating_Yang001_Ending_001_Yang",
+              "@GUID": "{89382ECF-8178-48FD-9B15-8CD48784CF31}"
+            },
+            {
+              "@Id": "1136794804",
+              "@Name": "VO_Dating_Yang001_Ending_002_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_002_Yang\\VO_Dating_Yang001_Ending_002_Yang",
+              "@GUID": "{3F045076-F888-4CEB-B608-70C8ADCEF45A}"
+            },
+            {
+              "@Id": "1726444987",
+              "@Name": "VO_Dating_Yang001_Ending_003_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_003_Yang\\VO_Dating_Yang001_Ending_003_Yang",
+              "@GUID": "{EC908057-100A-4175-89D9-7109F4257B59}"
+            },
+            {
+              "@Id": "3447335890",
+              "@Name": "VO_Dating_Yang001_Ending_004_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_004_Yang\\VO_Dating_Yang001_Ending_004_Yang",
+              "@GUID": "{92D1B893-7E80-44D8-9CE4-0B32830730C8}"
+            },
+            {
+              "@Id": "2173504985",
+              "@Name": "VO_Dating_Yang001_Ending_005_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_005_Yang\\VO_Dating_Yang001_Ending_005_Yang",
+              "@GUID": "{D977A1D7-1801-41BD-9910-4E1E45C42327}"
+            },
+            {
+              "@Id": "2557725944",
+              "@Name": "VO_Dating_Yang001_Ending_006_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_006_Yang\\VO_Dating_Yang001_Ending_006_Yang",
+              "@GUID": "{9ABE4FDA-47AD-4400-AD93-9FCA1BD0DA74}"
+            },
+            {
+              "@Id": "2823696655",
+              "@Name": "VO_Dating_Yang001_Ending_007_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_007_Yang\\VO_Dating_Yang001_Ending_007_Yang",
+              "@GUID": "{FE09E7E5-8A5E-477E-AD3B-2BFEEFBA4C4B}"
+            },
+            {
+              "@Id": "3971338422",
+              "@Name": "VO_Dating_Yang001_Ending_008_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_008_Yang\\VO_Dating_Yang001_Ending_008_Yang",
+              "@GUID": "{9EA61A8A-71C3-4165-B20F-806CD249B485}"
+            },
+            {
+              "@Id": "4237309437",
+              "@Name": "VO_Dating_Yang001_Ending_009_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_009_Yang\\VO_Dating_Yang001_Ending_009_Yang",
+              "@GUID": "{783CB805-02C8-4CCB-996D-90ECF89A0146}"
+            },
+            {
+              "@Id": "1184766815",
+              "@Name": "VO_Dating_Yang001_Ending_010_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_010_Yang\\VO_Dating_Yang001_Ending_010_Yang",
+              "@GUID": "{0015825E-0766-4707-9012-FFB5500124CA}"
+            },
+            {
+              "@Id": "1625934664",
+              "@Name": "VO_Dating_Yang001_Ending_011_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_011_Yang\\VO_Dating_Yang001_Ending_011_Yang",
+              "@GUID": "{21857115-03F9-4F5D-9C97-20DCF64D83A1}"
+            },
+            {
+              "@Id": "1247623145",
+              "@Name": "VO_Dating_Yang001_Ending_012_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_012_Yang\\VO_Dating_Yang001_Ending_012_Yang",
+              "@GUID": "{D1828142-B045-4670-8A3B-AEA80819B266}"
+            },
+            {
+              "@Id": "1400200418",
+              "@Name": "VO_Dating_Yang001_Ending_013_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_013_Yang\\VO_Dating_Yang001_Ending_013_Yang",
+              "@GUID": "{82DD5D2E-8D3B-409A-89AA-765F83E0F16B}"
+            },
+            {
+              "@Id": "3221603467",
+              "@Name": "VO_Dating_Yang001_Ending_014_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_014_Yang\\VO_Dating_Yang001_Ending_014_Yang",
+              "@GUID": "{DA1D4551-83B5-4297-B783-EC3EDC17BFED}"
+            },
+            {
+              "@Id": "4070976900",
+              "@Name": "VO_Dating_Yang001_Ending_015_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_015_Yang\\VO_Dating_Yang001_Ending_015_Yang",
+              "@GUID": "{DA55B358-CD16-41DE-83E3-2CB5B97B4D17}"
+            },
+            {
+              "@Id": "455781237",
+              "@Name": "VO_Dating_Yang001_Ending_016_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_016_Yang\\VO_Dating_Yang001_Ending_016_Yang",
+              "@GUID": "{A9A0EFD7-0095-47FB-8E0D-36C39590F394}"
+            },
+            {
+              "@Id": "515337902",
+              "@Name": "VO_Dating_Yang001_Ending_017_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_017_Yang\\VO_Dating_Yang001_Ending_017_Yang",
+              "@GUID": "{C8F09338-43D0-45A5-B317-71790F0247B1}"
+            },
+            {
+              "@Id": "3503426135",
+              "@Name": "VO_Dating_Yang001_Ending_018_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_018_Yang\\VO_Dating_Yang001_Ending_018_Yang",
+              "@GUID": "{1942B83B-5C7F-4732-A767-DA6B8296D9EA}"
+            },
+            {
+              "@Id": "3026202336",
+              "@Name": "VO_Dating_Yang001_Ending_019_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_019_Yang\\VO_Dating_Yang001_Ending_019_Yang",
+              "@GUID": "{8117DE91-6F65-4168-9738-E9951F357247}"
+            },
+            {
+              "@Id": "2750062768",
+              "@Name": "VO_Dating_Yang001_Ending_020_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_020_Yang\\VO_Dating_Yang001_Ending_020_Yang",
+              "@GUID": "{D624AF7C-20D5-4DE5-8421-9B61ADEC085A}"
+            },
+            {
+              "@Id": "2479149863",
+              "@Name": "VO_Dating_Yang001_Ending_021_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_021_Yang\\VO_Dating_Yang001_Ending_021_Yang",
+              "@GUID": "{D43301B3-B12D-4959-A741-3E0152B2E1CE}"
+            },
+            {
+              "@Id": "3215318410",
+              "@Name": "VO_Dating_Yang001_Ending_022_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_022_Yang\\VO_Dating_Yang001_Ending_022_Yang",
+              "@GUID": "{1AF200C6-A2B8-454B-A831-0ADC0FB53784}"
+            },
+            {
+              "@Id": "2950211825",
+              "@Name": "VO_Dating_Yang001_Ending_023_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_023_Yang\\VO_Dating_Yang001_Ending_023_Yang",
+              "@GUID": "{EF93511F-52E3-48E2-B9E5-F2B944D46E32}"
+            },
+            {
+              "@Id": "910583596",
+              "@Name": "VO_Dating_Yang001_Ending_024_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_024_Yang\\VO_Dating_Yang001_Ending_024_Yang",
+              "@GUID": "{B534B8C8-C124-42DF-9181-E2AF3A0B1AB9}"
+            },
+            {
+              "@Id": "1166108723",
+              "@Name": "VO_Dating_Yang001_Ending_025_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_025_Yang\\VO_Dating_Yang001_Ending_025_Yang",
+              "@GUID": "{E90AB8BD-4597-4D14-A513-37A5DC71B820}"
+            },
+            {
+              "@Id": "1639569174",
+              "@Name": "VO_Dating_Yang001_Ending_026_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_026_Yang\\VO_Dating_Yang001_Ending_026_Yang",
+              "@GUID": "{C98AE025-4835-4666-9D91-AD916222B251}"
+            },
+            {
+              "@Id": "1905437021",
+              "@Name": "VO_Dating_Yang001_Ending_027_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_027_Yang\\VO_Dating_Yang001_Ending_027_Yang",
+              "@GUID": "{02000702-6D6F-42BF-98B3-97182B5DADE4}"
+            },
+            {
+              "@Id": "1009760856",
+              "@Name": "VO_Dating_Yang001_Ending_028_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_028_Yang\\VO_Dating_Yang001_Ending_028_Yang",
+              "@GUID": "{8CA1DE26-2527-4906-B04F-83920AF82CB1}"
+            },
+            {
+              "@Id": "1234155119",
+              "@Name": "VO_Dating_Yang001_Ending_029_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_029_Yang\\VO_Dating_Yang001_Ending_029_Yang",
+              "@GUID": "{232D31CC-4F45-4C7A-BAAC-6D23F45E9186}"
+            },
+            {
+              "@Id": "2337456193",
+              "@Name": "VO_Dating_Yang001_Ending_030_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_030_Yang\\VO_Dating_Yang001_Ending_030_Yang",
+              "@GUID": "{05ADA9D0-EB1A-46A8-A9E7-FFD66AA564B2}"
+            },
+            {
+              "@Id": "2618814746",
+              "@Name": "VO_Dating_Yang001_Ending_031_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_031_Yang\\VO_Dating_Yang001_Ending_031_Yang",
+              "@GUID": "{DA993883-FCD5-4BD2-9E9F-E54920794198}"
+            },
+            {
+              "@Id": "2150448439",
+              "@Name": "VO_Dating_Yang001_Ending_032_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_032_Yang\\VO_Dating_Yang001_Ending_032_Yang",
+              "@GUID": "{D8765C58-DB20-4056-8BA4-81059BD1FD95}"
+            },
+            {
+              "@Id": "2468744256",
+              "@Name": "VO_Dating_Yang001_Ending_033_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_033_Yang\\VO_Dating_Yang001_Ending_033_Yang",
+              "@GUID": "{6B693783-F964-4842-84AF-72D7320D4F51}"
+            },
+            {
+              "@Id": "874133357",
+              "@Name": "VO_Dating_Yang001_Ending_034_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_034_Yang\\VO_Dating_Yang001_Ending_034_Yang",
+              "@GUID": "{16A676BD-A608-405E-AC5A-EA967A90BBEE}"
+            },
+            {
+              "@Id": "2110924006",
+              "@Name": "VO_Dating_Yang001_Ending_035_Yang",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending\\VO_Dating_Yang001_Ending_035_Yang\\VO_Dating_Yang001_Ending_035_Yang",
+              "@GUID": "{B712BB96-16AD-4EB0-8650-BA9C013C7084}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

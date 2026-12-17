@@ -1,0 +1,168 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Prome_Low.BP_Vehicle_Prome_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Prome_Low_Display.BP_Vehicle_Prome_Low_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "MagicCube",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Model/SK_Prome_MagicCube.SK_Prome_MagicCube",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "AdditionalMeshPivot",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T07/Model/SK_T07_Ctrl.SK_T07_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T07/Model/SK_T07__Classic.SK_T07__Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T07/Model/MI_T07_Shell__Classic.MI_T07_Shell__Classic",
+        "/Game/SMG/Art/Vehicle/T0X/T07/Model/MI_T07_Glass__Classic.MI_T07_Glass__Classic",
+        "/Game/SMG/Art/Vehicle/T0X/Common/Z2/MI_T0X_Tyre_02_Z2.MI_T0X_Tyre_02_Z2"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Motorshow_Classic.AM_Prome_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/Lobby/AM_Prome_Lobby_Motorshow_Classic.AM_Prome_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.043083,
+      15.522797
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -1.955856,
+      8.295326
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -17.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -68.0,
+    8.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Prome_Low.T_Dynamic_Motor_Prome_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Prome_Low.T_Dynamic_GachaMotor_S_Prome_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -70.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      10.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Prome_All_Attack_Vfx.LS_Prome_All_Attack_Vfx"
+}

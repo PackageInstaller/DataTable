@@ -1,0 +1,349 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "977108853",
+        "@GUID": "{2D860587-73B4-4BEC-AF21-D19F488AF94D}",
+        "@Language": "SFX",
+        "@Hash": "1652004935",
+        "ObjectPath": "\\SoundBanks\\SFX_Drama\\SFX_Drama_MistaSideStory",
+        "ShortName": "SFX_Drama_MistaSideStory",
+        "Path": "SFX_Drama_MistaSideStory.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "557719002",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_02_part4_Block11_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_02_part4_Block11_SFX",
+              "@GUID": "{CC2F0D8D-D059-4727-8C83-0B54BA07339E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.582938",
+              "@DurationMax": "7.391812",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "383700831",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_02_part4_Block11_SFX_02.wav",
+                    "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_02_part4_Block11_SFX_02_E9045315.wem"
+                  },
+                  {
+                    "@Id": "595598589",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_02_part4_Block11_SFX_01.wav",
+                    "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_02_part4_Block11_SFX_01_E9045315.wem"
+                  },
+                  {
+                    "@Id": "830555353",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_02_part4_Block11_SFX_03.wav",
+                    "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_02_part4_Block11_SFX_03_E9045315.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2282559914",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_02_part4_Block24_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_02_part4_Block24_SFX",
+              "@GUID": "{A3E26AD9-2EBE-4EAA-BDEE-26B5AFE42074}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.202125",
+              "@DurationMax": "8.202125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "463187600",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_02_part4_Block24_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_02_part4_Block24_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1224093509",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_03_103_Block3_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_03_103_Block3_Foley",
+              "@GUID": "{917011D9-F527-4C35-8CEE-28B26D3B79EB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.165146",
+              "@DurationMax": "3.165146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "33107714",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_03_103_Block3_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_03_103_Block3_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3619673402",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_03_Block6_SFX_CokeDrum",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_03_Block6_SFX_CokeDrum",
+              "@GUID": "{4D736D89-1096-4722-B06A-5FCF33F5E9A0}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1669475001",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_03_part2_Block0",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_03_part2_Block0",
+              "@GUID": "{03A9C444-22EC-4B03-ACFA-F489A4A4D80E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "20.375187",
+              "@DurationMax": "20.375187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "430881656",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_03_part2_Block0.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_03_part2_Block0_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "443626793",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_04_part1_Block20",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_04_part1_Block20",
+              "@GUID": "{FEF2D8F6-FE89-4837-B4A2-779ABD19FFCE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.963041",
+              "@DurationMax": "14.963041",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "92511724",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_04_part1_Block20.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_04_part1_Block20_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4168863416",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_04_part2_Block0",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_04_part2_Block0",
+              "@GUID": "{3A52FADD-6891-40EC-A473-1511A434056A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.322458",
+              "@DurationMax": "7.322458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "769384791",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_04_part2_Block0.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_04_part2_Block0_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "585742930",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part1_Block0",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part1_Block0",
+              "@GUID": "{13C34F19-675E-4E25-AE26-26F2118E77DD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "42.118584",
+              "@DurationMax": "42.118584",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "285139831",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part1_Block0.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part1_Block0_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1223708827",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part1_Block12",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part1_Block12",
+              "@GUID": "{7F759115-4B3A-4331-B5FA-226155FB1558}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "54.188061",
+              "@DurationMax": "54.188061",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "339291662",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part1_Block12.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part1_Block12_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1223708816",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part1_Block19",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part1_Block19",
+              "@GUID": "{950256B9-B049-4DB5-8D75-2CADEE43A0EE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "423869849",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_Mista_101_05_part1_Block19.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_Mista_101_05_part1_Block19_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1173375936",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part1_Block20",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part1_Block20",
+              "@GUID": "{7A01B5C0-900D-44AE-9E14-F93DE04A58C4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.172625",
+              "@DurationMax": "11.172625",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "956046510",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_Mista_101_05_part1_Block20.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_Mista_101_05_part1_Block20_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1173375937",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part1_Block21",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part1_Block21",
+              "@GUID": "{500630C2-4167-46AC-A943-E97BCBE81392}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.776833",
+              "@DurationMax": "0.776833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "201356136",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_Mista_101_05_part1_Block21.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_Mista_101_05_part1_Block21_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3403304171",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part1_Block21_StartFly",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part1_Block21_StartFly",
+              "@GUID": "{CBE9A501-A887-48A4-8035-FB98E659A8DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.073771",
+              "@DurationMax": "2.073771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "109959415",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_Mista_101_05_part1_Block21_StartFly.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_Mista_101_05_part1_Block21_StartFly_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1173375938",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part1_Block22",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part1_Block22",
+              "@GUID": "{2797E5D1-9014-466F-BF1B-FCB314D6D767}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.174729",
+              "@DurationMax": "7.174729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "932462860",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_Mista_101_05_part1_Block22.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_Mista_101_05_part1_Block22_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3455667547",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part2_1_All",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part2_1_All",
+              "@GUID": "{D402F0DD-057C-4759-83E9-A667A71CD017}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "18.875021",
+              "@DurationMax": "18.875021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "623033717",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part2_1_All.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part2_1_All_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2215266088",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part2_Block12",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part2_Block12",
+              "@GUID": "{104CD90D-66BD-436C-A8B4-F003AC45467B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.015271",
+              "@DurationMax": "3.168271",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "396501339",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part2_Block12_01.wav",
+                    "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part2_Block12_01_E9045315.wem"
+                  },
+                  {
+                    "@Id": "450002089",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part2_Block12_02.wav",
+                    "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part2_Block12_02_E9045315.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3002293021",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part4_1_All",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part4_1_All",
+              "@GUID": "{B9864AA0-1712-44E8-9F54-6192E80F211E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "74.978394",
+              "@DurationMax": "74.978394",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "715580450",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part4_1_All.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part4_1_All_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3172451833",
+              "@Name": "Play_SFX_Drama_DLG_Mista_101_05_part4_All",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_CharacterStory\\SFX_Drama_MistaSideStory\\Play_SFX_Drama_DLG_Mista_101_05_part4_All",
+              "@GUID": "{57BA8BC1-ACEC-4872-922C-2C8B8E7DCD12}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "40.455376",
+              "@DurationMax": "40.455376",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "484723519",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part4_All.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_MistaSideStory\\SFX_Drama_DLG_Mista_101_05_part4_All_E9045315.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

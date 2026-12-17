@@ -1,0 +1,1012 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "584742747",
+        "@GUID": "{59DE3B42-C090-4B47-ADF8-8568DFE376CF}",
+        "@Language": "Japanese",
+        "@Hash": "1782676627",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko",
+        "ShortName": "VOX_Battle_Character_Riyuko",
+        "Path": "Japanese\\VOX_Battle_Character_Riyuko.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "957365284",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Birth",
+              "@GUID": "{98A3421F-4A6A-4367-A577-61B62185C3A8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.409229",
+              "@DurationMax": "3.625604",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "884285056",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Birth_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1059078116",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Birth_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3246603360",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Birth_001",
+              "@GUID": "{749A299F-480F-486D-9AFE-4BBA8DBE234F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.409229",
+              "@DurationMax": "2.409229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "884285056",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3246603363",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Birth_002",
+              "@GUID": "{D2AAAFB9-6188-47EB-9609-D5B5BAB102ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.625604",
+              "@DurationMax": "3.625604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1059078116",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "769188041",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Death",
+              "@GUID": "{386D2A8C-E096-426C-A04A-23E2580629FF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.799292",
+              "@DurationMax": "3.781312",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "196823485",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Death_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "849592242",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Death_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3923497325",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Death_001",
+              "@GUID": "{84B3D2E4-6DBC-452A-926B-A43975AF9B9D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.799292",
+              "@DurationMax": "1.799292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "849592242",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3923497326",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Death_002",
+              "@GUID": "{60F4B041-976D-474F-AB4B-CA781B4CEF41}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.781312",
+              "@DurationMax": "3.781312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "196823485",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2269178102",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_FinallyKill",
+              "@GUID": "{86129C0D-B31F-4EA5-90F6-514103383BB6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.462437",
+              "@DurationMax": "2.748375",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "4850605",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FinallyKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FinallyKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "876739579",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FinallyKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FinallyKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "929834606",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_FinallyKill_001",
+              "@GUID": "{9B7429D3-33E6-471E-8E80-6D149CCD56BF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.462437",
+              "@DurationMax": "2.462437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "876739579",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "929834605",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_FinallyKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_FinallyKill_002",
+              "@GUID": "{163ACFA8-034D-4B2D-A349-220F725D0B76}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.748375",
+              "@DurationMax": "2.748375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "4850605",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FinallyKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FinallyKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "190901530",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_FullAttack",
+              "@GUID": "{5835C637-2646-40EB-B081-D8ABCC7B499B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.574958",
+              "@DurationMax": "2.963125",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "118736103",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "437343280",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1032933932",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "253799466",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_FullAttack_001",
+              "@GUID": "{793A816C-273C-4B0A-A3BC-8E3C9DD04C73}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.963125",
+              "@DurationMax": "2.963125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1032933932",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "253799465",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_FullAttack_002",
+              "@GUID": "{FD74BE78-5F44-4A8A-99A2-E5328D6A93C9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.576313",
+              "@DurationMax": "2.576313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "118736103",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "253799464",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_FullAttack_003",
+              "@GUID": "{D9B2D15C-31D3-4173-8F55-27BAE3F755FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.574958",
+              "@DurationMax": "2.574958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "437343280",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4265401698",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Hint_001",
+              "@GUID": "{FC14B900-F592-46A8-AE31-51EAB2862A8C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.375854",
+              "@DurationMax": "2.375854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "645830472",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2840238698",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Hurt",
+              "@GUID": "{F17DF9CB-2574-4021-BA1F-0795CC3FDA66}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.796",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "11888798",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "511445830",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "907618784",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3666146490",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Hurt_001",
+              "@GUID": "{2253AC9A-347A-4E50-AE10-645810F03F99}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.609937",
+              "@DurationMax": "0.609937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "11888798",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3666146489",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Hurt_002",
+              "@GUID": "{37DE80FC-7FBE-476F-95CB-F066C2F35349}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.796",
+              "@DurationMax": "0.796",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "511445830",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3666146488",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Hurt_003",
+              "@GUID": "{66D586FF-E663-433C-819C-31ED25510393}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.788479",
+              "@DurationMax": "0.788479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "907618784",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1285169036",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Injury",
+              "@GUID": "{093E02C7-F3C8-4606-9347-A76EE7BB9014}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.617542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "745355415",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Injury_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Injury_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "847236005",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Injury_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Injury_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3975510648",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Injury_001",
+              "@GUID": "{D1F2C20D-E5EE-46D5-91A8-1070E247326F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.617542",
+              "@DurationMax": "2.617542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "847236005",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3975510651",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Injury_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Injury_002",
+              "@GUID": "{F14CB834-9401-421E-8079-06D3FE6D0D27}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.600938",
+              "@DurationMax": "2.600938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "745355415",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Injury_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Injury_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3026205264",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_NormalKill",
+              "@GUID": "{CA2ECA53-3587-42BE-9C2D-AE0D26246A93}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.638042",
+              "@DurationMax": "2.554604",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "171304675",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1020838428",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1036082186",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1702021684",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_NormalKill_001",
+              "@GUID": "{7C111DF8-84C6-40EE-A914-D8D55CFCAF8D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.638042",
+              "@DurationMax": "1.638042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1036082186",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1702021687",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_NormalKill_002",
+              "@GUID": "{9CA6659B-38FE-41D2-AB7D-F21414B3E7C7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.554604",
+              "@DurationMax": "2.554604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "171304675",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1702021686",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_NormalKill_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_NormalKill_003",
+              "@GUID": "{36D7A048-6CC7-4BF3-BFE8-41BEB09484FB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.194313",
+              "@DurationMax": "2.194313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1020838428",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_NormalKill_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3838838986",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Reload",
+              "@GUID": "{71C3F37C-EA61-4C09-A2B7-E362BC55FD12}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.835333",
+              "@DurationMax": "6.440834",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "177430548",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "414032572",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3698059738",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Reload_001",
+              "@GUID": "{85F8AF93-5176-4C16-86A3-8B8C073EFBE3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.835333",
+              "@DurationMax": "4.835333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "177430548",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3698059737",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Reload_002",
+              "@GUID": "{777649F5-54B7-4C0A-AD05-0A88E1EB23EB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.440834",
+              "@DurationMax": "6.440834",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "414032572",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1673717021",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Skill_Long",
+              "@GUID": "{C214AA22-59B8-4C3D-A6C5-F210A373D9AA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.405125",
+              "@DurationMax": "1.616438",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "4611490",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Long_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Long_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "722939049",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Long_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Long_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3190208921",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Skill_Long_001",
+              "@GUID": "{3F0A4F1C-96BB-4872-9906-A31350255746}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.616438",
+              "@DurationMax": "1.616438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "722939049",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3190208922",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Skill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Skill_Long_002",
+              "@GUID": "{33A47E79-3E60-43E6-A512-CAFC6563ECF5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.405125",
+              "@DurationMax": "1.405125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "4611490",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Long_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Long_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4217166107",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Skill_Short",
+              "@GUID": "{9DFDBCCB-FDED-48B2-A02F-E5F9E0B0164E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.504146",
+              "@DurationMax": "2.429188",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "433928152",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "867659879",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Short_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3566465787",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Skill_Short_001",
+              "@GUID": "{56E942CB-F8C5-4577-86AA-E1A904871B54}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.429188",
+              "@DurationMax": "2.429188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "433928152",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3566465784",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Skill_Short_002",
+              "@GUID": "{82FA70A7-603F-42D7-8CC4-00D3A867E056}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.504146",
+              "@DurationMax": "0.504146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "867659879",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "848154566",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_SpecialAttack",
+              "@GUID": "{38E598C9-162E-4EF4-9380-4F14D3988210}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.424062",
+              "@DurationMax": "1.424062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "441062164",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2800182782",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_SpecialAttack_001",
+              "@GUID": "{5602E675-C177-431F-BA87-F71258EDC988}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.424062",
+              "@DurationMax": "1.424062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "441062164",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2624470237",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Switch",
+              "@GUID": "{84547711-33A3-469F-A309-3FB654007A1B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.277771",
+              "@DurationMax": "3.120625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "886128348",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1034834725",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1049346164",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1304831961",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Switch_001",
+              "@GUID": "{9B2BC33D-90A0-46E5-975A-A2889DBEAA19}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.277771",
+              "@DurationMax": "1.277771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1034834725",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1304831962",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Switch_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Switch_002",
+              "@GUID": "{E6C64DAC-AC50-41DA-B5CB-AFE584C8611B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.120625",
+              "@DurationMax": "3.120625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "886128348",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1304831963",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Switch_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Switch_003",
+              "@GUID": "{A0D709EA-DDD5-4117-AFB1-DDD4740E756E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.686125",
+              "@DurationMax": "1.686125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1049346164",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Switch_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "15989109",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_UltraSkill_Long",
+              "@GUID": "{E157624A-31F0-479B-A54D-D6D7D7AE2879}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.694521",
+              "@DurationMax": "5.694521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "114352064",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3547229953",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_UltraSkill_Long_001",
+              "@GUID": "{140CC8A9-E110-4993-A1A3-86336F8DB854}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.694521",
+              "@DurationMax": "5.694521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "114352064",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3483690963",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_UltraSkill_Short",
+              "@GUID": "{F751DF6C-B9B4-4568-9F65-B87BD825E968}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.917521",
+              "@DurationMax": "1.917521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "611257351",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "52356995",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_UltraSkill_Short_001",
+              "@GUID": "{4596BEAD-159D-4DB1-BEA8-566FCE10469C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.917521",
+              "@DurationMax": "1.917521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "611257351",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "197775146",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_Battle_Character_Riyuko_Wave",
+              "@GUID": "{7309D028-4C47-42A2-909B-5500D291B45F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.919",
+              "@DurationMax": "4.470792",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "345100293",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "876060791",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "933002381",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "927750906",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Wave_001",
+              "@GUID": "{7B76BB95-DF93-45FF-9C74-1FD32A51BD06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.919",
+              "@DurationMax": "2.919",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "933002381",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "927750905",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Wave_002",
+              "@GUID": "{25A76C86-0076-4F94-90EB-F9D23244A33C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.672458",
+              "@DurationMax": "3.672458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "876060791",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "927750904",
+              "@Name": "Play_VOX_Battle_Character_Riyuko_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\New\\Play_VOX_Battle_Character_Riyuko_Wave_003",
+              "@GUID": "{8D1267D1-0E52-4A0D-A2ED-DF049157AFC6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.470792",
+              "@DurationMax": "4.470792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "345100293",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_Battle_Character_Riyuko_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1496099344",
+              "@Name": "Play_VOX_System_Character_Win_Riyuko",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Riyuko\\Riyuko\\Old\\Play_VOX_System_Character_Win_Riyuko",
+              "@GUID": "{2DABBD9A-0360-42BF-8D43-88B6957E21B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.761229",
+              "@DurationMax": "3.441187",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "233044995",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_System_Character_Win_Riyuko_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_System_Character_Win_Riyuko_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "720912633",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_System_Character_Win_Riyuko_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_System_Character_Win_Riyuko_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "732640747",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Riyuko\\VOX_System_Character_Win_Riyuko_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Riyuko\\VOX_System_Character_Win_Riyuko_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

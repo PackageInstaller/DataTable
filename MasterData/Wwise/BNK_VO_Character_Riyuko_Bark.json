@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1321213187",
+        "@GUID": "{BEB8F64C-AE7B-43E3-AD82-D2613454335D}",
+        "@Language": "SFX",
+        "@Hash": "3315371806",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\BNK_VO_Character_Riyuko_Bark",
+        "ShortName": "BNK_VO_Character_Riyuko_Bark",
+        "Path": "BNK_VO_Character_Riyuko_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "151549714",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Afraid",
+              "@GUID": "{40A6F2F2-DF31-420C-9B20-63F6E667A428}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2115079803",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Aggrieved_A",
+              "@GUID": "{8E64F261-D7A9-49B0-A167-9740BEB1D427}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2115079800",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Aggrieved_B",
+              "@GUID": "{78491220-A9F3-465B-8963-242DE8A240DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2115079801",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Aggrieved_C",
+              "@GUID": "{73A960F0-5D4D-4AA6-8DD8-9C9D5C18342A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1113937757",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Agree",
+              "@GUID": "{A3414E52-1822-47E9-A62A-DDBCAD3F01F1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "83238197",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Amaze",
+              "@GUID": "{0AE196E5-A69D-44B9-8F56-342F75B5713C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2244031630",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Angry",
+              "@GUID": "{159AED79-C04A-4006-8745-17CA04431638}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3966692631",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Cough",
+              "@GUID": "{40260467-94CB-4317-8186-B34EF19F0DDF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3049521743",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Disagree",
+              "@GUID": "{6FEA0DF5-D4CC-4318-9DE4-0B28A6EAE769}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1342325065",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Disdain",
+              "@GUID": "{8BEF600E-8539-43C9-8801-86B68CFA48C2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2301392459",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Doubt",
+              "@GUID": "{28527790-33D7-44BB-930C-11B133856038}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "575879410",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Embarrassed",
+              "@GUID": "{03BA0EFA-8146-45D8-8170-E62A8996B866}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086329960",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Exclaim",
+              "@GUID": "{D577EBA2-749E-4831-987C-F96D3F044B50}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1986548500",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Force_A",
+              "@GUID": "{565B1DBE-28B4-46EB-B136-2C2528491A4E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1986548503",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Force_B",
+              "@GUID": "{D6C3F886-2C94-4770-9989-0AC1891E153E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1986548502",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Force_C",
+              "@GUID": "{09239461-A92B-433D-9DA6-4D4FBE4D55AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2301968892",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Happy1",
+              "@GUID": "{E8288656-CEAA-444E-9C4C-62E0D3668E5D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2301968895",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Happy2",
+              "@GUID": "{F225DF66-A13C-40BD-8799-DAF9EA722F1C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2301968894",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Happy3",
+              "@GUID": "{C8E9671E-408D-4727-89C6-BEBBD383BD23}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "385083230",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Hesitate",
+              "@GUID": "{E366FB99-22B9-40E9-B8FD-4CEE21EED8A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "344012194",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Hit_A",
+              "@GUID": "{18CCE7C3-54FE-4B78-B13D-EBB675D654BA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "344012193",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Hit_B",
+              "@GUID": "{271CBDAA-ABA0-4912-BEA5-DF1DBEE8378C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "344012192",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Hit_C",
+              "@GUID": "{398AFE7E-80E3-41A6-B5AB-397F94F4EEC5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2306605306",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Perfunctory",
+              "@GUID": "{99CB80CA-99B1-47F3-9270-5231CA72279B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "305317099",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Relax_A",
+              "@GUID": "{4E6D1EFC-B7C6-4C3C-9A27-E8583A8CD602}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "305317096",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Relax_B",
+              "@GUID": "{9B761C9C-8CDA-487B-8F7A-69EAD640A981}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "305317097",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Relax_C",
+              "@GUID": "{E6ADB833-3334-48C5-B200-22E7791F8575}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1415715257",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Sad",
+              "@GUID": "{FD8113C4-E340-42A5-BE36-075CC4D9F02A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "684251349",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Scare",
+              "@GUID": "{9CB1AB6C-5A01-4C08-A51D-92D13F41CEA3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1264716747",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Shy",
+              "@GUID": "{CA4AA3A7-3F44-4FC7-AF00-806699FC0633}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1616555240",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Sign",
+              "@GUID": "{25772B35-8FB8-4B53-890D-833CCF54813B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1650534194",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Surprise_A",
+              "@GUID": "{A9959857-7DAB-4BE4-A61A-30BACE90B7FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1650534193",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Surprise_B",
+              "@GUID": "{C758F82E-725B-4989-B8E3-37B0A8EBD73B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1650534192",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Surprise_C",
+              "@GUID": "{40087913-13A9-4D4B-B50C-9B2CF31533BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3566996765",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Think",
+              "@GUID": "{F80A4B41-F87F-47C1-B380-B11DC4F22FBB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1637083430",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Worry_A",
+              "@GUID": "{B5148261-E2FA-4F97-A92F-2B3FE61355E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1637083429",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Worry_B",
+              "@GUID": "{AD8C0871-6EC0-4506-8A7A-5FE37F75643A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1637083428",
+              "@Name": "Play_VO_Character_Riyuko_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\Play_VO_Character_Riyuko_Bark_Mood_Worry_C",
+              "@GUID": "{2B21D86D-A027-47AB-8660-1DD7DDC6E9EE}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1749751129",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Afraid\\VO_Character_Riyuko_Bark_Mood_Afraid",
+              "@GUID": "{C13AF750-F51A-4FA2-9F7B-74E3C471FA7F}"
+            },
+            {
+              "@Id": "4044218898",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Aggrieved_A\\VO_Character_Riyuko_Bark_Mood_Aggrieved_A",
+              "@GUID": "{0EEE3C2A-B0C5-4FF0-BE9F-E7F10236943C}"
+            },
+            {
+              "@Id": "4044218897",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Aggrieved_B\\VO_Character_Riyuko_Bark_Mood_Aggrieved_B",
+              "@GUID": "{115865D5-814B-4B2B-8EFB-E72B77B0A4FC}"
+            },
+            {
+              "@Id": "4044218896",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Aggrieved_C\\VO_Character_Riyuko_Bark_Mood_Aggrieved_C",
+              "@GUID": "{6BBE2D45-CE8E-457C-970B-655EA9C11BD3}"
+            },
+            {
+              "@Id": "1085888828",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Agree\\VO_Character_Riyuko_Bark_Mood_Agree",
+              "@GUID": "{E66B5743-FA38-47C7-A384-6BB5A45FB325}"
+            },
+            {
+              "@Id": "2652780576",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Amaze\\VO_Character_Riyuko_Bark_Mood_Amaze",
+              "@GUID": "{71318037-8CD3-41D1-A995-559056B01BE3}"
+            },
+            {
+              "@Id": "626796523",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Angry\\VO_Character_Riyuko_Bark_Mood_Angry",
+              "@GUID": "{1FF84482-E653-4979-A486-ACB015A7CDD2}"
+            },
+            {
+              "@Id": "4143598450",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Cough\\VO_Character_Riyuko_Bark_Mood_Cough",
+              "@GUID": "{0BEF14DA-C0A0-4F68-A4C8-671A07517995}"
+            },
+            {
+              "@Id": "675607752",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Disagree\\VO_Character_Riyuko_Bark_Mood_Disagree",
+              "@GUID": "{439C0BAC-DF2C-4B73-9249-9FF3660C9511}"
+            },
+            {
+              "@Id": "3460269892",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Disdain\\VO_Character_Riyuko_Bark_Mood_Disdain",
+              "@GUID": "{57957A2C-7C02-4459-BAB6-8A83C73FC41E}"
+            },
+            {
+              "@Id": "3924267954",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Doubt\\VO_Character_Riyuko_Bark_Mood_Doubt",
+              "@GUID": "{0814E1E2-7591-4B38-AA29-652916594361}"
+            },
+            {
+              "@Id": "3441457639",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Embarrassed\\VO_Character_Riyuko_Bark_Mood_Embarrassed",
+              "@GUID": "{63A6D4D8-ADF0-4990-9946-E93A85A63301}"
+            },
+            {
+              "@Id": "816691001",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Exclaim\\VO_Character_Riyuko_Bark_Mood_Exclaim",
+              "@GUID": "{363245CC-8F11-4657-AA91-1F157F52C5BF}"
+            },
+            {
+              "@Id": "1207772833",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Force_A\\VO_Character_Riyuko_Bark_Mood_Force_A",
+              "@GUID": "{D0379144-5BAA-490F-B24C-A452BB4B9D49}"
+            },
+            {
+              "@Id": "1207772834",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Force_B\\VO_Character_Riyuko_Bark_Mood_Force_B",
+              "@GUID": "{71045867-FAC2-4D58-9B1C-8065D0076B8A}"
+            },
+            {
+              "@Id": "1207772835",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Force_C\\VO_Character_Riyuko_Bark_Mood_Force_C",
+              "@GUID": "{9665D4F6-0950-46E2-ADC9-57BE2D080D0B}"
+            },
+            {
+              "@Id": "3805144787",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Happy1\\VO_Character_Riyuko_Bark_Mood_Happy1",
+              "@GUID": "{7583F702-8093-4A62-AF8E-4161658F7806}"
+            },
+            {
+              "@Id": "3805144784",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Happy2\\VO_Character_Riyuko_Bark_Mood_Happy2",
+              "@GUID": "{3C23FB06-C44A-4931-87A6-FB7A75C001A3}"
+            },
+            {
+              "@Id": "3805144785",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Happy3\\VO_Character_Riyuko_Bark_Mood_Happy3",
+              "@GUID": "{9B5321F4-A73F-46A7-B297-B5BF066CE545}"
+            },
+            {
+              "@Id": "1242828397",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Hesitate\\VO_Character_Riyuko_Bark_Mood_Hesitate",
+              "@GUID": "{202BF463-FEA9-48D2-9046-85B245A6FC33}"
+            },
+            {
+              "@Id": "1041602763",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Hit_A\\VO_Character_Riyuko_Bark_Mood_Hit_A",
+              "@GUID": "{439AC6AC-E9D3-4185-88B9-B49703397A64}"
+            },
+            {
+              "@Id": "1041602760",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Hit_B\\VO_Character_Riyuko_Bark_Mood_Hit_B",
+              "@GUID": "{DBDC904E-107C-48CE-AB50-6D7F4478F91F}"
+            },
+            {
+              "@Id": "1041602761",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Hit_C\\VO_Character_Riyuko_Bark_Mood_Hit_C",
+              "@GUID": "{194718E7-CE2A-460B-AF84-584AEE442367}"
+            },
+            {
+              "@Id": "4107361159",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Perfunctory\\VO_Character_Riyuko_Bark_Mood_Perfunctory",
+              "@GUID": "{851377EE-EED4-4093-B40C-DC968684B9AD}"
+            },
+            {
+              "@Id": "2555129070",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Relax_A\\VO_Character_Riyuko_Bark_Mood_Relax_A",
+              "@GUID": "{358C6DBB-34E3-4071-807E-5AF2F0570AB2}"
+            },
+            {
+              "@Id": "2555129069",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Relax_B\\VO_Character_Riyuko_Bark_Mood_Relax_B",
+              "@GUID": "{51CC89E1-99DE-4427-B3A1-8B442D088196}"
+            },
+            {
+              "@Id": "2555129068",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Relax_C\\VO_Character_Riyuko_Bark_Mood_Relax_C",
+              "@GUID": "{6D44730A-6F4C-473C-87B9-9A0545A71F05}"
+            },
+            {
+              "@Id": "174666624",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Sad\\VO_Character_Riyuko_Bark_Mood_Sad",
+              "@GUID": "{92C6741D-8CD4-4D59-ABA0-F14120021375}"
+            },
+            {
+              "@Id": "510004188",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Scare\\VO_Character_Riyuko_Bark_Mood_Scare",
+              "@GUID": "{6EC961C0-3D4E-416F-BA87-DA9AC778A972}"
+            },
+            {
+              "@Id": "57223334",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Shy\\VO_Character_Riyuko_Bark_Mood_Shy",
+              "@GUID": "{CB2DE6CF-1737-4F67-8977-4938B40FEFBC}"
+            },
+            {
+              "@Id": "4136151263",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Sign\\VO_Character_Riyuko_Bark_Mood_Sign",
+              "@GUID": "{5D77DAB2-C700-4C7B-8509-C201EAE20278}"
+            },
+            {
+              "@Id": "793166321",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Surprise_A\\VO_Character_Riyuko_Bark_Mood_Surprise_A",
+              "@GUID": "{0BDAE54B-D770-4158-A4F8-F796757C3DA0}"
+            },
+            {
+              "@Id": "793166322",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Surprise_B\\VO_Character_Riyuko_Bark_Mood_Surprise_B",
+              "@GUID": "{5C4F34EB-BD91-4358-92FD-DF29AE8BD4CC}"
+            },
+            {
+              "@Id": "793166323",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Surprise_C\\VO_Character_Riyuko_Bark_Mood_Surprise_C",
+              "@GUID": "{8F5D6876-1F24-46D4-9001-13E186EF0DDC}"
+            },
+            {
+              "@Id": "791169364",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Think\\VO_Character_Riyuko_Bark_Mood_Think",
+              "@GUID": "{19FEC584-8F2D-40D3-B8FD-A03A4B5A2BC7}"
+            },
+            {
+              "@Id": "1891317503",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Worry_A\\VO_Character_Riyuko_Bark_Mood_Worry_A",
+              "@GUID": "{4B3B7F97-0F93-4994-8096-BDF6806E0CA7}"
+            },
+            {
+              "@Id": "1891317500",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Worry_B\\VO_Character_Riyuko_Bark_Mood_Worry_B",
+              "@GUID": "{28140ACB-EC4B-4DC6-924C-9794261263E8}"
+            },
+            {
+              "@Id": "1891317501",
+              "@Name": "VO_Character_Riyuko_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark\\VO_Character_Riyuko_Bark_Mood_Worry_C\\VO_Character_Riyuko_Bark_Mood_Worry_C",
+              "@GUID": "{7364CD96-4167-4D0E-ADEA-022602C9A0ED}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

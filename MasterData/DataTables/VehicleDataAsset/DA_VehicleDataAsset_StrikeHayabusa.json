@@ -1,0 +1,124 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_StrikeHayabusa.BP_Vehicle_StrikeHayabusa_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_StrikeHayabusa_Display.BP_Vehicle_StrikeHayabusa_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/SK_T01.SK_T01",
+      "VehicleMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_Tr.MI_T01_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_03.MI_T0X_Tyre_03",
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/Style_04-07/MI_T01_Main_5.MI_T01_Main_5"
+      ],
+      "DerivedMeshPtr": "None",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      0.437084,
+      -25.91922
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      4.170723,
+      11.849762
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -20.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_StrikeHayabusa.T_Dynamic_Motor_StrikeHayabusa",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_StrikeHayabusa.T_Dynamic_GachaMotor_S_StrikeHayabusa"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.287399,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2368773671",
+        "@GUID": "{89948927-F9E3-4CF7-A114-72FEB9482FE2}",
+        "@Language": "Japanese",
+        "@Hash": "2172716614",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Haru_ASMR",
+        "ShortName": "SFX_System_Character_Haru_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Haru_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2528314276",
+              "@Name": "Play_SFX_System_Haru_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_ASMR\\Play_SFX_System_Haru_ASMR",
+              "@GUID": "{B3B470C4-23D8-4BBE-BFBC-F4A4DD27F566}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "964.367249",
+              "@DurationMax": "964.367249",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "454918245",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_Haru_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_Haru_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "863331709",
+              "@Name": "Play_SFX_System_Haru_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_ASMR\\Play_SFX_System_Haru_ASMR_Loop",
+              "@GUID": "{4A41BC14-AF80-40E4-B8A6-3582236F8CA2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "92.871811",
+              "@DurationMax": "92.871811",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "254898101",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Haru_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Haru_ASMR_Loop_F0B5E8A4.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

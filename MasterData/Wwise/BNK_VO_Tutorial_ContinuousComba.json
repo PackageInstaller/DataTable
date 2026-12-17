@@ -1,0 +1,177 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4035303749",
+        "@GUID": "{4736C7FD-AAA1-4357-900E-52F4381203E4}",
+        "@Language": "SFX",
+        "@Hash": "2147042956",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\BNK_VO_Tutorial_ContinuousComba",
+        "ShortName": "BNK_VO_Tutorial_ContinuousComba",
+        "Path": "BNK_VO_Tutorial_ContinuousComba.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "51193166",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_001_Kyre",
+              "@GUID": "{7B0A092F-CCB4-4ED7-AB1E-B8E19A112F64}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "464326447",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_002_Kyre",
+              "@GUID": "{F1C69A8A-5CE2-44D7-8AF9-195C19D2AA74}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "11457068",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_003_Kyre",
+              "@GUID": "{ACA65D77-6A40-41C5-B37A-4280569F33E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2358467925",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_004_Kyre",
+              "@GUID": "{F539397F-1555-431D-B8F1-9CBA895B03A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "166124042",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_005_Kyre",
+              "@GUID": "{C3BD0FCA-4B45-45DC-8A1A-7AA9176FA078}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1429917131",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_006_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_006_Kyre",
+              "@GUID": "{DEED4254-454C-4125-B783-FAEABECE0B6E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2258821912",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_007_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_007_Kyre",
+              "@GUID": "{F9A4DD1A-588A-4602-AC61-2BECE1CD9CBA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "355791697",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_008_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_008_Kyre",
+              "@GUID": "{EE2CFC18-0F92-49C2-AABE-7EE6FC7945CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2298502838",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_009_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_009_Kyre",
+              "@GUID": "{12C78E77-E3D7-469C-B32C-B1C71E677114}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3880935676",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_010_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_010_Kyre",
+              "@GUID": "{136B2706-EACB-4161-90C7-2DC14DE056D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3585668159",
+              "@Name": "Play_VO_Tutorial_ContinuousComba_011_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\Play_VO_Tutorial_ContinuousComba_011_Kyre",
+              "@GUID": "{86C14C6B-5098-41E2-9A57-9B3A79B6E023}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3694661137",
+              "@Name": "VO_Tutorial_ContinuousComba_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_001_Kyre\\VO_Tutorial_ContinuousComba_001_Kyre",
+              "@GUID": "{E497E21F-F609-410E-B031-820E15DAF251}"
+            },
+            {
+              "@Id": "1043930228",
+              "@Name": "VO_Tutorial_ContinuousComba_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_002_Kyre\\VO_Tutorial_ContinuousComba_002_Kyre",
+              "@GUID": "{67DE0EDF-5399-458E-A111-82374427D9D9}"
+            },
+            {
+              "@Id": "2289486455",
+              "@Name": "VO_Tutorial_ContinuousComba_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_003_Kyre\\VO_Tutorial_ContinuousComba_003_Kyre",
+              "@GUID": "{EBD06774-00C7-4D56-902E-7799E03E9AAC}"
+            },
+            {
+              "@Id": "346776114",
+              "@Name": "VO_Tutorial_ContinuousComba_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_004_Kyre\\VO_Tutorial_ContinuousComba_004_Kyre",
+              "@GUID": "{6D12EFF5-2366-4877-BAEA-F5CC3024948F}"
+            },
+            {
+              "@Id": "3856975005",
+              "@Name": "VO_Tutorial_ContinuousComba_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_005_Kyre\\VO_Tutorial_ContinuousComba_005_Kyre",
+              "@GUID": "{8D8922C3-00E5-4522-AFA3-B12E0C11920C}"
+            },
+            {
+              "@Id": "2795987840",
+              "@Name": "VO_Tutorial_ContinuousComba_006_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_006_Kyre\\VO_Tutorial_ContinuousComba_006_Kyre",
+              "@GUID": "{1A3F9CAE-6DF7-4A16-A9F9-4D4782D3BC4C}"
+            },
+            {
+              "@Id": "120988499",
+              "@Name": "VO_Tutorial_ContinuousComba_007_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_007_Kyre\\VO_Tutorial_ContinuousComba_007_Kyre",
+              "@GUID": "{C97145F8-02B9-4460-A9E6-6F4ADD85E244}"
+            },
+            {
+              "@Id": "2223377678",
+              "@Name": "VO_Tutorial_ContinuousComba_008_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_008_Kyre\\VO_Tutorial_ContinuousComba_008_Kyre",
+              "@GUID": "{9E807A2A-D08F-4529-939E-0822E4BA072D}"
+            },
+            {
+              "@Id": "1768198121",
+              "@Name": "VO_Tutorial_ContinuousComba_009_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_009_Kyre\\VO_Tutorial_ContinuousComba_009_Kyre",
+              "@GUID": "{1A6CC217-098A-493E-864F-1AA1E1117D3C}"
+            },
+            {
+              "@Id": "504900483",
+              "@Name": "VO_Tutorial_ContinuousComba_010_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_010_Kyre\\VO_Tutorial_ContinuousComba_010_Kyre",
+              "@GUID": "{FAC24920-8868-4C11-B8B8-E537BF757F61}"
+            },
+            {
+              "@Id": "2610084080",
+              "@Name": "VO_Tutorial_ContinuousComba_011_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba\\VO_Tutorial_ContinuousComba_011_Kyre\\VO_Tutorial_ContinuousComba_011_Kyre",
+              "@GUID": "{8581D4BD-3998-43CB-B653-584285EBCAF5}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3833589333",
+        "@GUID": "{CF40FBFC-5DFC-4502-92D0-8A3C84B6DBFC}",
+        "@Language": "SFX",
+        "@Hash": "3304878535",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_Battle\\Mus_Battle_ZongGong",
+        "ShortName": "Mus_Battle_ZongGong",
+        "Path": "Mus_Battle_ZongGong.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1475257310",
+              "@Name": "Pause_Mus_Battle_ZongGong",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_ZongGong\\Pause_Mus_Battle_ZongGong",
+              "@GUID": "{89B51A9B-C819-4BF9-AD91-B4DA2FB72CF9}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "3839093948",
+                  "@Name": "Mus_Battle_Idle_On",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+                  "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}"
+                }
+              }
+            },
+            {
+              "@Id": "1985266852",
+              "@Name": "Play_Mus_Battle_ZongGong",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_ZongGong\\Play_Mus_Battle_ZongGong",
+              "@GUID": "{CEFC073F-962A-480E-B2F4-40189CFD730A}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "65050470",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_ZongGong_Loop_132bpm_v1.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_ZongGong_Loop_132bpm_v1_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "172163960",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_03_BPM143.wav",
+                    "Path": "SFX\\Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_03_BPM143_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "769172790",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_ZongGong_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_ZongGong_BPM147_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "65050470",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_ZongGong_Loop_132bpm_v1.wav",
+                    "Path": "SFX\\Music\\Battle\\Ocean_Boss_0507\\Mus_Battle_Ocean_ZongGong_Loop_132bpm_v1_4766FE73.wem",
+                    "PrefetchSize": "1068"
+                  },
+                  {
+                    "@Id": "172163960",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_03_BPM143.wav",
+                    "Path": "SFX\\Music\\Battle\\Prelude_Boss_Maze_Vanguard_250708\\Mus_Battle_Boss_Vanguard_250708_03_BPM143_4766FE73.wem",
+                    "PrefetchSize": "2833"
+                  },
+                  {
+                    "@Id": "769172790",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_ZongGong_BPM147.wav",
+                    "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_ZongGong_BPM147_4766FE73.wem",
+                    "PrefetchSize": "5319"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3976172894",
+              "@Name": "Play_Mus_Battle_ZongGong_Akiko",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_ZongGong\\Play_Mus_Battle_ZongGong_Akiko",
+              "@GUID": "{9F54DE96-6445-4AC2-9CF4-1884EADC587C}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "769172790",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_ZongGong_BPM147.wav",
+                  "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_ZongGong_BPM147_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "769172790",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_ZongGong_BPM147.wav",
+                  "Path": "SFX\\Music\\Battle\\Normal_2412_GFun_DigiRock\\Mus_Battle_GFun_DigiRock_ZongGong_BPM147_4766FE73.wem",
+                  "PrefetchSize": "5319"
+                }
+              }
+            },
+            {
+              "@Id": "108895217",
+              "@Name": "Play_Mus_Battle_ZongGong_Hazuki",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_ZongGong\\Play_Mus_Battle_ZongGong_Hazuki",
+              "@GUID": "{6C6F82F8-D6FE-4843-9BD3-61B01F238B95}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "30132599",
+              "@Name": "Resume_Mus_Battle_ZongGong",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_ZongGong\\Resume_Mus_Battle_ZongGong",
+              "@GUID": "{52E51CC0-9824-4FD8-8E78-E96762642840}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1097978198",
+              "@Name": "Stop_Mus_Battle_ZongGong",
+              "@ObjectPath": "\\Events\\Music\\Music_Battle\\Music_Battle_ZongGong\\Stop_Mus_Battle_ZongGong",
+              "@GUID": "{5E0A3D0D-E3E0-4570-8A55-201AE34D9E91}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "3839093948",
+                  "@Name": "Mus_Battle_Idle_On",
+                  "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+                  "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "1669332086",
+            "@Name": "Music_Playback_Speed",
+            "@ObjectPath": "\\Game Parameters\\Music\\Music_Playback_Speed",
+            "@GUID": "{E3A34DB7-927C-4A7B-AC9C-102179F1C5AA}"
+          }
+        },
+        "StateGroups": {
+          "StateGroup": [
+            {
+              "@Id": "1192666646",
+              "@Name": "Mus_Battle_Tag",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag",
+              "@GUID": "{11BDD04F-1344-4514-A760-3FD78C326922}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\None",
+                    "@GUID": "{D0720E42-0F73-4CD9-AF3E-843F74483DCD}"
+                  },
+                  {
+                    "@Id": "1997250579",
+                    "@Name": "Mus_Battle_01_Campus_Boss",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_01_Campus_Boss",
+                    "@GUID": "{C11ECC2B-F529-4EFD-8874-808AD3ECA6BB}"
+                  },
+                  {
+                    "@Id": "469002077",
+                    "@Name": "Mus_Battle_02_Ocean_Boss",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_02_Ocean_Boss",
+                    "@GUID": "{0EDAB724-5219-4909-BF75-8A333A4B86D1}"
+                  },
+                  {
+                    "@Id": "2266475827",
+                    "@Name": "Mus_Battle_03_Band_Boss",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_03_Band_Boss",
+                    "@GUID": "{33C0646E-6D7A-4095-AFFA-D40BAE012050}"
+                  },
+                  {
+                    "@Id": "2749884468",
+                    "@Name": "Mus_Battle_00_Prelude_Boss",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_00_Prelude_Boss",
+                    "@GUID": "{E4E83A54-F567-407C-84F9-22AF5B07EF0A}"
+                  },
+                  {
+                    "@Id": "1167237070",
+                    "@Name": "Mus_Battle_00_Prelude_01",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_00_Prelude_01",
+                    "@GUID": "{EB17285F-2EBF-4FAA-9AC4-F61E46D59089}"
+                  },
+                  {
+                    "@Id": "1167237069",
+                    "@Name": "Mus_Battle_00_Prelude_02",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_00_Prelude_02",
+                    "@GUID": "{32553D88-C60F-4B32-8538-C9BA858A0C65}"
+                  },
+                  {
+                    "@Id": "1167237068",
+                    "@Name": "Mus_Battle_00_Prelude_03",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_00_Prelude_03",
+                    "@GUID": "{D021ED2B-428D-47C3-9D2F-5279A2A5A1FF}"
+                  },
+                  {
+                    "@Id": "3105880873",
+                    "@Name": "Mus_Battle_01_Campus_01",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_01_Campus_01",
+                    "@GUID": "{B378D7C3-02E2-49D1-85DD-4D13181101A5}"
+                  },
+                  {
+                    "@Id": "3105880874",
+                    "@Name": "Mus_Battle_01_Campus_02",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_01_Campus_02",
+                    "@GUID": "{1F9534C1-0759-4BDA-A39D-535DD4AA5547}"
+                  },
+                  {
+                    "@Id": "2004967235",
+                    "@Name": "Mus_Battle_02_Ocean_01",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_02_Ocean_01",
+                    "@GUID": "{264E32E9-E978-48A5-8223-A00C841F1383}"
+                  },
+                  {
+                    "@Id": "2004967232",
+                    "@Name": "Mus_Battle_02_Ocean_02",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_02_Ocean_02",
+                    "@GUID": "{82216D20-7744-4A1E-88B0-7B5804D3A02A}"
+                  },
+                  {
+                    "@Id": "2317360585",
+                    "@Name": "Mus_Battle_03_Band_01",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_03_Band_01",
+                    "@GUID": "{5E6B2795-3CF2-467C-BC85-1998A7B07D5B}"
+                  },
+                  {
+                    "@Id": "2317360586",
+                    "@Name": "Mus_Battle_03_Band_02",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Tag\\Mus_Battle_03_Band_02",
+                    "@GUID": "{4183EB07-5678-4886-9D53-28B19C9EE4CF}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3839093948",
+              "@Name": "Mus_Battle_Idle_On",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+              "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}",
+              "States": {}
+            }
+          ]
+        }
+      }
+    }
+  }
+}

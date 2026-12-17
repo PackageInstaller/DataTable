@@ -1,0 +1,197 @@
+{
+  "FoliageQuality@0": {
+    "foliage.DensityScale": "0.5",
+    "grass.DensityScale": "0.5"
+  },
+  "FoliageQuality@1": {
+    "grass.densityScale": "0.8",
+    "grass.CullDistanceScale": "0.8",
+    "foliage.DensityScale": "0.8"
+  },
+  "FoliageQuality@2": {
+    "grass.densityScale": "1.0",
+    "grass.CullDistanceScale": "1.0",
+    "foliage.DensityScale": "1.0"
+  },
+  "FoliageQuality@3": {
+    "grass.densityScale": "1.0",
+    "grass.CullDistanceScale": "1.0",
+    "foliage.DensityScale": "1.0"
+  },
+  "ViewDistanceQuality@0": {
+    "r.ViewDistanceScale": "0.70",
+    "r.Culling.MinDrawScreenSize": "0.12",
+    "r.NeverOcclusionTestDistance": "2000"
+  },
+  "ViewDistanceQuality@1": {
+    "r.ViewDistanceScale": "1.0",
+    "r.Culling.MinDrawScreenSize": "0.10",
+    "r.NeverOcclusionTestDistance": "2000"
+  },
+  "ViewDistanceQuality@2": {
+    "r.ViewDistanceScale": "1.0",
+    "r.Culling.MinDrawScreenSize": "0.09",
+    "r.NeverOcclusionTestDistance": "2000"
+  },
+  "ViewDistanceQuality@3": {
+    "r.ViewDistanceScale": "1.0",
+    "r.Culling.MinDrawScreenSize": "0.05",
+    "r.NeverOcclusionTestDistance": "2000"
+  },
+  "ShadowQuality@0": {
+    "r.ShadowQuality": "0",
+    "r.Shadow.MaxCSMResolution": "512",
+    "r.Shadow.MaxResolution": "256",
+    "r.Shadow.DistanceScale": "1.0",
+    "r.Shadow.CSM.MaxCascades": "1",
+    "r.Shadow.RadiusThreshold": "0.06",
+    "r.Mobile.ShadowFilterQuality": "0"
+  },
+  "ShadowQuality@1": {
+    "r.ShadowQuality": "0",
+    "r.Shadow.MaxCSMResolution": "512",
+    "r.Shadow.MaxResolution": "256",
+    "r.Shadow.DistanceScale": "1.0",
+    "r.Shadow.CSM.MaxCascades": "2",
+    "r.Shadow.RadiusThreshold": "0.03",
+    "r.Mobile.ShadowFilterQuality": "1"
+  },
+  "ShadowQuality@2": {
+    "r.ShadowQuality": "1",
+    "r.Shadow.MaxCSMResolution": "1024",
+    "r.Shadow.MaxResolution": "256",
+    "r.Shadow.DistanceScale": "1.0",
+    "r.Shadow.CSM.MaxCascades": "3",
+    "r.Shadow.RadiusThreshold": "0.02",
+    "r.Mobile.ShadowFilterQuality": "2"
+  },
+  "ShadowQuality@3": {
+    "r.ShadowQuality": "3",
+    "r.Shadow.MaxCSMResolution": "1024",
+    "r.Shadow.MaxResolution": "256",
+    "r.Shadow.DistanceScale": "1.0",
+    "r.Shadow.CSM.MaxCascades": "3",
+    "r.Shadow.RadiusThreshold": "0.01",
+    "r.Mobile.ShadowFilterQuality": "3"
+  },
+  "PostProcessQuality@0": {
+    "r.Tonemapper.Quality": "1",
+    "r.BloomQuality": "0",
+    "r.DepthOfFieldQuality": "0",
+    "r.LightShaftQuality": "0",
+    "r.Mobile.AmbientOcclusionQuality": "0",
+    "r.Mobile.PixelProjectedReflectionQuality": "0",
+    "r.MotionBlurQuality": "0",
+    "r.SceneColorFringeQuality": "1"
+  },
+  "PostProcessQuality@1": {
+    "r.Tonemapper.Quality": "2",
+    "r.BloomQuality": "1",
+    "r.DepthOfFieldQuality": "1",
+    "r.LightShaftQuality": "1",
+    "r.Mobile.AmbientOcclusionQuality": "0",
+    "r.Mobile.PixelProjectedReflectionQuality": "0",
+    "r.MotionBlurQuality": "1",
+    "r.SceneColorFringeQuality": "1"
+  },
+  "PostProcessQuality@2": {
+    "r.Tonemapper.Quality": "3",
+    "r.BloomQuality": "1",
+    "r.DepthOfFieldQuality": "1",
+    "r.LightShaftQuality": "1",
+    "r.MotionBlurQuality": "2",
+    "r.SceneColorFringeQuality": "1"
+  },
+  "PostProcessQuality@3": {
+    "r.Tonemapper.Quality": "3",
+    "r.BloomQuality": "1",
+    "r.DepthOfFieldQuality": "1",
+    "r.LightShaftQuality": "1",
+    "r.MotionBlurQuality": "3",
+    "r.SceneColorFringeQuality": "1"
+  },
+  "EffectsQuality@0": {
+    "r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque": "1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky",
+    "r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice": "1",
+    "r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution": "4",
+    "r.SkyAtmosphere.FastSkyLUT": "1",
+    "r.SkyAtmosphere.FastSkyLUT.SampleCountMin": "1.0",
+    "r.SkyAtmosphere.FastSkyLUT.SampleCountMax": "8.0",
+    "r.SkyAtmosphere.FastSkyLUT.Width": "96",
+    "r.SkyAtmosphere.FastSkyLUT.Height": "50",
+    "r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat": "1",
+    "r.RefractionQuality": "0",
+    "fx.Niagara.QualityLevel": "0",
+    "r.MaterialQualityLevel": "0 ; Low quality",
+    "r.Mobile.EnableComputeLightGridPass": "0"
+  },
+  "EffectsQuality@1": {
+    "r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque": "1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky",
+    "r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice": "1",
+    "r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution": "4",
+    "r.SkyAtmosphere.FastSkyLUT": "1",
+    "r.SkyAtmosphere.FastSkyLUT.SampleCountMin": "1.0",
+    "r.SkyAtmosphere.FastSkyLUT.SampleCountMax": "8.0",
+    "r.SkyAtmosphere.FastSkyLUT.Width": "96",
+    "r.SkyAtmosphere.FastSkyLUT.Height": "50",
+    "r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat": "1",
+    "r.RefractionQuality": "0",
+    "fx.Niagara.QualityLevel": "1",
+    "r.MaterialQualityLevel": "2 ; Medium quality",
+    "r.Mobile.EnableComputeLightGridPass": "0"
+  },
+  "EffectsQuality@2": {
+    "r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque": "1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky",
+    "r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice": "1",
+    "r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution": "4",
+    "r.SkyAtmosphere.FastSkyLUT": "1",
+    "r.SkyAtmosphere.FastSkyLUT.SampleCountMin": "1.0",
+    "r.SkyAtmosphere.FastSkyLUT.SampleCountMax": "8.0",
+    "r.SkyAtmosphere.FastSkyLUT.Width": "96",
+    "r.SkyAtmosphere.FastSkyLUT.Height": "50",
+    "r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat": "1",
+    "r.RefractionQuality": "1",
+    "fx.Niagara.QualityLevel": "2",
+    "r.MaterialQualityLevel": "1; High quality",
+    "r.Mobile.EnableComputeLightGridPass": "1"
+  },
+  "EffectsQuality@3": {
+    "r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque": "1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky",
+    "r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice": "1",
+    "r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution": "4",
+    "r.SkyAtmosphere.FastSkyLUT": "1",
+    "r.SkyAtmosphere.FastSkyLUT.SampleCountMin": "1.0",
+    "r.SkyAtmosphere.FastSkyLUT.SampleCountMax": "8.0",
+    "r.SkyAtmosphere.FastSkyLUT.Width": "96",
+    "r.SkyAtmosphere.FastSkyLUT.Height": "50",
+    "r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat": "1",
+    "r.RefractionQuality": "1",
+    "fx.Niagara.QualityLevel": "3",
+    "r.MaterialQualityLevel": "3 ; Epic quality",
+    "r.Mobile.EnableComputeLightGridPass": "1"
+  },
+  "TextureQuality@0": {
+    "r.MaxAnisotropy": "1",
+    "r.Streaming.PoolSize": "300"
+  },
+  "TextureQuality@1": {
+    "r.MaxAnisotropy": "2",
+    "r.Streaming.PoolSize": "400"
+  },
+  "TextureQuality@2": {
+    "r.MaxAnisotropy": "2",
+    "r.Streaming.PoolSize": "500"
+  },
+  "TextureQuality@3": {
+    "r.MaxAnisotropy": "4",
+    "r.Streaming.PoolSize": "550"
+  },
+  "ScalabilityPreview": {
+    "BlacklistCVars": "r.MaxAnisotropy",
+    "+BlacklistCVars": "r.Streaming.PoolSize"
+  },
+  "ScalabilitySettings": {
+    "PerfIndexValues_ResolutionQuality": "\"50 71 87 100\""
+  },
+  "ResolutionQuality": {}
+}

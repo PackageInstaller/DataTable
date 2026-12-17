@@ -1,0 +1,905 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2089238285",
+        "@GUID": "{5447BC7F-E066-4352-A172-9BD1A55CFE72}",
+        "@Language": "SFX",
+        "@Hash": "3767295216",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Zola",
+        "ShortName": "SFX_System_Character_Zola",
+        "Path": "SFX_System_Character_Zola.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2521567409",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby",
+              "@GUID": "{AAEBCC47-B747-4029-9924-655CA2FEA9D3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.320917",
+              "@DurationMax": "6.320917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "626165811",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "527250229",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Comp_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Comp_01",
+              "@GUID": "{E4DB4449-CD4B-4AA0-A159-55AA7DC0551F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.346",
+              "@DurationMax": "6.346",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "190243961",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Comp_01.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Comp_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "73995563",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Comp_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Comp_End",
+              "@GUID": "{07D42617-1992-443A-8AE2-0849E90D302C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.301604",
+              "@DurationMax": "5.301604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "776935222",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Comp_End.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Comp_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3008198849",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Comp_Inter03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Comp_Inter03",
+              "@GUID": "{9EA29565-F290-446C-82A3-3EC77BDA5B67}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.518209",
+              "@DurationMax": "5.518209",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "415178318",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Comp_Inter03.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Comp_Inter03_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1609470150",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Comp_Start_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Comp_Start_01",
+              "@GUID": "{2AED7034-AA43-4D04-862C-3AB1652E4833}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.457479",
+              "@DurationMax": "4.457479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "712802369",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Comp_Start_01.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Comp_Start_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1609470149",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Comp_Start_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Comp_Start_02",
+              "@GUID": "{ECD41A15-5702-4AEC-8DB2-EA9204456E7A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.350792",
+              "@DurationMax": "2.350792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "298454649",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Comp_Start_02.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Comp_Start_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1609470148",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Comp_Start_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Comp_Start_03",
+              "@GUID": "{C11E0D34-5FC1-4B19-B476-957CA75ACC93}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.856187",
+              "@DurationMax": "4.856187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "236140255",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Comp_Start_03.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Comp_Start_03_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "88170875",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Inter01",
+              "@GUID": "{360C502E-DE9C-44A2-96F4-3D6077BA9794}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.98675",
+              "@DurationMax": "4.98675",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "743308181",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Inter01.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "88170873",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Inter03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Inter03",
+              "@GUID": "{95A1B5DE-6C73-45BB-A0BE-1E72A47E659B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.069021",
+              "@DurationMax": "9.069021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "902288620",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Inter03.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Inter03_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "88170878",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Inter04",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Inter04",
+              "@GUID": "{6EB62C8A-3B04-4B0C-BF80-70E4ECF69A4F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.977437",
+              "@DurationMax": "7.977437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "62808043",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Inter04.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Inter04_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2832915267",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Inter05_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Inter05_01",
+              "@GUID": "{B96590D7-A34E-413E-96E4-0D704D64E9F5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.399771",
+              "@DurationMax": "5.399771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1041543289",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Inter05_01.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Inter05_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2832915264",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Inter05_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Inter05_02",
+              "@GUID": "{C6345F7A-7AE8-4D77-B579-7C37C5ED4A7D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.3455",
+              "@DurationMax": "2.3455",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "7810650",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Inter05_02.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Inter05_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "88170876",
+              "@Name": "Play_SFX_System_Character_Zola_Lobby_Inter06",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Character_Zola_Lobby_Inter06",
+              "@GUID": "{6361F0EC-3B9F-44B1-8FEF-BED08F53FCDC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.081666",
+              "@DurationMax": "7.081666",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "964151978",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Character_Zola_Lobby_Inter06.wav",
+                  "Path": "SFX\\SFX_System_Character_Zola_Lobby_Inter06_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "547113322",
+              "@Name": "Play_SFX_System_Zola_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Gacha_Click",
+              "@GUID": "{33058D99-A21C-42E8-ABF1-AB1C1EE8FB66}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.13",
+              "@DurationMax": "2.13",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "636453348",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1335865536",
+              "@Name": "Play_SFX_System_Zola_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Gacha_Post",
+              "@GUID": "{908302D6-A5F7-4B94-B80D-E67AC069A015}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.622104",
+              "@DurationMax": "6.622104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1014160874",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2236594301",
+              "@Name": "Play_SFX_System_Zola_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Gacha_Pre",
+              "@GUID": "{2112FD2C-CC3F-4CE1-BA4F-B740F94A289E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.251125",
+              "@DurationMax": "8.251125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "846105141",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "734677073",
+              "@Name": "Play_SFX_System_Zola_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_CharacterSelect",
+              "@GUID": "{06730871-650B-4535-8E7F-B88F35FA3DFF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.14775",
+              "@DurationMax": "4.14775",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "67088922",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Zola_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Zola_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3869317920",
+              "@Name": "Play_SFX_System_Zola_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Motorshow_1",
+              "@GUID": "{43474E0C-CD9F-4761-9141-9405BA016464}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.100045",
+              "@DurationMax": "7.100045",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "299604340",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3869317923",
+              "@Name": "Play_SFX_System_Zola_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Motorshow_2",
+              "@GUID": "{599BA9B0-BEAB-490F-A7F4-5731F4D7B2DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.271996",
+              "@DurationMax": "9.271996",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "12023982",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Motorshow_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Motorshow_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "57163962",
+              "@Name": "Play_SFX_System_Zola_Lobby_Motorshow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Motorshow_SpecialIdle",
+              "@GUID": "{0C7A37B4-7D9B-4C41-BE94-BD498F16681F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.080414",
+              "@DurationMax": "4.080414",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "737305387",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Motorshow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Motorshow_SpecialIdle_2839E78E.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1696854657",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_1",
+              "@GUID": "{E3F7FBD0-6FC3-4C9D-8D6F-A222775D66C6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.432062",
+              "@DurationMax": "2.432062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "678212275",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Zola_Lobby_Overview_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Zola_Lobby_Overview_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3780266646",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_1_2",
+              "@GUID": "{AAF4D481-B898-404C-A854-81185DD974D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.380604",
+              "@DurationMax": "2.380604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "451269477",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_1_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_1_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3780266647",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_1_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_1_3",
+              "@GUID": "{03CB08B8-FC34-4DAE-82A2-40CF88D6F458}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.144458",
+              "@DurationMax": "3.144458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "906507244",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_1_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_1_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3780266640",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_1_4",
+              "@GUID": "{0B2F5747-098C-46EB-9D11-8A8081410D67}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.229646",
+              "@DurationMax": "4.229646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "820719972",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1696854658",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_2",
+              "@GUID": "{3DF76A46-2BB7-4943-ABE0-0DF910AC3CF2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.748146",
+              "@DurationMax": "2.748146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1030895596",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Zola_Lobby_Overview_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Zola_Lobby_Overview_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "559214026",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_2_1",
+              "@GUID": "{2ACE71BF-6411-4B06-B3D7-64863B4192D9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.218917",
+              "@DurationMax": "4.218917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "11822790",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_2_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "559214024",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_2_3",
+              "@GUID": "{0FE7BEBE-A4F5-4A22-9F19-A179F1CEBAD6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.856083",
+              "@DurationMax": "2.856083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "43147715",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_2_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1696854659",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_3",
+              "@GUID": "{78F04CE7-65F9-4FAF-86B1-8F9328C7C516}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.769438",
+              "@DurationMax": "2.769438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "356113556",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Zola_Lobby_Overview_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Zola_Lobby_Overview_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "559361187",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_3_1",
+              "@GUID": "{43E39848-2C25-4A8C-89D1-DC814519631B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.914062",
+              "@DurationMax": "2.914062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "334872511",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "559361184",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_3_2",
+              "@GUID": "{74739F27-A04E-438C-ADFD-387622838C39}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.091521",
+              "@DurationMax": "2.091521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "591630259",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_3_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_3_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1696854660",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_4",
+              "@GUID": "{42559845-C4ED-4BDC-ABA7-9688414D8155}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.999229",
+              "@DurationMax": "1.999229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "708458478",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Zola_Lobby_Overview_4.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Zola_Lobby_Overview_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1696854661",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_5",
+              "@GUID": "{E249C02F-A4D2-458D-83B1-FF18EE99AACE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.7715",
+              "@DurationMax": "2.7715",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "79046240",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Zola_Lobby_Overview_5.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Zola_Lobby_Overview_5_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1696854662",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_6",
+              "@GUID": "{3A50FF14-E90F-4600-AF62-FF219DCB61AD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.062667",
+              "@DurationMax": "2.062667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "995361862",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Zola_Lobby_Overview_6.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Zola_Lobby_Overview_6_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1696854663",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_7",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_7",
+              "@GUID": "{E63FFBE8-815A-44F9-A4BF-6ABA2A95C2A8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.973021",
+              "@DurationMax": "2.973021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "865692243",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Zola_Lobby_Overview_7.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Zola_Lobby_Overview_7_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1041498120",
+              "@Name": "Play_SFX_System_Zola_Lobby_Overview_Select",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Zola\\Play_SFX_System_Zola_Lobby_Overview_Select",
+              "@GUID": "{5A340098-284C-432A-A95E-16F67449A614}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.782917",
+              "@DurationMax": "6.782917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "839669387",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_Select.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Zola_Lobby_Overview_Select_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

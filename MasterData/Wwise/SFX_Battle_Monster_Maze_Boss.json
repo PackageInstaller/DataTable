@@ -1,0 +1,594 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "197900266",
+        "@GUID": "{39617B49-0400-4B93-8DF1-02B4993F0BF5}",
+        "@Language": "SFX",
+        "@Hash": "3037441325",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Monster\\Boss\\SFX_Battle_Monster_Maze_Boss",
+        "ShortName": "SFX_Battle_Monster_Maze_Boss",
+        "Path": "SFX_Battle_Monster_Maze_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "930699261",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging",
+              "@GUID": "{F27CDC12-AD12-4FDF-8B1A-9D4333F7C6A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.882854",
+              "@DurationMax": "5.920354",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "296928095",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "917699262",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3883108063",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Hit",
+              "@GUID": "{72DB612E-A403-4E67-B597-5C76E81EC45A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.406947",
+              "@DurationMax": "4.472417",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "169497136",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Hit_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Hit_2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "823815659",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Hit_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Hit_2_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4085762514",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Loop",
+              "@GUID": "{CF182CBC-0E39-4A23-93EB-42DCC31C9395}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "154749661",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Loop_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Loop_02_DCA07804.wem"
+                  },
+                  {
+                    "@Id": "359208233",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Loop_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Loop_01_E8E06426.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3729233603",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Death",
+              "@GUID": "{9827C171-A854-4411-95DE-D3C024064361}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.310479",
+              "@DurationMax": "4.310479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "305586321",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Death_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "988511551",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Loop",
+              "@GUID": "{B70F24F2-A3D1-4A0E-BFF1-4669E3FF86E7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "841774267",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Loop.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Loop_DE2291B6.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3743110707",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray",
+              "@GUID": "{6E91214F-412B-4686-8F20-B405A34B39C3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.756479",
+              "@DurationMax": "4.756479",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "276148094",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "920310535",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1295518913",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_Hit",
+              "@GUID": "{2AE2812E-5952-4809-9381-F87C6FD73AAA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.584479",
+              "@DurationMax": "2.584479",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "395545584",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_Hit_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_Hit_1_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1053715545",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_Hit_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Ray_Hit_1_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "614281151",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Start",
+              "@GUID": "{E88CE145-6806-4603-9327-0ABFEC7D630C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.829625",
+              "@DurationMax": "1.829625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "999445124",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Start.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Evolution_Start_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "801601779",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Minion01_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Minion01_Death",
+              "@GUID": "{6DD2CBF9-E357-4857-913B-3566AAA87F15}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.216479",
+              "@DurationMax": "3.216479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "444509900",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Minion01_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Minion01_Death_515E71C2.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2027192561",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Minion03_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Minion03_Death",
+              "@GUID": "{1497EB0D-7C74-488B-80F3-12105AE003AC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.054938",
+              "@DurationMax": "2.054938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "620133687",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Minion03_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Minion03_Death_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "54884349",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb",
+              "@GUID": "{72397D67-7322-4394-9CE4-DB63A4F8B5A5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.004771",
+              "@DurationMax": "4.004771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "907074184",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "736208607",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb_Hit",
+              "@GUID": "{6DE79681-5C9A-4964-B5F7-853EC0B6416B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.506",
+              "@DurationMax": "2.848354",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "597713646",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb_Hit_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb_Hit_1_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "849062896",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb_Hit_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_Absorb_Hit_1_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3520853769",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01",
+              "@GUID": "{9B808FFE-433C-4805-BC69-B67C421659AC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.471479",
+              "@DurationMax": "11.471479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "617383827",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2424143684",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01Hit",
+              "@GUID": "{D0D1BBCE-32CF-4899-8E16-3B11FEC7940D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.508042",
+              "@DurationMax": "4.031833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "720114889",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01Hit_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01Hit_1_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "929629144",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01Hit_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_ATK01Hit_1_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4091689319",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_Summon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Skill01_Summon",
+              "@GUID": "{2081BCFB-6923-41B3-A423-28B74640186D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.02171",
+              "@DurationMax": "3.02171",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "537228822",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_Summon.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Skill01_Summon_282DCE59.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4134226558",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Switchstage01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Switchstage01",
+              "@GUID": "{D62D6DC3-4415-4037-9C43-9D6B19DEEE8D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.615479",
+              "@DurationMax": "7.615479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "349716482",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Switchstage01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Switchstage01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4134226557",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Maze_V2_Switchstage02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Boss_Maze_V2_Switchstage02",
+              "@GUID": "{D892CF81-BEB8-45A8-9F9B-9E197AE917B9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.548959",
+              "@DurationMax": "8.548959",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1065949799",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Switchstage02.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Boss_Maze_V2_Switchstage02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1098322982",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_Death",
+              "@GUID": "{FC8894D7-2854-4500-BAD8-BC2747A347E4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "23.969458",
+              "@DurationMax": "23.969458",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "886151065",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_Prome.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_Prome_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1835242090",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_Entrance",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_Entrance",
+              "@GUID": "{FFB12FD2-9EB9-4CE4-8432-820E8E1560A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "23.478624",
+              "@DurationMax": "23.478624",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "63217138",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Entrance.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Entrance_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3957386428",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_Ray",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_Ray",
+              "@GUID": "{523D8DAA-5D7D-4BBB-8048-14972200188E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.672002",
+              "@DurationMax": "2.672002",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "274962513",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Maze_Boss_Ray.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Maze_Boss_Ray_E5709A03.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1768455311",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_Stomp",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_Stomp",
+              "@GUID": "{1F8948CA-8E3C-4560-AF8A-8EDF88F8EFC0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.206687",
+              "@DurationMax": "5.206687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "95940901",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Maze_Boss_Stomp.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Maze_Boss_Stomp_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1997146697",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_Summon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_Summon",
+              "@GUID": "{D0384B9A-047C-4FC5-ACED-52C28FEF6595}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.195292",
+              "@DurationMax": "2.195292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "291728532",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Maze_Boss_Summon.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Monster_Maze_Boss_Summon_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "668687036",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_Trans_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_Trans_01",
+              "@GUID": "{1B1EC244-2483-4CAE-BBE6-AB5539669BC5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.733313",
+              "@DurationMax": "5.733313",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "370563648",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_SwtichPhase.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_SwtichPhase_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "668687039",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_Trans_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_Trans_02",
+              "@GUID": "{2FBA817D-B89A-487A-B1FA-33612D5F1F51}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.335063",
+              "@DurationMax": "4.335063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "965223353",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\silence.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\silence_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3551480357",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_UltraSkill_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_UltraSkill_01",
+              "@GUID": "{F129C6FF-C1B0-436B-8C44-757D3A0DB537}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "20.140249",
+              "@DurationMax": "20.140249",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "808690942",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_ADD.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_ADD_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3551480358",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_UltraSkill_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_UltraSkill_02",
+              "@GUID": "{A75FA9CA-9558-41DC-9D16-631AF9B31951}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.7025",
+              "@DurationMax": "11.7025",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "268136722",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_Nana.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_Nana_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3551480359",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_UltraSkill_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_UltraSkill_03",
+              "@GUID": "{CC6AFF20-30FC-42E4-9463-0FC0258C6A8B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.59425",
+              "@DurationMax": "14.59425",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "581405185",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_Prome_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_Prome_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3551480352",
+              "@Name": "Play_SFX_Battle_Monster_Maze_Boss_UltraSkill_04",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Play_SFX_Battle_Monster_Maze_Boss_UltraSkill_04",
+              "@GUID": "{7EBE9D73-9226-4EE7-9BC2-C33090939AF8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.912146",
+              "@DurationMax": "11.912146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "972259739",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_Prome_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Maze\\SFX_Battle_Sequence_Generic_Maze_Portal_Prome_02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "672864208",
+              "@Name": "Stop_SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Stop_SFX_Battle_Monster_Boss_Maze_V2_ATK02_Charging_Loop",
+              "@GUID": "{2A48B9B2-B1FF-4B2A-AA76-D37245259479}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1814132129",
+              "@Name": "Stop_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Maze_Boss\\Stop_SFX_Battle_Monster_Boss_Maze_V2_Evolution_Loop",
+              "@GUID": "{5FCCB438-47C2-497D-BB94-C2F8A5E16D90}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "1136229671",
+            "@Name": "SFX_Battle_Slowmotion",
+            "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+            "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+          }
+        }
+      }
+    }
+  }
+}

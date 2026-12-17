@@ -1,0 +1,99 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "12439942",
+        "@GUID": "{DF5019D3-9AD3-4471-BC38-9910231B0E8D}",
+        "@Language": "SFX",
+        "@Hash": "4254394690",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Desktop\\BNK_VO_Tutorial_Desktop",
+        "ShortName": "BNK_VO_Tutorial_Desktop",
+        "Path": "BNK_VO_Tutorial_Desktop.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1485029891",
+              "@Name": "Play_VO_Tutorial_Desktop_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Desktop\\Play_VO_Tutorial_Desktop_001_Kyre",
+              "@GUID": "{4E12EE31-1B6C-4D0C-9B60-684A0A5EA4E1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1129286242",
+              "@Name": "Play_VO_Tutorial_Desktop_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Desktop\\Play_VO_Tutorial_Desktop_002_Kyre",
+              "@GUID": "{33CA9BBB-8D26-4E12-8190-42D272940232}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "680015629",
+              "@Name": "Play_VO_Tutorial_Desktop_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Desktop\\Play_VO_Tutorial_Desktop_003_Kyre",
+              "@GUID": "{FAAAF391-00D7-4B89-9A17-F1AF272B73AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2203411684",
+              "@Name": "Play_VO_Tutorial_Desktop_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Desktop\\Play_VO_Tutorial_Desktop_004_Kyre",
+              "@GUID": "{ABCCD00C-66EE-47FD-BD05-E6CF8322DE9A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "94981991",
+              "@Name": "Play_VO_Tutorial_Desktop_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Desktop\\Play_VO_Tutorial_Desktop_005_Kyre",
+              "@GUID": "{27526433-31A3-44BF-B9F5-5D94FF5CE339}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "289241692",
+              "@Name": "VO_Tutorial_Desktop_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop_001_Kyre\\VO_Tutorial_Desktop_001_Kyre",
+              "@GUID": "{AB0DB8E1-1EDA-46A3-876D-7302CF7A4950}"
+            },
+            {
+              "@Id": "455432665",
+              "@Name": "VO_Tutorial_Desktop_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop_002_Kyre\\VO_Tutorial_Desktop_002_Kyre",
+              "@GUID": "{7EADDA9B-D24F-4D0A-9B2C-44A2695F2A7C}"
+            },
+            {
+              "@Id": "1329160510",
+              "@Name": "VO_Tutorial_Desktop_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop_003_Kyre\\VO_Tutorial_Desktop_003_Kyre",
+              "@GUID": "{5AE25B24-CFAE-4C78-B095-0506E7E1270C}"
+            },
+            {
+              "@Id": "1342445627",
+              "@Name": "VO_Tutorial_Desktop_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop_004_Kyre\\VO_Tutorial_Desktop_004_Kyre",
+              "@GUID": "{8C999EB5-95E5-4C86-9DD9-A21F9BF9878B}"
+            },
+            {
+              "@Id": "2218836488",
+              "@Name": "VO_Tutorial_Desktop_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop\\VO_Tutorial_Desktop_005_Kyre\\VO_Tutorial_Desktop_005_Kyre",
+              "@GUID": "{E5DB61E5-DFFC-4166-85F5-25E60385F09A}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

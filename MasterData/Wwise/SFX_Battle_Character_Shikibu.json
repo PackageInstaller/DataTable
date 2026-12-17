@@ -1,0 +1,730 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4227334651",
+        "@GUID": "{74D8AD98-E8E1-4F1B-9457-7D408B31CA6C}",
+        "@Language": "SFX",
+        "@Hash": "3122163940",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu",
+        "ShortName": "SFX_Battle_Character_Shikibu",
+        "Path": "SFX_Battle_Character_Shikibu.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3447164098",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_FullAttack",
+              "@GUID": "{0CE7E33C-DB1C-467D-9C9F-E627265033E6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.780188",
+              "@DurationMax": "6.780188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "468113336",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4095206093",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_GunFire",
+              "@GUID": "{E5808F25-0A9D-4C12-889D-4FA1E2687502}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.655237",
+              "@DurationMax": "0.814197",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "339647887",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Fire_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Fire_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "463965987",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Fire_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Fire_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "778562316",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Fire_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Fire_03_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3553645959",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_NormalSkill",
+              "@GUID": "{AC7A5AE6-DA22-4243-BC4D-A2217D00662A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.824167",
+              "@DurationMax": "1.824167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "528402683",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Skill_S1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Skill_S1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "220866744",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_NormalSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_NormalSkill_Short",
+              "@GUID": "{949C28D0-D5DC-45C4-8AAD-47AEA4FFA867}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.681704",
+              "@DurationMax": "1.681704",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1060510709",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Skill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Skill_ABF0E2E8.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2152741918",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_SpecialAttack",
+              "@GUID": "{334BE1BE-A657-4699-9F88-823DD09EF91E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.729917",
+              "@DurationMax": "4.729917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1013413696",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_SpeccialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_SpeccialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1693057114",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_01",
+              "@GUID": "{D7BA2F7F-C7F4-42C6-ACF5-32A0CB78D468}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.228842",
+              "@DurationMax": "2.228842",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "119953139",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_UltraSkil_S1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_UltraSkil_S1_74421AE4.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1693057113",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_02",
+              "@GUID": "{AE11FE49-3BC2-4FCF-8CA4-E2A90F66B0EC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.451249",
+              "@DurationMax": "3.451249",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "998197606",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_UltraSkil_S1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_UltraSkil_S1_ACC40AB1.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2077742011",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Fail",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Fail",
+              "@GUID": "{52455C19-FCD3-42EE-A07F-D92A766A7359}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.023479",
+              "@DurationMax": "4.023479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "112623879",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_UltraSkil_S3_Fail.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_UltraSkil_S3_Fail_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "221665656",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Fail_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Fail_Long",
+              "@GUID": "{4B3B96E4-7F50-4BB1-93C2-E3A408005984}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.490591",
+              "@DurationMax": "4.490591",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "885931653",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Long_9000FFDD.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3947623864",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Fail_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Fail_Short",
+              "@GUID": "{2E648A70-AEB7-4F14-AECC-37DBF6FB00C7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.13147",
+              "@DurationMax": "3.13147",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "462324273",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Short_C9024E74.wem"
+                }
+              }
+            },
+            {
+              "@Id": "966590130",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Start_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Start_Long",
+              "@GUID": "{5E29E49B-D4A4-4639-A42D-FDFE26A4C15C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.529896",
+              "@DurationMax": "4.529896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "405902029",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Long_5F853E01.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3464566542",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Start_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Start_Short",
+              "@GUID": "{242B8A4B-0DF8-4DCB-9B5E-B7F34AB29D9B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.785714",
+              "@DurationMax": "1.785714",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "517110974",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Short_9D2DF865.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1277795390",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Succ_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Succ_Long",
+              "@GUID": "{1725D4AA-EE2A-4D81-B043-B5E149BC5A3C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.060513",
+              "@DurationMax": "5.060513",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1064360025",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Long_23CD489E.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3030156226",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Succ_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Succ_Short",
+              "@GUID": "{C0B8D29A-6C6B-488A-9132-6EEAA14D7EC8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.152174",
+              "@DurationMax": "3.152174",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1049768000",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Cast_Shikibu_UltraSkill_Music_Short_B9B6496A.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2673728021",
+              "@Name": "Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Succ",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Cast\\Play_SFX_Battle_Character_Cast_Shikibu_UltraSkill_Succ",
+              "@GUID": "{CBC5503C-3B0E-4920-80C2-346959009617}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.839625",
+              "@DurationMax": "4.839625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "544247769",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_UltraSkil_S2_Succ.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_UltraSkil_S2_Succ_020F948B.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4241486562",
+              "@Name": "Play_SFX_Battle_Character_Foley_Shikibu_Aim",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Foley\\Play_SFX_Battle_Character_Foley_Shikibu_Aim",
+              "@GUID": "{8936532F-C88F-408F-915B-374FC3A283AA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.933458",
+              "@DurationMax": "4.933458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354031602",
+                  "@Language": "SFX",
+                  "ShortName": "Character\\SFX_Battle_ChrPlayer_Shikibu_Aiming.wav",
+                  "Path": "SFX\\Character\\SFX_Battle_ChrPlayer_Shikibu_Aiming_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1545209370",
+              "@Name": "Play_SFX_Battle_Character_Foley_Shikibu_Reload_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Foley\\Play_SFX_Battle_Character_Foley_Shikibu_Reload_01",
+              "@GUID": "{8569082D-CF45-4A5C-9870-E3746841D8AD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.769125",
+              "@DurationMax": "4.769125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "991576880",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_Reload_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_Reload_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1545209369",
+              "@Name": "Play_SFX_Battle_Character_Foley_Shikibu_Reload_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Foley\\Play_SFX_Battle_Character_Foley_Shikibu_Reload_02",
+              "@GUID": "{253D7446-E0E5-45DF-A1E6-8065548A5D6E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.158208",
+              "@DurationMax": "3.158208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "539715872",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_Reload_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_Reload_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1545209368",
+              "@Name": "Play_SFX_Battle_Character_Foley_Shikibu_Reload_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Foley\\Play_SFX_Battle_Character_Foley_Shikibu_Reload_03",
+              "@GUID": "{2856C4F2-1B31-4423-81DE-174BBE76EDB9}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.494916",
+              "@DurationMax": "6.494916",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "397626225",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_Weapon_Card .wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_Weapon_Card _CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1753338772",
+              "@Name": "Play_SFX_Battle_Character_Foley_Shikibu_Rideshow_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Foley\\Play_SFX_Battle_Character_Foley_Shikibu_Rideshow_01",
+              "@GUID": "{337E1861-E6EB-47BB-A380-EC60A4D01E18}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.885021",
+              "@DurationMax": "5.885021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "558433922",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_RIDEShow_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_RIDEShow_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1753338775",
+              "@Name": "Play_SFX_Battle_Character_Foley_Shikibu_Rideshow_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Foley\\Play_SFX_Battle_Character_Foley_Shikibu_Rideshow_02",
+              "@GUID": "{09033726-FBA3-4E63-BC52-302FA160A33F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.142146",
+              "@DurationMax": "4.142146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "521712806",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_RIDEShow_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_RIDEShow_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1753338774",
+              "@Name": "Play_SFX_Battle_Character_Foley_Shikibu_Rideshow_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Foley\\Play_SFX_Battle_Character_Foley_Shikibu_Rideshow_03",
+              "@GUID": "{7084DF16-64A9-496A-A529-23220F3D3D13}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.023917",
+              "@DurationMax": "3.023917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "645701307",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_RidingShow.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_ChrPlayer_Shikibu_RidingShow_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2370522470",
+              "@Name": "Play_SFX_Battle_Character_Hit_Shikibu_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Hit\\Play_SFX_Battle_Character_Hit_Shikibu_FullAttack",
+              "@GUID": "{DE603952-548F-4A13-84E3-81152A475363}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.035375",
+              "@DurationMax": "2.035375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1070158147",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Hit_Shikibu_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Hit_Shikibu_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2254980273",
+              "@Name": "Play_SFX_Battle_Character_Hit_Shikibu_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Hit\\Play_SFX_Battle_Character_Hit_Shikibu_GunFire",
+              "@GUID": "{43E6513C-A63F-4D94-845D-6649367DAFCC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.61331",
+              "@DurationMax": "0.904119",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "433828064",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Player_ByHit\\Sword_Impact_Body_03.wav",
+                    "Path": "SFX\\Character\\Character_Player_ByHit\\Sword_Impact_Body_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "643421708",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Player_ByHit\\Sword_Impact_Body_02.wav",
+                    "Path": "SFX\\Character\\Character_Player_ByHit\\Sword_Impact_Body_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "721338173",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Player_ByHit\\Sword_Impact_Body_01.wav",
+                    "Path": "SFX\\Character\\Character_Player_ByHit\\Sword_Impact_Body_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1184626483",
+              "@Name": "Play_SFX_Battle_Character_Hit_Shikibu_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Hit\\Play_SFX_Battle_Character_Hit_Shikibu_NormalSkill",
+              "@GUID": "{5C8D1283-6A54-407B-BEB6-C1C9A0259ADB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.638792",
+              "@DurationMax": "1.638792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "103236483",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Skill_S2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_CHR_Shikibu_Skill_S2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "478047354",
+              "@Name": "Play_SFX_Battle_Character_Hit_Shikibu_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Hit\\Play_SFX_Battle_Character_Hit_Shikibu_SpecialAttack",
+              "@GUID": "{D17DCC43-D09D-4225-A849-C3A0433A36A4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.688417",
+              "@DurationMax": "0.853375",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "433828064",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Player_ByHit\\Sword_Impact_Body_03.wav",
+                    "Path": "SFX\\Character\\Character_Player_ByHit\\Sword_Impact_Body_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "643421708",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Player_ByHit\\Sword_Impact_Body_02.wav",
+                    "Path": "SFX\\Character\\Character_Player_ByHit\\Sword_Impact_Body_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "721338173",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Player_ByHit\\Sword_Impact_Body_01.wav",
+                    "Path": "SFX\\Character\\Character_Player_ByHit\\Sword_Impact_Body_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4233686848",
+              "@Name": "Play_SFX_Battle_Character_Hit_Shikibu_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Shikibu\\Hit\\Play_SFX_Battle_Character_Hit_Shikibu_UltraSkill",
+              "@GUID": "{24D40FF0-B54C-4D08-92AB-5A9DFA4CA12B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.035375",
+              "@DurationMax": "2.035375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1070158147",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Hit_Shikibu_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Shikibu\\SFX_Battle_Character_Hit_Shikibu_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

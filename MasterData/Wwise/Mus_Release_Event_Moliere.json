@@ -1,0 +1,110 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "84652537",
+        "@GUID": "{F95ECEA8-262F-416B-896C-93B50F40FA3D}",
+        "@Language": "SFX",
+        "@Hash": "819215391",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_Release\\Mus_Release_Event_Moliere",
+        "ShortName": "Mus_Release_Event_Moliere",
+        "Path": "Mus_Release_Event_Moliere.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1926213896",
+              "@Name": "Play_Mus_System_Lobby_Event_Moliere_Domain",
+              "@ObjectPath": "\\Events\\Music\\Music_Release\\Music_Release_Event_Moliere\\Play_Mus_System_Lobby_Event_Moliere_Domain",
+              "@GUID": "{8A6493E0-2B46-45FE-811B-F9718B22CE98}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "358875523",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Event\\Music_System_Lobby_Event_Moliere_Domain.wav",
+                  "Path": "SFX\\Music\\System\\Event\\Music_System_Lobby_Event_Moliere_Domain_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "358875523",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Event\\Music_System_Lobby_Event_Moliere_Domain.wav",
+                  "Path": "SFX\\Music\\System\\Event\\Music_System_Lobby_Event_Moliere_Domain_F69A0B32.wem",
+                  "PrefetchSize": "1117"
+                }
+              }
+            },
+            {
+              "@Id": "2061064215",
+              "@Name": "Play_Mus_System_Lobby_Gacha_Moliere",
+              "@ObjectPath": "\\Events\\Music\\Music_Release\\Music_Release_Event_Moliere\\Play_Mus_System_Lobby_Gacha_Moliere",
+              "@GUID": "{F7094CA8-6414-4C8F-9F83-DAC54717E3F3}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "51360838",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Event\\Mus_System_Gacha_Moliere.wav",
+                  "Path": "SFX\\Music\\System\\Event\\Mus_System_Gacha_Moliere_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "878607436",
+              "@Name": "Play_Mus_System_Lobby_Moliere",
+              "@ObjectPath": "\\Events\\Music\\Music_Release\\Music_Release_Event_Moliere\\Play_Mus_System_Lobby_Moliere",
+              "@GUID": "{4ABA37CE-E6C1-4705-B6AB-5E715C9058BE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "118286095",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Moliere.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Moliere_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "832485265",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Moliere_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Moliere_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "118286095",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Moliere.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Moliere_F69A0B32.wem",
+                    "PrefetchSize": "2365"
+                  },
+                  {
+                    "@Id": "832485265",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Moliere_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Moliere_Singing_F69A0B32.wem",
+                    "PrefetchSize": "1703"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

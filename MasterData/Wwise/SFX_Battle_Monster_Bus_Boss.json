@@ -1,0 +1,787 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1755818729",
+        "@GUID": "{434C1156-43EF-4716-8129-9D2C0DC9CBB6}",
+        "@Language": "SFX",
+        "@Hash": "4283997250",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Monster\\Boss\\SFX_Battle_Monster_Bus_Boss",
+        "ShortName": "SFX_Battle_Monster_Bus_Boss",
+        "Path": "SFX_Battle_Monster_Bus_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1172669574",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Attack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Attack",
+              "@GUID": "{0942FB0B-CF2B-4ADD-A535-88C8369CBAE8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.457",
+              "@DurationMax": "4.457",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "156602859",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Attack_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Attack_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "274557272",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Windows.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Windows_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "325338595",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Skill03_Vo_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Skill03_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "579628756",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Skill03_Vo_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Skill03_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "986643939",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Attack_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Attack_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "94384540",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Attack_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Attack_Vo",
+              "@GUID": "{2F34CE0B-2249-45A6-9037-D13B39198A7F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.233333",
+              "@DurationMax": "1.233333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "702215323",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Attack_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Attack_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "882561063",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Attack_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Attack_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4263697468",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Death",
+              "@GUID": "{1474CA60-FAAF-4CB2-B9B0-4497A968517F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.637229",
+              "@DurationMax": "10.637229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "577948777",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Death_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2036839466",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Death_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Death_Vo",
+              "@GUID": "{82D520B5-027C-4A44-BCD1-9DF917E9A9FD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.766292",
+              "@DurationMax": "3.766292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1055949713",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Death_Vo.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Death_Vo_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1526779348",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Entrance",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Entrance",
+              "@GUID": "{363B0982-65BA-43EF-BE40-DC13062F953B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.982958",
+              "@DurationMax": "3.982958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "607310319",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_Boss_Bus_Entrance_V2.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_Boss_Bus_Entrance_V2_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1710932045",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Hit",
+              "@GUID": "{5E6589D6-53D0-4CA0-BA5E-62E904E90AF3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.06256",
+              "@DurationMax": "2.598663",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "102475257",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "259154211",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "285408516",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_SchoolBoss_BeHit.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\School\\SFX_Battle_ChrEnemy_SchoolBoss_BeHit_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1070438229",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMS3\\SFX_ChrEnemy_CMS3_Hit_Shield_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4237540901",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Hit_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Hit_Vo",
+              "@GUID": "{548BE447-59ED-4A59-84C8-A65861145DFF}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.186667",
+              "@DurationMax": "2.357292",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "254377900",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Hit_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Hit_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "582501141",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Hit_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Hit_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "772297264",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Hit_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Hit_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "233714580",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Loop",
+              "@GUID": "{3CEDEDD2-E7D5-4224-A76A-8BCD768D11D6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "363088417",
+                  "@Language": "SFX",
+                  "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Loop.wav",
+                  "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Loop_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3808596398",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill1",
+              "@GUID": "{D3BA04BC-99AE-4674-9996-CB215FC58D05}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.914917",
+              "@DurationMax": "4.531854",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "222164490",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_3.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_3_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "527591729",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_2.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "780086684",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_1.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_1_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "342714361",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill1_as",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill1_as",
+              "@GUID": "{D5C77199-384F-4C18-B560-0A308803139A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.729333",
+              "@DurationMax": "1.866208",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "40256650",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_as_1.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_as_1_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "281575808",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_as_2.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_as_2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "504272062",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_as_3.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_as_3_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "325936516",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill1_bs",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill1_bs",
+              "@GUID": "{2E0E8BA0-7249-48E7-A09F-9C0FCB8CECCC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.656812",
+              "@DurationMax": "3.723938",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "551596347",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_bs_3.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_bs_3_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "828546540",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_bs_2.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_bs_2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "841535435",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_bs_1.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_bs_1_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1335167102",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill1_Laser",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill1_Laser",
+              "@GUID": "{98CE1965-BB74-4094-8363-2A5B3D2A81EC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.766667",
+              "@DurationMax": "6.956",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "468199728",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_Laser_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_Laser_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "497618392",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_Laser_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_Laser_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "589489006",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_Laser_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill1_Laser_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3808596397",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2",
+              "@GUID": "{D7382D33-7F68-458F-A63C-8D4172070F92}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3142022792",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as",
+              "@GUID": "{50519C78-A3E7-40E7-9A13-2D3890CE3283}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.454979",
+              "@DurationMax": "1.454979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "50808271",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_2.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "747355812",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_1.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_1_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1060830594",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_3.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_3_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "745877243",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_V2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_V2",
+              "@GUID": "{4923226F-0E5E-4BF2-8040-D2CC34C1943D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.556812",
+              "@DurationMax": "4.586625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "244967466",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_V2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_V2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "432801312",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_V2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_as_V2_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3158800637",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2_bs",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2_bs",
+              "@GUID": "{01060547-1310-4486-8895-9A585EB58100}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.31125",
+              "@DurationMax": "2.31125",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "532822222",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_bs_2.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_bs_2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "656865159",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_bs_1.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_bs_1_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "793038167",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_bs_3.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_bs_3_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2957469125",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill2_Vo",
+              "@GUID": "{5D8BF787-64CF-4505-82CF-E3F091843D3D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.249958",
+              "@DurationMax": "3.315875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "534254527",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_Vo_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "740076437",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_Vo_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "829562673",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_Vo_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill2_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3808596396",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3",
+              "@GUID": "{E39609C0-3745-4938-A530-DCCC3608EE29}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.1",
+              "@DurationMax": "3.1",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "51427040",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "532903077",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "566161578",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_bs",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_bs",
+              "@GUID": "{53CB2BEA-C90D-4DD1-B593-865A2A5DDC2E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.897521",
+              "@DurationMax": "3.01425",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "241535300",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_bs_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_bs_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "654266116",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_bs_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_bs_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "976868282",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_bs_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_bs_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3702677139",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail",
+              "@GUID": "{BADBF148-4D06-4C41-81F2-F3D91512D7C0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.033333",
+              "@DurationMax": "3.033333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "776417059",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "883433416",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3522612979",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo",
+              "@GUID": "{3D5D137B-91F6-41F1-9FD5-A6160CBA9564}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.466667",
+              "@DurationMax": "2.466667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "99955354",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "952128568",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4279427278",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo_V2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo_V2",
+              "@GUID": "{2028701D-7CA9-4F7D-BB0B-652AF457E7BF}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.911333",
+              "@DurationMax": "2.911333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "900161044",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo_V2.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Fail_Vo_V2_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1757216117",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Loop",
+              "@GUID": "{291A4D3A-8E0C-4B30-B969-A5E63F3D13D6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "196633175",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Loop.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Loop_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1451425565",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_loop2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_loop2",
+              "@GUID": "{286D5EEA-A447-406D-A868-75827CBA401D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.368",
+              "@DurationMax": "11.368",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "588843279",
+                  "@Language": "SFX",
+                  "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_loop.wav",
+                  "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_loop_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3434721608",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_sfx",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_sfx",
+              "@GUID": "{66B3CA4A-147C-43B8-AB61-67860110B37B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.2",
+              "@DurationMax": "3.2",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "673326803",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_sfx_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_sfx_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "782969011",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_sfx_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_sfx_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "901713978",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Vo",
+              "@GUID": "{C0509B95-05E6-4C96-8225-B504EB97B10D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.833333",
+              "@DurationMax": "1.833333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "215699091",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "271056803",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "398892490",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_V1toV2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_V1toV2",
+              "@GUID": "{3DF7DACE-024C-4513-B56C-B83B28A33C1C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.175854",
+              "@DurationMax": "4.175854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "863173273",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\SFX_Battle_ChrEnemy_Boss_V1toV2.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\SFX_Battle_ChrEnemy_Boss_V1toV2_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2134110345",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Bus_Windows",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Play_SFX_Battle_ChrEnemy_Boss_Bus_Windows",
+              "@GUID": "{2DA9FA72-20FC-4653-B93F-13D7FA4F380E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.457",
+              "@DurationMax": "4.457",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "274557272",
+                  "@Language": "SFX",
+                  "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Windows.wav",
+                  "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\Boss_Bus\\SFX_Battle_ChrEnemy_Boss_Bus_Windows_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1903573130",
+              "@Name": "Stop_SFX_Battle_ChrEnemy_Boss_Bus_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Stop_SFX_Battle_ChrEnemy_Boss_Bus_Loop",
+              "@GUID": "{4EED3830-63BF-4460-B665-B0E1D554F705}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3831717159",
+              "@Name": "Stop_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Stop_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_Loop",
+              "@GUID": "{E96C3825-B499-4646-AEDE-B23F921B6EAB}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2943067223",
+              "@Name": "Stop_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_loop2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\00Generic\\Boss\\Bus_Boss\\Stop_SFX_Battle_ChrEnemy_Boss_Bus_Skill3_loop2",
+              "@GUID": "{21052294-4956-4778-8F47-7339088F0A17}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "1136229671",
+            "@Name": "SFX_Battle_Slowmotion",
+            "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+            "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+          }
+        }
+      }
+    }
+  }
+}

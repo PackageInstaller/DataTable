@@ -1,0 +1,2336 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGDatingZenConfigRow",
+  "count": 137,
+  "rows": {
+    "T_Mini_Date_BusinessStreet_GachaShopA": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_GachaShopA",
+      "ZenLightColor": [
+        0.916667,
+        0.846645,
+        0.811632,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSun.BP_ZenGlobals_Dating_InsideSun"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_AlleeLinyindao": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_AlleeLinyindao",
+      "ZenLightColor": [
+        1.0,
+        0.979167,
+        0.9375,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunGreen.BP_ZenGlobals_Dating_OutsideSunGreen"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_Cafe": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_Cafe",
+      "ZenLightColor": [
+        1.0,
+        0.911458,
+        0.822917,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSun.BP_ZenGlobals_Dating_InsideSun"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_Enterance": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_Enterance",
+      "ZenLightColor": [
+        0.802083,
+        0.761236,
+        0.679542,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_GachaShop": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_GachaShop",
+      "ZenLightColor": [
+        0.9375,
+        0.887587,
+        0.787761,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSun.BP_ZenGlobals_Dating_InsideSun"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_GameRoom": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_GameRoom",
+      "ZenLightColor": [
+        0.798611,
+        0.798611,
+        0.798611,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_ShoppingMall": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_ShoppingMall",
+      "ZenLightColor": [
+        0.715278,
+        0.715278,
+        0.715278,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_Street": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_Street",
+      "ZenLightColor": [
+        0.767361,
+        0.715404,
+        0.663448,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_StreetNight": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_StreetNight",
+      "ZenLightColor": [
+        2.0,
+        1.402778,
+        1.104167,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_Supermarket": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_Supermarket",
+      "ZenLightColor": [
+        0.913194,
+        0.913194,
+        0.913194,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_Wenjudian": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_Wenjudian",
+      "ZenLightColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 0.1,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSun.BP_ZenGlobals_Dating_InsideSun"
+      }
+    },
+    "T_Mini_Date_Wild_Bigtree": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Bigtree",
+      "ZenLightColor": [
+        0.7,
+        0.665973,
+        0.631945,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunGreen.BP_ZenGlobals_Dating_OutsideSunGreen"
+      }
+    },
+    "T_Mini_Date_Wild_Camp": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Camp",
+      "ZenLightColor": [
+        0.840278,
+        0.767337,
+        0.621456,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_Wild_Cave": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Cave",
+      "ZenLightColor": [
+        0.675076,
+        0.708114,
+        0.939236,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Wild_Fireballoon": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Fireballoon",
+      "ZenLightColor": [
+        1.0,
+        0.885417,
+        0.770833,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "T_Mini_Date_Wild_Flowersea": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Flowersea",
+      "ZenLightColor": [
+        1.0,
+        0.886275,
+        0.772549,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_Wild_Grassland": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Grassland",
+      "ZenLightColor": [
+        1.0,
+        0.93287,
+        0.798611,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "T_Mini_Date_Wild_Lake": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Lake",
+      "ZenLightColor": [
+        0.71007,
+        0.689524,
+        0.586794,
+        1.0
+      ],
+      "ZenSoftLight": 0.15,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunGreen.BP_ZenGlobals_Dating_OutsideSunGreen"
+      }
+    },
+    "T_Mini_Date_Wild_Mistroad": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Mistroad",
+      "ZenLightColor": [
+        0.456597,
+        0.456597,
+        0.17598,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunGreen.BP_ZenGlobals_Dating_OutsideSunGreen"
+      }
+    },
+    "T_Mini_Date_Wild_Peak": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Peak",
+      "ZenLightColor": [
+        1.552489,
+        0.70535,
+        2.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_Wild_River": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_River",
+      "ZenLightColor": [
+        0.842014,
+        0.804006,
+        0.689984,
+        1.0
+      ],
+      "ZenSoftLight": 0.15,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "T_Mini_Date_Wild_Road": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Road",
+      "ZenLightColor": [
+        0.953125,
+        0.900174,
+        0.74132,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "T_Mini_Date_Wild_Shrine": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Shrine",
+      "ZenLightColor": [
+        0.80382,
+        0.80382,
+        0.580536,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunGreen.BP_ZenGlobals_Dating_OutsideSunGreen"
+      }
+    },
+    "T_Mini_Date_Wild_Store": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Store",
+      "ZenLightColor": [
+        1.0,
+        0.918982,
+        0.756945,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "T_Mini_Date_ThemePark_Flowersea": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Flowersea",
+      "ZenLightColor": [
+        0.533911,
+        0.587066,
+        0.746528,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_ThemePark_Fountain": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Fountain",
+      "ZenLightColor": [
+        0.55,
+        0.506554,
+        0.376216,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_Gate": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Gate",
+      "ZenLightColor": [
+        0.55,
+        0.48873,
+        0.366189,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_Ghost": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Ghost",
+      "ZenLightColor": [
+        2.0,
+        1.231086,
+        0.125,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_ThemePark_Ghost1": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Ghost1",
+      "ZenLightColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 1.0,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Mini/BP_ZenGlobals_Mini_Cloudy.BP_ZenGlobals_Mini_Cloudy"
+      }
+    },
+    "T_Mini_Date_ThemePark_Market": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Market",
+      "ZenLightColor": [
+        0.55,
+        0.437358,
+        0.319432,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_Maze": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Maze",
+      "ZenLightColor": [
+        0.6,
+        0.568055,
+        0.408333,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_Maze_Wall": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Maze_Wall",
+      "ZenLightColor": [
+        0.65,
+        0.572081,
+        0.48073,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.8,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_MGA": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_MGA",
+      "ZenLightColor": [
+        0.55,
+        0.400533,
+        0.400533,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_Roller": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Roller",
+      "ZenLightColor": [
+        0.65,
+        0.489313,
+        0.351939,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_Ship": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Ship",
+      "ZenLightColor": [
+        0.55,
+        0.491376,
+        0.325821,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Mini/BP_ZenGlobals_Mini_Cloudy.BP_ZenGlobals_Mini_Cloudy"
+      }
+    },
+    "T_Mini_Date_ThemePark_Skywheels": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Skywheels",
+      "ZenLightColor": [
+        0.470006,
+        0.53297,
+        0.75,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.8,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_bar": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_bar",
+      "ZenLightColor": [
+        0.507385,
+        0.668091,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_bar_02": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_bar_02",
+      "ZenLightColor": [
+        0.42916,
+        0.651872,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_Canteen": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Canteen",
+      "ZenLightColor": [
+        2.0,
+        1.32549,
+        0.243138,
+        1.0
+      ],
+      "ZenSoftLight": 0.1,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSunset.BP_ZenGlobals_Dating_InsideSunset"
+      }
+    },
+    "T_Mini_Date_Aquarium_Entrance": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Entrance",
+      "ZenLightColor": [
+        3.0,
+        1.180556,
+        0.270834,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunset.BP_ZenGlobals_Dating_OutsideSunset"
+      }
+    },
+    "T_Mini_Date_Aquarium_Hallway": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Hallway",
+      "ZenLightColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 1.0,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_Seaside": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Seaside",
+      "ZenLightColor": [
+        5.0,
+        2.106482,
+        0.659722,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunset.BP_ZenGlobals_Dating_OutsideSunset"
+      }
+    },
+    "T_Mini_Date_Aquarium_Shop": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Shop",
+      "ZenLightColor": [
+        0.924894,
+        0.934028,
+        0.774486,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_Aquarium_SleepingArea": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_SleepingArea",
+      "ZenLightColor": [
+        0.46875,
+        0.849479,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_Theater2": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Theater2",
+      "ZenLightColor": [
+        0.734107,
+        0.819355,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.4,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_Tunnel": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Tunnel",
+      "ZenLightColor": [
+        0.432337,
+        0.926832,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_Underwater": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Underwater",
+      "ZenLightColor": [
+        0.62979,
+        0.85686,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_Underwater_3": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Underwater_3",
+      "ZenLightColor": [
+        0.7925,
+        1.059375,
+        1.25,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_Aquarium_whaleskeleton": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_whaleskeleton",
+      "ZenLightColor": [
+        0.56735,
+        0.650904,
+        0.770833,
+        1.0
+      ],
+      "ZenSoftLight": 0.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.85,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_Aquarium_Zoulang": {
+      "DatingStageBGImgName": "T_Mini_Date_Aquarium_Zoulang",
+      "ZenLightColor": [
+        0.304937,
+        0.52794,
+        0.701389,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_KaraokaRoom": {
+      "DatingStageBGImgName": "T_Mini_Date_KaraokaRoom",
+      "ZenLightColor": [
+        0.902778,
+        0.819187,
+        0.652006,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_OldStreet_Bar": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Bar",
+      "ZenLightColor": [
+        0.857639,
+        0.565033,
+        0.127805,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_OldStreet_ClothCemetery": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_ClothCemetery",
+      "ZenLightColor": [
+        0.84375,
+        0.71807,
+        0.564213,
+        1.0
+      ],
+      "ZenSoftLight": 0.6,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.7,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_Livehouse": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Livehouse",
+      "ZenLightColor": [
+        0.704861,
+        0.608627,
+        0.479485,
+        1.0
+      ],
+      "ZenSoftLight": 0.2,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.85,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_LoveLetterPostOffice": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_LoveLetterPostOffice",
+      "ZenLightColor": [
+        1.0,
+        0.821102,
+        0.628472,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_Museum": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Museum",
+      "ZenLightColor": [
+        0.8,
+        0.729926,
+        0.609971,
+        1.0
+      ],
+      "ZenSoftLight": 0.35,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.85,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_Painting": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Painting",
+      "ZenLightColor": [
+        0.7,
+        0.645921,
+        0.483681,
+        1.0
+      ],
+      "ZenSoftLight": 0.3,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.85,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSun.BP_ZenGlobals_Dating_InsideSun"
+      }
+    },
+    "T_Mini_Date_OldStreet_Restaurant": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Restaurant",
+      "ZenLightColor": [
+        1.0,
+        0.721619,
+        0.634508,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.7,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSun.BP_ZenGlobals_Dating_InsideSun"
+      }
+    },
+    "T_Mini_Date_OldStreet_Seaside": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Seaside",
+      "ZenLightColor": [
+        4.0,
+        1.49074,
+        0.23611,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.7,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSunset.BP_ZenGlobals_Dating_InsideSunset"
+      }
+    },
+    "T_Mini_Date_OldStreet_Shop": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Shop",
+      "ZenLightColor": [
+        3.0,
+        1.145833,
+        0.21875,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_ShopOutside": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_ShopOutside",
+      "ZenLightColor": [
+        1.0,
+        0.807462,
+        0.691771,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_ShopOutside2": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_ShopOutside2",
+      "ZenLightColor": [
+        3.0,
+        1.166667,
+        0.25,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.65,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_ShopOutside2_Night": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_ShopOutside2_Night",
+      "ZenLightColor": [
+        3.0,
+        1.173611,
+        0.260416,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_OldStreet_Square": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Square",
+      "ZenLightColor": [
+        0.84375,
+        0.800615,
+        0.734759,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_OldStreet_Square2": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Square2",
+      "ZenLightColor": [
+        1.0,
+        0.891602,
+        0.736019,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_OldStreet_Theater": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Theater",
+      "ZenLightColor": [
+        0.652778,
+        0.604953,
+        0.485972,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_Theater2": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_Theater2",
+      "ZenLightColor": [
+        0.690972,
+        0.629592,
+        0.510346,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_OldStreet_TheaterRain": {
+      "DatingStageBGImgName": "T_Mini_Date_OldStreet_TheaterRain",
+      "ZenLightColor": [
+        1.0,
+        0.579861,
+        0.159722,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_ThemePark_Ship_01": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Ship_01",
+      "ZenLightColor": [
+        0.65,
+        0.588224,
+        0.451696,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_Ship_01_Cloud": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Ship_01_Cloud",
+      "ZenLightColor": [
+        0.631945,
+        0.618809,
+        0.531871,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_ThemePark_Ship_Atlas": {
+      "DatingStageBGImgName": "T_Mini_Date_ThemePark_Ship_Atlas",
+      "ZenLightColor": [
+        0.75,
+        0.75,
+        0.75,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 1.0,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "BP_Mini_Aquarium_01": {
+      "DatingStageBGImgName": "BP_Mini_Aquarium_01",
+      "ZenLightColor": [
+        0.509889,
+        0.940154,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "BP_Mini_Aquarium_02": {
+      "DatingStageBGImgName": "BP_Mini_Aquarium_02",
+      "ZenLightColor": [
+        0.890316,
+        1.077129,
+        1.2,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.62,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": -0.5,
+      "ZenBackLightScale": 3.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "BP_Mini_Aquarium_03": {
+      "DatingStageBGImgName": "BP_Mini_Aquarium_03",
+      "ZenLightColor": [
+        0.5,
+        0.899999,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "BP_Mini_Aquarium_04": {
+      "DatingStageBGImgName": "BP_Mini_Aquarium_04",
+      "ZenLightColor": [
+        0.451389,
+        0.908565,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "BP_Mini_City_Night": {
+      "DatingStageBGImgName": "BP_Mini_City_Night",
+      "ZenLightColor": [
+        0.707013,
+        0.846526,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "BP_Mini_Date_Canteen_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_Canteen_01",
+      "ZenLightColor": [
+        10.0,
+        3.981481,
+        0.972221,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.5,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": -0.8,
+      "ZenBackLightScale": 3.5,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideSunset.BP_ZenGlobals_Dating_InsideSunset"
+      }
+    },
+    "BP_Mini_Date_FerrisWheel_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_FerrisWheel_01",
+      "ZenLightColor": [
+        0.443865,
+        0.584249,
+        0.71875,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "BP_Mini_Date_FountainSqaure_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_FountainSqaure_01",
+      "ZenLightColor": [
+        0.15,
+        0.128232,
+        0.099731,
+        1.0
+      ],
+      "ZenSoftLight": 0.1,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "BP_Mini_Date_GameRoom_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_GameRoom_01",
+      "ZenLightColor": [
+        0.579861,
+        0.579861,
+        0.579861,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "BP_Mini_Date_GhostHouse": {
+      "DatingStageBGImgName": "BP_Mini_Date_GhostHouse",
+      "ZenLightColor": [
+        1.2,
+        0.583334,
+        0.275,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "BP_Mini_Date_Linyindao_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_Linyindao_01",
+      "ZenLightColor": [
+        2.926178,
+        3.0,
+        1.892694,
+        1.0
+      ],
+      "ZenSoftLight": 0.2,
+      "ZenLightLocationX": 0.8,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": -0.7,
+      "ZenBackLightScale": 4.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunGreen.BP_ZenGlobals_Dating_OutsideSunGreen"
+      }
+    },
+    "BP_Mini_Date_OldStreet_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_OldStreet_01",
+      "ZenLightColor": [
+        0.9375,
+        0.747189,
+        0.531028,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.8,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "BP_Mini_Date_OldStreet_02": {
+      "DatingStageBGImgName": "BP_Mini_Date_OldStreet_02",
+      "ZenLightColor": [
+        0.4,
+        0.298639,
+        0.151389,
+        1.0
+      ],
+      "ZenSoftLight": 0.4,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "BP_Mini_Date_ThemePark_Gate_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_ThemePark_Gate_01",
+      "ZenLightColor": [
+        0.246527,
+        0.175732,
+        0.145823,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "BP_Mini_Date_ThemePark_Ship_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_ThemePark_Ship_01",
+      "ZenLightColor": [
+        0.6,
+        0.562881,
+        0.429014,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "BP_Mini_TheatherRain": {
+      "DatingStageBGImgName": "BP_Mini_TheatherRain",
+      "ZenLightColor": [
+        1.5,
+        0.732639,
+        0.348958,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_BG_SchoolGate1": {
+      "DatingStageBGImgName": "T_Mini_BG_SchoolGate1",
+      "ZenLightColor": [
+        1.0,
+        0.826389,
+        0.873438,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_BG_SchoolGate2": {
+      "DatingStageBGImgName": "T_Mini_BG_SchoolGate2",
+      "ZenLightColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 1.0,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Mini/BP_ZenGlobals_Mini_Cloudy.BP_ZenGlobals_Mini_Cloudy"
+      }
+    },
+    "T_Mini_BG_SchoolGate3": {
+      "DatingStageBGImgName": "T_Mini_BG_SchoolGate3",
+      "ZenLightColor": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 1.0,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Mini/BP_ZenGlobals_Mini_Cloudy.BP_ZenGlobals_Mini_Cloudy"
+      }
+    },
+    "T_Mini_BG_Bedroom_Flying": {
+      "DatingStageBGImgName": "T_Mini_BG_Bedroom_Flying",
+      "ZenLightColor": [
+        0.90625,
+        0.886225,
+        0.826148,
+        1.0
+      ],
+      "ZenSoftLight": 0.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.85,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_BG_DatingNana": {
+      "DatingStageBGImgName": "T_Mini_BG_DatingNana",
+      "ZenLightColor": [
+        0.491916,
+        0.816615,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_BG_Hall_2": {
+      "DatingStageBGImgName": "T_Mini_BG_Hall_2",
+      "ZenLightColor": [
+        0.722222,
+        0.615981,
+        0.531569,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_BG_SchoolSportsCenter": {
+      "DatingStageBGImgName": "T_Mini_BG_SchoolSportsCenter",
+      "ZenLightColor": [
+        1.0,
+        0.976146,
+        0.791667,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_BG_Zoulang_Day": {
+      "DatingStageBGImgName": "T_Mini_BG_Zoulang_Day",
+      "ZenLightColor": [
+        1.5,
+        1.300869,
+        1.01442,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_BusLivingroom_Day": {
+      "DatingStageBGImgName": "T_Mini_BusLivingroom_Day",
+      "ZenLightColor": [
+        3.0,
+        1.438368,
+        0.322916,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_BusLivingroom_Dirty": {
+      "DatingStageBGImgName": "T_Mini_BusLivingroom_Dirty",
+      "ZenLightColor": [
+        0.734652,
+        0.79161,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_BusLivingroom_Dusk": {
+      "DatingStageBGImgName": "T_Mini_BusLivingroom_Dusk",
+      "ZenLightColor": [
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "ZenSoftLight": 0.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_BusLivingroom_Night": {
+      "DatingStageBGImgName": "T_Mini_BusLivingroom_Night",
+      "ZenLightColor": [
+        0.5,
+        0.284722,
+        0.069445,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.7,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_CharaFav_Bg_2": {
+      "DatingStageBGImgName": "T_CharaFav_Bg_2",
+      "ZenLightColor": [
+        0.826389,
+        0.767074,
+        0.666835,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_CharaFav_Bg": {
+      "DatingStageBGImgName": "T_CharaFav_Bg",
+      "ZenLightColor": [
+        0.8125,
+        0.770904,
+        0.676614,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_BusCabin_Day": {
+      "DatingStageBGImgName": "T_Mini_BusCabin_Day",
+      "ZenLightColor": [
+        0.8125,
+        0.770904,
+        0.676614,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_Wall": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_Wall",
+      "ZenLightColor": [
+        0.819445,
+        0.660583,
+        0.62881,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_RoofTop1": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_RoofTop1",
+      "ZenLightColor": [
+        0.788195,
+        0.673995,
+        0.587456,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "BP_Mini_BusLivingroom_Night": {
+      "DatingStageBGImgName": "BP_Mini_BusLivingroom_Night",
+      "ZenLightColor": [
+        5.0,
+        3.107632,
+        1.21528,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.8,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": -0.7,
+      "ZenBackLightScale": 3.6,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight_Noblur.BP_ZenGlobals_Dating_InsideNight_Noblur"
+      }
+    },
+    "BP_Mini_BusLivingroom_Day": {
+      "DatingStageBGImgName": "BP_Mini_BusLivingroom_Day",
+      "ZenLightColor": [
+        4.5,
+        2.958336,
+        2.1875,
+        1.0
+      ],
+      "ZenSoftLight": 0.6,
+      "ZenLightLocationX": 0.5,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": -0.5,
+      "ZenBackLightScale": 3.6,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "BP_Mini_BusLivingroom_Dusk": {
+      "DatingStageBGImgName": "BP_Mini_BusLivingroom_Dusk",
+      "ZenLightColor": [
+        7.0,
+        3.743057,
+        2.114582,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.6,
+      "ZenLightLocationY": 0.73,
+      "ZenLightLocationZ": -0.5,
+      "ZenBackLightScale": 3.6,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunset_Noblur.BP_ZenGlobals_Dating_OutsideSunset_Noblur"
+      }
+    },
+    "BP_Mini_Wild_Lake_01": {
+      "DatingStageBGImgName": "BP_Mini_Wild_Lake_01",
+      "ZenLightColor": [
+        0.923611,
+        0.896887,
+        0.763262,
+        1.0
+      ],
+      "ZenSoftLight": 0.6,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunGreen.BP_ZenGlobals_Dating_OutsideSunGreen"
+      }
+    },
+    "T_Mini_Date_Wild_Camp2": {
+      "DatingStageBGImgName": "T_Mini_Date_Wild_Camp2",
+      "ZenLightColor": [
+        0.840278,
+        0.767337,
+        0.621456,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "BP_Mini_Date_FogPathstep": {
+      "DatingStageBGImgName": "BP_Mini_Date_FogPathstep",
+      "ZenLightColor": [
+        0.8,
+        0.8,
+        0.408333,
+        1.0
+      ],
+      "ZenSoftLight": 0.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSunGreen.BP_ZenGlobals_Dating_OutsideSunGreen"
+      }
+    },
+    "BP_Mini_Date_HotBalloon": {
+      "DatingStageBGImgName": "BP_Mini_Date_HotBalloon",
+      "ZenLightColor": [
+        1.0,
+        0.885417,
+        0.770833,
+        1.0
+      ],
+      "ZenSoftLight": 0.4,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "BP_Mini_Date_MountainStream": {
+      "DatingStageBGImgName": "BP_Mini_Date_MountainStream",
+      "ZenLightColor": [
+        1.0,
+        0.98206,
+        0.784722,
+        1.0
+      ],
+      "ZenSoftLight": 0.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "BP_Mini_Date_OldStreet_03": {
+      "DatingStageBGImgName": "BP_Mini_Date_OldStreet_03",
+      "ZenLightColor": [
+        1.0,
+        0.891602,
+        0.736019,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideCloud.BP_ZenGlobals_Dating_InsideCloud"
+      }
+    },
+    "BP_Mini_Date_Wild_Cave_01": {
+      "DatingStageBGImgName": "BP_Mini_Date_Wild_Cave_01",
+      "ZenLightColor": [
+        0.71875,
+        0.753926,
+        1.0,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "BP_Mini_Wild_Camp_01": {
+      "DatingStageBGImgName": "BP_Mini_Wild_Camp_01",
+      "ZenLightColor": [
+        0.840278,
+        0.767337,
+        0.621456,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Fountain": {
+      "DatingStageBGImgName": "BP_Mini_Date_GhostHouse",
+      "ZenLightColor": [
+        1.2,
+        0.747223,
+        0.520833,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.7,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Gate": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Gate",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.7,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Ghosthouse": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Ghosthouse",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Market": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Market",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Maze": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Maze",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Maze_1": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Maze_1",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.2,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Maze0": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Maze0",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Maze_Snow": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Maze_Snow",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Maze_Snow0": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Maze_Snow0",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_MGA": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_MGA",
+      "ZenLightColor": [
+        1.5,
+        0.932291,
+        0.364583,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Roller": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Roller",
+      "ZenLightColor": [
+        1.2,
+        0.745833,
+        0.291666,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_WinterPark_Ship": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_Ship",
+      "ZenLightColor": [
+        1.0,
+        0.588542,
+        0.177083,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight_Blue.BP_ZenGlobals_Dating_OutsideNight_Blue"
+      }
+    },
+    "T_Mini_Date_WinterPark_SkyWheels": {
+      "DatingStageBGImgName": "T_Mini_Date_WinterPark_SkyWheels",
+      "ZenLightColor": [
+        1.0,
+        0.779514,
+        0.559028,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.5,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_BusinessStreet_Pool": {
+      "DatingStageBGImgName": "T_Mini_Date_BusinessStreet_Pool",
+      "ZenLightColor": [
+        0.767361,
+        0.715404,
+        0.663448,
+        1.0
+      ],
+      "ZenSoftLight": 0.35,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.75,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideSun.BP_ZenGlobals_Dating_OutsideSun"
+      }
+    },
+    "T_Mini_Bus_Bath": {
+      "DatingStageBGImgName": "T_Mini_Bus_Bath",
+      "ZenLightColor": [
+        2.5,
+        1.55816,
+        0.61632,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.85,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_OutsideNight.BP_ZenGlobals_Dating_OutsideNight"
+      }
+    },
+    "T_Mini_Date_guidedate_BusLightUp": {
+      "DatingStageBGImgName": "T_Mini_Date_guidedate_BusLightUp",
+      "ZenLightColor": [
+        1.0,
+        0.625,
+        0.25,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.4,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_guidedate_yushiwai": {
+      "DatingStageBGImgName": "T_Mini_Date_guidedate_yushiwai",
+      "ZenLightColor": [
+        0.65,
+        0.533759,
+        0.4095,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.3,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_guidedate_yushi": {
+      "DatingStageBGImgName": "T_Mini_Date_guidedate_yushi",
+      "ZenLightColor": [
+        0.5,
+        0.410583,
+        0.315,
+        1.0
+      ],
+      "ZenSoftLight": 1.5,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.25,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_guidedate_promewoshi_1": {
+      "DatingStageBGImgName": "T_Mini_Date_guidedate_promewoshi_1",
+      "ZenLightColor": [
+        0.65098,
+        0.533333,
+        0.407843,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.4,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    },
+    "T_Mini_Date_guidedate_yangtai": {
+      "DatingStageBGImgName": "T_Mini_Date_guidedate_yangtai",
+      "ZenLightColor": [
+        0.5,
+        0.468461,
+        0.310764,
+        1.0
+      ],
+      "ZenSoftLight": 1.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": 0.4,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight_Blue.BP_ZenGlobals_Dating_InsideNight_Blue"
+      }
+    },
+    "T_Mini_Date_guidedate_xierbotezoulang": {
+      "DatingStageBGImgName": "T_Mini_Date_guidedate_xierbotezoulang",
+      "ZenLightColor": [
+        0.5,
+        0.475492,
+        0.36632,
+        1.0
+      ],
+      "ZenSoftLight": 1.0,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.35,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNight.BP_ZenGlobals_Dating_InsideNight"
+      }
+    },
+    "T_Mini_Date_guidedate_promewoshi": {
+      "DatingStageBGImgName": "T_Mini_Date_guidedate_promewoshi",
+      "ZenLightColor": [
+        0.6,
+        0.491566,
+        0.375904,
+        1.0
+      ],
+      "ZenSoftLight": 1.25,
+      "ZenLightLocationX": 0.0,
+      "ZenLightLocationY": -0.3,
+      "ZenLightLocationZ": 0.0,
+      "ZenBackLightScale": 5.0,
+      "ZenGlobalBP": {
+        "AssetID": "/Game/SMG/Art/LookDev/Blueprint/Preset/Dating/BP_ZenGlobals_Dating_InsideNightRed.BP_ZenGlobals_Dating_InsideNightRed"
+      }
+    }
+  }
+}

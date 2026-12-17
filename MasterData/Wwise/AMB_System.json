@@ -1,0 +1,1610 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4011818053",
+        "@GUID": "{CFDA5F55-71E4-48BF-BDF7-749FE18600E7}",
+        "@Language": "SFX",
+        "@Hash": "3380765012",
+        "ObjectPath": "\\SoundBanks\\AMB_System\\AMB_System",
+        "ShortName": "AMB_System",
+        "Path": "AMB_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1307167261",
+              "@Name": "Play_AMB_Battle_Default",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_Battle_Default",
+              "@GUID": "{B3452116-A832-4A8B-A21D-08B6FAF0AAD3}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3863788116",
+              "@Name": "Play_AMB_Drama_Default",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_Drama_Default",
+              "@GUID": "{7BF78857-B237-4B2F-A6BA-F734DCD696E8}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3898458046",
+              "@Name": "Play_AMB_System",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Play_AMB_System",
+              "@GUID": "{10B8CA60-4D41-4B31-B471-BD049352E3EF}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1003777399",
+                  "@Language": "SFX",
+                  "ShortName": "Temp_ambient_urban_birds.wav",
+                  "Path": "SFX\\Temp_ambient_urban_birds_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "549083439",
+              "@Name": "Play_AMB_System_Balcony",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_Balcony",
+              "@GUID": "{C880E201-69C7-45EF-9317-F0FA2DF70A38}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "206840190",
+                    "@Language": "SFX",
+                    "ShortName": "Temp_ambient_urban_birds.wav",
+                    "Path": "SFX\\Temp_ambient_urban_birds_3D1D1BA5.wem"
+                  },
+                  {
+                    "@Id": "761439295",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Balcony_Loop.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Balcony_Loop_3D1D1BA5.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "425849157",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Flyby_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Flyby_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "801277912",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Flyby_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Flyby_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1016411371",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Flyby_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Flyby_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3510485695",
+              "@Name": "Play_AMB_System_Bedroom",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_Bedroom",
+              "@GUID": "{8A52D271-E91D-41ED-89EF-9FEDBCA35B24}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "846072303",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Bedroom_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Bedroom_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "679789194",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "691331333",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_04.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "737311912",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "934483193",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_05.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_05_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1008703376",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3323939685",
+              "@Name": "Play_AMB_System_BusWindow",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_BusWindow",
+              "@GUID": "{0E69A8B2-0BC3-419B-9A64-B76146CF1DCA}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "288362252",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_BusWindow_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_BusWindow_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "47908261",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "147051874",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_04.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "287800471",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "539233534",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "922804504",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_05.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_05_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1091669679",
+              "@Name": "Play_AMB_System_Campus_Loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Play_AMB_System_Campus_Loop",
+              "@GUID": "{EFA3CE76-2E00-4220-A930-9AE93EA4FEA1}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "629925747",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_System_Campus_Loop.wav",
+                  "Path": "SFX\\AMB_System_Campus_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "236135059",
+                    "@Language": "SFX",
+                    "ShortName": "AMB_System_Campus_Bell_01.wav",
+                    "Path": "SFX\\AMB_System_Campus_Bell_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "542939881",
+                    "@Language": "SFX",
+                    "ShortName": "AMB_System_Campus_Bell_02.wav",
+                    "Path": "SFX\\AMB_System_Campus_Bell_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "737043531",
+                    "@Language": "SFX",
+                    "ShortName": "AMB_System_Campus_ClassOver_02.wav",
+                    "Path": "SFX\\AMB_System_Campus_ClassOver_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1065240273",
+                    "@Language": "SFX",
+                    "ShortName": "AMB_System_Campus_ClassOver_01.wav",
+                    "Path": "SFX\\AMB_System_Campus_ClassOver_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1417866507",
+              "@Name": "Play_AMB_System_Date_Amusement",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Date\\Play_AMB_System_Date_Amusement",
+              "@GUID": "{66479055-2EFD-4D90-AB84-194C121B3708}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "977921290",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Date_Amusement_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Date_Amusement_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "45434786",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Amusement_Intro.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Amusement_Intro_2F9894B8.wem"
+                  },
+                  {
+                    "@Id": "152617668",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Amusement_Intro_B.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Amusement_Intro_B_DC6E99EE.wem"
+                  },
+                  {
+                    "@Id": "446590189",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Amusement_Intro_C.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Amusement_Intro_C_332E7A88.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "41496472",
+              "@Name": "Play_AMB_System_Date_AmusementWinter",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Date\\Play_AMB_System_Date_AmusementWinter",
+              "@GUID": "{2F3E9FEE-39E0-480F-86E7-DA4D8E4D25FA}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "674672720",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Date_AmusementWinter_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Date_AmusementWinter_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "4304125",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_AmusementWinter_Intro_B.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_AmusementWinter_Intro_B_2FC5596C.wem"
+                  },
+                  {
+                    "@Id": "572049482",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_AmusementWinter_Intro_C.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_AmusementWinter_Intro_C_D19D770D.wem"
+                  },
+                  {
+                    "@Id": "1048512800",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_AmusementWinter_Intro_A.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_AmusementWinter_Intro_A_6B23B7E9.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "828537529",
+              "@Name": "Play_AMB_System_Date_Aquarium",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Date\\Play_AMB_System_Date_Aquarium",
+              "@GUID": "{0E505834-68D6-4322-A584-20EDD2CC6DA8}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "224957162",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Date_Aquarium_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Date_Aquarium_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "561071584",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Aquarium_Intro_C.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Aquarium_Intro_C_BF834590.wem"
+                  },
+                  {
+                    "@Id": "640480717",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Aquarium_Intro.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Aquarium_Intro_BFEC85CF.wem"
+                  },
+                  {
+                    "@Id": "865435713",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Aquarium_Intro_B.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Aquarium_Intro_B_D25EDE3F.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3868529844",
+              "@Name": "Play_AMB_System_Date_Exit",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Date\\Play_AMB_System_Date_Exit",
+              "@GUID": "{826A04B7-4B74-4CB1-A9DB-50A9D9E16D92}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2922430707",
+              "@Name": "Play_AMB_System_Date_Outdoors",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Date\\Play_AMB_System_Date_Outdoors",
+              "@GUID": "{854F0318-9839-41CF-880A-267E45E4841E}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "330047991",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Date_Outdoors_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Date_Outdoors_Loop_2029F535.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "313032406",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Outdoors_Intro_C.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Outdoors_Intro_C_B44C344C.wem"
+                  },
+                  {
+                    "@Id": "409852690",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Outdoors_Intro_B.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Outdoors_Intro_B_C04F23D8.wem"
+                  },
+                  {
+                    "@Id": "1014061683",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Outdoors_Intro.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Outdoors_Intro_55F15BF1.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2177807207",
+              "@Name": "Play_AMB_System_Date_Pedestrian",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Date\\Play_AMB_System_Date_Pedestrian",
+              "@GUID": "{B313918B-10AD-4E6A-B3F9-1675230137DC}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "686928709",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Date_Pedestrian_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Date_Pedestrian_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "286658450",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Pedestrian_Intro_A.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Pedestrian_Intro_A_315D67DB.wem"
+                  },
+                  {
+                    "@Id": "557492658",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Pedestrian_Intro_B.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Pedestrian_Intro_B_26D001B6.wem"
+                  },
+                  {
+                    "@Id": "876661426",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_Pedestrian_Intro_C.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_Pedestrian_Intro_C_50D457C3.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4235475530",
+              "@Name": "Play_AMB_System_Date_RetroDistrict",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Date\\Play_AMB_System_Date_RetroDistrict",
+              "@GUID": "{69A7374F-437A-4BDF-80EF-F2831C848EFD}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "534518859",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Date_RetroDistrict_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Date_RetroDistrict_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "143983825",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_RetroDistrict_Intro_C.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_RetroDistrict_Intro_C_90D563B6.wem"
+                  },
+                  {
+                    "@Id": "500730419",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_RetroDistrict_Intro_B.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_RetroDistrict_Intro_B_F931A122.wem"
+                  },
+                  {
+                    "@Id": "630437510",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Date_RetroDistrict_Intro_A.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Date_RetroDistrict_Intro_A_25459F65.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1724380631",
+              "@Name": "Play_AMB_System_DrivingRoom",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_DrivingRoom",
+              "@GUID": "{CCEAEB3A-6312-4A3E-A956-4D6A31038F64}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "424092769",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_DrivingRoom_Loop.wav",
+                    "Path": "SFX\\Amb\\AMB_System_DrivingRoom_Loop_3D1D1BA5.wem"
+                  },
+                  {
+                    "@Id": "761439295",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Balcony_Loop.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Balcony_Loop_3D1D1BA5.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "241890606",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Aircraft_Flyby_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Aircraft_Flyby_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "537103608",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Aircraft_Flyby_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Aircraft_Flyby_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "563107662",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Aircraft_Flyby_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Aircraft_Flyby_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1397572314",
+              "@Name": "Play_AMB_System_Formation",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_Formation",
+              "@GUID": "{59FB8609-21F1-44AB-9D6C-9162F8DAD95F}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1003777399",
+                  "@Language": "SFX",
+                  "ShortName": "Temp_ambient_urban_birds.wav",
+                  "Path": "SFX\\Temp_ambient_urban_birds_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "201212455",
+              "@Name": "Play_AMB_System_Highway_loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Play_AMB_System_Highway_loop",
+              "@GUID": "{A55EDC25-A9D0-45FB-995F-A6D7B79FA570}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1020037347",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_System_Highway_loop.wav",
+                  "Path": "SFX\\AMB_System_Highway_loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "840962497",
+              "@Name": "Play_AMB_System_Lobby_Adodol",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Adodol",
+              "@GUID": "{F9A5AF8F-7EB6-4A00-9891-37F5A4EB596B}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "51884793",
+              "@Name": "Play_AMB_System_Lobby_Akiko",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Akiko",
+              "@GUID": "{132AE946-A1D8-410A-BEA1-D4152CECF0B0}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3422619733",
+              "@Name": "Play_AMB_System_Lobby_Chifuyu",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Chifuyu",
+              "@GUID": "{33758FF3-F11B-4C08-BFEC-2C3BEB3AF046}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2284450665",
+              "@Name": "Play_AMB_System_Lobby_Default",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_Lobby_Default",
+              "@GUID": "{6E4772CD-B75C-4771-9073-716EF1CFEDE7}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "331343251",
+              "@Name": "Play_AMB_System_Lobby_Giselle",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Giselle",
+              "@GUID": "{0B402BA7-7764-49D5-A91D-FE069F52AF15}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3152404781",
+              "@Name": "Play_AMB_System_Lobby_Hakurei",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Hakurei",
+              "@GUID": "{896385DD-8BA7-4437-8F77-0A4ADF241A8A}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "225233548",
+              "@Name": "Play_AMB_System_Lobby_Haru",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Haru",
+              "@GUID": "{74AAA650-3EA2-4086-9E38-A38AA1D29379}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3410925036",
+              "@Name": "Play_AMB_System_Lobby_Hazuki",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Hazuki",
+              "@GUID": "{72DDF7C3-C842-424A-87D6-736D1D246DF7}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "180941330",
+              "@Name": "Play_AMB_System_Lobby_Jormungia",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Jormungia",
+              "@GUID": "{BABADC06-F24D-42F2-B341-E67343B173AD}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3767904753",
+              "@Name": "Play_AMB_System_Lobby_Lucinia",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Lucinia",
+              "@GUID": "{C990C493-1C23-4023-A928-A7A9D8C55A38}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1507030011",
+              "@Name": "Play_AMB_System_Lobby_Mehaya",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Mehaya",
+              "@GUID": "{D8A435E1-7A3E-4BE9-AE98-8D742CAC6EED}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3514153072",
+              "@Name": "Play_AMB_System_Lobby_Metis",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Metis",
+              "@GUID": "{0D8C111B-135E-4EDD-8033-63C63ADF3398}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2617549742",
+              "@Name": "Play_AMB_System_Lobby_Nana",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Nana",
+              "@GUID": "{1F4EE5C2-43EC-463B-B527-24B20492728B}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "288362252",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_BusWindow_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_BusWindow_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "47908261",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "147051874",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_04.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "287800471",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "539233534",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "922804504",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_05.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_05_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3052939077",
+              "@Name": "Play_AMB_System_Lobby_Prome",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Prome",
+              "@GUID": "{867D9C5C-C501-40E8-9C72-6D085EE1742B}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2724164139",
+              "@Name": "Play_AMB_System_Lobby_Rico",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Rico",
+              "@GUID": "{953F7E05-243A-4C42-BBD5-158A832DB5D5}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3477542133",
+              "@Name": "Play_AMB_System_Lobby_Riyuko",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Riyuko",
+              "@GUID": "{5EC1D5B8-7E56-4199-84CB-94B82501C56B}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1201035383",
+              "@Name": "Play_AMB_System_Lobby_Sei",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Sei",
+              "@GUID": "{47EC74D0-3DF0-4A6B-87E4-EB2B2244FE45}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4240057263",
+              "@Name": "Play_AMB_System_Lobby_Shikibu",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Shikibu",
+              "@GUID": "{5396D709-DA7F-4F2B-B27F-02EEA9921E20}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "94535311",
+              "@Name": "Play_AMB_System_Lobby_Siro",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Siro",
+              "@GUID": "{DC4E5B75-2BE2-4D6A-A5DD-8BC85C28BF3E}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "288362252",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_BusWindow_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_BusWindow_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "47908261",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "147051874",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_04.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "287800471",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "539233534",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "922804504",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_05.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_05_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "766988106",
+              "@Name": "Play_AMB_System_Lobby_UC",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_UC",
+              "@GUID": "{4CA9D391-A8C5-4109-ACA6-FA2A99A65B41}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "288362252",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_BusWindow_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_BusWindow_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "47908261",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "147051874",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_04.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "287800471",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "539233534",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "922804504",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SeaBirds_Warble_05.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SeaBirds_Warble_05_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1140291257",
+              "@Name": "Play_AMB_System_Lobby_Yang",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Yang",
+              "@GUID": "{FF9BB81F-26B3-406E-8764-F83B53C13EC9}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4229486230",
+              "@Name": "Play_AMB_System_Lobby_Zola",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Play_AMB_System_Lobby_Zola",
+              "@GUID": "{B0AB4BF4-DE0F-4BD3-A533-274D328A7D0A}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483373882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Idle_3D1D1BA5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2844575605",
+              "@Name": "Play_AMB_System_Remains_Loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Play_AMB_System_Remains_Loop",
+              "@GUID": "{25E8AAF2-4CD8-49DD-8BA9-F3DF454E74EF}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "789364394",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_System_Remains_Loop.wav",
+                  "Path": "SFX\\AMB_System_Remains_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1174553861",
+              "@Name": "Play_AMB_System_SnackStreet_Loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Play_AMB_System_SnackStreet_Loop",
+              "@GUID": "{EA39AA3A-83F8-4708-9975-959F6F2B1B29}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "771937184",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_Ststem_SnackStreet_Loop.wav",
+                  "Path": "SFX\\AMB_Ststem_SnackStreet_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2240018396",
+              "@Name": "Play_AMB_System_Squad_Entre",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_Squad_Entre",
+              "@GUID": "{D1DD3FC3-379F-49B3-9B55-139D45CB77BE}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "304029541",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_Urban_Wind_Loop.wav",
+                  "Path": "SFX\\AMB_Urban_Wind_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "93487028",
+              "@Name": "Play_AMB_System_Squad_Exit",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_Squad_Exit",
+              "@GUID": "{EE55564D-A111-4F16-BB7B-786F9A4E74AD}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "304029541",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_Urban_Wind_Loop.wav",
+                  "Path": "SFX\\AMB_Urban_Wind_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4140129047",
+              "@Name": "Play_AMB_System_Stairs",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_Stairs",
+              "@GUID": "{94E39F95-0ABD-4CDE-A0DC-5362456DBFEC}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "206840190",
+                    "@Language": "SFX",
+                    "ShortName": "Temp_ambient_urban_birds.wav",
+                    "Path": "SFX\\Temp_ambient_urban_birds_3D1D1BA5.wem"
+                  },
+                  {
+                    "@Id": "330196889",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Stairs_Loop.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Stairs_Loop_3D1D1BA5.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "77036461",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SakuraChime_05.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SakuraChime_05_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "307685819",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SakuraChime_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SakuraChime_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "423568448",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SakuraChime_04.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SakuraChime_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "480778431",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SakuraChime_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SakuraChime_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "756390139",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_SakuraChime_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_SakuraChime_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1652089745",
+              "@Name": "Play_AMB_System_Street_Loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Play_AMB_System_Street_Loop",
+              "@GUID": "{AC364559-0E68-4C23-8E74-AE383983888B}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "33046599",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_System_Street_Loop.wav",
+                  "Path": "SFX\\AMB_System_Street_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "350009096",
+              "@Name": "Play_AMB_System_Weather_Rain_Heavy",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Weather\\Play_AMB_System_Weather_Rain_Heavy",
+              "@GUID": "{2D859972-79BA-474C-B8A0-A05A27D25E7E}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "838792697",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Weather_Rain_Heavy.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Weather_Rain_Heavy_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2709716941",
+              "@Name": "Play_AMB_System_Weather_Rain_Light",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Weather\\Play_AMB_System_Weather_Rain_Light",
+              "@GUID": "{008668ED-615E-4483-A74B-E2F263490D7E}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "259611321",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Weather_Rain_Light.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Weather_Rain_Light_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1137647352",
+              "@Name": "Play_AMB_System_Weather_Rain_Moderate",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Weather\\Play_AMB_System_Weather_Rain_Moderate",
+              "@GUID": "{8E373B04-0219-41BE-B489-ABCCE7F5ECB9}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "119085851",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Weather_Rain_Moderate.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Weather_Rain_Moderate_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "571874111",
+              "@Name": "Play_AMB_System_Weather_Snow_Heavy",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Weather\\Play_AMB_System_Weather_Snow_Heavy",
+              "@GUID": "{5CC3033C-3594-4392-BE4B-15B4CF9FC9C4}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "619458864",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Weather_Snow_Heavy.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Weather_Snow_Heavy_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "69225774",
+              "@Name": "Play_AMB_System_Weather_Snow_Light",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Weather\\Play_AMB_System_Weather_Snow_Light",
+              "@GUID": "{BD96BD89-7786-41F9-8267-58B3FCAB326F}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "413143151",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Weather_Snow_Light.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Weather_Snow_Light_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1905201013",
+              "@Name": "Play_AMB_System_Weather_Snow_Moderate",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Weather\\Play_AMB_System_Weather_Snow_Moderate",
+              "@GUID": "{8E56B79D-5CE8-40C5-B8CD-0650B8037F0E}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "266546789",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Weather_Snow_Moderate.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Weather_Snow_Moderate_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2821371543",
+              "@Name": "Play_AMB_System_Weather_Sunny",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Weather\\Play_AMB_System_Weather_Sunny",
+              "@GUID": "{78CA2551-3173-49AA-B85B-33A5ABC6757E}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "908489063",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Weather_Sunny.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Weather_Sunny_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2442273010",
+              "@Name": "Play_AMB_System_Window_Sunset",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_Window_Sunset",
+              "@GUID": "{81ABA5AD-10A2-4C9A-927E-6234670B544D}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "651969412",
+                  "@Language": "SFX",
+                  "ShortName": "Amb\\AMB_System_Window_Sunset_Loop.wav",
+                  "Path": "SFX\\Amb\\AMB_System_Window_Sunset_Loop_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "679789194",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_02.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "691331333",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_04.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "737311912",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_03.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "934483193",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_05.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_05_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1008703376",
+                    "@Language": "SFX",
+                    "ShortName": "Amb\\AMB_System_Birds_Chirp_01.wav",
+                    "Path": "SFX\\Amb\\AMB_System_Birds_Chirp_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "767358938",
+              "@Name": "Play_AMB_System_WorldMap_1st",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_WorldMap_1st",
+              "@GUID": "{296AAD59-6D2A-4770-B5E8-F17DA1103543}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "304029541",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_Urban_Wind_Loop.wav",
+                  "Path": "SFX\\AMB_Urban_Wind_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1420299393",
+              "@Name": "Play_AMB_System_WorldMap_1st_Exit",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_WorldMap_1st_Exit",
+              "@GUID": "{A5546274-B73B-4F4B-8F99-295AA8C9086B}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "304029541",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_Urban_Wind_Loop.wav",
+                  "Path": "SFX\\AMB_Urban_Wind_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "900896549",
+              "@Name": "Play_AMB_System_WorldMap_2nd_Exit",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_AMB_System_WorldMap_2nd_Exit",
+              "@GUID": "{E5B03820-59DD-4D78-A13D-035071944506}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1175222972",
+              "@Name": "Play_SFX_System_AMB_WorldMap_1st",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_SFX_System_AMB_WorldMap_1st",
+              "@GUID": "{A75E040B-991D-4423-8AE3-D0E978A7EAF1}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "304029541",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_Urban_Wind_Loop.wav",
+                  "Path": "SFX\\AMB_Urban_Wind_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1359923924",
+              "@Name": "Play_SFX_System_AMB_WorldMap_2nd",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Play_SFX_System_AMB_WorldMap_2nd",
+              "@GUID": "{AB2A0EBD-B856-42A0-9DBC-04587F49A6F6}",
+              "@MaxAttenuation": "20000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "304029541",
+                  "@Language": "SFX",
+                  "ShortName": "AMB_Urban_Wind_Loop.wav",
+                  "Path": "SFX\\AMB_Urban_Wind_Loop_3D1D1BA5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1071932170",
+              "@Name": "Set_AMB_System_WorldMap_Spots_EnterFocus",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Set_AMB_System_WorldMap_Spots_EnterFocus",
+              "@GUID": "{F7A6B356-9EDE-41C4-B3E7-1338F786D065}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "94654679",
+              "@Name": "Set_AMB_System_WorldMap_Spots_LeaveFocus",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Set_AMB_System_WorldMap_Spots_LeaveFocus",
+              "@GUID": "{4185E3E7-BF19-4349-A6FE-06A12C53E4B5}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2256767580",
+              "@Name": "Stop_AMB_System",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Stop_AMB_System",
+              "@GUID": "{16EC1D75-4879-42E6-A3FD-41A0F28BCF04}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3893156365",
+              "@Name": "Stop_AMB_System_Campus_Loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Stop_AMB_System_Campus_Loop",
+              "@GUID": "{441290C9-9580-415A-A122-2AC35244DF53}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1216780129",
+              "@Name": "Stop_AMB_System_Highway_loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Stop_AMB_System_Highway_loop",
+              "@GUID": "{5F0CE338-D84A-4A53-AFE1-735D5B89BA54}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3616691293",
+              "@Name": "Stop_AMB_System_Lobby",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\AMB_System_Lobby\\Stop_AMB_System_Lobby",
+              "@GUID": "{ECEDCB24-83FF-4600-AABC-F762CBCCB8E7}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "4067697603",
+              "@Name": "Stop_AMB_System_Remains_Loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Stop_AMB_System_Remains_Loop",
+              "@GUID": "{152B211E-D975-4238-AAE3-874319BDB25E}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2322921375",
+              "@Name": "Stop_AMB_System_SnackStreet_Loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Stop_AMB_System_SnackStreet_Loop",
+              "@GUID": "{E3B2E244-08C6-4FB4-AEDB-947520A57645}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3257193879",
+              "@Name": "Stop_AMB_System_Street_Loop",
+              "@ObjectPath": "\\Events\\AMB\\AMB_System\\Old\\Stop_AMB_System_Street_Loop",
+              "@GUID": "{13BA1B93-AB34-40EA-96F5-57C8FF054AAC}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "2438258551",
+              "@Name": "SFX_System_WorldMap_Height",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_System\\SFX_System_WorldMap_Height",
+              "@GUID": "{7CB8B471-A48F-499E-883F-FEFC88AB5734}"
+            },
+            {
+              "@Id": "2985184913",
+              "@Name": "Music_System_WorldMap_BusDistance",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_System_WorldMap_BusDistance",
+              "@GUID": "{6E438382-D143-4824-B34D-0C7FDCE1C920}"
+            },
+            {
+              "@Id": "3982189463",
+              "@Name": "SFX_System_WorlMap_Panning",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_System\\SFX_System_WorlMap_Panning",
+              "@GUID": "{7EB4417B-CDBE-4903-AB5A-A801DC2D53F6}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

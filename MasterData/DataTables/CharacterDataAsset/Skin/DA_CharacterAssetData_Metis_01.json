@@ -1,0 +1,643 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "BaseCharacterAssetList": "/Game/SMG/Configs/CharacterDataAsset/DA_CharacterAssetData_Metis.DA_CharacterAssetData_Metis",
+  "InternalIndex": 127,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Metis_01.BP_Metis_01_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/Costume/BP_Metis_01_Display.BP_Metis_01_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/Costume/BP_Metis_01_Display.BP_Metis_01_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        40.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -146.0,
+        4.0,
+        -136.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "Puppet",
+      "Mesh": "/Game/SMG/Art/Character/Human/Metis/Prop/SK_Metis_Puppet.SK_Metis_Puppet",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Doll",
+      "Mesh": "/Game/SMG/Art/Character/Human/Metis/Prop/SK_Metis_Doll.SK_Metis_Doll",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Button",
+      "Mesh": "/Game/SMG/Art/Character/Human/Metis/Prop/SK_Metis_Button.SK_Metis_Button",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_GotoWar_Face.AS_Metis_Lobby_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_GotoWar_Cloth.AS_Metis_Lobby_GotoWar_Cloth",
+      "AdditionalMeshAnim": {
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_GotoWar_Puppet.AS_Metis_Lobby_GotoWar_Puppet"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_GotoWar_Motor.AS_Metis_Lobby_GotoWar_Motor",
+      "NonMontageLoopCount": 1
+    },
+    "Fire": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_03_Cloth.AS_Metis_Fire_03_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_03_Motor.AS_Metis_Fire_03_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_03_Puppet.AS_Metis_Fire_03_Puppet",
+        "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_03_Weapon.AS_Metis_Fire_03_Weapon"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_01_Cloth.AS_Metis_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_01_Motor.AS_Metis_Fire_01_Motor",
+            "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_01_Puppet.AS_Metis_Fire_01_Puppet",
+            "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_01_Weapon.AS_Metis_Fire_01_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_01_Cloth.AS_Metis_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_01_Motor.AS_Metis_Fire_01_Motor",
+            "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_01_Puppet.AS_Metis_Fire_01_Puppet",
+            "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_01_Weapon.AS_Metis_Fire_01_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_02_Cloth.AS_Metis_Fire_02_Cloth",
+          "AdditionalMeshAnim": {
+            "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_02_Motor.AS_Metis_Fire_02_Motor",
+            "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_02_Puppet.AS_Metis_Fire_02_Puppet",
+            "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_02_Weapon.AS_Metis_Fire_02_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_02_Cloth.AS_Metis_Fire_02_Cloth",
+          "AdditionalMeshAnim": {
+            "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_02_Motor.AS_Metis_Fire_02_Motor",
+            "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_02_Puppet.AS_Metis_Fire_02_Puppet",
+            "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_02_Weapon.AS_Metis_Fire_02_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_03_Cloth.AS_Metis_Fire_03_Cloth",
+          "AdditionalMeshAnim": {
+            "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_03_Motor.AS_Metis_Fire_03_Motor",
+            "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_03_Puppet.AS_Metis_Fire_03_Puppet",
+            "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Fire_03_Weapon.AS_Metis_Fire_03_Weapon"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "BasePose",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "FireInterval": {},
+    "Equip": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Aiming_Cloth.AS_Metis_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Aiming_Motor.AS_Metis_Aiming_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Aiming_Puppet.AS_Metis_Aiming_Puppet",
+        "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Aiming_Weapon.AS_Metis_Aiming_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_01_Cloth.AS_Metis_Reload_01_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_01_Motor.AS_Metis_Reload_01_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_01_Puppet.AS_Metis_Reload_01_Puppet",
+        "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_01_Weapon.AS_Metis_Reload_01_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_01_Cloth.AS_Metis_Reload_01_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_01_Motor.AS_Metis_Reload_01_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_01_Puppet.AS_Metis_Reload_01_Puppet",
+        "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_01_Weapon.AS_Metis_Reload_01_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AM_Metis_Preskill_Cloth.AM_Metis_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AM_Metis_Preskill_Motor.AM_Metis_Preskill_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AM_Metis_Preskill_Puppet.AM_Metis_Preskill_Puppet"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_02_Cloth.AS_Metis_Reload_02_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_02_Motor.AS_Metis_Reload_02_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_02_Puppet.AS_Metis_Reload_02_Puppet",
+        "Weapon": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Reload_02_Weapon.AS_Metis_Reload_02_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DriveShow": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_RidingShow_Cloth.AS_Prome_RidingShow_Cloth",
+      "AdditionalMeshAnim": {
+        "CupBattle": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_RidingShow_Cup.AS_Prome_RidingShow_Cup"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_Idle_2_Cloth.AS_Prome_Idle_2_Cloth",
+          "AdditionalMeshAnim": {
+            "Vehicle": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_Idle_2_Motor.AS_Prome_Idle_2_Motor",
+            "Paper1Battle": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_Idle_2_Paper.AS_Prome_Idle_2_Paper",
+            "Paper2Battle": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_Idle_2_Paper_2.AS_Prome_Idle_2_Paper_2"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_Idle_3_Cloth.AS_Prome_Idle_3_Cloth",
+          "AdditionalMeshAnim": {
+            "Vehicle": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_Idle_3_Motor.AS_Prome_Idle_3_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_RidingShow_Cloth.AS_Prome_RidingShow_Cloth",
+          "AdditionalMeshAnim": {
+            "CupBattle": "/Game/SMG/Art/Character/Human/Prome/Animation/BattleWave/AS_Prome_RidingShow_Cup.AS_Prome_RidingShow_Cup"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AM_Metis_Dead_Cloth.AM_Metis_Dead_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AM_Metis_Dead_Motor.AM_Metis_Dead_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AM_Metis_Dead_Puppet.AM_Metis_Dead_Puppet"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "HitTwitch": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_Hit_Cloth.AS_Metis_Hit_Cloth",
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_HitBackBig_Cloth.AS_Metis_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_HitBackBig_Motor.AS_Metis_HitBackBig_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_HitBackBig_Puppet.AS_Metis_HitBackBig_Puppet"
+      },
+      "NonMontageAnimSlot": "FullBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_HitBackBig_Cloth.AS_Metis_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_HitBackBig_Motor.AS_Metis_HitBackBig_Motor",
+        "BattlePuppet": "/Game/SMG/Art/Character/Human/Metis/Animation/BattleWave/AS_Metis_HitBackBig_Puppet.AS_Metis_HitBackBig_Puppet"
+      },
+      "NonMontageAnimSlot": "FullBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Metis.LS_WaveEnd_HandKeyed_Sabbisu_Metis"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_1": {},
+    "FormationSlot_2": {},
+    "FormationSlot_3": {},
+    "FormationSlot_4": {},
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_Formations_Face.AS_Metis_Lobby_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_Formations_Cloth.AS_Metis_Lobby_Formations_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_Formations_Puppet.AS_Metis_Lobby_Formations_Puppet"
+      }
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_CharacterSelect.LS_Metis_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_CharacterSelect_Face.AM_Metis_Lobby_CharacterSelect_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_CharacterSelect_Cloth.AM_Metis_Lobby_CharacterSelect_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_CharacterSelect_Puppet.AM_Metis_Lobby_CharacterSelect_Puppet",
+        "Doll": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_CharacterSelect_Doll.AM_Metis_Lobby_CharacterSelect_Doll"
+      }
+    },
+    "ShowClip_0_2": {},
+    "ShowClip_0_3": {},
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_1_3.LS_Metis_Lobby_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Metis_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_3_Face.AM_Metis_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_3_Cloth.AM_Metis_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_3_Puppet.AM_Metis_Lobby_Overview_1_3_Puppet",
+        "Button": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_3_Button.AM_Metis_Lobby_Overview_1_3_Button"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_1_2.LS_Metis_Lobby_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Metis_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_2_Face.AM_Metis_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_2_Cloth.AM_Metis_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_2_Puppet.AM_Metis_Lobby_Overview_1_2_Puppet"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_1_4.LS_Metis_Lobby_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Metis_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_4_Face.AM_Metis_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_4_Cloth.AM_Metis_Lobby_Overview_1_4_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_1_4_Puppet.AM_Metis_Lobby_Overview_1_4_Puppet"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_3_1.LS_Metis_Lobby_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Metis_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_3_1_Face.AM_Metis_Lobby_Overview_3_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_3_1_Cloth.AM_Metis_Lobby_Overview_3_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_3_1_Puppet.AM_Metis_Lobby_Overview_3_1_Puppet",
+        "Button": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_3_1_Button.AM_Metis_Lobby_Overview_3_1_Button"
+      }
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_3_2.LS_Metis_Lobby_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Metis_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_3_2_Face.AM_Metis_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_3_2_Cloth.AM_Metis_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Button": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_3_2_Button.AM_Metis_Lobby_Overview_3_2_Button"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_2_1.LS_Metis_Lobby_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Metis_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_2_1_Face.AM_Metis_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_2_1_Cloth.AM_Metis_Lobby_Overview_2_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_2_1_Puppet.AM_Metis_Lobby_Overview_2_1_Puppet"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_2_3.LS_Metis_Lobby_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Metis_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_2_3_Face.AM_Metis_Lobby_Overview_2_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_2_3_Cloth.AM_Metis_Lobby_Overview_2_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_2_3_Puppet.AM_Metis_Lobby_Overview_2_3_Puppet",
+        "Button": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Overview_2_3_Button.AM_Metis_Lobby_Overview_2_3_Button"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_1_Idle.LS_Metis_Lobby_1_Idle"
+      },
+      "AkVoiceID": "Play_VO_Character_Metis_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_Overview_1_Idle_Face.AS_Metis_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_Overview_1_Idle_Cloth.AS_Metis_Lobby_Overview_1_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AS_Metis_Lobby_Overview_1_Idle_Puppet.AS_Metis_Lobby_Overview_1_Idle_Puppet"
+      }
+    },
+    "ShowClip_1_11": {},
+    "ShowClip_11_1": {},
+    "ShowClip_14_1": {},
+    "ShowClip_14_2": {},
+    "ShowClip_14_3": {},
+    "ShowClip_6_1": {},
+    "ShowClip_6_2": {},
+    "ShowClip_6_3": {},
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Idle_Face.AS_Metis_Lobby_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Idle_Cloth.AS_Metis_Lobby_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Character/Human/Metis/Animation/Accompany/AS_Metis_Lobby_Idle_Puppet.AS_Metis_Lobby_Idle_Puppet"
+      }
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        0.0,
+        -0.0,
+        0.996195,
+        0.087156
+      ],
+      "Translation": [
+        184.998718,
+        -21.999954,
+        141.0
+      ]
+    }
+  },
+  "CharaFavIdleAnimSets": {
+    "DefaultClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Mini_Metis2026_Idle_Cloth.AS_Mini_Metis2026_Idle_Cloth",
+    "Start": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_Start_Face.AS_Metis_Favor_Idle_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_Start_Cloth.AS_Metis_Favor_Idle_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_Start_Puppet.AS_Metis_Favor_Idle_Start_Puppet"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "Loop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_Loop_Face.AS_Metis_Favor_Idle_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_Loop_Cloth.AS_Metis_Favor_Idle_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_Loop_Puppet.AS_Metis_Favor_Idle_Loop_Puppet"
+      },
+      "NonMontageBlendOutTime": 0.2
+    },
+    "End": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_End_Face.AS_Metis_Favor_Idle_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_End_Cloth.AS_Metis_Favor_Idle_End_Cloth",
+      "AdditionalMeshAnim": {
+        "Puppet": "/Game/SMG/Art/Mini/DLG/Dating/Metis_Dating/optimize/Favor_Idle/AS_Metis_Favor_Idle_End_Puppet.AS_Metis_Favor_Idle_End_Puppet"
+      }
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/Prome/Animation/UltraSkill/LS_Prome_LevelCompleteAnim.LS_Prome_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Metis/Animation/GaCha/AS_Metis_Gacha_Start_Cloth.AS_Metis_Gacha_Start_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Metis/Animation/GaCha/AS_Metis_Gacha_Start_T22.AS_Metis_Gacha_Start_T22",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T22/Model/SK_T22.SK_T22",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/GaCha/LS_Metis_Gacha.LS_Metis_Gacha"
+    },
+    "PreviewSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/GaCha/Gacha_01/Gacha_ssr/LS_Gacha_ssr_Metis.LS_Gacha_ssr_Metis"
+    }
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_List_Metis.T_Hud_Card_Chara_List_Metis",
+    "GachaIcons": {
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Metis.T_Dynamic_GachaChara_S_Metis"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_metis.T_Dynamic_CharaList_metis",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Metis.T_Hud_Bubble_Head_Metis",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Metis.T_Dynamic_Chara_Loading_Metis",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_metis.T_Dynamic_CharaList_metis",
+    "Card_SmallSkillIcon": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_01.T_HUD_Image_Cardsurface_01",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Metis_930.T_Hud_Card_Chara_Big_Metis_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_metis.T_Dynamic_Skill_Base_metis",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Metis.T_Dynamic_Skill_Passive_Metis",
+    "Card_Selected": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Metis_930.T_Hud_Card_Chara_Metis_930",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Metis.MI_HUD_RoleLine_Metis",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Prome.T_Dynamic_CharaFav_Anecdote_Prome",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Prome_01.T_Dynamic_CharaFav_Anecdote_Prome_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Metis.T_Dynamic_Chara_Name_Metis",
+    "CharaDatingEntryImg": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_Metis.T_Dynamic_Dating_Role_Metis",
+    "CharaDatingCityWalkImg": "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_Metis.T_Dynamic_Activity_CityWalk_Role_Metis",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Metis.T_Illustration_Chara_Body_Metis",
+      "RecordColor": [
+        0.255665,
+        0.025396,
+        -0.342857,
+        1.0
+      ],
+      "AchieveColor": [
+        0.105,
+        0.23,
+        0.46,
+        1.044
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Metis.T_Illustration_Chara_Motor_Metis",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_ShuiPing.T_Dynamic_Chara_Constellation_ShuiPing"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role16.T_Chara_Skin_Role16"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.838799,
+      0.797176,
+      0.387823,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.088656,
+      0.304987,
+      0.361307,
+      1.0
+    ]
+  },
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.742819,
+    -98.647789
+  ],
+  "CharaFavLocation": [
+    -146.0,
+    4.0,
+    -136.0
+  ],
+  "CharaFavEyeHeight": -400.0,
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/Prome/AS_Mini_Prome_stand.AS_Mini_Prome_stand",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1",
+    "CameraMidView": {
+      "CameraLocation": [
+        100.0,
+        0.0,
+        5.0
+      ],
+      "CameraFOV": 25.0
+    },
+    "CameraCloseView": {
+      "CameraLocation": [
+        30.0,
+        0.0,
+        10.0
+      ],
+      "CameraFOV": 25.0
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Metis.SFX_System_Character_Metis"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Metis_Gacha_Click"
+  },
+  "AudioBattleSuccess": {
+    "Name": "Play_VOX_System_Character_Win_Prome"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Metis"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_SalvationBaison.BP_Vehicle_SalvationBaison_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_SalvationBaison_Display.BP_Vehicle_SalvationBaison_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T02/SK_T02.SK_T02",
+      "VehicleMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T02/Style_03-04/MI_T02_Main_4.MI_T02_Main_4",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_01.MI_T0X_Tyre_01"
+      ],
+      "DerivedMeshPtr": "None",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -0.038696,
+      1.678486,
+      -9.120438
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -0.079788,
+      4.188576,
+      4.825562
+    ]
+  },
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_SalvationBaison.T_Dynamic_Motor_SalvationBaison",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_SalvationBaison.T_Dynamic_GachaMotor_S_SalvationBaison"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.287399,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  }
+}

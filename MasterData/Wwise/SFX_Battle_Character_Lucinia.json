@@ -1,0 +1,547 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1904494093",
+        "@GUID": "{C728ACFD-9F59-4CBE-A97F-BB0CDDAA9FD1}",
+        "@Language": "SFX",
+        "@Hash": "2420093943",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia",
+        "ShortName": "SFX_Battle_Character_Lucinia",
+        "Path": "SFX_Battle_Character_Lucinia.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3715541800",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_FullAttack",
+              "@GUID": "{3CAC518D-0AE2-4BEC-A5DE-A12747E2F495}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.35",
+              "@DurationMax": "7.35",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1002721542",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "732152183",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_GunFire_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_GunFire_01",
+              "@GUID": "{FDA73CBA-9345-455B-9CB6-045F99144885}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.588793",
+              "@DurationMax": "0.700197",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "865400079",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_GunFire_1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_GunFire_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "732152180",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_GunFire_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_GunFire_02",
+              "@GUID": "{C92D702F-0E67-4198-A705-696A8F040A3C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.621882",
+              "@DurationMax": "0.739546",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "115835001",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_GunFire_2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_GunFire_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "732152181",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_GunFire_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_GunFire_03",
+              "@GUID": "{B0AAD1B6-0194-40C4-8B2A-9D583A59FF5E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.814682",
+              "@DurationMax": "0.968825",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "547883275",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_GunFire_3.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_GunFire_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3318897761",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill",
+              "@GUID": "{D1B86049-A7FD-483B-9862-8FA72CA342AC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.540041",
+              "@DurationMax": "4.540041",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "988667554",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_NormalSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_NormalSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3647264342",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill_Fast",
+              "@GUID": "{983EBA0D-DC2F-4A1C-894F-DB535B3CEBEC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.476437",
+              "@DurationMax": "1.476437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "835900105",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_NormalSkil_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_NormalSkil_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2111690308",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_SpecialAttack",
+              "@GUID": "{5CC2956A-D1C9-4AC1-A2D9-CBBB36BF9A12}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.888667",
+              "@DurationMax": "2.888667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "393896677",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1335252738",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill",
+              "@GUID": "{7C7AE58C-22CE-4691-B989-F4F9C93D1CDA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.639521",
+              "@DurationMax": "8.639521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "837476853",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "786652071",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Fast",
+              "@GUID": "{FD5FB881-D670-46DC-BDB8-EB56BB87C375}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.457792",
+              "@DurationMax": "2.457792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "864032683",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3927339847",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long",
+              "@GUID": "{1272FB0F-C58C-4788-B0FC-E1AE77E4D4AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.393708",
+              "@DurationMax": "10.393708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1043739986",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3484151065",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Short",
+              "@GUID": "{E8F49674-42CF-437E-8F8C-574ED3D39367}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.628245",
+              "@DurationMax": "4.628245",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "448017061",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long_B33024D5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2186759801",
+              "@Name": "Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Cast\\Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Short",
+              "@GUID": "{88C8D07B-46AA-49AF-9C9B-FA27DA5D2237}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.433896",
+              "@DurationMax": "3.433896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "473154327",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Cast_Lucinia_UltraSkill_Short_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1122900290",
+              "@Name": "Play_SFX_Battle_Character_Foley_Lucinia_Reload_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Foley\\Play_SFX_Battle_Character_Foley_Lucinia_Reload_1",
+              "@GUID": "{534A82DC-BEE2-43F0-ABA8-B14C903A91C3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.819167",
+              "@DurationMax": "2.819167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "229786852",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Foley_Lucinia_Reload_1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Foley_Lucinia_Reload_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1122900289",
+              "@Name": "Play_SFX_Battle_Character_Foley_Lucinia_Reload_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Foley\\Play_SFX_Battle_Character_Foley_Lucinia_Reload_2",
+              "@GUID": "{5A856BA3-7CF4-4B63-BF94-D018F741F997}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.485604",
+              "@DurationMax": "1.485604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "356377274",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Foley_Lucinia_Reload_2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Foley_Lucinia_Reload_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2897249676",
+              "@Name": "Play_SFX_Battle_Character_Hit_Lucinia_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Hit\\Play_SFX_Battle_Character_Hit_Lucinia_FullAttack",
+              "@GUID": "{7A151AF8-814B-4923-9CD7-C71D00244E61}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.416208",
+              "@DurationMax": "2.416208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "343085892",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "735653703",
+              "@Name": "Play_SFX_Battle_Character_Hit_Lucinia_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Hit\\Play_SFX_Battle_Character_Hit_Lucinia_GunFire",
+              "@GUID": "{EEB56C6F-DBF4-47D2-9F93-7C90EF756145}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.65325",
+              "@DurationMax": "0.813187",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "38454419",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_GunFire_3.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_GunFire_3_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "370798349",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_GunFire_2.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_GunFire_2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1016315509",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_GunFire_1.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_GunFire_1_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1208047517",
+              "@Name": "Play_SFX_Battle_Character_Hit_Lucinia_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Hit\\Play_SFX_Battle_Character_Hit_Lucinia_NormalSkill",
+              "@GUID": "{5F81E8C0-6532-4ACC-80E4-6923C005139E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.6",
+              "@DurationMax": "2.05",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "169893614",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_NormalSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_NormalSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "996939729",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_NormalSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_NormalSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3383093680",
+              "@Name": "Play_SFX_Battle_Character_Hit_Lucinia_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Hit\\Play_SFX_Battle_Character_Hit_Lucinia_SpecialAttack",
+              "@GUID": "{8C292D27-2324-4FE0-82D3-8F11E854722E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.927292",
+              "@DurationMax": "0.927292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "886301897",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4130389902",
+              "@Name": "Play_SFX_Battle_Character_Hit_Lucinia_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Lucinia\\Hit\\Play_SFX_Battle_Character_Hit_Lucinia_UltraSkill",
+              "@GUID": "{D6E0DE84-5E45-4C53-B220-C4D9FAC7F87C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.722563",
+              "@DurationMax": "2.722563",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "775658787",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_UltraSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_UltraSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "806132684",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_UltraSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Lucinia\\SFX_Battle_Character_Hit_Lucinia_UltraSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1304 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2708265806",
+        "@GUID": "{BBE036D7-4AB4-4D3F-B00B-89227C6A3F11}",
+        "@Language": "SFX",
+        "@Hash": "2256380775",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Monster\\Boss\\SFX_Battle_Monster_Band_Boss",
+        "ShortName": "SFX_Battle_Monster_Band_Boss",
+        "Path": "SFX_Battle_Monster_Band_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4133997424",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo",
+              "@GUID": "{BAA13C78-DA16-461B-A4C4-99936BCE5E8C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.472",
+              "@DurationMax": "1.621333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "114858645",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "323707626",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "405572536",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "751349375",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_04.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1030220264",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_05.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Attack_Vo_05_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "563111780",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_BreakIn_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_BreakIn_Vo",
+              "@GUID": "{1198C591-9616-4AD5-9845-8C45C6C3E215}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.104",
+              "@DurationMax": "4.776",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "12732728",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakIn_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakIn_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "329505860",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakIn_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakIn_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "532922296",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakIn_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakIn_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1040612825",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo",
+              "@GUID": "{E8D2250C-76B7-4C77-9141-D949AB8B8D04}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.698667",
+              "@DurationMax": "4.848",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "140570199",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "255983671",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo_04.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "349020448",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "901947828",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_BreakOut_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "776592016",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_CounterAttack_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_CounterAttack_Vo",
+              "@GUID": "{43CCF467-2381-4A6B-999B-DBAD69205AB1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.170667",
+              "@DurationMax": "3.368",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "54634948",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_CounterAttack_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_CounterAttack_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "606980500",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_CounterAttack_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_CounterAttack_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "819770597",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_CounterAttack_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_CounterAttack_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "365142510",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_Death_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_Death_Vo",
+              "@GUID": "{70644E11-06A6-4995-A91E-012024FF7699}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.138667",
+              "@DurationMax": "3.093333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "85822915",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Death_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Death_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "407950889",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Death_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Death_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "708193179",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Death_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Death_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1534562698",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_Happy_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_Happy_Vo",
+              "@GUID": "{CD3EF3A1-D2A0-45D2-91AD-CDA77EF0E179}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.136",
+              "@DurationMax": "2.322667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "71150727",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Happy_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Happy_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "372121190",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Happy_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Happy_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "628594483",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Happy_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Happy_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3339225289",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_Hit_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_Hit_Vo",
+              "@GUID": "{CAC5E9E9-D952-4038-B4DD-7778CE5D27EC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.624",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "108298146",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Hit_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Hit_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "442373112",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Hit_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Hit_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "850055100",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Hit_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Hit_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "496310688",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_HitHeavy_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_HitHeavy_Vo",
+              "@GUID": "{A7C9C0AB-DC6F-479A-A13B-70896125B212}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.626667",
+              "@DurationMax": "2.690667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "188480733",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_HitHeavy_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_HitHeavy_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "609841959",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_HitHeavy_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_HitHeavy_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1038403077",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_HitHeavy_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_HitHeavy_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2013696084",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo",
+              "@GUID": "{2C865592-081B-4857-87B7-950D5F9ED29A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.269333",
+              "@DurationMax": "5.576",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "97887636",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_05.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "361252079",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_04.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "526099426",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "659441522",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "862184732",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1011743188",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo",
+              "@GUID": "{A7D77464-BF0D-43E1-B762-3D05F4501F5E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.024",
+              "@DurationMax": "7.445333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "175019046",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_05.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "484487732",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "807674477",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1016855553",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_04.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1040844744",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3421052773",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill02_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill02_Vo",
+              "@GUID": "{223ABF77-958A-4080-99D9-316CC4ED9C97}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.024",
+              "@DurationMax": "7.445333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "175019046",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_05.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "484487732",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "807674477",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1016855553",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_04.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1040844744",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V1_Skill01_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1714039957",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V2_Skill01_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V2_Skill01_Vo",
+              "@GUID": "{149B6C18-3382-44A8-96A4-254EC4F6000D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.018667",
+              "@DurationMax": "4.018667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "588612651",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill03_Vo_04.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill03_Vo_04_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3568463620",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V2_Skill02_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V2_Skill02_Vo",
+              "@GUID": "{AD510C42-0769-4C9B-86B0-0B26A05A30A5}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.018667",
+              "@DurationMax": "4.018667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "588612651",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill03_Vo_04.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill03_Vo_04_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "823601871",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V2_Skill03_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V2_Skill03_Vo",
+              "@GUID": "{CCF6A908-9BA3-4929-967F-416D01FD6798}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.016",
+              "@DurationMax": "5.016",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "862184732",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3164292935",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V3_Attack01_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V3_Attack01_Vo",
+              "@GUID": "{FCECA009-8ED1-435F-9678-0823501C5F73}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.712",
+              "@DurationMax": "3.950667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "252743354",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Attack01_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Attack01_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "907185744",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Attack01_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Attack01_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "946367131",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Attack01_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_V3_Attack01_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1812145098",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill01_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill01_Vo",
+              "@GUID": "{1F15C34D-CA92-4CB9-954E-06793FB09D0F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.32",
+              "@DurationMax": "5.32",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "659441522",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2946227727",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill02_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill02_Vo",
+              "@GUID": "{D4068B4D-49EC-47CF-8625-DF8BA23B31CC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.269333",
+              "@DurationMax": "4.269333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "97887636",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_05.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_05_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1437699140",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill03_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_ChrEnemy_Boss_Molia_V3_Skill03_Vo",
+              "@GUID": "{B024828A-46D7-4F72-B394-735B1B709174}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.576",
+              "@DurationMax": "5.576",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "361252079",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_04.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_ChrEnemy_Boss_Molia_Melody_Vo_04_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2230162210",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_HitBack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_HitBack",
+              "@GUID": "{60687837-14AB-4375-99C4-B9A8F4E2E07F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.575896",
+              "@DurationMax": "1.621812",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "200770547",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_HitBack_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_HitBack_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "845435016",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_HitBack_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_HitBack_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "962198245",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_HitBack_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_HitBack_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1979070148",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V1_Skill01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V1_Skill01",
+              "@GUID": "{3BBE527C-0F46-42A0-9D22-26477797A512}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.535146",
+              "@DurationMax": "3.789813",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "34462415",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill01_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill01_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "436138740",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill01_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill01_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "827377067",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill01_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill01_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1979070151",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V1_Skill02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V1_Skill02",
+              "@GUID": "{EEB3EF79-CE04-4796-BCA9-DFC7CFEC9734}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.473438",
+              "@DurationMax": "2.845874",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "94106341",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill02_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill02_02_B6233D88.wem"
+                  },
+                  {
+                    "@Id": "374955138",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill02_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill02_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "524368353",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill02_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1_Skill02_03_A37EEC37.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "887006900",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V1toV2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V1toV2",
+              "@GUID": "{A7E66D21-E1FE-4165-BC24-67AB28A6821A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.186666",
+              "@DurationMax": "8.186666",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "734489056",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1toV2.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V1toV2_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3282532999",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V2_Skill01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V2_Skill01",
+              "@GUID": "{7E9DA4A0-F088-4D09-A3F5-B808CBC2CFC6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.355166",
+              "@DurationMax": "4.911063",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "95855034",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill01_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill01_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "338991553",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill01_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill01_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "720331619",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill01_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill01_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3282532996",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V2_Skill02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V2_Skill02",
+              "@GUID": "{1F3D1B84-89FE-4B0A-95BB-D183A5F66B65}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.890708",
+              "@DurationMax": "6.689562",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "562540143",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill02_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill02_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "596365342",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill02_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill02_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "890991737",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill02_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill02_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3282532997",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V2_Skill03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V2_Skill03",
+              "@GUID": "{3B8FB179-6251-4126-AF16-803625E51122}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.759042",
+              "@DurationMax": "9.193521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "572437658",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill03_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill03_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "815244037",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill03_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill03_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "887713933",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill03_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2_Skill03_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2477435850",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V2toV3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V2toV3",
+              "@GUID": "{90DC3FD2-C2A2-4ED6-899B-4AE03BB50577}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.924263",
+              "@DurationMax": "5.924263",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "694833377",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2toV3.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2toV3_C55171CD.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3719548488",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V2toV3_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V2toV3_01",
+              "@GUID": "{CF27775E-9D85-44CD-9CB7-68512A97A726}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.616108",
+              "@DurationMax": "3.616108",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "493577816",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2toV3.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V2toV3_46F86BCE.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1281051173",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V3_Attack01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V3_Attack01",
+              "@GUID": "{6D87C733-F930-41A4-92D0-1D4D1F7897D9}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.584",
+              "@DurationMax": "3.829333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "258204166",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Attack01_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Attack01_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "556619625",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Attack01_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Attack01_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "945541674",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Attack01_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Attack01_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "254524700",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V3_BreakIn",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V3_BreakIn",
+              "@GUID": "{2C4C05FB-EB23-4442-A7C9-A135111CA1CE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.28",
+              "@DurationMax": "5.696",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "249340206",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_BreakIn_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_BreakIn_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "589905871",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_BreakIn_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_BreakIn_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "687246334",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_BreakIn_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_BreakIn_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3031451015",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V3_BreakLoop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V3_BreakLoop",
+              "@GUID": "{4FB1C9F8-FB7B-4EAC-96DD-B196A55A72E0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "198791467",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_BreakLoop.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_BreakLoop_24227351.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1244714678",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V3_Skill01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V3_Skill01",
+              "@GUID": "{000E6542-A0D2-4440-96B1-BF1B84C25632}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.783979",
+              "@DurationMax": "5.425188",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "98877951",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill01_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill01_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "320154604",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill01_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill01_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "816907810",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill01_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill01_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1244714677",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V3_Skill02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V3_Skill02",
+              "@GUID": "{6625A78F-FB41-41CC-99CE-03FE492B0228}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.759021",
+              "@DurationMax": "5.001812",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "618591899",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill02_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill02_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "675515895",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill02_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill02_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "692125502",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill02_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill02_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1244714676",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V3_Skill03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V3_Skill03",
+              "@GUID": "{A7EEB713-A612-4245-8C89-6EAB5003D10A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.064979",
+              "@DurationMax": "5.088",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "33432883",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill03_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill03_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "445779002",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill03_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill03_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "697468810",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill03_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V3_Skill03_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3716643589",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Molia_V4_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Enemey_Boss_Molia_V4_Death",
+              "@GUID": "{BF9AA155-6BD9-4F91-AA34-3C35A1AF0B40}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.417896",
+              "@DurationMax": "3.855875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "353549349",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V4_Death_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V4_Death_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "525326899",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V4_Death_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V4_Death_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "809891917",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V4_Death_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Enemey_Boss_Molia_V4_Death_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3936571152",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Attack01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Attack01",
+              "@GUID": "{D4BB21DD-4BBF-4F23-9BEE-BD09FADF20D1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.995313",
+              "@DurationMax": "4.995313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "114191883",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1041139878",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Attack01_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Attack01_Hit",
+              "@GUID": "{07C2DB6C-2E37-4AA2-844D-73CF1347CCC5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.470792",
+              "@DurationMax": "1.470792",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "305660627",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack01_Hit_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack01_Hit_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "529134824",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack01_Hit_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack01_Hit_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3936571155",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Attack02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Attack02",
+              "@GUID": "{9EE68BBB-5BEE-4EEA-AEC2-4AB4BD604B39}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.214541",
+              "@DurationMax": "5.214541",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "566851417",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack02.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "245215969",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Attack02_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Attack02_Hit",
+              "@GUID": "{6C732C60-7B09-4E69-A7C7-13B4EDAFFC37}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.886333",
+              "@DurationMax": "1.886333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "819410907",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack02_Hit_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack02_Hit_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "922338262",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack02_Hit_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Attack02_Hit_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2734046173",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Death",
+              "@GUID": "{7F2A52D8-AE82-4823-B3BD-6A8DD0A999BE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.507812",
+              "@DurationMax": "5.507812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "278738756",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Death_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "272722003",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Entrance",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Entrance",
+              "@GUID": "{06853F4F-66BF-408D-B040-77ABECA39C7C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.597188",
+              "@DurationMax": "7.597188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "790592101",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Entrance.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Entrance_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1348824257",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Skill01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Skill01",
+              "@GUID": "{F60A82F1-A011-469E-985F-48AE98CA44A2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.635583",
+              "@DurationMax": "6.635583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "690502512",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1348824258",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Skill02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Skill02",
+              "@GUID": "{7C5D341C-9147-4877-86A7-6B11D8A43053}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.593646",
+              "@DurationMax": "11.593646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "676372963",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill02.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill02_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1348824259",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Skill03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Skill03",
+              "@GUID": "{6ECBBE68-5FA0-49D3-B36F-033177D26756}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.250125",
+              "@DurationMax": "5.250125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "366029971",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill03.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill03_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3522977041",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Skill03_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Skill03_Hit",
+              "@GUID": "{5BC2E40E-F63D-459A-AE90-8832DD30A084}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.983042",
+              "@DurationMax": "2.132625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "220340749",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill03_Hit_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill03_Hit_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "380281966",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill03_Hit_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill03_Hit_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "975675379",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill03_Hit_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Cycle_Boss_Molia_V5_Skill03_Hit_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1348824260",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Skill04",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Skill04",
+              "@GUID": "{7178C1BB-A38B-4C23-8662-ABB38775502C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.047917",
+              "@DurationMax": "7.047917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1016464247",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Boss_Molia_V5_Skill04.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Boss_Molia_V5_Skill04_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "661094714",
+              "@Name": "Play_SFX_Battle_Monster_Boss_Molia_V5_Skill04_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Play_SFX_Battle_Monster_Boss_Molia_V5_Skill04_Hit",
+              "@GUID": "{9EDA61CF-847D-44A0-879A-B43CA442D882}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.556917",
+              "@DurationMax": "1.872542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "9230872",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Boss_Molia_V5_Skill04_Hit_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Boss_Molia_V5_Skill04_Hit_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "58637336",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Boss_Molia_V5_Skill04_Hit_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Boss_Molia_V5_Skill04_Hit_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "559328654",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Boss_Molia_V5_Skill04_Hit_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Band\\Boss_Molia\\SFX_Battle_Monster_Boss_Molia_V5_Skill04_Hit_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3401545729",
+              "@Name": "Stop_SFX_Battle_Enemey_Boss_Molia_V3_BreakLoop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\02Band\\Boss\\Boss_Molia\\Stop_SFX_Battle_Enemey_Boss_Molia_V3_BreakLoop",
+              "@GUID": "{C597C439-1B6E-4BA4-AFFD-4F7E5A6117AB}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "1136229671",
+            "@Name": "SFX_Battle_Slowmotion",
+            "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+            "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+          }
+        }
+      }
+    }
+  }
+}

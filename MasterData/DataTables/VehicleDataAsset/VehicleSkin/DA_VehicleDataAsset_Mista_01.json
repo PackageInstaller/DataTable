@@ -1,0 +1,822 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "BaseVehicleAssetList": "/Game/SMG/Configs/VehicleDataAsset/DA_VehicleDataAsset_Mista.DA_VehicleDataAsset_Mista",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Mista_01.BP_Vehicle_Mista_01_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Mista_01_Display.BP_Vehicle_Mista_01_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Drums",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Prop/SK_Prome_Drums.SK_Prome_Drums",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "AdditionalMeshPivot",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T15/Model/SK_T15_Ctrl.SK_T15_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T15/Model/SK_T15.SK_T15",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T15/Model/MI_T15_Main.MI_T15_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_05.MI_T0X_Tyre_05",
+        "/Game/SMG/Art/Vehicle/T0X/T15/Model/MI_T15_Drumhead.MI_T15_Drumhead"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_C_rhythm_loop_Low_05.NS_Mista_C_rhythm_loop_Low_05",
+          "SocketName": "Tom_TomDrum1",
+          "RelativeLoc": [
+            6.099991,
+            -0.858091,
+            -0.225252
+          ],
+          "RelativeRot": [
+            90.0,
+            43.743687,
+            43.743504
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_C_rhythm_loop_Low_05.NS_Mista_C_rhythm_loop_Low_05",
+          "SocketName": "Tom_TomDrum2",
+          "RelativeLoc": [
+            6.099998,
+            -0.282319,
+            -0.253158
+          ],
+          "RelativeRot": [
+            90.0,
+            56.404236,
+            56.404305
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_C_rhythm_loop_Low_05.NS_Mista_C_rhythm_loop_Low_05",
+          "SocketName": "Tom_TomDrum3",
+          "RelativeLoc": [
+            6.099998,
+            -0.41199,
+            0.468798
+          ],
+          "RelativeRot": [
+            90.0,
+            56.404236,
+            56.404305
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_lightsmoke_Low_01.NS_Mista_lightsmoke_Low_01",
+          "SocketName": "L_foot_AttachPoint",
+          "RelativeLoc": [
+            6.721364,
+            1.379057,
+            -29.951231
+          ],
+          "RelativeRot": [
+            -55.568687,
+            -83.380287,
+            -94.845406
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_lightsmoke_01.NS_Mista_lightsmoke_01",
+          "SocketName": "R_foot_AttachPoint",
+          "RelativeLoc": [
+            -4.458981,
+            -3.229591,
+            30.25098
+          ],
+          "RelativeRot": [
+            46.394917,
+            105.136131,
+            -6.098988
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.00016,
+            -120.581604,
+            35.916183
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/NS_Show_Low/NS_Mista_MotorSkill_Wave_Low_02.NS_Mista_MotorSkill_Wave_Low_02",
+          "SocketName": "L_part1",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            169.974991,
+            -169.974991
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/NS_Show_Low/NS_Mista_MotorSkill_Wave_Low_02.NS_Mista_MotorSkill_Wave_Low_02",
+          "SocketName": "R_part1",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_MotorSkill_Fire_right_Low_01.NS_Mista_MotorSkill_Fire_right_Low_01",
+          "SocketName": "R_foot_AttachPoint",
+          "RelativeLoc": [
+            4.095106,
+            13.835132,
+            -0.286325
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_MotorSkill_Fire_left_Low_01.NS_Mista_MotorSkill_Fire_left_Low_01",
+          "SocketName": "L_foot_AttachPoint",
+          "RelativeLoc": [
+            -4.092061,
+            -13.835282,
+            0.396057
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_MotorSkill_Logo_Low_01.NS_Mista_MotorSkill_Logo_Low_01",
+          "SocketName": "L_BassDrum",
+          "RelativeLoc": [
+            0.833957,
+            -1.65846,
+            -1.529011
+          ],
+          "RelativeRot": [
+            -1.4e-05,
+            180.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_MotorSkill_Logo_Low_01.NS_Mista_MotorSkill_Logo_Low_01",
+          "SocketName": "R_BassDrum",
+          "RelativeLoc": [
+            0.833956,
+            -1.65846,
+            -1.529015
+          ],
+          "RelativeRot": [
+            -1.4e-05,
+            180.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_C_rhythm_loop_Low_04.NS_Mista_C_rhythm_loop_Low_04",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            -20.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_C_rhythm_loop_Low_04.NS_Mista_C_rhythm_loop_Low_04",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            20.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_Motorskill_lizi_Low_01.NS_Mista_Motorskill_lizi_Low_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            78.021164,
+            22.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced_Low/NS_Mista_Motorskill_lizi_Low_01.NS_Mista_Motorskill_lizi_Low_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -0.000412,
+            -103.052284,
+            22.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T15/Model/SK_T15_Ctrl.SK_T15_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T15/Model/SK_T15.SK_T15",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T15/Model/MI_T15_Main.MI_T15_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_05.MI_T0X_Tyre_05",
+        "/Game/SMG/Art/Vehicle/T0X/T15/Model/MI_T15_Drumhead.MI_T15_Drumhead",
+        "/Game/SMG/Art/Vehicle/T0X/T15/Model/MI_T15_Drumhead.MI_T15_Drumhead"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_C_rhythm_loop_04.NS_Mista_C_rhythm_loop_04",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            20.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_C_rhythm_loop_04.NS_Mista_C_rhythm_loop_04",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            -20.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_C_rhythm_loop_05.NS_Mista_C_rhythm_loop_05",
+          "SocketName": "Tom_TomDrum1",
+          "RelativeLoc": [
+            6.099991,
+            -0.858091,
+            -0.225252
+          ],
+          "RelativeRot": [
+            90.0,
+            43.743687,
+            43.743504
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_C_rhythm_loop_05.NS_Mista_C_rhythm_loop_05",
+          "SocketName": "Tom_TomDrum2",
+          "RelativeLoc": [
+            6.099998,
+            -0.282319,
+            -0.253158
+          ],
+          "RelativeRot": [
+            90.0,
+            56.404236,
+            56.404305
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_C_rhythm_loop_05.NS_Mista_C_rhythm_loop_05",
+          "SocketName": "Tom_TomDrum3",
+          "RelativeLoc": [
+            6.099998,
+            -0.41199,
+            0.468798
+          ],
+          "RelativeRot": [
+            90.0,
+            56.404236,
+            56.404305
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_lightsmoke_01.NS_Mista_lightsmoke_01",
+          "SocketName": "R_foot_AttachPoint",
+          "RelativeLoc": [
+            -4.458981,
+            -3.229591,
+            30.25098
+          ],
+          "RelativeRot": [
+            46.394917,
+            105.136131,
+            -6.098988
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_lightsmoke_01.NS_Mista_lightsmoke_01",
+          "SocketName": "L_foot_AttachPoint",
+          "RelativeLoc": [
+            6.721364,
+            1.379057,
+            -29.951231
+          ],
+          "RelativeRot": [
+            -55.568687,
+            -83.380287,
+            -94.845406
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_MotorSkill_Fire_left_01.NS_Mista_MotorSkill_Fire_left_01",
+          "SocketName": "L_foot_AttachPoint",
+          "RelativeLoc": [
+            -4.092061,
+            -13.835282,
+            0.396057
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_MotorSkill_Fire_right_01.NS_Mista_MotorSkill_Fire_right_01",
+          "SocketName": "R_foot_AttachPoint",
+          "RelativeLoc": [
+            3.311397,
+            12.787482,
+            0.165318
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_MotorSkill_Logo_01.NS_Mista_MotorSkill_Logo_01",
+          "SocketName": "L_BassDrum",
+          "RelativeLoc": [
+            0.833957,
+            -1.65846,
+            -1.529011
+          ],
+          "RelativeRot": [
+            -1.4e-05,
+            180.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_MotorSkill_Logo_01.NS_Mista_MotorSkill_Logo_01",
+          "SocketName": "R_BassDrum",
+          "RelativeLoc": [
+            0.833956,
+            -1.65846,
+            -1.529015
+          ],
+          "RelativeRot": [
+            -1.4e-05,
+            180.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_Motorskill_lizi_01.NS_Mista_Motorskill_lizi_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -0.000412,
+            -103.052284,
+            22.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/NS_Resident/NS_Mista_JN_MotorShow_Sparke_01.NS_Mista_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000175,
+            -104.472717,
+            38.152409
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/NS_Resident/NS_Mista_JN_MotorShow_wind_01.NS_Mista_JN_MotorShow_wind_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            4.6e-05,
+            159.044907,
+            14.05946
+          ],
+          "RelativeRot": [
+            0.0,
+            0.000246,
+            -4.392198
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Show/NS_Mista_MotorSkill_Wave_02.NS_Mista_MotorSkill_Wave_02",
+          "SocketName": "L_part1",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            169.974991,
+            -169.974991
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Show/NS_Mista_MotorSkill_Wave_02.NS_Mista_MotorSkill_Wave_02",
+          "SocketName": "R_part1",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Advanced/NS_Mista_Motorskill_lizi_01.NS_Mista_Motorskill_lizi_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            78.021164,
+            22.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Mista/Ns_Show/NS_Mista_MotorSkill_ring01.NS_Mista_MotorSkill_ring01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Motorshow_Motor_1_Montage.AM_Mista_Lobby_Motorshow_Motor_1_Montage",
+      "AdditionalMeshAnim": {
+        "Drums": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Motorshow_Drums_1.AM_Mista_Lobby_Motorshow_Drums_1"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Motorshow_Motor_2_Montage.AM_Mista_Lobby_Motorshow_Motor_2_Montage",
+      "AdditionalMeshAnim": {
+        "Drums": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Motorshow_Drums.AM_Mista_Lobby_Motorshow_Drums"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_MotorShow_SpecialIdle.AM_Mista_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Mista.SFX_System_Character_Mista"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.1e-05,
+      -2.565186,
+      -2.108326
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      7.298836,
+      5.11586
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -45.0,
+    0.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Mista.T_Dynamic_Motor_Mista",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Mista.T_Dynamic_GachaMotor_S_Mista"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -110.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -30.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Mista_AllAttack_VFX.LS_Mista_AllAttack_VFX"
+}

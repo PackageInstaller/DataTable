@@ -1,0 +1,495 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Giselle.BP_Vehicle_Giselle_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Giselle_Display.BP_Vehicle_Giselle_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Snake",
+      "Mesh": "/Game/SMG/Art/Character/Human/Giselle/Weapon/SK_Giselle_Snake.SK_Giselle_Snake",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Snake_01",
+      "Mesh": "/Game/SMG/Art/Character/Human/Giselle/Weapon/SK_Giselle_Snake.SK_Giselle_Snake",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Snake_02",
+      "Mesh": "/Game/SMG/Art/Character/Human/Giselle/Weapon/SK_Giselle_Snake.SK_Giselle_Snake",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T21/Model/SK_T21_Ctrl.SK_T21_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T21/Model/SK_T21.SK_T21",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "L_Eye_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/Ns_Advanced_Low/NS_Giselle_Motorshow_Fuel_Wave_Low_Ad_01.NS_Giselle_Motorshow_Fuel_Wave_Low_Ad_01",
+          "SocketName": "M_AccessoryD_001_jnt",
+          "RelativeLoc": [
+            -15.934417,
+            -8.005152,
+            0.228813
+          ],
+          "RelativeRot": [
+            0.000929,
+            0.001111,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/NS_Advanced_Low/NS_Giselle_Motorshow_Pipe_Fire_Low_Ad_01.NS_Giselle_Motorshow_Pipe_Fire_Low_Ad_01",
+          "SocketName": "R_Pipe_006_jnt",
+          "RelativeLoc": [
+            -0.901502,
+            0.405427,
+            -3.362257
+          ],
+          "RelativeRot": [
+            -44.092091,
+            -0.02199,
+            -0.034829
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/Ns_Advanced_Low/NS_Giselle_Motorshow_SnakeFire_Ad_Low_02.NS_Giselle_Motorshow_SnakeFire_Ad_Low_02",
+          "SocketName": "R_Snake_003_jnt",
+          "RelativeLoc": [
+            23.753918,
+            41.35294,
+            28.089973
+          ],
+          "RelativeRot": [
+            -70.493431,
+            63.745312,
+            -79.422493
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/Ns_Advanced_Low/NS_Giselle_Motorshow_SnakeFire_Ad_Low_02.NS_Giselle_Motorshow_SnakeFire_Ad_Low_02",
+          "SocketName": "R_Snake_003_jnt",
+          "RelativeLoc": [
+            23.810699,
+            -7.640301,
+            25.87019
+          ],
+          "RelativeRot": [
+            -68.848549,
+            -97.162186,
+            80.245216
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/NS_Advanced_Low/NS_Giselle_Motorshow_Pipe_Fire_Low_Ad_01.NS_Giselle_Motorshow_Pipe_Fire_Low_Ad_01",
+          "SocketName": "L_Pipe_006_jnt",
+          "RelativeLoc": [
+            -0.0,
+            0.40962,
+            2.362733
+          ],
+          "RelativeRot": [
+            -45.889343,
+            180.077271,
+            -180.066788
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T21/Model/SK_T21_Ctrl.SK_T21_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T21/Model/SK_T21.SK_T21",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/NS_Generalattack/NS_Gislle_MotorShow_Sparke_Ga_01.NS_Gislle_MotorShow_Sparke_Ga_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            5.645283,
+            58.438938
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "R_Eye_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            6.9e-05,
+            -0.678944,
+            -2.621145
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -95.076904
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/NS_Giselle_Motorshow_Pipe_Fire_Ad_01.NS_Giselle_Motorshow_Pipe_Fire_Ad_01",
+          "SocketName": "R_Pipe_006_jnt",
+          "RelativeLoc": [
+            -0.901502,
+            0.405427,
+            -3.362257
+          ],
+          "RelativeRot": [
+            -44.092091,
+            -0.02199,
+            -0.034829
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/NS_Giselle_Motorshow_SnakeFire_Ad_02.NS_Giselle_Motorshow_SnakeFire_Ad_02",
+          "SocketName": "R_Snake_003_jnt",
+          "RelativeLoc": [
+            23.810699,
+            -7.640301,
+            25.87019
+          ],
+          "RelativeRot": [
+            -68.848549,
+            -97.162186,
+            80.245216
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/NS_Giselle_Motorshow_SnakeFire_Ad_02.NS_Giselle_Motorshow_SnakeFire_Ad_02",
+          "SocketName": "R_Snake_003_jnt",
+          "RelativeLoc": [
+            23.75379,
+            41.353008,
+            28.090149
+          ],
+          "RelativeRot": [
+            -70.493431,
+            63.745312,
+            -79.422493
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/NS_Giselle_Motorshow_Pedal_Wave_Ad_01.NS_Giselle_Motorshow_Pedal_Wave_Ad_01",
+          "SocketName": "M_AccessoryC_001_jnt",
+          "RelativeLoc": [
+            9.716175,
+            22.158176,
+            -0.002331
+          ],
+          "RelativeRot": [
+            0.002712,
+            -63.989655,
+            -179.997543
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/NS_Giselle_Motorshow_Fuel_Wave_Ad_01.NS_Giselle_Motorshow_Fuel_Wave_Ad_01",
+          "SocketName": "M_AccessoryD_001_jnt",
+          "RelativeLoc": [
+            -15.934417,
+            -8.005152,
+            0.228813
+          ],
+          "RelativeRot": [
+            0.000929,
+            0.001111,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Giselle/Ns_Advanced/NS_Giselle_Motorshow_Pipe_Fire_Ad_01.NS_Giselle_Motorshow_Pipe_Fire_Ad_01",
+          "SocketName": "L_Pipe_006_jnt",
+          "RelativeLoc": [
+            -0.245999,
+            0.402109,
+            3.774568
+          ],
+          "RelativeRot": [
+            -45.921993,
+            179.940369,
+            -179.974442
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_MotorShow_1.AM_Giselle_Lobby_MotorShow_1"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_MotorShow_2.AM_Giselle_Lobby_MotorShow_2"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_MotorShow_SpecialIdle.AM_Giselle_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Giselle.SFX_System_Character_Giselle"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -40.0,
+    24.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Giselle.T_Dynamic_Motor_Giselle",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Giselle.T_Dynamic_GachaMotor_S_Giselle"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -100.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -40.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Giselle_AllAttack_VFX.LS_Giselle_AllAttack_VFX"
+}

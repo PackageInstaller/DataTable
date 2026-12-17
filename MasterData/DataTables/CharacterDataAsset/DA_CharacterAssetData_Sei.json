@@ -1,0 +1,493 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 126,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Sei.BP_Sei_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Sei_Display.BP_Sei_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Sei_Display.BP_Sei_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        15.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -127.0,
+        0.0,
+        -142.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Sei_Display.BP_Sei_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        15.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -127.0,
+        0.0,
+        -142.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "Knife",
+      "Mesh": "/Game/SMG/Art/Character/Human/Sei/Weapon/SK_Sei_Weapon_01.SK_Sei_Weapon_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AS_Lobby_Nana_GotoWar_Head.AS_Lobby_Nana_GotoWar_Head",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AS_Lobby_Nana_GotoWar_Body_M.AS_Lobby_Nana_GotoWar_Body_M",
+      "AdditionalMeshAnim": {
+        "Card": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AS_Lobby_Nana_GotoWar_Card.AS_Lobby_Nana_GotoWar_Card"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AS_Lobby_Nana_GotoWar_Motor.AS_Lobby_Nana_GotoWar_Motor",
+      "NonMontageLoopCount": 1
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_01_Face.AS_Sei_Fire_01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_01_Cloth.AS_Sei_Fire_01_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_01_Weapon_01.AS_Sei_Fire_01_Weapon_01",
+        "Vehicle": "None"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_01_Face.AS_Sei_Fire_01_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_01_Cloth.AS_Sei_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_01_Weapon_01.AS_Sei_Fire_01_Weapon_01",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_01_T0X.AS_Sei_Fire_01_T0X"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_02_Face.AS_Sei_Fire_02_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_02_Cloth.AS_Sei_Fire_02_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_02_Weapon_01.AS_Sei_Fire_02_Weapon_01",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_02_T0X.AS_Sei_Fire_02_T0X"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_03_Face.AS_Sei_Fire_03_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_03_Cloth.AS_Sei_Fire_03_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_03_Weapon_01.AS_Sei_Fire_03_Weapon_01",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Fire_03_T0X.AS_Sei_Fire_03_T0X"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_1_Face.AS_Sei_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_1_Cloth.AS_Sei_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_1_Weapon_01.AS_Sei_Reload_1_Weapon_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_1_T0X.AS_Sei_Reload_1_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Face.AS_Sei_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Cloth.AS_Sei_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Weapon_01.AS_Sei_Reload_2_Weapon_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_T0X.AS_Sei_Reload_2_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Face.AS_Sei_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Cloth.AS_Sei_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Weapon_01.AS_Sei_Reload_2_Weapon_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_T0X.AS_Sei_Reload_2_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Face.AS_Sei_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Cloth.AS_Sei_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_Weapon_01.AS_Sei_Reload_2_Weapon_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Reload_2_T0X.AS_Sei_Reload_2_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AM_Sei_Dead_Sei_Face.AM_Sei_Dead_Sei_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AM_Sei_Dead_Sei_Cloth.AM_Sei_Dead_Sei_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AM_Sei_Dead_SK_T0X_Skin.AM_Sei_Dead_SK_T0X_Skin",
+        "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AM_Sei_Dead_Sei_Weapon_01.AM_Sei_Dead_Sei_Weapon_01"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitTwitch": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Hit_Face.AS_Sei_Hit_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_Hit_Cloth.AS_Sei_Hit_Cloth",
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_HitBackBig_Face.AS_Sei_HitBackBig_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_HitBackBig_Cloth.AS_Sei_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_HitBackBig_Weapon_01.AS_Sei_HitBackBig_Weapon_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_HitBackBig_T0X.AS_Sei_HitBackBig_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_HitBackBig_Face.AS_Sei_HitBackBig_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_HitBackBig_Cloth.AS_Sei_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_HitBackBig_Weapon_01.AS_Sei_HitBackBig_Weapon_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Sei/Animation/BattleWave/AS_Sei_HitBackBig_T0X.AS_Sei_HitBackBig_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Nana.LS_WaveEnd_HandKeyed_Sabbisu_Nana"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AS_Lobby_Nana_Formations_Head.AS_Lobby_Nana_Formations_Head",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AS_Lobby_Nana_Formations_Body_M.AS_Lobby_Nana_Formations_Body_M"
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/LS_Sei_Lobby_CharacterSelect.LS_Sei_Lobby_CharacterSelect"
+      },
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AM_Sei_Lobby_CharacterSelect_Cloth.AM_Sei_Lobby_CharacterSelect_Cloth",
+      "AdditionalMeshAnim": {
+        "Knife": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AS_Sei_Lobby_CharacterSelect_Weapon_01.AS_Sei_Lobby_CharacterSelect_Weapon_01"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_1_3_Sequence.LS_Nana_Lobby_Overview_1_3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_1_3.AM_Nana_Lobby_Overview_1_3"
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_3_2_Sequence.LS_Nana_Lobby_Overview_3_2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AS_Sei_Lobby_Overview_3_2_Cloth.AS_Sei_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Knife": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AS_Sei_Lobby_Overview_3_2_Weapon_01.AS_Sei_Lobby_Overview_3_2_Weapon_01"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_1_3_Sequence.LS_Nana_Lobby_Overview_1_3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_1_3.AM_Nana_Lobby_Overview_1_3"
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/LS_Sei_Lobby_Overview_1_2.LS_Sei_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AM_Sei_Lobby_Overview_1_2_Cloth.AM_Sei_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Knife": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AM_Sei_Lobby_Overview_1_2_Weapon_01.AM_Sei_Lobby_Overview_1_2_Weapon_01"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_1_4_Sequence.LS_Nana_Lobby_Overview_1_4_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_1_4_Face.AM_Nana_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_1_4.AM_Nana_Lobby_Overview_1_4"
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_3_1_Sequence.LS_Nana_Lobby_Overview_3_1_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_3_1_Face.AM_Nana_Lobby_Overview_3_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_3_1.AM_Nana_Lobby_Overview_3_1"
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/LS_Sei_Lobby_Overview_3_2.LS_Sei_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AM_Sei_Lobby_Overview_3_2_Cloth.AM_Sei_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Knife": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AM_Sei_Lobby_Overview_3_2_Weapon_01.AM_Sei_Lobby_Overview_3_2_Weapon_01"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/LS_Sei_Lobby_Overview_2_1.LS_Sei_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AM_Sei_Lobby_Overview_2_1_Cloth.AM_Sei_Lobby_Overview_2_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Knife": "/Game/SMG/Art/Character/Human/Sei/Animation/Lobby/AM_Sei_Lobby_Overview_2_1_Weapon_01.AM_Sei_Lobby_Overview_2_1_Weapon_01"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_2_3_Sequence.LS_Nana_Lobby_Overview_2_3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_2_3_Face.AM_Nana_Lobby_Overview_2_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_2_3.AM_Nana_Lobby_Overview_2_3"
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_1_Idle_Sequence.LS_Nana_Lobby_Overview_1_Idle_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AS_Lobby_Nana_Idle_01_Face.AS_Lobby_Nana_Idle_01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AS_Nana_Lobby_Overview_1_Idle_M.AS_Nana_Lobby_Overview_1_Idle_M"
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_2_1_Sequence.LS_Nana_Lobby_Overview_2_1_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_2_1_Face.AM_Nana_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_2_1.AM_Nana_Lobby_Overview_2_1"
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_1_3_Sequence.LS_Nana_Lobby_Overview_1_3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_1_3_Face.AM_Nana_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_1_3.AM_Nana_Lobby_Overview_1_3"
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/LS_Nana_Lobby_Overview_3_2_Sequence.LS_Nana_Lobby_Overview_3_2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_3_2_Face.AM_Nana_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Overview_3_2.AM_Nana_Lobby_Overview_3_2"
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Idle01_Face.AM_Nana_Lobby_Idle01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Idle01_Cloth.AM_Nana_Lobby_Idle01_Cloth",
+      "AdditionalMeshAnim": {
+        "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+      }
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        0.043453,
+        -0.003802,
+        0.995247,
+        0.087073
+      ],
+      "Translation": [
+        177.999237,
+        -25.999954,
+        122.0
+      ]
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/UltraSkill/LS_NanaNew_LevelCompleteAnim.LS_NanaNew_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Sei/Animation/GaCha/AS_Sei_Gacha_Start_Cloth.AS_Sei_Gacha_Start_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Sei/Animation/GaCha/AS_Sei_Gacha_Start_Motor.AS_Sei_Gacha_Start_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/SK_T01.SK_T01",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Sei/Animation/GaCha/LS_Sei_Gacha.LS_Sei_Gacha"
+    },
+    "GachaSceneType": "ESMGGachaSceneType::None"
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_List_Sei.T_Hud_Card_Chara_List_Sei",
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara/T_Dynamic_GachaChara_Nana.T_Dynamic_GachaChara_Nana",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Nana.T_Dynamic_GachaChara_S_Nana"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Sei.T_Dynamic_CharaList_Sei",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_SeiAsama.T_Hud_Bubble_Head_SeiAsama",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Nana_3.T_Dynamic_Chara_Loading_Nana_3",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Sei.T_Dynamic_CharaList_Sei",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Sei_930.T_Hud_Card_Chara_Big_Sei_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Nana.T_Dynamic_Skill_Base_Nana",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Nana.T_Dynamic_Skill_Passive_Nana",
+    "Card_Selected": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_Nana_Ready.T_Hud_Card_Chara_Nana_Ready",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Nana.T_Dynamic_CharaFav_Anecdote_Nana",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Nana_01.T_Dynamic_CharaFav_Anecdote_Nana_01",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Nana.T_Illustration_Chara_Body_Nana",
+      "RecordColor": [
+        0.216,
+        -0.02,
+        -0.36,
+        1.0
+      ],
+      "AchieveColor": [
+        0.105,
+        0.23,
+        0.425952,
+        1.06
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Nana.T_Illustration_Chara_Motor_Nana",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Tianping.T_Dynamic_Chara_Constellation_Tianping"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role17.T_Chara_Skin_Role17"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.135301,
+      0.285172,
+      0.960069,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.172571,
+      0.602431,
+      0.557192,
+      1.0
+    ]
+  },
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.742819,
+    -98.647789
+  ],
+  "OffsetLevelUpCamera": [
+    15.0,
+    0.0,
+    10.0
+  ],
+  "CharaFavLocation": [
+    -127.0,
+    0.0,
+    -142.0
+  ],
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/NANA/AS_Mini_NanaNew_gaoxing01_Loop_Face_Anim.AS_Mini_NanaNew_gaoxing01_Loop_Face_Anim"
+  },
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Nana_Gacha_Click"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop"
+}

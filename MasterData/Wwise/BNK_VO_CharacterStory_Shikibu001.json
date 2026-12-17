@@ -1,0 +1,892 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2052055114",
+        "@GUID": "{B1C7D143-D69F-4402-9912-9084D0AF9B15}",
+        "@Language": "SFX",
+        "@Hash": "3254426577",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\BNK_VO_CharacterStory_Shikibu001",
+        "ShortName": "BNK_VO_CharacterStory_Shikibu001",
+        "Path": "BNK_VO_CharacterStory_Shikibu001.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2838864757",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_001_ShikibuNPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_001_ShikibuNPC01",
+              "@GUID": "{EF61587E-06C6-4B31-9F7B-B251CC78C2DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1353967612",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_003_ShikibuNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_003_ShikibuNPC02",
+              "@GUID": "{476F5303-7EF3-49AA-BADD-5528ACF67409}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3607581565",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_007_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_007_Shikibu",
+              "@GUID": "{378EA92A-93E8-45E3-8A95-C2F3B141451E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2059043358",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_008_ShikibuNPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_008_ShikibuNPC01",
+              "@GUID": "{541A4F34-5A37-4EA2-B0D9-B132D66F56A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3472889859",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_009_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_009_Shikibu",
+              "@GUID": "{98ACE4FD-790F-4182-AE97-12BA5929F897}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1765041805",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_010_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_010_Shikibu",
+              "@GUID": "{E1CA6A25-42E2-4184-AB0F-008EDD4B9522}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3240248024",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_011_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_011_Shikibu",
+              "@GUID": "{AB1D79D8-7CE9-4E71-922C-B1518B046E02}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2592310671",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_012_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_012_Shikibu",
+              "@GUID": "{6DF7CBFB-8E15-4734-93F9-657B53DE030B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "656879418",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_013_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_013_Shikibu",
+              "@GUID": "{E4E05BE3-2B92-4151-8A6D-C788B24B8972}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "597756553",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_014_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_014_Shikibu",
+              "@GUID": "{A23BD9FE-BE94-48B7-AC65-BB2D7418DBD6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3296974692",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_015_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_015_Shikibu",
+              "@GUID": "{15F11B43-24DF-4397-9BA9-3283FE44BBB7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "272846859",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_016_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_016_Shikibu",
+              "@GUID": "{22B13C43-208A-423E-8AA0-1479217662D5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4288557314",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_017_ShikibuNPC05",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_017_ShikibuNPC05",
+              "@GUID": "{2C00556D-D361-41FA-BE15-2EAF8995B69B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4222830703",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_018_ShikibuNPC05",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_018_ShikibuNPC05",
+              "@GUID": "{5937C316-FE6B-440B-868F-02BDF9485E91}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "292263664",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_019_ShikibuNPC05",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_019_ShikibuNPC05",
+              "@GUID": "{66CED160-D04D-4912-9E92-98DFFDF146C1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3767308678",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_020_ShikibuNPC03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_020_ShikibuNPC03",
+              "@GUID": "{F07D7C2F-0C83-4CAD-B7A5-8B3F01BCDB29}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "245609913",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_021_ShikibuNPC03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_021_ShikibuNPC03",
+              "@GUID": "{3111D9BB-B261-4B79-A84E-CB5A9509659F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4289098898",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_022_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_022_Shikibu",
+              "@GUID": "{C6A114CF-732D-4EDB-976E-68C28F13638F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1115371731",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_023_ShikibuNPC03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_023_ShikibuNPC03",
+              "@GUID": "{EC60D373-7D24-48EB-BB07-8578A549D298}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2098479234",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_024_ShikibuNPC03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_024_ShikibuNPC03",
+              "@GUID": "{7ECC1459-87E6-4EC1-A130-66A9BD7172F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2002341953",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_025_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_025_Shikibu",
+              "@GUID": "{50ECA894-EB70-4380-AAEC-E8CBFEC3E225}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "13933945",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_026_ShikibuNPC06",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_026_ShikibuNPC06",
+              "@GUID": "{0A5966D1-F4FF-42BF-95D1-0416EF1B6E4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2818984088",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_027_ShikibuNPC04",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_027_ShikibuNPC04",
+              "@GUID": "{793F4446-C87E-4B2D-997B-89F0C41D0667}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "124442425",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_028_ShikibuNPC04",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_028_ShikibuNPC04",
+              "@GUID": "{151CA3FC-43A5-4E95-BEE0-19B00B581A17}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3806245725",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_029_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_029_Shikibu",
+              "@GUID": "{414741CB-A799-4B15-8CAC-5FEE38794DD7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "52724823",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_030_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_030_Shikibu",
+              "@GUID": "{FFA2DA68-1B86-4774-B87C-8A65D2D6D1A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2614713442",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_031_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_031_Shikibu",
+              "@GUID": "{4EFA93F7-C88A-492B-8CD5-097239B0F483}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "901124757",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_032_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_032_Shikibu",
+              "@GUID": "{36556025-E775-4A6D-A95B-CC42C74246E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3846944672",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_033_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_033_Shikibu",
+              "@GUID": "{3D26E40C-A964-48F1-A715-03092CFA9DA6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "226226766",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_035_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_035_Shikibu",
+              "@GUID": "{9C4B5B88-7490-4915-8BA7-F16EA18EC6A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "251598609",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_036_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_036_Shikibu",
+              "@GUID": "{990EC23B-C601-41F5-9B38-87CB977BA2C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3050972556",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_037_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_037_Shikibu",
+              "@GUID": "{251F8B1B-42B0-4C96-B980-66DB64D3AE0D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2324726718",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_038_ShikibuNPC06",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_038_ShikibuNPC06",
+              "@GUID": "{0E71A7E1-90CC-4E59-B9F8-2524759CDA44}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "524235087",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_039_ShikibuNPC04",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_039_ShikibuNPC04",
+              "@GUID": "{3D425EC4-4016-400D-B9CE-9E4CE48A3A60}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1142249103",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_040_ShikibuNPC04",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_040_ShikibuNPC04",
+              "@GUID": "{9CF2F9E2-381F-4433-A89A-969940AA5725}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4031234556",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_041_ShikibuNPC04",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_041_ShikibuNPC04",
+              "@GUID": "{08CBB5D2-D764-4C99-80EC-C5819D0D226F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3554126926",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_042_ShikibuNPC03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_042_ShikibuNPC03",
+              "@GUID": "{6548D67E-210C-4AEE-AE36-57E74273A708}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "628879021",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_043_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_043_Shikibu",
+              "@GUID": "{AECCFC75-323C-409F-BA9F-04299FE8A9B6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1212272710",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_044_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_044_Shikibu",
+              "@GUID": "{AE169DB0-1D19-4065-A878-452B924B80D8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "595093163",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_045_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_045_Shikibu",
+              "@GUID": "{9117A1A6-9668-4270-A340-8ED94E2EF347}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "203323852",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_046_ShikibuNPC05",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_046_ShikibuNPC05",
+              "@GUID": "{7CB54486-56A4-4F16-B730-5346880B2FCE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1650816937",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_047_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_047_Shikibu",
+              "@GUID": "{FC1386AA-14BE-46AA-BC44-B0B78D309B8F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3631671478",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_048_ShikibuNPC05",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_048_ShikibuNPC05",
+              "@GUID": "{369D3D9D-95EC-4FAE-A926-FF805E6BF001}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "123657879",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_049_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_049_Shikibu",
+              "@GUID": "{D577771A-13C2-4715-8F52-144F8D569AA7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2406962545",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_050_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_050_Shikibu",
+              "@GUID": "{8F396B3F-9308-4C1D-ADB5-58EE2A638F37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2358158572",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_051_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_051_Shikibu",
+              "@GUID": "{396DBBE8-4C15-442D-9D8E-254A99650D83}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3356814995",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_052_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_052_Shikibu",
+              "@GUID": "{50DE616F-EE5B-4703-8BAE-5F68B7A813F2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1733382190",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_053_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_053_Shikibu",
+              "@GUID": "{F4C2C44A-F315-4FC7-A358-94456F48D2F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1640467701",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_054_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_054_Shikibu",
+              "@GUID": "{E073E97F-CE60-4D8B-9B6F-D547B9628C80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "987495936",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_055_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_055_Shikibu",
+              "@GUID": "{4C193FFF-59F8-4771-8543-38091F76A422}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2166511799",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_056_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_056_Shikibu",
+              "@GUID": "{39A41AA6-552C-40D5-9573-BE822CA32DF8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2255096898",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_057_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_057_Shikibu",
+              "@GUID": "{522A24F5-A035-4E70-B2EF-02E1302CB695}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4133452873",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_058_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_058_Shikibu",
+              "@GUID": "{DA1DA34C-B10A-45A5-9373-98515D2D2364}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2045169444",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_059_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_059_Shikibu",
+              "@GUID": "{FF710450-D221-499D-8B4B-B5D9E18A14AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2926406756",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_060_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_060_Shikibu",
+              "@GUID": "{430BF873-FDDB-4A1B-8A4D-79731CB080F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "227188617",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_061_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_061_Shikibu",
+              "@GUID": "{8F3F215E-A88F-4F80-9C2F-F35A8AA85DE4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2677851430",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_062_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_062_Shikibu",
+              "@GUID": "{39B3CBBD-BB85-4B85-8194-05C90BD2DF4A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4197246219",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_063_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_063_Shikibu",
+              "@GUID": "{B747807F-C6D9-4895-BF49-9C210ED47563}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2869680088",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_064_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_064_Shikibu",
+              "@GUID": "{C2F595FF-2EF3-43B8-9B60-3158A06797D7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2221742735",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_067_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_067_Shikibu",
+              "@GUID": "{994A9D10-4033-4275-B913-7D25A8CE3C38}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "267035180",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_068_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_068_Shikibu",
+              "@GUID": "{7DF837D0-99B4-4C4B-93AB-F2C1C9B3ADDF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2822062257",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_069_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_069_Shikibu",
+              "@GUID": "{860EF0B8-5132-4664-9203-A8F131C71C2A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3834202587",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_070_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_070_Shikibu",
+              "@GUID": "{4023299C-EB84-4CD1-8585-D34FEF1ED467}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "328295286",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_071_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_071_Shikibu",
+              "@GUID": "{97E2A962-856A-46ED-8E15-E36E437C0ED4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1168796953",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_072_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_072_Shikibu",
+              "@GUID": "{8384168E-E6EA-4BDB-9E87-B94C0CE2911C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3213749149",
+              "@Name": "Play_VO_CharacterStory_Shikibu001_076_Shikibu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\Play_VO_CharacterStory_Shikibu001_076_Shikibu",
+              "@GUID": "{B9F3C600-E2C2-495D-B10E-374EC8A0CC9B}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3412978132",
+              "@Name": "VO_CharacterStory_Shikibu001_001_ShikibuNPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_001_ShikibuNPC01\\VO_CharacterStory_Shikibu001_001_ShikibuNPC01",
+              "@GUID": "{54BA655A-CA9E-477B-994D-82E7B54D7D70}"
+            },
+            {
+              "@Id": "1606147313",
+              "@Name": "VO_CharacterStory_Shikibu001_003_ShikibuNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_003_ShikibuNPC02\\VO_CharacterStory_Shikibu001_003_ShikibuNPC02",
+              "@GUID": "{5273178A-66B8-453E-A418-FDC4A574E1E0}"
+            },
+            {
+              "@Id": "1794602190",
+              "@Name": "VO_CharacterStory_Shikibu001_007_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_007_Shikibu\\VO_CharacterStory_Shikibu001_007_Shikibu",
+              "@GUID": "{57CBA2B5-28AC-4C13-A524-07E7F9C56710}"
+            },
+            {
+              "@Id": "3797019331",
+              "@Name": "VO_CharacterStory_Shikibu001_008_ShikibuNPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_008_ShikibuNPC01\\VO_CharacterStory_Shikibu001_008_ShikibuNPC01",
+              "@GUID": "{8D4688F2-E560-4E47-B124-E675C58B2624}"
+            },
+            {
+              "@Id": "1469386552",
+              "@Name": "VO_CharacterStory_Shikibu001_009_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_009_Shikibu\\VO_CharacterStory_Shikibu001_009_Shikibu",
+              "@GUID": "{C15C525A-E008-4093-8E13-444DCC7CB331}"
+            },
+            {
+              "@Id": "670138878",
+              "@Name": "VO_CharacterStory_Shikibu001_010_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_010_Shikibu\\VO_CharacterStory_Shikibu001_010_Shikibu",
+              "@GUID": "{B817EE58-F5D2-40AA-9BB0-61781ECD7EAF}"
+            },
+            {
+              "@Id": "2826469987",
+              "@Name": "VO_CharacterStory_Shikibu001_011_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_011_Shikibu\\VO_CharacterStory_Shikibu001_011_Shikibu",
+              "@GUID": "{4095C31B-C8F9-40C6-9CB2-96C79524269D}"
+            },
+            {
+              "@Id": "452659772",
+              "@Name": "VO_CharacterStory_Shikibu001_012_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_012_Shikibu\\VO_CharacterStory_Shikibu001_012_Shikibu",
+              "@GUID": "{9EC301B8-3926-4D4B-814B-4E31581EA7D9}"
+            },
+            {
+              "@Id": "3570717377",
+              "@Name": "VO_CharacterStory_Shikibu001_013_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_013_Shikibu\\VO_CharacterStory_Shikibu001_013_Shikibu",
+              "@GUID": "{0F16E4B2-71FA-4C84-805F-CDA4011F57E3}"
+            },
+            {
+              "@Id": "1562507026",
+              "@Name": "VO_CharacterStory_Shikibu001_014_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_014_Shikibu\\VO_CharacterStory_Shikibu001_014_Shikibu",
+              "@GUID": "{7D3DF5DD-0844-4CC0-9F80-DF2C3C42692F}"
+            },
+            {
+              "@Id": "2015378119",
+              "@Name": "VO_CharacterStory_Shikibu001_015_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_015_Shikibu\\VO_CharacterStory_Shikibu001_015_Shikibu",
+              "@GUID": "{5EA46C30-8D80-4E79-AA31-3A3DACC37F4A}"
+            },
+            {
+              "@Id": "775553616",
+              "@Name": "VO_CharacterStory_Shikibu001_016_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_016_Shikibu\\VO_CharacterStory_Shikibu001_016_Shikibu",
+              "@GUID": "{F49947F7-2CAE-4E47-8E17-9F6E17B38090}"
+            },
+            {
+              "@Id": "2791939391",
+              "@Name": "VO_CharacterStory_Shikibu001_017_ShikibuNPC05",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_017_ShikibuNPC05\\VO_CharacterStory_Shikibu001_017_ShikibuNPC05",
+              "@GUID": "{DD5586C1-C272-4381-9273-2461E2C1CF2A}"
+            },
+            {
+              "@Id": "2906106066",
+              "@Name": "VO_CharacterStory_Shikibu001_018_ShikibuNPC05",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_018_ShikibuNPC05\\VO_CharacterStory_Shikibu001_018_ShikibuNPC05",
+              "@GUID": "{C35F4E95-4A82-4971-8DF2-A0C34E1358CD}"
+            },
+            {
+              "@Id": "1861316561",
+              "@Name": "VO_CharacterStory_Shikibu001_019_ShikibuNPC05",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_019_ShikibuNPC05\\VO_CharacterStory_Shikibu001_019_ShikibuNPC05",
+              "@GUID": "{E4137BC7-4581-4FA5-B31C-156A72E64D47}"
+            },
+            {
+              "@Id": "828713675",
+              "@Name": "VO_CharacterStory_Shikibu001_020_ShikibuNPC03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_020_ShikibuNPC03\\VO_CharacterStory_Shikibu001_020_ShikibuNPC03",
+              "@GUID": "{F92B9326-B0E7-4CBB-B1C1-CDD9954DA9E1}"
+            },
+            {
+              "@Id": "1937276184",
+              "@Name": "VO_CharacterStory_Shikibu001_021_ShikibuNPC03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_021_ShikibuNPC03\\VO_CharacterStory_Shikibu001_021_ShikibuNPC03",
+              "@GUID": "{B11B8B72-6DE1-449D-94AA-36B516239197}"
+            },
+            {
+              "@Id": "3401833533",
+              "@Name": "VO_CharacterStory_Shikibu001_022_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_022_Shikibu\\VO_CharacterStory_Shikibu001_022_Shikibu",
+              "@GUID": "{C08D66DC-5C5C-4AE7-B695-43FA3CA9B485}"
+            },
+            {
+              "@Id": "743882910",
+              "@Name": "VO_CharacterStory_Shikibu001_023_ShikibuNPC03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_023_ShikibuNPC03\\VO_CharacterStory_Shikibu001_023_ShikibuNPC03",
+              "@GUID": "{AB1A7B9E-8E4A-40AA-B9FA-FF98487BEC2C}"
+            },
+            {
+              "@Id": "1839043895",
+              "@Name": "VO_CharacterStory_Shikibu001_024_ShikibuNPC03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_024_ShikibuNPC03\\VO_CharacterStory_Shikibu001_024_ShikibuNPC03",
+              "@GUID": "{472964FA-7593-4831-A22E-AC3182DFC7A2}"
+            },
+            {
+              "@Id": "3337716246",
+              "@Name": "VO_CharacterStory_Shikibu001_025_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_025_Shikibu\\VO_CharacterStory_Shikibu001_025_Shikibu",
+              "@GUID": "{C63BCF12-EC54-4B6C-B0B8-71855E0E8F84}"
+            },
+            {
+              "@Id": "1261569976",
+              "@Name": "VO_CharacterStory_Shikibu001_026_ShikibuNPC06",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_026_ShikibuNPC06\\VO_CharacterStory_Shikibu001_026_ShikibuNPC06",
+              "@GUID": "{652A54B7-7D6A-4B87-9F63-6B386335989D}"
+            },
+            {
+              "@Id": "4193845853",
+              "@Name": "VO_CharacterStory_Shikibu001_027_ShikibuNPC04",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_027_ShikibuNPC04\\VO_CharacterStory_Shikibu001_027_ShikibuNPC04",
+              "@GUID": "{A902F537-1E78-4E73-9803-1C9196763449}"
+            },
+            {
+              "@Id": "674380468",
+              "@Name": "VO_CharacterStory_Shikibu001_028_ShikibuNPC04",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_028_ShikibuNPC04\\VO_CharacterStory_Shikibu001_028_ShikibuNPC04",
+              "@GUID": "{9946E819-3194-429B-A3B4-BEEB3684BAE5}"
+            },
+            {
+              "@Id": "2017914994",
+              "@Name": "VO_CharacterStory_Shikibu001_029_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_029_Shikibu\\VO_CharacterStory_Shikibu001_029_Shikibu",
+              "@GUID": "{3B7696B1-1C83-4898-B70B-6C068F342FC7}"
+            },
+            {
+              "@Id": "119823992",
+              "@Name": "VO_CharacterStory_Shikibu001_030_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_030_Shikibu\\VO_CharacterStory_Shikibu001_030_Shikibu",
+              "@GUID": "{CB3FF61F-B7EA-4F31-9236-F44656F2B227}"
+            },
+            {
+              "@Id": "2197254445",
+              "@Name": "VO_CharacterStory_Shikibu001_031_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_031_Shikibu\\VO_CharacterStory_Shikibu001_031_Shikibu",
+              "@GUID": "{0358A889-2C7B-4E25-9DFE-83D6BF3D2727}"
+            },
+            {
+              "@Id": "1115344218",
+              "@Name": "VO_CharacterStory_Shikibu001_032_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_032_Shikibu\\VO_CharacterStory_Shikibu001_032_Shikibu",
+              "@GUID": "{CB44F491-19D0-4D9C-923A-6567A86570D6}"
+            },
+            {
+              "@Id": "2732902319",
+              "@Name": "VO_CharacterStory_Shikibu001_033_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_033_Shikibu\\VO_CharacterStory_Shikibu001_033_Shikibu",
+              "@GUID": "{70220BAD-88DA-4002-BD46-2B64A90102F8}"
+            },
+            {
+              "@Id": "3219192361",
+              "@Name": "VO_CharacterStory_Shikibu001_035_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_035_Shikibu\\VO_CharacterStory_Shikibu001_035_Shikibu",
+              "@GUID": "{AD3511A1-3F43-41F3-8CB7-6F4CF3A0217C}"
+            },
+            {
+              "@Id": "2780648134",
+              "@Name": "VO_CharacterStory_Shikibu001_036_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_036_Shikibu\\VO_CharacterStory_Shikibu001_036_Shikibu",
+              "@GUID": "{D541BC59-8CC6-4D97-9CFF-2881F7B31DA1}"
+            },
+            {
+              "@Id": "2163468587",
+              "@Name": "VO_CharacterStory_Shikibu001_037_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_037_Shikibu\\VO_CharacterStory_Shikibu001_037_Shikibu",
+              "@GUID": "{551F8D9A-A07F-4872-82E5-F78E9A8BA507}"
+            },
+            {
+              "@Id": "195276819",
+              "@Name": "VO_CharacterStory_Shikibu001_038_ShikibuNPC06",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_038_ShikibuNPC06\\VO_CharacterStory_Shikibu001_038_ShikibuNPC06",
+              "@GUID": "{C8982959-071B-4943-AF91-216D339C8E1B}"
+            },
+            {
+              "@Id": "3843504398",
+              "@Name": "VO_CharacterStory_Shikibu001_039_ShikibuNPC04",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_039_ShikibuNPC04\\VO_CharacterStory_Shikibu001_039_ShikibuNPC04",
+              "@GUID": "{0E6E4FC7-FE47-4AC1-8117-4A0EE2EAC282}"
+            },
+            {
+              "@Id": "3039928474",
+              "@Name": "VO_CharacterStory_Shikibu001_040_ShikibuNPC04",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_040_ShikibuNPC04\\VO_CharacterStory_Shikibu001_040_ShikibuNPC04",
+              "@GUID": "{6FB39178-B1ED-447E-89A5-45CC8BEBA77C}"
+            },
+            {
+              "@Id": "2962658621",
+              "@Name": "VO_CharacterStory_Shikibu001_041_ShikibuNPC04",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_041_ShikibuNPC04\\VO_CharacterStory_Shikibu001_041_ShikibuNPC04",
+              "@GUID": "{4748FA41-F755-496B-A604-5D11CE432CCB}"
+            },
+            {
+              "@Id": "3299959831",
+              "@Name": "VO_CharacterStory_Shikibu001_042_ShikibuNPC03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_042_ShikibuNPC03\\VO_CharacterStory_Shikibu001_042_ShikibuNPC03",
+              "@GUID": "{AAD641DA-76B4-4556-B487-25A30A31DE95}"
+            },
+            {
+              "@Id": "1896670710",
+              "@Name": "VO_CharacterStory_Shikibu001_043_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_043_Shikibu\\VO_CharacterStory_Shikibu001_043_Shikibu",
+              "@GUID": "{5090C0A9-A785-4680-896A-DE8B9DE5F17D}"
+            },
+            {
+              "@Id": "487157277",
+              "@Name": "VO_CharacterStory_Shikibu001_044_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_044_Shikibu\\VO_CharacterStory_Shikibu001_044_Shikibu",
+              "@GUID": "{6E14DB4F-2617-4BB6-B9EF-648210BE3788}"
+            },
+            {
+              "@Id": "2763669800",
+              "@Name": "VO_CharacterStory_Shikibu001_045_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_045_Shikibu\\VO_CharacterStory_Shikibu001_045_Shikibu",
+              "@GUID": "{F8208B1F-06AF-4FAD-9591-C9D6ADD3693B}"
+            },
+            {
+              "@Id": "1757355309",
+              "@Name": "VO_CharacterStory_Shikibu001_046_ShikibuNPC05",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_046_ShikibuNPC05\\VO_CharacterStory_Shikibu001_046_ShikibuNPC05",
+              "@GUID": "{4DC64713-30FB-45B7-9FDC-9C30FB59B2DD}"
+            },
+            {
+              "@Id": "180301194",
+              "@Name": "VO_CharacterStory_Shikibu001_047_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_047_Shikibu\\VO_CharacterStory_Shikibu001_047_Shikibu",
+              "@GUID": "{60169950-730E-4154-8DBA-5A156EA95318}"
+            },
+            {
+              "@Id": "413267011",
+              "@Name": "VO_CharacterStory_Shikibu001_048_ShikibuNPC05",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_048_ShikibuNPC05\\VO_CharacterStory_Shikibu001_048_ShikibuNPC05",
+              "@GUID": "{E48143FA-2DD0-4396-ADF2-0006774CCBCC}"
+            },
+            {
+              "@Id": "523593084",
+              "@Name": "VO_CharacterStory_Shikibu001_049_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_049_Shikibu\\VO_CharacterStory_Shikibu001_049_Shikibu",
+              "@GUID": "{12506DD4-2077-46B2-AE2D-416602EE90C0}"
+            },
+            {
+              "@Id": "2432229634",
+              "@Name": "VO_CharacterStory_Shikibu001_050_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_050_Shikibu\\VO_CharacterStory_Shikibu001_050_Shikibu",
+              "@GUID": "{4F3B8DEF-BC5C-4B88-B357-AA106D5C59C8}"
+            },
+            {
+              "@Id": "3873690743",
+              "@Name": "VO_CharacterStory_Shikibu001_051_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_051_Shikibu\\VO_CharacterStory_Shikibu001_051_Shikibu",
+              "@GUID": "{91401F69-68AF-4A7D-B2BF-F612F122E720}"
+            },
+            {
+              "@Id": "4115170752",
+              "@Name": "VO_CharacterStory_Shikibu001_052_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_052_Shikibu\\VO_CharacterStory_Shikibu001_052_Shikibu",
+              "@GUID": "{1F263A8C-E45A-490C-8EEA-9A058413C0C8}"
+            },
+            {
+              "@Id": "749574581",
+              "@Name": "VO_CharacterStory_Shikibu001_053_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_053_Shikibu\\VO_CharacterStory_Shikibu001_053_Shikibu",
+              "@GUID": "{CB79E731-F31D-4001-80C1-8B5B9034834E}"
+            },
+            {
+              "@Id": "842489326",
+              "@Name": "VO_CharacterStory_Shikibu001_054_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_054_Shikibu\\VO_CharacterStory_Shikibu001_054_Shikibu",
+              "@GUID": "{28139129-7A29-46B2-B32E-711B1BB58299}"
+            },
+            {
+              "@Id": "1401807187",
+              "@Name": "VO_CharacterStory_Shikibu001_055_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_055_Shikibu\\VO_CharacterStory_Shikibu001_055_Shikibu",
+              "@GUID": "{E2A27C34-E469-438F-9A3D-7ABB621A36A1}"
+            },
+            {
+              "@Id": "1835410604",
+              "@Name": "VO_CharacterStory_Shikibu001_056_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_056_Shikibu\\VO_CharacterStory_Shikibu001_056_Shikibu",
+              "@GUID": "{FF789026-B239-49C3-BD72-4E56B732B493}"
+            },
+            {
+              "@Id": "95470385",
+              "@Name": "VO_CharacterStory_Shikibu001_057_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_057_Shikibu\\VO_CharacterStory_Shikibu001_057_Shikibu",
+              "@GUID": "{D7D16C56-DAD4-4F8D-B4C5-B2F581379E02}"
+            },
+            {
+              "@Id": "1854686906",
+              "@Name": "VO_CharacterStory_Shikibu001_058_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_058_Shikibu\\VO_CharacterStory_Shikibu001_058_Shikibu",
+              "@GUID": "{BBD6881B-1121-4606-B5B0-0860D4959064}"
+            },
+            {
+              "@Id": "3790118159",
+              "@Name": "VO_CharacterStory_Shikibu001_059_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_059_Shikibu\\VO_CharacterStory_Shikibu001_059_Shikibu",
+              "@GUID": "{81BA6F0D-A49B-4FD8-8E1F-5CF93B1B5E3E}"
+            },
+            {
+              "@Id": "375730051",
+              "@Name": "VO_CharacterStory_Shikibu001_060_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_060_Shikibu\\VO_CharacterStory_Shikibu001_060_Shikibu",
+              "@GUID": "{C9341204-B0B2-4754-9AD6-4C70E4D5481B}"
+            },
+            {
+              "@Id": "392527518",
+              "@Name": "VO_CharacterStory_Shikibu001_061_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_061_Shikibu\\VO_CharacterStory_Shikibu001_061_Shikibu",
+              "@GUID": "{41F05455-26EA-481B-8923-5A2726EDAB4F}"
+            },
+            {
+              "@Id": "403796065",
+              "@Name": "VO_CharacterStory_Shikibu001_062_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_062_Shikibu\\VO_CharacterStory_Shikibu001_062_Shikibu",
+              "@GUID": "{3DBD9BE3-8F05-45C2-88CB-CCF4DEBB151E}"
+            },
+            {
+              "@Id": "1564714332",
+              "@Name": "VO_CharacterStory_Shikibu001_063_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_063_Shikibu\\VO_CharacterStory_Shikibu001_063_Shikibu",
+              "@GUID": "{AB5A30C2-9A3D-48E6-BE2B-8DCD8C238FC7}"
+            },
+            {
+              "@Id": "4294220775",
+              "@Name": "VO_CharacterStory_Shikibu001_064_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_064_Shikibu\\VO_CharacterStory_Shikibu001_064_Shikibu",
+              "@GUID": "{54E02006-FB21-4A14-9A85-1AACD739376E}"
+            },
+            {
+              "@Id": "1877347440",
+              "@Name": "VO_CharacterStory_Shikibu001_067_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_067_Shikibu\\VO_CharacterStory_Shikibu001_067_Shikibu",
+              "@GUID": "{4356B085-C51D-4DB6-B899-26B7FFC837E5}"
+            },
+            {
+              "@Id": "4228993979",
+              "@Name": "VO_CharacterStory_Shikibu001_068_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_068_Shikibu\\VO_CharacterStory_Shikibu001_068_Shikibu",
+              "@GUID": "{6027679A-89D7-4EDE-A4D6-729CAB56F536}"
+            },
+            {
+              "@Id": "3362249430",
+              "@Name": "VO_CharacterStory_Shikibu001_069_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_069_Shikibu\\VO_CharacterStory_Shikibu001_069_Shikibu",
+              "@GUID": "{921A8169-3671-4E39-A72B-82780C7F6819}"
+            },
+            {
+              "@Id": "4248780044",
+              "@Name": "VO_CharacterStory_Shikibu001_070_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_070_Shikibu\\VO_CharacterStory_Shikibu001_070_Shikibu",
+              "@GUID": "{565CD1E5-F79F-4077-9326-7D3B1EBEC4FA}"
+            },
+            {
+              "@Id": "1449406097",
+              "@Name": "VO_CharacterStory_Shikibu001_071_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_071_Shikibu\\VO_CharacterStory_Shikibu001_071_Shikibu",
+              "@GUID": "{A794551F-FD59-44EA-80A2-B5A325A1A424}"
+            },
+            {
+              "@Id": "1424034254",
+              "@Name": "VO_CharacterStory_Shikibu001_072_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_072_Shikibu\\VO_CharacterStory_Shikibu001_072_Shikibu",
+              "@GUID": "{2670C411-5C48-4EF2-B9D6-E12526CF5159}"
+            },
+            {
+              "@Id": "3812520930",
+              "@Name": "VO_CharacterStory_Shikibu001_076_Shikibu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001\\VO_CharacterStory_Shikibu001_076_Shikibu\\VO_CharacterStory_Shikibu001_076_Shikibu",
+              "@GUID": "{8E0B6A34-CFBF-4430-A6A4-E78D4255992A}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

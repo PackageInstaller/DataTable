@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4204016166",
+        "@GUID": "{1F19E825-E006-428F-8E80-1F7B679241E3}",
+        "@Language": "SFX",
+        "@Hash": "2586606392",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\BNK_VO_Character_Nana_Bark",
+        "ShortName": "BNK_VO_Character_Nana_Bark",
+        "Path": "BNK_VO_Character_Nana_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3244503315",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Afraid",
+              "@GUID": "{E035CE7D-5429-4579-B22D-593DB5130A6A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3485559132",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Aggrieved_A",
+              "@GUID": "{1F4990CB-782E-4D14-9DFF-3CB916CFD1D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3485559135",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Aggrieved_B",
+              "@GUID": "{A4CA728D-580D-42B9-AE86-63D4F84A4749}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3485559134",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Aggrieved_C",
+              "@GUID": "{63337F5D-AC20-41F7-AFF8-E4FA82728031}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3835432482",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Agree",
+              "@GUID": "{43ADF363-73ED-4D00-8B7F-30537F7AC174}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2483307586",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Amaze",
+              "@GUID": "{C44A1174-B7D3-46D1-951F-C805099D5CCE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3480315349",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Angry",
+              "@GUID": "{8F0FB4D9-9CB6-4901-BA9B-384F92DA031E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1355094580",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Cough",
+              "@GUID": "{0A6731A8-4504-4D47-83EC-61AABA842953}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "389097166",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Disagree",
+              "@GUID": "{796EB0F4-B10D-4A56-9DB6-68D8538773B6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "103140442",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Disdain",
+              "@GUID": "{65AFD654-DB7A-46AD-A462-2D275E630A07}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "599023976",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Doubt",
+              "@GUID": "{D7ADB39C-8241-4A82-9D66-1606AB0DFC95}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4187105729",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Embarrassed",
+              "@GUID": "{7635746F-93B3-4139-8708-AD5F2E9CA98D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2253205891",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Exclaim",
+              "@GUID": "{4F968542-C435-40BF-9850-527EB7FB28A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "312722115",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Force_A",
+              "@GUID": "{B76CBEAF-E9EA-47EE-B883-F4412FFFF088}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "312722112",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Force_B",
+              "@GUID": "{E97BDF49-42F5-4E98-9552-FC6815ECC225}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "312722113",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Force_C",
+              "@GUID": "{7FAAC5EA-0E21-494E-A67F-7B2B28FD168C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1444238133",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Happy1",
+              "@GUID": "{383BE05B-FBF6-455F-BF35-3DA0FD3D183B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1444238134",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Happy2",
+              "@GUID": "{8D3B766F-E53B-4A8C-8ED6-0EBF1B0CA76B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1444238135",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Happy3",
+              "@GUID": "{72F7DF25-4746-4508-A2E3-C79BB29E3D94}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4292367499",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Hesitate",
+              "@GUID": "{E2791A4A-CB7A-4A3F-80CE-092AEEBC6F91}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2868651589",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Hit_A",
+              "@GUID": "{66FBAD8A-E88A-44B0-8D5A-E9A27DACED4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2868651590",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Hit_B",
+              "@GUID": "{27A37146-F269-4568-B44A-23D693B5ED93}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2868651591",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Hit_C",
+              "@GUID": "{ADE125A0-3002-4D41-94E6-A6B15A6302AA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3037684149",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Perfunctory",
+              "@GUID": "{380146E3-04D9-432D-8553-E4C7C25F680E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "982688476",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Relax_A",
+              "@GUID": "{F3C9B373-1C9D-4BF7-8ED0-1C86E19804E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "982688479",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Relax_B",
+              "@GUID": "{83A33FD6-1DD2-4233-944F-546269824D66}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "982688478",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Relax_C",
+              "@GUID": "{1560AE69-A923-4733-95F6-C91FC58D1DC4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "828473442",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Sad",
+              "@GUID": "{05254EDD-A746-4A03-82D5-790A584049C5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1364461014",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Scare",
+              "@GUID": "{C84D92B1-FB2A-49E5-92E9-484C65C69106}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "979471944",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Shy",
+              "@GUID": "{F3B48776-0389-4A44-B541-0C0BFA7DED75}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1301343125",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Sign",
+              "@GUID": "{AD075317-0774-4C81-BB9A-029C9BD1B2EF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "941128375",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Surprise_A",
+              "@GUID": "{79D3FB6A-96BA-4A73-B881-7B5132877168}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "941128372",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Surprise_B",
+              "@GUID": "{C2521596-05B8-4835-AC00-9A872765ECAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "941128373",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Surprise_C",
+              "@GUID": "{512AD655-6FE9-456D-BA20-6D2CC2A7DD12}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4155749802",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Think",
+              "@GUID": "{E546BC52-2496-4DCB-99F2-FDC629CDC043}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3085995409",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Worry_A",
+              "@GUID": "{26CC8A4A-A423-401B-A2F5-6E584BFC3F46}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3085995410",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Worry_B",
+              "@GUID": "{C08939D2-4E20-4974-96A3-E093E3348680}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3085995411",
+              "@Name": "Play_VO_Character_Nana_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Nana_Bark\\Play_VO_Character_Nana_Bark_Mood_Worry_C",
+              "@GUID": "{539D13EA-3E6F-4BDF-B5C3-CCB9CB67B64D}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1846081924",
+              "@Name": "VO_Character_Nana_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Afraid\\VO_Character_Nana_Bark_Mood_Afraid",
+              "@GUID": "{0C50EB88-AA26-45BB-9E6C-FE18256460D5}"
+            },
+            {
+              "@Id": "3968862317",
+              "@Name": "VO_Character_Nana_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Aggrieved_A\\VO_Character_Nana_Bark_Mood_Aggrieved_A",
+              "@GUID": "{BA9D51C6-382A-4CB0-8163-AFC68910B44D}"
+            },
+            {
+              "@Id": "3968862318",
+              "@Name": "VO_Character_Nana_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Aggrieved_B\\VO_Character_Nana_Bark_Mood_Aggrieved_B",
+              "@GUID": "{B75FCF3A-B6E7-44DE-A226-69A382228463}"
+            },
+            {
+              "@Id": "3968862319",
+              "@Name": "VO_Character_Nana_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Aggrieved_C\\VO_Character_Nana_Bark_Mood_Aggrieved_C",
+              "@GUID": "{9D0B028A-6A1C-4053-8765-9303146E1A18}"
+            },
+            {
+              "@Id": "115148603",
+              "@Name": "VO_Character_Nana_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Agree\\VO_Character_Nana_Bark_Mood_Agree",
+              "@GUID": "{C7F774BB-4EE3-48A3-A5E0-5AC963F9BBC9}"
+            },
+            {
+              "@Id": "2186173975",
+              "@Name": "VO_Character_Nana_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Amaze\\VO_Character_Nana_Bark_Mood_Amaze",
+              "@GUID": "{C955F119-9B89-4B5E-AB26-5922D8C541E2}"
+            },
+            {
+              "@Id": "785915056",
+              "@Name": "VO_Character_Nana_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Angry\\VO_Character_Nana_Bark_Mood_Angry",
+              "@GUID": "{F1EB53AC-C5CA-48C8-8767-5458CD96ABB9}"
+            },
+            {
+              "@Id": "2668978985",
+              "@Name": "VO_Character_Nana_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Cough\\VO_Character_Nana_Bark_Mood_Cough",
+              "@GUID": "{D18D8B59-5CD1-4AC7-981C-4488B03CDC5A}"
+            },
+            {
+              "@Id": "2670056357",
+              "@Name": "VO_Character_Nana_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Disagree\\VO_Character_Nana_Bark_Mood_Disagree",
+              "@GUID": "{222330E0-F977-42E2-A989-3F2830C28CA9}"
+            },
+            {
+              "@Id": "1127333495",
+              "@Name": "VO_Character_Nana_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Disdain\\VO_Character_Nana_Bark_Mood_Disdain",
+              "@GUID": "{DAE4863F-2FC8-4E33-8FF0-39BEC8FF182E}"
+            },
+            {
+              "@Id": "1465300553",
+              "@Name": "VO_Character_Nana_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Doubt\\VO_Character_Nana_Bark_Mood_Doubt",
+              "@GUID": "{F2FF7D26-D426-429B-AB59-3AE292A9EAC7}"
+            },
+            {
+              "@Id": "2386818428",
+              "@Name": "VO_Character_Nana_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Embarrassed\\VO_Character_Nana_Bark_Mood_Embarrassed",
+              "@GUID": "{480DAAA2-03B5-4FC4-B8C5-F46E6F999B0D}"
+            },
+            {
+              "@Id": "637313882",
+              "@Name": "VO_Character_Nana_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Exclaim\\VO_Character_Nana_Bark_Mood_Exclaim",
+              "@GUID": "{F772F0F1-D843-4343-BA36-FCE51D0FCAF5}"
+            },
+            {
+              "@Id": "3774994414",
+              "@Name": "VO_Character_Nana_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Force_A\\VO_Character_Nana_Bark_Mood_Force_A",
+              "@GUID": "{B2BCF8AD-8876-4904-8B00-5D374A617A9F}"
+            },
+            {
+              "@Id": "3774994413",
+              "@Name": "VO_Character_Nana_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Force_B\\VO_Character_Nana_Bark_Mood_Force_B",
+              "@GUID": "{D1782961-254B-41E4-A22D-45193414FA15}"
+            },
+            {
+              "@Id": "3774994412",
+              "@Name": "VO_Character_Nana_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Force_C\\VO_Character_Nana_Bark_Mood_Force_C",
+              "@GUID": "{111D12CB-CDB4-4359-9316-4DC3D150AD50}"
+            },
+            {
+              "@Id": "3079980974",
+              "@Name": "VO_Character_Nana_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Happy1\\VO_Character_Nana_Bark_Mood_Happy1",
+              "@GUID": "{17E71CEB-90A8-4D6C-883C-C169B02A52D5}"
+            },
+            {
+              "@Id": "3079980973",
+              "@Name": "VO_Character_Nana_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Happy2\\VO_Character_Nana_Bark_Mood_Happy2",
+              "@GUID": "{3A8F55C7-7EDB-4579-8BC9-DDEB6ACF4CAF}"
+            },
+            {
+              "@Id": "3079980972",
+              "@Name": "VO_Character_Nana_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Happy3\\VO_Character_Nana_Bark_Mood_Happy3",
+              "@GUID": "{5699CB85-6DB1-493A-BACF-818040DE5783}"
+            },
+            {
+              "@Id": "2303753724",
+              "@Name": "VO_Character_Nana_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Hesitate\\VO_Character_Nana_Bark_Mood_Hesitate",
+              "@GUID": "{0540F281-2F2B-411B-AD6C-81200CA6505D}"
+            },
+            {
+              "@Id": "3381375052",
+              "@Name": "VO_Character_Nana_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Hit_A\\VO_Character_Nana_Bark_Mood_Hit_A",
+              "@GUID": "{075E8992-0B22-407B-AD2F-CCE85CCB5B60}"
+            },
+            {
+              "@Id": "3381375055",
+              "@Name": "VO_Character_Nana_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Hit_B\\VO_Character_Nana_Bark_Mood_Hit_B",
+              "@GUID": "{3976F439-1965-41B6-BADA-49AE1D7FF16B}"
+            },
+            {
+              "@Id": "3381375054",
+              "@Name": "VO_Character_Nana_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Hit_C\\VO_Character_Nana_Bark_Mood_Hit_C",
+              "@GUID": "{F431AD51-8208-49F8-BADA-87D9B5FD8EFC}"
+            },
+            {
+              "@Id": "507147120",
+              "@Name": "VO_Character_Nana_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Perfunctory\\VO_Character_Nana_Bark_Mood_Perfunctory",
+              "@GUID": "{B96D2C56-4FCE-4FF8-B941-8DF35252C8F5}"
+            },
+            {
+              "@Id": "2643271649",
+              "@Name": "VO_Character_Nana_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Relax_A\\VO_Character_Nana_Bark_Mood_Relax_A",
+              "@GUID": "{2CF2F5D1-E9A9-4B58-8563-65F0CF3EF3C0}"
+            },
+            {
+              "@Id": "2643271650",
+              "@Name": "VO_Character_Nana_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Relax_B\\VO_Character_Nana_Bark_Mood_Relax_B",
+              "@GUID": "{1C7B0631-A0E9-4078-83FA-E542311CF369}"
+            },
+            {
+              "@Id": "2643271651",
+              "@Name": "VO_Character_Nana_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Relax_C\\VO_Character_Nana_Bark_Mood_Relax_C",
+              "@GUID": "{FC8921D8-2117-49CE-B4C4-FD466BDE3627}"
+            },
+            {
+              "@Id": "570616251",
+              "@Name": "VO_Character_Nana_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Sad\\VO_Character_Nana_Bark_Mood_Sad",
+              "@GUID": "{1847CA52-6974-4ED6-9271-2C81F53C6725}"
+            },
+            {
+              "@Id": "2401012575",
+              "@Name": "VO_Character_Nana_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Scare\\VO_Character_Nana_Bark_Mood_Scare",
+              "@GUID": "{92EF9E0E-6592-4D3D-A910-29936F9447CD}"
+            },
+            {
+              "@Id": "688059549",
+              "@Name": "VO_Character_Nana_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Shy\\VO_Character_Nana_Bark_Mood_Shy",
+              "@GUID": "{67241F50-3AD2-487D-AD6F-4D2019743349}"
+            },
+            {
+              "@Id": "849959774",
+              "@Name": "VO_Character_Nana_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Sign\\VO_Character_Nana_Bark_Mood_Sign",
+              "@GUID": "{AC2C74BE-41AD-4341-AA08-41E79DEE5872}"
+            },
+            {
+              "@Id": "3816290008",
+              "@Name": "VO_Character_Nana_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Surprise_A\\VO_Character_Nana_Bark_Mood_Surprise_A",
+              "@GUID": "{00899E86-2BCA-4338-8C8B-325FCF7DB1CC}"
+            },
+            {
+              "@Id": "3816290011",
+              "@Name": "VO_Character_Nana_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Surprise_B\\VO_Character_Nana_Bark_Mood_Surprise_B",
+              "@GUID": "{4AEE6D95-14C8-4B96-8F16-196214D0791D}"
+            },
+            {
+              "@Id": "3816290010",
+              "@Name": "VO_Character_Nana_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Surprise_C\\VO_Character_Nana_Bark_Mood_Surprise_C",
+              "@GUID": "{1989A344-4BDB-4F18-840E-6BEC473E4D5A}"
+            },
+            {
+              "@Id": "846022275",
+              "@Name": "VO_Character_Nana_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Think\\VO_Character_Nana_Bark_Mood_Think",
+              "@GUID": "{3D69D8A9-7EEB-425D-B9B2-50CDD3441002}"
+            },
+            {
+              "@Id": "2313051712",
+              "@Name": "VO_Character_Nana_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Worry_A\\VO_Character_Nana_Bark_Mood_Worry_A",
+              "@GUID": "{00BC4848-F0E3-48C1-81C1-EDC5232AE156}"
+            },
+            {
+              "@Id": "2313051715",
+              "@Name": "VO_Character_Nana_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Worry_B\\VO_Character_Nana_Bark_Mood_Worry_B",
+              "@GUID": "{FC87B23A-0E50-4C03-9CB5-166946DABD52}"
+            },
+            {
+              "@Id": "2313051714",
+              "@Name": "VO_Character_Nana_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark\\VO_Character_Nana_Bark_Mood_Worry_C\\VO_Character_Nana_Bark_Mood_Worry_C",
+              "@GUID": "{169F6842-93DE-4A13-9D9B-1307AF8E2B73}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1377113786",
+        "@GUID": "{F9D97363-1313-4B8B-8783-FEFD65358453}",
+        "@Language": "SFX",
+        "@Hash": "3314983313",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\BNK_VO_Tutorial_MonthlyArea",
+        "ShortName": "BNK_VO_Tutorial_MonthlyArea",
+        "Path": "BNK_VO_Tutorial_MonthlyArea.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2783558787",
+              "@Name": "Play_VO_Tutorial_MonthlyArea_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\Play_VO_Tutorial_MonthlyArea_001_Kyre",
+              "@GUID": "{811872FB-DC8B-43F1-A61A-4B790912ACD6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2427815138",
+              "@Name": "Play_VO_Tutorial_MonthlyArea_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\Play_VO_Tutorial_MonthlyArea_002_Kyre",
+              "@GUID": "{2CAE823B-66F9-4440-A357-32220B127B0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1978544525",
+              "@Name": "Play_VO_Tutorial_MonthlyArea_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\Play_VO_Tutorial_MonthlyArea_003_Kyre",
+              "@GUID": "{580550B7-7976-4C24-8B33-3830ABE1FA54}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3501940580",
+              "@Name": "Play_VO_Tutorial_MonthlyArea_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\Play_VO_Tutorial_MonthlyArea_004_Kyre",
+              "@GUID": "{1C4609EA-F13A-4C49-994B-CCEA37A5D808}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1196713816",
+              "@Name": "VO_Tutorial_MonthlyArea_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\VO_Tutorial_MonthlyArea\\VO_Tutorial_MonthlyArea_001_Kyre\\VO_Tutorial_MonthlyArea_001_Kyre",
+              "@GUID": "{EA11969B-8FD1-4C0B-97F7-DA86BDD1FDA1}"
+            },
+            {
+              "@Id": "2463147669",
+              "@Name": "VO_Tutorial_MonthlyArea_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\VO_Tutorial_MonthlyArea\\VO_Tutorial_MonthlyArea_002_Kyre\\VO_Tutorial_MonthlyArea_002_Kyre",
+              "@GUID": "{9DF88379-2E2E-42CE-97DD-726456EA3EFD}"
+            },
+            {
+              "@Id": "270804042",
+              "@Name": "VO_Tutorial_MonthlyArea_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\VO_Tutorial_MonthlyArea\\VO_Tutorial_MonthlyArea_003_Kyre\\VO_Tutorial_MonthlyArea_003_Kyre",
+              "@GUID": "{20341226-E242-419D-BFAF-DA833E523604}"
+            },
+            {
+              "@Id": "3697082479",
+              "@Name": "VO_Tutorial_MonthlyArea_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyArea\\VO_Tutorial_MonthlyArea\\VO_Tutorial_MonthlyArea_004_Kyre\\VO_Tutorial_MonthlyArea_004_Kyre",
+              "@GUID": "{7E655778-B21F-4A08-9BCA-40686E835B41}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

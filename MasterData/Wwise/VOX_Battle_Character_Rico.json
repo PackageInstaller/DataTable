@@ -1,0 +1,1032 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1037552953",
+        "@GUID": "{921CB1E6-7166-4F5A-945E-FFA6BC98CCFC}",
+        "@Language": "Japanese",
+        "@Hash": "4090905328",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico",
+        "ShortName": "VOX_Battle_Character_Rico",
+        "Path": "Japanese\\VOX_Battle_Character_Rico.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "436479298",
+              "@Name": "Play_VOX_Battle_Character_Rico_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Birth",
+              "@GUID": "{0F59B1ED-A65C-4CD3-8177-4DD4EDAD8C5A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.974646",
+              "@DurationMax": "5.746625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "909626799",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "976641769",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2814728322",
+              "@Name": "Play_VOX_Battle_Character_Rico_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Birth_001",
+              "@GUID": "{07F8DB69-D993-40B0-B91C-599FCAB6DFC5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.474646",
+              "@DurationMax": "2.474646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "976641769",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2814728321",
+              "@Name": "Play_VOX_Battle_Character_Rico_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Birth_002",
+              "@GUID": "{C3EB337A-832B-439E-BBC4-3F7EAFE0BD8B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.246625",
+              "@DurationMax": "4.246625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "909626799",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2777639724",
+              "@Name": "Play_VOX_Battle_Character_Rico_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\CP\\Play_VOX_Battle_Character_Rico_Birth_CP_001",
+              "@GUID": "{7A258C80-386E-49FB-8BA2-79F26A543AE1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.695687",
+              "@DurationMax": "5.695687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "717017176",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2892709667",
+              "@Name": "Play_VOX_Battle_Character_Rico_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\CP\\Play_VOX_Battle_Character_Rico_Birth_Member_CP_001",
+              "@GUID": "{F408EAB5-3ABC-4B03-8CDE-DB4E967890C8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.438583",
+              "@DurationMax": "3.438583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "864576255",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "77021377",
+              "@Name": "Play_VOX_Battle_Character_Rico_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\CP\\Play_VOX_Battle_Character_Rico_Chat_CP_001",
+              "@GUID": "{045A50F1-E15E-49E9-9A55-1F37141EC118}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.165",
+              "@DurationMax": "4.165",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1019303837",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "77021378",
+              "@Name": "Play_VOX_Battle_Character_Rico_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\CP\\Play_VOX_Battle_Character_Rico_Chat_CP_002",
+              "@GUID": "{FAB01D49-CE61-404C-B439-3923D6DC966C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.869208",
+              "@DurationMax": "1.869208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "106078206",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3326014471",
+              "@Name": "Play_VOX_Battle_Character_Rico_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Death",
+              "@GUID": "{B2033BA8-E58C-4D80-8DFF-98E54F7614AE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.826292",
+              "@DurationMax": "1.560437",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "346102579",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "823993386",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "467763983",
+              "@Name": "Play_VOX_Battle_Character_Rico_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Death_001",
+              "@GUID": "{2500B855-C099-4552-8F2D-8392AA172110}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.826292",
+              "@DurationMax": "0.826292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "346102579",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "467763980",
+              "@Name": "Play_VOX_Battle_Character_Rico_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Death_002",
+              "@GUID": "{BBD6747A-2A9C-4225-B5A4-C5907F79D0DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.560437",
+              "@DurationMax": "1.560437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "823993386",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2489227776",
+              "@Name": "Play_VOX_Battle_Character_Rico_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_FinallyKill",
+              "@GUID": "{18C67726-1394-4E14-9818-ED4F6367783D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.738",
+              "@DurationMax": "0.738",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "587019412",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1111622180",
+              "@Name": "Play_VOX_Battle_Character_Rico_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_FinallyKill_001",
+              "@GUID": "{F38A2CC6-0D5A-42E0-960C-4E9111486B39}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.738",
+              "@DurationMax": "0.738",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "587019412",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "20470560",
+              "@Name": "Play_VOX_Battle_Character_Rico_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_FullAttack",
+              "@GUID": "{261B1349-D45C-49AD-A78E-B22E2D4060FD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.696042",
+              "@DurationMax": "2.939104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "534642436",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "662050250",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "907819852",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "281415812",
+              "@Name": "Play_VOX_Battle_Character_Rico_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_FullAttack_001",
+              "@GUID": "{DFD0B721-122B-4926-BA6D-C473318A6141}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.939104",
+              "@DurationMax": "2.939104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "534642436",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "281415815",
+              "@Name": "Play_VOX_Battle_Character_Rico_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_FullAttack_002",
+              "@GUID": "{7AAD381B-4688-4070-9FF1-AEFB82662F6F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.763438",
+              "@DurationMax": "2.763438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "907819852",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "281415814",
+              "@Name": "Play_VOX_Battle_Character_Rico_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_FullAttack_003",
+              "@GUID": "{5048E2BF-9AF0-42F4-A390-1BAC2449058F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.696042",
+              "@DurationMax": "2.696042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "662050250",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "433501834",
+              "@Name": "Play_VOX_Battle_Character_Rico_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\CP\\Play_VOX_Battle_Character_Rico_FullAttack_CP_001",
+              "@GUID": "{D5330CD9-F4FD-4204-AA67-A4533FA845C1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.184667",
+              "@DurationMax": "4.184667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "801377717",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2244407556",
+              "@Name": "Play_VOX_Battle_Character_Rico_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Hint_001",
+              "@GUID": "{DE9E899D-FE8A-4CB1-88C4-D5BF8C19636E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.762208",
+              "@DurationMax": "2.762208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "195811685",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4066757152",
+              "@Name": "Play_VOX_Battle_Character_Rico_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Hurt",
+              "@GUID": "{700F3905-B1B9-4E0F-A58E-C42EC9C40866}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.684187",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "49790828",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "763445650",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "844708625",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1461415812",
+              "@Name": "Play_VOX_Battle_Character_Rico_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Hurt_001",
+              "@GUID": "{10692265-7C0E-4AF8-B307-DB7557A94476}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.326958",
+              "@DurationMax": "0.326958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "49790828",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1461415815",
+              "@Name": "Play_VOX_Battle_Character_Rico_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Hurt_002",
+              "@GUID": "{2512A36A-C5B3-421C-A9B6-22B68F458C4F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.452979",
+              "@DurationMax": "0.452979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "844708625",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1461415814",
+              "@Name": "Play_VOX_Battle_Character_Rico_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Hurt_003",
+              "@GUID": "{35615AE1-A210-4DB1-818D-A8CF6C537B2B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.684187",
+              "@DurationMax": "0.684187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "763445650",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1036713002",
+              "@Name": "Play_VOX_Battle_Character_Rico_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Injury",
+              "@GUID": "{0C67EE5A-795A-4B21-8A49-C5553A311DE4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.044708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "653765862",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2406701050",
+              "@Name": "Play_VOX_Battle_Character_Rico_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Injury_001",
+              "@GUID": "{2E3ED893-39A7-4351-9BDC-BD025AC1127C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.044708",
+              "@DurationMax": "1.044708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "653765862",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2529225412",
+              "@Name": "Play_VOX_Battle_Character_Rico_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\CP\\Play_VOX_Battle_Character_Rico_Injury_CP_001",
+              "@GUID": "{3BD7BF20-CAA5-4CAC-9EDD-F0111CAAC316}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.648958",
+              "@DurationMax": "1.648958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "485275068",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "937218826",
+              "@Name": "Play_VOX_Battle_Character_Rico_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_NormalKill",
+              "@GUID": "{1D77D921-6F9C-452F-9D2C-EDD0834A0E5B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.200125",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "587019412",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "697379157",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3160718746",
+              "@Name": "Play_VOX_Battle_Character_Rico_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_NormalKill_001",
+              "@GUID": "{51A48E02-6890-4F98-8B97-B9FA681620A1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.738",
+              "@DurationMax": "0.738",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "587019412",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3160718745",
+              "@Name": "Play_VOX_Battle_Character_Rico_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_NormalKill_002",
+              "@GUID": "{71DC36F1-B8BB-4CAC-A8D7-42E22C46EDF4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.200125",
+              "@DurationMax": "1.200125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "697379157",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "630495340",
+              "@Name": "Play_VOX_Battle_Character_Rico_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Reload",
+              "@GUID": "{D0D4D1A6-CAB7-4C4D-A89E-A720A53D55CD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.554708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "621690179",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Reload_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "747065727",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Reload_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1942912024",
+              "@Name": "Play_VOX_Battle_Character_Rico_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Reload_001",
+              "@GUID": "{312D7D9A-342E-4239-AB4E-54109B9C6D2C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.459667",
+              "@DurationMax": "1.459667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "747065727",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1942912027",
+              "@Name": "Play_VOX_Battle_Character_Rico_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Reload_002",
+              "@GUID": "{B6142475-6492-4551-A81B-41A79706A91F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.554708",
+              "@DurationMax": "1.554708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "621690179",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "60852287",
+              "@Name": "Play_VOX_Battle_Character_Rico_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Skill_Long",
+              "@GUID": "{9BD74A56-913D-4EA4-83DF-9658050ECCA0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.539792",
+              "@DurationMax": "1.715188",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "237974461",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Long_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Long_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "878614536",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Long_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Long_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2109448471",
+              "@Name": "Play_VOX_Battle_Character_Rico_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Skill_Long_001",
+              "@GUID": "{26277D8C-8B27-4A0A-9BCE-B821501BC6ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.539792",
+              "@DurationMax": "1.539792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "878614536",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2109448468",
+              "@Name": "Play_VOX_Battle_Character_Rico_Skill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Skill_Long_002",
+              "@GUID": "{A426CF11-348D-4894-B60A-0A6F11E99BFC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.715188",
+              "@DurationMax": "1.715188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "237974461",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Long_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Long_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3593366353",
+              "@Name": "Play_VOX_Battle_Character_Rico_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Skill_Short",
+              "@GUID": "{ADB881E1-1BDC-4301-9109-2BE93B662EBA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.846458",
+              "@DurationMax": "1.1775",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "3092985",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "696504310",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2512777701",
+              "@Name": "Play_VOX_Battle_Character_Rico_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Skill_Short_001",
+              "@GUID": "{A0F9E966-AD9B-488A-88B1-876046FB1D77}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.1775",
+              "@DurationMax": "1.1775",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "696504310",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2512777702",
+              "@Name": "Play_VOX_Battle_Character_Rico_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Skill_Short_002",
+              "@GUID": "{8F012BBF-B633-4C8B-A265-FE158500ED36}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.846458",
+              "@DurationMax": "0.846458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "3092985",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1119763916",
+              "@Name": "Play_VOX_Battle_Character_Rico_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_SpecialAttack",
+              "@GUID": "{32A01354-79DD-4D91-BE87-CC189CB0CB94}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.955021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "343251616",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3475431992",
+              "@Name": "Play_VOX_Battle_Character_Rico_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_SpecialAttack_001",
+              "@GUID": "{2F87C83B-6CC8-4B60-AA72-FF3B5AF9ACDE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.955021",
+              "@DurationMax": "0.955021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "343251616",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2048507347",
+              "@Name": "Play_VOX_Battle_Character_Rico_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Switch",
+              "@GUID": "{86343C79-9195-438C-B595-CB6342FBFBF5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.192875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354729481",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3716881795",
+              "@Name": "Play_VOX_Battle_Character_Rico_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Switch_001",
+              "@GUID": "{90FDF40E-72FF-4EAF-8CB7-76177FC8DE7F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.192875",
+              "@DurationMax": "1.192875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354729481",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "808003251",
+              "@Name": "Play_VOX_Battle_Character_Rico_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\CP\\Play_VOX_Battle_Character_Rico_Switch_CP_001",
+              "@GUID": "{21D5E39E-C3E5-4ECF-AB90-B32DEDEF2B1E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.613042",
+              "@DurationMax": "1.613042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "158254881",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "808003248",
+              "@Name": "Play_VOX_Battle_Character_Rico_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\CP\\Play_VOX_Battle_Character_Rico_Switch_CP_002",
+              "@GUID": "{56865CC9-543D-41A1-866B-2771D8BC1DE7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.6705",
+              "@DurationMax": "1.6705",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "995317578",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1815788719",
+              "@Name": "Play_VOX_Battle_Character_Rico_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_UltraSkill_Long",
+              "@GUID": "{69D4604C-A815-457A-AE0D-C006CB0A635D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.222563",
+              "@DurationMax": "2.222563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "717443652",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3068075015",
+              "@Name": "Play_VOX_Battle_Character_Rico_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_UltraSkill_Long_001",
+              "@GUID": "{11317134-B939-4DC0-A2EE-F5FD3F95AFB5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.222563",
+              "@DurationMax": "2.222563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "717443652",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2884278145",
+              "@Name": "Play_VOX_Battle_Character_Rico_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_UltraSkill_Short",
+              "@GUID": "{8B773B7B-403A-4171-AB48-B438580D07A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.665812",
+              "@DurationMax": "1.665812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "811984006",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4047423509",
+              "@Name": "Play_VOX_Battle_Character_Rico_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_UltraSkill_Short_001",
+              "@GUID": "{5289B399-BFE6-45A5-8D42-066A71C492B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.665812",
+              "@DurationMax": "1.665812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "811984006",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1103410084",
+              "@Name": "Play_VOX_Battle_Character_Rico_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_Battle_Character_Rico_Wave",
+              "@GUID": "{9F93C325-80AE-4429-841D-32EA3F4B2AEE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.924562",
+              "@DurationMax": "3.402542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "129144115",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "882051752",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "954385989",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1223142368",
+              "@Name": "Play_VOX_Battle_Character_Rico_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Wave_001",
+              "@GUID": "{993832FE-C20D-4C3C-9BA8-469AA91C1418}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.533646",
+              "@DurationMax": "2.533646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "954385989",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1223142371",
+              "@Name": "Play_VOX_Battle_Character_Rico_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Wave_002",
+              "@GUID": "{6601E9F6-6948-42A6-AC08-974B6919E40E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.902542",
+              "@DurationMax": "2.902542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "882051752",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1223142370",
+              "@Name": "Play_VOX_Battle_Character_Rico_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_Battle_Character_Rico_Wave_003",
+              "@GUID": "{8E488882-CF79-459C-9AA2-4A38EC4519A1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.424562",
+              "@DurationMax": "1.424562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "129144115",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_Battle_Character_Rico_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3640850034",
+              "@Name": "Play_VOX_System_Character_Win_Rico",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\Old\\Play_VOX_System_Character_Win_Rico",
+              "@GUID": "{FE87930C-0624-4562-B88E-825F21A2634C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.692229",
+              "@DurationMax": "3.692229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "840130487",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_System_Character_Win_Rico_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_System_Character_Win_Rico_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1149458610",
+              "@Name": "Play_VOX_System_Character_Win_Rico_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Rico\\Rico\\New\\Play_VOX_System_Character_Win_Rico_001",
+              "@GUID": "{DAD6DEA4-B331-4FA6-B1D8-4613D2027C2B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.692229",
+              "@DurationMax": "3.692229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "840130487",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Rico\\VOX_System_Character_Win_Rico_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Rico\\VOX_System_Character_Win_Rico_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

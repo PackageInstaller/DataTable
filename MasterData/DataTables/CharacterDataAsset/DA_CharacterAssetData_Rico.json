@@ -1,0 +1,689 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 116,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Rico.BP_Rico_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Rico_Display.BP_Rico_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Rico_Display.BP_Rico_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        30.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -150.0,
+        4.0,
+        -137.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "Lolipop",
+      "Mesh": "/Game/SMG/Art/Character/Human/Rico/Prop/SK_Rico_Lolipop.SK_Rico_Lolipop",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Lolipop01",
+      "Mesh": "/Game/SMG/Art/Character/Human/Rico/Prop/SK_Rico_Lolipop.SK_Rico_Lolipop",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Lolipop02",
+      "Mesh": "/Game/SMG/Art/Character/Human/Rico/Prop/SK_Rico_Lolipop.SK_Rico_Lolipop",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "WP_Gun_R",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Tongue",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Model/SK_UC_Tongue.SK_UC_Tongue",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Markpen",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Prop/SK_Rico_Markpen.SK_Rico_Markpen",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "LolipopInBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/Rico/Prop/SK_Rico_Lolipop.SK_Rico_Lolipop",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_GotoWar_Face.AM_Rico_Lobby_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_GotoWar_Cloth.AM_Rico_Lobby_GotoWar_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_GotoWar_Lolipop.AM_Rico_Lobby_GotoWar_Lolipop"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_GotoWar_Motor.AM_Rico_Lobby_GotoWar_Motor",
+      "NonMontageLoopCount": 1
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Face.AS_Rico_Fire_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Cloth.AS_Rico_Fire_2_Cloth",
+      "AdditionalMeshAnim": {
+        "LolipopInBattle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Lolipop.AS_Rico_Fire_2_Lolipop",
+        "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Weapon.AS_Rico_Fire_2_Weapon",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Motor.AS_Rico_Fire_2_Motor"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Face.AS_Rico_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Cloth.AS_Rico_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "LolipopInBattle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Lolipop.AS_Rico_Fire_1_Lolipop",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Motor.AS_Rico_Fire_1_Motor",
+            "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Weapon.AS_Rico_Fire_1_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Face.AS_Rico_Fire_2_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Cloth.AS_Rico_Fire_2_Cloth",
+          "AdditionalMeshAnim": {
+            "LolipopInBattle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Lolipop.AS_Rico_Fire_2_Lolipop",
+            "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Weapon.AS_Rico_Fire_2_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_2_Motor.AS_Rico_Fire_2_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_3_Face.AS_Rico_Fire_3_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_3_Cloth.AS_Rico_Fire_3_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_3_Weapon.AS_Rico_Fire_3_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_3_Motor.AS_Rico_Fire_3_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Face.AS_Rico_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Cloth.AS_Rico_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "LolipopInBattle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Lolipop.AS_Rico_Fire_1_Lolipop",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Motor.AS_Rico_Fire_1_Motor",
+            "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Weapon.AS_Rico_Fire_1_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Face.AS_Rico_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Cloth.AS_Rico_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "LolipopInBattle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Lolipop.AS_Rico_Fire_1_Lolipop",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Motor.AS_Rico_Fire_1_Motor",
+            "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Weapon.AS_Rico_Fire_1_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Face.AS_Rico_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Cloth.AS_Rico_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "LolipopInBattle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Lolipop.AS_Rico_Fire_1_Lolipop",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Motor.AS_Rico_Fire_1_Motor",
+            "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Weapon.AS_Rico_Fire_1_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Face.AS_Rico_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Cloth.AS_Rico_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "LolipopInBattle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Lolipop.AS_Rico_Fire_1_Lolipop",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Motor.AS_Rico_Fire_1_Motor",
+            "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Fire_1_Weapon.AS_Rico_Fire_1_Weapon"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Aiming_Face.AS_Rico_Aiming_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Aiming_Cloth.AS_Rico_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Aiming_Weapon.AS_Rico_Aiming_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Reload_1_Face.AS_Rico_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Reload_1_Cloth.AS_Rico_Reload_1_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Reload_1_Face.AS_Rico_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Reload_1_Cloth.AS_Rico_Reload_1_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AM_Rico_Preskill_Face.AM_Rico_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AM_Rico_Preskill_Cloth.AM_Rico_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AM_Rico_Preskill_Motor.AM_Rico_Preskill_Motor",
+        "Lolipop02": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AM_Rico_Preskill_Lolipop_02.AM_Rico_Preskill_Lolipop_02"
+      },
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Reload_2_Face.AS_Rico_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Reload_2_Cloth.AS_Rico_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_Reload_2_Weapon.AS_Rico_Reload_2_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "DriveShow": {
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AM_Rico_Dead_Face.AM_Rico_Dead_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AM_Rico_Dead_Cloth.AM_Rico_Dead_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AM_Rico_Dead_Motor_M.AM_Rico_Dead_Motor_M"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "HitTwitch": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_HitTwitch_Cloth.AS_Rico_HitTwitch_Cloth",
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_HitBack_Face.AS_Rico_HitBack_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_HitBack_Cloth.AS_Rico_HitBack_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_HitBack_Motor_M.AS_Rico_HitBack_Motor_M"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_HitBack_Face.AS_Rico_HitBack_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_HitBack_Cloth.AS_Rico_HitBack_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Rico/Animation/BattleWave/AS_Rico_HitBack_Motor_M.AS_Rico_HitBack_Motor_M"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Rico.LS_WaveEnd_HandKeyed_Sabbisu_Rico"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AS_Rico_Lobby_Formations_Face.AS_Rico_Lobby_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AS_Rico_Lobby_Formations_Cloth.AS_Rico_Lobby_Formations_Cloth"
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_CharacterSelect.LS_Rico_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_CharacterSelect_Face.AM_Rico_Lobby_CharacterSelect_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_CharacterSelect_Cloth.AM_Rico_Lobby_CharacterSelect_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_CharacterSelect_Lolipop.AM_Rico_Lobby_CharacterSelect_Lolipop"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_1_3.LS_Rico_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Face.AM_Rico_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Cloth.AM_Rico_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Lolipop.AM_Rico_Lobby_Overview_1_3_Lolipop"
+      }
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_3_2.LS_Rico_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Face.AM_Rico_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Cloth.AM_Rico_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Lolipop.AM_Rico_Lobby_Overview_3_2_Lolipop",
+        "Markpen": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Markpen.AM_Rico_Lobby_Overview_3_2_Markpen"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_1_3.LS_Rico_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Face.AM_Rico_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Cloth.AM_Rico_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Lolipop.AM_Rico_Lobby_Overview_1_3_Lolipop",
+        "Lolipop02": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Lolipop_2.AM_Rico_Lobby_Overview_1_3_Lolipop_2",
+        "Markpen": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Markpen.AM_Rico_Lobby_Overview_1_3_Markpen"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_1_2.LS_Rico_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_2_Face.AM_Rico_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_2_Cloth.AM_Rico_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_2_Lolipop.AM_Rico_Lobby_Overview_1_2_Lolipop",
+        "Markpen": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_2_Markpen.AM_Rico_Lobby_Overview_1_2_Markpen"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_1_4.LS_Rico_Lobby_Overview_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_4_Face.AM_Rico_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_4_Cloth.AM_Rico_Lobby_Overview_1_4_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop01": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_4_Lolipop_01.AM_Rico_Lobby_Overview_1_4_Lolipop_01",
+        "Lolipop02": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_4_Lolipop_02.AM_Rico_Lobby_Overview_1_4_Lolipop_02",
+        "Motor": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_4_Motor_m.AM_Rico_Lobby_Overview_1_4_Motor_M"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_3_1.LS_Rico_Lobby_Overview_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_1_Face.AM_Rico_Lobby_Overview_3_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_1_Cloth.AM_Rico_Lobby_Overview_3_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_1_Lolipop.AM_Rico_Lobby_Overview_3_1_Lolipop"
+      }
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_3_2.LS_Rico_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Face.AM_Rico_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Cloth.AM_Rico_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Markpen": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Markpen.AM_Rico_Lobby_Overview_3_2_Markpen",
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Lolipop.AM_Rico_Lobby_Overview_3_2_Lolipop"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_2_1.LS_Rico_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_1_Face.AM_Rico_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_1_Cloth.AM_Rico_Lobby_Overview_2_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_1_Lolipop.AM_Rico_Lobby_Overview_2_1_Lolipop",
+        "Markpen": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_1_Markpen.AM_Rico_Lobby_Overview_2_1_Markpen"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_2_3.LS_Rico_Lobby_Overview_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Rico_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_3_Face.AM_Rico_Lobby_Overview_2_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_3_Cloth.AM_Rico_Lobby_Overview_2_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop01": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_3_Lolipop_01.AM_Rico_Lobby_Overview_2_3_Lolipop_01",
+        "Lolipop02": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_3_Lolipop_02.AM_Rico_Lobby_Overview_2_3_Lolipop_02",
+        "Markpen": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_3_Markpen.AM_Rico_Lobby_Overview_2_3_Markpen"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_1_Idle.LS_Rico_Lobby_Overview_1_Idle"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_Idle_Face.AM_Rico_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_Idle_Cloth.AM_Rico_Lobby_Overview_1_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Guitar": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/New/AM_UC_Lobby_Overview_1_Idle_Guitar.AM_UC_Lobby_Overview_1_Idle_Guitar"
+      }
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_2_1.LS_Rico_Lobby_Overview_2_1"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_1_Face.AM_Rico_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_1_Cloth.AM_Rico_Lobby_Overview_2_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_1_Lolipop.AM_Rico_Lobby_Overview_2_1_Lolipop",
+        "Markpen": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_2_1_Markpen.AM_Rico_Lobby_Overview_2_1_Markpen"
+      }
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_1_3.LS_Rico_Lobby_Overview_1_3"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Face.AM_Rico_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Cloth.AM_Rico_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_1_3_Lolipop.AM_Rico_Lobby_Overview_1_3_Lolipop"
+      }
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/LS_Rico_Lobby_Overview_3_2.LS_Rico_Lobby_Overview_3_2"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Face.AM_Rico_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Cloth.AM_Rico_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Lolipop": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Lolipop.AM_Rico_Lobby_Overview_3_2_Lolipop",
+        "Markpen": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Overview_3_2_Markpen.AM_Rico_Lobby_Overview_3_2_Markpen"
+      }
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        0.0,
+        -0.0,
+        0.996195,
+        0.087156
+      ],
+      "Translation": [
+        163.997421,
+        -21.999969,
+        114.0
+      ]
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/UltraSkill/LS_UC_LevelCompleteAnim.LS_UC_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Rico/Animation/GaCha/AS_Rico_GaCha_Start_Cloth.AS_Rico_GaCha_Start_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Rico/Animation/GaCha/AS_Rico_GaCha_Start_Motor.AS_Rico_GaCha_Start_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T13/Model/SK_T13.SK_T13",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Rico/Animation/GaCha/LS_Rico_Gacha_new.LS_Rico_Gacha_new"
+    },
+    "GachaSceneType": "ESMGGachaSceneType::None"
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_List_Rico_930.T_Hud_Card_Chara_List_Rico_930",
+    "GachaIcons": {
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Rico.T_Dynamic_GachaChara_S_Rico"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Rico.T_Dynamic_CharaList_Rico",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Rico.T_Hud_Bubble_Head_Rico",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Rico.T_Dynamic_Chara_Loading_Rico",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Rico.T_Dynamic_CharaList_Rico",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Rico_930.T_Hud_Card_Chara_Big_Rico_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Rico.T_Dynamic_Skill_Base_Rico",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Rico.T_Dynamic_Skill_Passive_Rico",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Rico.MI_HUD_RoleLine_Rico",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Rico.T_Dynamic_CharaFav_Anecdote_Rico",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Rico_01.T_Dynamic_CharaFav_Anecdote_Rico_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Rico.T_Dynamic_Chara_Name_Rico",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Rico.T_Illustration_Chara_Body_Rico",
+      "RecordColor": [
+        0.206,
+        0.0,
+        -0.36,
+        1.0
+      ],
+      "AchieveColor": [
+        0.105,
+        0.23,
+        0.46,
+        1.055
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Rico.T_Illustration_Chara_Motor_Rico",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Baiyang.T_Dynamic_Chara_Constellation_Baiyang"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role12.T_Chara_Skin_Role12"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.361307,
+      0.386429,
+      0.332452,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.364583,
+      0.273402,
+      0.27582,
+      1.0
+    ]
+  },
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.742819,
+    -98.647789
+  ],
+  "OffsetLevelUpCamera": [
+    30.0,
+    0.0,
+    10.0
+  ],
+  "CharaFavLocation": [
+    -150.0,
+    4.0,
+    -137.0
+  ],
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1"
+  },
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Rico_Gacha_Click"
+  },
+  "AudioBattleSuccess": {
+    "Name": "Play_VOX_System_Character_Win_Rico"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_Rico_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Rico"
+  }
+}

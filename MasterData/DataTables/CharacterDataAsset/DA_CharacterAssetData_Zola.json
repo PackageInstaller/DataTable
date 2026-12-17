@@ -1,0 +1,803 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 103,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Zola.BP_Zola_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Zola_Display.BP_Zola_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Zola_Display.BP_Zola_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.165433,
+        6.665451
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.577386,
+        -105.31324
+      ],
+      "OffsetLevelUpCamera": [
+        40.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -153.0,
+        3.0,
+        -138.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        -8.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "Mask",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Prop/SK_Zola_Mask.SK_Zola_Mask",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Gun",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Weapon/SK_Zola_Gun.SK_Zola_Gun",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::BattleAndLobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bullet01",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Weapon/SK_Zola_Bullet.SK_Zola_Bullet",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bullet02",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Weapon/SK_Zola_Bullet.SK_Zola_Bullet",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "MaskInBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Prop/SK_Zola_Mask.SK_Zola_Mask",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "CoffeeSet",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Prop/SK_Zola_CoffeeSet.SK_Zola_CoffeeSet",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Folder1",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Prop/SK_Zola_Folder.SK_Zola_Folder",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Folder2",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Prop/SK_Zola_Folder.SK_Zola_Folder",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Folder3",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Prop/SK_Zola_Folder.SK_Zola_Folder",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bubble1",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Prop/SK_Zola_Coffee.SK_Zola_Coffee",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bubble2",
+      "Mesh": "/Game/SMG/Art/Character/Human/Zola/Prop/SK_Zola_Coffee.SK_Zola_Coffee",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AS_Lobby_Zola_GotoWar_Face.AS_Lobby_Zola_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AS_Lobby_Zola_GotoWar_Cloth.AS_Lobby_Zola_GotoWar_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AS_Lobby_Zola_GotoWar_Weapon.AS_Lobby_Zola_GotoWar_Weapon"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AS_Lobby_Zola_GotoWar_Motor.AS_Lobby_Zola_GotoWar_Motor",
+      "NonMontageLoopCount": 1
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Fire_01_Face.AS_Zola_Fire_01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Fire_01_Cloth.AS_Zola_Fire_01_Cloth",
+      "NonMontageAnimSlot": "BasePose",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Aiming_Face.AS_Zola_Aiming_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Aiming_Cloth.AS_Zola_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Aiming_Gun.AS_Zola_Aiming_Gun"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_1_Face.AS_Zola_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_1_Cloth.AS_Zola_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_1_Gun.AS_Zola_Reload_1_Gun"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_1_Face.AS_Zola_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_1_Cloth.AS_Zola_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_1_Gun.AS_Zola_Reload_1_Gun"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AM_Zola_Preskill_Face.AM_Zola_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AM_Zola_Preskill_Cloth.AM_Zola_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AM_Zola_Preskill_Motor.AM_Zola_Preskill_Motor",
+        "Mask": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AM_Zola_Preskill_Mask.AM_Zola_Preskill_Mask"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_2_Face.AS_Zola_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_2_Cloth.AS_Zola_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "None": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Reload_2_Gun.AS_Zola_Reload_2_Gun"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DriveShow": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_RidingShow_Face.AS_Zola_RidingShow_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_RidingShow_Cloth.AS_Zola_RidingShow_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_RidingShow_Motor_M.AS_Zola_RidingShow_Motor_M"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AM_Zola_Dead_Face.AM_Zola_Dead_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AM_Zola_Dead_Cloth.AM_Zola_Dead_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitTwitch": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_HitTwitch_Face.AS_Zola_HitTwitch_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_HitTwitch_Cloth.AS_Zola_HitTwitch_Cloth",
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Show_Face.AS_Zola_Show_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_Show_Cloth.AS_Zola_Show_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_HitBack_Face.AS_Zola_HitBack_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_HitBack_Cloth.AS_Zola_HitBack_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_HitBack_Motor_M.AS_Zola_HitBack_Motor_M"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.3,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Zola.LS_WaveEnd_HandKeyed_Sabbisu_Zola"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AS_Lobby_Zola_Formations_Face.AS_Lobby_Zola_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AS_Lobby_Zola_Formations_Cloth.AS_Lobby_Zola_Formations_Cloth",
+      "AdditionalMeshAnim": {
+        "Mask": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AS_Lobby_Zola_Formations_Mask.AS_Lobby_Zola_Formations_Mask",
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AS_Lobby_Zola_Formations_Weapon.AS_Lobby_Zola_Formations_Weapon"
+      }
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_CharacterSelect.LS_Zola_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_CharacterSelect_Face.AM_Zola_Lobby_CharacterSelect_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_CharacterSelect_Cloth.AM_Zola_Lobby_CharacterSelect_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_CharacterSelect_Gun.AM_Zola_Lobby_CharacterSelect_Gun"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_1_3.LS_Zola_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Zola_Face.AM_Zola_Lobby_Overview_1_3_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Zola_Cloth.AM_Zola_Lobby_Overview_1_3_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Gun_Skin.AM_Zola_Lobby_Overview_1_3_Gun_Skin",
+        "Bullet01": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Bullet_01.AM_Zola_Lobby_Overview_1_3_Bullet_01",
+        "Bullet02": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Bullet_02.AM_Zola_Lobby_Overview_1_3_Bullet_02"
+      }
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_3_2.LS_Zola_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Zola_Face.AM_Zola_Lobby_Overview_3_2_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Zola_Cloth.AM_Zola_Lobby_Overview_3_2_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Gun_Skin.AM_Zola_Lobby_Overview_3_2_Gun_Skin",
+        "Bullet01": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Bullet_01.AM_Zola_Lobby_Overview_3_2_Bullet_01",
+        "Bullet02": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Bullet_02.AM_Zola_Lobby_Overview_3_2_Bullet_02"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_1_3.LS_Zola_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Zola_Face.AM_Zola_Lobby_Overview_1_3_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Zola_Cloth.AM_Zola_Lobby_Overview_1_3_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Gun_Skin.AM_Zola_Lobby_Overview_1_3_Gun_Skin",
+        "Bullet01": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Bullet_01.AM_Zola_Lobby_Overview_1_3_Bullet_01",
+        "Bullet02": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Bullet_02.AM_Zola_Lobby_Overview_1_3_Bullet_02"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_1_2.LS_Zola_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_2_Face.AM_Zola_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_2_Cloth.AM_Zola_Lobby_Overview_1_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_2_Gun.AM_Zola_Lobby_Overview_1_2_Gun"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_1_4.LS_Zola_Lobby_Overview_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_4_Face.AM_Zola_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_4_Cloth.AM_Zola_Lobby_Overview_1_4_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_4_Gun.AM_Zola_Lobby_Overview_1_4_Gun",
+        "Motor": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_4_Motor.AM_Zola_Lobby_Overview_1_4_Motor"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_3_1.LS_Zola_Lobby_Overview_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_1_Zola_Face.AM_Zola_Lobby_Overview_3_1_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_1_Zola_Cloth.AM_Zola_Lobby_Overview_3_1_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_1_Gun_Skin.AM_Zola_Lobby_Overview_3_1_Gun_Skin",
+        "Bullet01": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_1_Bullet_01.AM_Zola_Lobby_Overview_3_1_Bullet_01",
+        "Bullet02": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_1_Bullet_02.AM_Zola_Lobby_Overview_3_1_Bullet_02"
+      }
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_3_2.LS_Zola_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Zola_Face.AM_Zola_Lobby_Overview_3_2_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Zola_Cloth.AM_Zola_Lobby_Overview_3_2_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Gun_Skin.AM_Zola_Lobby_Overview_3_2_Gun_Skin",
+        "Bullet01": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Bullet_01.AM_Zola_Lobby_Overview_3_2_Bullet_01",
+        "Bullet02": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Bullet_02.AM_Zola_Lobby_Overview_3_2_Bullet_02"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_2_1.LS_Zola_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_1_Zola_Face.AM_Zola_Lobby_Overview_2_1_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_1_Zola_Cloth.AM_Zola_Lobby_Overview_2_1_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_1_Gun_Skin.AM_Zola_Lobby_Overview_2_1_Gun_Skin"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_2_3.LS_Zola_Lobby_Overview_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_3_Zola_Face.AM_Zola_Lobby_Overview_2_3_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_3_Zola_Cloth.AM_Zola_Lobby_Overview_2_3_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_3_Gun_Skin.AM_Zola_Lobby_Overview_2_3_Gun_Skin",
+        "Bullet01": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_3_Bullet_01.AM_Zola_Lobby_Overview_2_3_Bullet_01",
+        "Bullet02": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_3_Bullet_02.AM_Zola_Lobby_Overview_2_3_Bullet_02"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_1_Idle.LS_Zola_Lobby_Overview_1_Idle"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_Idle_Zola_Face_Montage.AM_Zola_Lobby_Overview_1_Idle_Zola_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_Idle_Zola_Cloth.AM_Zola_Lobby_Overview_1_Idle_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_Idle_Gun_Skin.AM_Zola_Lobby_Overview_1_Idle_Gun_Skin"
+      }
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_2_1.LS_Zola_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_1_Zola_Face.AM_Zola_Lobby_Overview_2_1_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_1_Zola_Cloth.AM_Zola_Lobby_Overview_2_1_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_2_1_Gun_Skin.AM_Zola_Lobby_Overview_2_1_Gun_Skin"
+      }
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_1_3.LS_Zola_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Zola_Face.AM_Zola_Lobby_Overview_1_3_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Zola_Cloth.AM_Zola_Lobby_Overview_1_3_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Gun_Skin.AM_Zola_Lobby_Overview_1_3_Gun_Skin",
+        "Bullet01": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Bullet_01.AM_Zola_Lobby_Overview_1_3_Bullet_01",
+        "Bullet02": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_1_3_Bullet_02.AM_Zola_Lobby_Overview_1_3_Bullet_02"
+      }
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/LS_Zola_Lobby_Overview_3_2.LS_Zola_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Zola_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Zola_Face.AM_Zola_Lobby_Overview_3_2_Zola_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Zola_Cloth.AM_Zola_Lobby_Overview_3_2_Zola_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Gun_Skin.AM_Zola_Lobby_Overview_3_2_Gun_Skin",
+        "Bullet01": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Bullet_01.AM_Zola_Lobby_Overview_3_2_Bullet_01",
+        "Bullet02": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Overview_3_2_Bullet_02.AM_Zola_Lobby_Overview_3_2_Bullet_02"
+      }
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Idle_Face.AM_Zola_Lobby_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Idle_Cloth.AM_Zola_Lobby_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "CoffeeSet": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Idle_CoffeeSet.AM_Zola_Lobby_Idle_CoffeeSet",
+        "Folder1": "/Game/SMG/Art/Character/Human/Zola/Animation/Accompany/AM_Zola_Lobby_Idle_Folder.AM_Zola_Lobby_Idle_Folder"
+      },
+      "bAdditionalMeshCollision": true
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        0.017386,
+        0.001521,
+        -0.996043,
+        0.087143
+      ],
+      "Translation": [
+        207.998383,
+        53.999908,
+        154.0
+      ]
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/UltraSkill/LS_Zola_LevelCompleteAnim.LS_Zola_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Zola/Animation/Gacha/AS_GaCha_Start_Zola_Cloth.AS_GaCha_Start_Zola_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Zola/Animation/Gacha/AS_GaCha_Start_Zola_Motor.AS_GaCha_Start_Zola_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T09/Model/SK_T09.SK_T09",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Zola/Animation/Gacha/NEW/LS_Zola_Gacha_NEW.LS_Zola_Gacha_NEW"
+    },
+    "GachaSceneType": "ESMGGachaSceneType::None",
+    "PreviewSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/GaCha/Gacha_01/Gacha_ssr/LS_Gacha_ssr_Zola.LS_Gacha_ssr_Zola"
+    }
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_List_Zora.T_Hud_Card_Chara_List_Zora",
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara/T_Dynamic_GachaChara_Zola.T_Dynamic_GachaChara_Zola",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Zola.T_Dynamic_GachaChara_S_Zola"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Zola.T_Dynamic_CharaList_Zola",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Zora.T_Hud_Bubble_Head_Zora",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Zola.T_Dynamic_Chara_Loading_Zola",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Zola.T_Dynamic_CharaList_Zola",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Zola_930.T_Hud_Card_Chara_Big_Zola_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Zola.T_Dynamic_Skill_Base_Zola",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Zola.T_Dynamic_Skill_Passive_Zola",
+    "Card_Selected": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_Zora_Ready.T_Hud_Card_Chara_Zora_Ready",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Zola.MI_HUD_RoleLine_Zola",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Zola.T_Dynamic_CharaFav_Anecdote_Zola",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Zola_01.T_Dynamic_CharaFav_Anecdote_Zola_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Zora.T_Dynamic_Chara_Name_Zora",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Zola.T_Illustration_Chara_Body_Zola",
+      "RecordColor": [
+        0.2,
+        -0.03,
+        -0.37,
+        1.0
+      ],
+      "AchieveColor": [
+        0.105,
+        0.23,
+        0.42,
+        1.043
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Zola.T_Illustration_Chara_Motor_Zola",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Baiyang.T_Dynamic_Chara_Constellation_Baiyang"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role08.T_Chara_Skin_Role08"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.438564,
+      0.197774,
+      1.0,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.517798,
+      0.260429,
+      0.807292,
+      1.0
+    ]
+  },
+  "OffsetReferenceRootToZero": [
+    0.0,
+    0.165433,
+    6.665451
+  ],
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.577386,
+    -105.31324
+  ],
+  "CharaFavLocation": [
+    -153.0,
+    3.0,
+    -138.0
+  ],
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1",
+    "CameraDistantView": {
+      "CameraLocation": [
+        60.0,
+        0.0,
+        -6.0
+      ],
+      "CameraFOV": 40.0
+    },
+    "CameraMidView": {
+      "CameraLocation": [
+        90.0,
+        0.0,
+        1.0
+      ],
+      "CameraFOV": 30.0
+    },
+    "CameraCloseView": {
+      "CameraLocation": [
+        80.0,
+        0.0,
+        7.0
+      ],
+      "CameraFOV": 20.0
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Zola.SFX_System_Character_Zola"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Zola_Gacha_Click"
+  },
+  "AudioBattleSuccess": {
+    "Name": "Play_VOX_System_Character_Win_Zola"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_Zola_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Zola"
+  }
+}

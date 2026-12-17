@@ -1,0 +1,6 @@
+{
+  "CoreRedirects": {
+    "+StructRedirects": "(OldName=\"/Script/GAutomator.LocRequest\",NewName=\"/Script/GAutomator.Vector3DRequest\")",
+    "+PropertyRedirects": "(OldName=\"/Script/GAutomator.Response.Body\",NewName=\"/Script/GAutomator.Response.body\")"
+  }
+}

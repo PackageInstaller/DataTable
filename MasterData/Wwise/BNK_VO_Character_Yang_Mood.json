@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2910064176",
+        "@GUID": "{CEABEF67-8312-46B1-9828-CD33D0E06B2E}",
+        "@Language": "SFX",
+        "@Hash": "4070638757",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\BNK_VO_Character_Yang_Mood",
+        "ShortName": "BNK_VO_Character_Yang_Mood",
+        "Path": "BNK_VO_Character_Yang_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1856347057",
+              "@Name": "Play_VO_Character_Yang_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_But",
+              "@GUID": "{2B4946C5-9A9A-4BF4-A699-E10BFE704E2C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1923457652",
+              "@Name": "Play_VO_Character_Yang_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Bye",
+              "@GUID": "{05A1132D-8D11-4A73-BD83-9D3829FE4023}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1207581720",
+              "@Name": "Play_VO_Character_Yang_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Comfort",
+              "@GUID": "{A20EE75B-700C-433B-ABB5-11EF54373F93}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1789383786",
+              "@Name": "Play_VO_Character_Yang_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Cuz",
+              "@GUID": "{E7EE50C1-A696-424E-909E-D22AE34920FC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3500708615",
+              "@Name": "Play_VO_Character_Yang_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Echo",
+              "@GUID": "{7DC1346C-0704-44BC-945B-D24006BF39B1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2081562451",
+              "@Name": "Play_VO_Character_Yang_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Guess",
+              "@GUID": "{557EE5CB-240D-4C06-B857-9C46859E838E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2194047824",
+              "@Name": "Play_VO_Character_Yang_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Hello_A",
+              "@GUID": "{AFA5D5E1-BF43-46A7-93D3-C22B7A4287F1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2194047827",
+              "@Name": "Play_VO_Character_Yang_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Hello_B",
+              "@GUID": "{E15DC6C2-712F-4E7A-96A1-9C15995F57D7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1455010857",
+              "@Name": "Play_VO_Character_Yang_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_HowAbout",
+              "@GUID": "{14B83F3B-2B08-4410-B79A-C349E17D259C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "775604737",
+              "@Name": "Play_VO_Character_Yang_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_LookThis_A",
+              "@GUID": "{246BBA15-B131-48DB-A072-B402416C35ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "775604738",
+              "@Name": "Play_VO_Character_Yang_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_LookThis_B",
+              "@GUID": "{455D0DD6-9F12-4D78-9C43-96160095E7AA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4261131900",
+              "@Name": "Play_VO_Character_Yang_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Nani_A",
+              "@GUID": "{4DAF969D-AB9E-4774-85D2-0899F330EC14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4261131903",
+              "@Name": "Play_VO_Character_Yang_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Nani_B",
+              "@GUID": "{2ABAFFE1-4CF5-4659-B73D-CD1CF140597C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3031542289",
+              "@Name": "Play_VO_Character_Yang_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_No",
+              "@GUID": "{9DBDD3C8-A52C-4CDE-922A-6200E5F8AF0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2226043060",
+              "@Name": "Play_VO_Character_Yang_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Now",
+              "@GUID": "{3D828A71-1F9F-4161-A2DD-0DD201442F89}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3048320122",
+              "@Name": "Play_VO_Character_Yang_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_OK",
+              "@GUID": "{741A857F-564F-4A98-B61B-795114465420}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "263910436",
+              "@Name": "Play_VO_Character_Yang_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Past_A",
+              "@GUID": "{E8E104AD-7624-4D52-A734-86C08E35B6F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "263910439",
+              "@Name": "Play_VO_Character_Yang_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Past_B",
+              "@GUID": "{796FC1E1-3F90-422F-88E7-FFC7906D9B26}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3249651354",
+              "@Name": "Play_VO_Character_Yang_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_So",
+              "@GUID": "{931B910C-40FD-4896-A51D-838E71070C32}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "451932746",
+              "@Name": "Play_VO_Character_Yang_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Soga",
+              "@GUID": "{C125BAEA-FF61-4EEC-A86E-F6A8A7D53803}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1987218754",
+              "@Name": "Play_VO_Character_Yang_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_What",
+              "@GUID": "{79622521-2937-4622-BD3D-811A1523B657}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1591597909",
+              "@Name": "Play_VO_Character_Yang_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Yang_Mood\\Play_VO_Character_Yang_Mood_Yes",
+              "@GUID": "{628D515C-9C41-43C1-A58C-DC1FEA2C720B}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3195950702",
+              "@Name": "VO_Character_Yang_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_But\\VO_Character_Yang_Mood_But",
+              "@GUID": "{55F70DDA-2A2A-4144-9965-8DADB97B6F43}"
+            },
+            {
+              "@Id": "2994619219",
+              "@Name": "VO_Character_Yang_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Bye\\VO_Character_Yang_Mood_Bye",
+              "@GUID": "{B6C77FFD-97F0-4A7A-8C10-8A1BF8950B2E}"
+            },
+            {
+              "@Id": "502972963",
+              "@Name": "VO_Character_Yang_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Comfort\\VO_Character_Yang_Mood_Comfort",
+              "@GUID": "{F011F61D-7770-4020-96C9-AAACCD5C4BDB}"
+            },
+            {
+              "@Id": "3128693069",
+              "@Name": "VO_Character_Yang_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Cuz\\VO_Character_Yang_Mood_Cuz",
+              "@GUID": "{5A856EBB-9106-493E-BAD6-38C3271EF480}"
+            },
+            {
+              "@Id": "1439658454",
+              "@Name": "VO_Character_Yang_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Echo\\VO_Character_Yang_Mood_Echo",
+              "@GUID": "{6168C036-DA9E-4FFA-9E46-7A3CEFCA1188}"
+            },
+            {
+              "@Id": "2308749792",
+              "@Name": "VO_Character_Yang_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Guess\\VO_Character_Yang_Mood_Guess",
+              "@GUID": "{E3E814D9-9513-4BCC-B615-A04F8BEDB2DD}"
+            },
+            {
+              "@Id": "3295964595",
+              "@Name": "VO_Character_Yang_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Hello_A\\VO_Character_Yang_Mood_Hello_A",
+              "@GUID": "{4774A7E6-5524-406C-AB19-1A8DFCE26195}"
+            },
+            {
+              "@Id": "3295964592",
+              "@Name": "VO_Character_Yang_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Hello_B\\VO_Character_Yang_Mood_Hello_B",
+              "@GUID": "{CA4CA076-20F9-4368-9DF0-CA24A2AB24B2}"
+            },
+            {
+              "@Id": "1033637300",
+              "@Name": "VO_Character_Yang_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_HowAbout\\VO_Character_Yang_Mood_HowAbout",
+              "@GUID": "{60FED899-F69A-4FA2-B31A-870CF3F67090}"
+            },
+            {
+              "@Id": "372170248",
+              "@Name": "VO_Character_Yang_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_LookThis_A\\VO_Character_Yang_Mood_LookThis_A",
+              "@GUID": "{2CED5AEF-DDC8-46D9-8727-AEA41BC653CB}"
+            },
+            {
+              "@Id": "372170251",
+              "@Name": "VO_Character_Yang_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_LookThis_B\\VO_Character_Yang_Mood_LookThis_B",
+              "@GUID": "{9AC476E6-B7CD-4D43-8B4D-7D5C01425319}"
+            },
+            {
+              "@Id": "1042111953",
+              "@Name": "VO_Character_Yang_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Nani_A\\VO_Character_Yang_Mood_Nani_A",
+              "@GUID": "{814852F1-2607-40A1-9833-1962143D44B6}"
+            },
+            {
+              "@Id": "1042111954",
+              "@Name": "VO_Character_Yang_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Nani_B\\VO_Character_Yang_Mood_Nani_B",
+              "@GUID": "{9102F72E-9B9F-4A4E-86F6-1AF5E540E262}"
+            },
+            {
+              "@Id": "3140813584",
+              "@Name": "VO_Character_Yang_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_No\\VO_Character_Yang_Mood_No",
+              "@GUID": "{DAF3974D-8211-42BF-8839-56E3108CD6CA}"
+            },
+            {
+              "@Id": "3295924807",
+              "@Name": "VO_Character_Yang_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Now\\VO_Character_Yang_Mood_Now",
+              "@GUID": "{CCB0DB46-9683-4C47-9A9B-32F6AC56A689}"
+            },
+            {
+              "@Id": "3124035975",
+              "@Name": "VO_Character_Yang_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_OK\\VO_Character_Yang_Mood_OK",
+              "@GUID": "{97496A76-CC55-4E38-A9CD-484A86913DB1}"
+            },
+            {
+              "@Id": "3810325097",
+              "@Name": "VO_Character_Yang_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Past_A\\VO_Character_Yang_Mood_Past_A",
+              "@GUID": "{272A6535-4470-4DB1-949F-585DCEA777D4}"
+            },
+            {
+              "@Id": "3810325098",
+              "@Name": "VO_Character_Yang_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Past_B\\VO_Character_Yang_Mood_Past_B",
+              "@GUID": "{8AF7FDC2-3C8F-4E31-AB4C-3B166019235F}"
+            },
+            {
+              "@Id": "3459588359",
+              "@Name": "VO_Character_Yang_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_So\\VO_Character_Yang_Mood_So",
+              "@GUID": "{A1D6AD42-6C54-484D-A4E6-91E4BDF08EB2}"
+            },
+            {
+              "@Id": "2392224807",
+              "@Name": "VO_Character_Yang_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Soga\\VO_Character_Yang_Mood_Soga",
+              "@GUID": "{AC292432-185F-4F80-9A37-2C3134B6601B}"
+            },
+            {
+              "@Id": "1703149595",
+              "@Name": "VO_Character_Yang_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_What\\VO_Character_Yang_Mood_What",
+              "@GUID": "{E4F93BA9-E1B3-4200-877D-9881B0038186}"
+            },
+            {
+              "@Id": "3197377562",
+              "@Name": "VO_Character_Yang_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood\\VO_Character_Yang_Mood_Yes\\VO_Character_Yang_Mood_Yes",
+              "@GUID": "{D423CB5D-2185-42F3-BC4B-AB250145203D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

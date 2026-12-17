@@ -1,0 +1,43 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1587516570",
+        "@GUID": "{B7A6108B-973A-4DF9-A3AA-C73C52CC26E4}",
+        "@Language": "SFX",
+        "@Hash": "108500448",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Kyre_System\\BNK_VO_Character_Kyre_System",
+        "ShortName": "BNK_VO_Character_Kyre_System",
+        "Path": "BNK_VO_Character_Kyre_System.bnk",
+        "IncludedEvents": {
+          "Event": {
+            "@Id": "198327285",
+            "@Name": "Play_VO_Character_Kyre_System_Favor_RiderGift_001",
+            "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Kyre_System\\Play_VO_Character_Kyre_System_Favor_RiderGift_001",
+            "@GUID": "{AD0E9C82-6A0C-418C-A56B-789007F1D1BF}",
+            "@DurationType": "Unknown"
+          }
+        },
+        "ExternalSources": {
+          "Source": {
+            "@Id": "1035729958",
+            "@Name": "VO_Character_Kyre_System_Favor_RiderGift_001",
+            "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Kyre_System\\VO_Character_Kyre_System\\VO_Character_Kyre_System_Favor_RiderGift_001\\VO_Character_Kyre_System_Favor_RiderGift_001",
+            "@GUID": "{3AFB774D-8E63-4663-AE10-0B0BF72A6D13}"
+          }
+        }
+      }
+    }
+  }
+}

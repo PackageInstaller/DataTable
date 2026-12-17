@@ -1,0 +1,2324 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2726777694",
+        "@GUID": "{0296CCE8-7043-4BB2-8F5B-C015BF9501D8}",
+        "@Language": "SFX",
+        "@Hash": "1793948190",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_System",
+        "ShortName": "Mus_System",
+        "Path": "Mus_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2170890370",
+              "@Name": "Mute_Mus_System",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Mute_Mus_System",
+              "@GUID": "{776C2A39-5A15-4C78-851C-7A039C2FFC79}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2311968482",
+              "@Name": "Mute_Mus_System_Base",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Mute_Mus_System_Base",
+              "@GUID": "{2ACF55DC-3A31-45A9-A7BD-C7E3117A83AD}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2426553653",
+              "@Name": "Play_Mus_System_05_NoMP_Kaleido_Qianzi_Theme_BPM150_Mix6_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_05_NoMP_Kaleido_Qianzi_Theme_BPM150_Mix6_OneShot",
+              "@GUID": "{9019B61A-CC12-44EF-BD0B-4E0E33605181}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "124.",
+              "@DurationMax": "124.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "339432879",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_05_NoMP_Kaleido_Qianzi_Theme_BPM150_Mix6.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_05_NoMP_Kaleido_Qianzi_Theme_BPM150_Mix6_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "156677461",
+              "@Name": "Play_Mus_System_AMSRLobby_Temp_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_AMSRLobby_Temp_OneShot",
+              "@GUID": "{BB089EE3-8A81-41FA-BEE9-19A84781F21E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "99.956184",
+              "@DurationMax": "99.956184",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "464907136",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_AMSRLobby_Temp.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_AMSRLobby_Temp_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3734077224",
+              "@Name": "Play_Mus_System_Battle_Band_24_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Battle_Band_24_OneShot",
+              "@GUID": "{2226CD6C-B65E-4733-9084-F430985F6ED3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "70.488068",
+              "@DurationMax": "70.488068",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "291663446",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Battle_Band_24.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Battle_Band_24_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4169369702",
+              "@Name": "Play_Mus_System_Battle_Band_26_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Battle_Band_26_OneShot",
+              "@GUID": "{CCC923C8-5ECF-44FC-9BFE-CAD89361A9B0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "93.20002",
+              "@DurationMax": "93.20002",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "607623924",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Battle_Band_26.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Battle_Band_26_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "588144519",
+              "@Name": "Play_Mus_System_Battle_PreLude_01_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Battle_PreLude_01_OneShot",
+              "@GUID": "{610107DB-26F8-4DBE-B644-83F4F7555429}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "62.",
+              "@DurationMax": "62.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "157426701",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Battle_PreLude_01.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Battle_PreLude_01_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3940825755",
+              "@Name": "Play_Mus_System_CatGuard",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_CatGuard",
+              "@GUID": "{994C3B64-2725-43A4-91DA-F658B477A4C2}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "125057560",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Lobby_CatGuard.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Lobby_CatGuard_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "125057560",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Lobby_CatGuard.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Lobby_CatGuard_F69A0B32.wem",
+                  "PrefetchSize": "3375"
+                }
+              }
+            },
+            {
+              "@Id": "3334985532",
+              "@Name": "Play_Mus_System_CreateRole",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_CreateRole",
+              "@GUID": "{148CA7D6-1328-468F-A5ED-AB570B1189A1}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "280507209",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished.wav",
+                    "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "1034708479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Login\\Mus_CreateRole_Finished_BPM150_250612.wav",
+                    "Path": "SFX\\Music\\Login\\Mus_CreateRole_Finished_BPM150_250612_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "280507209",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished.wav",
+                    "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished_4766FE73.wem",
+                    "PrefetchSize": "219"
+                  },
+                  {
+                    "@Id": "1034708479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Login\\Mus_CreateRole_Finished_BPM150_250612.wav",
+                    "Path": "SFX\\Music\\Login\\Mus_CreateRole_Finished_BPM150_250612_4766FE73.wem",
+                    "PrefetchSize": "2704"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{F3DE94CA-D5D4-44C7-AD12-01482BE5421A}",
+                    "Media": {
+                      "File": {
+                        "@Id": "280507209"
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{F48043C1-A6BB-4BD4-9FD6-5BA060C8F52F}",
+                    "Media": {
+                      "File": {
+                        "@Id": "1034708479"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1404247761",
+              "@Name": "Play_Mus_System_Crying_Waltz_11_04_CutScene_Ver_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Crying_Waltz_11_04_CutScene_Ver_OneShot",
+              "@GUID": "{6159FCA1-2D04-46FC-8545-4376098C90E4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "65.",
+              "@DurationMax": "65.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "254628937",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Crying_Waltz_11_04_CutScene_Ver.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Crying_Waltz_11_04_CutScene_Ver_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3683339667",
+              "@Name": "Play_Mus_System_DLG_Fear_ToughBattle_R03_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Fear_ToughBattle_R03_OneShot",
+              "@GUID": "{E59C7B57-D809-4DFB-8214-0BC5E106FCD2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "124.309265",
+              "@DurationMax": "124.309265",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "989876583",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Fear_ToughBattle_R03.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Fear_ToughBattle_R03_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2067975856",
+              "@Name": "Play_Mus_System_DLG_Joy_LightHearted_NewVersion_1114_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Joy_LightHearted_NewVersion_1114_OneShot",
+              "@GUID": "{B7B9B263-4F6A-43F7-87DA-FBC5AD7572D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "54.545456",
+              "@DurationMax": "54.545456",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "292056299",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Joy_LightHearted-NewVersion-1114.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Joy_LightHearted-NewVersion-1114_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4253872402",
+              "@Name": "Play_Mus_System_DLG_Joy_Soothe_R03_BPM110_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Joy_Soothe_R03_BPM110_OneShot",
+              "@GUID": "{1CA31098-294B-4CA3-B4BF-9225BCE6BF9D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "124.786667",
+              "@DurationMax": "124.786667",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1027266718",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Joy_Soothe_R03_BPM110.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Joy_Soothe_R03_BPM110_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "465250834",
+              "@Name": "Play_Mus_System_DLG_Moliere_Memories_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Moliere_Memories_OneShot",
+              "@GUID": "{CA78A810-3DFF-4E48-97E4-4692524FB35F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "101.358162",
+              "@DurationMax": "101.358162",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "187622740",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Moliere_Memories.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Moliere_Memories_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3160539996",
+              "@Name": "Play_Mus_System_DLG_Neutral_Departure_0721_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Neutral_Departure_0721_OneShot",
+              "@GUID": "{A60A38D5-B225-4844-BBA5-EB6FDDF7AEEA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "100.465126",
+              "@DurationMax": "100.465126",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "946644443",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Neutral_Departure-0721.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Neutral_Departure-0721_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "750214315",
+              "@Name": "Play_Mus_System_DLG_Neutral_Tired_1015_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Neutral_Tired_1015_OneShot",
+              "@GUID": "{F6A4F8E8-E63F-4B68-9100-D1AE32AA191C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "60.",
+              "@DurationMax": "60.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "809857634",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Neutral_Tired-1015.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Neutral_Tired-1015_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2362270376",
+              "@Name": "Play_Mus_System_DLG_Rideon_Orchestral_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Rideon_Orchestral_OneShot",
+              "@GUID": "{13A27252-9DE2-412D-9A45-6EF18B28E1F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "491.5",
+              "@DurationMax": "491.5",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "369060303",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Rideon_Orchestral.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Rideon_Orchestral_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3744161174",
+              "@Name": "Play_Mus_System_DLG_Sorrow_LonelyPiano_1015_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Sorrow_LonelyPiano_1015_OneShot",
+              "@GUID": "{5A2B0131-5B49-496A-AD09-77554DC5781B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "64.",
+              "@DurationMax": "64.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "552937857",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Sorrow_LonelyPiano-1015.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Sorrow_LonelyPiano-1015_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3731276405",
+              "@Name": "Play_Mus_System_DLG_Sorrow_PastStory_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Sorrow_PastStory_OneShot",
+              "@GUID": "{193352E3-3586-449C-B1AC-55189E6C5DF6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "91.058838",
+              "@DurationMax": "91.058838",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "110477894",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Sorrow_PastStory.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Sorrow_PastStory_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "300395893",
+              "@Name": "Play_Mus_System_DLG_Sorrow_Sorrowful_BPM93_306_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_DLG_Sorrow_Sorrowful_BPM93_306_OneShot",
+              "@GUID": "{B94C2FD4-BB22-4C7F-B640-8AF79BB7A94B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "148.453613",
+              "@DurationMax": "148.453613",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "7581110",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_DLG_Sorrow_Sorrowful_BPM93_306.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_DLG_Sorrow_Sorrowful_BPM93_306_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2426264363",
+              "@Name": "Play_Mus_System_Drama_Main_00_25YearsLater_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Drama_Main_00_25YearsLater_OneShot",
+              "@GUID": "{B72A7398-463E-450E-B4B7-1720B90DEA1E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "31.615",
+              "@DurationMax": "31.615",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "996967131",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Drama_Main_00_25YearsLater.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Drama_Main_00_25YearsLater_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4245945280",
+              "@Name": "Play_Mus_System_Drama_Main_00_NanaFarewell_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Drama_Main_00_NanaFarewell_OneShot",
+              "@GUID": "{476194E6-4E62-4D27-A77A-E1BB82D2ACB0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "38.931313",
+              "@DurationMax": "38.931313",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "869669196",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Drama_Main_00_NanaFarewell.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Drama_Main_00_NanaFarewell_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4252270231",
+              "@Name": "Play_Mus_System_Drama_Main_00_TangoFight_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Drama_Main_00_TangoFight_OneShot",
+              "@GUID": "{6EA8F7AA-035D-4516-8EE4-EA038403F192}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "54.246624",
+              "@DurationMax": "54.246624",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "749591788",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Drama_Main_00_TangoFight.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Drama_Main_00_TangoFight_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1572484175",
+              "@Name": "Play_Mus_System_Drama_Moods_Joy_Graceful_BPM100_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Drama_Moods_Joy_Graceful_BPM100_OneShot",
+              "@GUID": "{3A671585-7BDC-40DA-B222-D3A177438C8D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "64.800018",
+              "@DurationMax": "64.800018",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "430423471",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Drama_Moods_Joy_Graceful_BPM100.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Drama_Moods_Joy_Graceful_BPM100_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2566308384",
+              "@Name": "Play_Mus_System_Drama_Moods_Joy_Night_BPM69_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Drama_Moods_Joy_Night_BPM69_OneShot",
+              "@GUID": "{FBA829C4-64E9-474A-89DA-1FE30BE524F6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "96.521729",
+              "@DurationMax": "96.521729",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "480694101",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Drama_Moods_Joy_Night_BPM69.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Drama_Moods_Joy_Night_BPM69_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1525348676",
+              "@Name": "Play_Mus_System_Drama_Moods_Joy_Tennen_BPM100_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Drama_Moods_Joy_Tennen_BPM100_OneShot",
+              "@GUID": "{94FBD1BD-52D8-462E-BD5E-0232D7FC34D2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "63.000019",
+              "@DurationMax": "63.000019",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "808804147",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Drama_Moods_Joy_Tennen_BPM100.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Drama_Moods_Joy_Tennen_BPM100_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1334133451",
+              "@Name": "Play_Mus_System_FLASHBANG_MP250701_T01_Full_250713_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_FLASHBANG_MP250701_T01_Full_250713_OneShot",
+              "@GUID": "{E25EF09A-B0D8-4B9B-BB94-FCBE75226DC7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "63.18",
+              "@DurationMax": "63.18",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "864246841",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_FLASHBANG_MP250701_T01_Full_250713.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_FLASHBANG_MP250701_T01_Full_250713_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1459010650",
+              "@Name": "Play_Mus_System_Gacha_Result",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Gacha_Result",
+              "@GUID": "{4296F54E-6DFF-4E05-AD9E-8B8EBD04D81B}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "152846845",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\0607_Gacha Music_intro_bpm134.wav",
+                    "Path": "SFX\\Music_Temp\\0607_Gacha Music_intro_bpm134_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "653258425",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Gacha_Result_SSR.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Gacha_Result_SSR_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "152846845",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\0607_Gacha Music_intro_bpm134.wav",
+                    "Path": "SFX\\Music_Temp\\0607_Gacha Music_intro_bpm134_F69A0B32.wem",
+                    "PrefetchSize": "1655"
+                  },
+                  {
+                    "@Id": "653258425",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Gacha_Result_SSR.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Gacha_Result_SSR_F69A0B32.wem",
+                    "PrefetchSize": "2111"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "885522955",
+              "@Name": "Play_Mus_System_Gacha_Result_SSR",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Gacha_Result_SSR",
+              "@GUID": "{C5022ABA-2D87-4729-B067-EF9E0E9685CB}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "32560166",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\20240401 login rev2.wav",
+                  "Path": "SFX\\Music_Temp\\20240401 login rev2_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "32560166",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\20240401 login rev2.wav",
+                  "Path": "SFX\\Music_Temp\\20240401 login rev2_F69A0B32.wem",
+                  "PrefetchSize": "2578"
+                }
+              }
+            },
+            {
+              "@Id": "286364336",
+              "@Name": "Play_Mus_System_Lobby_Adodol",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Adodol",
+              "@GUID": "{FBDF6ECA-1595-4A78-AF0E-C839F4900E08}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "389818291",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Adodol_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Adodol_Singing_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "483435745",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Adodol.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Adodol_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "389818291",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Adodol_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Adodol_Singing_F69A0B32.wem",
+                    "PrefetchSize": "1511"
+                  },
+                  {
+                    "@Id": "483435745",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Adodol.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Adodol_F69A0B32.wem",
+                    "PrefetchSize": "3654"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1761592954",
+              "@Name": "Play_Mus_System_Lobby_Akiko",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Akiko",
+              "@GUID": "{96D8D28B-B351-4A86-B1D9-79AA56331889}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "54019107",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Akiko_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Akiko_0710_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "427939977",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Akiko_Singing_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Akiko_Singing_0710_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "54019107",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Akiko_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Akiko_0710_F69A0B32.wem",
+                    "PrefetchSize": "4884"
+                  },
+                  {
+                    "@Id": "427939977",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Akiko_Singing_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Akiko_Singing_0710_F69A0B32.wem",
+                    "PrefetchSize": "1366"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3455835900",
+              "@Name": "Play_Mus_System_Lobby_AMSR_Default",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_AMSR_Default",
+              "@GUID": "{EE2615EF-B291-4142-831D-034A14A38D08}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "525470838",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_AMSRLobby_Temp.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_AMSRLobby_Temp_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "525470838",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_AMSRLobby_Temp.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_AMSRLobby_Temp_F69A0B32.wem",
+                  "PrefetchSize": "1691"
+                }
+              }
+            },
+            {
+              "@Id": "3785672709",
+              "@Name": "Play_Mus_System_Lobby_Balcony",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Play_Mus_System_Lobby_Balcony",
+              "@GUID": "{973683BF-AB29-4746-9566-166DDFF9C3AC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "210404107",
+              "@Name": "Play_Mus_System_Lobby_Bus",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Play_Mus_System_Lobby_Bus",
+              "@GUID": "{F2984FA5-38AA-4A4E-9847-36A680E4FDB3}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "83552871",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Bus_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Bus_0710_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "684923506",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Bus_Nana_Singing_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Bus_Nana_Singing_0710_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "83552871",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Bus_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Bus_0710_F69A0B32.wem",
+                    "PrefetchSize": "4846"
+                  },
+                  {
+                    "@Id": "684923506",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Bus_Nana_Singing_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Bus_Nana_Singing_0710_F69A0B32.wem",
+                    "PrefetchSize": "1762"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1266281783",
+              "@Name": "Play_Mus_System_Lobby_CharaShow",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_CharaShow",
+              "@GUID": "{B588070B-887A-4C1B-AC5D-44FA15F8D231}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "263407211",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Gacha_2412_Sebao_Temp.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Gacha_2412_Sebao_Temp_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "313820740",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Charashow_Loop.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Charashow_Loop_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "263407211",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Gacha_2412_Sebao_Temp.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Gacha_2412_Sebao_Temp_F69A0B32.wem",
+                    "PrefetchSize": "2272"
+                  },
+                  {
+                    "@Id": "313820740",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Charashow_Loop.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Charashow_Loop_F69A0B32.wem",
+                    "PrefetchSize": "2275"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2010953923",
+              "@Name": "Play_Mus_System_Lobby_CharaShow_MotorPreview",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_CharaShow_MotorPreview",
+              "@GUID": "{6025B9E4-5B9E-4F76-9BFC-75FBE3DB05F4}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "853388036",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\0607_Gacha Music_trkB_bpm147.wav",
+                  "Path": "SFX\\Music_Temp\\0607_Gacha Music_trkB_bpm147_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "853388036",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\0607_Gacha Music_trkB_bpm147.wav",
+                  "Path": "SFX\\Music_Temp\\0607_Gacha Music_trkB_bpm147_F69A0B32.wem",
+                  "PrefetchSize": "1881"
+                }
+              }
+            },
+            {
+              "@Id": "3127132874",
+              "@Name": "Play_Mus_System_Lobby_Chifuyu",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Chifuyu",
+              "@GUID": "{41D76F4B-3D00-42B0-B524-066CB39F22C3}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem",
+                    "PrefetchSize": "1785"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem",
+                    "PrefetchSize": "3598"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3824655050",
+              "@Name": "Play_Mus_System_Lobby_Collections",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Collections",
+              "@GUID": "{4A92B1CD-8FA9-49D4-9BEB-5A7FE5CF90E7}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "96793708",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Lobby_Collections.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Lobby_Collections_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "96793708",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Lobby_Collections.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Lobby_Collections_F69A0B32.wem",
+                  "PrefetchSize": "2950"
+                }
+              }
+            },
+            {
+              "@Id": "1262386786",
+              "@Name": "Play_Mus_System_Lobby_Default",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Play_Mus_System_Lobby_Default",
+              "@GUID": "{E230FF6F-DE13-4A57-A605-2100B02F5CDF}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "547097642",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Default_Snowight_BPM83.wav",
+                  "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Default_Snowight_BPM83_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "547097642",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Default_Snowight_BPM83.wav",
+                  "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Default_Snowight_BPM83_F69A0B32.wem",
+                  "PrefetchSize": "4040"
+                }
+              }
+            },
+            {
+              "@Id": "4294047507",
+              "@Name": "Play_Mus_System_Lobby_Default_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Lobby_Default_OneShot",
+              "@GUID": "{137E4044-B003-4ABF-A543-4A45220D35FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "189.397614",
+              "@DurationMax": "189.397614",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "414970683",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_System_Lobby_Default_Snowight_BPM83.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_System_Lobby_Default_Snowight_BPM83_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1427163331",
+              "@Name": "Play_Mus_System_Lobby_Domain",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain",
+              "@GUID": "{C511E6D0-0CA5-41BC-B21F-6E0C7688F176}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "685452207",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "685452207",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem",
+                  "PrefetchSize": "200"
+                }
+              }
+            },
+            {
+              "@Id": "3730456499",
+              "@Name": "Play_Mus_System_Lobby_Domain_BossRush",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain_BossRush",
+              "@GUID": "{F4A25E3A-515E-41CD-AA4C-43C4316F89F1}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "895485910",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_InsectKill_2412_Sebao_Temp.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_InsectKill_2412_Sebao_Temp_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "895485910",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_InsectKill_2412_Sebao_Temp.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_InsectKill_2412_Sebao_Temp_F69A0B32.wem",
+                  "PrefetchSize": "2123"
+                }
+              }
+            },
+            {
+              "@Id": "677238210",
+              "@Name": "Play_Mus_System_Lobby_Domain_ConsciousnessSea",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain_ConsciousnessSea",
+              "@GUID": "{26B35F36-02EB-4F4B-9EF9-47CA6242D91E}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "685452207",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "685452207",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem",
+                  "PrefetchSize": "200"
+                }
+              }
+            },
+            {
+              "@Id": "1893729654",
+              "@Name": "Play_Mus_System_Lobby_Domain_Duomo",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain_Duomo",
+              "@GUID": "{7299CFB7-DCFC-466D-86A1-ED3D5C626673}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "297414118",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "685452207",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "297414118",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93_F69A0B32.wem",
+                    "PrefetchSize": "2982"
+                  },
+                  {
+                    "@Id": "685452207",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem",
+                    "PrefetchSize": "200"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2260503459",
+              "@Name": "Play_Mus_System_Lobby_Domain_Haichuan",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain_Haichuan",
+              "@GUID": "{DFF97D5C-11CE-448D-8D05-6511C252E485}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "297414118",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "685452207",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "297414118",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93_F69A0B32.wem",
+                    "PrefetchSize": "2982"
+                  },
+                  {
+                    "@Id": "685452207",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem",
+                    "PrefetchSize": "200"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1556505101",
+              "@Name": "Play_Mus_System_Lobby_Domain_Rougue",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain_Rougue",
+              "@GUID": "{755D26B6-50E2-4411-AA5C-FC30EB5EE1AE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "297414118",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "297414118",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93_F69A0B32.wem",
+                  "PrefetchSize": "2982"
+                }
+              }
+            },
+            {
+              "@Id": "223750491",
+              "@Name": "Play_Mus_System_Lobby_Domain_Rougue_FinalBoss",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain_Rougue_FinalBoss",
+              "@GUID": "{12F0EC4D-2D2E-4802-A783-5EC12BD00F34}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "741001448",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Anger\\Mus_DLG_Anger_Intimidation_BPM100_A.wav",
+                  "Path": "SFX\\Music\\Drama\\Anger\\Mus_DLG_Anger_Intimidation_BPM100_A_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "741001448",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Anger\\Mus_DLG_Anger_Intimidation_BPM100_A.wav",
+                  "Path": "SFX\\Music\\Drama\\Anger\\Mus_DLG_Anger_Intimidation_BPM100_A_F69A0B32.wem",
+                  "PrefetchSize": "2887"
+                }
+              }
+            },
+            {
+              "@Id": "3561261867",
+              "@Name": "Play_Mus_System_Lobby_Domain_Wenze",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain_Wenze",
+              "@GUID": "{DE7511E9-2510-4868-B39B-EFAADEB207A2}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "297414118",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "685452207",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "297414118",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93.wav",
+                    "Path": "SFX\\Music\\System\\Mus_System_Map_Wenze_Stephane_BPM93_F69A0B32.wem",
+                    "PrefetchSize": "2982"
+                  },
+                  {
+                    "@Id": "685452207",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem",
+                    "PrefetchSize": "200"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2791929063",
+              "@Name": "Play_Mus_System_Lobby_Domain_WinterDistrict",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Domain_WinterDistrict",
+              "@GUID": "{4AE987E0-381D-4324-AB9E-3EED68A66A2D}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "151904472",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Event\\Mus_System_Map_WinterDistrict_BPM84.wav",
+                  "Path": "SFX\\Music\\System\\Event\\Mus_System_Map_WinterDistrict_BPM84_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "425918535",
+              "@Name": "Play_Mus_System_Lobby_Gacha",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Gacha",
+              "@GUID": "{6B10A931-31E4-4700-BAC7-72B084755D1A}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "263407211",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Gacha_2412_Sebao_Temp.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Gacha_2412_Sebao_Temp_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "263407211",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Gacha_2412_Sebao_Temp.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Gacha_2412_Sebao_Temp_F69A0B32.wem",
+                  "PrefetchSize": "2272"
+                }
+              }
+            },
+            {
+              "@Id": "3879160560",
+              "@Name": "Play_Mus_System_Lobby_Giselle",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Giselle",
+              "@GUID": "{E93DE064-5378-4C50-9067-5F640E23AA0D}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem",
+                    "PrefetchSize": "1785"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem",
+                    "PrefetchSize": "3598"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2862330534",
+              "@Name": "Play_Mus_System_Lobby_Hakurei",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Hakurei",
+              "@GUID": "{11A55964-F328-4739-AE2C-6A1862BB2776}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "685314131",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Hakurei_Singing_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Hakurei_Singing_0710_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "748978302",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Hakurei_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Hakurei_0710_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "685314131",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Hakurei_Singing_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Hakurei_Singing_0710_F69A0B32.wem",
+                    "PrefetchSize": "1751"
+                  },
+                  {
+                    "@Id": "748978302",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Hakurei_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Hakurei_0710_F69A0B32.wem",
+                    "PrefetchSize": "1397"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2289592973",
+              "@Name": "Play_Mus_System_Lobby_Haru",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Haru",
+              "@GUID": "{0D670298-D22A-4CF8-9900-5EA0630806D5}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem",
+                    "PrefetchSize": "1785"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem",
+                    "PrefetchSize": "3598"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1029643781",
+              "@Name": "Play_Mus_System_Lobby_Hazuki",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Hazuki",
+              "@GUID": "{A4FFB044-4646-4342-A1C3-CA039994584B}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "56957062",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_System_Lobby_Hazuki_BPM73.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_System_Lobby_Hazuki_BPM73_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "318995641",
+              "@Name": "Play_Mus_System_Lobby_Jormungia",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Jormungia",
+              "@GUID": "{541D5BA0-D009-4481-868D-4F9BA0902D14}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "782795407",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Jormungia_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Jormungia_Singing_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "846704001",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Jormungia.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Jormungia_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "782795407",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Jormungia_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Jormungia_Singing_F69A0B32.wem",
+                    "PrefetchSize": "2497"
+                  },
+                  {
+                    "@Id": "846704001",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Jormungia.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Jormungia_F69A0B32.wem",
+                    "PrefetchSize": "3504"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1451713079",
+              "@Name": "Play_Mus_System_Lobby_Kizuna",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Kizuna",
+              "@GUID": "{847B6FC1-D13B-4809-BCD1-2D4A740569C4}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1055574335",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Lobby_KizunaV3.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Lobby_KizunaV3_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1055574335",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Lobby_KizunaV3.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Lobby_KizunaV3_F69A0B32.wem",
+                  "PrefetchSize": "3883"
+                }
+              }
+            },
+            {
+              "@Id": "2148845690",
+              "@Name": "Play_Mus_System_Lobby_Lucinia",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Lucinia",
+              "@GUID": "{7AFED311-A465-4CC6-905B-49D5C3A75888}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "359114001",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Lucinia_BPM90_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Lucinia_BPM90_Base_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "539575843",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Lucinia_BPM90_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Lucinia_BPM90_Singing_F69A0B32.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3165802814",
+              "@Name": "Play_Mus_System_Lobby_Mehaya",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Mehaya",
+              "@GUID": "{D2BE6D4A-E32F-42F0-95D9-8A9A378F878A}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem",
+                    "PrefetchSize": "1785"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem",
+                    "PrefetchSize": "3598"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3730570907",
+              "@Name": "Play_Mus_System_Lobby_Metis",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Metis",
+              "@GUID": "{D72490E2-FE26-4CFA-9461-DB63483DF8B5}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem",
+                    "PrefetchSize": "1785"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem",
+                    "PrefetchSize": "3598"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "976935715",
+              "@Name": "Play_Mus_System_Lobby_PlayList_End",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Music_System_PlayList_Control\\Play_Mus_System_Lobby_PlayList_End",
+              "@GUID": "{324A8907-954F-44D5-8A47-5B19B0B43CA0}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "569879288",
+              "@Name": "Play_Mus_System_Lobby_PlayList_Start",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Music_System_PlayList_Control\\Play_Mus_System_Lobby_PlayList_Start",
+              "@GUID": "{087F0502-B3AA-4E7F-A83E-50135C337260}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1954103762",
+              "@Name": "Play_Mus_System_Lobby_Prome",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Prome",
+              "@GUID": "{BC513BFE-274D-4F08-AE3D-11191474A1DE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "188555815",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_Singing_BPM120.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_Singing_BPM120_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "606667670",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_Silence_1s.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_Silence_1s_3D1D1BA5.wem"
+                  },
+                  {
+                    "@Id": "1052040529",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_MMA_BPM120.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_MMA_BPM120_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "188555815",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_Singing_BPM120.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_Singing_BPM120_F69A0B32.wem",
+                    "PrefetchSize": "3502"
+                  },
+                  {
+                    "@Id": "606667670",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\Mus_Silence_1s.wav",
+                    "Path": "SFX\\Music_Temp\\Mus_Silence_1s_3D1D1BA5.wem",
+                    "PrefetchSize": "180"
+                  },
+                  {
+                    "@Id": "1052040529",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_MMA_BPM120.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_MMA_BPM120_F69A0B32.wem",
+                    "PrefetchSize": "1811"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2137427664",
+                  "@Name": "Aux_Music_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music\\Aux_Music_Reverb",
+                  "@GUID": "{83DAED9E-D2B0-48E4-A5BF-75F039B3DD7B}"
+                }
+              }
+            },
+            {
+              "@Id": "2429716978",
+              "@Name": "Play_Mus_System_Lobby_Rico",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Rico",
+              "@GUID": "{9390D0AB-773C-4E3D-AB0D-C03E2595262A}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem",
+                    "PrefetchSize": "1785"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem",
+                    "PrefetchSize": "3598"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3499829648",
+              "@Name": "Play_Mus_System_Lobby_Riyuko",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Riyuko",
+              "@GUID": "{FE0C2029-2D76-4071-B06C-78635851B201}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "115685089",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Riyuko_BPM92_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Riyuko_BPM92_Singing_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "514677694",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Riyuko_BPM92_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Riyuko_BPM92_Base_F69A0B32.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "548369316",
+              "@Name": "Play_Mus_System_Lobby_Sei",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Sei",
+              "@GUID": "{A5DBD3E2-F90A-4ED9-B2BE-9CF2B834D1C4}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544066461",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Base_F69A0B32.wem",
+                    "PrefetchSize": "1785"
+                  },
+                  {
+                    "@Id": "943051504",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mehaya_BPM65_Singing_F69A0B32.wem",
+                    "PrefetchSize": "3598"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2731983468",
+              "@Name": "Play_Mus_System_Lobby_Shikibu",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Shikibu",
+              "@GUID": "{ADED6C17-02BE-48DD-B6C0-A491742A1E87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "722801774",
+              "@Name": "Play_Mus_System_Lobby_Siro",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Siro",
+              "@GUID": "{D5CD4A33-69FD-47BB-8461-389413A695D1}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "680691085",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_Siro_Lobby_Temp.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_Siro_Lobby_Temp_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "680691085",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_Siro_Lobby_Temp.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_Siro_Lobby_Temp_F69A0B32.wem",
+                  "PrefetchSize": "2845"
+                }
+              }
+            },
+            {
+              "@Id": "3690411223",
+              "@Name": "Play_Mus_System_Lobby_Stairway",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Play_Mus_System_Lobby_Stairway",
+              "@GUID": "{C259D640-B42A-46BC-B9E9-91215A3E1E00}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1045371026",
+              "@Name": "Play_Mus_System_Lobby_Store",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Store",
+              "@GUID": "{D4971D16-EF98-4227-80B6-9EC5B73FC276}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "738541126",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Lobby_StroreV3.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Lobby_StroreV3_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "738541126",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Mus_System_Lobby_StroreV3.wav",
+                  "Path": "SFX\\Music\\System\\Mus_System_Lobby_StroreV3_F69A0B32.wem",
+                  "PrefetchSize": "2257"
+                }
+              }
+            },
+            {
+              "@Id": "1045371022",
+              "@Name": "Play_Mus_System_Lobby_Story",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Play_Mus_System_Lobby_Story",
+              "@GUID": "{8FC6AC96-893E-4031-9F5E-E2DBCA7C7013}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "685452207",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "685452207",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_System_Motorcycle_AmbTuned.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_System_Motorcycle_AmbTuned_F69A0B32.wem",
+                  "PrefetchSize": "200"
+                }
+              }
+            },
+            {
+              "@Id": "1625917547",
+              "@Name": "Play_Mus_System_Lobby_UC",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_UC",
+              "@GUID": "{BCED21B9-AE56-4CB3-9D37-20AEE3A08CF7}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "341666334",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Fullsize_RoughMixing_0313.wav",
+                  "Path": "SFX\\Music_Temp\\Fullsize_RoughMixing_0313_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "341666334",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Fullsize_RoughMixing_0313.wav",
+                  "Path": "SFX\\Music_Temp\\Fullsize_RoughMixing_0313_F69A0B32.wem",
+                  "PrefetchSize": "3381"
+                }
+              }
+            },
+            {
+              "@Id": "2269732734",
+              "@Name": "Play_Mus_System_Lobby_UC_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Lobby_UC_OneShot",
+              "@GUID": "{D366CFAF-76F4-4283-8CFE-0CC353A0B41E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "174.310928",
+              "@DurationMax": "174.310928",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "341666334",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Fullsize_RoughMixing_0313.wav",
+                  "Path": "SFX\\Music_Temp\\Fullsize_RoughMixing_0313_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "341666334",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Fullsize_RoughMixing_0313.wav",
+                  "Path": "SFX\\Music_Temp\\Fullsize_RoughMixing_0313_F69A0B32.wem",
+                  "PrefetchSize": "3381"
+                }
+              }
+            },
+            {
+              "@Id": "4041699223",
+              "@Name": "Play_Mus_System_Lobby_Window",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Play_Mus_System_Lobby_Window",
+              "@GUID": "{B050B582-DE1C-4C68-A7F1-34CBC5DD2D25}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1047032864",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_system_window_default_short_test.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_system_window_default_short_test_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1047032864",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_system_window_default_short_test.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_system_window_default_short_test_F69A0B32.wem",
+                  "PrefetchSize": "2229"
+                }
+              }
+            },
+            {
+              "@Id": "3613589964",
+              "@Name": "Play_Mus_System_Lobby_Yang",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Yang",
+              "@GUID": "{43900C9E-9C02-4814-ACC4-9F895A07204E}",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "74345335",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Yang_BPM76_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Yang_BPM76_Singing_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "945154801",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Yang_BPM76_Base.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Yang_BPM76_Base_F69A0B32.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "484686535",
+              "@Name": "Play_Mus_System_Lobby_Zola",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Music_System_Lobby_Golden\\Play_Mus_System_Lobby_Zola",
+              "@GUID": "{AB0D98B2-A345-45B3-B13E-93B510A23603}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "131779390",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\251219_Kaleido Zola Lobby_1st demo.wav",
+                  "Path": "SFX\\Music_Temp\\251219_Kaleido Zola Lobby_1st demo_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "131779390",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\251219_Kaleido Zola Lobby_1st demo.wav",
+                  "Path": "SFX\\Music_Temp\\251219_Kaleido Zola Lobby_1st demo_F69A0B32.wem",
+                  "PrefetchSize": "3054"
+                }
+              }
+            },
+            {
+              "@Id": "2777635359",
+              "@Name": "Play_Mus_System_Moliere_Birth_Rise_Temp_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Moliere_Birth_Rise_Temp_OneShot",
+              "@GUID": "{7B240618-9B12-47CB-9E8F-2DD1405961EF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "190.484116",
+              "@DurationMax": "190.484116",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "674104255",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Moliere_Birth_Rise_Temp.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Moliere_Birth_Rise_Temp_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1402389976",
+              "@Name": "Play_Mus_System_Rideon_Emotional_Temp_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_Rideon_Emotional_Temp_OneShot",
+              "@GUID": "{66E788E4-B85F-43B3-996F-B6841B44F1E8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "212.759979",
+              "@DurationMax": "212.759979",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "981899815",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_Rideon_Emotional_Temp.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_Rideon_Emotional_Temp_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1958618910",
+              "@Name": "Play_Mus_System_System_Lobby_2412_Prome_MMA_BPM120_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Lobby_2412_Prome_MMA_BPM120_OneShot",
+              "@GUID": "{B315D8F4-06AE-4DD4-9253-9C28E41C3D28}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "113.603851",
+              "@DurationMax": "113.603851",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "188555815",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_Singing_BPM120.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_Singing_BPM120_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "957486869",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\PlayList\\Mus_System_PL_System_Lobby_2412_Prome_MMA_BPM120.wav",
+                    "Path": "SFX\\Music\\PlayList\\Mus_System_PL_System_Lobby_2412_Prome_MMA_BPM120_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "188555815",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_Singing_BPM120.wav",
+                  "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_2412_Prome_Singing_BPM120_F69A0B32.wem",
+                  "PrefetchSize": "3502"
+                }
+              }
+            },
+            {
+              "@Id": "3156467007",
+              "@Name": "Play_Mus_System_System_Lobby_Adodol_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Lobby_Adodol_OneShot",
+              "@GUID": "{A295F5AD-6DCE-4FE0-804F-566DE620CF00}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "204.847778",
+              "@DurationMax": "204.847778",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "389818291",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Adodol_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Adodol_Singing_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "483435745",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Adodol.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Adodol_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "389818291",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Adodol_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Adodol_Singing_F69A0B32.wem",
+                    "PrefetchSize": "1511"
+                  },
+                  {
+                    "@Id": "483435745",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Adodol.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Adodol_F69A0B32.wem",
+                    "PrefetchSize": "3654"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "449228817",
+              "@Name": "Play_Mus_System_System_Lobby_Bus_0710_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Lobby_Bus_0710_OneShot",
+              "@GUID": "{AD9A22BF-D349-43BA-AF1C-EA20F62F5061}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "175.98262",
+              "@DurationMax": "175.98262",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "83552871",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Bus_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Bus_0710_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "684923506",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Bus_Nana_Singing_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Bus_Nana_Singing_0710_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "83552871",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Bus_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Bus_0710_F69A0B32.wem",
+                    "PrefetchSize": "4846"
+                  },
+                  {
+                    "@Id": "684923506",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Bus_Nana_Singing_0710.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Bus_Nana_Singing_0710_F69A0B32.wem",
+                    "PrefetchSize": "1762"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2141262289",
+              "@Name": "Play_Mus_System_System_Lobby_Collections_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Lobby_Collections_OneShot",
+              "@GUID": "{9B605575-6FE6-4A6F-A994-86EE5EABB582}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "131.520004",
+              "@DurationMax": "131.520004",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "6913370",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_System_Lobby_Collections.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_System_Lobby_Collections_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1972332501",
+              "@Name": "Play_Mus_System_System_Lobby_Gacha_SSR_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Lobby_Gacha_SSR_OneShot",
+              "@GUID": "{1CE7BE72-7265-49C1-99E0-3E1D817D31F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "123.683609",
+              "@DurationMax": "123.683609",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "831456955",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_System_Lobby_Gacha_SSR.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_System_Lobby_Gacha_SSR_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3513281825",
+              "@Name": "Play_Mus_System_System_Lobby_KizunaV3_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Lobby_KizunaV3_OneShot",
+              "@GUID": "{F04A3CDD-6A39-44EC-9F36-1D2B54C68397}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "123.096001",
+              "@DurationMax": "123.096001",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "629909733",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_System_Lobby_KizunaV3.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_System_Lobby_KizunaV3_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4224142086",
+              "@Name": "Play_Mus_System_System_Lobby_Mista_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Lobby_Mista_OneShot",
+              "@GUID": "{24F2A72C-74E4-4A65-9BD6-FC86C3C5C951}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "193.532257",
+              "@DurationMax": "193.532257",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "155294033",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mista.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mista_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "838609833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mista_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mista_Singing_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "155294033",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mista.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mista_F69A0B32.wem",
+                    "PrefetchSize": "3336"
+                  },
+                  {
+                    "@Id": "838609833",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\System\\Lobby\\Mus_System_Lobby_Mista_Singing.wav",
+                    "Path": "SFX\\Music\\System\\Lobby\\Mus_System_Lobby_Mista_Singing_F69A0B32.wem",
+                    "PrefetchSize": "1571"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2687238447",
+              "@Name": "Play_Mus_System_System_Lobby_Moliere_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Lobby_Moliere_OneShot",
+              "@GUID": "{8C59DC51-8487-410F-B415-A1D6165E6709}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "180.800003",
+              "@DurationMax": "180.800003",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "957498296",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_System_Lobby_Moliere.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_System_Lobby_Moliere_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3251963700",
+              "@Name": "Play_Mus_System_System_Login_BPM160_250630_OneShot",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Play_Mus_System_System_Login_BPM160_250630_OneShot",
+              "@GUID": "{72183226-F3F0-4D2F-9B69-904B0949A4E7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "128.",
+              "@DurationMax": "128.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "387079886",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\PlayList\\Mus_System_PL_System_Login_BPM160_250630.wav",
+                  "Path": "SFX\\Music\\PlayList\\Mus_System_PL_System_Login_BPM160_250630_F69A0B32.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3412329763",
+              "@Name": "Stop_Mus_System",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Stop_Mus_System",
+              "@GUID": "{7C4F11F7-ACAC-4476-9CC8-7E7CBFEB7C62}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2903053484",
+              "@Name": "Stop_Mus_System_PlayList",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Music_System_PlayList_Control\\Stop_Mus_System_PlayList",
+              "@GUID": "{55BEF909-3F65-476B-B591-46805BDEE73A}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "211705264",
+              "@Name": "Stop_Mus_System_Sub",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Sub\\Stop_Mus_System_Sub",
+              "@GUID": "{580C602C-EEA0-4872-A7FA-09C4247A7472}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3534408893",
+              "@Name": "Switch_Mus_System_Lobby_ToDefault",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Music_System_PlayList_Control\\Switch_Mus_System_Lobby_ToDefault",
+              "@GUID": "{BC3E4FE6-D41F-4BDF-BB03-3CFFBF1855AD}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2035936164",
+              "@Name": "Switch_Mus_System_Lobby_ToPlayList",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_PlayList\\Music_System_PlayList_Control\\Switch_Mus_System_Lobby_ToPlayList",
+              "@GUID": "{2D89A100-BAE2-4FBF-9C74-6A2D8AB5369B}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1169998907",
+              "@Name": "Unmute_Mus_System_Base",
+              "@ObjectPath": "\\Events\\Music\\Music_System\\Music_System_Base\\Unmute_Mus_System_Base",
+              "@GUID": "{1A7E3E5E-A863-4EF9-A984-FBDA3F32EA2E}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "2985184913",
+              "@Name": "Music_System_WorldMap_BusDistance",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_System_WorldMap_BusDistance",
+              "@GUID": "{6E438382-D143-4824-B34D-0C7FDCE1C920}"
+            },
+            {
+              "@Id": "3931668089",
+              "@Name": "Music_Map_Radio",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_Map_Radio",
+              "@GUID": "{C22C95DF-CCC8-4020-B2DA-94D70D224AA6}"
+            }
+          ]
+        },
+        "StateGroups": {
+          "StateGroup": [
+            {
+              "@Id": "537481151",
+              "@Name": "Mus_DLG_CreateRole",
+              "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole",
+              "@GUID": "{F3DE94CA-D5D4-44C7-AD12-01482BE5421A}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole\\None",
+                    "@GUID": "{E8AD82C8-EB96-4924-9998-6CC880B77A3B}"
+                  },
+                  {
+                    "@Id": "537481151",
+                    "@Name": "Mus_DLG_CreateRole",
+                    "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole\\Mus_DLG_CreateRole",
+                    "@GUID": "{7659544B-0EB8-4A6C-B2E7-AF1F0CE6FE41}"
+                  },
+                  {
+                    "@Id": "4184841000",
+                    "@Name": "Mus_DLG_CreateRole_Finished",
+                    "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole\\Mus_DLG_CreateRole_Finished",
+                    "@GUID": "{F48043C1-A6BB-4BD4-9FD6-5BA060C8F52F}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3785094575",
+              "@Name": "Mus_System_Lobby",
+              "@ObjectPath": "\\States\\Music\\Music_System\\Mus_System_Lobby",
+              "@GUID": "{7442D519-138F-4450-A565-B8C860910A07}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_System\\Mus_System_Lobby\\None",
+                    "@GUID": "{68617FAC-3C3A-408D-8AB4-CECE20AEF5F3}"
+                  },
+                  {
+                    "@Id": "2778717528",
+                    "@Name": "Mus_System_Lobby_Secondary",
+                    "@ObjectPath": "\\States\\Music\\Music_System\\Mus_System_Lobby\\Mus_System_Lobby_Secondary",
+                    "@GUID": "{7C766AF3-0BD2-40D3-852B-FA32FD3A5F7B}"
+                  },
+                  {
+                    "@Id": "3232579209",
+                    "@Name": "Mus_System_Lobby_Default",
+                    "@ObjectPath": "\\States\\Music\\Music_System\\Mus_System_Lobby\\Mus_System_Lobby_Default",
+                    "@GUID": "{F104134B-240F-45CC-A67C-882FF8F5C739}"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

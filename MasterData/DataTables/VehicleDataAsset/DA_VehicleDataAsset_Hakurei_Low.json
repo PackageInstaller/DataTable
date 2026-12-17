@@ -1,0 +1,86 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Hakurei_Low.BP_Vehicle_Hakurei_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Hakurei_Low_Display.BP_Vehicle_Hakurei_Low_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T12/Model/SK_T12_Ctrl.SK_T12_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T12/Model/SK_T12_Classic.SK_T12_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T12/Model/MI_T12_Main.MI_T12_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_04_2.MI_T0X_Tyre_04_2"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Motorshow_Classic.AM_Hakurei_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Motorshow_Classic.AM_Hakurei_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      -0.000107,
+      -8.842072
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -9.9e-05,
+      -0.000244
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -20.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -35.0,
+    -5.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Hakurei_Low.T_Dynamic_Motor_Hakurei_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Hakurei_Low.T_Dynamic_GachaMotor_S_Hakurei_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        -10.823177,
+        7.164329,
+        19.498236
+      ],
+      "RelativeRotation": [
+        5.270754,
+        -17.430925,
+        -97.562065
+      ],
+      "CollectionType": []
+    }
+  },
+  "TargetRotation": {
+    "Socket_MiddleCollection": [
+      0.0,
+      -135.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Hakurei_AllAttack_VFX.LS_Hakurei_AllAttack_VFX"
+}

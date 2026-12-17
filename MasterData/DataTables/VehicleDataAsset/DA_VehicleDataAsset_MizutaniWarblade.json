@@ -1,0 +1,117 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_MizutaniWarblade.BP_Vehicle_MizutaniWarblade_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_MizutaniWarblade_Display.BP_Vehichle_MizutaniWarblade_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T04/Model/SK_T04.SK_T04",
+      "VehicleMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_01.MI_T0X_Tyre_01",
+        "/Game/SMG/Art/Vehicle/T0X/T04/Model/MI_T04_Main.MI_T04_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T04/Model/MI_T04_Tr.MI_T04_Tr"
+      ],
+      "DerivedMeshPtr": "None",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "MeshAnim": "/Game/SMG/Art/Vehicle/T0X/Animation/AM_T03_Lobby_Motorshow_Classic.AM_T03_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "MeshAnim": "/Game/SMG/Art/Vehicle/T0X/Animation/AM_T03_Lobby_Motorshow_Classic.AM_T03_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_MizutaniWarblade.T_Dynamic_Motor_MizutaniWarblade",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_MizutaniWarblade.T_Dynamic_GachaMotor_S_MizutaniWarblade"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        10.0,
+        -1.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        1.0,
+        6.0,
+        1.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        -8.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -60.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Akiko_AllAttack_VFX.LS_Akiko_AllAttack_VFX"
+}

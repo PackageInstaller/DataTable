@@ -1,0 +1,1001 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3340607695",
+        "@GUID": "{CDB07266-C7E2-4551-9DEB-D3EA857D911B}",
+        "@Language": "Japanese",
+        "@Hash": "3867873762",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia",
+        "ShortName": "VOX_Battle_Character_Lucinia",
+        "Path": "Japanese\\VOX_Battle_Character_Lucinia.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1025813866",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_Birth",
+              "@GUID": "{87E73991-27C9-4022-8BDA-1F0D73FB1E92}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.537479",
+              "@DurationMax": "4.130312",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "165843743",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Birth_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "980429748",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Birth_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2595043258",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Birth_001",
+              "@GUID": "{52736F0C-4D57-41F3-A9BA-2BC2D24218C2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.537479",
+              "@DurationMax": "2.537479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "165843743",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2595043257",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Birth_002",
+              "@GUID": "{E08DBFF1-8E57-4A46-9A3B-BE903FDB1F5F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.130312",
+              "@DurationMax": "4.130312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "980429748",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "957982591",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_Death",
+              "@GUID": "{A1A64BD7-BFD6-48AC-84FC-1A7D0731D44B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.446917",
+              "@DurationMax": "1.609521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "362958033",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "485911355",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3307065047",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Death_001",
+              "@GUID": "{13E0058B-1711-44AD-9B4B-0B3E7EF93601}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.446917",
+              "@DurationMax": "1.446917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "362958033",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3307065044",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Death_002",
+              "@GUID": "{1B0A6E32-0743-43AE-A857-3065D383A108}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.609521",
+              "@DurationMax": "1.609521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "485911355",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2730151192",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_FinallyKill",
+              "@GUID": "{C524DE64-D06F-4B4C-A802-A26A6B016667}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.526396",
+              "@DurationMax": "1.58625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "150507826",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FinallyKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FinallyKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1017394081",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FinallyKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FinallyKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1818319500",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_FinallyKill_001",
+              "@GUID": "{9C0E5D89-CCE9-45DD-9360-1A499A2BC5E2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.58625",
+              "@DurationMax": "1.58625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1017394081",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1818319503",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_FinallyKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_FinallyKill_002",
+              "@GUID": "{1389573D-FBFB-43E6-88A9-85185DD7B54C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.526396",
+              "@DurationMax": "1.526396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "150507826",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FinallyKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FinallyKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "565294408",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_FullAttack",
+              "@GUID": "{1D72B56D-FD93-43C1-835D-4FDFEF525EA1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.555771",
+              "@DurationMax": "3.172396",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "602464208",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "800427992",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "962859684",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3393315260",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_FullAttack_001",
+              "@GUID": "{4DF20A2D-EB9B-43A0-8979-50871767592C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.555771",
+              "@DurationMax": "1.555771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "962859684",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3393315263",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_FullAttack_002",
+              "@GUID": "{1495271A-86EC-4AE7-B93D-0087FF6C35F4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.172396",
+              "@DurationMax": "3.172396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "602464208",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3393315262",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_FullAttack_003",
+              "@GUID": "{B8A1EA57-03B7-4F80-B5EB-7D215B69AABC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.017313",
+              "@DurationMax": "2.017313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "800427992",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3626411836",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Hint_001",
+              "@GUID": "{62478214-6069-4EBB-B45D-BBC9CBAE55C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.200812",
+              "@DurationMax": "1.200812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "954258090",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "631758536",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_Hurt",
+              "@GUID": "{5593A6E9-12D8-459D-8C61-BBA39BA54F12}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.61675",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "397874288",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "400579558",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "863035610",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3285263164",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Hurt_001",
+              "@GUID": "{6D9ED909-558B-4BFD-883D-A5E5324C83A3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.487958",
+              "@DurationMax": "0.487958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "863035610",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3285263167",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Hurt_002",
+              "@GUID": "{1D7572E6-113D-4B95-AD22-9688C92AE11C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.61675",
+              "@DurationMax": "0.61675",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "397874288",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3285263166",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Hurt_003",
+              "@GUID": "{E04E0C13-34EE-42EB-93E9-4BE3940F7479}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.493708",
+              "@DurationMax": "0.493708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "400579558",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4227479842",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_Injury",
+              "@GUID": "{A95688F2-2148-472F-85A4-7B80DB791F96}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.862917",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "110988789",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Injury_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Injury_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "748307012",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Injury_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Injury_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1450747298",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Injury_001",
+              "@GUID": "{065B9E05-5348-4B02-B3DD-AD4EB82CBCA5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.96275",
+              "@DurationMax": "1.96275",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748307012",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1450747297",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Injury_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Injury_002",
+              "@GUID": "{29CC8732-40E4-48C4-9274-393B8B93A65C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.862917",
+              "@DurationMax": "2.862917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "110988789",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Injury_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Injury_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4232449602",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_NormalKill",
+              "@GUID": "{86C45966-3CD0-4B94-998C-0B726E1A67F6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.652792",
+              "@DurationMax": "2.704458",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "52892518",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "171185660",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "295628254",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4068266370",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_NormalKill_001",
+              "@GUID": "{D7E8A6B3-B6C6-42C3-81B3-C64E156A651E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.136646",
+              "@DurationMax": "2.136646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "171185660",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4068266369",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_NormalKill_002",
+              "@GUID": "{A0427A6D-0EA8-4EDF-82E2-D677DFEAD14B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.652792",
+              "@DurationMax": "1.652792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "52892518",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4068266368",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_NormalKill_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_NormalKill_003",
+              "@GUID": "{4C09434B-4665-4C97-9314-251982E4AA0A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.704458",
+              "@DurationMax": "2.704458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "295628254",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_NormalKill_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1807523620",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_Reload",
+              "@GUID": "{99184801-E5D6-4450-BDBB-38C279BA0BFA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.140125",
+              "@DurationMax": "2.592438",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "443254908",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "864397042",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2404568928",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Reload_001",
+              "@GUID": "{BC2261CD-31A2-493D-8AA5-B175FFC9E515}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.592438",
+              "@DurationMax": "2.592438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "443254908",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2404568931",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Reload_002",
+              "@GUID": "{A1B63131-D175-4123-BCA0-14A5CE86D418}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.140125",
+              "@DurationMax": "2.140125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "864397042",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2455029303",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_Skill_Long",
+              "@GUID": "{2F9D6D80-6079-44B0-878F-8F841C47B8F3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.145062",
+              "@DurationMax": "1.316521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "398144624",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Long_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Long_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "663717932",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Long_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Long_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3945343295",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Skill_Long_001",
+              "@GUID": "{92FCC61E-4A09-4000-8DC2-E48A004657E8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.316521",
+              "@DurationMax": "1.316521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "398144624",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3945343292",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Skill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Skill_Long_002",
+              "@GUID": "{CD419829-43C5-4901-A7B6-CFF7E3ECEFCA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.145062",
+              "@DurationMax": "1.145062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "663717932",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Long_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Long_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3752846729",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_Skill_Short",
+              "@GUID": "{04EB306D-76AA-47D0-9F6A-87FD71EE0246}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.46525",
+              "@DurationMax": "0.679146",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "625652496",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "833987120",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3886548909",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Skill_Short_001",
+              "@GUID": "{C00D4B73-D7BB-4954-851B-D212662751C4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.679146",
+              "@DurationMax": "0.679146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "833987120",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3886548910",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Skill_Short_002",
+              "@GUID": "{50F40E9A-2AE1-4064-A54F-D81C28FF19D6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.46525",
+              "@DurationMax": "0.46525",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "625652496",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1978158820",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_SpecialAttack",
+              "@GUID": "{6DAD5DE1-4935-4447-A708-1DEC1272445F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.409208",
+              "@DurationMax": "5.409208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "46267578",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3189773728",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_SpecialAttack_001",
+              "@GUID": "{1600DD6C-2F1E-4A4E-A71E-CCF4FD5F150E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.409208",
+              "@DurationMax": "5.409208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "46267578",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "646885323",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_Switch",
+              "@GUID": "{6CC1B6D9-631D-4841-9579-AB3117685125}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.933729",
+              "@DurationMax": "2.865813",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "3638671",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "509874621",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "584893250",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2702219691",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Switch_001",
+              "@GUID": "{6C1ABF29-19DA-4C9D-AEF1-847C522D2F85}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.865813",
+              "@DurationMax": "2.865813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "509874621",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2702219688",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Switch_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Switch_002",
+              "@GUID": "{E11FF934-32E5-46A6-8BC0-BA0510ED9A88}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.933729",
+              "@DurationMax": "0.933729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "584893250",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2702219689",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Switch_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Switch_003",
+              "@GUID": "{6A529C2C-9C42-4440-B6A3-242465A4902D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.947292",
+              "@DurationMax": "0.947292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "3638671",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Switch_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3058332807",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_UltraSkill_Long",
+              "@GUID": "{09A5173B-EE02-4AB5-A45C-777F0D0AD4EF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.586125",
+              "@DurationMax": "7.586125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "783792650",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4148464527",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_UltraSkill_Long_001",
+              "@GUID": "{95E4BD45-B3AD-47A0-863E-1A394A59E767}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.586125",
+              "@DurationMax": "7.586125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "783792650",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1815949401",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\Old\\Play_VOX_Battle_Character_Lucinia_UltraSkill_Short",
+              "@GUID": "{36C3A6A3-367D-42BC-A862-87B98FC2EAAF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.626104",
+              "@DurationMax": "1.626104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "570987068",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1638628413",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_UltraSkill_Short_001",
+              "@GUID": "{50C4DF63-AC09-457D-AD54-6A149D066580}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.626104",
+              "@DurationMax": "1.626104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "570987068",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1652032936",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Wave_001",
+              "@GUID": "{5BD56301-4893-45DD-ABE2-CFD6BEBD485F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.878292",
+              "@DurationMax": "2.878292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "539167389",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1652032939",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Wave_002",
+              "@GUID": "{ACD79766-DF37-4A58-A3FC-B6C1B0BBDB2C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.797042",
+              "@DurationMax": "1.797042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "423465551",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1652032938",
+              "@Name": "Play_VOX_Battle_Character_Lucinia_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_Battle_Character_Lucinia_Wave_003",
+              "@GUID": "{C7C6F8C9-B274-4A15-8856-306F3015CCB7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.056458",
+              "@DurationMax": "3.056458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "812636942",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_Battle_Character_Lucinia_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "796910410",
+              "@Name": "Play_VOX_System_Character_Win_Lucinia_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_System_Character_Win_Lucinia_001",
+              "@GUID": "{9A0DBC64-7192-4F0F-8767-676A623683DF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.692833",
+              "@DurationMax": "2.692833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "140658511",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_System_Character_Win_Lucinia_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_System_Character_Win_Lucinia_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "796910409",
+              "@Name": "Play_VOX_System_Character_Win_Lucinia_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_System_Character_Win_Lucinia_002",
+              "@GUID": "{9E12308D-5C23-4098-8A42-0A42B29E2F0A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.485021",
+              "@DurationMax": "2.485021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "610531899",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_System_Character_Win_Lucinia_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_System_Character_Win_Lucinia_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "796910408",
+              "@Name": "Play_VOX_System_Character_Win_Lucinia_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Lucinia\\Lucinia\\New\\Play_VOX_System_Character_Win_Lucinia_003",
+              "@GUID": "{1E7F3352-D992-4932-9E3B-AFA54542F1E9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.726646",
+              "@DurationMax": "3.726646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "892603554",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Lucinia\\VOX_System_Character_Win_Lucinia_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Lucinia\\VOX_System_Character_Win_Lucinia_003_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

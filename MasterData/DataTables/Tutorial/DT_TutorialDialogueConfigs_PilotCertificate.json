@@ -1,0 +1,56 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 7,
+  "rows": {
+    "PilotCertificate_Enter_Kyre": {
+      "CharacterID": 105,
+      "DialogueText": "领航员，来看看执照吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "PilotCertificate_EnterTheFirstStage_Kyre": {
+      "CharacterID": 105,
+      "DialogueText": "完成这里面的执照任务，就能<TutorialTextSP>领取奖励</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_License_003_Prome",
+      "bAutoGenVoiceID": false
+    },
+    "PilotCertificate_GetTheFirstStageReward_Kyre": {
+      "CharacterID": 105,
+      "DialogueText": "预备执照任务搞定了，把这份奖励领了，我们去大吃一顿吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_License_004_Prome",
+      "bAutoGenVoiceID": false
+    },
+    "PilotCertificate_ExitTheFirstStage_Kyre": {
+      "CharacterID": 105,
+      "DialogueText": "不错的补给，充电完毕。再回去看看还有些什么奖励！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_License_005_Prome",
+      "bAutoGenVoiceID": false
+    },
+    "PilotCertificate_EnterTheSecondStage_Kyre": {
+      "CharacterID": 105,
+      "DialogueText": "先看看还要做哪些<TutorialTextSP>任务</>，才能把下份奖励搞到手。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_License_006_Prome",
+      "bAutoGenVoiceID": false
+    },
+    "PilotCertificate_IntroduceTask_Kyre": {
+      "CharacterID": 105,
+      "DialogueText": "看这里可以了解<TutorialTextSP>任务详情</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_License_007_Prome",
+      "bAutoGenVoiceID": false
+    },
+    "PilotCertificate_BackToLobby_Kyre": {
+      "CharacterID": 105,
+      "DialogueText": "嗯，情报知悉，从这里<TutorialTextSP>返回【大厅】</>，整顿整顿出发吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_License_008_Prome",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

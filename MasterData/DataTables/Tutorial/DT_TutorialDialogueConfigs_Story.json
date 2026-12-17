@@ -1,0 +1,14 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 1,
+  "rows": {
+    "Story_EnterStory_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "25年间究竟发生了什么？点击这里继续体验故事篇章，与RIDER一起踏上冒险旅程。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MainLevel_005_Kyre",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

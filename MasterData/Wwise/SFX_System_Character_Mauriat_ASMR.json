@@ -1,0 +1,81 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1017926866",
+        "@GUID": "{918626C2-CAD3-4CB5-826B-C43C83C48FBC}",
+        "@Language": "Japanese",
+        "@Hash": "4032558861",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Mauriat_ASMR",
+        "ShortName": "SFX_System_Character_Mauriat_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Mauriat_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "848872501",
+              "@Name": "Play_SFX_System_Moliere_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moliere_ASMR\\Play_SFX_System_Moliere_ASMR",
+              "@GUID": "{18B589EB-AB35-4807-86D8-36F1BEC1ABF4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "828.240723",
+              "@DurationMax": "828.240723",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "909938669",
+                  "@Language": "Japanese",
+                  "@UsingReferenceLanguageAsStandIn": "true",
+                  "ShortName": "SFX_System_Moliere_ASMR.wav",
+                  "Path": "Voices\\Chinese\\SFX_System_Moliere_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3945516442",
+              "@Name": "Play_SFX_System_Moliere_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moliere_ASMR\\Play_SFX_System_Moliere_ASMR_Loop",
+              "@GUID": "{41383110-6BE3-4F43-903F-908F9110D573}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "56.5",
+              "@DurationMax": "56.5",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "62038313",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Moliere_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Moliere_ASMR_Loop_B4B2BB54.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

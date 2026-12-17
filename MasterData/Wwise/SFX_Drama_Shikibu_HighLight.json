@@ -1,0 +1,547 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3485499475",
+        "@GUID": "{2A018814-FB26-4ACE-9521-BF9E4AB07F5E}",
+        "@Language": "SFX",
+        "@Hash": "4139039679",
+        "ObjectPath": "\\SoundBanks\\SFX_Drama\\SFX_Drama_Shikibu_HighLight",
+        "ShortName": "SFX_Drama_Shikibu_HighLight",
+        "Path": "SFX_Drama_Shikibu_HighLight.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2676065329",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0000_Amb",
+              "@GUID": "{C35A2CE8-0FCD-445F-9348-A6E9C5C88BF2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "21.962147",
+              "@DurationMax": "21.962147",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "246846130",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0000_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2211799258",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0183_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0183_SFX",
+              "@GUID": "{D899A2F7-60BA-4285-A045-3F77A9BC78BA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.216896",
+              "@DurationMax": "5.216896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1044533677",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0183_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0183_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2514152183",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0487_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0487_Foley",
+              "@GUID": "{B05CE3CD-485A-4322-9F82-62663DDAEA5D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.341854",
+              "@DurationMax": "6.341854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "905203392",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0487_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0487_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "420840071",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0717_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0717_SFX",
+              "@GUID": "{69672BAE-CFBD-44E8-91F2-0B65AD4667D6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.091",
+              "@DurationMax": "2.091",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "345331430",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0717_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0717_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1839123533",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_1437_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_1437_Foley",
+              "@GUID": "{3B43746D-65B1-43FB-B25E-61AEC6CB49A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.211896",
+              "@DurationMax": "2.211896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "69608644",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_1437_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_1_1437_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2631219647",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Amb",
+              "@GUID": "{ED3DF643-6095-4816-8AA5-8C428C9F8E02}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "18.976604",
+              "@DurationMax": "18.976604",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1025755777",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1767325662",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Foley",
+              "@GUID": "{25549575-9202-472D-A5CB-E8F99582F5FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.962062",
+              "@DurationMax": "5.962062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1032296431",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3258753609",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0223_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0223_SFX",
+              "@GUID": "{68A394E7-55CE-417A-9357-E1401641AC97}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.197875",
+              "@DurationMax": "0.197875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "751674260",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0223_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0223_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1892822053",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0740_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0740_Foley",
+              "@GUID": "{8B419E73-969C-4C0F-BF67-8F48FD2F3589}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.92775",
+              "@DurationMax": "3.92775",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "995676885",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0740_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0740_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "351787282",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_1267_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_1267_Foley",
+              "@GUID": "{643D720C-6A4F-489D-930E-7FC94525776F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.088292",
+              "@DurationMax": "6.088292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "116870463",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_1267_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_1267_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1130584709",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_1417_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_1417_SFX",
+              "@GUID": "{956642DA-413A-404B-BB0E-765AFC200C54}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.473354",
+              "@DurationMax": "0.473354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "581562832",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_1417_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_1417_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3411020706",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0000_Amb",
+              "@GUID": "{FFC2816F-6DB4-4626-B5F0-57D148413E05}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "15.822708",
+              "@DurationMax": "15.822708",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "820826751",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0000_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "197166196",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0227_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0227_Foley",
+              "@GUID": "{BB470CFF-D9D3-467D-AA7F-175567E070B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.955604",
+              "@DurationMax": "2.955604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "936914339",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0227_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0227_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2313009906",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0580_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0580_Foley",
+              "@GUID": "{8A4FED79-80C4-42E8-AB78-366FB84AA32B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.352708",
+              "@DurationMax": "1.352708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "144515832",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0580_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0580_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1405810312",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0924_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0924_Foley",
+              "@GUID": "{D052AB01-4483-4A9A-8276-3EED6859774C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.126979",
+              "@DurationMax": "2.126979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "249079528",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0924_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0924_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "755471373",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0000_Amb",
+              "@GUID": "{BB9183B0-D7F8-4FB7-B9FA-60462192FC21}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.64675",
+              "@DurationMax": "14.64675",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "199933409",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0000_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1769168215",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0007_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0007_Foley",
+              "@GUID": "{C6CC0132-064C-4238-AF4D-0A7EF4268CC1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.715167",
+              "@DurationMax": "3.715167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1022579621",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0007_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0007_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "707942887",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0072_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0072_SFX",
+              "@GUID": "{DA1216F5-D79C-411B-BB72-CB15EE8D0C4A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.29",
+              "@DurationMax": "1.29",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "157660041",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0072_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0072_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "225103160",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0347_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0347_Foley",
+              "@GUID": "{25EA928D-11F1-4951-864F-2EDBD145710F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.602625",
+              "@DurationMax": "9.602625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "813019901",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0347_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0347_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2892486412",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0387_Foley_Footsteps",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0387_Foley_Footsteps",
+              "@GUID": "{4EAB6553-3BE1-4FCC-90AC-180FEFDD4097}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.601167",
+              "@DurationMax": "8.601167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "297912127",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0387_Foley_Footsteps.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0387_Foley_Footsteps_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2687798809",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0000_Amb",
+              "@GUID": "{E6AE7F23-9A95-4E82-96FF-B83E164C5A99}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "311381152",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0000_Amb_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "166319313",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0197_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0197_Foley",
+              "@GUID": "{691B7362-C4A9-4823-BF83-887A073BFDD7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.347167",
+              "@DurationMax": "3.347167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "632560918",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0197_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0197_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1257060530",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0774_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0774_Foley",
+              "@GUID": "{E717D1E4-BD7A-4A09-A638-2729761ADD2B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.974917",
+              "@DurationMax": "1.974917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "581978126",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0774_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0774_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1493413687",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0000_Amb",
+              "@GUID": "{44E1433A-CC8E-4C13-ABF7-D111EFEFB159}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "17.740187",
+              "@DurationMax": "17.740187",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "601874501",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0000_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0000_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "141739988",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0042_Foley_Footsteps",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0042_Foley_Footsteps",
+              "@GUID": "{B2385CEF-8911-49A1-B426-B5B5B6084330}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.264062",
+              "@DurationMax": "4.264062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "745999000",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0042_Foley_Footsteps.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0042_Foley_Footsteps_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1867513005",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0322_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0322_Foley",
+              "@GUID": "{802C98F9-1EDB-4A66-8603-892FEC6901A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.74875",
+              "@DurationMax": "3.74875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "225997623",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0322_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0322_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "795118666",
+              "@Name": "Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0875_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Play_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0875_Foley",
+              "@GUID": "{A9A06F4B-06C7-49B0-B16E-0EDC74778075}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.182",
+              "@DurationMax": "4.182",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "973159651",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0875_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Shikibu_HighLight\\SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0875_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "990033423",
+              "@Name": "Stop_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Stop_SFX_Drama_DLG_Shikibu_HL_02_ending04_1_0000_Amb",
+              "@GUID": "{CA8A80A9-0913-4D5C-BC35-28B3F1154D26}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2510168749",
+              "@Name": "Stop_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Stop_SFX_Drama_DLG_Shikibu_HL_02_ending04_L3_0000_Amb",
+              "@GUID": "{0BDAB1BE-CC95-4144-93DF-0F14021E3AAD}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3971532456",
+              "@Name": "Stop_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Stop_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_After_0000_Amb",
+              "@GUID": "{E4D4A8BD-32DB-446D-9080-E3059B583A45}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2636463843",
+              "@Name": "Stop_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Stop_SFX_Drama_DLG_Shikibu_HL_Mood_02108223_L3_0000_Amb",
+              "@GUID": "{37CF9D76-750D-474F-AF1D-909F1D23C29E}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1364508507",
+              "@Name": "Stop_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Stop_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_Before_0000_Amb",
+              "@GUID": "{3742A212-DF6F-472C-B020-068E5728A3E4}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2627114445",
+              "@Name": "Stop_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0000_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Shikibu_HighLight\\Stop_SFX_Drama_DLG_Shikibu_HL_Mood_02108333_L3_0000_Amb",
+              "@GUID": "{CF0E0E1C-FBD4-49EC-8769-77B9F728BF9C}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

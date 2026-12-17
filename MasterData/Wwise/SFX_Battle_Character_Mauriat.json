@@ -1,0 +1,637 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3460945505",
+        "@GUID": "{BE90BC52-17B5-4270-A462-D8201B788333}",
+        "@Language": "SFX",
+        "@Hash": "3998454136",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat",
+        "ShortName": "SFX_Battle_Character_Mauriat",
+        "Path": "SFX_Battle_Character_Mauriat.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2424607172",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_FullAttack",
+              "@GUID": "{7AC706BA-2EE3-4926-A979-57CE2EA085E0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.067",
+              "@DurationMax": "10.067",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "498119884",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_FullAttack_Mauriat.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_FullAttack_Mauriat_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3109516127",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_GunFire",
+              "@GUID": "{06097B49-7036-4361-ABFC-ADBEE4345683}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.669083",
+              "@DurationMax": "1.382",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "131291592",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "133506896",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_1_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "247465527",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_3_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_3_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "267900677",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_1_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "339490393",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_2_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "816355320",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_3_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_GunFire_3_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2322926229",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_NormalSkill",
+              "@GUID": "{F8B246BC-98CA-45DE-BA3F-EADFEC294440}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.064917",
+              "@DurationMax": "5.064917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "816107977",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_NormalSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_NormalSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1203467850",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_NormalSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_NormalSkill_Fast",
+              "@GUID": "{B6549681-B3CF-4D8A-B1DA-1975AA0D7B74}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.840875",
+              "@DurationMax": "1.840875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "766751035",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_NormalSkil_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_NormalSkil_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2497628728",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_SpecialAttack",
+              "@GUID": "{C6F29803-2C3E-4E83-AC13-32296C2E42F0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.311812",
+              "@DurationMax": "3.311812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "973286240",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2894457382",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill",
+              "@GUID": "{19527037-ACB8-4CFF-B711-9ADABF3ABF45}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.433688",
+              "@DurationMax": "6.433688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "118408595",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2375179483",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Fast",
+              "@GUID": "{21F99C55-39A4-4943-BD36-B7075FF3D56F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.139188",
+              "@DurationMax": "2.139188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "163989534",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2094504195",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Fast",
+              "@GUID": "{FA9396AF-E2F4-4B41-A947-13C1FA1C1D9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.866812",
+              "@DurationMax": "2.866812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "506294351",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Fast.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Fast_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3530201859",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Long",
+              "@GUID": "{BBD4ECF5-540C-4CDC-8C6F-D99A4C2B7E64}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.549306",
+              "@DurationMax": "6.549306",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "718397677",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Long_73D52A8D.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1693515069",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Short",
+              "@GUID": "{3F0690AA-BEE1-47D4-A212-1F1685CAD591}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.76123",
+              "@DurationMax": "4.76123",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "969306059",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Short.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Short_2A1EB2BA.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "241989564",
+              "@Name": "Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_SP",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Cast\\Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_SP",
+              "@GUID": "{BD970B75-D85E-45DE-BB89-168DA9AF4E6B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.381792",
+              "@DurationMax": "6.381792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "787011711",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_SP.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Cast_Mauriat_UltraSkill_SP_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "895388616",
+              "@Name": "Play_SFX_Battle_Character_Foley_Mauriat_Reload_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Foley\\Play_SFX_Battle_Character_Foley_Mauriat_Reload_01",
+              "@GUID": "{8A37705C-1FF3-48C5-93FB-15314303FF6E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.415979",
+              "@DurationMax": "6.415979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "29486373",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Foley_Mauriat_Reload_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Foley_Mauriat_Reload_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "895388619",
+              "@Name": "Play_SFX_Battle_Character_Foley_Mauriat_Reload_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Foley\\Play_SFX_Battle_Character_Foley_Mauriat_Reload_02",
+              "@GUID": "{AC96193D-EC70-4037-9D66-0E52AA77EB10}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.520104",
+              "@DurationMax": "3.520104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "604570158",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Foley_Mauriat_Reload_02.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Foley_Mauriat_Reload_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3315056916",
+              "@Name": "Play_SFX_Battle_Character_Foley_Mauriat_Rideshow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Foley\\Play_SFX_Battle_Character_Foley_Mauriat_Rideshow",
+              "@GUID": "{6FF3BA0D-EB90-4328-9261-591693F1E06C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.",
+              "@DurationMax": "3.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "781389944",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\silence.wav",
+                  "Path": "SFX\\SFX_Battle\\silence_87216EEF.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2419419080",
+              "@Name": "Play_SFX_Battle_Character_Hit_Mauriat_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Hit\\Play_SFX_Battle_Character_Hit_Mauriat_FullAttack",
+              "@GUID": "{EB9EF62D-5883-4BAD-A28C-B83A7BE818AF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.369042",
+              "@DurationMax": "2.369042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "565304094",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2740326115",
+              "@Name": "Play_SFX_Battle_Character_Hit_Mauriat_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Hit\\Play_SFX_Battle_Character_Hit_Mauriat_GunFire",
+              "@GUID": "{607BBC3F-020F-4550-BC17-033381D08F31}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.078896",
+              "@DurationMax": "1.462896",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "175614175",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "603430003",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_2_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "651859063",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_1_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "694558619",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_3_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_3_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "898716382",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_3_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_3_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1037681377",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_GunFire_1_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4061400705",
+              "@Name": "Play_SFX_Battle_Character_Hit_Mauriat_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Hit\\Play_SFX_Battle_Character_Hit_Mauriat_NormalSkill",
+              "@GUID": "{484BC985-9787-41BB-8221-3803805BE71D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.515885",
+              "@DurationMax": "2.518777",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "320207857",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_NormalSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_NormalSkill_01_9ACF7CBC.wem"
+                  },
+                  {
+                    "@Id": "1044102076",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_NormalSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_NormalSkill_02_9A9413E5.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1263344228",
+              "@Name": "Play_SFX_Battle_Character_Hit_Mauriat_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Hit\\Play_SFX_Battle_Character_Hit_Mauriat_SpecialAttack",
+              "@GUID": "{55278E2C-14DA-4BED-A41B-9794F04A6E89}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.587312",
+              "@DurationMax": "1.587312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "669269507",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2850206114",
+              "@Name": "Play_SFX_Battle_Character_Hit_Mauriat_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Hit\\Play_SFX_Battle_Character_Hit_Mauriat_UltraSkill",
+              "@GUID": "{AB51333B-D828-4BA9-90D1-6A81A75AA79E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.346854",
+              "@DurationMax": "3.589688",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "174167581",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_UltraSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_UltraSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "945350744",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_UltraSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_UltraSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3136846280",
+              "@Name": "Play_SFX_Battle_Character_Hit_Mauriat_UltraSkill_SP",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Mauriat\\Hit\\Play_SFX_Battle_Character_Hit_Mauriat_UltraSkill_SP",
+              "@GUID": "{6771EDD9-DB8D-4AE8-B49D-48F8BC1F10A0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.664771",
+              "@DurationMax": "2.664771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "727159049",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_UltraSkill_SP.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Mauriat\\SFX_Battle_Character_Hit_Mauriat_UltraSkill_SP_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

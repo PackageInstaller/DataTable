@@ -1,0 +1,28 @@
+{
+  "class": "/Script/Engine.CurveFloat",
+  "FloatCurve": {
+    "Keys": [
+      {
+        "interp": 2,
+        "time": 0.0,
+        "value": 0.0,
+        "arrive_tangent": 4.170397,
+        "leave_tangent": 4.170397
+      },
+      {
+        "interp": 2,
+        "time": 0.2,
+        "value": 0.875,
+        "arrive_tangent": 1.995392,
+        "leave_tangent": 1.995392
+      },
+      {
+        "interp": 2,
+        "time": 0.5,
+        "value": 1.0,
+        "arrive_tangent": -0.69716,
+        "leave_tangent": -0.69716
+      }
+    ]
+  }
+}

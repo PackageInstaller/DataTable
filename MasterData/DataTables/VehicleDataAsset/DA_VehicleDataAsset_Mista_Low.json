@@ -1,0 +1,175 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Mista_Low.BP_Vehicle_Mista_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Mista_Low_Display.BP_Vehicle_Mista_Low_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Drums",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Prop/SK_Prome_Drums.SK_Prome_Drums",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T15/Model/SK_T15_Ctrl.SK_T15_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T15/Model/SK_T15_Classic.SK_T15_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T15/Model/MI_T15_Main.MI_T15_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T15/Model/MI_T15_Cloth.MI_T15_Cloth",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_05.MI_T0X_Tyre_05",
+        "/Game/SMG/Art/Vehicle/T0X/T15/Model/MI_T15_Drumhead.MI_T15_Drumhead"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Motorshow_Classic.AM_Mista_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AM_Mista_Lobby_Motorshow_Classic.AM_Mista_Lobby_Motorshow_Classic",
+      "NonMontageLoopCount": 1
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Mista/Animation/Lobby/AS_Mista_Lobby_Motorshow_Classic_Idle.AS_Mista_Lobby_Motorshow_Classic_Idle"
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.1e-05,
+      -2.565186,
+      -2.108326
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -3.1e-05,
+      -7.399117,
+      -2.477463
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -19.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -45.0,
+    0.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Mista_Low.T_Dynamic_Motor_Mista_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Mista_Low.T_Dynamic_GachaMotor_S_Mista_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -70.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      30.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Mista_AllAttack_VFX.LS_Mista_AllAttack_VFX"
+}

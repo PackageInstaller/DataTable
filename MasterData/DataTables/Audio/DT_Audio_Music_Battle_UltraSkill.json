@@ -1,0 +1,217 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.AudioAction",
+  "count": 21,
+  "rows": {
+    "MUS_Battle_UltraSkill_Nana_Intro": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Nana_Intro.Play_Mus_Battle_UltraSkill_Nana_Intro"
+      ]
+    },
+    "MUS_Battle_UltraSkill_Nana_End": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Nana_End.Play_Mus_Battle_UltraSkill_Nana_End"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Adodol_End": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Adodol_End.Play_MUS_Battle_UltraSkill_Adodol_End"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Adodol_Intro": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Adodol_Intro.Play_MUS_Battle_UltraSkill_Adodol_Intro"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Akiko_End": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Akiko_End.Play_MUS_Battle_UltraSkill_Akiko_End"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Akiko_Intro": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Akiko_Intro.Play_MUS_Battle_UltraSkill_Akiko_Intro"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Siro_End": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Siro_End.Play_MUS_Battle_UltraSkill_Siro_End"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Siro_Intro": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Siro_Intro.Play_Mus_Battle_UltraSkill_Siro_Intro"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Zola_End": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Zola_End.Play_MUS_Battle_UltraSkill_Zola_End"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Zola_Intro": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Zola_Intro.Play_MUS_Battle_UltraSkill_Zola_Intro"
+      ]
+    },
+    "Mus_Battle_UltraSKill_Mista": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSKill_Mista.Play_Mus_Battle_UltraSKill_Mista"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Akiko_Long": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Akiko_Long.Play_Mus_Battle_UltraSkill_Akiko_Long"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Akiko_Short": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Akiko_Short.Play_Mus_Battle_UltraSkill_Akiko_Short"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Haru_Long": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Haru_Long.Play_Mus_Battle_UltraSkill_Haru_Long"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Haru_Short": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Haru_Short.Play_Mus_Battle_UltraSkill_Haru_Short"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Prome_Long": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Prome_Long.Play_Mus_Battle_UltraSkill_Prome_Long"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Prome_Short": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Prome_Short.Play_Mus_Battle_UltraSkill_Prome_Short"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Shikibu_Long": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Shikibu_Long.Play_Mus_Battle_UltraSkill_Shikibu_Long"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Shikibu_Short": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Shikibu_Short.Play_Mus_Battle_UltraSkill_Shikibu_Short"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Zola_Long": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Zola_Long.Play_Mus_Battle_UltraSkill_Zola_Long"
+      ]
+    },
+    "Mus_Battle_UltraSkill_Zola_Short": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Zola_Short.Play_Mus_Battle_UltraSkill_Zola_Short"
+      ]
+    }
+  }
+}

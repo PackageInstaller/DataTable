@@ -1,0 +1,142 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Ruci_Low.BP_Vehicle_Ruci_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Ruci_Low_Display.BP_Vehicle_Ruci_Low_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "MagicCube",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Model/SK_Prome_MagicCube.SK_Prome_MagicCube",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T16/Model/SK_T16_Ctrl.SK_T16_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T16/Model/SK_T16_Classic.SK_T16_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_6.MI_T0X_Tyre_6",
+        "/Game/SMG/Art/Vehicle/T0X/T16/Model/MI_T16_Classic_Main_01.MI_T16_Classic_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/T16/Model/MI_T16_Classic_Main.MI_T16_Classic_Main"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Motorshow_Classic.AM_Ruci_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Motorshow_Classic.AM_Ruci_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -5.621967,
+      -40.553162
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      -5.660404,
+      -2.708008
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -35.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -10.0,
+    -30.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Ruci_Low.T_Dynamic_Motor_Ruci_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Ruci_Low.T_Dynamic_GachaMotor_S_Ruci_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        -8.9,
+        9.3,
+        -17.969999
+      ],
+      "RelativeRotation": [
+        -0.23,
+        90.0,
+        -9.9
+      ],
+      "CollectionType": []
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        3.81,
+        9.62,
+        20.15
+      ],
+      "CollectionType": []
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        -15.000389,
+        13.00001,
+        0.000191
+      ],
+      "RelativeRotation": [
+        -90.0,
+        -163.288116,
+        38.739098
+      ],
+      "CollectionType": []
+    }
+  },
+  "TargetRotation": {
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.075928,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Ruci_AllAttack_VFX.LS_Ruci_AllAttack_VFX"
+}

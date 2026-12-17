@@ -1,0 +1,1629 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1975447064",
+        "@GUID": "{73E92C75-FE49-46BB-9A51-D11940F4E105}",
+        "@Language": "SFX",
+        "@Hash": "2284114418",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Monster\\Boss\\SFX_Battle_Monster_Sea_Boss",
+        "ShortName": "SFX_Battle_Monster_Sea_Boss",
+        "Path": "SFX_Battle_Monster_Sea_Boss.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1764168364",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn",
+              "@GUID": "{C8F2B676-1494-4F44-BE9F-18DF9D78E788}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.739729",
+              "@DurationMax": "3.181271",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "335907402",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "906641178",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4003715898",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo",
+              "@GUID": "{CD34BB2E-6679-425B-9675-7F962B96332D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.125333",
+              "@DurationMax": "4.509646",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "312468000",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "633794625",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "689289737",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "997418315",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut",
+              "@GUID": "{E977B581-9A44-4DE3-9F32-935CF9A86529}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.407396",
+              "@DurationMax": "3.43525",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "94372030",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1007099655",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1184576155",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_Vo",
+              "@GUID": "{C1C81812-C069-4E11-9BE6-C7586D006A4C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.087667",
+              "@DurationMax": "6.9015",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "454272006",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "672019067",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "762492043",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakOut_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1666656982",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death",
+              "@GUID": "{D5A893C6-6496-4730-B3A3-FD01D36B3727}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.361333",
+              "@DurationMax": "5.967229",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "578803422",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "865744772",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1231430668",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_Vo",
+              "@GUID": "{B40AAF66-5390-4D33-B1DA-8C7FD607A6AA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.376",
+              "@DurationMax": "5.154708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "133368184",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "684018842",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "724208335",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Death_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1812544291",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DeathNoRoot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DeathNoRoot",
+              "@GUID": "{625BC32B-6451-4EA3-AABE-9F45AFD439A8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.912146",
+              "@DurationMax": "5.182292",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "937924867",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DeathNoRoot_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DeathNoRoot_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1049944319",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DeathNoRoot_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DeathNoRoot_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "33733143",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn",
+              "@GUID": "{431389D1-8C8A-41AF-A659-E99CD84006A8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.484062",
+              "@DurationMax": "8.701458",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "275757020",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "470341500",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3927415831",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_Vo",
+              "@GUID": "{C6372757-E3D6-4531-8C0F-61EF2A81C31C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.454875",
+              "@DurationMax": "6.957625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "454457719",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "657467987",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "666867063",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveIn_Vo_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3142810971",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01",
+              "@GUID": "{4FE796DE-ECEB-4F51-B35B-5647D4F643D3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.978146",
+              "@DurationMax": "5.381187",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "221649421",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "411331928",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "703582300",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3414670027",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_Vo",
+              "@GUID": "{26B10163-3B57-4F83-B7EB-6E4575DCD2DA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.344083",
+              "@DurationMax": "6.345375",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "137098389",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "906022571",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "978280113",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut01_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3142810968",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02",
+              "@GUID": "{E6E0DE3D-3EB8-48AA-B2AC-DFA629DE1992}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.618542",
+              "@DurationMax": "5.266229",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "158339442",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "750542735",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2012042198",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_Vo",
+              "@GUID": "{96A704D5-D027-411B-A2FA-F0A8B65A6D00}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.787375",
+              "@DurationMax": "5.985229",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "205323732",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "653335305",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1013528158",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_DiveOut02_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "984117210",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance",
+              "@GUID": "{850B6A77-B3E6-4B21-9C07-A7C6FC6D658B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.996666",
+              "@DurationMax": "5.156708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "29500493",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1060768611",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3826237920",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_Vo",
+              "@GUID": "{9C083DFA-19B0-4DBB-99BA-2A7F3F0796F7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.287396",
+              "@DurationMax": "5.817625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "115576265",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "650712257",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "989503472",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Entrance_Vo_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2514572407",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit",
+              "@GUID": "{B8E50E14-B871-4156-9671-9244AF20B8A0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.757563",
+              "@DurationMax": "2.223333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "318746689",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "526766977",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1031425254",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "323167927",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_Vo",
+              "@GUID": "{D7BA2912-3730-4987-A6BD-FB41F94D6368}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.201125",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "479448302",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "845372866",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "980009651",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_Vo_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3910791718",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Idle",
+              "@GUID": "{F8E90E80-85D3-4DCB-BF7D-BDA9BFBF4160}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.035125",
+              "@DurationMax": "3.624875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "28822209",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_5.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_5_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "408243587",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_1.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_1_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "416805321",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_4.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_4_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "467597599",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_8.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_8_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "484459255",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_6.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_6_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "551477038",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_7.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_7_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "613872901",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_9.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_9_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "720070134",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_2.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1023508867",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_3.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_3_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2637514259",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_BossEntry",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_BossEntry",
+              "@GUID": "{6830D762-A5F3-4438-97C5-A07EEA688915}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.177773",
+              "@DurationMax": "5.177773",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "119520312",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_BossEntry.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_BossEntry_21C09EA2.wem"
+                }
+              }
+            },
+            {
+              "@Id": "621880309",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_BossEntry_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_BossEntry_End",
+              "@GUID": "{296DCAEC-EFA7-4EA6-BDFF-6A03628C0437}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.967037",
+              "@DurationMax": "2.967037",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "256174197",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_BossEntry.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_BossEntry_378ED8C5.wem"
+                }
+              }
+            },
+            {
+              "@Id": "152299403",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_Miniboss_Gnd_V1toV2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_Miniboss_Gnd_V1toV2",
+              "@GUID": "{D74C7470-1CDF-4130-9E17-8E466A22ECE3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "13.860717",
+              "@DurationMax": "13.860717",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "773862813",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_Miniboss_Gnd_V1toV2.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_Miniboss_Gnd_V1toV2_C6D1128C.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1523259085",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_Miniboss_Gnd_V1toV2_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_Miniboss_Gnd_V1toV2_End",
+              "@GUID": "{6D1F1088-26F6-4C91-BBB6-22C3701962B2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.931114",
+              "@DurationMax": "6.931114",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "907270550",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_Miniboss_Gnd_V1toV2.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_LS_Miniboss_Gnd_V1toV2_7FDDDBDB.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1680588678",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01",
+              "@GUID": "{14F1141A-3809-4693-9D6A-205BC7A961DA}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.359136",
+              "@DurationMax": "5.074112",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "224737845",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_02_15D06F17.wem"
+                  },
+                  {
+                    "@Id": "914811019",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_01_B06C0940.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "24410780",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_Vo",
+              "@GUID": "{DBA722A3-F68F-4478-BF0E-8AEB423C6ECE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.52",
+              "@DurationMax": "4.607417",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "64890163",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "612126749",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1001828499",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill01_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1680588677",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02",
+              "@GUID": "{03A3ED1B-2EDE-4D3D-8357-7133CBA8152C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.082667",
+              "@DurationMax": "6.009562",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "166005704",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "394223228",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2454611885",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Vo",
+              "@GUID": "{C60C2086-ACEF-474E-B52E-2408D30C0980}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.730917",
+              "@DurationMax": "4.688",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "261981978",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Vo_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "297232507",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "729395536",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Vo_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1680588676",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill03",
+              "@GUID": "{33CEB07C-7B2D-4114-84E6-F4457A2FC456}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.136396",
+              "@DurationMax": "4.331271",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "278046515",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill03_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill03_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "283946468",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill03_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill03_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "909686676",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill03_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill03_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "713340196",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Swim",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Swim",
+              "@GUID": "{2CA8E851-108E-4794-B9AF-BC1365AF6FAC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "Infinite",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "64453301",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Swim.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Swim_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3036934423",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakIn",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakIn",
+              "@GUID": "{15240F37-16B8-4A88-A8CF-AEDAA286C86D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.739729",
+              "@DurationMax": "3.181271",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "335907402",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "906641178",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2665986327",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakIn_Vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakIn_Vo",
+              "@GUID": "{C3EC1DE8-7888-47B2-99D6-6B7C64F591F7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.125333",
+              "@DurationMax": "4.509646",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "312468000",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "633794625",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "689289737",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_BreakIn_Vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "87723050",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakOut",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakOut",
+              "@GUID": "{11F04693-9CD8-461B-8B60-FBB4022B88B6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.906875",
+              "@DurationMax": "5.494625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "707077378",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakOut_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakOut_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "855994824",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakOut_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakOut_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1015172070",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakOut_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_BreakOut_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1178505592",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit",
+              "@GUID": "{8E7464BC-F363-4408-B624-77400DAF9550}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.757563",
+              "@DurationMax": "2.223333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "318746689",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "526766977",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1031425254",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Hit_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "492999350",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit_vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit_vo",
+              "@GUID": "{5751D16B-F1B8-441F-92FE-677F555A1A15}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "3.752125",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "613994454",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit_vo_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit_vo_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "723348120",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit_vo_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit_vo_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "993106558",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit_vo_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Hit_vo_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2617169791",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_LS_Miniboss_Gnd_2_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_LS_Miniboss_Gnd_2_Death",
+              "@GUID": "{9FEF01C6-A102-46A4-BBC5-08E7D2C277F2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.270479",
+              "@DurationMax": "9.270479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1002509333",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_LS_Miniboss_Gnd_2_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_LS_Miniboss_Gnd_2_Death_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3014716522",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_sfx",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_sfx",
+              "@GUID": "{D101AE8C-0051-426E-A602-D21AAD4518E0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.259562",
+              "@DurationMax": "5.259562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "491187277",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_sfx.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_sfx_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1691074096",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_vo",
+              "@GUID": "{9228D326-76ED-4389-93A8-000E10D91363}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.071084",
+              "@DurationMax": "4.071084",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "409454420",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_vo.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_vo_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "361080272",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhase_sfx",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhase_sfx",
+              "@GUID": "{1AC083B1-24AA-49B5-8B28-7997FC29DE9A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.417243",
+              "@DurationMax": "5.417243",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "542595102",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhase_sfx.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhase_sfx_02B82A71.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1196160210",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhase_vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhase_vo",
+              "@GUID": "{083AE8F3-4BBE-4F74-8C90-4E8763552932}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.507083",
+              "@DurationMax": "4.507083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "43996027",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhase_vo.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhase_vo_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3536012937",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhaseBreak_sfx",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhaseBreak_sfx",
+              "@GUID": "{15682337-89B8-45C3-BE1C-A7D4AAB6B3C7}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.933333",
+              "@DurationMax": "2.933333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "759847459",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhaseBreak_sfx.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill02_CounterPhaseBreak_sfx_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1381997313",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill03_SpCounter_sfx",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill03_SpCounter_sfx",
+              "@GUID": "{EE3F32C5-0E91-47A6-8D48-5F5B6ED48A3D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.280792",
+              "@DurationMax": "5.280792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "161882333",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill03_SpCounter_sfx.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill03_SpCounter_sfx_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "183189033",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill03_SpCounter_vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill03_SpCounter_vo",
+              "@GUID": "{B5987414-B64A-462C-AD51-B630311B017F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.573062",
+              "@DurationMax": "5.573062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "499612698",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill03_SpCounter_vo.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill03_SpCounter_vo_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1197682296",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_Ice_sfx",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_Ice_sfx",
+              "@GUID": "{150E6242-7F8A-4829-9070-DAB957731D7C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.285646",
+              "@DurationMax": "1.285646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "234987034",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_Ice_sfx.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_Ice_sfx_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3775846624",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_sfx",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_sfx",
+              "@GUID": "{C565A871-0694-4A34-A5B6-81705F498FFE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.725083",
+              "@DurationMax": "6.725083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "260734108",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_sfx.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_sfx_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2938473506",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_vo",
+              "@GUID": "{8A414DED-2964-4A70-BA29-49BB979AAF51}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.327771",
+              "@DurationMax": "7.327771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1060840182",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_vo.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill04_NomalCounter_vo_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2138298802",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill05_GroupAccelerate_sfx",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill05_GroupAccelerate_sfx",
+              "@GUID": "{0645B65A-7A99-4D49-866B-AE817AC2B443}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.884854",
+              "@DurationMax": "5.884854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "228082780",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill05_GroupAccelerate_sfx.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill05_GroupAccelerate_sfx_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2132184424",
+              "@Name": "Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill05_GroupAccelerate_vo",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill05_GroupAccelerate_vo",
+              "@GUID": "{DC51F2E8-94E7-4B13-8C94-1C6256F9204B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.026834",
+              "@DurationMax": "5.026834",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1014986690",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill05_GroupAccelerate_vo.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill05_GroupAccelerate_vo_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1268153196",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Attack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Attack",
+              "@GUID": "{B94AD316-1E96-492A-9FE7-DF12E08CCE70}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.829792",
+              "@DurationMax": "1.846083",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "454462538",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Attack_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Attack_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "911420295",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Attack_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Attack_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3129272478",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Death",
+              "@GUID": "{3FCA1829-68F0-45B7-A734-99FE8D921F90}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.555083",
+              "@DurationMax": "2.555083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "954213678",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Death_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Death_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1265869391",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Growl",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Growl",
+              "@GUID": "{728C99CD-D54A-42A7-96EF-3E6B481E7AFC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.765208",
+              "@DurationMax": "6.264875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "665903658",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Growl_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Growl_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "837159680",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Growl_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Growl_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1686165270",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Growl_Idel",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Growl_Idel",
+              "@GUID": "{780B691E-BEA1-41B3-A706-18A5B92FF56B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.624875",
+              "@DurationMax": "6.264875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "416805321",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_4.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_WhaleCarcasses\\Character_Enemy_Boss_WhaleCarcasses_Move_4_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "665903658",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Growl_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Growl_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "837159680",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Growl_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Growl_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "775518339",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Hurt",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Hurt",
+              "@GUID": "{FE4B7F68-7185-49EA-B83A-7867D574AE9D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.836104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "314301916",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Hurt_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Hurt_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "351778848",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Hurt_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Hurt_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "427108739",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Hurt_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Hurt_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3824578323",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Scream",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale01_Vo_Scream",
+              "@GUID": "{78799DD4-BA44-4B31-8BD0-6DB270D2068B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.772",
+              "@DurationMax": "4.883375",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "412533110",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Scream_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Scream_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "706707668",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Scream_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_Enemey_Boss_Whale01 _Vo_Scream_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1412314579",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale02_Vo_Attack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale02_Vo_Attack",
+              "@GUID": "{BD777BAD-F596-4740-A698-49DB69B1B6CD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.613667",
+              "@DurationMax": "1.636104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "554774611",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Attack_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Attack_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "886591851",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Attack_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Attack_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "991070470",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Attack_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Attack_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2508035906",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale02_Vo_Growl",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale02_Vo_Growl",
+              "@GUID": "{227831B6-868C-4468-829B-44BB99FC3AE5}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.633167",
+              "@DurationMax": "4.633167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "321729258",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Growl_01.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Growl_01_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3188544988",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale02_Vo_Hurt",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale02_Vo_Hurt",
+              "@GUID": "{B0773BDD-D4F3-4D1D-A969-3B3920AE1004}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.696187",
+              "@DurationMax": "1.854729",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "247163853",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Hurt_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Hurt_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "674599019",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Hurt_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Hurt_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "844289174",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Hurt_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Hurt_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2839003256",
+              "@Name": "Play_SFX_Battle_Enemey_Boss_Whale02_Vo_Scream",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Enemey_Boss_Whale02_Vo_Scream",
+              "@GUID": "{64D91940-E7A7-46A7-9E18-C26AEAFD8897}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.121687",
+              "@DurationMax": "4.421396",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "436756857",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Scream_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Scream_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1007161106",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Scream_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Enemey_Boss_Whale02 _Vo_Scream_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2611860649",
+              "@Name": "Play_SFX_Battle_Monster_Sea_Boss_Phase01_Sequence_Entrance",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Play_SFX_Battle_Monster_Sea_Boss_Phase01_Sequence_Entrance",
+              "@GUID": "{D63CCE5F-6E5A-4C52-9B10-305A7981B4D2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.676229",
+              "@DurationMax": "5.676229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "16766826",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_Monster_Sea_Boss_Phase01_Sequence_Entrance.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_Monster_Sea_Boss_Phase01_Sequence_Entrance_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3875840041",
+              "@Name": "Play_SFX_Battle_Monster_Sea_Boss_Phase01_Skill02_Heal",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Monster_Sea_Boss_Phase01_Skill02_Heal",
+              "@GUID": "{815BCF50-D093-4C46-83ED-E6B8A016FBA1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.009562",
+              "@DurationMax": "6.009562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "31989204",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Heal.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Heal_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2987062990",
+              "@Name": "Play_SFX_Battle_Monster_Sea_Boss_Phase01_Skill02_Summon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Play_SFX_Battle_Monster_Sea_Boss_Phase01_Skill02_Summon",
+              "@GUID": "{A8D8AB55-337B-475E-A00B-110BB29EA9AB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.009562",
+              "@DurationMax": "6.009562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "264839043",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Summon.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_1\\SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Skill02_Summon_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "943053103",
+              "@Name": "Play_SFX_Battle_Monster_Sea_Boss_Phase02_Charge_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Play_SFX_Battle_Monster_Sea_Boss_Phase02_Charge_Loop",
+              "@GUID": "{A2BCA7D3-F3F6-46C4-8230-3C3BBA33B6D2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "914420028",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Monster_Sea_Boss_Phase02_Charge_Loop.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_Monster_Sea_Boss_Phase02_Charge_Loop_C614C921.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1885272974",
+              "@Name": "Play_SFX_Battle_Monster_Sea_Boss_Phase02_RayAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Play_SFX_Battle_Monster_Sea_Boss_Phase02_RayAttack",
+              "@GUID": "{814A4E5F-4B62-4584-B893-0A7DD8EA7596}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.259562",
+              "@DurationMax": "5.259562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "491187277",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_sfx.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\Boss_Gnd_2\\SFX_Battle_ChrEnemy_Miniboss_Gnd_2_Skill01_AreAttack_sfx_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1658668138",
+              "@Name": "Play_SFX_Battle_Monster_Sea_Boss_Phase02_Sequence_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Play_SFX_Battle_Monster_Sea_Boss_Phase02_Sequence_Death",
+              "@GUID": "{D970703E-4B46-4A39-BBC6-93C9D7440094}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.569021",
+              "@DurationMax": "14.569021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "762223232",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_Monster_Sea_Boss_Phase02_Sequence_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_Monster_Sea_Boss_Phase02_Sequence_Death_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1651799478",
+              "@Name": "Play_SFX_Battle_Monster_Sea_Boss_Phase02_Sequence_Entrance",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Play_SFX_Battle_Monster_Sea_Boss_Phase02_Sequence_Entrance",
+              "@GUID": "{AE5FDE1A-B67E-4C5E-BBF3-880B4662A6CF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "17.173416",
+              "@DurationMax": "17.173416",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "324448844",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_Monster_Sea_Boss_Phase02_Sequence_Entrance.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Boss\\Sea\\SFX_Battle_Monster_Sea_Boss_Phase02_Sequence_Entrance_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2230354714",
+              "@Name": "Stop_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Swim",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\03Sea\\Boss\\Sea_Boss\\Old\\Stop_SFX_Battle_ChrEnemy_Miniboss_Gnd_1_Swim",
+              "@GUID": "{5FAEFE31-A09A-4CF7-9179-B82EA82B9991}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "1136229671",
+            "@Name": "SFX_Battle_Slowmotion",
+            "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+            "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+          }
+        }
+      }
+    }
+  }
+}

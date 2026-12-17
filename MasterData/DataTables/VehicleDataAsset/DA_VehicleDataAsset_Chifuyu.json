@@ -1,0 +1,1001 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Chifuyu.BP_Vehicle_Chifuyu_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Chifuyu_Display.BP_Vehicle_Chifuyu_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Doll",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T23/Prop/SK_T23_Doll.SK_T23_Doll",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "DollLimbs",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T23/Prop/SK_T23_DollLimbs.SK_T23_DollLimbs",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T23/Model/SK_T23_Ctrl.SK_T23_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T23/Model/SK_T23.SK_T23",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_firelight_ad_Low_01.NS_Motoshow_Chifuyu_firelight_ad_Low_01",
+          "SocketName": "R_wb_a_002_jnt",
+          "RelativeLoc": [
+            12.001623,
+            4.006732,
+            3.100654
+          ],
+          "RelativeRot": [
+            9.303766,
+            56.955948,
+            -177.369644
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_firelight_ad_Low_01.NS_Motoshow_Chifuyu_firelight_ad_Low_01",
+          "SocketName": "L_wb_a_002_jnt",
+          "RelativeLoc": [
+            12.0,
+            4.0,
+            -3.1
+          ],
+          "RelativeRot": [
+            -9.303766,
+            56.955948,
+            -177.369644
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_MouthFire_ad_Low_02.NS_Motoshow_Chifuyu_MouthFire_ad_Low_02",
+          "SocketName": "L_wb_b_002_jnt",
+          "RelativeLoc": [
+            10.066248,
+            3.118421,
+            0.172513
+          ],
+          "RelativeRot": [
+            0.196334,
+            34.366043,
+            -0.13629
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_MouthFire_ad_Low_02.NS_Motoshow_Chifuyu_MouthFire_ad_Low_02",
+          "SocketName": "R_wb_b_002_jnt",
+          "RelativeLoc": [
+            9.96195,
+            3.009479,
+            -0.220216
+          ],
+          "RelativeRot": [
+            -0.207512,
+            35.181675,
+            -0.063819
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_Glass_ad_Low_01.NS_Motoshow_Chifuyu_Glass_ad_Low_01",
+          "SocketName": "M_yanzhao_001_jnt",
+          "RelativeLoc": [
+            1.651222,
+            -0.259636,
+            -0.018298
+          ],
+          "RelativeRot": [
+            -90.0,
+            90.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_KULight_ad_Low_01.NS_Motoshow_Chifuyu_KULight_ad_Low_01",
+          "SocketName": "M_lzps_001_jnt",
+          "RelativeLoc": [
+            -8.817013,
+            -13.387288,
+            -0.033223
+          ],
+          "RelativeRot": [
+            -0.013291,
+            28.440565,
+            0.007532
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_firebig_ad_Low_01.NS_Motoshow_Chifuyu_firebig_ad_Low_01",
+          "SocketName": "R_wb_a_002_jnt",
+          "RelativeLoc": [
+            0.895302,
+            13.8541,
+            1.440579
+          ],
+          "RelativeRot": [
+            -6.296,
+            83.007065,
+            174.440903
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_firebig_ad_Low_01.NS_Motoshow_Chifuyu_firebig_ad_Low_01",
+          "SocketName": "L_wb_a_002_jnt",
+          "RelativeLoc": [
+            0.895439,
+            13.853808,
+            -1.440706
+          ],
+          "RelativeRot": [
+            6.296599,
+            83.007065,
+            -174.440918
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_firesmall_ad_Low_01.NS_Motoshow_Chifuyu_firesmall_ad_Low_01",
+          "SocketName": "L_wb_b_002_jnt",
+          "RelativeLoc": [
+            5.602708,
+            0.999997,
+            1.9e-05
+          ],
+          "RelativeRot": [
+            -9.308804,
+            87.422569,
+            -177.426407
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_firesmall_ad_Low_01.NS_Motoshow_Chifuyu_firesmall_ad_Low_01",
+          "SocketName": "R_wb_b_002_jnt",
+          "RelativeLoc": [
+            5.602708,
+            0.999997,
+            0.0
+          ],
+          "RelativeRot": [
+            -9.308906,
+            87.276413,
+            -177.437439
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_firefront_ad_Low_02.NS_Motoshow_Chifuyu_firefront_ad_Low_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -6.5,
+            -16.0,
+            30.0
+          ],
+          "RelativeRot": [
+            -20.0,
+            13.0,
+            -6.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_firefront_ad_Low_02.NS_Motoshow_Chifuyu_firefront_ad_Low_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -6.499989,
+            -16.0,
+            -30.000006
+          ],
+          "RelativeRot": [
+            20.0,
+            13.0,
+            6.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_middlefire_ad_Low_01.NS_Motoshow_Chifuyu_middlefire_ad_Low_01",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -18.133404,
+            43.80703,
+            -13.097878
+          ],
+          "RelativeRot": [
+            90.0,
+            -173.233093,
+            -173.233109
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Advanced_Low/NS_Motoshow_Chifuyu_MouthFire_ad_Low_01.NS_Motoshow_Chifuyu_MouthFire_ad_Low_01",
+          "SocketName": "M_kl_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            20.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T23/Model/SK_T23_Ctrl.SK_T23_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T23/Model/SK_T23.SK_T23",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_firelight_ad_01.NS_Motoshow_Chifuyu_firelight_ad_01",
+          "SocketName": "R_wb_a_002_jnt",
+          "RelativeLoc": [
+            12.001623,
+            4.006732,
+            3.100654
+          ],
+          "RelativeRot": [
+            9.303766,
+            56.955948,
+            -177.369644
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_firelight_ad_01.NS_Motoshow_Chifuyu_firelight_ad_01",
+          "SocketName": "L_wb_a_002_jnt",
+          "RelativeLoc": [
+            12.0,
+            4.0,
+            -3.1
+          ],
+          "RelativeRot": [
+            -9.303766,
+            56.955948,
+            -177.369644
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_MouthFire_ad_02.NS_Motoshow_Chifuyu_MouthFire_ad_02",
+          "SocketName": "L_wb_b_002_jnt",
+          "RelativeLoc": [
+            10.066248,
+            3.118421,
+            0.172513
+          ],
+          "RelativeRot": [
+            0.196334,
+            34.366043,
+            -0.13629
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_MouthFire_ad_02.NS_Motoshow_Chifuyu_MouthFire_ad_02",
+          "SocketName": "R_wb_b_002_jnt",
+          "RelativeLoc": [
+            9.96195,
+            3.009479,
+            -0.220216
+          ],
+          "RelativeRot": [
+            -0.207512,
+            35.181675,
+            -0.063819
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_Headlight_ad_01.NS_Motoshow_Chifuyu_Headlight_ad_01",
+          "SocketName": "M_kl_001_jnt",
+          "RelativeLoc": [
+            17.216763,
+            -0.046306,
+            13.200527
+          ],
+          "RelativeRot": [
+            -59.087807,
+            -0.664292,
+            0.752453
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_Glass_ad_01.NS_Motoshow_Chifuyu_Glass_ad_01",
+          "SocketName": "M_yanzhao_001_jnt",
+          "RelativeLoc": [
+            1.651222,
+            -0.259636,
+            -0.018298
+          ],
+          "RelativeRot": [
+            -90.0,
+            90.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_KULight_ad_01.NS_Motoshow_Chifuyu_KULight_ad_01",
+          "SocketName": "M_lzps_001_jnt",
+          "RelativeLoc": [
+            -8.817013,
+            -13.387288,
+            -0.033223
+          ],
+          "RelativeRot": [
+            -0.013291,
+            28.440565,
+            0.007532
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_firebig_ad_01.NS_Motoshow_Chifuyu_firebig_ad_01",
+          "SocketName": "R_wb_a_002_jnt",
+          "RelativeLoc": [
+            0.895302,
+            13.8541,
+            1.440579
+          ],
+          "RelativeRot": [
+            -6.296,
+            83.007065,
+            174.440903
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_firebig_ad_01.NS_Motoshow_Chifuyu_firebig_ad_01",
+          "SocketName": "L_wb_a_002_jnt",
+          "RelativeLoc": [
+            0.895439,
+            13.853808,
+            -1.440706
+          ],
+          "RelativeRot": [
+            6.296599,
+            83.007065,
+            -174.440918
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_firesmall_ad_01.NS_Motoshow_Chifuyu_firesmall_ad_01",
+          "SocketName": "L_wb_b_002_jnt",
+          "RelativeLoc": [
+            5.602708,
+            0.999997,
+            0.0
+          ],
+          "RelativeRot": [
+            -9.308906,
+            87.276413,
+            -177.437439
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_firesmall_ad_01.NS_Motoshow_Chifuyu_firesmall_ad_01",
+          "SocketName": "R_wb_b_002_jnt",
+          "RelativeLoc": [
+            5.602708,
+            0.999997,
+            0.0
+          ],
+          "RelativeRot": [
+            -9.308906,
+            87.276413,
+            -177.437439
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_MouthFire_ad_01.NS_Motoshow_Chifuyu_MouthFire_ad_01",
+          "SocketName": "M_kl_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            20.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/Developers/xiaoshutie/Collections/Lobby_Vehicle/Charactor/Chifuyu/NS/NS_Motoshow_Chifuyu_MouthFire_BL_4.NS_Motoshow_Chifuyu_MouthFire_BL_4",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            -0.011469,
+            -0.228179,
+            -7.025242
+          ],
+          "RelativeRot": [
+            -0.89984,
+            178.598923,
+            179.900024
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/Developers/xiaoshutie/Collections/Lobby_Vehicle/Charactor/Chifuyu/NS/NS_Motoshow_Chifuyu_MouthFire_BL_4.NS_Motoshow_Chifuyu_MouthFire_BL_4",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            -0.040821,
+            -0.000147,
+            6.85
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_firefront_ad_02.NS_Motoshow_Chifuyu_firefront_ad_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -6.5,
+            -16.0,
+            30.0
+          ],
+          "RelativeRot": [
+            -20.0,
+            13.0,
+            -6.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_firefront_ad_02.NS_Motoshow_Chifuyu_firefront_ad_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -6.499989,
+            -16.0,
+            -30.000006
+          ],
+          "RelativeRot": [
+            20.0,
+            13.0,
+            6.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_lunzifire_ad_01.NS_Motoshow_Chifuyu_lunzifire_ad_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_lunzifire_02.NS_Motoshow_Chifuyu_lunzifire_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -2.187803,
+            2.943922,
+            9.8e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_objlight_ad_01.NS_Motoshow_Chifuyu_objlight_ad_01",
+          "SocketName": "R_bz_001_jnt",
+          "RelativeLoc": [
+            0.042693,
+            -0.577705,
+            0.072536
+          ],
+          "RelativeRot": [
+            40.205444,
+            12.74714,
+            11.099978
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_objlight_ad_01.NS_Motoshow_Chifuyu_objlight_ad_01",
+          "SocketName": "L_bz_001_jnt",
+          "RelativeLoc": [
+            0.042693,
+            -0.577705,
+            0.072536
+          ],
+          "RelativeRot": [
+            49.799999,
+            12.74714,
+            11.099978
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Advanced/NS_Motoshow_Chifuyu_middlefire_ad_01.NS_Motoshow_Chifuyu_middlefire_ad_01",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -18.133404,
+            43.80703,
+            -13.097878
+          ],
+          "RelativeRot": [
+            90.0,
+            -173.233093,
+            -173.233109
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Chifuyu/NS_Resident/NS_Motoshow_Chifuyu_speedline_re_01.NS_Motoshow_Chifuyu_speedline_re_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            -20.0,
+            25.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "0": {
+      "VehicleMeshPtr": "None",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "None",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Lobby/AM_Lobby_Chifuyu_Motorshow_1.AM_Lobby_Chifuyu_Motorshow_1",
+      "AdditionalMeshAnim": {
+        "Doll": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Lobby/AM_Chifuyu_Lobby_Motorshow_Doll.AM_Chifuyu_Lobby_Motorshow_Doll",
+        "DollLimbs": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Lobby/AM_Chifuyu_Lobby_Motorshow_DollLimbs.AM_Chifuyu_Lobby_Motorshow_DollLimbs"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Lobby/AM_Chifuyu_Lobby_Motorshow_2.AM_Chifuyu_Lobby_Motorshow_2",
+      "AdditionalMeshAnim": {
+        "Doll": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Lobby/AM_Chifuyu_Lobby_Motorshow_Doll.AM_Chifuyu_Lobby_Motorshow_Doll",
+        "DollLimbs": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Lobby/AM_Chifuyu_Lobby_Motorshow_DollLimbs.AM_Chifuyu_Lobby_Motorshow_DollLimbs"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Lobby/AM_Chifuyu_Lobby_Motorshow_SpecialIdle.AM_Chifuyu_Lobby_Motorshow_SpecialIdle",
+        "AdditionalMeshAnim": {
+          "Doll": "/Game/SMG/Art/Character/Human/Chifuyu/Animation/Lobby/AM_Chifuyu_Lobby_Motorshow_SpecialIdle_Doll.AM_Chifuyu_Lobby_Motorshow_SpecialIdle_Doll"
+        },
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -5.621967,
+      -40.553162
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      -5.660404,
+      -2.708008
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Ruci.T_Dynamic_Motor_Ruci",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Ruci.T_Dynamic_GachaMotor_S_Ruci"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.287399,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Ruci_AllAttack_VFX.LS_Ruci_AllAttack_VFX"
+}

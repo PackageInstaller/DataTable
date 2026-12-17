@@ -1,0 +1,546 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2373148613",
+        "@GUID": "{C04BBB97-09DE-407B-8A55-76BA0631BB29}",
+        "@Language": "SFX",
+        "@Hash": "20601459",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Cat_Common",
+        "ShortName": "SFX_System_Cat_Common",
+        "Path": "SFX_System_Cat_Common.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2702940855",
+              "@Name": "Play_SFX_System_Cat_Angry_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Angry_Long",
+              "@GUID": "{9F63B2DC-07F8-4097-870E-EE19B885B64F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.",
+              "@DurationMax": "5.214167",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "73710674",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Long_01.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Long_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "408988308",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Long_04.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Long_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "620718886",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Long_02.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Long_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "966993312",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Long_05.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Long_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "972347439",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Long_03.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Long_03_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2729470729",
+              "@Name": "Play_SFX_System_Cat_Angry_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Angry_Short",
+              "@GUID": "{755ABEF2-E5CC-48B2-9AB5-907A948A0C80}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.",
+              "@DurationMax": "2.613583",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "52552140",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Short_04.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Short_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "198802200",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Short_05.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Short_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "402179515",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Short_03.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Short_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "876578201",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Short_02.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Short_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "913550999",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Cat_Angry_Short_01.wav",
+                    "Path": "SFX\\SFX_System_Cat_Angry_Short_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2228686810",
+              "@Name": "Play_SFX_System_Cat_Intro01_Catguard",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Intro01_Catguard",
+              "@GUID": "{C88B74E9-5A37-4BF3-839C-43F2D27728B6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.066667",
+              "@DurationMax": "9.066667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1019622097",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Intro01_Catguard.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Intro01_Catguard_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3668328731",
+              "@Name": "Play_SFX_System_Cat_Meows_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Meows_Long",
+              "@GUID": "{E1B90AD5-EB0C-49EB-94E4-63AF01C832B9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.",
+              "@DurationMax": "3.852708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "229073024",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "447763326",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_04.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "662311983",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "689078217",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_05.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "985569406",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2672089749",
+              "@Name": "Play_SFX_System_Cat_Meows_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Meows_Short",
+              "@GUID": "{CDD1D1DD-B5E3-4708-88BE-EFBB66B43584}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.",
+              "@DurationMax": "1.373813",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "92761273",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "204042469",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "509004884",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_04.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "588357791",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "932206378",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_05.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_05_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1469431806",
+              "@Name": "Play_SFX_System_Cat_Purr",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Purr",
+              "@GUID": "{04FC7755-3AB3-4928-A6D1-15EE121A562E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.",
+              "@DurationMax": "3.946938",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "113437500",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "201724209",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "488579540",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2381082529",
+              "@Name": "Play_SFX_System_Cat_Sweetly_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Sweetly_Long",
+              "@GUID": "{18ED315A-7CE6-49C8-A918-99D5A0B1A520}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.983708",
+              "@DurationMax": "1.996167",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "5479003",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_04.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "186610697",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "458988118",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "519380424",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_05.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "827618366",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3977531351",
+              "@Name": "Play_SFX_System_Cat_Sweetly_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Sweetly_Short",
+              "@GUID": "{751DB203-93CC-48BF-9DA4-BA180009EE65}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.807458",
+              "@DurationMax": "1.045354",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "105921078",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "276306285",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_05.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "846742683",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "884309191",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_04.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1066001117",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4156800061",
+              "@Name": "Play_SFX_System_Cat_Touch_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_Cat_Touch_Start",
+              "@GUID": "{0A1B9F85-0FAA-4ED6-BE28-A77756DEA378}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.807458",
+              "@DurationMax": "3.946938",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "5479003",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_04.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "92761273",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "105921078",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "113437500",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "186610697",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "201724209",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "204042469",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "229073024",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "276306285",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_05.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "447763326",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_04.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "458988118",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "488579540",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Purr_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "509004884",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_04.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "519380424",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_05.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "588357791",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "662311983",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_03.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "689078217",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_05.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "827618366",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Long_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "846742683",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_01.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "884309191",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_04.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_04_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "932206378",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_05.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Short_05_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "985569406",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Meows_Long_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1066001117",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_02.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Sweetly_Short_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2301824577",
+              "@Name": "Play_SFX_System_LS_Cat_Chiguantou_Catguard_SC",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_LS_Cat_Chiguantou_Catguard_SC",
+              "@GUID": "{CB86298E-96F8-4BB6-AB6C-C5D969B59EF4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "13.132396",
+              "@DurationMax": "13.132396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1046613419",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_LS_Cat_Chiguantou_Catguard_SC.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_LS_Cat_Chiguantou_Catguard_SC_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4005988618",
+              "@Name": "Play_SFX_System_LS_Cat_Daixiangquan_Catguard_SC",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_LS_Cat_Daixiangquan_Catguard_SC",
+              "@GUID": "{BCBF5C92-E078-4A28-8D9D-0D99671FB50A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "16.243979",
+              "@DurationMax": "16.243979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "334964617",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_LS_Cat_Daixiangquan_Catguard_SC.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_LS_Cat_Daixiangquan_Catguard_SC_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "995040679",
+              "@Name": "Play_SFX_System_LS_Cat_Doumaobang_Catguard_SC",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Cat\\SFX_System_Cat_Common\\Play_SFX_System_LS_Cat_Doumaobang_Catguard_SC",
+              "@GUID": "{AE64C387-26D8-4567-AC20-4BD41BCBCE31}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.343083",
+              "@DurationMax": "10.343083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "350123348",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Cat\\SFX_System_LS_Cat_Doumaobang_Catguard_SC.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Cat\\SFX_System_LS_Cat_Doumaobang_Catguard_SC_CD8EDA95.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

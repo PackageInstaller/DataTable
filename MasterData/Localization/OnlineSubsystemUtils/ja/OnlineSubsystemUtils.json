@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "string_count": 20,
+  "namespaces": {
+    "EPartyReservationResult": {
+      "Accepted": "承諾済み",
+      "InvalidReservation": "予約リクエスト失敗",
+      "DuplicateReservation": "重複予約が検出されました",
+      "FullGame": "ゲームが満員です",
+      "ReservationNotFound": "予約なし",
+      "NoResponse": "応答なし",
+      "DeniedResponse": "接続を承諾しない",
+      "ContainsExistingPlayers": "パーティーメンバーはすでにセッションに参加しています",
+      "BannedResponse": "アクセス禁止処分",
+      "GeneralError": "不明なエラー"
+    },
+    "K2Node": {
+      "FlushLeaderboards": "ランキングを再登録する",
+      "K2Node_LeaderboardFlush_Tooltip": "セッションのランキングを再登録する",
+      "LeaderboardFlushCategory": "オンライン|ランキング"
+    },
+    "NetworkErrors": {
+      "GenericBeaconConnectionFailed": "ビーコン接続に失敗しました",
+      "BeaconSpawnFailureError": "参加失敗。ビーコンを生成できませんでした",
+      "BeaconSpawnClientWorldPackageNameError": "参加失敗。既存のClientWorldPackageName",
+      "BeaconSpawnExistingActorError": "参加失敗。既存のビーコンアクター",
+      "BeaconSpawnNetGUIDAckError2": "参加失敗。NetGUIDAckにアクターがありません",
+      "BeaconSpawnNetGUIDAckError1": "参加失敗。NetGUIDAckにホストオブジェクトがありません",
+      "BeaconSpawnUnexpectedError": "参加失敗。予期しないコントロールメッセージ"
+    }
+  }
+}

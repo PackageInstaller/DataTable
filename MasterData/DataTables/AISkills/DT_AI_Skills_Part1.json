@@ -1,0 +1,6735 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGAISkillSettings",
+  "count": 184,
+  "rows": {
+    "230000": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Ability_Death_Proc_GAValue.Ability_Death_Proc_GAValue_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "子表Part1占位",
+      "LOC_Desc": "敌人技能自表，ID从230000开始，建技能时自动查重，编表时候自动合并到主表",
+      "DevName": "总攻加满",
+      "TargetPicker": {
+        "ID": 1
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210344"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230001": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Skill1.Ability_MazeMinion_Skill1_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "热尾气",
+      "LOC_Desc": "Maze喽啰的普通攻击",
+      "DevName": "喷热气单体",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200158"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230002": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/GenericEnemy/Ability_EnemyMoyashi_Summon.Ability_EnemyMoyashi_Summon_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "芽早召唤小怪",
+      "LOC_Desc": "芽早召唤小怪",
+      "DevName": "芽早召唤小怪",
+      "TargetPicker": {
+        "ID": 100
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230003": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_CatchCM.Ability_CatchCM_C",
+      "Notice": "课桌抓小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "压力投射",
+      "LOC_Desc": "随机抓取一只「负重梦想」，使其恢复全部韧性并施加生命值锁定状态，一定时间后将其扔向1名己方单位并造成大量伤害。「负重梦想」若在抓取期间处于破韧状态，将自爆并打断<Chara_Pink_Regular_20>【压力投射】</>。",
+      "DevName": "课桌抓小怪",
+      "TargetPicker": {
+        "ID": 137
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230003"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "kill": {
+          "Settlement": {
+            "Name": "230003_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "shoot": {
+          "Settlement": {
+            "Name": "230003_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "kill2": {
+          "Settlement": {
+            "Name": "230003_2"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230004": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_EatingCM.Ability_EatingCM_C",
+      "Notice": "课桌吃小怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "课桌吃小怪",
+      "LOC_Desc": "课桌吃小怪",
+      "DevName": "课桌吃小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230004"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230005": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_BossDeskSummon.Ability_BossDeskSummon_C",
+      "Notice": "课桌召小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "召唤大量「负重梦想」。",
+      "DevName": "课桌召小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230005"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230006": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_BossDeskCharge.Ability_BossDeskCharge_C",
+      "Notice": "课桌蓄力",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "课业黑洞",
+      "LOC_Desc": "制造出黑洞并开始蓄力，蓄力完成后对己方全体造成中量伤害。黑洞存在期间，处于击破状态的「负重梦想」将被吸入黑洞，并削韧「青春之死」。",
+      "DevName": "课桌蓄力",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230006"
+        },
+        "Impact": {
+          "Name": "bandboom"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230007": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_BossDeskDeath.Ability_BossDeskDeath_C",
+      "Notice": "课桌死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "课桌死亡",
+      "LOC_Desc": "课桌死亡",
+      "DevName": "课桌死亡",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230007"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230008": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_BossDeskAttack.Ability_BossDeskAttack_C",
+      "Notice": "课桌普攻",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "零食风暴",
+      "LOC_Desc": "对己方全体造成伤害。",
+      "DevName": "零食风暴",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230008"
+        },
+        "Impact": {
+          "Name": "BoneJellyFishLaserHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230009": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_DeskCMBreak.Ability_DeskCMBreak_C",
+      "Notice": "小怪击破被吸入黑洞",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "小怪击破被吸入黑洞",
+      "LOC_Desc": "小怪击破被吸入黑洞",
+      "DevName": "小怪击破被吸入黑洞",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230009"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230010": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_EMCR_Reborn.Ability_EMCR_Reborn_C",
+      "Notice": "时间结茧γ",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "时间结茧γ",
+      "LOC_Desc": "时间结茧γ",
+      "DevName": "时间结茧γ",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230010"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210373.lua"
+    },
+    "230011": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_CopyEMCR1.Ability_CopyEMCR1_C",
+      "Notice": "路障复制",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "路障复制",
+      "LOC_Desc": "路障复制",
+      "DevName": "路障复制",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230011"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230012": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_EMCR1_Atk1.Ability_EMCR1_Atk1_C",
+      "Notice": "路障普攻",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "路障普攻",
+      "LOC_Desc": "路障普攻",
+      "DevName": "路障普攻",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230012"
+        },
+        "Impact": {
+          "Name": "EMCR1_Blast"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230013": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_EMCR1_Atk2.Ability_EMCR1_Atk2_C",
+      "Notice": "路障特殊攻击",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "路障特殊攻击",
+      "LOC_Desc": "路障特殊攻击",
+      "DevName": "路障特殊攻击",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230013"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230014": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/CycleMonsters/Ability_EMCR1_RebornAtk.Ability_EMCR1_RebornAtk_C",
+      "Notice": "路障重生攻击",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "路障重生攻击",
+      "LOC_Desc": "路障重生攻击",
+      "DevName": "路障重生攻击",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230013"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230015": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_New_Skill1.Ability_MazeBoss_New_Skill1_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "弹射召唤物入场，各召唤物拥有独特的死亡效果：\r\n「启行」：若被己方击杀，对敌方全体造成伤害；若被敌方激活，对己方全体造成伤害\r\n「迷途」：若被己方击杀，回复己方全体生命值；若被敌方激活，回复敌方全体生命值\r\n「启行·引雷」：若被己方击杀，敌方全体受到伤害提高；若被敌方激活，己方全体受到伤害提高\r\n「迷途·盈能」：若被己方击杀，降低卡牌能量消耗；若被敌方激活，提高卡牌能量消耗",
+      "DevName": "P1召唤小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230016": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_New_Skill2.Ability_MazeBoss_New_Skill2_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "激活",
+      "LOC_Desc": "激活所有召唤物，使召唤物自身的激活效果生效。",
+      "DevName": "P1吸收融合",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230016"
+        },
+        "Impact": {
+          "Name": "MazeAbsorb"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230017": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_New_Skill3.Ability_MazeBoss_New_Skill3_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": true,
+      "SkillFunctionType": 1,
+      "LOC_Name": "轰击",
+      "LOC_Desc": "对己方全体造成大量伤害。",
+      "DevName": "P1轰击",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230017"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230018": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_New_Skill4.Ability_MazeBoss_New_Skill4_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力",
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "古代种正在蓄力",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "砸地",
+      "LOC_Desc": "进行<Chara_Pink_Regular_20>【蓄力】</>，蓄力完成后对己方全体造成大量伤害。",
+      "DevName": "P1砸地",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230018"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "Lookat": {
+          "Settlement": {
+            "Name": "210443"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DMG": {
+          "Settlement": {
+            "Name": "230018"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230019": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeMinion_Dead_explosion.Ability_MazeMinion_Dead_explosion_C",
+      "Notice": "Maze炸弹被吸入",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "引火炸身",
+      "LOC_Desc": "被击杀时，则对「万径之王」造成中量伤害。\r\n被激活时，则对己方全体造成大量伤害。\r\n自身会在被召唤后一定时间后自动激活。",
+      "DevName": "Maze炸弹被吸入",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230020"
+        },
+        "Impact": {
+          "Name": "MAZE_Test_Explosion_huge"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "AddGA": {
+          "Settlement": {
+            "Name": "240044"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230020": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_CMSCH2_Coach.Ability_CMSCH2_Coach_C",
+      "Notice": "书本被抓走",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "书本被抓走",
+      "LOC_Desc": "书本被抓走",
+      "DevName": "书本被抓走",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "0"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230021": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_CMSCH2_Drop.Ability_CMSCH2_Drop_C",
+      "Notice": "书本被吸入黑洞",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "书本被吸入黑洞",
+      "LOC_Desc": "书本被吸入黑洞",
+      "DevName": "书本被吸入黑洞",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230021"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230022": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_CMSCH3_Coach.Ability_CMSCH3_Coach_C",
+      "Notice": "书包被抓走",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "书包被抓走",
+      "LOC_Desc": "书包被抓走",
+      "DevName": "书包被抓走",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230022"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "end": {
+          "Settlement": {
+            "Name": "230022_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230023": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_CMSCH3_Drop.Ability_CMSCH3_Drop_C",
+      "Notice": "书包被吸入黑洞",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "书包被吸入黑洞",
+      "LOC_Desc": "书包被吸入黑洞",
+      "DevName": "书包被吸入黑洞",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230023"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230024": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Summon02.Ability_MazeBoss_Summon02_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "召唤",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "P1召唤小怪02",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230025": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Summon11.Ability_MazeBoss_Summon11_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "召唤",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "P2召唤小怪01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230026": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Summon12.Ability_MazeBoss_Summon12_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "召唤",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "P2召唤小怪02",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230027": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Summon13.Ability_MazeBoss_Summon13_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "P2召唤小怪03",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230028": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Summon14.Ability_MazeBoss_Summon14_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "召唤",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "P2召唤小怪04",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230029": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MazeBoss/Ability_MazeBoss_Summon21.Ability_MazeBoss_Summon21_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "召唤",
+      "LOC_Desc": "",
+      "DevName": "P3召唤小怪01",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230015"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230030": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Minion_VolatileDeath/Ability_Mark.Ability_Mark_C",
+      "Notice": "黄色箱子染色",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "侵蚀",
+      "LOC_Desc": "死亡时将相邻的癔兽染成黄色，任何相邻的黄色癔兽会被直接消除。",
+      "DevName": "黄色箱子染色",
+      "TargetPicker": {
+        "ID": 157
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230030"
+        },
+        "Impact": {
+          "Name": "YellowPaint"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230031": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/GenericEnemy/Ability_CMG1ChangeMate.Ability_CMG1ChangeMate_C",
+      "Notice": "寄居蟹换材质",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "寄居蟹换材质",
+      "LOC_Desc": "寄居蟹换材质",
+      "DevName": "寄居蟹换材质",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230032": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/GenericEnemy/Ability_CMG2ChangeMate.Ability_CMG2ChangeMate_C",
+      "Notice": "侦察箱换材质",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "侦察箱换材质",
+      "LOC_Desc": "侦察箱换材质",
+      "DevName": "侦察箱换材质",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230030_0"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230033": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_RemoveRandomDebuff.Ability_RemoveRandomDebuff_C",
+      "Notice": "随机删除一个debuff",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "随机删除一个debuff",
+      "LOC_Desc": "随机删除一个debuff",
+      "DevName": "随机删除一个debuff",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230037"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230034": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_BookMove.Ability_BookMove_C",
+      "Notice": "交换消除移动",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "交换消除移动",
+      "LOC_Desc": "交换消除移动",
+      "DevName": "交换消除移动",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230035": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_SummonL2.Ability_SummonL2_C",
+      "Notice": "二级书本出生",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "二级书本出生",
+      "LOC_Desc": "二级书本出生",
+      "DevName": "二级书本出生",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230036": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_SummonL3.Ability_SummonL3_C",
+      "Notice": "三级书本出生",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "三级书本出生",
+      "LOC_Desc": "三级书本出生",
+      "DevName": "三级书本出生",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230037": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_BagEatingBook.Ability_BagEatingBook_C",
+      "Notice": "吞噬三级书本",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "吞噬三级书本",
+      "LOC_Desc": "吞噬三级书本",
+      "DevName": "吞噬三级书本",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240013"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230038": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_Area_EMG.Ability_Area_EMG_C",
+      "Notice": "箱潜王群攻+塞牌",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王将1张淤泥浆放入己方手牌。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "淤泥浆",
+      "LOC_Desc": "场上存在召唤物期间，自身每受到1次技能攻击，计数增加1次。计数达到3次时，将1张<Chara_Pink_Regular_20>【淤泥浆】</>放入己方手牌，并对己方全体造成中量伤害。",
+      "DevName": "淤泥浆",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230041"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/230038.lua"
+    },
+    "230039": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_Projectile_EMG1_Attack.Ability_Projectile_EMG1_Attack_C",
+      "Notice": "箱潜王-普攻",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "焦油弹",
+      "LOC_Desc": "对2名己方造成中量伤害。若目标带有<Chara_Pink_Regular_20>【焦油】</>，则根据<Chara_Pink_Regular_20>【焦油】</>层数造成额外伤害。",
+      "DevName": "箱潜王-普攻",
+      "TargetPicker": {
+        "ID": 107
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230039"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230040": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_ThrowSummon_EMG.Ability_ThrowSummon_EMG_C",
+      "Notice": "箱潜王一阶段召唤小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上其他普通癔兽不超过1名时，召唤「侦察箱」和「高能侦察箱」。每有1名召唤物被击杀，「箱潜王」受到基于自身生命上限的额外伤害。召唤物自爆时，会击杀相邻的其他召唤物。",
+      "DevName": "渔获",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230041": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_EMG_Heal.Ability_EMG_Heal_C",
+      "Notice": "箱潜王（EMG1）回血",
+      "LOC_MonsterSkillTypeDisplays": [
+        "治疗"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 2,
+      "LOC_Name": "箱王信息素",
+      "LOC_Desc": "恢复敌方全体的生命值。",
+      "DevName": "箱王信息素",
+      "TargetPicker": {
+        "ID": 14
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230040"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230042": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_ThrowSummon_EMG_2.Ability_ThrowSummon_EMG_2_C",
+      "Notice": "箱潜王二阶段召唤小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上其他普通癔兽不超过2名时，召唤「侦察箱」和「高能侦察箱」，部分阵型还会召唤「寄居箱」。每有1名召唤物被击杀，「箱潜王」受到基于自身生命上限的额外伤害。召唤物自爆时，会击杀相邻的其他召唤物。",
+      "DevName": "渔获",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230043": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_Area_EMG_2.Ability_Area_EMG_2_C",
+      "Notice": "箱潜王二阶段群攻",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "焦油浆",
+      "LOC_Desc": "对己方全体造成中量伤害，并对命中的目标施加1层<Chara_Pink_Regular_20>【焦油】</>。\r\n\r\n<Chara_Pink_Regular_20>【焦油】</>：最多叠加4层，无法移除，持续至战斗结束。",
+      "DevName": "焦油浆",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230042"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230044": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_DeskSummonDeathInCharge.Ability_DeskSummonDeathInCharge_C",
+      "Notice": "黑洞期间break死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "黑洞期间break死亡",
+      "LOC_Desc": "death in place 原地死亡都用这个，不要新建，不要新建！！",
+      "DevName": "黑洞期间break死亡",
+      "TargetPicker": {
+        "ID": 20
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230044"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230045": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_UnbreakDeath.Ability_UnbreakDeath_C",
+      "Notice": "非break期间死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "非break期间死亡",
+      "LOC_Desc": "death in place 原地死亡都用这个，不要新建，不要新建！！",
+      "DevName": "非break期间死亡",
+      "TargetPicker": {
+        "ID": 20
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230045"
+        },
+        "Impact": {
+          "Name": "MonsterHealth"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230046": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_CatchEnd.Ability_CatchEnd_C",
+      "Notice": "课桌抓小怪被打断",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "课桌抓小怪被打断",
+      "LOC_Desc": "课桌抓小怪被打断",
+      "DevName": "课桌抓小怪被打断",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230046"
+        },
+        "Impact": {
+          "Name": "DeskChargeEnd"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230047": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_PreaUltra.Ability_PreaUltra_C",
+      "Notice": "主脑大招",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "都别想逃，一起受罚！！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "主脑大招",
+      "LOC_Desc": "对己方全体造成中量伤害。",
+      "DevName": "主脑大招",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230047"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230048": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_CMGBLeader.Ability_CMGBLeader_C",
+      "Notice": "晴天娃娃领队",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "骄纵",
+      "LOC_Desc": "加冕后停止攻击，获得50%易伤。",
+      "DevName": "晴天娃娃领队",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230050_0"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230049": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_FeverCMGB.Ability_FeverCMGB_C",
+      "Notice": "喇叭狂暴攻击",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "复仇交响",
+      "LOC_Desc": "复活虚影在总攻期间的伤害大幅增加。",
+      "DevName": "喇叭狂暴攻击",
+      "TargetPicker": {
+        "ID": 171
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230203"
+        },
+        "Impact": {
+          "Name": "BandBossLaser"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "self": {
+          "Settlement": {
+            "Name": "230049"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230050": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_DefenseCMGB.Ability_DefenseCMGB_C",
+      "Notice": "喇叭防守姿态",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "谦逊",
+      "LOC_Desc": "持盾时获得50%减伤",
+      "DevName": "喇叭防守姿态",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230050"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230051": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_MirrorUltra.Ability_MirrorUltra_C",
+      "Notice": "莫里哀棱镜大招",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "合一频率即将释放其全力一击！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "无休无限的乐章",
+      "LOC_Desc": "合一频率唤醒莫里哀的记忆碎片，对己方全体造成大量伤害。",
+      "DevName": "莫里哀棱镜大招",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230051"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "AddAtk": {
+          "Settlement": {
+            "Name": "None"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230052": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BandMiniSummon.Ability_BandMiniSummon_C",
+      "Notice": "立体声召唤防守小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "和音拱卫",
+      "LOC_Desc": "召唤「风暴狂想曲」环绕自身进行防御。",
+      "DevName": "立体声召唤防守小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230052"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230053": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BandWeak.Ability_BandWeak_C",
+      "Notice": "立体声虚弱",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "立体声虚弱",
+      "LOC_Desc": "立体声虚弱",
+      "DevName": "立体声虚弱",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230053"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230054": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BandMiniCoverSummon.Ability_BandMiniCoverSummon_C",
+      "Notice": "召唤自杀狂暴怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "召唤自杀狂暴怪",
+      "LOC_Desc": "召唤自杀狂暴怪",
+      "DevName": "召唤自杀狂暴怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230054"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230055": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_MiniSummonCover.Ability_MiniSummonCover_C",
+      "Notice": "狂暴攻击治疗领队",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "狂暴攻击治疗领队",
+      "LOC_Desc": "狂暴攻击治疗领队",
+      "DevName": "狂暴攻击治疗领队",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230055"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230056": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BandMiniSummonRed.Ability_BandMiniSummonRed_C",
+      "Notice": "王座召唤红色怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "王座召唤红色怪",
+      "LOC_Desc": "王座召唤红色怪",
+      "DevName": "王座召唤红色怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230056"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230057": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BandMiniSummonBlue.Ability_BandMiniSummonBlue_C",
+      "Notice": "王座连续召蓝",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "王座连续召蓝",
+      "LOC_Desc": "王座连续召蓝",
+      "DevName": "王座连续召蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230057"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230058": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_DeskDeath.Ability_DeskDeath_C",
+      "Notice": "课桌死亡杀死小怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "课桌死亡杀死小怪",
+      "LOC_Desc": "原地死亡（杀死所有小怪）",
+      "DevName": "课桌死亡杀死小怪",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230058"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230059": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_MonthlyDeskDeath.Ability_MonthlyDeskDeath_C",
+      "Notice": "月度课桌死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "月度课桌死亡",
+      "LOC_Desc": "原地死亡（杀死所有小怪）",
+      "DevName": "月度课桌死亡",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230059"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230060": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_DeskBagDeath.Ability_DeskBagDeath_C",
+      "Notice": "书包（课桌死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "书包（课桌死亡",
+      "LOC_Desc": "death in place 原地死亡都用这个，不要新建，不要新建！！",
+      "DevName": "书包（课桌死亡",
+      "TargetPicker": {
+        "ID": 20
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230060"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230061": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_MonthBagDeskDeath.Ability_MonthBagDeskDeath_C",
+      "Notice": "月度书包转场",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "月度书包转场",
+      "LOC_Desc": "death in place 原地死亡都用这个，不要新建，不要新建！！",
+      "DevName": "月度书包转场",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230061"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230062": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_MonthDeskSummon.Ability_MonthDeskSummon_C",
+      "Notice": "月度课桌召小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "「青春之死」会在癔兽数量较低时召唤「负重梦想」。",
+      "DevName": "月度课桌召小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230062"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230063": {
+      "SkillClass": "None",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "None",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230064": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_MriaSumRG.Ability_MriaSumRG_C",
+      "Notice": "莫里哀三阶段召唤BR",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "开启总攻以清除召唤物并使首领暴露弱点",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "信者得爱",
+      "LOC_Desc": "聚光灯汇聚于此，合一频率唤醒更多「造星人」，随后对其中1名敌方单位施加<Chara_Pink_Regular_20>【音爆】</>。\r\n<Chara_Pink_Regular_20>【音爆】</>：效果持有者在场时，使己方全队总攻值获取效率大幅降低。",
+      "DevName": "莫里哀三阶段召唤BR",
+      "TargetPicker": {
+        "ID": 137
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230064"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "addbuff": {
+          "Settlement": {
+            "Name": "210413"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DefAOA": {
+          "Settlement": {
+            "Name": "210419"
+          },
+          "Impact": {
+            "Name": "AddWardBuff"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DefAOA1": {
+          "Settlement": {
+            "Name": "210422"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230065": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_MriaSumRGE1.Ability_MriaSumRGE1_C",
+      "Notice": "莫里哀三阶段召唤喇叭头",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "开启总攻以清除召唤物并使首领暴露弱点",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "信者得爱Ⅱ",
+      "LOC_Desc": "聚光灯消隐，合一频率将唤醒「浩室好时光」。",
+      "DevName": "莫里哀三阶段召唤喇叭头",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230065"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230066": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_MriaESumC.Ability_MriaESumC_C",
+      "Notice": "召唤耳机怪并随机添加buff",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "虚假承诺Ⅰ",
+      "LOC_Desc": "召唤「禁忌波段」并对1名敌方单位施加<Chara_Pink_Regular_20>【音爆】</>。\r\n<Chara_Pink_Regular_20>【音爆】</>：效果持有者在场时，使己方全队总攻值获取效率大幅降低。",
+      "DevName": "召唤耳机怪并随机添加buff",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230066"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "DefAOA": {
+          "Settlement": {
+            "Name": "210419"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "addbuff": {
+          "Settlement": {
+            "Name": "210417"
+          },
+          "Impact": {
+            "Name": "AddWardBuff"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DefAOA1": {
+          "Settlement": {
+            "Name": "210422"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230067": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_MriaSumRGE2.Ability_MriaSumRGE2_C",
+      "Notice": "莫里哀三阶段召唤架子鼓",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "开启总攻以清除召唤物并使首领暴露弱点",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "信者得爱Ⅲ",
+      "LOC_Desc": "合一频率将唤醒「立体声王座」，「禁忌波段」也将寻声而来",
+      "DevName": "莫里哀三阶段召唤架子鼓",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230067"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230068": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_DeskBreak.Ability_DeskBreak_C",
+      "Notice": "课桌被击破",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "课桌被击破",
+      "LOC_Desc": "课桌被击破",
+      "DevName": "课桌被击破",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230046"
+        },
+        "Impact": {
+          "Name": "DeskChargeEnd"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230069": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BandBossPhase2.Ability_BandBossPhase2_C",
+      "Notice": "架子鼓转阶段技能",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "架子鼓转阶段技能",
+      "LOC_Desc": "架子鼓转阶段技能",
+      "DevName": "架子鼓转阶段技能",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230069"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/210245.lua"
+    },
+    "230070": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_BandBlueSum.Ability_BandBlueSum_C",
+      "Notice": "立体声二阶段召蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "和音重奏",
+      "LOC_Desc": "拥有护盾的召唤物数量达到4只时，重新释放和音拱卫。",
+      "DevName": "立体声二阶段召蓝",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230070"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230071": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_BandRedSum.Ability_BandRedSum_C",
+      "Notice": "立体声二阶段召红",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "歇斯底里",
+      "LOC_Desc": "场上虚影数量达到4后，召唤「风暴狂想曲」。",
+      "DevName": "立体声二阶段召红",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230071"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "11": {
+          "Settlement": {
+            "Name": "230071"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "22": {
+          "Settlement": {
+            "Name": "230071"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230072": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_BandSum2.Ability_BandSum2_C",
+      "Notice": "立体声二阶段双招",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "暖场",
+      "LOC_Desc": "召唤2只「风暴狂想曲」。",
+      "DevName": "立体声二阶段双招",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230072"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230073": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BandLockHPW.Ability_BandLockHPW_C",
+      "Notice": "锁血等待",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "憎恨",
+      "LOC_Desc": "场上复仇之影数量达到4后将会短暂复活并攻击立体声王座",
+      "DevName": "锁血等待",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230073_0"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "buff": {
+          "Settlement": {
+            "Name": "230073"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230074": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BandTAtk.Ability_BandTAtk_C",
+      "Notice": "喇叭狂暴攻击（反水",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "喇叭狂暴攻击（反水",
+      "LOC_Desc": "喇叭狂暴攻击（反水",
+      "DevName": "喇叭狂暴攻击（反水",
+      "TargetPicker": {
+        "ID": 20
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230074"
+        },
+        "Impact": {
+          "Name": "BandBossLaser"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230075": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_DeathLargeBP.Ability_DeathLargeBP_C",
+      "Notice": "死亡削1阶段主脑韧性",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "死亡削1阶段主脑韧性",
+      "LOC_Desc": "死亡削1阶段主脑韧性",
+      "DevName": "死亡削1阶段主脑韧性",
+      "TargetPicker": {
+        "ID": 113
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230075"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 1.2
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230076": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_SchBossPraeultra.Ability_SchBossPraeultra_C",
+      "Notice": "主脑终极技能",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "都别想逃，一起受罚！！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "阈限轰炸",
+      "LOC_Desc": "对我方全体造成中量伤害。",
+      "DevName": "主脑终极技能",
+      "TargetPicker": {
+        "ID": 116
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230076"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230077": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_PraeSumBreak.Ability_PraeSumBreak_C",
+      "Notice": "主脑特殊小怪被击破",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "主脑特殊小怪被击破",
+      "LOC_Desc": "主脑特殊小怪被击破",
+      "DevName": "主脑特殊小怪被击破",
+      "TargetPicker": {
+        "ID": 177
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230077"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230078": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230078.Ability_230078_C",
+      "Notice": "二阶段角尺正义",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "二阶段角尺正义",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230078"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230079": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/GenericEnemy/Ability_CMG5_Sokoban_Error.Ability_CMG5_Sokoban_Error_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "无人机移动",
+      "LOC_Desc": "无人机移动",
+      "DevName": "无人机移动",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "2102981"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230080": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_PraeBreak.Ability_PraeBreak_C",
+      "Notice": "主脑二阶段break杀小怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "主脑二阶段break杀小怪",
+      "LOC_Desc": "主脑二阶段break杀小怪",
+      "DevName": "主脑二阶段break杀小怪",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230080"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230081": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_MonthDeskSummon_01.Ability_MonthDeskSummon_01_C",
+      "Notice": "月度课桌召小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "当场上普通癔兽数量不足4名时，「青春之死」将召唤「负重梦想」，直至场上存在5名普通癔兽。",
+      "DevName": "月度课桌召小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230062"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230082": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_MonthDeskSummon_02.Ability_MonthDeskSummon_02_C",
+      "Notice": "月度课桌召小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "当场上普通癔兽数量不足4名时，「青春之死」将召唤「负重梦想」，直至场上存在5名普通癔兽。",
+      "DevName": "月度课桌召小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230062"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230083": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BossRushSummBandMini.Ability_BossRushSummBandMini_C",
+      "Notice": "灭虫立体声召唤防守小怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "灭虫立体声召唤防守小怪",
+      "LOC_Desc": "灭虫立体声召唤防守小怪",
+      "DevName": "灭虫立体声召唤防守小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230083"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230084": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BRushMiniShieldSummon.Ability_BRushMiniShieldSummon_C",
+      "Notice": "灭虫立体声二阶段召蓝",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "灭虫立体声二阶段召蓝",
+      "LOC_Desc": "灭虫立体声二阶段召蓝",
+      "DevName": "灭虫立体声二阶段召蓝",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230084"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230085": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BRushBandMiniAtkSummon.Ability_BRushBandMiniAtkSummon_C",
+      "Notice": "灭虫立体声二阶段召红",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "灭虫立体声二阶段召红",
+      "LOC_Desc": "灭虫立体声二阶段召红",
+      "DevName": "灭虫立体声二阶段召红",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230085"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "11": {
+          "Settlement": {
+            "Name": "0_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "22": {
+          "Settlement": {
+            "Name": "0_2"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230086": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_BRushBandMiniDoubleSum.Ability_BRushBandMiniDoubleSum_C",
+      "Notice": "灭虫立体声二阶段双招",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "灭虫立体声二阶段双招",
+      "LOC_Desc": "灭虫立体声二阶段双招",
+      "DevName": "灭虫立体声二阶段双招",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230086"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230087": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_StoryPraeSum.Ability_StoryPraeSum_C",
+      "Notice": "普通关 老师boss 召唤书本（第1阶段用1次）",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "罚你们抄书",
+      "LOC_Desc": "召唤随从「忠诚的宣科」。",
+      "DevName": "罚你们抄书",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230087"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230088": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_EMGS_Defence.Ability_EMGS_Defence_C",
+      "Notice": "骨水母-进入防御",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "骨水母-进入防御",
+      "LOC_Desc": "骨水母-进入防御",
+      "DevName": "骨水母-进入防御",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230096"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230089": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_EMGS_Charge.Ability_EMGS_Charge_C",
+      "Notice": "骨水母亚种-蓄力",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "骨水母亚种-蓄力",
+      "LOC_Desc": "骨水母亚种-蓄力",
+      "DevName": "骨水母亚种-蓄力",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230089"
+        },
+        "Impact": {
+          "Name": "AI_to_AI_BP+"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230090": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_Area2_EMG.Ability_Area2_EMG_C",
+      "Notice": "箱潜王群攻+塞牌",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王将1张淤泥浆放入己方手牌。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "淤泥浆",
+      "LOC_Desc": "场上存在召唤物期间，自身每受到1次技能攻击，计数增加1次。计数达到3次时，将1张<Chara_Pink_Regular_20>【淤泥浆】</>放入己方手牌，并对己方全体造成中量伤害。",
+      "DevName": "淤泥浆(10s)",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230041"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/230038_1.lua"
+    },
+    "230091": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_Area3_EMG.Ability_Area3_EMG_C",
+      "Notice": "箱潜王群攻+塞牌",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王将1张淤泥浆放入己方手牌。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "淤泥浆",
+      "LOC_Desc": "场上存在召唤物期间，自身每受到1次技能攻击，计数增加1次。计数达到3次时，将1张<Chara_Pink_Regular_20>【淤泥浆】</>放入己方手牌，并对己方全体造成中量伤害。",
+      "DevName": "淤泥浆(12s)",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230041"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/230038_2.lua"
+    },
+    "230092": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_230092.Ability_230092_C",
+      "Notice": "召唤耳机怪并随机添加buff",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "虚假承诺Ⅰ",
+      "LOC_Desc": "召唤【禁忌波段】并使随机一只获得【音爆】：该癔兽在场时，己方全体总攻值获取效率降低50%。",
+      "DevName": "召唤耳机怪并随机添加buff",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230092"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "DefAOA": {
+          "Settlement": {
+            "Name": "0_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "addbuff": {
+          "Settlement": {
+            "Name": "0_2"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DefAOA1": {
+          "Settlement": {
+            "Name": "0_3"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230093": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_230093.Ability_230093_C",
+      "Notice": "莫里哀三阶段召唤BR",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "开启总攻以清除召唤物并使首领暴露弱点",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "信者得爱",
+      "LOC_Desc": "聚光灯汇聚于此，合一频率唤醒更多【造星人】，并使随机一只获得【音爆】：该癔兽在场时，己方全队总攻值获取效率降低50%。",
+      "DevName": "莫里哀三阶段召唤BR",
+      "TargetPicker": {
+        "ID": 137
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230093"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "addbuff": {
+          "Settlement": {
+            "Name": "0_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DefAOA": {
+          "Settlement": {
+            "Name": "0_2"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "DefAOA1": {
+          "Settlement": {
+            "Name": "0_3"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230094": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_230094.Ability_230094_C",
+      "Notice": "莫里哀三阶段召唤喇叭头",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "开启总攻以清除召唤物并使首领暴露弱点",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "信者得爱Ⅱ",
+      "LOC_Desc": "聚光灯消隐，合一频率将唤醒【浩室好时光】",
+      "DevName": "莫里哀三阶段召唤喇叭头",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230094"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230095": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_230095.Ability_230095_C",
+      "Notice": "莫里哀三阶段召唤架子鼓",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "开启总攻以清除召唤物并使首领暴露弱点",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "信者得爱Ⅲ",
+      "LOC_Desc": "合一频率将唤醒【立体声王座】，禁忌波段也将寻声而来",
+      "DevName": "莫里哀三阶段召唤架子鼓",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230095"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230096": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_MauriaDeath.Ability_MauriaDeath_C",
+      "Notice": "莫里哀死亡表演",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "莫里哀死亡表演",
+      "LOC_Desc": "莫里哀死亡表演",
+      "DevName": "莫里哀死亡表演",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230096"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230097": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_MonthBandSumRed.Ability_MonthBandSumRed_C",
+      "Notice": "立体声二阶段召红",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "立体声二阶段召红",
+      "LOC_Desc": "立体声二阶段召红",
+      "DevName": "立体声二阶段召红",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230097"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "11": {
+          "Settlement": {
+            "Name": "0_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "22": {
+          "Settlement": {
+            "Name": "0_2"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230098": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_BANDminiRg.Ability_BANDminiRg_C",
+      "Notice": "立体声召唤防守小怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "和音拱卫",
+      "LOC_Desc": "召唤「风暴狂想曲」环绕自身进行防御。",
+      "DevName": "立体声召唤防守小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230098"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230099": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_BandMini2RG.Ability_BandMini2RG_C",
+      "Notice": "立体声二阶段召蓝",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "立体声二阶段召蓝",
+      "LOC_Desc": "立体声二阶段召蓝",
+      "DevName": "立体声二阶段召蓝",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230099"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230100": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_2102986.Ability_2102986_C",
+      "Notice": "立体声二阶段召红",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "立体声二阶段召红",
+      "LOC_Desc": "立体声二阶段召红",
+      "DevName": "立体声二阶段召红",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230071"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "11": {
+          "Settlement": {
+            "Name": "230071"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "22": {
+          "Settlement": {
+            "Name": "230071"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230101": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Boss_Jilaikei/Ability_230101.Ability_230101_C",
+      "Notice": "立体声二阶段双招",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "立体声二阶段双招",
+      "LOC_Desc": "立体声二阶段双招",
+      "DevName": "立体声二阶段双招",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230102": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_StorySum.Ability_StorySum_C",
+      "Notice": "故事主脑召唤",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "二阶段角尺正义",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230102"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230103": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230103.Ability_230103_C",
+      "Notice": "主脑1红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "主脑1红绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230103"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230104": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230104.Ability_230104_C",
+      "Notice": "主脑1红黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "主脑1红黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230104"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230105": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230105.Ability_230105_C",
+      "Notice": "主脑2JK红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "主脑2JK红绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230105"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230106": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230106.Ability_230106_C",
+      "Notice": "主脑2书本红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "罚你们抄书",
+      "LOC_Desc": "召唤随从「忠诚的宣科」。",
+      "DevName": "主脑2书本红绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230106"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230107": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230107.Ability_230107_C",
+      "Notice": "主脑3红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "主脑的意识外泄，即将爆炸！！！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "交卷倒计时",
+      "LOC_Desc": "不断召唤「忠诚的神经元」，并且每隔一段时间对我方全体造成伤害",
+      "DevName": "主脑3红绿蓝",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210140"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "WipeAll": {
+          "Settlement": {
+            "Name": "210137"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "Explode_Small": {
+          "Settlement": {
+            "Name": "210218"
+          },
+          "Impact": {
+            "Name": "BulletHitPlayerDefault"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BuffSPRegen": {
+          "Settlement": {
+            "Name": "210136"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230108": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230108.Ability_230108_C",
+      "Notice": "主脑2书包红黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "不要想偷懒",
+      "LOC_Desc": "召唤随从「忠诚的负重梦想」。",
+      "DevName": "主脑2书包红黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230108"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230109": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230109.Ability_230109_C",
+      "Notice": "主脑2JK红黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "主脑2JK红黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230109"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230110": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230110.Ability_230110_C",
+      "Notice": "主脑2书本红黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "罚你们抄书",
+      "LOC_Desc": "召唤随从「忠诚的宣科」。",
+      "DevName": "主脑2书本红黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230110"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230111": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230111.Ability_230111_C",
+      "Notice": "主脑3红黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "主脑的意识外泄，即将爆炸！！！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "交卷倒计时",
+      "LOC_Desc": "不断召唤「忠诚的神经元」，并且每隔一段时间对我方全体造成伤害",
+      "DevName": "主脑3红黄蓝绿",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210140"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "WipeAll": {
+          "Settlement": {
+            "Name": "210137"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "Explode_Small": {
+          "Settlement": {
+            "Name": "210218"
+          },
+          "Impact": {
+            "Name": "BulletHitPlayerDefault"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BuffSPRegen": {
+          "Settlement": {
+            "Name": "210136"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230112": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230112.Ability_230112_C",
+      "Notice": "主脑1黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "主脑1黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230112"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230113": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230113.Ability_230113_C",
+      "Notice": "主脑2书包黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "不要想偷懒",
+      "LOC_Desc": "召唤随从「忠诚的负重梦想」",
+      "DevName": "主脑2书包黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230113"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230114": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230114.Ability_230114_C",
+      "Notice": "主脑2JK黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "主脑2JK黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230114"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230115": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230115.Ability_230115_C",
+      "Notice": "主脑2书本黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "罚你们抄书",
+      "LOC_Desc": "召唤随从「忠诚的宣科」。",
+      "DevName": "主脑2书本黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230115"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230116": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230116.Ability_230116_C",
+      "Notice": "主脑3黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "主脑的意识外泄，即将爆炸！！！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "交卷倒计时",
+      "LOC_Desc": "不断召唤「忠诚的神经元」，并且每隔一段时间对我方全体造成伤害",
+      "DevName": "主脑3黄蓝绿",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210140"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "WipeAll": {
+          "Settlement": {
+            "Name": "210137"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "Explode_Small": {
+          "Settlement": {
+            "Name": "210218"
+          },
+          "Impact": {
+            "Name": "BulletHitPlayerDefault"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BuffSPRegen": {
+          "Settlement": {
+            "Name": "210136"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230117": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230117.Ability_230117_C",
+      "Notice": "箱潜王1红蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王又召唤了一批小喽啰，请尽快清理。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上存在的敌方单位不足2名时，召唤「寄居箱」和「侦察箱」。",
+      "DevName": "箱潜王1红蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230118": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230118.Ability_230118_C",
+      "Notice": "箱潜王2红蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王又召唤了一批小喽啰，请尽快清理。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上存在的敌方单位不足2名时，召唤「寄居箱」和「侦察箱」。",
+      "DevName": "箱潜王2红蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230118"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230119": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230119.Ability_230119_C",
+      "Notice": "箱潜王1红蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王又召唤了一批小喽啰，请尽快清理。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上存在的敌方单位不足2名时，召唤「寄居箱」和「侦察箱」。",
+      "DevName": "箱潜王1红蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230119"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230120": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230120.Ability_230120_C",
+      "Notice": "箱潜王2红蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王又召唤了一批小喽啰，请尽快清理。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上存在的敌方单位不足2名时，召唤「寄居箱」和「侦察箱」。",
+      "DevName": "箱潜王2红蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230120"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230122": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230122.Ability_230122_C",
+      "Notice": "鲸鱼1红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸开始潜行，受到常规伤害时会施放[跃身击浪]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "鲸骸开始潜行。潜行期间内，当受到己方的常规伤害时，将立即释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "鲸鱼1红绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230123": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230123.Ability_230123_C",
+      "Notice": "鲸鱼2红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「骨水母」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "鲸鱼2红绿蓝",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230124": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230124.Ability_230124_C",
+      "Notice": "主脑2书包红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "不要想偷懒",
+      "LOC_Desc": "召唤随从「忠诚的负重梦想」。",
+      "DevName": "主脑2书包红绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230124"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230125": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230125.Ability_230125_C",
+      "Notice": "鲸鱼1蓝黄绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸开始潜行，受到常规伤害时会施放[跃身击浪]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "鲸骸开始潜行。潜行期间内，当受到己方的常规伤害时，将立即释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "鲸鱼1蓝黄绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230126": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230126.Ability_230126_C",
+      "Notice": "鲸鱼2蓝黄绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「骨水母」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "鲸鱼2蓝黄绿",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230127": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230127.Ability_230127_C",
+      "Notice": "课桌召红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "召唤大量「负重梦想」。",
+      "DevName": "课桌召红绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230005"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230128": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230128.Ability_230128_C",
+      "Notice": "箱潜王1黄绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王又召唤了一批小喽啰，请尽快清理。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上存在的敌方单位不足2名时，召唤「寄居箱」和「侦察箱」。",
+      "DevName": "箱潜王1黄绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230128"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230129": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230129.Ability_230129_C",
+      "Notice": "箱潜王2黄绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王又召唤了一批小喽啰，请尽快清理。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上存在的敌方单位不足2名时，召唤「寄居箱」和「侦察箱」。",
+      "DevName": "箱潜王2黄绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230129"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230130": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230130.Ability_230130_C",
+      "Notice": "课桌召绿黄蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "召唤大量「负重梦想」。",
+      "DevName": "课桌召绿黄蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230005"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230131": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230131.Ability_230131_C",
+      "Notice": "课桌召黄绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "召唤大量「负重梦想」。",
+      "DevName": "课桌召黄绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230005"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230132": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230132.Ability_230132_C",
+      "Notice": "主脑1绿黄蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "主脑1绿黄蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230133": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230133.Ability_230133_C",
+      "Notice": "主脑2书包绿黄蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "不要想偷懒",
+      "LOC_Desc": "召唤随从「忠诚的负重梦想」。",
+      "DevName": "主脑2书包绿黄蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230133"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230134": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230134.Ability_230134_C",
+      "Notice": "主脑2JK绿黄蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "主脑2JK绿黄蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230135": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230135.Ability_230135_C",
+      "Notice": "主脑2书本绿黄蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "罚你们抄书",
+      "LOC_Desc": "召唤随从「忠诚的宣科」。",
+      "DevName": "主脑2书本绿黄蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230135"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230136": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230136.Ability_230136_C",
+      "Notice": "主脑3绿黄蓝",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "主脑的意识外泄，即将爆炸！！！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "交卷倒计时",
+      "LOC_Desc": "不断召唤「忠诚的神经元」，并且每隔一段时间对我方全体造成伤害",
+      "DevName": "主脑3绿黄蓝",
+      "TargetPicker": {
+        "ID": 15
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210140"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "WipeAll": {
+          "Settlement": {
+            "Name": "210137"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "Explode_Small": {
+          "Settlement": {
+            "Name": "210218"
+          },
+          "Impact": {
+            "Name": "BulletHitPlayerDefault"
+          },
+          "ImpactDelay": 0.0
+        },
+        "BuffSPRegen": {
+          "Settlement": {
+            "Name": "210136"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230137": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230137.Ability_230137_C",
+      "Notice": "课桌召红黄蓝绿",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "召唤大量「负重梦想」。",
+      "DevName": "课桌召红黄蓝绿",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230005"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230138": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230138.Ability_230138_C",
+      "Notice": "箱潜王1红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王又召唤了一批小喽啰，请尽快清理。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上存在的敌方单位不足2名时，召唤「寄居箱」和「侦察箱」。",
+      "DevName": "箱潜王1红绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230138"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230139": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230139.Ability_230139_C",
+      "Notice": "箱潜王2红绿蓝",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王又召唤了一批小喽啰，请尽快清理。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "渔获",
+      "LOC_Desc": "当场上存在的敌方单位不足2名时，召唤「寄居箱」和「侦察箱」。",
+      "DevName": "箱潜王2红绿蓝",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230139"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230140": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230140.Ability_230140_C",
+      "Notice": "死亡削4韧",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "欺师灭祖！",
+      "LOC_Desc": "召唤的随从死亡后爆炸，对「复制主脑」自身造成中量伤害。",
+      "DevName": "死亡削4韧",
+      "TargetPicker": {
+        "ID": 113
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230140"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 1.2
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230141": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230141.Ability_230141_C",
+      "Notice": "书本锁血攻击",
+      "LOC_MonsterSkillTypeDisplays": [
+        "单体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "字符",
+      "LOC_Desc": "对1名己方造成中量伤害。",
+      "DevName": "书本锁血攻击",
+      "TargetPicker": {
+        "ID": 101
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230141"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "self": {
+          "Settlement": {
+            "Name": "210426_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "self2": {
+          "Settlement": {
+            "Name": "210426_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230142": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230142.Ability_230142_C",
+      "Notice": "鲸鱼 潜行招海胆",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "潜行中，受到单体类型特技或绝技伤害时释放【跃身击浪】。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "「鲸骸」开始潜行。潜行期间，当受到己方单体类型的特技或绝技攻击时，立即释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "鲸鱼 潜行招海胆",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230143": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230143.Ability_230143_C",
+      "Notice": "反击姿态招海胆",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸进入反击姿态，受到单体类型攻击后将对我方全体造成大量伤害。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「螺刺胆」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "反击姿态招海胆",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230144": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230144.Ability_230144_C",
+      "Notice": "课桌丢小怪",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "压力投射",
+      "LOC_Desc": "随机抓取一只「负重梦想」，使其恢复全部韧性并施加生命值锁定状态，一定时间后将其扔向1名己方单位并造成大量伤害。「负重梦想」若在抓取期间处于破韧状态，将自爆并打断<Chara_Pink_Regular_20>【压力投射】</>。",
+      "DevName": "课桌丢小怪",
+      "TargetPicker": {
+        "ID": 137
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230003"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "kill": {
+          "Settlement": {
+            "Name": "230003_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "shoot": {
+          "Settlement": {
+            "Name": "230003_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        },
+        "kill2": {
+          "Settlement": {
+            "Name": "230003_2"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "230145": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230145.Ability_230145_C",
+      "Notice": "消消乐上方书本死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "消消乐上方书本死亡",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230145"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230146": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230146.Ability_230146_C",
+      "Notice": "书本被吞",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "书本被吞",
+      "TargetPicker": {
+        "ID": 183
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230146"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230147": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230147.Ability_230147_C",
+      "Notice": "书包吞表现",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "书包吞表现",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230147"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230148": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230148.Ability_230148_C",
+      "Notice": "消消乐下方书本死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "消消乐下方书本死亡",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230148"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230149": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230149.Ability_230149_C",
+      "Notice": "鲸鱼 蓝黄绿1.1",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸开始潜行，受到常规伤害时会施放[跃身击浪]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "鲸骸开始潜行。潜行期间内，当受到己方的常规伤害时，将立即释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "鲸鱼 蓝黄绿1.1",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230150": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230150.Ability_230150_C",
+      "Notice": "鲸鱼 蓝黄绿1.2",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸开始潜行，受到常规伤害时会施放[跃身击浪]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "鲸骸开始潜行。潜行期间内，当受到己方的常规伤害时，将立即释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "鲸鱼 蓝黄绿1.2",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230151": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230151.Ability_230151_C",
+      "Notice": "鲸鱼 蓝黄绿2.1",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸进入反击姿态，受到攻击后将对我方全体造成大量伤害。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「骨水母」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "鲸鱼 蓝黄绿2.1",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230152": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230152.Ability_230152_C",
+      "Notice": "鲸鱼 蓝绿黄2.2",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「骨水母」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "鲸鱼 蓝绿黄2.2",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230153": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230153.Ability_230153_C",
+      "Notice": "鲸鱼 红绿蓝1.1",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸开始潜行，受到常规伤害时会施放[跃身击浪]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "鲸骸开始潜行。潜行期间内，当受到己方的常规伤害时，将立即释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "鲸鱼 红绿蓝1.1",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230154": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230154.Ability_230154_C",
+      "Notice": "鲸鱼 红绿蓝2.1",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸进入反击姿态，受到攻击后将对我方全体造成大量伤害。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「骨水母」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "鲸鱼 红绿蓝2.1",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230155": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230155.Ability_230155_C",
+      "Notice": "鲸鱼 红绿蓝2.2",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「骨水母」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "鲸鱼 红绿蓝2.2",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230156": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230156.Ability_230156_C",
+      "Notice": "箱潜王群攻+塞牌",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "箱潜王将1张淤泥浆放入己方手牌。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "淤泥浆",
+      "LOC_Desc": "场上存在召唤物期间，自身受到技能攻击会累计计数。计数达到3次时，将1张<Chara_Pink_Regular_20>【淤泥浆】</>放入己方手牌，并对己方全体造成中量伤害。",
+      "DevName": "淤泥浆",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230041"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/230038.lua"
+    },
+    "230157": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230157.Ability_230157_C",
+      "Notice": "鲸鱼黄绿蓝1.1",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸开始潜行，受到常规伤害时会施放[跃身击浪]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "鲸骸开始潜行。潜行期间内，当受到己方的常规伤害时，将立即释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "鲸鱼黄绿蓝1.1",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230158": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230158.Ability_230158_C",
+      "Notice": "鲸鱼 黄绿蓝1.2",
+      "LOC_MonsterSkillTypeDisplays": [
+        "其他"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸开始潜行，受到常规伤害时会施放[跃身击浪]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "沉潜伺服",
+      "LOC_Desc": "鲸骸开始潜行。潜行期间内，当受到己方的常规伤害时，将立即释放<Chara_Pink_Regular_20>【跃身击浪】</>。",
+      "DevName": "鲸鱼 黄绿蓝1.2",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200101"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230159": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230159.Ability_230159_C",
+      "Notice": "鲸鱼黄绿蓝2.1",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "鲸骸进入反击姿态，受到攻击后将对我方全体造成大量伤害。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「骨水母」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "鲸鱼黄绿蓝2.1",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230160": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230160.Ability_230160_C",
+      "Notice": "鲸鱼黄绿蓝2.2",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤",
+        "增益"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "亡灵守护",
+      "LOC_Desc": "召唤「指水母」和「骨水母」，并对自身施加<Chara_Pink_Regular_20>【骸骨守护】</>。\r\n<Chara_Pink_Regular_20>【骸骨守护】</>：防御力提高。",
+      "DevName": "鲸鱼黄绿蓝2.2",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210264"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/210264.lua"
+    },
+    "230161": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SeaMonsters/Ability_230161.Ability_230161_C",
+      "Notice": "骨水母出生技能",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "浮游习性",
+      "LOC_Desc": "「骨水母」在场时，己方全队能量回复效率降低。",
+      "DevName": "浮游习性",
+      "TargetPicker": {
+        "ID": 1
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230162": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_230162.Ability_230162_C",
+      "Notice": "主脑一阶段break",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "主脑一阶段break",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230162"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230163": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230163.Ability_230163_C",
+      "Notice": "箱潜王1.蓝绿黄",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "箱潜王1.蓝绿黄",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230164": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/MiniBoss_EMG/Ability_230164.Ability_230164_C",
+      "Notice": "箱潜王2.蓝绿黄",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "箱潜王2.蓝绿黄",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230199": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230199.Ability_230199_C",
+      "Notice": "书包提示",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "书包提示",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230199"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230198": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230198.Ability_230198_C",
+      "Notice": "书包取消提示",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "书包取消提示",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230198"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230200": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Minion_VolatileDeath/Ability_230200.Ability_230200_C",
+      "Notice": "寄居箱（CMG1）_爆破玩法",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "红箱连锁爆炸",
+      "LOC_Desc": "死亡时自爆，对周围敌方造成伤害。",
+      "DevName": "箱群生存策略",
+      "TargetPicker": {
+        "ID": 157
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230036"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.2
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230201": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_230201.Ability_230201_C",
+      "Notice": "王座立体声全体攻击",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "幽灵音符",
+      "LOC_Desc": "对己方全体造成大量伤害。",
+      "DevName": "王座立体声随机子弹",
+      "TargetPicker": {
+        "ID": 179
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "240143"
+        },
+        "Impact": {
+          "Name": "EMGB2_Blast"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230202": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_230202.Ability_230202_C",
+      "Notice": "晴天隐藏领队",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "骄纵",
+      "LOC_Desc": "加冕后停止攻击，获得50%易伤。",
+      "DevName": "晴天隐藏领队",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230202"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230203": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_230203.Ability_230203_C",
+      "Notice": "隐藏皇冠死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "universal death in place",
+      "LOC_Desc": "隐藏皇冠死亡",
+      "DevName": "隐藏皇冠死亡",
+      "TargetPicker": {
+        "ID": 171
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230203"
+        },
+        "Impact": {
+          "Name": "BandHitBoss"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230204": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_230204.Ability_230204_C",
+      "Notice": "皇冠死亡散开",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "universal death in place",
+      "LOC_Desc": "皇冠死亡散开",
+      "DevName": "皇冠死亡散开",
+      "TargetPicker": {
+        "ID": 173
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230204"
+        },
+        "Impact": {
+          "Name": "BandHitBoss"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230205": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_230205.Ability_230205_C",
+      "Notice": "聚拢",
+      "LOC_MonsterSkillTypeDisplays": [
+        "被动"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "护驾",
+      "LOC_Desc": "加冕后受到攻击使其他敌人向自身聚拢。",
+      "DevName": "聚拢",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230205"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230206": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/BandMonsters/Ability_230206.Ability_230206_C",
+      "Notice": "架子鼓总攻虚弱",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "架子鼓总攻虚弱",
+      "LOC_Desc": "架子鼓总攻虚弱",
+      "DevName": "架子鼓总攻虚弱",
+      "TargetPicker": {
+        "ID": 172
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230206"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230207": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230207.Ability_230207_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "成功染色",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230207"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230208": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230208.Ability_230208_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "重复染色",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230208"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230209": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230209.Ability_230209_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "染色失败",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230209"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230210": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230210.Ability_230210_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "染色死亡",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230211": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Skills/Minion_VolatileDeath/Ability_230211.Ability_230211_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "自爆",
+      "TargetPicker": {
+        "ID": 157
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230036"
+        },
+        "Impact": {
+          "Name": "PlayerSkill_Large"
+        },
+        "ImpactDelay": 0.2
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230212": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230212.Ability_230212_C",
+      "Notice": "课桌蓄力",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "课桌蓄力结束",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230006"
+        },
+        "Impact": {
+          "Name": "bandboom"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230213": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230213.Ability_230213_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "伤痕的教训",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "210226"
+        },
+        "Impact": {
+          "Name": "ComJK_LargeAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230214": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_230214.Ability_230214_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "书包黑洞",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230215": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230215.Ability_230215_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "群体"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "零食风暴",
+      "TargetPicker": {
+        "ID": 102
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230215"
+        },
+        "Impact": {
+          "Name": "BoneJellyFishLaserHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230216": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230216.Ability_230216_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "蓄力"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "课桌蓄力结束",
+      "TargetPicker": {
+        "ID": 11
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230216"
+        },
+        "Impact": {
+          "Name": "bandboom"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "230217": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/Common/Ability_230217.Ability_230217_C",
+      "Notice": "",
+      "LOC_MonsterSkillTypeDisplays": [
+        "召唤"
+      ],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "",
+      "LOC_Desc": "",
+      "DevName": "课桌召小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "230005"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    }
+  }
+}

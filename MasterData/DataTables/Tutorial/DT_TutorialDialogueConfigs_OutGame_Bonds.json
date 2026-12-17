@@ -1,0 +1,315 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 44,
+  "rows": {
+    "Date1": {
+      "CharacterID": 0,
+      "DialogueText": "朝夕相伴的每一天，你和普罗米的距离都在逐步靠近。现在——已经可以去约会了。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date2": {
+      "CharacterID": 0,
+      "DialogueText": "点击照相机，前往与她的第一次正式约会吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date3": {
+      "CharacterID": 0,
+      "DialogueText": "今天想带她去哪里呢？选一个你们都想去的地方吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date4": {
+      "CharacterID": 0,
+      "DialogueText": "先试试从【游乐园】开始——亲密等级越高，以后能一起去的地方就越多。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date5": {
+      "CharacterID": 0,
+      "DialogueText": "约会前多了解她一点，会让相处更自然。这里记录着和普罗米约会时的小贴士。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date6": {
+      "CharacterID": 0,
+      "DialogueText": "关于普罗米，还有很多不为人知的故事和偏好。越接近她，就能了解到越多。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date7": {
+      "CharacterID": 0,
+      "DialogueText": "在这里，重温你和普罗米共同度过的每一个甜蜜瞬间。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date8": {
+      "CharacterID": 0,
+      "DialogueText": "朝夕相处的日子里，你会渐渐看见她只对你展露的笑容、羞涩，还有泪水……",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date9": {
+      "CharacterID": 0,
+      "DialogueText": "如果对约会还有什么不确定的地方，点这里即可查看更详细的提示。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date10": {
+      "CharacterID": 0,
+      "DialogueText": "好了，一切准备就绪——现在就出发，前往和她的第一次约会吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift1": {
+      "CharacterID": 0,
+      "DialogueText": "提升与RIDER的<TutorialTextSP>亲密等级</>，可获得专属的<TutorialTextSP>亲密礼物</>。点击这里看看吧~",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gift2": {
+      "CharacterID": 0,
+      "DialogueText": "亲密等级每提升一级，可获得对应的亲密礼物。<TutorialTextSP>部分等级</>需达成<TutorialTextSP>前置条件</>才可升级。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift3": {
+      "CharacterID": 0,
+      "DialogueText": "随着亲密等级提升，RIDER也会获得<TutorialTextSP>额外的属性加成</>！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift4": {
+      "CharacterID": 0,
+      "DialogueText": "在这里能查看你与RIDER的亲密等级。点击此处可查看<TutorialTextSP>亲密度的获取途径</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift5": {
+      "CharacterID": 0,
+      "DialogueText": "点点滴滴的日常，都在悄悄拉近你与RIDER的距离！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift7": {
+      "CharacterID": 0,
+      "DialogueText": "有让她更亲近你的<TutorialTextSP>亲密度礼物</>，也有让她更开心的<TutorialTextSP>心情礼物</>，请用心挑选吧！点击此处可查看<TutorialTextSP>礼物的获取途径</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift6": {
+      "CharacterID": 0,
+      "DialogueText": "将日常攒的礼物送给RIDER，是表达心意最直接的方式！来试试<TutorialTextSP>送礼</>吧~",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift8": {
+      "CharacterID": 0,
+      "DialogueText": "心意总是隐藏在<TutorialTextSP>日常</>中，礼物也是如此！你可以从多种<TutorialTextSP>玩法</>中获得礼物。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift9": {
+      "CharacterID": 0,
+      "DialogueText": "在这里选择你想要送出的礼物。如果想快速提升亲密度，别忘了给她赠送礼物哦！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "DateCard1": {
+      "CharacterID": 0,
+      "DialogueText": "提升和RIDER的亲密等级后，获得了新的约会<TutorialTextSP>【灵感】</>！点击进入可查看详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "DateCard2": {
+      "CharacterID": 0,
+      "DialogueText": "与不同RIDER相处可以获得不同<TutorialTextSP>【灵感】</>，让约会更加顺利！比如，找到更符合她心意的回答！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "DateCard3": {
+      "CharacterID": 0,
+      "DialogueText": "点击“使用”，即可携带指定<TutorialTextSP>【灵感】</>进入约会。快来试试吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_EnterBondsLobby_Prome": {
+      "CharacterID": 105,
+      "DialogueText": "暖暖身子，顺便找回对四肢的感受。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Dating_002_Prome",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_EnterDatingLobby_Prome": {
+      "CharacterID": 105,
+      "DialogueText": "浴室就在那边，我带你去。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Dating_003_Prome",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_StartDating_Prome": {
+      "CharacterID": 105,
+      "DialogueText": "正好，还没有带你好好逛过<TutorialTextSP>巴士</>呢。跟上我，领航员。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Dating_004_Prome",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_SelectTheFirstDatingOption_Kyre": {
+      "CharacterID": -1,
+      "DialogueText": "选择这个选项，试着回应普罗米的问题吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Bonds_SelectTheFirstDatingOption",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_IntroduceDatingContainer_Kyre": {
+      "CharacterID": -1,
+      "DialogueText": "因为你的选择，普罗米积累了一些<TutorialTextSP>热切</>的情绪。每次选择，都会获得<TutorialTextSP>得分</>及颜色各异的<TutorialTextSP>情绪</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Bonds_IntroduceDatingContainer",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_IntroduceDatingContainerFull1_Kyre": {
+      "CharacterID": -1,
+      "DialogueText": "<TutorialTextSP>心之容器</>已经被填满，即将触发特殊剧情。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Bonds_IntroduceDatingContainerFull1",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_IntroduceDatingContainerFull2_Kyre": {
+      "CharacterID": -1,
+      "DialogueText": "<TutorialTextSP>心之容器</>被同色<TutorialTextSP>情绪</>填满时，可以触发<TutorialTextSP>得分</>更高的情绪演出。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Bonds_IntroduceDatingContainerFull2",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_ExitDatingLobby_Kyre": {
+      "CharacterID": -1,
+      "DialogueText": "和普罗米的巴士约会告一段落。点击<TutorialTextSP>返回</>，回到<TutorialTextSP>羁绊</>界面。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Bonds_ExitDatingLobby",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_EmphasizeDatingEntrance_Kyre": {
+      "CharacterID": -1,
+      "DialogueText": "之后可以从这里进入<TutorialTextSP>约会</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Bonds_EmphasizeDatingEntrance",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_ExitBondsLobby_Kyre": {
+      "CharacterID": -1,
+      "DialogueText": "现在，从这里返回<TutorialTextSP>大厅</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Bonds_ExitBondsLobby",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_EnterInspiration_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "提升和RIDER的亲密等级后，获得了新的约会<TutorialTextSP>灵感</>！点击可进入查看详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_IntroInspirationCard_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "与不同RIDER相处可以获得不同<TutorialTextSP>灵感</>，让约会更加顺利。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_EquipInspirationCard_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击“使用”携带指定<TutorialTextSP>灵感</>进入约会。快来试试吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_OpenIntimacyPanel_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "提升与RIDER的<TutorialTextSP>亲密等级</>，可获得专属的<TutorialTextSP>亲密礼物</>。点击这里看看吧~",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_IntroduceIntimacyPanel_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "亲密等级每提升一级，可获得对应的亲密礼物。部分等级需达成<TutorialTextSP>前置条件</>才可升级。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_OpenIntimacyBonus_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "亲密等级每提升一级，卡蕾多视野链接的效果越强，RIDER将获得额外的属性加成！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_OpenIntimacyGetPanel_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里能查看你与RIDER当前亲密等级的情况。点击此处可查看亲密度的<TutorialTextSP>获取途径</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_IntroIntimacyGetWay_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "日常的陪伴和点滴相处，都在悄悄拉近你与RIDER的距离！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_OpenGiftPanel_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "将日常攒的礼物送给RIDER，是表达心意最直接的方式！来试试<TutorialTextSP>送礼</>吧~",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_OpenGiftGetPanel_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "甜蜜的烦恼是——有让她更亲近你的亲密度礼物，也有让她更开心的心情礼物，得想想送什么呢~点击此处可查看礼物的<TutorialTextSP>获取途径</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_IntroGiftGetWay_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "心意总是隐藏在日常中，礼物也是如此！通过多种玩法都可以获得礼物道具~",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Bonds_SendGift_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在这里选择你想要送出的礼物。以后若遇到迫切想要提升亲密度的情况，记得先来这里送礼哦~",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_DateGift_009_Kyre",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

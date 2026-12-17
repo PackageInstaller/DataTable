@@ -1,0 +1,139 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "537481151",
+        "@GUID": "{41817B5E-A38E-47EA-97D0-FA0397A975DE}",
+        "@Language": "SFX",
+        "@Hash": "1173308561",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_DLG\\Mus_DLG_CreateRole",
+        "ShortName": "Mus_DLG_CreateRole",
+        "Path": "Mus_DLG_CreateRole.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1099089656",
+              "@Name": "Play_Mus_DLG_CreateRole",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_CreateRole\\Play_Mus_DLG_CreateRole",
+              "@GUID": "{C01E304A-F7C0-4670-902D-E4F5513D1FFE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "280507209",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished.wav",
+                    "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "1034708479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Login\\Mus_CreateRole_Finished_BPM150_250612.wav",
+                    "Path": "SFX\\Music\\Login\\Mus_CreateRole_Finished_BPM150_250612_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "280507209",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished.wav",
+                    "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished_4766FE73.wem",
+                    "PrefetchSize": "219"
+                  },
+                  {
+                    "@Id": "1034708479",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Login\\Mus_CreateRole_Finished_BPM150_250612.wav",
+                    "Path": "SFX\\Music\\Login\\Mus_CreateRole_Finished_BPM150_250612_4766FE73.wem",
+                    "PrefetchSize": "2704"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{F3DE94CA-D5D4-44C7-AD12-01482BE5421A}",
+                    "Media": {
+                      "File": {
+                        "@Id": "280507209"
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{F48043C1-A6BB-4BD4-9FD6-5BA060C8F52F}",
+                    "Media": {
+                      "File": {
+                        "@Id": "1034708479"
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1119508907",
+              "@Name": "SetState_Mus_DLG_CreateRole",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_CreateRole\\SetState_Mus_DLG_CreateRole",
+              "@GUID": "{DF108C02-30E1-4E50-993B-4B1F97715C30}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "537481151",
+                  "@Name": "Mus_DLG_CreateRole",
+                  "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole\\Mus_DLG_CreateRole",
+                  "@GUID": "{7659544B-0EB8-4A6C-B2E7-AF1F0CE6FE41}"
+                }
+              }
+            }
+          ]
+        },
+        "StateGroups": {
+          "StateGroup": {
+            "@Id": "537481151",
+            "@Name": "Mus_DLG_CreateRole",
+            "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole",
+            "@GUID": "{F3DE94CA-D5D4-44C7-AD12-01482BE5421A}",
+            "States": {
+              "State": [
+                {
+                  "@Id": "748895195",
+                  "@Name": "None",
+                  "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole\\None",
+                  "@GUID": "{E8AD82C8-EB96-4924-9998-6CC880B77A3B}"
+                },
+                {
+                  "@Id": "537481151",
+                  "@Name": "Mus_DLG_CreateRole",
+                  "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole\\Mus_DLG_CreateRole",
+                  "@GUID": "{7659544B-0EB8-4A6C-B2E7-AF1F0CE6FE41}"
+                },
+                {
+                  "@Id": "4184841000",
+                  "@Name": "Mus_DLG_CreateRole_Finished",
+                  "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_CreateRole\\Mus_DLG_CreateRole_Finished",
+                  "@GUID": "{F48043C1-A6BB-4BD4-9FD6-5BA060C8F52F}"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

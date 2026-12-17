@@ -1,0 +1,1457 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Siro.BP_Vehicle_Siro_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Siro_Display.BP_Vehichle_Siro_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "CMS_4",
+      "Mesh": "/Game/SMG/Art/Character/Enemy/SeaMonsters/CMS_4/Meshes/SK_CMS_4.SK_CMS_4",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "None",
+      "Mesh": "None",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bullet_02",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/SK_T02_New_Bullet.SK_T02_New_Bullet",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/SK_T02_New_Ctrl.SK_T02_New_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/SK_T02_New.SK_T02_New",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/MI_T02_New_Main01.MI_T02_New_Main01",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_7.MI_T0X_Tyre_7",
+        "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/MI_T02_New_Part02.MI_T02_New_Part02",
+        "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/MI_T02_New_Part01.MI_T02_New_Part01"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Laser_AD_Low_01.NS_Siro_Vehicle_Laser_AD_Low_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            18.829678,
+            12.514641,
+            -16.095694
+          ],
+          "RelativeRot": [
+            77.972748,
+            115.582886,
+            20.051613
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Laser_AD_Low_01.NS_Siro_Vehicle_Laser_AD_Low_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            18.823406,
+            12.440335,
+            16.07382
+          ],
+          "RelativeRot": [
+            -78.892715,
+            117.126671,
+            145.23497
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Laser_AD_Low_Low_07.NS_Siro_Vehicle_Laser_AD_Low_Low_07",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            48.913895,
+            -5.313896,
+            -0.051987
+          ],
+          "RelativeRot": [
+            0.001953,
+            49.205967,
+            81.61657
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Laser_AD_Low_02.NS_Siro_Vehicle_Laser_AD_Low_02",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            68.668556,
+            3.97781,
+            -0.181259
+          ],
+          "RelativeRot": [
+            0.193936,
+            -34.076721,
+            -97.890465
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Laser_AD_Low_04.NS_Siro_Vehicle_Laser_AD_Low_04",
+          "SocketName": "L_wpA_02_jnt_01",
+          "RelativeLoc": [
+            6.865593,
+            1.479834,
+            -15.715131
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Laser_AD_Low_04.NS_Siro_Vehicle_Laser_AD_Low_04",
+          "SocketName": "R_wpA_02_jnt_01",
+          "RelativeLoc": [
+            7.067403,
+            -1.777002,
+            16.119106
+          ],
+          "RelativeRot": [
+            1.675029,
+            359.133484,
+            539.873535
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Laser_AD_Low_03.NS_Siro_Vehicle_Laser_AD_Low_03",
+          "SocketName": "R_bkWheel_wpB_02_jnt",
+          "RelativeLoc": [
+            -6.66188,
+            -5.509457,
+            6.236728
+          ],
+          "RelativeRot": [
+            1.873493,
+            1.540936,
+            -114.711441
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Laser_AD_Low_03.NS_Siro_Vehicle_Laser_AD_Low_03",
+          "SocketName": "L_bkWheel_wpB_02_jnt",
+          "RelativeLoc": [
+            6.009518,
+            5.302548,
+            -6.540195
+          ],
+          "RelativeRot": [
+            0.49439,
+            0.700417,
+            65.496132
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_MotoShow_Trail_AD_Low_02.NS_Siro_MotoShow_Trail_AD_Low_02",
+          "SocketName": "M_Head_wpD_01_jnt",
+          "RelativeLoc": [
+            0.132627,
+            -13.317535,
+            81.528305
+          ],
+          "RelativeRot": [
+            3.92742,
+            184.10968,
+            75.366325
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_MotoShow_Trail_AD_Low_01.NS_Siro_MotoShow_Trail_AD_Low_01",
+          "SocketName": "M_Head_wpD_01_jnt",
+          "RelativeLoc": [
+            -1.857003,
+            -9.548004,
+            77.767166
+          ],
+          "RelativeRot": [
+            0.074488,
+            177.463043,
+            79.930397
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Obj_AD_02.NS_Siro_Vehicle_Obj_AD_02",
+          "SocketName": "M_Head_wpD_01_jnt",
+          "RelativeLoc": [
+            0.108927,
+            2.840031,
+            61.249737
+          ],
+          "RelativeRot": [
+            -0.099561,
+            -2.109521,
+            -60.433952
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Obj_AD_01.NS_Siro_Vehicle_Obj_AD_01",
+          "SocketName": "M_Head_wpE_01_jnt",
+          "RelativeLoc": [
+            0.08427,
+            -14.170288,
+            19.155842
+          ],
+          "RelativeRot": [
+            1.501644,
+            -3.98207,
+            269.862732
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Lunzi_AD_Low_01.NS_Siro_Vehicle_Lunzi_AD_Low_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            178.951279,
+            1.048737
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Light_01_AD_Low_08.NS_Siro_Vehicle_Light_01_AD_Low_08",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            67.491035,
+            -5.410881,
+            -7.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_Light_01_AD_Low_08.NS_Siro_Vehicle_Light_01_AD_Low_08",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            67.491035,
+            -5.410885,
+            7.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_lightsmoke_burst_AD_Low_01.NS_Siro_Vehicle_lightsmoke_burst_AD_Low_01",
+          "SocketName": "R_bkWheel_wpB_03_jnt",
+          "RelativeLoc": [
+            0.045553,
+            -0.821645,
+            -0.055172
+          ],
+          "RelativeRot": [
+            88.608566,
+            159.423157,
+            159.323395
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/Ns_Advanced_Low/NS_Siro_Vehicle_lightsmoke_burst_AD_Low_01.NS_Siro_Vehicle_lightsmoke_burst_AD_Low_01",
+          "SocketName": "L_bkWheel_wpB_03_jnt",
+          "RelativeLoc": [
+            0.038429,
+            0.99447,
+            0.019168
+          ],
+          "RelativeRot": [
+            -86.382362,
+            -99.313469,
+            -78.240814
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/SK_T02_New_Ctrl.SK_T02_New_Ctrl",
+      "VehicleMeshMaterials": [
+        "/Game/SMG/Art/LookDev/Materials/MI_Unlit_Black.MI_Unlit_Black"
+      ],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/SK_T02_New.SK_T02_New",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/MI_T02_New_Main01.MI_T02_New_Main01",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_7.MI_T0X_Tyre_7",
+        "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/MI_T02_New_Part02.MI_T02_New_Part02",
+        "/Game/SMG/Art/Vehicle/T0X/T02_New/Model/MI_T02_New_Part01.MI_T02_New_Part01"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_14.NS_Siro_Vehicle_Show_light_AD_14",
+          "SocketName": "R_wpD_01_int_01",
+          "RelativeLoc": [
+            7.1e-05,
+            0.063889,
+            12.0695
+          ],
+          "RelativeRot": [
+            0.0,
+            3.8e-05,
+            92.612999
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_14.NS_Siro_Vehicle_Show_light_AD_14",
+          "SocketName": "L_wpD_01_int_01",
+          "RelativeLoc": [
+            -0.093867,
+            0.226825,
+            -13.496193
+          ],
+          "RelativeRot": [
+            -0.035278,
+            178.498367,
+            -91.32251
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_05.NS_Siro_Vehicle_Show_light_AD_05",
+          "SocketName": "R_wpA_02_jnt_02",
+          "RelativeLoc": [
+            -0.504446,
+            -3.814079,
+            -4.238761
+          ],
+          "RelativeRot": [
+            -0.010681,
+            0.001449,
+            -112.567741
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_05.NS_Siro_Vehicle_Show_light_AD_05",
+          "SocketName": "L_wpA_02_jnt_02",
+          "RelativeLoc": [
+            0.500001,
+            3.800001,
+            4.199998
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            68.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_13.NS_Siro_Vehicle_Show_light_AD_13",
+          "SocketName": "R_wpC_01_jnt_01",
+          "RelativeLoc": [
+            -0.15,
+            3.2,
+            12.1
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_13.NS_Siro_Vehicle_Show_light_AD_13",
+          "SocketName": "L_wpC_01_jnt_01",
+          "RelativeLoc": [
+            0.15,
+            -3.2,
+            -12.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_11.NS_Siro_Vehicle_Show_light_AD_11",
+          "SocketName": "R_wpA_02_jnt_02",
+          "RelativeLoc": [
+            -0.527404,
+            10.678134,
+            5.087594
+          ],
+          "RelativeRot": [
+            -20.0,
+            91.739365,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_11.NS_Siro_Vehicle_Show_light_AD_11",
+          "SocketName": "L_wpA_02_jnt_02",
+          "RelativeLoc": [
+            0.639755,
+            -10.345364,
+            -5.868649
+          ],
+          "RelativeRot": [
+            13.053816,
+            267.133575,
+            -182.961823
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_09.NS_Siro_Vehicle_Show_light_AD_09",
+          "SocketName": "R_wpA_02_jnt_01",
+          "RelativeLoc": [
+            0.063431,
+            5.04,
+            -21.0
+          ],
+          "RelativeRot": [
+            7e-06,
+            5e-05,
+            256.245148
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_09.NS_Siro_Vehicle_Show_light_AD_09",
+          "SocketName": "L_wpA_02_jnt_01",
+          "RelativeLoc": [
+            -0.06331,
+            -5.044692,
+            21.966112
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            76.245308
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_07.NS_Siro_Vehicle_Laser_AD_07",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            48.913895,
+            -5.313896,
+            -0.051987
+          ],
+          "RelativeRot": [
+            0.001953,
+            49.205967,
+            81.61657
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_08.NS_Siro_Vehicle_Show_light_AD_08",
+          "SocketName": "R_bkWheel_wpB_03_jnt",
+          "RelativeLoc": [
+            0.075135,
+            -1.839451,
+            17.417891
+          ],
+          "RelativeRot": [
+            2.7e-05,
+            4.2e-05,
+            83.399628
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_08.NS_Siro_Vehicle_Show_light_AD_08",
+          "SocketName": "L_bkWheel_wpB_03_jnt",
+          "RelativeLoc": [
+            -8.6e-05,
+            1.092293,
+            -15.512859
+          ],
+          "RelativeRot": [
+            4.1e-05,
+            1e-05,
+            -94.027641
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_12.NS_Siro_Vehicle_Show_light_AD_12",
+          "SocketName": "L_wpC_01_jnt_02",
+          "RelativeLoc": [
+            -0.2,
+            4.746883,
+            -1.662495
+          ],
+          "RelativeRot": [
+            1.4e-05,
+            4e-06,
+            80.921623
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_12.NS_Siro_Vehicle_Show_light_AD_12",
+          "SocketName": "R_wpC_01_jnt_02",
+          "RelativeLoc": [
+            0.2,
+            -4.75,
+            1.66
+          ],
+          "RelativeRot": [
+            -0.002611,
+            0.000587,
+            -100.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_07.NS_Siro_Vehicle_Show_light_AD_07",
+          "SocketName": "R_wpC_01_jnt_02",
+          "RelativeLoc": [
+            0.215617,
+            6.35,
+            2.456454
+          ],
+          "RelativeRot": [
+            -0.00769,
+            0.001057,
+            -92.157677
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_07.NS_Siro_Vehicle_Show_light_AD_07",
+          "SocketName": "L_wpC_01_jnt_02",
+          "RelativeLoc": [
+            -1.062525,
+            -6.365295,
+            -1.966567
+          ],
+          "RelativeRot": [
+            0.0,
+            2.4e-05,
+            85.588547
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_06.NS_Siro_Vehicle_Show_light_AD_06",
+          "SocketName": "R_wpA_01_jnt_03",
+          "RelativeLoc": [
+            -0.563453,
+            -1.217137,
+            -0.108576
+          ],
+          "RelativeRot": [
+            6.107411,
+            -12.117985,
+            -76.719902
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_06.NS_Siro_Vehicle_Show_light_AD_06",
+          "SocketName": "L_wpA_01_jnt_03",
+          "RelativeLoc": [
+            0.584738,
+            0.805677,
+            -0.506936
+          ],
+          "RelativeRot": [
+            -2.942574,
+            90.548752,
+            -126.729378
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_10.NS_Siro_Vehicle_Show_light_AD_10",
+          "SocketName": "R_wpA_01_jnt_02",
+          "RelativeLoc": [
+            0.541455,
+            -0.448652,
+            -7.934207
+          ],
+          "RelativeRot": [
+            90.0,
+            -178.312393,
+            1.687622
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_10.NS_Siro_Vehicle_Show_light_AD_10",
+          "SocketName": "L_wpA_01_jnt_02",
+          "RelativeLoc": [
+            -0.737213,
+            -8.930079,
+            -12.081145
+          ],
+          "RelativeRot": [
+            79.626427,
+            80.589249,
+            81.059273
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_03.NS_Siro_Vehicle_Show_light_AD_03",
+          "SocketName": "R_wpA_01_jnt_01",
+          "RelativeLoc": [
+            4e-06,
+            -0.879989,
+            12.999994
+          ],
+          "RelativeRot": [
+            -90.0,
+            -90.0,
+            -179.999969
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_03.NS_Siro_Vehicle_Show_light_AD_03",
+          "SocketName": "L_wpA_01_jnt_01",
+          "RelativeLoc": [
+            -6.1e-05,
+            1.847122,
+            -12.941422
+          ],
+          "RelativeRot": [
+            86.530602,
+            -89.962807,
+            -179.966675
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_15.NS_Siro_Vehicle_Show_light_AD_15",
+          "SocketName": "L_wpA_01_jnt_03",
+          "RelativeLoc": [
+            0.584738,
+            0.805677,
+            -0.506936
+          ],
+          "RelativeRot": [
+            -2.942574,
+            90.548752,
+            -126.729378
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Show_light_AD_15.NS_Siro_Vehicle_Show_light_AD_15",
+          "SocketName": "R_wpA_01_jnt_03",
+          "RelativeLoc": [
+            -0.563459,
+            -1.217135,
+            -0.108576
+          ],
+          "RelativeRot": [
+            4.394413,
+            17.334837,
+            -80.791946
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_06.NS_Siro_Vehicle_Laser_AD_06",
+          "SocketName": "M_Head_wpD_01_jnt",
+          "RelativeLoc": [
+            8.778734,
+            -12.544526,
+            27.200493
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -16.220362
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_06.NS_Siro_Vehicle_Laser_AD_06",
+          "SocketName": "M_Head_wpD_01_jnt",
+          "RelativeLoc": [
+            -8.778734,
+            -12.544526,
+            27.200493
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -16.220362
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_08.NS_Siro_Vehicle_Laser_AD_08",
+          "SocketName": "R_wpC_01_jnt_02",
+          "RelativeLoc": [
+            5.192811,
+            9.435728,
+            -15.834329
+          ],
+          "RelativeRot": [
+            -0.340812,
+            31.066454,
+            177.329697
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_08.NS_Siro_Vehicle_Laser_AD_08",
+          "SocketName": "L_wpC_01_jnt_02",
+          "RelativeLoc": [
+            4.068181,
+            -9.673603,
+            15.699795
+          ],
+          "RelativeRot": [
+            0.573415,
+            -31.820076,
+            -2.486079
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_04.NS_Siro_Vehicle_Laser_AD_04",
+          "SocketName": "R_wpA_02_jnt_01",
+          "RelativeLoc": [
+            7.067403,
+            -1.777002,
+            16.119106
+          ],
+          "RelativeRot": [
+            1.675029,
+            359.133484,
+            539.873535
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_04.NS_Siro_Vehicle_Laser_AD_04",
+          "SocketName": "L_wpA_02_jnt_01",
+          "RelativeLoc": [
+            6.865593,
+            1.479834,
+            -15.715131
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_03.NS_Siro_Vehicle_Laser_AD_03",
+          "SocketName": "R_bkWheel_wpB_02_jnt",
+          "RelativeLoc": [
+            -6.66188,
+            -5.509457,
+            6.236728
+          ],
+          "RelativeRot": [
+            1.873493,
+            1.540936,
+            -114.711441
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_03.NS_Siro_Vehicle_Laser_AD_03",
+          "SocketName": "L_bkWheel_wpB_02_jnt",
+          "RelativeLoc": [
+            6.009518,
+            5.302548,
+            -6.540195
+          ],
+          "RelativeRot": [
+            0.49439,
+            0.700417,
+            65.496132
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_02.NS_Siro_Vehicle_Laser_AD_02",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            68.668556,
+            3.97781,
+            -0.181259
+          ],
+          "RelativeRot": [
+            0.193936,
+            -34.076721,
+            -97.890465
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_01.NS_Siro_Vehicle_Laser_AD_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            18.821115,
+            12.388271,
+            -16.07214
+          ],
+          "RelativeRot": [
+            77.972748,
+            115.582886,
+            20.051613
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_01.NS_Siro_Vehicle_Laser_AD_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            18.823406,
+            12.440335,
+            16.07382
+          ],
+          "RelativeRot": [
+            -78.892715,
+            117.126671,
+            145.23497
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_12.NS_Siro_Vehicle_Laser_AD_12",
+          "SocketName": "frount_wheelB_Left_01",
+          "RelativeLoc": [
+            -3.0,
+            -4.8,
+            35.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_09.NS_Siro_Vehicle_Laser_AD_09",
+          "SocketName": "frount_wheelB_Right_01",
+          "RelativeLoc": [
+            3.0,
+            4.8,
+            -35.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_11.NS_Siro_Vehicle_Laser_AD_11",
+          "SocketName": "frount_wheelB_Left_01",
+          "RelativeLoc": [
+            1.999245,
+            5.3e-05,
+            -0.343508
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Laser_AD_11.NS_Siro_Vehicle_Laser_AD_11",
+          "SocketName": "frount_wheelB_Right_01",
+          "RelativeLoc": [
+            -1.999244,
+            5.4e-05,
+            -0.343508
+          ],
+          "RelativeRot": [
+            3.136846,
+            -3.296141,
+            39.665661
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_MotoShow_Trail_AD_02.NS_Siro_MotoShow_Trail_AD_02",
+          "SocketName": "M_Head_wpD_01_jnt",
+          "RelativeLoc": [
+            0.132627,
+            -13.317535,
+            81.528305
+          ],
+          "RelativeRot": [
+            3.92742,
+            184.10968,
+            75.366325
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_MotoShow_Trail_AD_01.NS_Siro_MotoShow_Trail_AD_01",
+          "SocketName": "M_Head_wpD_01_jnt",
+          "RelativeLoc": [
+            -1.857003,
+            -9.548004,
+            77.767166
+          ],
+          "RelativeRot": [
+            0.074488,
+            177.463043,
+            79.930397
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Obj_AD_02.NS_Siro_Vehicle_Obj_AD_02",
+          "SocketName": "M_Head_wpD_01_jnt",
+          "RelativeLoc": [
+            0.108927,
+            2.840031,
+            61.249737
+          ],
+          "RelativeRot": [
+            -0.099561,
+            -2.109521,
+            -60.433952
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Obj_AD_01.NS_Siro_Vehicle_Obj_AD_01",
+          "SocketName": "M_Head_wpE_01_jnt",
+          "RelativeLoc": [
+            0.08427,
+            -14.170288,
+            19.155842
+          ],
+          "RelativeRot": [
+            1.501644,
+            -3.98207,
+            269.862732
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Lunzi_AD_01.NS_Siro_Vehicle_Lunzi_AD_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            178.951279,
+            1.048737
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_lightsmoke_burst_AD_01.NS_Siro_Vehicle_lightsmoke_burst_AD_01",
+          "SocketName": "R_bkWheel_wpB_03_jnt",
+          "RelativeLoc": [
+            0.045553,
+            -0.821645,
+            -0.055172
+          ],
+          "RelativeRot": [
+            88.608566,
+            159.423157,
+            159.323395
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_lightsmoke_burst_AD_01.NS_Siro_Vehicle_lightsmoke_burst_AD_01",
+          "SocketName": "L_bkWheel_wpB_03_jnt",
+          "RelativeLoc": [
+            0.038429,
+            0.99447,
+            0.019168
+          ],
+          "RelativeRot": [
+            -86.382362,
+            -99.313469,
+            -78.240814
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Light_01_AD_08.NS_Siro_Vehicle_Light_01_AD_08",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            67.491035,
+            -5.410881,
+            -7.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/Ns_Advanced/NS_Siro_Vehicle_Light_01_AD_08.NS_Siro_Vehicle_Light_01_AD_08",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            67.490997,
+            -5.410885,
+            7.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Siro/NS_Resident/NS_Siro_JN_MotorShow_Sparke_01.NS_Siro_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -2.21754,
+            -99.24247,
+            45.483109
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Siro/Animation/Lobby/AM_Siro_Lobby_Motorshow_1.AM_Siro_Lobby_Motorshow_1",
+      "AdditionalMeshAnim": {
+        "CMS_4": "/Game/SMG/Art/Character/Human/Siro/Animation/Lobby/AM_Siro_Lobby_MotorShow_CMS_4.AM_Siro_Lobby_MotorShow_CMS_4"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Siro/Animation/Lobby/AM_Siro_Lobby_Motorshow_2.AM_Siro_Lobby_Motorshow_2",
+      "AdditionalMeshAnim": {
+        "CMS_4": "/Game/SMG/Art/Character/Human/Siro/Animation/Lobby/AM_Siro_Lobby_MotorShow_CMS_4.AM_Siro_Lobby_MotorShow_CMS_4"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Siro/Animation/Lobby/AM_Siro_Lobby_MotorShow_SpecialIdle.AM_Siro_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Siro.SFX_System_Character_Siro"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -0.038696,
+      1.678486,
+      -9.120438
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -0.079788,
+      4.188576,
+      4.825562
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -17.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -34.0,
+    26.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Siro.T_Dynamic_Motor_Siro",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Siro.T_Dynamic_GachaMotor_S_Siro"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -110.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -70.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -80.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Siro_AllAttack_VFX1.LS_Siro_AllAttack_VFX1"
+}

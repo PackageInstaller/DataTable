@@ -1,0 +1,758 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Nana.BP_Vehicle_Nana_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Display.BP_Vehichle_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Card",
+      "Mesh": "/Game/SMG/Art/Character/Human/Nana/Prop/SK_Nana_Card.SK_Nana_Card",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "Root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Hat",
+      "Mesh": "/Game/SMG/Art/Character/Human/Nana/Prop/SK_Nana_Hat.SK_Nana_Hat",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Staff",
+      "Mesh": "/Game/SMG/Art/Character/Human/Nana/Prop/SK_Nana_Wand.SK_Nana_Wand",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T10/Model/SK_T10_Ctrl.SK_T10_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T10/Model/SK_T10.SK_T10",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T10/Model/MI_T10_Main.MI_T10_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T10/Model/MI_T10_Tr.MI_T10_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_02_4.MI_T0X_Tyre_02_4"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_kuang01.NS_NANA_MotorShow_kuang01",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_kuang01.NS_NANA_MotorShow_kuang01",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_huanrao_2.NS_NANA_MotorShow_huanrao_2",
+          "SocketName": "L_extra_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_huanrao_2.NS_NANA_MotorShow_huanrao_2",
+          "SocketName": "R_extra_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_Vehicle_dingkuang_low.NS_NANA_Vehicle_dingkuang_low",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_Vehicle_dingkuang_low.NS_NANA_Vehicle_dingkuang_low",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_05.NS_NANA_MotorShow_Obj_05",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_05.NS_NANA_MotorShow_Obj_05",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_kuang02_show_low.NS_NANA_MotorShow_kuang02_show_low",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            -32.800545,
+            2.250084,
+            0.000984
+          ],
+          "RelativeRot": [
+            -0.000321,
+            28.0,
+            -0.001275
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_low_04.NS_NANA_MotorShow_Obj_low_04",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -100.168259,
+            -5.401207,
+            0.226284
+          ],
+          "RelativeRot": [
+            90.0,
+            90.0,
+            18.073425
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T10/Model/SK_T10_Ctrl.SK_T10_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T10/Model/SK_T10.SK_T10",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T10/Model/MI_T10_Main.MI_T10_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T10/Model/MI_T10_Tr.MI_T10_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_02_2.MI_T0X_Tyre_02_2"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_kuang01.NS_NANA_MotorShow_kuang01",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_kuang01.NS_NANA_MotorShow_kuang01",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Sparke_01.NS_NANA_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            100.0,
+            50.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_huanrao_2.NS_NANA_MotorShow_huanrao_2",
+          "SocketName": "L_extra_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_huanrao_2.NS_NANA_MotorShow_huanrao_2",
+          "SocketName": "R_extra_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_01.NS_NANA_MotorShow_Obj_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -19.94945,
+            14.290711,
+            0.137716
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            -90.002869
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_02.NS_NANA_MotorShow_Obj_02",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -62.576675,
+            27.610573,
+            -0.006756
+          ],
+          "RelativeRot": [
+            90.0,
+            180.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_03.NS_NANA_MotorShow_Obj_03",
+          "SocketName": "L_extra_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_03.NS_NANA_MotorShow_Obj_03",
+          "SocketName": "R_extra_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_04.NS_NANA_MotorShow_Obj_04",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -100.168259,
+            -5.401207,
+            0.226284
+          ],
+          "RelativeRot": [
+            90.0,
+            90.0,
+            18.073425
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_05.NS_NANA_MotorShow_Obj_05",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Obj_05.NS_NANA_MotorShow_Obj_05",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_Vehicle_dingkuang_001.NS_NANA_Vehicle_dingkuang_001",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_Vehicle_dingkuang_001.NS_NANA_Vehicle_dingkuang_001",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_kuang02_show.NS_NANA_MotorShow_kuang02_show",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            -32.800545,
+            2.250084,
+            0.000984
+          ],
+          "RelativeRot": [
+            -0.000321,
+            28.0,
+            -0.001275
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Glow_Loop.NS_NANA_MotorShow_Glow_Loop",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Nana/Ns_Advanced/NS_NANA_MotorShow_Glow_Loop.NS_NANA_MotorShow_Glow_Loop",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_1_Montage.AM_Nana_Lobby_Motorshow_1_Montage",
+      "AdditionalMeshAnim": {
+        "Card": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_Card_Montage.AM_Nana_Lobby_Motorshow_Card_Montage",
+        "Hat": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_Hat_Montage.AM_Nana_Lobby_Motorshow_Hat_Montage"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_2_Montage.AM_Nana_Lobby_Motorshow_2_Montage",
+      "AdditionalMeshAnim": {
+        "Card": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_Card_Montage.AM_Nana_Lobby_Motorshow_Card_Montage",
+        "Hat": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_Hat_Montage_1.AM_Nana_Lobby_Motorshow_Hat_Montage_1"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_SpecialIdle.AM_Nana_Lobby_Motorshow_SpecialIdle",
+        "AdditionalMeshAnim": {
+          "Card": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_SpecialIdle_Card.AM_Nana_Lobby_Motorshow_SpecialIdle_Card",
+          "Hat": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_SpecialIdle_Hat.AM_Nana_Lobby_Motorshow_SpecialIdle_Hat",
+          "Staff": "/Game/SMG/Art/Character/Human/Nana/Animation/Lobby/AM_Nana_Lobby_Motorshow_SpecialIdle_Staff.AM_Nana_Lobby_Motorshow_SpecialIdle_Staff"
+        },
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Nana.SFX_System_Character_Nana"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      0.876289,
+      -46.776222
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      0.876297,
+      -14.598106
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -40.0,
+    20.0,
+    0.5
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Nana.T_Dynamic_Motor_Nana",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Nana.T_Dynamic_GachaMotor_S_Nana"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -110.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -50.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Nana_AllAttack_VFX.LS_Nana_AllAttack_VFX"
+}

@@ -1,0 +1,205 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGSafeAeraSetting",
+  "count": 11,
+  "rows": {
+    "AndroidUniversal": {
+      "DeviceName": "AndroidUniversal",
+      "DeviceModel": "AndroidUniversal",
+      "SafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 0.82,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "IOSUniversal": {
+      "DeviceName": "IOSUniversal",
+      "DeviceModel": "IOSUniversal",
+      "SafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 0.85,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "2206122SC": {
+      "DeviceName": "Xiaomi12SPro",
+      "DeviceModel": "2206122SC",
+      "SafeAreaMargin": {
+        "Left": 100.0,
+        "Top": 0.0,
+        "Right": 100.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 1.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "CPH1851": {
+      "DeviceName": "CPH1851",
+      "DeviceModel": "CPH1851",
+      "SafeAreaMargin": {
+        "Left": 100.0,
+        "Top": 0.0,
+        "Right": 100.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 1.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "pbam00": {
+      "DeviceName": "pbam00",
+      "DeviceModel": "pbam00",
+      "SafeAreaMargin": {
+        "Left": 120.0,
+        "Top": 0.0,
+        "Right": 120.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 1.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "ALT-AL10": {
+      "DeviceName": "HUAWEI Mate X5",
+      "DeviceModel": "ALT-AL10",
+      "SafeAreaMargin": {
+        "Left": 130.0,
+        "Top": 0.0,
+        "Right": 130.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 0.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "Y700": {
+      "DeviceName": "Y700",
+      "DeviceModel": "lenovo tb-9707f",
+      "SafeAreaMargin": {
+        "Left": 130.0,
+        "Top": 0.0,
+        "Right": 130.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 0.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "sm-w9024": {
+      "DeviceName": "Samsung Galaxy w24",
+      "DeviceModel": "sm-w9024",
+      "SafeAreaMargin": {
+        "Left": 130.0,
+        "Top": 0.0,
+        "Right": 130.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 0.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "v2279a": {
+      "DeviceName": "Vivo Y35+",
+      "DeviceModel": "v2279a",
+      "SafeAreaMargin": {
+        "Left": 130.0,
+        "Top": 0.0,
+        "Right": 130.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 0.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "2308cpxd0c": {
+      "DeviceName": "Xiaomi MIX FOLD3",
+      "DeviceModel": "2308cpxd0c",
+      "SafeAreaMargin": {
+        "Left": 130.0,
+        "Top": 0.0,
+        "Right": 130.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 0.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    },
+    "sm-g9550": {
+      "DeviceName": "Samsung Galaxy S8 Plus",
+      "DeviceModel": "sm-g9550",
+      "SafeAreaMargin": {
+        "Left": 130.0,
+        "Top": 0.0,
+        "Right": 130.0,
+        "Bottom": 0.0
+      },
+      "SafeAreaScale": 0.0,
+      "FlatSafeAreaMargin": {
+        "Left": 0.0,
+        "Top": 0.0,
+        "Right": 0.0,
+        "Bottom": 0.0
+      },
+      "FlatSafeAreaScale": 0.0
+    }
+  }
+}

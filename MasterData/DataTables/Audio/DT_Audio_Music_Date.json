@@ -1,0 +1,231 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.AudioAction",
+  "count": 21,
+  "rows": {
+    "Music_Date_SuperSuccess": {
+      "Group": "Date",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_SuperSuccess.Play_Mus_Date_SuperSuccess"
+      ]
+    },
+    "Music_Date_Success": {
+      "Group": "Date",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_Result.Play_Mus_Date_Result"
+      ]
+    },
+    "Music_Date_Normal": {
+      "Group": "Date",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_Result.Play_Mus_Date_Result"
+      ]
+    },
+    "Music_Date_Fail": {
+      "Group": "Date",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_Fail.Play_Mus_Date_Fail"
+      ]
+    },
+    "Music_Date_DokiTime": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Mute_Mus_Date.Mute_Mus_Date"
+      ]
+    },
+    "Music_Date_DokiTime_End": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_Date_DLG.Stop_Mus_Date_DLG",
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_DLG_Library.Stop_Mus_DLG_Library",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date"
+      ]
+    },
+    "Music_Date_Aquarium_Enter": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_Aquarium.Play_Mus_Date_Aquarium"
+      ]
+    },
+    "Music_Date_Aquarium_Leave": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Music_Date_RetroStreet_Enter": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_RetroStreet.Play_Mus_Date_RetroStreet"
+      ]
+    },
+    "Music_Date_RetroStreet_Leave": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Music_Date_DokiTime_Final": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Mute_Mus_Date.Mute_Mus_Date"
+      ]
+    },
+    "Music_Date_Enter": {
+      "Group": "Date",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date.Play_Mus_Date"
+      ]
+    },
+    "Music_Date_Leave": {
+      "Group": "Date",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Music_Date_AmusemenParkWinter_Enter": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_AmusemenParkWinter.Play_Mus_Date_AmusemenParkWinter"
+      ]
+    },
+    "Music_Date_AmusemenPark_Enter": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_AmusemenPark.Play_Mus_Date_AmusemenPark"
+      ]
+    },
+    "Music_Date_AmusemenParkWinter_Leave": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Music_Date_AmusemenPark_Leave": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Music_Date_Outdoor_Enter": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_Outdoor.Play_Mus_Date_Outdoor"
+      ]
+    },
+    "Music_Date_Outdoor_Leave": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date"
+      ]
+    },
+    "Music_Date_ShoppingPlaza_Enter": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Date_ShoppingPlaza.Play_Mus_Date_ShoppingPlaza"
+      ]
+    },
+    "Music_Date_ShoppingPlaza_Leave": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_All.Stop_Mus_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Unmute_Mus_Date.Unmute_Mus_Date"
+      ]
+    }
+  }
+}

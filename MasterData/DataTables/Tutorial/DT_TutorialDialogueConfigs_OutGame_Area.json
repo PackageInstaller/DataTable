@@ -1,0 +1,455 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 64,
+  "rows": {
+    "Lobby_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "^C_25^年间究竟发生了什么？点击这里继续体验故事篇章，与RIDER一起踏上冒险旅程。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MainLevel_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Lobby_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "特米纳尔遍布着大大小小的场域。点击这里指挥RIDER进行战斗，净化污染区域。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，交融现象正在逐渐侵蚀特米纳尔的各个区域。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "我们刚刚监测到这片区域出现了癔兽场域，快过去看看！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里的场域浓度过高，先使用巴士上的装置对该区域进行净化吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "呼，这下空气清新多了喵~",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "不要放松警惕！击败场域核心的癔兽，才能将这里彻底清理干净。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "接下来的战斗，就交给你和RIDER们了喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "前路凶险，叫上其他RIDER，和普罗米一起去击败癔兽吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_008_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "准备就绪，出击！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Team_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_009_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "嗯？前方出现了两个区域。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_AreaLock_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_010_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "先去哪里呢？领航员，你来决定吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_AreaLock_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_011_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵唔，领航员，前面的区域似乎有点不一样。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ShillTraining_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_012_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "看来这次的战斗有一些特殊规则。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ShillTraining_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_013_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "嗯？还有新的目标。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ShillTraining_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_014_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "应该难不倒你吧？出发！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ShillTraining_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_015_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵呜，领航员，出现了强力癔兽！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_CharacterLv_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_016_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "提升RIDER的作战能力，也是领航员的工作之一。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_CharacterLv_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_017_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "一些意识海的特殊材料，可以让RIDER变强。试试看吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_CharacterLv_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_018_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "升级需要的材料还有点库存，来提升一位RIDER的能力吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_CharacterLv_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_019_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵，这里是巴士的机车车库，试试提升机车性能吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleLv_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_020_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "机车升级需要准备相应的材料。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleLv_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_021_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "发现徽记！合适的徽记能大幅提升RIDER的战斗力。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Equip_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_022_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "不同栏位可以装备不同的徽记，这些徽记带来的能力也各不相同。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Equip_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_023_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "合理搭配，激发RIDER的全部潜能吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Equip_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_024_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵，领航员请注意，前方出现特殊空间。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MiniRogue_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_025_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "内部的道路错综复杂，要谨慎选择。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MiniRogue_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_026_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "出发吧，相信你应付得来，领航员！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MiniRogue_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_027_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵 喵 喵，获得机车引擎了！装备它可以大幅提升机车性能。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleEquip_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_028_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "装备之前先充能，才能激发它的真正潜力。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleEquip_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_029_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "充能机会有限，好好选择你想要的能力。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleEquip_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_030_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "引擎已装备，机车性能大幅提升！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleEquip_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_031_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "作战特训开放了，我们快去看看吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Training_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_032_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "可以在这里训练RIDER的作战技巧，获得RIDER提升能力的材料。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Training_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_033_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "让我们赶紧去获取材料吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Training_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_034_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这块地方利用了一部分意识海投射癔兽的原理，可以投影出和RIDER作战过的癔兽。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Training_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵，检测到了异常的场域波动！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这次波动的核心似乎在特米纳尔学区，我们去调查一下吧，领航员。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "请选择初始的巡查角色。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，快来看看这里发生了什么。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "根据关卡的要求，派出合适的RIDER去解决事件吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，这里似乎有癔兽活动的痕迹。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "请选择出战的RIDER。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵， 领航员，出现了“虫笼”的信号。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "交融战争期间，负面意识聚集处容易诞生首领级癔兽。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "“虫笼”系统正在评估领航员的指挥能力，完成这些目标吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "了解首领的技能特性，才能更好地达成目标。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击这里可以查看另一位首领的信息。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "事不宜迟，赶紧出发吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每位RIDER<TutorialTextSP>只能上场一次</>，请领航员根据首领特性合理分配。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，快看！<TutorialTextSP>通路</>出现了！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Tower_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击这里进入<TutorialTextSP>意识海</>喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Tower_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "标本事件过后，负面意识开始以水柱的形态互相聚集。领航员，点击这里进入<TutorialTextSP>本源支柱</>吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Tower_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "看起来这里能通向意识海的深处，但也许……会有意想不到的危险出现。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Tower_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "所有RIDER都能在这里提供帮助喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Tower_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "已培养的RIDER可以为探索<TutorialTextSP>提供更大的帮助</>！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TowerBuff_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击这里进入<TutorialTextSP>意识海</>喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Tower_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BP_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，<TutorialTextSP>世界课题</>已经启封，快去看看吧喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BP_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BP_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "另外，新一期的《<TutorialTextSP>一隅万花</>》也可以订阅啦，领航员感兴趣的话不要错过喵。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BP_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Nucleon_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "是小队核心！打造小队核心能增强RIDER全队的战斗能力，快来看看喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Nucleon_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "试试激活潜能点，激发出小队核心的不同能力吧喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Nucleon_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当某项能力的潜能点总数达到^C_5^、^C_10^、^C_15^时，似乎有特别的加成哦。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "SPLevel_Book_0201_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "攻击位于方阵侧边的书本，就可以实现纵向交换哦。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Area_EnterArea_Kyre": {
+      "CharacterID": 105,
+      "DialogueText": "走吧领航员。万事俱备，该去打架了。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_License_002_Prome",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

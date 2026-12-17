@@ -1,0 +1,6 @@
+{
+  "CoreRedirects": {
+    "+FunctionRedirects": "(OldName=\"SMBlueprintUtils.CreateStateMachineInstance\",NewName=\"SMBlueprintUtils.K2_CreateStateMachineInstancePure\")",
+    "+PropertyRedirects": "(OldName=\"SMStateMachineComponent.bTakeTransitionsFromServerOnly\",NewName=\"SMStateMachineComponent.bWaitForTransactionsFromServer\")"
+  }
+}

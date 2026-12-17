@@ -1,0 +1,49 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGGAStageEffectRow",
+  "count": 2,
+  "rows": {
+    "NewRow": {
+      "MinGAValue": 60.0,
+      "StageSpeedAdd": 2000.0,
+      "StageAccAdd": 0.0,
+      "EnterAudio": {
+        "Name": "None"
+      },
+      "ViewEffects": [
+        {
+          "StageDirection": "ESMGLevelDirection::Forward",
+          "ArmLengthBySpeedProgressCurve": "/Game/SMG/Configs/DataTables/Vehicle/CA_ArmLength_Stage_1.CA_ArmLength_Stage_1",
+          "FovBySpeedProgressCurve": null,
+          "CameraShakeClass": "None",
+          "CameraShakeScale": 1.0,
+          "SpeedLineSystem": "None",
+          "bOverrideMotionBlur": false,
+          "MotionBlurAmount": 0.0,
+          "MotionBlurMax": 5.0
+        }
+      ]
+    },
+    "NewRow_0": {
+      "MinGAValue": 99.0,
+      "StageSpeedAdd": 5000.0,
+      "StageAccAdd": 500.0,
+      "EnterAudio": {
+        "Name": "None"
+      },
+      "ViewEffects": [
+        {
+          "StageDirection": "ESMGLevelDirection::Forward",
+          "ArmLengthBySpeedProgressCurve": null,
+          "FovBySpeedProgressCurve": null,
+          "CameraShakeClass": "None",
+          "CameraShakeScale": 1.0,
+          "SpeedLineSystem": "None",
+          "bOverrideMotionBlur": true,
+          "MotionBlurAmount": 1.0,
+          "MotionBlurMax": 100.0
+        }
+      ]
+    }
+  }
+}

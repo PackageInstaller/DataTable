@@ -1,0 +1,735 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Rico.BP_Vehicle_Rico_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Rico_Display.BP_Vehichle_Rico_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Button",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T13/Model/SK_T13_Button.SK_T13_Button",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T13/Model/SK_T13_Ctrl.SK_T13_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T13/Model/SK_T13.SK_T13",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_5.MI_T0X_Tyre_5",
+        "/Game/SMG/Art/Vehicle/T0X/T13/Model/MI_T13_Main.MI_T13_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T13/Model/MI_T13_Tr.MI_T13_Tr"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Show/NS_Rico_MotorShow_fire_01.NS_Rico_MotorShow_fire_01",
+          "SocketName": "L_bk_02_jnt",
+          "RelativeLoc": [
+            0.3,
+            0.5,
+            -45.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Show/NS_Rico_MotorShow_fire_01.NS_Rico_MotorShow_fire_01",
+          "SocketName": "R_bk_02_jnt",
+          "RelativeLoc": [
+            0.3,
+            0.5,
+            45.0
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            -180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_low_05.NS_Rico_MotorShow_Glow_low_05",
+          "SocketName": "L_bk_02_jnt",
+          "RelativeLoc": [
+            -1.069305,
+            -16.912777,
+            -57.322891
+          ],
+          "RelativeRot": [
+            0.953354,
+            177.467453,
+            -179.926788
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_low_05.NS_Rico_MotorShow_Glow_low_05",
+          "SocketName": "R_bk_02_jnt",
+          "RelativeLoc": [
+            0.432371,
+            16.086647,
+            50.658588
+          ],
+          "RelativeRot": [
+            0.000765,
+            -2.553278,
+            0.002671
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_02.NS_Rico_MotorShow_Glow_02",
+          "SocketName": "R_roulette_ft_02_jnt",
+          "RelativeLoc": [
+            -4.5,
+            -0.35,
+            0.7
+          ],
+          "RelativeRot": [
+            0.0,
+            180.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_02.NS_Rico_MotorShow_Glow_02",
+          "SocketName": "L_roulette_ft_02_jnt",
+          "RelativeLoc": [
+            6.5,
+            0.35,
+            -0.7
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_04.NS_Rico_MotorShow_Glow_04",
+          "SocketName": "L_bk_02_jnt",
+          "RelativeLoc": [
+            -1.259499,
+            -7.166492,
+            -71.264435
+          ],
+          "RelativeRot": [
+            0.001311,
+            -2.243384,
+            89.999123
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_04.NS_Rico_MotorShow_Glow_04",
+          "SocketName": "R_bk_02_jnt",
+          "RelativeLoc": [
+            1.409668,
+            27.699009,
+            71.866013
+          ],
+          "RelativeRot": [
+            0.001311,
+            -2.243384,
+            89.999123
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_03.NS_Rico_MotorShow_Glow_03",
+          "SocketName": "R_roulette_01_jnt",
+          "RelativeLoc": [
+            -2.478276,
+            -0.233109,
+            -0.022804
+          ],
+          "RelativeRot": [
+            0.441265,
+            6.749017,
+            -0.06967
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_03.NS_Rico_MotorShow_Glow_03",
+          "SocketName": "L_roulette_01_jnt",
+          "RelativeLoc": [
+            2.516892,
+            -0.122109,
+            -0.055158
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_6.NS_Rico_MotorShow_Glow_6",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -19.2733,
+            32.960178,
+            -70.017975
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -87.810806
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_6.NS_Rico_MotorShow_Glow_6",
+          "SocketName": "body",
+          "RelativeLoc": [
+            19.480371,
+            32.958344,
+            -70.012947
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -87.810806
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T13/Model/SK_T13_Ctrl.SK_T13_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T13/Model/SK_T13.SK_T13",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T13/Model/MI_T13_Tr.MI_T13_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/T13/Model/MI_T13_Main.MI_T13_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_03.MI_T0X_Tyre_03"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_fire_2.NS_Rico_MotorShow_fire_2",
+          "SocketName": "L_bk_02_jnt",
+          "RelativeLoc": [
+            0.3,
+            0.5,
+            -45.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_fire_2.NS_Rico_MotorShow_fire_2",
+          "SocketName": "R_bk_02_jnt",
+          "RelativeLoc": [
+            0.3,
+            0.5,
+            45.0
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            -180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Show/NS_Rico_MotorShow_shexianguang_2.NS_Rico_MotorShow_shexianguang_2",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -42.995026,
+            39.241959,
+            -10.973854
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Show/NS_Rico_MotorShow_shexianguang_2.NS_Rico_MotorShow_shexianguang_2",
+          "SocketName": "body",
+          "RelativeLoc": [
+            43.115044,
+            38.373745,
+            -8.458836
+          ],
+          "RelativeRot": [
+            0.0,
+            180.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_05.NS_Rico_MotorShow_Glow_05",
+          "SocketName": "L_bk_02_jnt",
+          "RelativeLoc": [
+            -1.069305,
+            -16.912777,
+            -57.322891
+          ],
+          "RelativeRot": [
+            0.953354,
+            177.467453,
+            -179.926788
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_05.NS_Rico_MotorShow_Glow_05",
+          "SocketName": "R_bk_02_jnt",
+          "RelativeLoc": [
+            0.432371,
+            16.086647,
+            50.658588
+          ],
+          "RelativeRot": [
+            0.000765,
+            -2.553278,
+            0.002671
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_5.NS_Rico_MotorShow_Glow_5",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            106.107941,
+            25.643078,
+            7.560253
+          ],
+          "RelativeRot": [
+            29.691124,
+            65.528206,
+            25.920408
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_loop.NS_Rico_MotorShow_Glow_loop",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            105.819359,
+            25.177336,
+            -6.608902
+          ],
+          "RelativeRot": [
+            87.866676,
+            -96.731247,
+            -136.47113
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Show/NS_Rico_Vehicle_loop_lizi_001.NS_Rico_Vehicle_loop_lizi_001",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -9.3e-05,
+            25.308847,
+            -3.8e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_02.NS_Rico_MotorShow_Glow_02",
+          "SocketName": "R_roulette_ft_02_jnt",
+          "RelativeLoc": [
+            -4.5,
+            -0.35,
+            0.7
+          ],
+          "RelativeRot": [
+            0.0,
+            180.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_02.NS_Rico_MotorShow_Glow_02",
+          "SocketName": "L_roulette_ft_02_jnt",
+          "RelativeLoc": [
+            6.5,
+            0.35,
+            -0.7
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_04.NS_Rico_MotorShow_Glow_04",
+          "SocketName": "L_bk_02_jnt",
+          "RelativeLoc": [
+            -1.259499,
+            -7.166492,
+            -71.264435
+          ],
+          "RelativeRot": [
+            0.001311,
+            -2.243384,
+            89.999123
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_04.NS_Rico_MotorShow_Glow_04",
+          "SocketName": "R_bk_02_jnt",
+          "RelativeLoc": [
+            1.409668,
+            27.699009,
+            71.866013
+          ],
+          "RelativeRot": [
+            0.001311,
+            -2.243384,
+            89.999123
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_03.NS_Rico_MotorShow_Glow_03",
+          "SocketName": "R_roulette_01_jnt",
+          "RelativeLoc": [
+            -2.478276,
+            -0.233109,
+            -0.022804
+          ],
+          "RelativeRot": [
+            0.441265,
+            6.749017,
+            -0.06967
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_03.NS_Rico_MotorShow_Glow_03",
+          "SocketName": "L_roulette_01_jnt",
+          "RelativeLoc": [
+            2.516892,
+            -0.122109,
+            -0.055158
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_6.NS_Rico_MotorShow_Glow_6",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -19.2733,
+            32.960178,
+            -70.017975
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -87.810806
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_Rico_MotorShow_Glow_6.NS_Rico_MotorShow_Glow_6",
+          "SocketName": "body",
+          "RelativeLoc": [
+            19.480371,
+            32.958344,
+            -70.012947
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -87.810806
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Rico/Ns_Advanced/NS_JN_MotorShow_Sparke_01.NS_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000137,
+            -104.470947,
+            46.97863
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Motorshow_1_Montage.AM_Rico_Lobby_Motorshow_1_Montage",
+      "AdditionalMeshAnim": {
+        "Button": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Motorshow_Button.AM_Rico_Lobby_Motorshow_Button"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Motorshow_2_Montage.AM_Rico_Lobby_Motorshow_2_Montage",
+      "AdditionalMeshAnim": {
+        "Button": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_Motorshow_Button.AM_Rico_Lobby_Motorshow_Button"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Rico/Animation/Lobby/AM_Rico_Lobby_MotorShow_SpecialIdle.AM_Rico_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Rico.SFX_System_Character_Rico"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -3.1e-05,
+      -6.038788,
+      -49.537315
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -6.034367,
+      -31.912262
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -10.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -20.0,
+    -20.0,
+    1.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Rico.T_Dynamic_Motor_Rico",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Rico.T_Dynamic_GachaMotor_S_Rico"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.287399,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Rico_AllAttack_VFX.LS_Rico_AllAttack_VFX"
+}

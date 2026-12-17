@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1525601200",
+        "@GUID": "{8AE89B3B-54E5-451B-BCAC-12E51161D52D}",
+        "@Language": "Japanese",
+        "@Hash": "2324521242",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Adodol_ASMR",
+        "ShortName": "SFX_System_Character_Adodol_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Adodol_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3448242749",
+              "@Name": "Play_SFX_System_ADD_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Adodol_ASMR\\Play_SFX_System_ADD_ASMR",
+              "@GUID": "{48BEA98D-EC52-4EBE-B7DB-67E5574E58FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "768.651611",
+              "@DurationMax": "768.651611",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1066319165",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_ADD_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_ADD_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3924294418",
+              "@Name": "Play_SFX_System_ADD_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Adodol_ASMR\\Play_SFX_System_ADD_ASMR_Loop",
+              "@GUID": "{3C004DF9-06A9-409A-9ED7-6FC73E931183}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "117.839783",
+              "@DurationMax": "117.839783",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "330899270",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_ADD_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_ADD_ASMR_Loop_42BEC3C9.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

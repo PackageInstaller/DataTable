@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3048528797",
+        "@GUID": "{71774B49-DD7F-4FBA-AA8B-4EEE8DEE2AF9}",
+        "@Language": "SFX",
+        "@Hash": "1793364181",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\BNK_VO_Character_Akiko_Bark",
+        "ShortName": "BNK_VO_Character_Akiko_Bark",
+        "Path": "BNK_VO_Character_Akiko_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4265781878",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Afraid",
+              "@GUID": "{DF52CA3A-0184-454B-8899-4C003D64770D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2070414671",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Aggrieved_A",
+              "@GUID": "{FD2795EE-2DDC-47AC-A678-8846A28670E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2070414668",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Aggrieved_B",
+              "@GUID": "{1CFB6106-ED6D-4268-8778-A26B39B3A044}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2070414669",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Aggrieved_C",
+              "@GUID": "{B8750D51-A1A1-45C0-B090-B5320D4199E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1557382657",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Agree",
+              "@GUID": "{BA91482A-FA22-41F8-8A19-3364640BBDE1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "702481009",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Amaze",
+              "@GUID": "{3257101B-1552-44A5-B8B3-E57D1AFF1143}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2294082842",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Angry",
+              "@GUID": "{49ED8BC6-4BC7-446B-A7F7-E168674869EF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1389482523",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Cough",
+              "@GUID": "{BB477E10-D611-4D9B-BEEE-EE70046A5394}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3062187155",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Disagree",
+              "@GUID": "{8F4B289D-812E-413D-A105-D52EBD181CEF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2448355725",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Disdain",
+              "@GUID": "{38876A49-51B0-4423-A421-06BB2677F6EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2570113991",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Doubt",
+              "@GUID": "{819C1963-658B-4B9E-B260-D51453832E9C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1542279086",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Embarrassed",
+              "@GUID": "{86400402-2D46-426D-917B-BF192517C19B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2917721756",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Exclaim",
+              "@GUID": "{660748E5-939B-4ACB-AB95-07B341F60822}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2293804720",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Force_A",
+              "@GUID": "{CE153F91-9116-4B06-BB01-DE446F2A0049}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2293804723",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Force_B",
+              "@GUID": "{4278D5A6-F033-4ED6-8F82-C70FF2953298}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2293804722",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Force_C",
+              "@GUID": "{4F217AD9-A69D-470D-96B9-00C023FB7587}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515127312",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Happy1",
+              "@GUID": "{17D5706C-0F46-407A-A7F0-95CA9F47B0A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515127315",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Happy2",
+              "@GUID": "{5A96A384-0716-49D1-AE4A-0B936AF557AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515127314",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Happy3",
+              "@GUID": "{D171E069-658D-44E4-B6F7-56616DCAF7A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4022929730",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Hesitate",
+              "@GUID": "{914471D6-9CFD-4091-9CFD-30687634EC99}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3996349406",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Hit_A",
+              "@GUID": "{8B71379D-5334-4D88-9E75-E162EB944BA2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3996349405",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Hit_B",
+              "@GUID": "{0C9992F5-4364-4158-B776-F8982C5EDC8D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3996349404",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Hit_C",
+              "@GUID": "{6C4BF887-F0E6-4809-9B04-A2F376619E33}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3011489766",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Perfunctory",
+              "@GUID": "{6EAE9B74-2A34-4185-90DC-083CBCEDCD29}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1117349967",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Relax_A",
+              "@GUID": "{014CAA3E-88D4-40DC-84CB-67B59947399D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1117349964",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Relax_B",
+              "@GUID": "{18FD01AE-F0CA-417D-B9BD-5690C2582105}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1117349965",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Relax_C",
+              "@GUID": "{68FBAFCF-9DCA-40B2-8455-1C9E20AD3F8F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2136087725",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Sad",
+              "@GUID": "{B7C38AF5-413F-447D-AEBD-05730EEEC829}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "880182041",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Scare",
+              "@GUID": "{1C1A05D3-EDD4-40D0-9B65-BD087B2C9F78}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2253531063",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Shy",
+              "@GUID": "{814E752A-A954-49C5-8835-E17E07D1DB5A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "207000604",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Sign",
+              "@GUID": "{E2F5638E-4758-4EFC-80F3-6CA202487738}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3925271374",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Surprise_A",
+              "@GUID": "{393183D3-12B9-45E4-88B7-14CB69B5DD44}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3925271373",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Surprise_B",
+              "@GUID": "{A2ADFCE4-E81F-47E1-B334-99A75FB21BA4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3925271372",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Surprise_C",
+              "@GUID": "{236FD13A-9894-48A6-94E3-AB3AF69086FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1086054537",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Think",
+              "@GUID": "{FDE09CD8-9C3E-4680-912B-197351FADFFF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2773764298",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Worry_A",
+              "@GUID": "{9579294B-EB9C-4CE2-9671-666B0232405D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2773764297",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Worry_B",
+              "@GUID": "{72137534-E276-494F-B6D2-E9C349D3525D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2773764296",
+              "@Name": "Play_VO_Character_Akiko_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Akiko_Bark\\Play_VO_Character_Akiko_Bark_Mood_Worry_C",
+              "@GUID": "{258F716A-AB63-4963-BD49-6FE95246FAB1}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2073310807",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Afraid\\VO_Character_Akiko_Bark_Mood_Afraid",
+              "@GUID": "{D1091692-D5FF-4DCE-8233-B2CBCC63446C}"
+            },
+            {
+              "@Id": "2946184960",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Aggrieved_A\\VO_Character_Akiko_Bark_Mood_Aggrieved_A",
+              "@GUID": "{C16679AD-AE92-4C4A-99DE-DFA0EE2546E3}"
+            },
+            {
+              "@Id": "2946184963",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Aggrieved_B\\VO_Character_Akiko_Bark_Mood_Aggrieved_B",
+              "@GUID": "{E396631C-9E81-4A17-AF8D-309861573922}"
+            },
+            {
+              "@Id": "2946184962",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Aggrieved_C\\VO_Character_Akiko_Bark_Mood_Aggrieved_C",
+              "@GUID": "{44ADCE55-3274-428F-89BB-882986E92680}"
+            },
+            {
+              "@Id": "786690454",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Agree\\VO_Character_Akiko_Bark_Mood_Agree",
+              "@GUID": "{0DDFECE1-C3FB-4598-848E-4CBD4694C7FB}"
+            },
+            {
+              "@Id": "95327854",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Amaze\\VO_Character_Akiko_Bark_Mood_Amaze",
+              "@GUID": "{B7DB0521-1ABD-4349-B9EA-7A51F220A96E}"
+            },
+            {
+              "@Id": "1372503105",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Angry\\VO_Character_Akiko_Bark_Mood_Angry",
+              "@GUID": "{7098D606-C2C1-484A-8DEC-952B18785525}"
+            },
+            {
+              "@Id": "3832486200",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Cough\\VO_Character_Akiko_Bark_Mood_Cough",
+              "@GUID": "{FB3944C8-0D57-480E-A20F-71171C77489E}"
+            },
+            {
+              "@Id": "1675758978",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Disagree\\VO_Character_Akiko_Bark_Mood_Disagree",
+              "@GUID": "{8EDF3EDB-5475-4EA3-9A16-96F4B4D73284}"
+            },
+            {
+              "@Id": "3881422",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Disdain\\VO_Character_Akiko_Bark_Mood_Disdain",
+              "@GUID": "{C35C7802-13E9-4FDF-8C4C-71056464C2A6}"
+            },
+            {
+              "@Id": "778258660",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Doubt\\VO_Character_Akiko_Bark_Mood_Doubt",
+              "@GUID": "{C1A9320A-F976-44C5-ABAA-D156FB1C9B48}"
+            },
+            {
+              "@Id": "1317842717",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Embarrassed\\VO_Character_Akiko_Bark_Mood_Embarrassed",
+              "@GUID": "{843D1194-0333-4BB7-AB8F-C6A7A39282F4}"
+            },
+            {
+              "@Id": "2139703895",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Exclaim\\VO_Character_Akiko_Bark_Mood_Exclaim",
+              "@GUID": "{D65F1472-AA83-45DF-9287-8483AC4D6470}"
+            },
+            {
+              "@Id": "1614339215",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Force_A\\VO_Character_Akiko_Bark_Mood_Force_A",
+              "@GUID": "{252ED871-AF25-4B32-A6B9-2C95D4A566FF}"
+            },
+            {
+              "@Id": "1614339212",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Force_B\\VO_Character_Akiko_Bark_Mood_Force_B",
+              "@GUID": "{7DBE3C3C-1810-495B-9C16-0CA55B211539}"
+            },
+            {
+              "@Id": "1614339213",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Force_C\\VO_Character_Akiko_Bark_Mood_Force_C",
+              "@GUID": "{D029D2E4-9946-4B1A-9EC2-043DC4E5A3CC}"
+            },
+            {
+              "@Id": "1736538969",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Happy1\\VO_Character_Akiko_Bark_Mood_Happy1",
+              "@GUID": "{BB3953D6-2901-4002-A7BD-283DBAE9C7F8}"
+            },
+            {
+              "@Id": "1736538970",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Happy2\\VO_Character_Akiko_Bark_Mood_Happy2",
+              "@GUID": "{3FF97028-CAAF-4729-AE4F-75A6F8E2B67F}"
+            },
+            {
+              "@Id": "1736538971",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Happy3\\VO_Character_Akiko_Bark_Mood_Happy3",
+              "@GUID": "{9A28EA9E-B50D-42E5-AC9C-2F37851199E2}"
+            },
+            {
+              "@Id": "3154320015",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Hesitate\\VO_Character_Akiko_Bark_Mood_Hesitate",
+              "@GUID": "{9B9A075F-8141-4844-ABCF-A86782AE332B}"
+            },
+            {
+              "@Id": "1261368129",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Hit_A\\VO_Character_Akiko_Bark_Mood_Hit_A",
+              "@GUID": "{FDEC6935-1699-4B67-9C29-9B678176464B}"
+            },
+            {
+              "@Id": "1261368130",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Hit_B\\VO_Character_Akiko_Bark_Mood_Hit_B",
+              "@GUID": "{144B5311-514F-4DB4-8BBF-1F2E6656AFAB}"
+            },
+            {
+              "@Id": "1261368131",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Hit_C\\VO_Character_Akiko_Bark_Mood_Hit_C",
+              "@GUID": "{38A4AD70-3516-471C-ABEF-D8CB979D0780}"
+            },
+            {
+              "@Id": "3628954289",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Perfunctory\\VO_Character_Akiko_Bark_Mood_Perfunctory",
+              "@GUID": "{E71643A0-E48E-40FB-8F98-C8E74120D322}"
+            },
+            {
+              "@Id": "313697200",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Relax_A\\VO_Character_Akiko_Bark_Mood_Relax_A",
+              "@GUID": "{7B7705D1-475C-4E68-B0B7-3F0841B33B09}"
+            },
+            {
+              "@Id": "313697203",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Relax_B\\VO_Character_Akiko_Bark_Mood_Relax_B",
+              "@GUID": "{B3A0F45A-2376-402A-B6AA-D355DE6A9560}"
+            },
+            {
+              "@Id": "313697202",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Relax_C\\VO_Character_Akiko_Bark_Mood_Relax_C",
+              "@GUID": "{64B68EF0-6690-4936-A5CC-A14E86A5B772}"
+            },
+            {
+              "@Id": "179784198",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Sad\\VO_Character_Akiko_Bark_Mood_Sad",
+              "@GUID": "{4C9D7ED5-8C7C-42AB-9402-AA8B2CCB064B}"
+            },
+            {
+              "@Id": "4125628010",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Scare\\VO_Character_Akiko_Bark_Mood_Scare",
+              "@GUID": "{1A19A2ED-7867-48EF-A36B-D513AF018B18}"
+            },
+            {
+              "@Id": "330782964",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Shy\\VO_Character_Akiko_Bark_Mood_Shy",
+              "@GUID": "{8A2341B1-00CC-4AB2-A7E4-61A00D880277}"
+            },
+            {
+              "@Id": "329079113",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Sign\\VO_Character_Akiko_Bark_Mood_Sign",
+              "@GUID": "{BBE6A56B-FAB6-477D-8349-8C59D682028B}"
+            },
+            {
+              "@Id": "3090281427",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Surprise_A\\VO_Character_Akiko_Bark_Mood_Surprise_A",
+              "@GUID": "{1F2B87A2-5214-4DB4-8AC1-C4BBD72CD96B}"
+            },
+            {
+              "@Id": "3090281424",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Surprise_B\\VO_Character_Akiko_Bark_Mood_Surprise_B",
+              "@GUID": "{609D4E77-167D-48BF-B4FE-FC418B25DE30}"
+            },
+            {
+              "@Id": "3090281425",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Surprise_C\\VO_Character_Akiko_Bark_Mood_Surprise_C",
+              "@GUID": "{4E573264-0FC4-4416-8687-31918A0E3E59}"
+            },
+            {
+              "@Id": "1201484806",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Think\\VO_Character_Akiko_Bark_Mood_Think",
+              "@GUID": "{D037EC6D-C369-4070-8246-1EE9E3B0C36B}"
+            },
+            {
+              "@Id": "610249221",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Worry_A\\VO_Character_Akiko_Bark_Mood_Worry_A",
+              "@GUID": "{675372DE-6C00-4768-8D13-63F8BA7AD536}"
+            },
+            {
+              "@Id": "610249222",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Worry_B\\VO_Character_Akiko_Bark_Mood_Worry_B",
+              "@GUID": "{F9DFB8FF-9706-444D-B5A2-0F24E1D151F2}"
+            },
+            {
+              "@Id": "610249223",
+              "@Name": "VO_Character_Akiko_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark\\VO_Character_Akiko_Bark_Mood_Worry_C\\VO_Character_Akiko_Bark_Mood_Worry_C",
+              "@GUID": "{4059CB94-33ED-4A6B-899A-9577F8E21B61}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

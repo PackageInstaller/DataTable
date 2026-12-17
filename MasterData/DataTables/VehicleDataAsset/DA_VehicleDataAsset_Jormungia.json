@@ -1,0 +1,1162 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Jormungia.BP_Vehicle_Jormungia_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Jormungia_Display.BP_Vehicle_Jormungia_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T19/Model/SK_T19_Ctrl.SK_T19_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T19/Model/SK_T19.SK_T19",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Main_01.MI_T19_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Main_02.MI_T19_Main_02",
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Tr.MI_T19_Tr"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormungia_VehicleShow_Light_ad_low_03.NS_Jormungia_VehicleShow_Light_ad_low_03",
+          "SocketName": "body",
+          "RelativeLoc": [
+            22.27,
+            31.825537,
+            17.463444
+          ],
+          "RelativeRot": [
+            180.0,
+            0.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormungia_VehicleShow_Light_ad_low_03.NS_Jormungia_VehicleShow_Light_ad_low_03",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -22.274008,
+            31.825558,
+            17.463448
+          ],
+          "RelativeRot": [
+            1.4e-05,
+            0.0,
+            -90.630524
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormunjia_MotoShow_lunzi_ad_low_01.NS_Jormunjia_MotoShow_lunzi_ad_low_01",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormunjia_MotoShow_lunzi_ad_low_01.NS_Jormunjia_MotoShow_lunzi_ad_low_01",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "L_cemian_jnt",
+          "RelativeLoc": [
+            15.225282,
+            2.242589,
+            -0.605894
+          ],
+          "RelativeRot": [
+            -3.617483,
+            -5.701411,
+            -89.835014
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "L_cemian_jnt",
+          "RelativeLoc": [
+            15.397753,
+            2.351258,
+            -8.435449
+          ],
+          "RelativeRot": [
+            -3.959102,
+            -6.867063,
+            -85.357796
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "L_cemian_jnt",
+          "RelativeLoc": [
+            14.086436,
+            1.701884,
+            7.448299
+          ],
+          "RelativeRot": [
+            -1.496657,
+            -7.094794,
+            -91.914551
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "R_cemian_jnt",
+          "RelativeLoc": [
+            14.66503,
+            1.580741,
+            -7.720693
+          ],
+          "RelativeRot": [
+            1.284533,
+            -6.689769,
+            -84.543457
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "R_cemian_jnt",
+          "RelativeLoc": [
+            15.242713,
+            1.936472,
+            0.550736
+          ],
+          "RelativeRot": [
+            4.285998,
+            -5.661716,
+            -88.908791
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "R_cemian_jnt",
+          "RelativeLoc": [
+            15.533447,
+            1.771271,
+            8.326899
+          ],
+          "RelativeRot": [
+            7.499377,
+            -5.673485,
+            -90.7976
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Lightright_ad_04.NS_Jormungia_VehicleShow_Lightright_ad_04",
+          "SocketName": "L_cemian_jnt",
+          "RelativeLoc": [
+            17.072891,
+            0.888699,
+            -8.591904
+          ],
+          "RelativeRot": [
+            -18.616745,
+            -6.879756,
+            277.394348
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormungia_VehicleShow_Light_ad_low_02.NS_Jormungia_VehicleShow_Light_ad_low_02",
+          "SocketName": "R_maoer_002_jnt",
+          "RelativeLoc": [
+            -8.402073,
+            -0.591751,
+            2.479221
+          ],
+          "RelativeRot": [
+            88.046043,
+            19.477524,
+            -68.374619
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormungia_VehicleShow_Light_ad_low_02.NS_Jormungia_VehicleShow_Light_ad_low_02",
+          "SocketName": "L_maoer_002_jnt",
+          "RelativeLoc": [
+            -9.394435,
+            0.781898,
+            2.220882
+          ],
+          "RelativeRot": [
+            82.68042,
+            71.026764,
+            -21.948164
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormunjia_MotoShow_trail_ad_low_01.NS_Jormunjia_MotoShow_trail_ad_low_01",
+          "SocketName": "M_maowei_a005_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormunjia_MotoShow_trail_ad_low_01.NS_Jormunjia_MotoShow_trail_ad_low_01",
+          "SocketName": "M_maowei_b005_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormunjia_MotoShow_trail_ad_low_01.NS_Jormunjia_MotoShow_trail_ad_low_01",
+          "SocketName": "M_maowei_c005_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormunjia_MotoShow_trail_ad_low_01.NS_Jormunjia_MotoShow_trail_ad_low_01",
+          "SocketName": "M_maowei_d005_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormunjia_MotoShow_fisheye_ad_low_01.NS_Jormunjia_MotoShow_fisheye_ad_low_01",
+          "SocketName": "L_yutou_001_jnt",
+          "RelativeLoc": [
+            -1.576865,
+            -13.494609,
+            16.631485
+          ],
+          "RelativeRot": [
+            180.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormunjia_MotoShow_fisheye_ad_low_01.NS_Jormunjia_MotoShow_fisheye_ad_low_01",
+          "SocketName": "R_yutou_001_jnt",
+          "RelativeLoc": [
+            1.505719,
+            13.746979,
+            -16.560207
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_light_ad_01.NS_Jormunjia_MotoShow_light_ad_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            47.734402,
+            -5.27457,
+            11.896326
+          ],
+          "RelativeRot": [
+            81.294312,
+            -52.287449,
+            -119.928535
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_light_ad_01.NS_Jormunjia_MotoShow_light_ad_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            47.896641,
+            -5.804352,
+            -12.142929
+          ],
+          "RelativeRot": [
+            71.862686,
+            100.112648,
+            32.234127
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Lightleft_ad_04.NS_Jormungia_VehicleShow_Lightleft_ad_04",
+          "SocketName": "R_cemian_jnt",
+          "RelativeLoc": [
+            15.034088,
+            0.709381,
+            -7.24831
+          ],
+          "RelativeRot": [
+            2.802836,
+            -5.981235,
+            -76.790337
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormungia_VehicleShow_Fire_ad_low_01.NS_Jormungia_VehicleShow_Fire_ad_low_01",
+          "SocketName": "R_paiqiguan_003_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormungia_VehicleShow_Fire_ad_low_01.NS_Jormungia_VehicleShow_Fire_ad_low_01",
+          "SocketName": "L_paiqiguan_003_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormungia_VehicleShow_Fireright_ad_low_02.NS_Jormungia_VehicleShow_Fireright_ad_low_02",
+          "SocketName": "R_paiqiguan_003_jnt",
+          "RelativeLoc": [
+            8.13068,
+            -3.295294,
+            -1.048333
+          ],
+          "RelativeRot": [
+            -8.591859,
+            -45.03751,
+            101.307037
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/Ns_Advanced_Low/NS_Jormungia_VehicleShow_Fireleft_ad_low_03.NS_Jormungia_VehicleShow_Fireleft_ad_low_03",
+          "SocketName": "L_paiqiguan_003_jnt",
+          "RelativeLoc": [
+            11.925884,
+            -2.724388,
+            0.320172
+          ],
+          "RelativeRot": [
+            -75.0345,
+            -4.532862,
+            49.885086
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T19/Model/SK_T19_Ctrl.SK_T19_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T19/Model/SK_T19.SK_T19",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Main_01.MI_T19_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Main_02.MI_T19_Main_02",
+        "/Game/SMG/Art/Vehicle/T0X/T19/Model/MI_T19_Tr.MI_T19_Tr"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_03.NS_Jormungia_VehicleShow_Light_ad_03",
+          "SocketName": "body",
+          "RelativeLoc": [
+            22.27,
+            31.825537,
+            17.463444
+          ],
+          "RelativeRot": [
+            180.0,
+            0.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_03.NS_Jormungia_VehicleShow_Light_ad_03",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -22.274008,
+            31.825558,
+            17.463448
+          ],
+          "RelativeRot": [
+            1.4e-05,
+            0.0,
+            -90.630524
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_lunzi_ad_01.NS_Jormunjia_MotoShow_lunzi_ad_01",
+          "SocketName": "front_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_lunzi_ad_01.NS_Jormunjia_MotoShow_lunzi_ad_01",
+          "SocketName": "rear_wheelB",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "L_cemian_jnt",
+          "RelativeLoc": [
+            14.086436,
+            1.701884,
+            7.448299
+          ],
+          "RelativeRot": [
+            -1.496657,
+            -7.094794,
+            -91.914551
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "L_cemian_jnt",
+          "RelativeLoc": [
+            15.225282,
+            2.242589,
+            -0.605894
+          ],
+          "RelativeRot": [
+            -3.617483,
+            -5.701411,
+            -89.835014
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "L_cemian_jnt",
+          "RelativeLoc": [
+            15.397753,
+            2.351258,
+            -8.435449
+          ],
+          "RelativeRot": [
+            -3.959102,
+            -6.867063,
+            -85.357796
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "R_cemian_jnt",
+          "RelativeLoc": [
+            15.533447,
+            1.771271,
+            8.326899
+          ],
+          "RelativeRot": [
+            7.499377,
+            -5.673485,
+            -90.7976
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "R_cemian_jnt",
+          "RelativeLoc": [
+            15.242713,
+            1.936472,
+            0.550736
+          ],
+          "RelativeRot": [
+            4.285998,
+            -5.661716,
+            -88.908791
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_01.NS_Jormungia_VehicleShow_Light_ad_01",
+          "SocketName": "R_cemian_jnt",
+          "RelativeLoc": [
+            14.66503,
+            1.580741,
+            -7.720693
+          ],
+          "RelativeRot": [
+            1.284533,
+            -6.689769,
+            -84.543457
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_02.NS_Jormungia_VehicleShow_Light_ad_02",
+          "SocketName": "R_maoer_002_jnt",
+          "RelativeLoc": [
+            -8.402073,
+            -0.591751,
+            2.479221
+          ],
+          "RelativeRot": [
+            88.046043,
+            19.477524,
+            -68.374619
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Light_ad_02.NS_Jormungia_VehicleShow_Light_ad_02",
+          "SocketName": "L_maoer_002_jnt",
+          "RelativeLoc": [
+            -9.394435,
+            0.781898,
+            2.220882
+          ],
+          "RelativeRot": [
+            82.68042,
+            71.026764,
+            -21.948164
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Lightright_ad_04.NS_Jormungia_VehicleShow_Lightright_ad_04",
+          "SocketName": "L_cemian_jnt",
+          "RelativeLoc": [
+            17.072891,
+            0.888699,
+            -8.591904
+          ],
+          "RelativeRot": [
+            -18.616745,
+            -6.879756,
+            277.394348
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Fireright_ad_02.NS_Jormungia_VehicleShow_Fireright_ad_02",
+          "SocketName": "R_paiqiguan_003_jnt",
+          "RelativeLoc": [
+            8.13068,
+            -3.295294,
+            -1.048333
+          ],
+          "RelativeRot": [
+            -8.591859,
+            -45.03751,
+            101.307037
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Fireleft_ad_03.NS_Jormungia_VehicleShow_Fireleft_ad_03",
+          "SocketName": "L_paiqiguan_003_jnt",
+          "RelativeLoc": [
+            11.925884,
+            -2.724388,
+            0.320172
+          ],
+          "RelativeRot": [
+            -75.0345,
+            -4.532862,
+            49.885086
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_trail_ad_01.NS_Jormunjia_MotoShow_trail_ad_01",
+          "SocketName": "M_maowei_a005_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_trail_ad_01.NS_Jormunjia_MotoShow_trail_ad_01",
+          "SocketName": "M_maowei_b005_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_trail_ad_01.NS_Jormunjia_MotoShow_trail_ad_01",
+          "SocketName": "M_maowei_c005_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_trail_ad_01.NS_Jormunjia_MotoShow_trail_ad_01",
+          "SocketName": "M_maowei_d005_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_fisheye_ad_01.NS_Jormunjia_MotoShow_fisheye_ad_01",
+          "SocketName": "L_yutou_001_jnt",
+          "RelativeLoc": [
+            -1.576865,
+            -13.494609,
+            16.631485
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_fisheye_ad_01.NS_Jormunjia_MotoShow_fisheye_ad_01",
+          "SocketName": "R_yutou_001_jnt",
+          "RelativeLoc": [
+            1.505719,
+            13.746979,
+            -16.560207
+          ],
+          "RelativeRot": [
+            180.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Fire_ad_01.NS_Jormungia_VehicleShow_Fire_ad_01",
+          "SocketName": "R_paiqiguan_003_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Fire_ad_01.NS_Jormungia_VehicleShow_Fire_ad_01",
+          "SocketName": "L_paiqiguan_003_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_VehicleShow_Lightleft_ad_04.NS_Jormungia_VehicleShow_Lightleft_ad_04",
+          "SocketName": "R_cemian_jnt",
+          "RelativeLoc": [
+            15.034088,
+            0.709381,
+            -7.24831
+          ],
+          "RelativeRot": [
+            2.802836,
+            -5.981235,
+            -76.790337
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_light_ad_01.NS_Jormunjia_MotoShow_light_ad_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            47.734402,
+            -5.27457,
+            11.896326
+          ],
+          "RelativeRot": [
+            81.294312,
+            -52.287449,
+            -119.928535
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormunjia_MotoShow_light_ad_01.NS_Jormunjia_MotoShow_light_ad_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            47.896641,
+            -5.804352,
+            -12.142929
+          ],
+          "RelativeRot": [
+            71.862686,
+            100.112648,
+            32.234127
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/NS_Resident/NS_Jormunjia_MotoShow_sparkes_re_03.NS_Jormunjia_MotoShow_sparkes_re_03",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.00061,
+            -83.261658,
+            38.665863
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_MotorShow_fisheye_ad_01.NS_Jormungia_MotorShow_fisheye_ad_01",
+          "SocketName": "L_yutou_001_jnt",
+          "RelativeLoc": [
+            -0.92999,
+            -13.400039,
+            16.462162
+          ],
+          "RelativeRot": [
+            0.0,
+            6e-05,
+            -270.266541
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Jormungia/Ns_Advanced/NS_Jormungia_MotorShow_fisheye_ad_01.NS_Jormungia_MotorShow_fisheye_ad_01",
+          "SocketName": "R_yutou_001_jnt",
+          "RelativeLoc": [
+            0.930008,
+            13.544296,
+            -16.474792
+          ],
+          "RelativeRot": [
+            0.0,
+            4e-06,
+            265.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Lobby/AM_Jormungia_MotorShow_Montage_1.AM_Jormungia_MotorShow_Montage_1"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Lobby/AM_Jormungia_MotorShow_Montage_2.AM_Jormungia_MotorShow_Montage_2"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Jormungia/Animation/Lobby/AM_Jormungia_Lobby_MotorShow_SpecialIdle.AM_Jormungia_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Jormungia.SFX_System_Character_Jormungia"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -40.0,
+    24.0,
+    2.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Jormungia.T_Dynamic_Motor_Jormungia",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Jormungia.T_Dynamic_GachaMotor_S_Jormungia"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -60.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -30.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Jormaungia_All_Attack_Vfx.LS_Jormaungia_All_Attack_Vfx"
+}

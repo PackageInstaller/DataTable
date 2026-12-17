@@ -1,0 +1,476 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "575852509",
+        "@GUID": "{0A99859B-8818-42DD-A301-3695D9FED489}",
+        "@Language": "SFX",
+        "@Hash": "1201903677",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\BNK_VO_Dating_ADD001_Ending",
+        "ShortName": "BNK_VO_Dating_ADD001_Ending",
+        "Path": "BNK_VO_Dating_ADD001_Ending.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3220702846",
+              "@Name": "Play_VO_Dating_ADD001_Ending_001_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_001_ADD",
+              "@GUID": "{5141701E-2359-441E-8772-CAFC0F9C514C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "302995609",
+              "@Name": "Play_VO_Dating_ADD001_Ending_002_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_002_ADD",
+              "@GUID": "{105E1F80-D6F1-4272-A5DB-2F281E3DBF9F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3732359832",
+              "@Name": "Play_VO_Dating_ADD001_Ending_003_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_003_ADD",
+              "@GUID": "{553C79AC-1E9C-487D-B76D-8AC6D7A4F863}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "825098747",
+              "@Name": "Play_VO_Dating_ADD001_Ending_004_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_004_ADD",
+              "@GUID": "{37E7C266-02BB-4540-A240-CB72628DCC00}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1750186914",
+              "@Name": "Play_VO_Dating_ADD001_Ending_005_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_005_ADD",
+              "@GUID": "{08173159-E495-4BD7-BC0A-A88DE4F7F896}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "863377549",
+              "@Name": "Play_VO_Dating_ADD001_Ending_006_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_006_ADD",
+              "@GUID": "{407A23C9-D196-463D-A921-DEBD828C452F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2921496908",
+              "@Name": "Play_VO_Dating_ADD001_Ending_007_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_007_ADD",
+              "@GUID": "{1978DCF5-65F3-427B-B294-97F8084529FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3320735599",
+              "@Name": "Play_VO_Dating_ADD001_Ending_008_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_008_ADD",
+              "@GUID": "{96F0894A-6EEE-45DD-A83C-FE9E79A791D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1207662662",
+              "@Name": "Play_VO_Dating_ADD001_Ending_009_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_009_ADD",
+              "@GUID": "{4283E591-745E-415F-882E-FA98C7C480D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "133008840",
+              "@Name": "Play_VO_Dating_ADD001_Ending_010_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_010_ADD",
+              "@GUID": "{A4D84599-8AD2-49F7-9CBA-3DA6E1F283D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3454070153",
+              "@Name": "Play_VO_Dating_ADD001_Ending_011_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_011_ADD",
+              "@GUID": "{EBFD8B98-75A4-4FD2-B410-66ED0C717F63}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "45809070",
+              "@Name": "Play_VO_Dating_ADD001_Ending_012_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_012_ADD",
+              "@GUID": "{FBBD7ED7-035C-4F5C-A1C7-2F702ACA23ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2148436119",
+              "@Name": "Play_VO_Dating_ADD001_Ending_013_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_013_ADD",
+              "@GUID": "{F976E10D-044E-460E-ADB1-26CDF0B4BE91}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3094679932",
+              "@Name": "Play_VO_Dating_ADD001_Ending_014_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_014_ADD",
+              "@GUID": "{6A38E894-289D-46D9-8734-C3392BE2C1E1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1993897021",
+              "@Name": "Play_VO_Dating_ADD001_Ending_015_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_015_ADD",
+              "@GUID": "{581C6854-74FB-4189-A5CA-FE25C98D55F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "606191058",
+              "@Name": "Play_VO_Dating_ADD001_Ending_016_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_016_ADD",
+              "@GUID": "{C2EFDCDE-F113-4D14-9603-6F83021315ED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1606015019",
+              "@Name": "Play_VO_Dating_ADD001_Ending_017_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_017_ADD",
+              "@GUID": "{447501E2-6D84-4508-842C-76729FBD1836}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2552258576",
+              "@Name": "Play_VO_Dating_ADD001_Ending_018_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_018_ADD",
+              "@GUID": "{E5A0198A-9688-4930-AEC7-ADB0F7F3E8BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "494139473",
+              "@Name": "Play_VO_Dating_ADD001_Ending_019_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_019_ADD",
+              "@GUID": "{932D37C9-AA1B-4AC1-854B-6AF78E57DC3A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "813949201",
+              "@Name": "Play_VO_Dating_ADD001_Ending_020_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_020_ADD",
+              "@GUID": "{330A8C48-1BEC-4037-9A44-689D1413BCAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2830491856",
+              "@Name": "Play_VO_Dating_ADD001_Ending_021_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_021_ADD",
+              "@GUID": "{D19677B5-B43B-4F09-93D7-AF5D1E95C98D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1114858719",
+              "@Name": "Play_VO_Dating_ADD001_Ending_022_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_022_ADD",
+              "@GUID": "{23FECC73-B9AB-44EF-9986-47B17351A020}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3604779510",
+              "@Name": "Play_VO_Dating_ADD001_Ending_023_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_023_ADD",
+              "@GUID": "{6082741D-5E20-4322-B9CC-3459FA51D51A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3086277",
+              "@Name": "Play_VO_Dating_ADD001_Ending_024_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_024_ADD",
+              "@GUID": "{E829CF7B-719B-4511-9A86-A1C57B374892}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "987437892",
+              "@Name": "Play_VO_Dating_ADD001_Ending_025_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_025_ADD",
+              "@GUID": "{82A1CC74-61DD-4464-B8EB-4FECB43A3D45}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "911594867",
+              "@Name": "Play_VO_Dating_ADD001_Ending_026_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_026_ADD",
+              "@GUID": "{4AD030C8-451D-4CC0-B2CF-C11CC2C00967}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2793813210",
+              "@Name": "Play_VO_Dating_ADD001_Ending_027_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_027_ADD",
+              "@GUID": "{D9AC911B-42A2-479C-A2BB-BEE55CED1C0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3732200265",
+              "@Name": "Play_VO_Dating_ADD001_Ending_028_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_028_ADD",
+              "@GUID": "{5401D7C5-EB1E-4CBF-B576-053AE0E4ECCE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "411241864",
+              "@Name": "Play_VO_Dating_ADD001_Ending_029_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_029_ADD",
+              "@GUID": "{C6945413-EDAB-4782-AF2D-B0978A7F0636}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "116961674",
+              "@Name": "Play_VO_Dating_ADD001_Ending_030_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_030_ADD",
+              "@GUID": "{4E9F1C5F-0E58-4F58-8B56-007DF5A72B0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3476498275",
+              "@Name": "Play_VO_Dating_ADD001_Ending_031_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_031_ADD",
+              "@GUID": "{5711C4FE-3A10-437A-A92D-14A52BF7FAA7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "214607348",
+              "@Name": "Play_VO_Dating_ADD001_Ending_032_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_032_ADD",
+              "@GUID": "{B7143B45-A4D9-4A4E-B57C-0A1EFF09882E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1504667893",
+              "@Name": "Play_VO_Dating_ADD001_Ending_033_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_033_ADD",
+              "@GUID": "{E9C7A6AD-70DD-4669-B224-A641433F7569}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1450258150",
+              "@Name": "Play_VO_Dating_ADD001_Ending_034_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_ADD001_Ending\\Play_VO_Dating_ADD001_Ending_034_ADD",
+              "@GUID": "{CF1C19D8-811D-4B06-AFBC-13197D2B4D2D}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2727890559",
+              "@Name": "VO_Dating_ADD001_Ending_001_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_001_ADD\\VO_Dating_ADD001_Ending_001_ADD",
+              "@GUID": "{3C019DFF-D363-4A0D-99AA-830B4DE6F892}"
+            },
+            {
+              "@Id": "148453232",
+              "@Name": "VO_Dating_ADD001_Ending_002_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_002_ADD\\VO_Dating_ADD001_Ending_002_ADD",
+              "@GUID": "{6C1F0D2E-3962-4826-ACCE-0B9C182E1B3D}"
+            },
+            {
+              "@Id": "2385404337",
+              "@Name": "VO_Dating_ADD001_Ending_003_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_003_ADD\\VO_Dating_ADD001_Ending_003_ADD",
+              "@GUID": "{904AF153-F390-4174-9FE6-D9326D5B9EE0}"
+            },
+            {
+              "@Id": "2471590138",
+              "@Name": "VO_Dating_ADD001_Ending_004_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_004_ADD\\VO_Dating_ADD001_Ending_004_ADD",
+              "@GUID": "{0E662FCD-9664-4CD3-8A2B-4AA835A4C648}"
+            },
+            {
+              "@Id": "547691667",
+              "@Name": "VO_Dating_ADD001_Ending_005_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_005_ADD\\VO_Dating_ADD001_Ending_005_ADD",
+              "@GUID": "{189A79EA-B9C0-4A14-B468-422B956AC591}"
+            },
+            {
+              "@Id": "2558789860",
+              "@Name": "VO_Dating_ADD001_Ending_006_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_006_ADD\\VO_Dating_ADD001_Ending_006_ADD",
+              "@GUID": "{0AB12F6D-2207-4C01-8270-1A4CB6B9B135}"
+            },
+            {
+              "@Id": "1616014949",
+              "@Name": "VO_Dating_ADD001_Ending_007_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_007_ADD\\VO_Dating_ADD001_Ending_007_ADD",
+              "@GUID": "{30743707-1BA8-4EDB-AFD7-2BC214C85393}"
+            },
+            {
+              "@Id": "1512513294",
+              "@Name": "VO_Dating_ADD001_Ending_008_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_008_ADD\\VO_Dating_ADD001_Ending_008_ADD",
+              "@GUID": "{824467A4-68EF-4021-B61B-3E342ED8CCC2}"
+            },
+            {
+              "@Id": "3615140599",
+              "@Name": "VO_Dating_ADD001_Ending_009_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_009_ADD\\VO_Dating_ADD001_Ending_009_ADD",
+              "@GUID": "{B98EF55E-E1C6-46BE-8E04-AB16C6628F40}"
+            },
+            {
+              "@Id": "65341677",
+              "@Name": "VO_Dating_ADD001_Ending_010_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_010_ADD\\VO_Dating_ADD001_Ending_010_ADD",
+              "@GUID": "{CB15A894-F18C-4CC9-B01E-99D83B6ACDAD}"
+            },
+            {
+              "@Id": "2081780908",
+              "@Name": "VO_Dating_ADD001_Ending_011_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_011_ADD\\VO_Dating_ADD001_Ending_011_ADD",
+              "@GUID": "{65D46257-2CF7-4E91-A5A7-B425D1132395}"
+            },
+            {
+              "@Id": "4280350043",
+              "@Name": "VO_Dating_ADD001_Ending_012_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_012_ADD\\VO_Dating_ADD001_Ending_012_ADD",
+              "@GUID": "{9B14BE1C-868A-4078-BF12-CC0F13737E22}"
+            },
+            {
+              "@Id": "2845725826",
+              "@Name": "VO_Dating_ADD001_Ending_013_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_013_ADD\\VO_Dating_ADD001_Ending_013_ADD",
+              "@GUID": "{C743826F-FE9F-43BC-9B20-7E24F3B481BC}"
+            },
+            {
+              "@Id": "1822992249",
+              "@Name": "VO_Dating_ADD001_Ending_014_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_014_ADD\\VO_Dating_ADD001_Ending_014_ADD",
+              "@GUID": "{1E1F3604-B337-44CD-8C1C-1119AA76C1B0}"
+            },
+            {
+              "@Id": "2892747256",
+              "@Name": "VO_Dating_ADD001_Ending_015_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_015_ADD\\VO_Dating_ADD001_Ending_015_ADD",
+              "@GUID": "{B42B8C90-A769-4E08-8AC3-82D740735984}"
+            },
+            {
+              "@Id": "1177114055",
+              "@Name": "VO_Dating_ADD001_Ending_016_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_016_ADD\\VO_Dating_ADD001_Ending_016_ADD",
+              "@GUID": "{54DE148A-0CDF-46F9-992F-4EC1D6F8EEBF}"
+            },
+            {
+              "@Id": "445731934",
+              "@Name": "VO_Dating_ADD001_Ending_017_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_017_ADD\\VO_Dating_ADD001_Ending_017_ADD",
+              "@GUID": "{0C66692C-99F5-4FC5-BDB7-8749428BDAF2}"
+            },
+            {
+              "@Id": "2357611317",
+              "@Name": "VO_Dating_ADD001_Ending_018_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_018_ADD\\VO_Dating_ADD001_Ending_018_ADD",
+              "@GUID": "{ABC30670-508E-433C-97E7-61B7F6D730A2}"
+            },
+            {
+              "@Id": "1492111412",
+              "@Name": "VO_Dating_ADD001_Ending_019_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_019_ADD\\VO_Dating_ADD001_Ending_019_ADD",
+              "@GUID": "{14CEBB0F-465A-43FD-B1E0-3F39B677DAD1}"
+            },
+            {
+              "@Id": "588000324",
+              "@Name": "VO_Dating_ADD001_Ending_020_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_020_ADD\\VO_Dating_ADD001_Ending_020_ADD",
+              "@GUID": "{B6C26D8A-08DD-4F5F-82F6-5AD6CA6D28DD}"
+            },
+            {
+              "@Id": "3898616005",
+              "@Name": "VO_Dating_ADD001_Ending_021_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_021_ADD\\VO_Dating_ADD001_Ending_021_ADD",
+              "@GUID": "{94BF0873-5269-435E-A656-B6566B06984F}"
+            },
+            {
+              "@Id": "2394375642",
+              "@Name": "VO_Dating_ADD001_Ending_022_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_022_ADD\\VO_Dating_ADD001_Ending_022_ADD",
+              "@GUID": "{235C2F20-D9DC-419F-B7EF-1AC5461C2B7D}"
+            },
+            {
+              "@Id": "512157299",
+              "@Name": "VO_Dating_ADD001_Ending_023_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_023_ADD\\VO_Dating_ADD001_Ending_023_ADD",
+              "@GUID": "{15AD95E8-3E21-461F-99E0-82093708F12E}"
+            },
+            {
+              "@Id": "2431054288",
+              "@Name": "VO_Dating_ADD001_Ending_024_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_024_ADD\\VO_Dating_ADD001_Ending_024_ADD",
+              "@GUID": "{8C484B15-70E5-4AC7-9411-830B2F11F847}"
+            },
+            {
+              "@Id": "414511633",
+              "@Name": "VO_Dating_ADD001_Ending_025_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_025_ADD\\VO_Dating_ADD001_Ending_025_ADD",
+              "@GUID": "{A66368C8-7166-46DB-B4D8-FD5B5932B64E}"
+            },
+            {
+              "@Id": "3205341942",
+              "@Name": "VO_Dating_ADD001_Ending_026_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_026_ADD\\VO_Dating_ADD001_Ending_026_ADD",
+              "@GUID": "{A766D6D1-4A85-44DA-8F50-754309256A57}"
+            },
+            {
+              "@Id": "715421151",
+              "@Name": "VO_Dating_ADD001_Ending_027_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_027_ADD\\VO_Dating_ADD001_Ending_027_ADD",
+              "@GUID": "{DBD3A8B4-E2AC-4F1B-A8D9-94A48B198668}"
+            },
+            {
+              "@Id": "2549017916",
+              "@Name": "VO_Dating_ADD001_Ending_028_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_028_ADD\\VO_Dating_ADD001_Ending_028_ADD",
+              "@GUID": "{E607F483-5A50-485D-B5E5-9848F96FF7EB}"
+            },
+            {
+              "@Id": "1489708797",
+              "@Name": "VO_Dating_ADD001_Ending_029_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_029_ADD\\VO_Dating_ADD001_Ending_029_ADD",
+              "@GUID": "{F69CFD80-7495-4CB5-8AC4-83239FC88FA0}"
+            },
+            {
+              "@Id": "2688240771",
+              "@Name": "VO_Dating_ADD001_Ending_030_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_030_ADD\\VO_Dating_ADD001_Ending_030_ADD",
+              "@GUID": "{D0CFD498-039A-4133-BB54-46818013E348}"
+            },
+            {
+              "@Id": "1729993514",
+              "@Name": "VO_Dating_ADD001_Ending_031_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_031_ADD\\VO_Dating_ADD001_Ending_031_ADD",
+              "@GUID": "{EB397170-4918-46DB-B9E4-55BD103E4908}"
+            },
+            {
+              "@Id": "3076122773",
+              "@Name": "VO_Dating_ADD001_Ending_032_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_032_ADD\\VO_Dating_ADD001_Ending_032_ADD",
+              "@GUID": "{F636E9F0-FF1C-45BD-8EB1-8ECADE197EAD}"
+            },
+            {
+              "@Id": "4187351316",
+              "@Name": "VO_Dating_ADD001_Ending_033_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_033_ADD\\VO_Dating_ADD001_Ending_033_ADD",
+              "@GUID": "{4D171C74-AA4A-4B6B-8CC1-57399ED1152C}"
+            },
+            {
+              "@Id": "3241107759",
+              "@Name": "VO_Dating_ADD001_Ending_034_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending\\VO_Dating_ADD001_Ending_034_ADD\\VO_Dating_ADD001_Ending_034_ADD",
+              "@GUID": "{360169EA-4AA3-4F20-A1FF-19090406D187}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

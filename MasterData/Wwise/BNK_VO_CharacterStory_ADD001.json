@@ -1,0 +1,801 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2438973766",
+        "@GUID": "{536A7966-C45F-4264-B7B9-A0CA890CA773}",
+        "@Language": "SFX",
+        "@Hash": "3574412461",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\BNK_VO_CharacterStory_ADD001",
+        "ShortName": "BNK_VO_CharacterStory_ADD001",
+        "Path": "BNK_VO_CharacterStory_ADD001.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1660541903",
+              "@Name": "Play_VO_CharacterStory_ADD001_001_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_001_ADD",
+              "@GUID": "{C1AB3F9D-FFA8-4AD1-8261-1B5343948C34}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2951717568",
+              "@Name": "Play_VO_CharacterStory_ADD001_002_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_002_ADD",
+              "@GUID": "{04897002-B2FF-4B26-9834-AAA60CF1F6FE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4241778113",
+              "@Name": "Play_VO_CharacterStory_ADD001_003_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_003_ADD",
+              "@GUID": "{5F45C1D1-A9F7-4AEE-A9D8-19F90AC63239}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2043209034",
+              "@Name": "Play_VO_CharacterStory_ADD001_004_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_004_ADD",
+              "@GUID": "{39ECA9F6-E5C5-405F-8A20-B16772F86D78}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1107778083",
+              "@Name": "Play_VO_CharacterStory_ADD001_005_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_005_ADD",
+              "@GUID": "{B24C6B3B-1A36-40A0-97DF-64965979E253}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2565311924",
+              "@Name": "Play_VO_CharacterStory_ADD001_006_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_006_ADD",
+              "@GUID": "{971CECBD-19EA-4281-A93F-4A6CC6DBF105}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3430811829",
+              "@Name": "Play_VO_CharacterStory_ADD001_007_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_007_ADD",
+              "@GUID": "{93D9B4B5-C331-4A80-AC2A-0E48B111064A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1518932446",
+              "@Name": "Play_VO_CharacterStory_ADD001_008_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_008_ADD",
+              "@GUID": "{A3486241-DC1C-490F-A676-2223D6551A67}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2250314567",
+              "@Name": "Play_VO_CharacterStory_ADD001_009_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_009_ADD",
+              "@GUID": "{1A4CA500-71F3-4554-815D-C4EBDC0346D8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4239850941",
+              "@Name": "Play_VO_CharacterStory_ADD001_010_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_010_ADD",
+              "@GUID": "{BD855B87-8162-47E7-A24E-6F07EDAA9898}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1045666556",
+              "@Name": "Play_VO_CharacterStory_ADD001_011_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_011_ADD",
+              "@GUID": "{7DFA888A-8B8D-40FF-ABDF-5ED4EDF2B585}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3851968939",
+              "@Name": "Play_VO_CharacterStory_ADD001_012_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_012_ADD",
+              "@GUID": "{17DF7251-2F6C-4E7A-B4B7-216E05B791B6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2852144978",
+              "@Name": "Play_VO_CharacterStory_ADD001_013_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_013_ADD",
+              "@GUID": "{415B21ED-84CD-4483-B380-1CFC907309E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1405056777",
+              "@Name": "Play_VO_CharacterStory_ADD001_014_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_014_ADD",
+              "@GUID": "{975E1C9D-3351-45B1-9E66-152C2B007F9C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2378962760",
+              "@Name": "Play_VO_CharacterStory_ADD001_015_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_015_ADD",
+              "@GUID": "{18F1489A-1A79-47B6-8E82-D9427709FC0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "99422743",
+              "@Name": "Play_VO_CharacterStory_ADD001_016_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_016_ADD",
+              "@GUID": "{376412E8-4173-409E-8D45-E18A1E9C2765}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2291762990",
+              "@Name": "Play_VO_CharacterStory_ADD001_017_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_017_ADD",
+              "@GUID": "{07781789-7CB4-4E66-9633-31D44917CE81}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2353687685",
+              "@Name": "Play_VO_CharacterStory_ADD001_018_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_018_ADD",
+              "@GUID": "{31D93D1F-BC55-43A6-BE02-9D05E5A06215}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3338039300",
+              "@Name": "Play_VO_CharacterStory_ADD001_019_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_019_ADD",
+              "@GUID": "{E500DA28-7BB2-498B-A398-9E31BB7A61DC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "965584532",
+              "@Name": "Play_VO_CharacterStory_ADD001_020_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_020_ADD",
+              "@GUID": "{5A80137D-F96A-4C77-B002-D8B973AB60E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4149323285",
+              "@Name": "Play_VO_CharacterStory_ADD001_021_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_021_ADD",
+              "@GUID": "{4E28FA00-D0D2-43A1-AB82-3722500C292A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2803194026",
+              "@Name": "Play_VO_CharacterStory_ADD001_022_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_022_ADD",
+              "@GUID": "{F0700869-F459-468A-BE41-A4823A2E654E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3761441283",
+              "@Name": "Play_VO_CharacterStory_ADD001_023_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_023_ADD",
+              "@GUID": "{B46CB509-4223-4CDB-BAE0-E8DAC9DB1571}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1310413472",
+              "@Name": "Play_VO_CharacterStory_ADD001_024_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_024_ADD",
+              "@GUID": "{9BB92E4A-6CE5-4CD9-98C0-C0728B6DBBC5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "240761633",
+              "@Name": "Play_VO_CharacterStory_ADD001_025_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_025_ADD",
+              "@GUID": "{897431DE-C1DB-4FB5-865A-7680BFF73985}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2201235334",
+              "@Name": "Play_VO_CharacterStory_ADD001_026_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_026_ADD",
+              "@GUID": "{A9A1CDEA-CE18-48CD-B7AB-A9431EBA3ACF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "19340975",
+              "@Name": "Play_VO_CharacterStory_ADD001_027_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_027_ADD",
+              "@GUID": "{F2AC2E37-7D97-4D5F-A50B-9D1B2DA7289E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3915069580",
+              "@Name": "Play_VO_CharacterStory_ADD001_028_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_028_ADD",
+              "@GUID": "{88D64303-E1D3-4111-85AC-BB62823BD7C6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1856950477",
+              "@Name": "Play_VO_CharacterStory_ADD001_029_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_029_ADD",
+              "@GUID": "{8694FDA6-508F-43DC-8E3F-37D7C7E18A6B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1620892179",
+              "@Name": "Play_VO_CharacterStory_ADD001_030_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_030_ADD",
+              "@GUID": "{73697346-8BDA-4ACA-881E-95F43099A7BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3544790650",
+              "@Name": "Play_VO_CharacterStory_ADD001_031_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_031_ADD",
+              "@GUID": "{6AD5AC04-F14F-47E3-93E1-47A8AA7295BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2689215461",
+              "@Name": "Play_VO_CharacterStory_ADD001_032_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_032_ADD",
+              "@GUID": "{5DF6CE9F-6BA5-444C-BE5D-3B7CC4A11F9E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3631990372",
+              "@Name": "Play_VO_CharacterStory_ADD001_033_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_033_ADD",
+              "@GUID": "{909E6DAA-DE33-4AA1-A27D-54BEE9A50580}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3801091071",
+              "@Name": "Play_VO_CharacterStory_ADD001_034_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_034_ADD",
+              "@GUID": "{EE4E571A-FF98-49B6-9355-A0A9E4F5318D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3931196054",
+              "@Name": "Play_VO_CharacterStory_ADD001_035_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_035_ADD",
+              "@GUID": "{D78EA4DF-40D2-430F-B22B-455B4E467D30}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3458604849",
+              "@Name": "Play_VO_CharacterStory_ADD001_036_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_036_ADD",
+              "@GUID": "{F0B38F47-BF96-4044-B884-74F442C085C7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1221653744",
+              "@Name": "Play_VO_CharacterStory_ADD001_037_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_037_ADD",
+              "@GUID": "{71D57001-072D-4CAD-89A4-EFCC3A3BCE81}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "275409931",
+              "@Name": "Play_VO_CharacterStory_ADD001_038_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_038_ADD",
+              "@GUID": "{504665A2-71E6-47A2-B1A1-90AE7570E3CE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1252417586",
+              "@Name": "Play_VO_CharacterStory_ADD001_039_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_039_ADD",
+              "@GUID": "{BCCFF39D-292D-421F-956E-21B5DE20EC42}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "744799834",
+              "@Name": "Play_VO_CharacterStory_ADD001_040_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_040_ADD",
+              "@GUID": "{FE5AA959-98DD-47FC-9AD7-254F7F5E0F98}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3157548787",
+              "@Name": "Play_VO_CharacterStory_ADD001_041_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_041_ADD",
+              "@GUID": "{1369FEB2-0FBF-48C4-B65F-5AC50234817D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3233391812",
+              "@Name": "Play_VO_CharacterStory_ADD001_042_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_042_ADD",
+              "@GUID": "{2A735BE6-CBFF-41AB-9AF1-3F2C0935BA95}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2249040197",
+              "@Name": "Play_VO_CharacterStory_ADD001_043_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_043_ADD",
+              "@GUID": "{9C04AEF0-63E0-471E-A950-191D8D9527A7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1555766134",
+              "@Name": "Play_VO_CharacterStory_ADD001_044_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_044_ADD",
+              "@GUID": "{EA1089F6-0300-476B-9AFB-D18E71A9D714}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2077686946",
+              "@Name": "Play_VO_CharacterStory_ADD001_045_UC",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_045_UC",
+              "@GUID": "{42316D60-3508-4853-B508-ED17A3EF0AD0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "801258743",
+              "@Name": "Play_VO_CharacterStory_ADD001_046_UC",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_046_UC",
+              "@GUID": "{330CB801-E3FF-4100-8093-C8B6350C404D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3059903121",
+              "@Name": "Play_VO_CharacterStory_ADD001_047_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_047_ADD",
+              "@GUID": "{8AB00B65-1C74-417D-AE5E-5706AC50564D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2987328849",
+              "@Name": "Play_VO_CharacterStory_ADD001_048_UC",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_048_UC",
+              "@GUID": "{14DC6D50-895E-4221-BD33-1276AB504DDF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1429699433",
+              "@Name": "Play_VO_CharacterStory_ADD001_050_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_050_Siro",
+              "@GUID": "{F9E88A81-9F04-415E-A48F-47352CC89C0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1040025706",
+              "@Name": "Play_VO_CharacterStory_ADD001_051_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_051_Siro",
+              "@GUID": "{BCB3E132-398E-4F61-B024-B8B863B56708}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2539047862",
+              "@Name": "Play_VO_CharacterStory_ADD001_052_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_052_Nana",
+              "@GUID": "{D75C97D9-F879-4061-8154-9275199290B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1203589621",
+              "@Name": "Play_VO_CharacterStory_ADD001_053_UC",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_053_UC",
+              "@GUID": "{3A27B001-E839-4E77-B9F9-5DC19BBED880}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "590734320",
+              "@Name": "Play_VO_CharacterStory_ADD001_054_UC",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_054_UC",
+              "@GUID": "{4F198CC1-079E-4017-9D10-C38C02F49DE7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2537775508",
+              "@Name": "Play_VO_CharacterStory_ADD001_055_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_055_ADD",
+              "@GUID": "{45A6DFBD-804F-4780-A164-A883ED9FA882}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1038664963",
+              "@Name": "Play_VO_CharacterStory_ADD001_056_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_056_ADD",
+              "@GUID": "{EF8EB127-3603-4A04-BF4A-91FA7EB6DE8C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "80417706",
+              "@Name": "Play_VO_CharacterStory_ADD001_057_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_057_ADD",
+              "@GUID": "{76A7442F-8556-4AB8-B7DD-65BED01FFEA1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2827182809",
+              "@Name": "Play_VO_CharacterStory_ADD001_058_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_058_ADD",
+              "@GUID": "{615B0F2A-A261-4CC3-9ACC-D86914B142D4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1537122264",
+              "@Name": "Play_VO_CharacterStory_ADD001_059_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_059_ADD",
+              "@GUID": "{BE3FB37F-5220-4AF2-B670-FF999EF29721}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1683346456",
+              "@Name": "Play_VO_CharacterStory_ADD001_060_ADD",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_ADD001\\Play_VO_CharacterStory_ADD001_060_ADD",
+              "@GUID": "{F95BD113-D1F3-4507-A6A2-4260BBD83593}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "579881232",
+              "@Name": "VO_CharacterStory_ADD001_001_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_001_ADD\\VO_CharacterStory_ADD001_001_ADD",
+              "@GUID": "{48755C59-1203-4F14-BF6C-7D30C0895A04}"
+            },
+            {
+              "@Id": "3542199327",
+              "@Name": "VO_CharacterStory_ADD001_002_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_002_ADD\\VO_CharacterStory_ADD001_002_ADD",
+              "@GUID": "{9DEC9300-B1EE-4245-9EE8-67D1D4F338A8}"
+            },
+            {
+              "@Id": "1354168886",
+              "@Name": "VO_CharacterStory_ADD001_003_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_003_ADD\\VO_CharacterStory_ADD001_003_ADD",
+              "@GUID": "{C9488FFB-7163-4B8A-8D29-6064052D9BAF}"
+            },
+            {
+              "@Id": "2430323717",
+              "@Name": "VO_CharacterStory_ADD001_004_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_004_ADD\\VO_CharacterStory_ADD001_004_ADD",
+              "@GUID": "{2F105AB3-7615-4760-9B45-54920EF6D42A}"
+            },
+            {
+              "@Id": "3414675332",
+              "@Name": "VO_CharacterStory_ADD001_005_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_005_ADD\\VO_CharacterStory_ADD001_005_ADD",
+              "@GUID": "{92BD821C-2CE7-4BCB-B259-54433948C8F9}"
+            },
+            {
+              "@Id": "3338832307",
+              "@Name": "VO_CharacterStory_ADD001_006_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_006_ADD\\VO_CharacterStory_ADD001_006_ADD",
+              "@GUID": "{B6B40D78-5845-439F-BDF7-F2685081EF10}"
+            },
+            {
+              "@Id": "967763226",
+              "@Name": "VO_CharacterStory_ADD001_007_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_007_ADD\\VO_CharacterStory_ADD001_007_ADD",
+              "@GUID": "{248FF864-EB3D-495F-9640-2E782D94A3E0}"
+            },
+            {
+              "@Id": "1481692809",
+              "@Name": "VO_CharacterStory_ADD001_008_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_008_ADD\\VO_CharacterStory_ADD001_008_ADD",
+              "@GUID": "{7B65983F-674F-4EEC-9F35-204CF77335CF}"
+            },
+            {
+              "@Id": "2455598792",
+              "@Name": "VO_CharacterStory_ADD001_009_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_009_ADD\\VO_CharacterStory_ADD001_009_ADD",
+              "@GUID": "{88296772-2529-4B7F-B7BA-71D9C0C45E7C}"
+            },
+            {
+              "@Id": "2119845066",
+              "@Name": "VO_CharacterStory_ADD001_010_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_010_ADD\\VO_CharacterStory_ADD001_010_ADD",
+              "@GUID": "{B36E9CEE-CCD5-42DA-A809-4504C3D429AA}"
+            },
+            {
+              "@Id": "1184414115",
+              "@Name": "VO_CharacterStory_ADD001_011_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_011_ADD\\VO_CharacterStory_ADD001_011_ADD",
+              "@GUID": "{536C78B1-BA5A-448D-A3AB-4C8E8BC6C7A2}"
+            },
+            {
+              "@Id": "2641947956",
+              "@Name": "VO_CharacterStory_ADD001_012_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_012_ADD\\VO_CharacterStory_ADD001_012_ADD",
+              "@GUID": "{A922F074-E10D-4C73-820E-EB00BF18BBD9}"
+            },
+            {
+              "@Id": "3507447861",
+              "@Name": "VO_CharacterStory_ADD001_013_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_013_ADD\\VO_CharacterStory_ADD001_013_ADD",
+              "@GUID": "{A382D2B5-DE86-45BD-BF99-546B17031B30}"
+            },
+            {
+              "@Id": "3919175462",
+              "@Name": "VO_CharacterStory_ADD001_014_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_014_ADD\\VO_CharacterStory_ADD001_014_ADD",
+              "@GUID": "{B60FDAE9-A560-456D-8808-1D9778BB720F}"
+            },
+            {
+              "@Id": "1737177935",
+              "@Name": "VO_CharacterStory_ADD001_015_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_015_ADD\\VO_CharacterStory_ADD001_015_ADD",
+              "@GUID": "{90E46F7A-DDD4-41B6-BFD2-7B39FCC16B07}"
+            },
+            {
+              "@Id": "3028353600",
+              "@Name": "VO_CharacterStory_ADD001_016_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_016_ADD\\VO_CharacterStory_ADD001_016_ADD",
+              "@GUID": "{2082901C-2EC4-447D-A01E-2E36D0231A76}"
+            },
+            {
+              "@Id": "23446849",
+              "@Name": "VO_CharacterStory_ADD001_017_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_017_ADD\\VO_CharacterStory_ADD001_017_ADD",
+              "@GUID": "{E11F7563-476D-40D3-A9F7-EC5FA5AA3E83}"
+            },
+            {
+              "@Id": "3995562370",
+              "@Name": "VO_CharacterStory_ADD001_018_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_018_ADD\\VO_CharacterStory_ADD001_018_ADD",
+              "@GUID": "{F29195AA-9CEE-43B9-BC7E-ECA7A6B49EE3}"
+            },
+            {
+              "@Id": "1135219291",
+              "@Name": "VO_CharacterStory_ADD001_019_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_019_ADD\\VO_CharacterStory_ADD001_019_ADD",
+              "@GUID": "{812CDCC4-B369-4CF0-A581-8F5AC0711BEE}"
+            },
+            {
+              "@Id": "149100199",
+              "@Name": "VO_CharacterStory_ADD001_020_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_020_ADD\\VO_CharacterStory_ADD001_020_ADD",
+              "@GUID": "{2F34120A-D7A6-4CA0-A127-E1E17B3539B7}"
+            },
+            {
+              "@Id": "1353076158",
+              "@Name": "VO_CharacterStory_ADD001_021_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_021_ADD\\VO_CharacterStory_ADD001_021_ADD",
+              "@GUID": "{D4FB133B-DCA0-4189-9B0D-F5E48C028BB6}"
+            },
+            {
+              "@Id": "2730336473",
+              "@Name": "VO_CharacterStory_ADD001_022_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_022_ADD\\VO_CharacterStory_ADD001_022_ADD",
+              "@GUID": "{114D8867-9376-466D-A8FA-8986200CB48E}"
+            },
+            {
+              "@Id": "1440275928",
+              "@Name": "VO_CharacterStory_ADD001_023_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_023_ADD\\VO_CharacterStory_ADD001_023_ADD",
+              "@GUID": "{31217B12-B8FE-4AE0-933F-7CB19C476FC8}"
+            },
+            {
+              "@Id": "2827878715",
+              "@Name": "VO_CharacterStory_ADD001_024_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_024_ADD\\VO_CharacterStory_ADD001_024_ADD",
+              "@GUID": "{4D30B4A9-C482-494D-A643-F85C0B293CEE}"
+            },
+            {
+              "@Id": "3794543842",
+              "@Name": "VO_CharacterStory_ADD001_025_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_025_ADD\\VO_CharacterStory_ADD001_025_ADD",
+              "@GUID": "{2EF44B8C-1ED0-4B66-B0A9-49A65F3E1833}"
+            },
+            {
+              "@Id": "3332295117",
+              "@Name": "VO_CharacterStory_ADD001_026_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_026_ADD\\VO_CharacterStory_ADD001_026_ADD",
+              "@GUID": "{02518EC4-89BB-42B2-98A3-1BC11C5AA934}"
+            },
+            {
+              "@Id": "1095446924",
+              "@Name": "VO_CharacterStory_ADD001_027_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_027_ADD\\VO_CharacterStory_ADD001_027_ADD",
+              "@GUID": "{7090E13A-3940-4499-B1B2-8D7951AF84F8}"
+            },
+            {
+              "@Id": "1494685615",
+              "@Name": "VO_CharacterStory_ADD001_028_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_028_ADD\\VO_CharacterStory_ADD001_028_ADD",
+              "@GUID": "{47A6D035-F83B-44C3-AB1F-C842F3D58E91}"
+            },
+            {
+              "@Id": "3676579974",
+              "@Name": "VO_CharacterStory_ADD001_029_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_029_ADD\\VO_CharacterStory_ADD001_029_ADD",
+              "@GUID": "{8F768635-A3F7-4250-B472-8CED814A1220}"
+            },
+            {
+              "@Id": "2560349448",
+              "@Name": "VO_CharacterStory_ADD001_030_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_030_ADD\\VO_CharacterStory_ADD001_030_ADD",
+              "@GUID": "{2E655297-1E89-41A4-86C6-9618F4D25B7C}"
+            },
+            {
+              "@Id": "1586340553",
+              "@Name": "VO_CharacterStory_ADD001_031_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_031_ADD\\VO_CharacterStory_ADD001_031_ADD",
+              "@GUID": "{123CCAE7-20D3-4E38-A0D9-F3B17C5210EC}"
+            },
+            {
+              "@Id": "2048589294",
+              "@Name": "VO_CharacterStory_ADD001_032_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_032_ADD\\VO_CharacterStory_ADD001_032_ADD",
+              "@GUID": "{24942E7B-D765-4906-B521-9C6EBAE48377}"
+            },
+            {
+              "@Id": "4151319511",
+              "@Name": "VO_CharacterStory_ADD001_033_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_033_ADD\\VO_CharacterStory_ADD001_033_ADD",
+              "@GUID": "{E5A71CCB-FAFC-4E67-A59D-8BB605FA3492}"
+            },
+            {
+              "@Id": "802595772",
+              "@Name": "VO_CharacterStory_ADD001_034_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_034_ADD\\VO_CharacterStory_ADD001_034_ADD",
+              "@GUID": "{58DC4FA1-E19F-4E84-A00F-839FB8FFC124}"
+            },
+            {
+              "@Id": "4038253949",
+              "@Name": "VO_CharacterStory_ADD001_035_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_035_ADD\\VO_CharacterStory_ADD001_035_ADD",
+              "@GUID": "{84E01B15-E6F2-49A1-B451-D65815E858D5}"
+            },
+            {
+              "@Id": "2650650898",
+              "@Name": "VO_CharacterStory_ADD001_036_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_036_ADD\\VO_CharacterStory_ADD001_036_ADD",
+              "@GUID": "{773E9C66-8621-48BD-B677-ABC1DBF1A566}"
+            },
+            {
+              "@Id": "4074829419",
+              "@Name": "VO_CharacterStory_ADD001_037_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_037_ADD\\VO_CharacterStory_ADD001_037_ADD",
+              "@GUID": "{1F6FF7DE-5D03-40B3-BC65-60A75CED6ECC}"
+            },
+            {
+              "@Id": "684632144",
+              "@Name": "VO_CharacterStory_ADD001_038_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_038_ADD\\VO_CharacterStory_ADD001_038_ADD",
+              "@GUID": "{E3B7E5D8-5D3F-4FCC-A56F-2E58CA09B6E8}"
+            },
+            {
+              "@Id": "2963056785",
+              "@Name": "VO_CharacterStory_ADD001_039_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_039_ADD\\VO_CharacterStory_ADD001_039_ADD",
+              "@GUID": "{B412BA85-A097-46E5-A755-9C251BA80275}"
+            },
+            {
+              "@Id": "1319825709",
+              "@Name": "VO_CharacterStory_ADD001_040_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_040_ADD\\VO_CharacterStory_ADD001_040_ADD",
+              "@GUID": "{91937465-3676-423B-A22B-ED4FBA8E6512}"
+            },
+            {
+              "@Id": "3377945068",
+              "@Name": "VO_CharacterStory_ADD001_041_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_041_ADD\\VO_CharacterStory_ADD001_041_ADD",
+              "@GUID": "{A4B30212-8D8A-4DF3-A8A7-728D63B45762}"
+            },
+            {
+              "@Id": "815512475",
+              "@Name": "VO_CharacterStory_ADD001_042_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_042_ADD\\VO_CharacterStory_ADD001_042_ADD",
+              "@GUID": "{93ED3E92-A83A-4FDE-8618-8A69DE123A69}"
+            },
+            {
+              "@Id": "4141786818",
+              "@Name": "VO_CharacterStory_ADD001_043_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_043_ADD\\VO_CharacterStory_ADD001_043_ADD",
+              "@GUID": "{31446F5D-496F-4509-A60A-B3759099042B}"
+            },
+            {
+              "@Id": "2653121977",
+              "@Name": "VO_CharacterStory_ADD001_044_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_044_ADD\\VO_CharacterStory_ADD001_044_ADD",
+              "@GUID": "{B97B9ABB-555B-4E6D-AFCF-244169C611FC}"
+            },
+            {
+              "@Id": "1932013199",
+              "@Name": "VO_CharacterStory_ADD001_045_UC",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_045_UC\\VO_CharacterStory_ADD001_045_UC",
+              "@GUID": "{5C973017-BBDE-4A49-B6E5-382258D877D5}"
+            },
+            {
+              "@Id": "3166761850",
+              "@Name": "VO_CharacterStory_ADD001_046_UC",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_046_UC\\VO_CharacterStory_ADD001_046_UC",
+              "@GUID": "{B859E6E1-0FE3-41CF-BACB-5ABA0A9FAC4B}"
+            },
+            {
+              "@Id": "1275861662",
+              "@Name": "VO_CharacterStory_ADD001_047_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_047_ADD\\VO_CharacterStory_ADD001_047_ADD",
+              "@GUID": "{0F8FCCFA-7842-4F33-8925-0F81BCBBEF97}"
+            },
+            {
+              "@Id": "3293937360",
+              "@Name": "VO_CharacterStory_ADD001_048_UC",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_048_UC\\VO_CharacterStory_ADD001_048_UC",
+              "@GUID": "{222E4565-1BAD-4B03-BEF5-4FF1485F2327}"
+            },
+            {
+              "@Id": "2484017112",
+              "@Name": "VO_CharacterStory_ADD001_050_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_050_Siro\\VO_CharacterStory_ADD001_050_Siro",
+              "@GUID": "{72BAFB25-E99C-4832-BEEC-8350F1627020}"
+            },
+            {
+              "@Id": "1223000807",
+              "@Name": "VO_CharacterStory_ADD001_051_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_051_Siro\\VO_CharacterStory_ADD001_051_Siro",
+              "@GUID": "{9462ACDD-4AC9-461F-A69E-E72AAE2661B2}"
+            },
+            {
+              "@Id": "3858321319",
+              "@Name": "VO_CharacterStory_ADD001_052_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_052_Nana\\VO_CharacterStory_ADD001_052_Nana",
+              "@GUID": "{EE91C6D5-3405-4B00-BBD8-045EE238B9B3}"
+            },
+            {
+              "@Id": "2717964204",
+              "@Name": "VO_CharacterStory_ADD001_053_UC",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_053_UC\\VO_CharacterStory_ADD001_053_UC",
+              "@GUID": "{31239896-0301-42AE-94DE-B7CB27055E63}"
+            },
+            {
+              "@Id": "1875432905",
+              "@Name": "VO_CharacterStory_ADD001_054_UC",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_054_UC\\VO_CharacterStory_ADD001_054_UC",
+              "@GUID": "{D561A39F-9865-472A-8989-CA087367D161}"
+            },
+            {
+              "@Id": "1419398355",
+              "@Name": "VO_CharacterStory_ADD001_055_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_055_ADD\\VO_CharacterStory_ADD001_055_ADD",
+              "@GUID": "{24A3893E-31CB-4308-96F6-29C68D7EFFCB}"
+            },
+            {
+              "@Id": "3854953764",
+              "@Name": "VO_CharacterStory_ADD001_056_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_056_ADD\\VO_CharacterStory_ADD001_056_ADD",
+              "@GUID": "{2772BCC4-E2B7-4A96-82C4-648CC6D17E6C}"
+            },
+            {
+              "@Id": "2870602149",
+              "@Name": "VO_CharacterStory_ADD001_057_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_057_ADD\\VO_CharacterStory_ADD001_057_ADD",
+              "@GUID": "{94B5DB8B-BDEE-446B-A01C-4D578332E137}"
+            },
+            {
+              "@Id": "2767100750",
+              "@Name": "VO_CharacterStory_ADD001_058_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_058_ADD\\VO_CharacterStory_ADD001_058_ADD",
+              "@GUID": "{3719FBAD-1B47-4143-874F-9B32B2AA3EE6}"
+            },
+            {
+              "@Id": "616337207",
+              "@Name": "VO_CharacterStory_ADD001_059_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_059_ADD\\VO_CharacterStory_ADD001_059_ADD",
+              "@GUID": "{40153643-72BB-4B08-BC92-0AAA8803C7BD}"
+            },
+            {
+              "@Id": "3984301763",
+              "@Name": "VO_CharacterStory_ADD001_060_ADD",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001\\VO_CharacterStory_ADD001_060_ADD\\VO_CharacterStory_ADD001_060_ADD",
+              "@GUID": "{5553AF6C-4C4C-4BF6-B905-F6B666DB6BB2}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

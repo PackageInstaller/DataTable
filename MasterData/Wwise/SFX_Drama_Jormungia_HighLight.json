@@ -1,0 +1,710 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3257237246",
+        "@GUID": "{F2431AF0-B2AA-465F-9F7F-D0873CA54AFB}",
+        "@Language": "SFX",
+        "@Hash": "1064720392",
+        "ObjectPath": "\\SoundBanks\\SFX_Drama\\SFX_Drama_Jormungia_HighLight",
+        "ShortName": "SFX_Drama_Jormungia_HighLight",
+        "Path": "SFX_Drama_Jormungia_HighLight.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1231950165",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0000_AMB",
+              "@GUID": "{78708F5A-CC9E-42F8-9A27-BC861070FA4F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "139.496017",
+              "@DurationMax": "139.496017",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "227253683",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0000_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0000_AMB_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3150794763",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0000_GameAmb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0000_GameAmb",
+              "@GUID": "{B7C13499-06E0-4AA0-B35F-3C011C278BEB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.891438",
+              "@DurationMax": "11.891438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "212644694",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0000_GameAmb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0000_GameAmb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2314914980",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0255_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0255_SFX",
+              "@GUID": "{23C5AE12-5407-4B1C-B1DF-F777627A382E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.710333",
+              "@DurationMax": "1.710333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "708923949",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0255_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0255_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3419542404",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0325_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0325_Foley",
+              "@GUID": "{EB0812BF-BBFB-445C-91DC-F26A3167739F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.533333",
+              "@DurationMax": "1.533333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "87938027",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0325_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0325_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3089958169",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0597_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0597_Foley",
+              "@GUID": "{656A4523-247D-4C24-BBB9-5E724D85D7E1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.5",
+              "@DurationMax": "3.5",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "934677761",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0597_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0597_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3779491533",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0975_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_0975_SFX",
+              "@GUID": "{DDCA8372-C2E4-4CE3-872C-F438A203F8FF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.083333",
+              "@DurationMax": "1.083333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "117065332",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0975_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_0975_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2020944618",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_10810_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_10810_Foley",
+              "@GUID": "{70D7EC15-7533-4802-8EBD-C0A7B4059521}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.289667",
+              "@DurationMax": "1.289667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "614555429",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_10810_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_10810_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "877484988",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_11110_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_11110_SFX",
+              "@GUID": "{71A70750-59CB-4E42-BD5B-523A1428D8F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.005646",
+              "@DurationMax": "2.005646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "383562169",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_11110_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_11110_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4288580415",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_1123_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_1123_SFX",
+              "@GUID": "{7F0B8AAB-77B4-430E-95F6-51F05D526FCA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.682979",
+              "@DurationMax": "2.682979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "311265805",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_1123_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_1123_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2040360718",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_11361_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_11361_Foley",
+              "@GUID": "{854EF5D7-BA4C-4BEE-AA93-F49B2BDC885B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.180812",
+              "@DurationMax": "1.180812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "35446410",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_11361_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_11361_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2068200202",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_11725_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_11725_SFX",
+              "@GUID": "{428CB96A-D140-46D6-B032-4160954BB7AD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.565167",
+              "@DurationMax": "1.565167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1057283280",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_11725_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_11725_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "377912423",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_11957_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_11957_SFX",
+              "@GUID": "{4E7142F6-EB9F-4F47-A45C-7D5978D4EBD2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.631333",
+              "@DurationMax": "1.631333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "263532301",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_11957_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_11957_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "146655917",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_12239_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_12239_SFX",
+              "@GUID": "{4F34F325-CFCE-464A-9838-525F5B41D85F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.622125",
+              "@DurationMax": "1.622125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "234423566",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_12239_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_12239_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2332467122",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_12617_GameAmb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_12617_GameAmb",
+              "@GUID": "{52F79D81-D0DE-4D9B-BDD5-BDB7F08498F1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.891438",
+              "@DurationMax": "11.891438",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "728414523",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_12617_GameAmb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_12617_GameAmb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3315624677",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_12914_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_12914_Foley",
+              "@GUID": "{0E62EBE0-9CEB-42BC-988D-6CB87E37F7F8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.684396",
+              "@DurationMax": "7.684396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "221989583",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_12914_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_12914_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "475225702",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_1377_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_1377_Foley",
+              "@GUID": "{0C050546-1B1E-40D1-A653-A2E63FB81E9F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.250021",
+              "@DurationMax": "1.250021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "163060120",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_1377_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_1377_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1222310949",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_1460_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_1460_SFX",
+              "@GUID": "{A45890FE-0155-407C-876E-B74D95482879}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.310937",
+              "@DurationMax": "3.310937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "53872377",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_1460_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_1460_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2666885218",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_2422_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_2422_Foley",
+              "@GUID": "{2BA49C2A-1428-400E-B686-A3AF675DE923}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.694438",
+              "@DurationMax": "2.694438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "237193714",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_2422_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_2422_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2701551156",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_3166_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_3166_Foley",
+              "@GUID": "{227B0ABF-A981-43FB-BE48-5DCD3C0BFDC3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.013021",
+              "@DurationMax": "3.013021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "855709440",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_3166_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_3166_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3719807584",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_3896_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_3896_Foley",
+              "@GUID": "{D94E3907-8F04-437E-B838-33D9390AACA7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.965958",
+              "@DurationMax": "0.965958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "616420404",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_3896_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_3896_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2130329202",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_4011_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_4011_SFX",
+              "@GUID": "{64B69EAB-A357-4710-889A-339629690C10}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.622125",
+              "@DurationMax": "1.622125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "566697328",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_4011_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_4011_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3625998280",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_4264_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_4264_Foley",
+              "@GUID": "{A413D5EA-231B-4C9E-A65E-D301B1B1418C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.515833",
+              "@DurationMax": "1.515833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "413896533",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_4264_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_4264_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "281573355",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_5219_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_5219_Foley",
+              "@GUID": "{812441B1-625D-4228-BAEA-F3749F18B9CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.345896",
+              "@DurationMax": "1.345896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "186941757",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_5219_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_5219_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1201106476",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_5810_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_5810_SFX",
+              "@GUID": "{BC09AA0B-5930-4F2A-88C7-87329BAB55A1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.755104",
+              "@DurationMax": "3.755104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "498502713",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_5810_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_5810_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "25960931",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_6122_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_6122_Foley",
+              "@GUID": "{A2BEBFB4-ABF0-4ECD-89F0-4F681284C0EB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.201396",
+              "@DurationMax": "1.201396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "258009453",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_6122_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_6122_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4067888291",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_6290_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_6290_SFX",
+              "@GUID": "{9E430431-4283-4A21-A408-E21F6CC36989}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.178333",
+              "@DurationMax": "4.178333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "749451760",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_6290_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_6290_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2954198974",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_6769_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_6769_Foley",
+              "@GUID": "{6A3D2AD9-F5F0-415F-8D71-62D26983E267}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.201396",
+              "@DurationMax": "1.201396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "860247768",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_6769_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_6769_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1444072628",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_6796_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_6796_SFX",
+              "@GUID": "{33E12157-917A-4C98-A7A1-CA4A24BB3041}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.660937",
+              "@DurationMax": "5.660937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "562272014",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_6796_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_6796_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "506621985",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_7790_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_7790_Foley",
+              "@GUID": "{19D2A3B0-810E-4C99-BDC9-1F8240498C7A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.395771",
+              "@DurationMax": "2.395771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "793884970",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_7790_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_7790_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1513487668",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_8112_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_8112_Foley",
+              "@GUID": "{1ED69C27-0797-4499-AE19-73FB8CC84D07}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.091896",
+              "@DurationMax": "1.091896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "357171882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_8112_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_8112_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1699057998",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_8442_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_8442_SFX",
+              "@GUID": "{3388F8C0-5F96-4B10-8BCA-73CB94AF703F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.939771",
+              "@DurationMax": "1.939771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "274888485",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_8442_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_8442_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3762549221",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_8724_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_8724_Foley",
+              "@GUID": "{F537FB71-8A63-436A-91AC-6C2E372AB44B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.562917",
+              "@DurationMax": "1.562917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "95336798",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_8724_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_8724_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1732753144",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_8780_GameAmb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_8780_GameAmb",
+              "@GUID": "{8DD0F546-7199-4B3B-9F7A-C44455F3E0B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "18.528708",
+              "@DurationMax": "18.528708",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "128753551",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_8780_GameAmb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_8780_GameAmb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "840421041",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111333_9569_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111333_9569_Foley",
+              "@GUID": "{620311AB-1BA2-4ADB-8989-0181280BFD7F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.029896",
+              "@DurationMax": "2.029896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "481361080",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_9569_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111333_9569_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3254646955",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111334_10604_GameOver",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111334_10604_GameOver",
+              "@GUID": "{0750F31C-5F10-445C-9057-E1BFD09E6ECF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.061438",
+              "@DurationMax": "2.061438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "73352878",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111334_10604_GameOver.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111334_10604_GameOver_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "617828130",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111334_1197_GameOver",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111334_1197_GameOver",
+              "@GUID": "{CE9CCD95-BCA4-4C51-B2FF-7ABAE063611A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.061438",
+              "@DurationMax": "2.061438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "65230407",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111334_1197_GameOver.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111334_1197_GameOver_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1625996714",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111334_13718_GameOver",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111334_13718_GameOver",
+              "@GUID": "{EFDDF794-B3CB-4711-9B11-BB5639BD6C30}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.203083",
+              "@DurationMax": "2.203083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "348626425",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111334_13718_GameOver.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111334_13718_GameOver_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "857128214",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111335_0048_FireHarpoon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111335_0048_FireHarpoon",
+              "@GUID": "{5EEE93F6-7A15-4603-A2A4-47AEFB39B30F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.629354",
+              "@DurationMax": "11.629354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "698255183",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111335_0048_FireHarpoon.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111335_0048_FireHarpoon_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1866866795",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111335_12617_FireHarpoon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111335_12617_FireHarpoon",
+              "@GUID": "{88085917-3565-41A8-B013-A03C77D4C92B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.891438",
+              "@DurationMax": "11.891438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "489703113",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111335_12617_FireHarpoon.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111335_12617_FireHarpoon_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "904927931",
+              "@Name": "Play_SFX_Drama_DLG_Jormungia_Mood_00111335_8795_FireHarpoon",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Jormungia_HighLight\\Play_SFX_Drama_DLG_Jormungia_Mood_00111335_8795_FireHarpoon",
+              "@GUID": "{22AEA27D-97D3-4192-BCFF-4C0C9B6BEA2D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "18.674541",
+              "@DurationMax": "18.674541",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "680522788",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111335_8795_FireHarpoon.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Jormungia_HighLight\\SFX_Drama_DLG_Jormungia_Mood_00111335_8795_FireHarpoon_E9045315.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3769305206",
+        "@GUID": "{71834A8D-0A45-4E0E-8BB2-03EAAA16277E}",
+        "@Language": "Japanese",
+        "@Hash": "404603932",
+        "ObjectPath": "\\SoundBanks\\VOX_System\\VOX_System_Character_Hakurei\\VOX_System_Character_Hakurei",
+        "ShortName": "VOX_System_Character_Hakurei",
+        "Path": "Japanese\\VOX_System_Character_Hakurei.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1789452006",
+              "@Name": "Play_VOX_Character_Hakurei_System_Lobby_Comp_A",
+              "@ObjectPath": "\\Events\\VOX_System\\VOX_System_Character_Hakurei\\Play_VOX_Character_Hakurei_System_Lobby_Comp_A",
+              "@GUID": "{BC10D389-E7BD-4623-A71F-3B9F7C19F251}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.652229",
+              "@DurationMax": "4.652229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "588327160",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_System\\Hakurei\\VOX_Character_Hakurei_System_Lobby_Comp_A.wav",
+                  "Path": "Voices\\Japanese\\VOX_System\\Hakurei\\VOX_Character_Hakurei_System_Lobby_Comp_A_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1789452005",
+              "@Name": "Play_VOX_Character_Hakurei_System_Lobby_Comp_B",
+              "@ObjectPath": "\\Events\\VOX_System\\VOX_System_Character_Hakurei\\Play_VOX_Character_Hakurei_System_Lobby_Comp_B",
+              "@GUID": "{87E13287-D926-4B8B-86FD-F0D43E415F4C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.662146",
+              "@DurationMax": "8.662146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "971366410",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_System\\Hakurei\\VOX_Character_Hakurei_System_Lobby_Comp_B.wav",
+                  "Path": "Voices\\Japanese\\VOX_System\\Hakurei\\VOX_Character_Hakurei_System_Lobby_Comp_B_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1789452004",
+              "@Name": "Play_VOX_Character_Hakurei_System_Lobby_Comp_C",
+              "@ObjectPath": "\\Events\\VOX_System\\VOX_System_Character_Hakurei\\Play_VOX_Character_Hakurei_System_Lobby_Comp_C",
+              "@GUID": "{9F4E8A3C-4793-4419-89AF-AF1E6EDEEA1C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.133604",
+              "@DurationMax": "4.133604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "523433733",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_System\\Hakurei\\VOX_Character_Hakurei_System_Lobby_Comp_C.wav",
+                  "Path": "Voices\\Japanese\\VOX_System\\Hakurei\\VOX_Character_Hakurei_System_Lobby_Comp_C_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "CoreRedirects": {
+    "+ClassRedirects": "(OldName=\"/Script/DialogueSystem.MovieSceneDialogueSubtitleTrack\",NewName=\"/Script/DialogueSystem.MovieSceneDialogueScriptTrack\")",
+    "+StructRedirects": "(OldName=\"/Script/DialogueSystem.MovieSceneDialogueSubtitleEvalTemplate\",NewName=\"/Script/DialogueSystem.MovieSceneDialogueScriptEvalTemplate\")"
+  }
+}

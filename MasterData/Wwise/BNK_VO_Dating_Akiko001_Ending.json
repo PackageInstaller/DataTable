@@ -1,0 +1,268 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2297630507",
+        "@GUID": "{6E865C2B-F1FB-4175-840F-1E51648DE7FA}",
+        "@Language": "SFX",
+        "@Hash": "3868734891",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\BNK_VO_Dating_Akiko001_Ending",
+        "ShortName": "BNK_VO_Dating_Akiko001_Ending",
+        "Path": "BNK_VO_Dating_Akiko001_Ending.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2942197558",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_001_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_001_Akiko",
+              "@GUID": "{9D909379-2384-4081-8A78-D1A87A6A761E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1329277817",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_002_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_002_Akiko",
+              "@GUID": "{3D831462-3E1D-480B-9C0C-C149B0DF1AA1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3668327376",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_003_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_003_Akiko",
+              "@GUID": "{5F032090-4FF5-4625-8804-4B17DF6352E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4017124315",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_004_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_004_Akiko",
+              "@GUID": "{3A22B82B-7E95-479D-B25F-3758BB06CDA5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1406523346",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_005_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_005_Akiko",
+              "@GUID": "{D0E99B8F-1FD2-4332-BDAF-6532C40122A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3507478021",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_006_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_006_Akiko",
+              "@GUID": "{7251B8A4-99C9-4D74-B038-047971CFE6C2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "871879612",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_007_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_007_Akiko",
+              "@GUID": "{47E0B21A-1AA8-4798-B495-7071B610B66B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4180458791",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_008_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_008_Akiko",
+              "@GUID": "{273F4242-9B8E-42D9-9AE2-7DC007CFF837}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3808925886",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_009_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_009_Akiko",
+              "@GUID": "{ED8824F7-E13D-4530-8E16-3E9E2975825B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1627236012",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_010_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_010_Akiko",
+              "@GUID": "{0B3B6C25-0C94-4609-983C-23004A78CE21}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1874987893",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_011_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_011_Akiko",
+              "@GUID": "{A9FB370B-0D56-4F10-A4CE-A63759E8CB38}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2784987970",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_012_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_012_Akiko",
+              "@GUID": "{8DCE1E7D-6B17-479B-AAB4-932039D17B90}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2400626315",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_013_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_013_Akiko",
+              "@GUID": "{1619AE9D-D9EE-4562-BED2-50177D280B6E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1388326208",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_014_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_014_Akiko",
+              "@GUID": "{D094931E-2EBA-4960-B63D-138950186145}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2417985193",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_015_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_015_Akiko",
+              "@GUID": "{DEA3B923-AA80-4A71-82D5-7C445B2E160B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3129354022",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_016_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_016_Akiko",
+              "@GUID": "{87642442-50F1-4BA0-8FB1-3A49B6BB2B23}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3238744079",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_017_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_017_Akiko",
+              "@GUID": "{AD812F4D-4FC7-4E4B-820E-619628682C8A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2494067540",
+              "@Name": "Play_VO_Dating_Akiko001_Ending_018_Akiko",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Akiko001_Ending\\Play_VO_Dating_Akiko001_Ending_018_Akiko",
+              "@GUID": "{CE6319A4-E93D-4E4A-8ABD-C29D01182643}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3230932943",
+              "@Name": "VO_Dating_Akiko001_Ending_001_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_001_Akiko\\VO_Dating_Akiko001_Ending_001_Akiko",
+              "@GUID": "{E88E03C2-3EBF-4F8E-9E83-ED6BAF60DCE4}"
+            },
+            {
+              "@Id": "1421988352",
+              "@Name": "VO_Dating_Akiko001_Ending_002_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_002_Akiko\\VO_Dating_Akiko001_Ending_002_Akiko",
+              "@GUID": "{15657BE2-D495-43B7-B8DC-0AA44A32F6CB}"
+            },
+            {
+              "@Id": "3898540137",
+              "@Name": "VO_Dating_Akiko001_Ending_003_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_003_Akiko\\VO_Dating_Akiko001_Ending_003_Akiko",
+              "@GUID": "{29984E99-995E-44EE-8334-93B431C785AD}"
+            },
+            {
+              "@Id": "713009154",
+              "@Name": "VO_Dating_Akiko001_Ending_004_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_004_Akiko\\VO_Dating_Akiko001_Ending_004_Akiko",
+              "@GUID": "{AF65E474-22E6-4D0D-BA82-DDF3E29E593D}"
+            },
+            {
+              "@Id": "10774603",
+              "@Name": "VO_Dating_Akiko001_Ending_005_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_005_Akiko\\VO_Dating_Akiko001_Ending_005_Akiko",
+              "@GUID": "{03C64796-6EA3-45D4-B819-770D638EE028}"
+            },
+            {
+              "@Id": "4274682220",
+              "@Name": "VO_Dating_Akiko001_Ending_006_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_006_Akiko\\VO_Dating_Akiko001_Ending_006_Akiko",
+              "@GUID": "{12656D19-4A14-4B61-8DB8-F1BA678653FE}"
+            },
+            {
+              "@Id": "1867176501",
+              "@Name": "VO_Dating_Akiko001_Ending_007_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_007_Akiko\\VO_Dating_Akiko001_Ending_007_Akiko",
+              "@GUID": "{1E8BD73C-A610-4EDD-939B-B791DCC7A58F}"
+            },
+            {
+              "@Id": "2815365358",
+              "@Name": "VO_Dating_Akiko001_Ending_008_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_008_Akiko\\VO_Dating_Akiko001_Ending_008_Akiko",
+              "@GUID": "{957586FC-AD0D-4D81-BBA8-BEA0B29D1BD8}"
+            },
+            {
+              "@Id": "1466389527",
+              "@Name": "VO_Dating_Akiko001_Ending_009_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_009_Akiko\\VO_Dating_Akiko001_Ending_009_Akiko",
+              "@GUID": "{773913F4-56CD-43D7-9E43-AD02B891FD0A}"
+            },
+            {
+              "@Id": "1362939961",
+              "@Name": "VO_Dating_Akiko001_Ending_010_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_010_Akiko\\VO_Dating_Akiko001_Ending_010_Akiko",
+              "@GUID": "{9B3EE51C-9370-4DE5-AD00-C344A75143AF}"
+            },
+            {
+              "@Id": "4126550160",
+              "@Name": "VO_Dating_Akiko001_Ending_011_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_011_Akiko\\VO_Dating_Akiko001_Ending_011_Akiko",
+              "@GUID": "{9F632BE6-5D23-44D4-8516-B7D43EFAAA15}"
+            },
+            {
+              "@Id": "3559583583",
+              "@Name": "VO_Dating_Akiko001_Ending_012_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_012_Akiko\\VO_Dating_Akiko001_Ending_012_Akiko",
+              "@GUID": "{33DF14E4-C2E6-41F2-A511-E2DFE6AC87AB}"
+            },
+            {
+              "@Id": "127785206",
+              "@Name": "VO_Dating_Akiko001_Ending_013_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_013_Akiko\\VO_Dating_Akiko001_Ending_013_Akiko",
+              "@GUID": "{18D12F44-6BCB-4015-9490-8663D37FF07B}"
+            },
+            {
+              "@Id": "1859956933",
+              "@Name": "VO_Dating_Akiko001_Ending_014_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_014_Akiko\\VO_Dating_Akiko001_Ending_014_Akiko",
+              "@GUID": "{A55D3759-68F5-4AD8-A544-07B76DD87763}"
+            },
+            {
+              "@Id": "1606295932",
+              "@Name": "VO_Dating_Akiko001_Ending_015_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_015_Akiko\\VO_Dating_Akiko001_Ending_015_Akiko",
+              "@GUID": "{BD9491B2-5EB4-4BCD-ACBE-453904B4172A}"
+            },
+            {
+              "@Id": "881030555",
+              "@Name": "VO_Dating_Akiko001_Ending_016_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_016_Akiko\\VO_Dating_Akiko001_Ending_016_Akiko",
+              "@GUID": "{89303DF7-72B4-4168-88D5-267E0A5EEA93}"
+            },
+            {
+              "@Id": "1398608786",
+              "@Name": "VO_Dating_Akiko001_Ending_017_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_017_Akiko\\VO_Dating_Akiko001_Ending_017_Akiko",
+              "@GUID": "{A6449AAB-1AB1-418F-9BA5-06E168DBDE1F}"
+            },
+            {
+              "@Id": "1393265921",
+              "@Name": "VO_Dating_Akiko001_Ending_018_Akiko",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending\\VO_Dating_Akiko001_Ending_018_Akiko\\VO_Dating_Akiko001_Ending_018_Akiko",
+              "@GUID": "{92268974-5237-4D4C-936C-3F9CFB721C21}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

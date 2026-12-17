@@ -1,0 +1,436 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "557516285",
+        "@GUID": "{B8B16D8C-9289-43CB-BBFD-D729F4AE60EB}",
+        "@Language": "SFX",
+        "@Hash": "1767907160",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Monster\\Mob\\SFX_Battle_Monster_CMSCH_GND_3",
+        "ShortName": "SFX_Battle_Monster_CMSCH_GND_3",
+        "Path": "SFX_Battle_Monster_CMSCH_GND_3.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2702899437",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Break",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Break",
+              "@GUID": "{1F2B1B38-45DE-459E-B496-96AF0979650A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.766729",
+              "@DurationMax": "2.07925",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "406472260",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Break_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Break_03_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "641153926",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Break_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Break_01_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "945670641",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Break_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Break_02_DAB63FF4.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1972088116",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_BreakIn",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_BreakIn",
+              "@GUID": "{2831D9BD-FE7F-4948-A635-9BAA01697784}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.716667",
+              "@DurationMax": "0.836771",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "346012371",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakIn_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakIn_01_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "583827133",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakIn_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakIn_02_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "1003463055",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakIn_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakIn_03_DAB63FF4.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "902991955",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_BreakOut",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_BreakOut",
+              "@GUID": "{D98188A4-F5FE-4108-8C23-0B69CD9295E4}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.100688",
+              "@DurationMax": "1.230833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "403328396",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakOut_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakOut_01_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "559830035",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakOut_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakOut_02_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "914833446",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakOut_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_BreakOut_03_DAB63FF4.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3021547678",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Death",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Death",
+              "@GUID": "{D639BF6F-8A78-44CC-8CAA-90D70DC83D44}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.281242",
+              "@DurationMax": "1.720641",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "648710869",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Death_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Death_03_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "746310341",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Death_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Death_02_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "913279428",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Death_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Death_01_DAB63FF4.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "466609634",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Entrance",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Entrance",
+              "@GUID": "{9EE68D41-097E-4FEF-B451-779C12DBA99E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.513367",
+              "@DurationMax": "3.33064",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "66763975",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Entrance_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Entrance_01_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "585842857",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Entrance_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Entrance_03_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "992789435",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Entrance_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Entrance_02_DAB63FF4.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2885433475",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Hurt",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Hurt",
+              "@GUID": "{963C9375-91F0-4671-9793-D5934E7D4CFD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.921876",
+              "@DurationMax": "1.350785",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "86890446",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_02_671C8B05.wem"
+                  },
+                  {
+                    "@Id": "218795437",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "293208349",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "350798076",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_01_002A8E6E.wem"
+                  },
+                  {
+                    "@Id": "420376710",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "607773067",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "643953357",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body05_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "750735086",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH1\\SFX_ChrEnemy_CMSCH1_Hit_03_3F842C43.wem"
+                  },
+                  {
+                    "@Id": "830220164",
+                    "@Language": "SFX",
+                    "ShortName": "Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04.wav",
+                    "Path": "SFX\\Character\\Character_Enemy\\Hit\\Bullet_Impact_Body04_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "946168834",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "963818927",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMSCH_2\\SFX_Battle_ChrEnemy_EMSCH_2_Hit_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "994225697",
+                    "@Language": "SFX",
+                    "ShortName": "UI_System_Button_ChrBreak.wav",
+                    "Path": "SFX\\UI_System_Button_ChrBreak_C1F52A07.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4201252334",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Idle",
+              "@GUID": "{38D62F30-0869-4FFD-9069-26267526A9B0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.174188",
+              "@DurationMax": "1.291104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "281108100",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Idle_03.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Idle_03_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "694507458",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Idle_01.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Idle_01_DAB63FF4.wem"
+                  },
+                  {
+                    "@Id": "931287532",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Idle_02.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Idle_02_DAB63FF4.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1357143487",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_1",
+              "@GUID": "{4F0E2F62-43B3-42F2-AA0F-143C0B0137EF}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.121052",
+              "@DurationMax": "3.966985",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "753272597",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_1_2.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_1_2_AEABE255.wem"
+                  },
+                  {
+                    "@Id": "897317905",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_1_1.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_1_1_8C72EB88.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1357143484",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_2",
+              "@GUID": "{F3CB55EA-1A8C-4300-9C63-1E971027F01A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.435374",
+              "@DurationMax": "3.19122",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "561647992",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_2_2.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_2_2_3AF1A627.wem"
+                  },
+                  {
+                    "@Id": "1042119572",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_2_1.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_2_1_2626A490.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "964676276",
+              "@Name": "Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_LR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_LR",
+              "@GUID": "{7080EC6D-9A89-4377-A7B6-0DA4C4D10B98}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.477464",
+              "@DurationMax": "1.92549",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "700931020",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Skill_01_R.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Skill_01_R_EA3268F9.wem"
+                  },
+                  {
+                    "@Id": "984502367",
+                    "@Language": "SFX",
+                    "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Skill_01_L.wav",
+                    "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\CMSCH_GND_3\\SFX_ChrEnemy_CMSCH_GND_3_Skill_01_L_108F76E4.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4113092884",
+              "@Name": "Play_SFX_Battle_Monster_Mob_CMSCH_GND_3_Skill_Tail",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Monster\\01School\\Mob\\CMSCH_GND_3\\Play_SFX_Battle_Monster_Mob_CMSCH_GND_3_Skill_Tail",
+              "@GUID": "{593FC819-14F7-412D-BADC-68881A6F4F1B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.91034",
+              "@DurationMax": "1.244166",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "525225344",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_Tail_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_Tail_01_66D8F95E.wem"
+                  },
+                  {
+                    "@Id": "657273690",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_Tail_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\SFX_Battle_ChrEnemy_CMSCH_GND_3_Skill_Tail_02_617B1F3D.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,730 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "861512375",
+        "@GUID": "{0C260256-A11F-4888-879E-774A65BA32FB}",
+        "@Language": "SFX",
+        "@Hash": "3967355514",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Haru",
+        "ShortName": "SFX_System_Character_Haru",
+        "Path": "SFX_System_Character_Haru.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2791159791",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_End_Complete_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_End_Complete_End",
+              "@GUID": "{AFF668A2-9098-4560-B081-857759B1DDEB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.8",
+              "@DurationMax": "9.8",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "984907090",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_End_Complete_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_End_Complete_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2437294412",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_End_Complete_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_End_Complete_Start",
+              "@GUID": "{ACB65836-8211-4B99-9B87-791E72886360}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.633333",
+              "@DurationMax": "5.633333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "453367890",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_End_Complete_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_End_Complete_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4171411812",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_End_Painting",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_End_Painting",
+              "@GUID": "{BDB6C20D-0A2A-4B17-B9E6-A311D8772BA4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.3",
+              "@DurationMax": "11.3",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "130619111",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_End_Painting.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_End_Painting_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3432808364",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Idle",
+              "@GUID": "{322F4963-A473-4109-99D7-EEA8CC62DB2D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.63",
+              "@DurationMax": "6.63",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "489394483",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "371334873",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Inter01",
+              "@GUID": "{9E06A729-1AE8-4A92-8FCB-D8252908B158}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.71",
+              "@DurationMax": "7.71",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "342005318",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "371334874",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Inter02",
+              "@GUID": "{F3FA8EBD-C459-497E-B7C5-DEF4C0838373}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "13.86",
+              "@DurationMax": "13.86",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "431836987",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4034596",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Inter03_idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Inter03_idle",
+              "@GUID": "{F8C49B67-DF0D-4E61-B13F-C215CE7338B9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.694896",
+              "@DurationMax": "7.694896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "55016954",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter03_idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter03_idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2929072886",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Inter03_start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Inter03_start",
+              "@GUID": "{CD6DB28C-0297-424E-B681-ACBB7FF8ADC4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.9",
+              "@DurationMax": "7.9",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "618311580",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter03_start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter03_start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "371334876",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Inter04",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Inter04",
+              "@GUID": "{56F035CD-5A17-451D-B918-58F3AA3780CC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.19",
+              "@DurationMax": "5.19",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "223347325",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter04.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter04_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "371334877",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Inter05",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Inter05",
+              "@GUID": "{B562927B-4F79-48DE-8D8A-B8A31715652B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.54",
+              "@DurationMax": "4.54",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "703131173",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter05.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter05_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "371334878",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Inter06",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Inter06",
+              "@GUID": "{A6EE9B12-EF0C-4885-AF82-0515353DDC71}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.76",
+              "@DurationMax": "14.76",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "259114463",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter06.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Inter06_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "634095950",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Comp_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Comp_Start",
+              "@GUID": "{B3C9BEE4-B68C-489C-B87A-576F7B3936BB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.67",
+              "@DurationMax": "10.67",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "75710411",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Comp_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3051928372",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Idle",
+              "@GUID": "{29055433-8213-406A-8DE9-DCAA5FE25C76}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.401166",
+              "@DurationMax": "5.401166",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "239540187",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2045230929",
+              "@Name": "Play_SFX_System_Character_Haru_Lobby_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Character_Haru_Lobby_Inter01",
+              "@GUID": "{2588A092-7541-4239-AB94-A6D86D8CC779}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.69",
+              "@DurationMax": "6.69",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "109811978",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru_Lobby_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3310001680",
+              "@Name": "Play_SFX_System_Haru_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Gacha_Click",
+              "@GUID": "{379A2C7B-6ECD-4EBB-B42D-504FA4097B33}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.517958",
+              "@DurationMax": "0.517958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "735281963",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Haru_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Haru_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "553369958",
+              "@Name": "Play_SFX_System_Haru_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Gacha_Post",
+              "@GUID": "{7DF32EFB-705F-4F5A-ACA2-46B2B35558B6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.346285",
+              "@DurationMax": "4.346285",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "909485429",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Haru_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Haru_Gacha_Post_41B2957F.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "732862843",
+              "@Name": "Play_SFX_System_Haru_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Gacha_Pre",
+              "@GUID": "{26B0A609-EE46-448A-B904-BD2061596A4E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.427166",
+              "@DurationMax": "4.427166",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "235628946",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Haru_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Haru_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2187157935",
+              "@Name": "Play_SFX_System_Haru_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_CharacterSelect",
+              "@GUID": "{3EC24F7A-DBC6-47C3-82B6-608BF100B549}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.302458",
+              "@DurationMax": "4.302458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "210315089",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Haru_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Haru_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2591555954",
+              "@Name": "Play_SFX_System_Haru_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Motorshow_1",
+              "@GUID": "{8165D7E7-2709-4B2E-A8A4-D22092ED218A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.156259",
+              "@DurationMax": "10.156259",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "753275995",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Haru_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Haru_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2591555953",
+              "@Name": "Play_SFX_System_Haru_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Motorshow_2",
+              "@GUID": "{DBD76046-2235-4615-AE67-FD2B31894827}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "13.311552",
+              "@DurationMax": "13.311552",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "331656806",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Haru_Lobby_Motorshow_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Haru_Lobby_Motorshow_2_B71A36E2.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3137002404",
+              "@Name": "Play_SFX_System_Haru_Lobby_MotorShow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_MotorShow_SpecialIdle",
+              "@GUID": "{0765EBB2-2845-4EF1-82D6-C75A2C77E098}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.852979",
+              "@DurationMax": "6.852979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "275753326",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Haru_Lobby_MotorShow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Haru_Lobby_MotorShow_SpecialIdle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3241652120",
+              "@Name": "Play_SFX_System_Haru_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Overview_1_2",
+              "@GUID": "{58133953-E682-4AE9-8E28-CA740C04F3BC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.262538",
+              "@DurationMax": "1.262538",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "478930041",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Haru_Lobby_Overview_1_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Haru_Lobby_Overview_1_2_034D102F.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3241652121",
+              "@Name": "Play_SFX_System_Haru_Lobby_Overview_1_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Overview_1_3",
+              "@GUID": "{AA875E81-F4DB-4570-9B4A-91C4865059C9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.363",
+              "@DurationMax": "1.363",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "95956701",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Haru_Lobby_Overview_1_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Haru_Lobby_Overview_1_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3241652126",
+              "@Name": "Play_SFX_System_Haru_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Overview_1_4",
+              "@GUID": "{74A57A90-01E7-4DF6-ACC5-CE9070753919}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.410062",
+              "@DurationMax": "4.410062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "973852179",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Haru_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Haru_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3241107668",
+              "@Name": "Play_SFX_System_Haru_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Overview_2_1",
+              "@GUID": "{38CB4A29-1E11-4F21-AB1D-351065E7C05B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.789302",
+              "@DurationMax": "0.789302",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "977854113",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Haru_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Haru_Lobby_Overview_2_1_4F2947D0.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3241107670",
+              "@Name": "Play_SFX_System_Haru_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Overview_2_3",
+              "@GUID": "{F5189925-ED71-4E8F-A498-43578999E949}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.354125",
+              "@DurationMax": "1.354125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "459469545",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Haru_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Haru_Lobby_Overview_2_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2167590285",
+              "@Name": "Play_SFX_System_Haru_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Overview_3_1",
+              "@GUID": "{68EAB8C3-5275-4C9F-9A85-CD2E353CC7D2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.08275",
+              "@DurationMax": "1.08275",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "738727407",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Haru_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Haru_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2167590286",
+              "@Name": "Play_SFX_System_Haru_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Haru\\Play_SFX_System_Haru_Lobby_Overview_3_2",
+              "@GUID": "{59855842-E038-4FD0-99EB-622CA465DDCC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.25",
+              "@DurationMax": "1.25",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "690658277",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Haru_Lobby_Overview_3_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Haru_Lobby_Overview_3_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

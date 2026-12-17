@@ -1,0 +1,593 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1421193772",
+        "@GUID": "{23E04934-8D6E-4B15-A0BD-C92BCB6EC538}",
+        "@Language": "SFX",
+        "@Hash": "2991592063",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\BNK_VO_Character_Rico_System",
+        "ShortName": "BNK_VO_Character_Rico_System",
+        "Path": "BNK_VO_Character_Rico_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2779644134",
+              "@Name": "Play_VO_Character_Rico_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_Change_01",
+              "@GUID": "{02649321-091D-4E89-BC5D-7DD04693EBAB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2779644133",
+              "@Name": "Play_VO_Character_Rico_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_Change_02",
+              "@GUID": "{2211DBBD-9BAC-4B92-9392-FB1C093A6472}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2779644132",
+              "@Name": "Play_VO_Character_Rico_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_Change_03",
+              "@GUID": "{E8BA85F6-5A91-4219-A3FD-82BB355A25C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3381237059",
+              "@Name": "Play_VO_Character_Rico_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_CoreActive_001",
+              "@GUID": "{7FF8C844-B48F-43F6-911B-B6A1F00895F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3835564419",
+              "@Name": "Play_VO_Character_Rico_System_Character_get_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_get_B",
+              "@GUID": "{7DB3756C-7615-4A09-981A-372C895B25CC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "407869084",
+              "@Name": "Play_VO_Character_Rico_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_get_B_Post",
+              "@GUID": "{560096EB-CC35-4B69-9F45-9012213D8D0D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3836088121",
+              "@Name": "Play_VO_Character_Rico_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_get_B_Pre",
+              "@GUID": "{AA87B253-BE90-4401-92BC-7E5F3F1FABE5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3799708346",
+              "@Name": "Play_VO_Character_Rico_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_RisingStar_001",
+              "@GUID": "{D1213E0F-CAFD-4913-9422-AC0AB62CEA04}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "151644468",
+              "@Name": "Play_VO_Character_Rico_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_Select_001",
+              "@GUID": "{34B7228C-CE3A-4CB7-8620-15856D54560B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "917024294",
+              "@Name": "Play_VO_Character_Rico_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_UltimateUp_001",
+              "@GUID": "{2E7BAC72-8B3E-42B5-A8C7-4B3AA6DEC9DA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "409549992",
+              "@Name": "Play_VO_Character_Rico_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Character_Upgrade_001",
+              "@GUID": "{A722D8AA-FBFA-45AB-A77D-2DAEEAE256AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1421635861",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Gift_001",
+              "@GUID": "{D44E33DC-1B06-4933-A1F9-3CF160AF297B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1421635862",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Gift_002",
+              "@GUID": "{AAFEFA49-CECD-486F-A97F-E137AF546417}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1421635863",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Gift_003",
+              "@GUID": "{605357D1-15C9-4E76-860F-43DFE67CD020}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1207489833",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_011",
+              "@GUID": "{7B79B090-F9F7-460B-9D4D-A0BA0881E2CD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1207489834",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_012",
+              "@GUID": "{CCE69C21-734A-4AA0-8147-A29A5110C90B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1207489835",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_013",
+              "@GUID": "{960C06B6-E5FD-4712-AF47-357FAC3E94F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1257822688",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_021",
+              "@GUID": "{DC51B5E3-3C48-4B22-A2D8-1F762FC07E14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1257822691",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_022",
+              "@GUID": "{84431C17-BE39-4B46-AB50-99441E07B71F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1257822690",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_023",
+              "@GUID": "{93B0E59B-FE46-496E-8551-DB5656BE12F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1241045007",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_031",
+              "@GUID": "{B17245D9-48AC-4986-8881-7733171F0E26}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1241045004",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_032",
+              "@GUID": "{4F25FFA0-1402-4572-A8C7-BFD0AAC11F2A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1241045005",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Greet_033",
+              "@GUID": "{29E077D1-3FA3-474F-8B48-3ACFE71AD457}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1476892798",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_011",
+              "@GUID": "{5201E274-FE06-421D-85B9-2259EAF5B7BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1476892797",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_012",
+              "@GUID": "{62D734FE-4020-41B8-A90A-E23D5F3D5959}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1476892796",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_013",
+              "@GUID": "{FE5308A7-85BA-4A9B-A977-E8063CB75009}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1493670355",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_021",
+              "@GUID": "{18EC9376-1378-45BD-84FD-341528CF0FC6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1493670352",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_022",
+              "@GUID": "{8395607B-F377-4637-A28E-217F5A081427}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1493670353",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_023",
+              "@GUID": "{F78305E1-40A7-4FC4-BA22-9E1FC56F6A53}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1510447940",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_031",
+              "@GUID": "{496FC6DC-6186-411C-B82A-7299ECAFFC8D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3946526656",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_031_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_031_001",
+              "@GUID": "{3ACAF384-6DE4-4F60-8C2D-390E56696614}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3946526659",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_031_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_031_002",
+              "@GUID": "{C9E77C2A-53E0-452A-AE7D-610EB7FA4DFE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1510447943",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_032",
+              "@GUID": "{D6663BFE-43CD-4172-9F27-8023E69C9B78}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2567157967",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_032_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_032_001",
+              "@GUID": "{C9C59732-CFC0-4750-9EFD-2C57D049C662}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2567157964",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_032_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_032_002",
+              "@GUID": "{7D9B7664-EDA6-4995-8F68-54CC2AB8CD5F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1510447942",
+              "@Name": "Play_VO_Character_Rico_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_Interact_033",
+              "@GUID": "{4704F47F-44F9-4C12-ACF5-77B255FD2A1A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3660815210",
+              "@Name": "Play_VO_Character_Rico_System_Favor_RankUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_RankUp_001",
+              "@GUID": "{9492FF55-097B-4735-97BB-A3A13ED4BB0A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3660815209",
+              "@Name": "Play_VO_Character_Rico_System_Favor_RankUp_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_RankUp_002",
+              "@GUID": "{A968DB9A-315F-4D23-B9AE-F1C529F2E0B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3660815208",
+              "@Name": "Play_VO_Character_Rico_System_Favor_RankUp_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_RankUp_003",
+              "@GUID": "{FCB16B08-5E22-4DFD-B470-A9C3B39F9234}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2818287999",
+              "@Name": "Play_VO_Character_Rico_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Favor_RiderGift_001",
+              "@GUID": "{CCF01F2E-4D37-4051-B1E6-52F6B63F32A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1660090174",
+              "@Name": "Play_VO_Character_Rico_System_Lobby_Login",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_Lobby_Login",
+              "@GUID": "{C954CE2A-D1AA-4C74-8279-0BD81ACE417C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4128166318",
+              "@Name": "Play_VO_Character_Rico_System_PrePare_Stage",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_PrePare_Stage",
+              "@GUID": "{3D830F12-7E64-4470-8034-186BCC3D944C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3339078799",
+              "@Name": "Play_VO_Character_Rico_System_PrePare_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Rico_System\\Play_VO_Character_Rico_System_PrePare_Team",
+              "@GUID": "{7E08D8DB-6700-417F-9F18-A219DFE60C67}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1785430189",
+              "@Name": "VO_Character_Rico_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_Change_01\\VO_Character_Rico_System_Character_Change_01",
+              "@GUID": "{87EA46FB-C270-4D05-BD34-9FBF155306BA}"
+            },
+            {
+              "@Id": "1785430190",
+              "@Name": "VO_Character_Rico_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_Change_02\\VO_Character_Rico_System_Character_Change_02",
+              "@GUID": "{C397C4F4-02D9-4604-860E-77E755EC59A4}"
+            },
+            {
+              "@Id": "1785430191",
+              "@Name": "VO_Character_Rico_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_Change_03\\VO_Character_Rico_System_Character_Change_03",
+              "@GUID": "{2B6E9107-44A6-4C4B-B695-54581D2B010D}"
+            },
+            {
+              "@Id": "3042428698",
+              "@Name": "VO_Character_Rico_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_CoreActive_001\\VO_Character_Rico_System_Character_CoreActive_001",
+              "@GUID": "{36654175-0F69-44C0-B9D0-DCA2E3CA329F}"
+            },
+            {
+              "@Id": "631725144",
+              "@Name": "VO_Character_Rico_System_Character_get_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_get_B\\VO_Character_Rico_System_Character_get_B",
+              "@GUID": "{984DE4B4-236F-4C61-8F65-2C336D815894}"
+            },
+            {
+              "@Id": "4156870061",
+              "@Name": "VO_Character_Rico_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_get_B_Post\\VO_Character_Rico_System_Character_get_B_Post",
+              "@GUID": "{DD9C28FF-98C9-471C-9C87-1D157E852CCA}"
+            },
+            {
+              "@Id": "2769436978",
+              "@Name": "VO_Character_Rico_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_get_B_Pre\\VO_Character_Rico_System_Character_get_B_Pre",
+              "@GUID": "{F40070B5-F202-4C94-8635-A3D6AFC17B78}"
+            },
+            {
+              "@Id": "1419968923",
+              "@Name": "VO_Character_Rico_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_RisingStar_001\\VO_Character_Rico_System_Character_RisingStar_001",
+              "@GUID": "{30EC0070-D0C3-438F-926E-1E737730D42C}"
+            },
+            {
+              "@Id": "1794199177",
+              "@Name": "VO_Character_Rico_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_Select_001\\VO_Character_Rico_System_Character_Select_001",
+              "@GUID": "{4FC81652-14AF-4009-90AD-3994B363AC2F}"
+            },
+            {
+              "@Id": "801547023",
+              "@Name": "VO_Character_Rico_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_UltimateUp_001\\VO_Character_Rico_System_Character_UltimateUp_001",
+              "@GUID": "{94CD062A-16D5-4257-8094-0CE8ED3738E4}"
+            },
+            {
+              "@Id": "3418927839",
+              "@Name": "VO_Character_Rico_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Character_Upgrade_001\\VO_Character_Rico_System_Character_Upgrade_001",
+              "@GUID": "{9969697C-2427-471D-9989-DDEB9A92D63E}"
+            },
+            {
+              "@Id": "495443532",
+              "@Name": "VO_Character_Rico_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Gift_001\\VO_Character_Rico_System_Favor_Gift_001",
+              "@GUID": "{80D1428B-8C8A-404C-B07D-87A5B106428C}"
+            },
+            {
+              "@Id": "495443535",
+              "@Name": "VO_Character_Rico_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Gift_002\\VO_Character_Rico_System_Favor_Gift_002",
+              "@GUID": "{0DAF19E8-6FC7-4B24-B350-27A89C41239F}"
+            },
+            {
+              "@Id": "495443534",
+              "@Name": "VO_Character_Rico_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Gift_003\\VO_Character_Rico_System_Favor_Gift_003",
+              "@GUID": "{378FECA8-401C-42DA-92F7-D0ED9B14B568}"
+            },
+            {
+              "@Id": "2285584906",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_011\\VO_Character_Rico_System_Favor_Greet_011",
+              "@GUID": "{A3F1F693-4C3F-45D1-80C9-F100116FB907}"
+            },
+            {
+              "@Id": "2285584905",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_012\\VO_Character_Rico_System_Favor_Greet_012",
+              "@GUID": "{6A14E6C8-47E9-4E12-88EB-DCABBD836E7C}"
+            },
+            {
+              "@Id": "2285584904",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_013\\VO_Character_Rico_System_Favor_Greet_013",
+              "@GUID": "{66AEAB3B-0F16-4850-A531-150D54746867}"
+            },
+            {
+              "@Id": "2302362623",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_021\\VO_Character_Rico_System_Favor_Greet_021",
+              "@GUID": "{E855FA14-D512-4D6C-9A8A-05E32759764F}"
+            },
+            {
+              "@Id": "2302362620",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_022\\VO_Character_Rico_System_Favor_Greet_022",
+              "@GUID": "{889DD5C7-9057-4D34-A4F2-D2216D339D93}"
+            },
+            {
+              "@Id": "2302362621",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_023\\VO_Character_Rico_System_Favor_Greet_023",
+              "@GUID": "{AAA3CF6C-67F9-45A2-8582-1A53E2FD209C}"
+            },
+            {
+              "@Id": "2319140176",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_031\\VO_Character_Rico_System_Favor_Greet_031",
+              "@GUID": "{A35E692E-4B36-4432-8878-C1720DB395D7}"
+            },
+            {
+              "@Id": "2319140179",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_032\\VO_Character_Rico_System_Favor_Greet_032",
+              "@GUID": "{2FA96AF8-4C70-4890-822E-478D703F3A3A}"
+            },
+            {
+              "@Id": "2319140178",
+              "@Name": "VO_Character_Rico_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Greet_033\\VO_Character_Rico_System_Favor_Greet_033",
+              "@GUID": "{C2BC1ADA-9A3B-42ED-B1BC-D0774A7CF254}"
+            },
+            {
+              "@Id": "843141591",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_011\\VO_Character_Rico_System_Favor_Interact_011",
+              "@GUID": "{9BC5A067-AC96-41CA-A770-DEF0C438FCB1}"
+            },
+            {
+              "@Id": "843141588",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_012\\VO_Character_Rico_System_Favor_Interact_012",
+              "@GUID": "{D8CD2CDE-3631-4594-9B7C-F2E624F61281}"
+            },
+            {
+              "@Id": "843141589",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_013\\VO_Character_Rico_System_Favor_Interact_013",
+              "@GUID": "{6ABBE0B1-01A5-4175-888E-26A10C03663A}"
+            },
+            {
+              "@Id": "826364002",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_021\\VO_Character_Rico_System_Favor_Interact_021",
+              "@GUID": "{D912B50B-6582-4746-A357-AAF31F2998F9}"
+            },
+            {
+              "@Id": "826364001",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_022\\VO_Character_Rico_System_Favor_Interact_022",
+              "@GUID": "{E959E7A7-2CF3-4BCF-91E5-CB6A96042747}"
+            },
+            {
+              "@Id": "826364000",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_023\\VO_Character_Rico_System_Favor_Interact_023",
+              "@GUID": "{4F2739F0-733D-43D2-91FB-32C3475E0405}"
+            },
+            {
+              "@Id": "809586417",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_031\\VO_Character_Rico_System_Favor_Interact_031",
+              "@GUID": "{324BA148-E222-44B2-86D1-B5724B134281}"
+            },
+            {
+              "@Id": "2727580741",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_031_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_031_001\\VO_Character_Rico_System_Favor_Interact_031_001",
+              "@GUID": "{43D74D9A-D635-40C6-82EF-01BE32419B4B}"
+            },
+            {
+              "@Id": "2727580742",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_031_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_031_002\\VO_Character_Rico_System_Favor_Interact_031_002",
+              "@GUID": "{AD78F76F-873F-4EC0-9A75-253CB731BFD2}"
+            },
+            {
+              "@Id": "809586418",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_032\\VO_Character_Rico_System_Favor_Interact_032",
+              "@GUID": "{AE218006-3375-4DBB-B6D3-30B541AC1314}"
+            },
+            {
+              "@Id": "2641279282",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_032_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_032_001\\VO_Character_Rico_System_Favor_Interact_032_001",
+              "@GUID": "{CB05ABE4-5536-411A-BEB3-8ABC61181F61}"
+            },
+            {
+              "@Id": "2641279281",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_032_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_032_002\\VO_Character_Rico_System_Favor_Interact_032_002",
+              "@GUID": "{73F486DB-6C2F-4ACC-9E54-C1AAD7347E0B}"
+            },
+            {
+              "@Id": "809586419",
+              "@Name": "VO_Character_Rico_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_Interact_033\\VO_Character_Rico_System_Favor_Interact_033",
+              "@GUID": "{2F029B58-F4BA-4DE6-8AEE-7DD14782A03A}"
+            },
+            {
+              "@Id": "3777126867",
+              "@Name": "VO_Character_Rico_System_Favor_RankUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_RankUp_001\\VO_Character_Rico_System_Favor_RankUp_001",
+              "@GUID": "{7A116ACB-5BD6-4FFE-8AC1-252AF7BCA8C1}"
+            },
+            {
+              "@Id": "3777126864",
+              "@Name": "VO_Character_Rico_System_Favor_RankUp_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_RankUp_002\\VO_Character_Rico_System_Favor_RankUp_002",
+              "@GUID": "{AD468EFE-B8C4-4DBC-9B84-4A6AD9D624A6}"
+            },
+            {
+              "@Id": "3777126865",
+              "@Name": "VO_Character_Rico_System_Favor_RankUp_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_RankUp_003\\VO_Character_Rico_System_Favor_RankUp_003",
+              "@GUID": "{1773D3B0-5572-40DB-889B-C66647827E1F}"
+            },
+            {
+              "@Id": "2461138080",
+              "@Name": "VO_Character_Rico_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Favor_RiderGift_001\\VO_Character_Rico_System_Favor_RiderGift_001",
+              "@GUID": "{FA375575-A7BF-48C1-9328-7A6CEC653A1A}"
+            },
+            {
+              "@Id": "501094909",
+              "@Name": "VO_Character_Rico_System_Lobby_Login",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_Lobby_Login\\VO_Character_Rico_System_Lobby_Login",
+              "@GUID": "{541A0EFF-FFE9-42E3-815C-A2B90FA68E46}"
+            },
+            {
+              "@Id": "1100148605",
+              "@Name": "VO_Character_Rico_System_PrePare_Stage",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_PrePare_Stage\\VO_Character_Rico_System_PrePare_Stage",
+              "@GUID": "{BBF3E652-F656-4BBA-A535-7D195C1F2064}"
+            },
+            {
+              "@Id": "1747588822",
+              "@Name": "VO_Character_Rico_System_PrePare_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Rico_System\\VO_Character_Rico_System\\VO_Character_Rico_System_PrePare_Team\\VO_Character_Rico_System_PrePare_Team",
+              "@GUID": "{F71695DA-B40E-49A1-B057-B30BE0CD2860}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2628186926",
+        "@GUID": "{897D789B-CF60-442E-B0CC-9A4620C7C5E7}",
+        "@Language": "SFX",
+        "@Hash": "4102129852",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\BNK_VO_Character_Siro_Mood",
+        "ShortName": "BNK_VO_Character_Siro_Mood",
+        "Path": "BNK_VO_Character_Siro_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2001792495",
+              "@Name": "Play_VO_Character_Siro_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_But",
+              "@GUID": "{69D1CA00-78E9-482C-96AF-4CEA626AD05F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4235441959",
+              "@Name": "Play_VO_Character_Siro_Mood_But_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_But_A",
+              "@GUID": "{5902B20F-5AC9-4B31-98E9-EBEC10FE334A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1934681898",
+              "@Name": "Play_VO_Character_Siro_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Bye",
+              "@GUID": "{C75F8298-114D-4808-AA85-196760EAF0C0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3965919494",
+              "@Name": "Play_VO_Character_Siro_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Comfort",
+              "@GUID": "{2E86BF16-4E7D-4A1E-BB86-5B7B943224F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2069049860",
+              "@Name": "Play_VO_Character_Siro_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Cuz",
+              "@GUID": "{4A1D065A-0338-44F2-86F2-C81255B415AB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1090568189",
+              "@Name": "Play_VO_Character_Siro_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Echo",
+              "@GUID": "{D7DD2D61-251C-4BA5-ABB2-808689E874F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "628445633",
+              "@Name": "Play_VO_Character_Siro_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Guess",
+              "@GUID": "{39FBDC3D-F19D-467E-8418-1C36B0A323A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1822328170",
+              "@Name": "Play_VO_Character_Siro_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Hello_A",
+              "@GUID": "{C793A953-19D9-4229-8C66-CAD7210BDCC4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1822328169",
+              "@Name": "Play_VO_Character_Siro_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Hello_B",
+              "@GUID": "{B0C55E2C-F638-4087-A8BD-49407681DA92}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1395955231",
+              "@Name": "Play_VO_Character_Siro_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_HowAbout",
+              "@GUID": "{C03445AB-90F4-4723-8187-40E2FD416D8E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3599074515",
+              "@Name": "Play_VO_Character_Siro_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_LookThis_A",
+              "@GUID": "{C70253E2-4729-43DB-889C-2105170DA58E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3599074512",
+              "@Name": "Play_VO_Character_Siro_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_LookThis_B",
+              "@GUID": "{620AF8DB-9E15-438C-8C6A-350EFFC028DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2655150134",
+              "@Name": "Play_VO_Character_Siro_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Nani_A",
+              "@GUID": "{B24289AF-05E2-488E-A8DB-0D1664CE60FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2655150133",
+              "@Name": "Play_VO_Character_Siro_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Nani_B",
+              "@GUID": "{AA5E7B32-2D33-4573-B86F-5E01F19F7F97}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2727415447",
+              "@Name": "Play_VO_Character_Siro_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_No",
+              "@GUID": "{47A968AB-D9A6-4315-BDE9-401661665450}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2170156994",
+              "@Name": "Play_VO_Character_Siro_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Now",
+              "@GUID": "{EA1A2909-DE93-4EFD-B02B-093952D55E38}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2744193248",
+              "@Name": "Play_VO_Character_Siro_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_OK",
+              "@GUID": "{D0F8A414-E00E-4879-AEED-B844814579EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "775664370",
+              "@Name": "Play_VO_Character_Siro_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Past_A",
+              "@GUID": "{13BED3A8-CB21-432F-B9B8-B586F47EFDE7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "775664369",
+              "@Name": "Play_VO_Character_Siro_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Past_B",
+              "@GUID": "{39376D08-C867-40E1-A282-AFFD865A49E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2945524480",
+              "@Name": "Play_VO_Character_Siro_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_So",
+              "@GUID": "{977EF853-DEAB-42C7-B657-2AAD48D0AD28}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3660971332",
+              "@Name": "Play_VO_Character_Siro_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Soga",
+              "@GUID": "{D7D3D089-D84B-42C8-A51F-49A25A1ACD63}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1108432676",
+              "@Name": "Play_VO_Character_Siro_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_What",
+              "@GUID": "{9FEB85C9-0D89-43E1-9B5C-AB71E34915E2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1737734699",
+              "@Name": "Play_VO_Character_Siro_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Siro_Mood\\Play_VO_Character_Siro_Mood_Yes",
+              "@GUID": "{766818E6-548C-4782-A600-AE036C30B92D}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1490418264",
+              "@Name": "VO_Character_Siro_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_But\\VO_Character_Siro_Mood_But",
+              "@GUID": "{A4C57744-1E21-4050-A588-A459084978A3}"
+            },
+            {
+              "@Id": "3166837268",
+              "@Name": "VO_Character_Siro_Mood_But_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_But_A\\VO_Character_Siro_Mood_But_A",
+              "@GUID": "{AA852C14-2E47-4A8A-B311-BAA5EC7897EB}"
+            },
+            {
+              "@Id": "1557528605",
+              "@Name": "VO_Character_Siro_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Bye\\VO_Character_Siro_Mood_Bye",
+              "@GUID": "{EAC61EF5-4464-4570-89BA-D08A12D5CD68}"
+            },
+            {
+              "@Id": "4116036781",
+              "@Name": "VO_Character_Siro_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Comfort\\VO_Character_Siro_Mood_Comfort",
+              "@GUID": "{4E3CED15-0560-408F-BFA5-800CEACD97D0}"
+            },
+            {
+              "@Id": "1825823595",
+              "@Name": "VO_Character_Siro_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Cuz\\VO_Character_Siro_Mood_Cuz",
+              "@GUID": "{A001A161-1DA9-413A-96A5-35EE1E940704}"
+            },
+            {
+              "@Id": "2336831224",
+              "@Name": "VO_Character_Siro_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Echo\\VO_Character_Siro_Mood_Echo",
+              "@GUID": "{B2C87BA9-2E73-4B2B-85C4-06D3D113C0CD}"
+            },
+            {
+              "@Id": "4158455170",
+              "@Name": "VO_Character_Siro_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Guess\\VO_Character_Siro_Mood_Guess",
+              "@GUID": "{8C5216EA-A22C-4D61-A113-B074A8C366CD}"
+            },
+            {
+              "@Id": "229507721",
+              "@Name": "VO_Character_Siro_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Hello_A\\VO_Character_Siro_Mood_Hello_A",
+              "@GUID": "{83CF9C17-2592-4D75-9FC5-E74B997ABED4}"
+            },
+            {
+              "@Id": "229507722",
+              "@Name": "VO_Character_Siro_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Hello_B\\VO_Character_Siro_Mood_Hello_B",
+              "@GUID": "{6AD8753F-690C-47C3-9DD5-034293822C7A}"
+            },
+            {
+              "@Id": "1995108566",
+              "@Name": "VO_Character_Siro_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_HowAbout\\VO_Character_Siro_Mood_HowAbout",
+              "@GUID": "{89BA49BB-0BB5-42A8-8F32-D1E23BFFBBD8}"
+            },
+            {
+              "@Id": "2646808518",
+              "@Name": "VO_Character_Siro_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_LookThis_A\\VO_Character_Siro_Mood_LookThis_A",
+              "@GUID": "{6F447F7D-1DC3-4AAE-A4D7-D26CD4EE723E}"
+            },
+            {
+              "@Id": "2646808517",
+              "@Name": "VO_Character_Siro_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_LookThis_B\\VO_Character_Siro_Mood_LookThis_B",
+              "@GUID": "{548AB4FB-5BC8-4488-9EBC-D0D60EA1D7FB}"
+            },
+            {
+              "@Id": "2107194311",
+              "@Name": "VO_Character_Siro_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Nani_A\\VO_Character_Siro_Mood_Nani_A",
+              "@GUID": "{D81C3793-3178-449F-8732-8829F0D3A2CD}"
+            },
+            {
+              "@Id": "2107194308",
+              "@Name": "VO_Character_Siro_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Nani_B\\VO_Character_Siro_Mood_Nani_B",
+              "@GUID": "{8F617B9D-9532-4D89-B6CD-11FFA4316CA0}"
+            },
+            {
+              "@Id": "718414570",
+              "@Name": "VO_Character_Siro_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_No\\VO_Character_Siro_Mood_No",
+              "@GUID": "{A5720327-41AE-4D94-AF3D-70F53E6B96CC}"
+            },
+            {
+              "@Id": "1389164073",
+              "@Name": "VO_Character_Siro_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Now\\VO_Character_Siro_Mood_Now",
+              "@GUID": "{F1221C11-2115-4372-A519-3B8188545DBA}"
+            },
+            {
+              "@Id": "701636761",
+              "@Name": "VO_Character_Siro_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_OK\\VO_Character_Siro_Mood_OK",
+              "@GUID": "{B61FE8FC-7EC3-418F-AD19-D69785409876}"
+            },
+            {
+              "@Id": "3625461123",
+              "@Name": "VO_Character_Siro_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Past_A\\VO_Character_Siro_Mood_Past_A",
+              "@GUID": "{70C16BB6-F744-4710-A218-EDE416C79296}"
+            },
+            {
+              "@Id": "3625461120",
+              "@Name": "VO_Character_Siro_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Past_B\\VO_Character_Siro_Mood_Past_B",
+              "@GUID": "{6EFADCE2-95E7-484D-8ABD-B2936510CB48}"
+            },
+            {
+              "@Id": "1037189121",
+              "@Name": "VO_Character_Siro_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_So\\VO_Character_Siro_Mood_So",
+              "@GUID": "{1F8D3E28-3698-4C57-A047-0707BC2C993A}"
+            },
+            {
+              "@Id": "2495566717",
+              "@Name": "VO_Character_Siro_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Soga\\VO_Character_Siro_Mood_Soga",
+              "@GUID": "{66E230CD-45D6-4A61-A164-C2E82FD0C3AD}"
+            },
+            {
+              "@Id": "1336129697",
+              "@Name": "VO_Character_Siro_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_What\\VO_Character_Siro_Mood_What",
+              "@GUID": "{60FE2901-2848-4C38-A72E-77C7FCDD8BA4}"
+            },
+            {
+              "@Id": "1759698748",
+              "@Name": "VO_Character_Siro_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood\\VO_Character_Siro_Mood_Yes\\VO_Character_Siro_Mood_Yes",
+              "@GUID": "{A8DD18DB-FFB3-4FE9-8A24-CC257E3BE884}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

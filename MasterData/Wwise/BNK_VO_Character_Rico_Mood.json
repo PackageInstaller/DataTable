@@ -1,0 +1,216 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "538265778",
+        "@GUID": "{6DE1EBB3-1F89-430D-879C-6CE4BDDAEBF8}",
+        "@Language": "SFX",
+        "@Hash": "2586650940",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\BNK_VO_Character_Rico_Mood",
+        "ShortName": "BNK_VO_Character_Rico_Mood",
+        "Path": "BNK_VO_Character_Rico_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4149266035",
+              "@Name": "Play_VO_Character_Rico_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_But",
+              "@GUID": "{37D3AA2A-D7BA-42AB-A593-538634E45275}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3947934534",
+              "@Name": "Play_VO_Character_Rico_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Bye",
+              "@GUID": "{07EBE791-86C1-4177-B334-EE5F105398CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2220140914",
+              "@Name": "Play_VO_Character_Rico_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Comfort",
+              "@GUID": "{A5BF9D1C-95FE-4C9F-87FD-6D11AC6E05B4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3007606857",
+              "@Name": "Play_VO_Character_Rico_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Echo",
+              "@GUID": "{3F91DA31-6DC0-40C6-827F-F01A92F639F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "699380726",
+              "@Name": "Play_VO_Character_Rico_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Hello_A",
+              "@GUID": "{6A8D532A-73C6-4EA8-9B89-F5AA1D47E0F8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "699380725",
+              "@Name": "Play_VO_Character_Rico_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Hello_B",
+              "@GUID": "{1537F8CA-C035-407B-B32C-5021024A8D95}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1730730711",
+              "@Name": "Play_VO_Character_Rico_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_LookThis_A",
+              "@GUID": "{72BB78C5-284F-45F4-B023-5035A082C63C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1730730708",
+              "@Name": "Play_VO_Character_Rico_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_LookThis_B",
+              "@GUID": "{8C835811-0861-4A87-8879-0809C94359C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "954807706",
+              "@Name": "Play_VO_Character_Rico_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Nani_A",
+              "@GUID": "{F3031E69-B2A0-4481-974A-9DCFA4864DD7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "954807705",
+              "@Name": "Play_VO_Character_Rico_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Nani_B",
+              "@GUID": "{4D6BF562-81F8-4385-BD82-6AC99C463487}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1304804243",
+              "@Name": "Play_VO_Character_Rico_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_No",
+              "@GUID": "{3EA450E2-AC23-4F25-9587-B8A612D09C43}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1321582052",
+              "@Name": "Play_VO_Character_Rico_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_OK",
+              "@GUID": "{A5C0B405-3BEF-4D32-8D77-2A9C78CD5462}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1660749712",
+              "@Name": "Play_VO_Character_Rico_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Soga",
+              "@GUID": "{9FDEDDCC-DD70-4ED6-B090-FBE03F2FF1FE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "119341991",
+              "@Name": "Play_VO_Character_Rico_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Rico_Mood\\Play_VO_Character_Rico_Mood_Yes",
+              "@GUID": "{002B9133-D311-4F42-BFF1-F930F47606BB}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2778517748",
+              "@Name": "VO_Character_Rico_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_But\\VO_Character_Rico_Mood_But",
+              "@GUID": "{C9236BD6-947C-434D-8498-02D7BF02E008}"
+            },
+            {
+              "@Id": "2979848961",
+              "@Name": "VO_Character_Rico_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Bye\\VO_Character_Rico_Mood_Bye",
+              "@GUID": "{D1E8421E-D12D-47DE-9661-051CAD574207}"
+            },
+            {
+              "@Id": "37299217",
+              "@Name": "VO_Character_Rico_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Comfort\\VO_Character_Rico_Mood_Comfort",
+              "@GUID": "{66F03B72-1240-4FBB-9C6A-CA35FB7695E6}"
+            },
+            {
+              "@Id": "2781358332",
+              "@Name": "VO_Character_Rico_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Echo\\VO_Character_Rico_Mood_Echo",
+              "@GUID": "{37BE8E9E-5D23-4924-9D73-33B3F2F07897}"
+            },
+            {
+              "@Id": "1489977741",
+              "@Name": "VO_Character_Rico_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Hello_A\\VO_Character_Rico_Mood_Hello_A",
+              "@GUID": "{26F5F36F-7F96-4838-A608-8E22270AF5E5}"
+            },
+            {
+              "@Id": "1489977742",
+              "@Name": "VO_Character_Rico_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Hello_B\\VO_Character_Rico_Mood_Hello_B",
+              "@GUID": "{33CA834F-6E73-4860-91CB-D10AAED077F3}"
+            },
+            {
+              "@Id": "2604810434",
+              "@Name": "VO_Character_Rico_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_LookThis_A\\VO_Character_Rico_Mood_LookThis_A",
+              "@GUID": "{B70C32EB-6DC5-41D8-BF6D-F9CD9ED8D256}"
+            },
+            {
+              "@Id": "2604810433",
+              "@Name": "VO_Character_Rico_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_LookThis_B\\VO_Character_Rico_Mood_LookThis_B",
+              "@GUID": "{F6ED721D-8559-4799-B517-FF68A0586763}"
+            },
+            {
+              "@Id": "2765292435",
+              "@Name": "VO_Character_Rico_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Nani_A\\VO_Character_Rico_Mood_Nani_A",
+              "@GUID": "{83CF96FF-6EF2-44C3-935B-37D529C1B20C}"
+            },
+            {
+              "@Id": "2765292432",
+              "@Name": "VO_Character_Rico_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Nani_B\\VO_Character_Rico_Mood_Nani_B",
+              "@GUID": "{325F6285-DCF3-4CD1-AF73-471A4B776945}"
+            },
+            {
+              "@Id": "2136228910",
+              "@Name": "VO_Character_Rico_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_No\\VO_Character_Rico_Mood_No",
+              "@GUID": "{164AEAF5-A4BD-4AB6-8093-17193C22932F}"
+            },
+            {
+              "@Id": "2119451333",
+              "@Name": "VO_Character_Rico_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_OK\\VO_Character_Rico_Mood_OK",
+              "@GUID": "{9BC3BA2F-B111-4471-A6AE-0ACED30B8E24}"
+            },
+            {
+              "@Id": "1662398817",
+              "@Name": "VO_Character_Rico_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Soga\\VO_Character_Rico_Mood_Soga",
+              "@GUID": "{F2A4A312-D89D-421F-8909-638CF5A03185}"
+            },
+            {
+              "@Id": "2508354464",
+              "@Name": "VO_Character_Rico_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood\\VO_Character_Rico_Mood_Yes\\VO_Character_Rico_Mood_Yes",
+              "@GUID": "{90945188-6286-4A77-BB44-2737873EE262}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

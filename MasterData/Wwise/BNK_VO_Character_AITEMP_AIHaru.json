@@ -1,0 +1,86 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3619880060",
+        "@GUID": "{D213408B-8E7E-4D84-A7C2-2C305F738252}",
+        "@Language": "SFX",
+        "@Hash": "979511693",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\BNK_VO_Character_AITEMP_AIHaru",
+        "ShortName": "BNK_VO_Character_AITEMP_AIHaru",
+        "Path": "BNK_VO_Character_AITEMP_AIHaru.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2953911549",
+              "@Name": "Play_VO_Character_AITEMP_AIHaru_MainStory_0200008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\Play_VO_Character_AITEMP_AIHaru_MainStory_0200008",
+              "@GUID": "{35C751D6-2401-4B90-BBA8-D352A207E34D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4113368594",
+              "@Name": "Play_VO_Character_AITEMP_AIHaru_SideStory_0200113",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\Play_VO_Character_AITEMP_AIHaru_SideStory_0200113",
+              "@GUID": "{9BCB4580-83DD-4993-80CB-EE0BECE29356}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4063035738",
+              "@Name": "Play_VO_Character_AITEMP_AIHaru_SideStory_0200122",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\Play_VO_Character_AITEMP_AIHaru_SideStory_0200122",
+              "@GUID": "{C65245A3-5D58-4080-835F-DA6378141018}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4079813324",
+              "@Name": "Play_VO_Character_AITEMP_AIHaru_SideStory_0200137",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\Play_VO_Character_AITEMP_AIHaru_SideStory_0200137",
+              "@GUID": "{D1C6B113-62BB-474A-B657-1ECDF3F64172}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3222176662",
+              "@Name": "VO_Character_AITEMP_AIHaru_MainStory_0200008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\VO_Character_AITEMP_AIHaru\\VO_Character_AITEMP_AIHaru_MainStory_0200008\\VO_Character_AITEMP_AIHaru_MainStory_0200008",
+              "@GUID": "{74FB421F-D374-4AC4-9A17-E5F7D6A871F0}"
+            },
+            {
+              "@Id": "4151157605",
+              "@Name": "VO_Character_AITEMP_AIHaru_SideStory_0200113",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\VO_Character_AITEMP_AIHaru\\VO_Character_AITEMP_AIHaru_SideStory_0200113\\VO_Character_AITEMP_AIHaru_SideStory_0200113",
+              "@GUID": "{B1B28BF9-AC30-4A70-8512-D8D1E4A26A3F}"
+            },
+            {
+              "@Id": "4134380017",
+              "@Name": "VO_Character_AITEMP_AIHaru_SideStory_0200122",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\VO_Character_AITEMP_AIHaru\\VO_Character_AITEMP_AIHaru_SideStory_0200122\\VO_Character_AITEMP_AIHaru_SideStory_0200122",
+              "@GUID": "{34F7BB27-9CD9-4750-8FBB-DB84B328CE90}"
+            },
+            {
+              "@Id": "4117602311",
+              "@Name": "VO_Character_AITEMP_AIHaru_SideStory_0200137",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIHaru\\VO_Character_AITEMP_AIHaru\\VO_Character_AITEMP_AIHaru_SideStory_0200137\\VO_Character_AITEMP_AIHaru_SideStory_0200137",
+              "@GUID": "{B30E1D63-B459-4344-A719-A52D194A898D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.HitFlashData",
+  "count": 8,
+  "rows": {
+    "Default": {
+      "HitFlashDataMap": {
+        "EAIEnemyType::Boss": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            0.857394,
+            0.033333,
+            1.0,
+            1.0
+          ]
+        },
+        "EAIEnemyType::Elite": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            0.857394,
+            0.033333,
+            1.0,
+            1.0
+          ]
+        },
+        "EAIEnemyType::Common": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            0.857394,
+            0.033333,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    },
+    "Small(SMG)": {
+      "HitFlashDataMap": {
+        "EAIEnemyType::Boss": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "EAIEnemyType::Elite": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            0.8,
+            0.8,
+            0.8,
+            1.0
+          ]
+        },
+        "EAIEnemyType::Common": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            4.0,
+            4.0,
+            4.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "Mid(Shotgun)": {
+      "HitFlashDataMap": {
+        "EAIEnemyType::Boss": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            1.0,
+            0.962211,
+            0.445834,
+            1.4
+          ]
+        },
+        "EAIEnemyType::Elite": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            1.0,
+            0.962211,
+            0.445834,
+            1.4
+          ]
+        },
+        "EAIEnemyType::Common": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            2.0,
+            2.0,
+            2.0,
+            1.2
+          ]
+        }
+      }
+    },
+    "Large(Rocket)": {
+      "HitFlashDataMap": {
+        "EAIEnemyType::Boss": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            2.0,
+            1.8,
+            1.2,
+            2.0
+          ]
+        },
+        "EAIEnemyType::Elite": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            2.0,
+            1.8,
+            1.2,
+            2.0
+          ]
+        },
+        "EAIEnemyType::Common": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            20.0,
+            5.0,
+            5.0,
+            2.0
+          ]
+        }
+      }
+    },
+    "Small(Dark)": {
+      "HitFlashDataMap": {
+        "EAIEnemyType::Boss": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            0.6,
+            0.6,
+            0.6,
+            1.0
+          ]
+        },
+        "EAIEnemyType::Elite": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            0.5,
+            0.5,
+            0.5,
+            1.0
+          ]
+        },
+        "EAIEnemyType::Common": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            2.0,
+            2.0,
+            2.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "Mid(Dark)": {
+      "HitFlashDataMap": {
+        "EAIEnemyType::Boss": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            0.8,
+            0.769769,
+            0.356667,
+            1.4
+          ]
+        },
+        "EAIEnemyType::Elite": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            0.8,
+            0.769769,
+            0.356667,
+            1.4
+          ]
+        },
+        "EAIEnemyType::Common": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            1.5,
+            1.5,
+            1.5,
+            1.2
+          ]
+        }
+      }
+    },
+    "Large(Dark)": {
+      "HitFlashDataMap": {
+        "EAIEnemyType::Boss": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            1.5,
+            1.35,
+            0.9,
+            2.0
+          ]
+        },
+        "EAIEnemyType::Elite": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            1.5,
+            1.35,
+            0.9,
+            2.0
+          ]
+        },
+        "EAIEnemyType::Common": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Punchy.Curve_HitFlash_Punchy",
+          "HitFlashColor": [
+            15.0,
+            3.75,
+            3.75,
+            2.0
+          ]
+        }
+      }
+    },
+    "Quicky": {
+      "HitFlashDataMap": {
+        "EAIEnemyType::Boss": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            1.5,
+            1.35,
+            0.9,
+            2.0
+          ]
+        },
+        "EAIEnemyType::Elite": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            1.5,
+            1.35,
+            0.9,
+            2.0
+          ]
+        },
+        "EAIEnemyType::Common": {
+          "HitFlashCurve": "/Game/SMG/Configs/Curves/Curve_HitFlash_Fast.Curve_HitFlash_Fast",
+          "HitFlashColor": [
+            15.0,
+            11.25,
+            3.75,
+            2.0
+          ]
+        }
+      }
+    }
+  }
+}

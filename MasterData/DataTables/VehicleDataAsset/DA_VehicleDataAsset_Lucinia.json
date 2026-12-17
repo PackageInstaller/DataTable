@@ -1,0 +1,1183 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Lucinia.BP_Vehicle_Lucinia_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Lucinia_Display.BP_Vehicle_Lucinia_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Bag",
+      "Mesh": "/Game/SMG/Art/Character/Human/Lucinia/Prop/SK_Lucinia_Bag.SK_Lucinia_Bag",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T20/Model/SK_T20_Ctrl.SK_T20_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T20/Model/SK_T20.SK_T20",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_fire_ad_low_01.NS_Lucinia_MotorShow_fire_ad_low_01",
+          "SocketName": "R_AccessoryJ_002_jnt",
+          "RelativeLoc": [
+            21.759001,
+            -1.353022,
+            -6.050678
+          ],
+          "RelativeRot": [
+            -18.602867,
+            0.000298,
+            -0.000338
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_fire_ad_low_01.NS_Lucinia_MotorShow_fire_ad_low_01",
+          "SocketName": "L_AccessoryJ_002_jnt",
+          "RelativeLoc": [
+            21.5,
+            -1.353281,
+            6.796149
+          ],
+          "RelativeRot": [
+            18.602867,
+            0.000298,
+            -0.000338
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_lighting_ad_low_01.NS_Lucinia_MotorShow_lighting_ad_low_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            35.211548,
+            -10.916428,
+            6.41925
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_lighting_ad_low_01.NS_Lucinia_MotorShow_lighting_ad_low_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            35.210995,
+            -10.916443,
+            -6.410557
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_01_01.NS_Lucinia_MotorShow_screen_ad_01_01",
+          "SocketName": "M_dianshi_001_003_jnt",
+          "RelativeLoc": [
+            4.9e-05,
+            2.72163,
+            -6e-06
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": [
+            "Effect.Gacha.Frame"
+          ]
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_03_01.NS_Lucinia_MotorShow_screen_ad_03_01",
+          "SocketName": "L_dianshi_002_jnt",
+          "RelativeLoc": [
+            5.080706,
+            8.432829,
+            8.865775
+          ],
+          "RelativeRot": [
+            2.7e-05,
+            -1.5e-05,
+            5.19641
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": true,
+          "bPlayInGA": true,
+          "Tags": [
+            "Effect.Gacha.Frame"
+          ]
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_03_01.NS_Lucinia_MotorShow_screen_ad_03_01",
+          "SocketName": "R_dianshi_002_jnt",
+          "RelativeLoc": [
+            5.053878,
+            8.135948,
+            -9.155457
+          ],
+          "RelativeRot": [
+            -2.5e-05,
+            0.0,
+            -2.596288
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": true,
+          "bPlayInGA": true,
+          "Tags": [
+            "Effect.Gacha.Frame"
+          ]
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_02.NS_Lucinia_MotorShow_screen_ad_02",
+          "SocketName": "L_dianshi_003_jnt",
+          "RelativeLoc": [
+            1.976877,
+            -0.443792,
+            -0.189406
+          ],
+          "RelativeRot": [
+            -0.194468,
+            1.102211,
+            42.027302
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": true,
+          "bPlayInGA": true,
+          "Tags": [
+            "Effect.Gacha.Frame"
+          ]
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_02.NS_Lucinia_MotorShow_screen_ad_02",
+          "SocketName": "R_dianshi_003_jnt",
+          "RelativeLoc": [
+            2.234966,
+            -0.541685,
+            0.817359
+          ],
+          "RelativeRot": [
+            -0.561813,
+            180.171722,
+            -137.235275
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": true,
+          "bPlayInGA": true,
+          "Tags": [
+            "Effect.Gacha.Frame"
+          ]
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_screen_ad_low_04.NS_Lucinia_MotorShow_screen_ad_low_04",
+          "SocketName": "M_Gantan_001_jnt",
+          "RelativeLoc": [
+            0.094989,
+            -0.936463,
+            -0.35635
+          ],
+          "RelativeRot": [
+            85.478996,
+            -89.934143,
+            -89.940125
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_screen_ad_low_05.NS_Lucinia_MotorShow_screen_ad_low_05",
+          "SocketName": "M_Middle_Screen_001_jnt",
+          "RelativeLoc": [
+            0.029128,
+            -1.120509,
+            0.418007
+          ],
+          "RelativeRot": [
+            -89.168655,
+            89.919029,
+            -89.921623
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_screen_ad_low_06.NS_Lucinia_MotorShow_screen_ad_low_06",
+          "SocketName": "body",
+          "RelativeLoc": [
+            10.969612,
+            26.042404,
+            -47.225098
+          ],
+          "RelativeRot": [
+            0.394389,
+            7.444664,
+            -9.39743
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_screen_ad_low_06.NS_Lucinia_MotorShow_screen_ad_low_06",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -11.365353,
+            26.174068,
+            -47.038448
+          ],
+          "RelativeRot": [
+            -0.293142,
+            -4.134888,
+            -10.798337
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_screen_ad_low_08.NS_Lucinia_MotorShow_screen_ad_low_08",
+          "SocketName": "M_AccessoryF_001_jnt",
+          "RelativeLoc": [
+            0.975213,
+            -6.118204,
+            -0.557193
+          ],
+          "RelativeRot": [
+            -90.0,
+            -34.449387,
+            -145.550613
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_screen_ad_low_09.NS_Lucinia_MotorShow_screen_ad_low_09",
+          "SocketName": "M_AccessoryF_001_jnt",
+          "RelativeLoc": [
+            9.927814,
+            0.17539,
+            -0.025865
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_sparkes_ad_low_01.NS_Lucinia_MotorShow_sparkes_ad_low_01",
+          "SocketName": "ML_dianshiear_002_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_sparkes_ad_low_01.NS_Lucinia_MotorShow_sparkes_ad_low_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_wave_ad_low_01.NS_Lucinia_MotorShow_wave_ad_low_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            1.671858,
+            -5.917545,
+            19.46697
+          ],
+          "RelativeRot": [
+            -90.0,
+            14.036263,
+            103.343689
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_wave_ad_low_01.NS_Lucinia_MotorShow_wave_ad_low_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            1.669966,
+            -5.917554,
+            -19.400351
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            117.387589
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotorShow_wave_ad_low_03.NS_Lucinia_MotorShow_wave_ad_low_03",
+          "SocketName": "L_DiskB_001_jnt",
+          "RelativeLoc": [
+            12.429786,
+            1.687036,
+            -0.269367
+          ],
+          "RelativeRot": [
+            0.001393,
+            269.64325,
+            98.715073
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_wave_ad_03.NS_Lucinia_MotorShow_wave_ad_03",
+          "SocketName": "R_DiskB_001_jnt",
+          "RelativeLoc": [
+            8.293346,
+            0.963469,
+            8.332584
+          ],
+          "RelativeRot": [
+            0.00041,
+            269.641968,
+            51.035957
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/Ns_Advanced_Low/NS_Lucinia_MotoShow_trail_ad_low_01.NS_Lucinia_MotoShow_trail_ad_low_01",
+          "SocketName": "R_Cloth_003_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T20/Model/SK_T20_Ctrl.SK_T20_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T20/Model/SK_T20.SK_T20",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_wave_ad_03.NS_Lucinia_MotorShow_wave_ad_03",
+          "SocketName": "L_DiskB_001_jnt",
+          "RelativeLoc": [
+            12.429786,
+            1.687036,
+            -0.269367
+          ],
+          "RelativeRot": [
+            0.001393,
+            269.64325,
+            98.715073
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_wave_ad_03.NS_Lucinia_MotorShow_wave_ad_03",
+          "SocketName": "R_DiskB_001_jnt",
+          "RelativeLoc": [
+            8.293346,
+            0.963469,
+            8.332584
+          ],
+          "RelativeRot": [
+            0.00041,
+            269.641968,
+            51.035957
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_01.NS_Lucinia_MotorShow_screen_ad_01",
+          "SocketName": "M_dianshi_001_003_jnt",
+          "RelativeLoc": [
+            4.9e-05,
+            2.72163,
+            -6e-06
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_05.NS_Lucinia_MotorShow_screen_ad_05",
+          "SocketName": "M_Middle_Screen_001_jnt",
+          "RelativeLoc": [
+            0.029128,
+            -1.120509,
+            0.418007
+          ],
+          "RelativeRot": [
+            -89.168655,
+            89.919029,
+            -89.921623
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_04.NS_Lucinia_MotorShow_screen_ad_04",
+          "SocketName": "M_Gantan_001_jnt",
+          "RelativeLoc": [
+            0.094989,
+            -0.936463,
+            -0.35635
+          ],
+          "RelativeRot": [
+            85.478996,
+            -89.934143,
+            -89.940125
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_03.NS_Lucinia_MotorShow_screen_ad_03",
+          "SocketName": "R_dianshi_002_jnt",
+          "RelativeLoc": [
+            5.053878,
+            8.135948,
+            -9.155457
+          ],
+          "RelativeRot": [
+            -2.5e-05,
+            0.0,
+            -2.596288
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": true,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_03.NS_Lucinia_MotorShow_screen_ad_03",
+          "SocketName": "L_dianshi_002_jnt",
+          "RelativeLoc": [
+            5.080706,
+            8.432829,
+            8.865775
+          ],
+          "RelativeRot": [
+            2.7e-05,
+            -1.5e-05,
+            5.19641
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": true,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_02.NS_Lucinia_MotorShow_screen_ad_02",
+          "SocketName": "L_dianshi_003_jnt",
+          "RelativeLoc": [
+            1.976877,
+            -0.443792,
+            -0.189406
+          ],
+          "RelativeRot": [
+            -0.194468,
+            1.102211,
+            42.027302
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": true,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_02.NS_Lucinia_MotorShow_screen_ad_02",
+          "SocketName": "R_dianshi_003_jnt",
+          "RelativeLoc": [
+            2.234966,
+            -0.541685,
+            0.817359
+          ],
+          "RelativeRot": [
+            -0.561813,
+            180.171722,
+            -137.235275
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": true,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_06.NS_Lucinia_MotorShow_screen_ad_06",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -11.365353,
+            26.174068,
+            -47.038448
+          ],
+          "RelativeRot": [
+            -0.293142,
+            -4.134888,
+            -10.798337
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_06.NS_Lucinia_MotorShow_screen_ad_06",
+          "SocketName": "body",
+          "RelativeLoc": [
+            10.969612,
+            26.042404,
+            -47.225098
+          ],
+          "RelativeRot": [
+            0.394389,
+            7.444664,
+            -9.39743
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_sparkes_ad_01.NS_Lucinia_MotorShow_sparkes_ad_01",
+          "SocketName": "MR_dianshiear_002_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_sparkes_ad_01.NS_Lucinia_MotorShow_sparkes_ad_01",
+          "SocketName": "ML_dianshiear_002_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_wave_ad_01.NS_Lucinia_MotorShow_wave_ad_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            1.671858,
+            -5.917545,
+            19.46697
+          ],
+          "RelativeRot": [
+            -90.0,
+            14.036263,
+            103.343689
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_wave_ad_01.NS_Lucinia_MotorShow_wave_ad_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            1.669966,
+            -5.917554,
+            -19.400351
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            117.387589
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_08.NS_Lucinia_MotorShow_screen_ad_08",
+          "SocketName": "M_AccessoryF_001_jnt",
+          "RelativeLoc": [
+            0.975213,
+            -6.118204,
+            -0.557193
+          ],
+          "RelativeRot": [
+            -90.0,
+            -34.449387,
+            -145.550613
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_screen_ad_09.NS_Lucinia_MotorShow_screen_ad_09",
+          "SocketName": "M_AccessoryF_001_jnt",
+          "RelativeLoc": [
+            9.927814,
+            0.17539,
+            -0.025865
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_fire_ad_01.NS_Lucinia_MotorShow_fire_ad_01",
+          "SocketName": "R_AccessoryJ_002_jnt",
+          "RelativeLoc": [
+            21.7591,
+            -1.353022,
+            -6.050678
+          ],
+          "RelativeRot": [
+            -18.602867,
+            0.000298,
+            -0.000338
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_fire_ad_01.NS_Lucinia_MotorShow_fire_ad_01",
+          "SocketName": "L_AccessoryJ_002_jnt",
+          "RelativeLoc": [
+            21.50779,
+            -1.353281,
+            6.796149
+          ],
+          "RelativeRot": [
+            18.602867,
+            0.000298,
+            -0.000338
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_lighting_ad_01.NS_Lucinia_MotorShow_lighting_ad_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            35.211548,
+            -10.916428,
+            6.41925
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_lighting_ad_01.NS_Lucinia_MotorShow_lighting_ad_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            35.210995,
+            -10.916443,
+            -6.410557
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_lunzi_ad_01.NS_Lucinia_MotorShow_lunzi_ad_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            -65.18544,
+            -65.185425
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotoShow_trail_ad_01.NS_Lucinia_MotoShow_trail_ad_01",
+          "SocketName": "R_Cloth_003_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_sparkesline_ad_01.NS_Lucinia_MotorShow_sparkesline_ad_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            -115.345627,
+            39.937977
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_lunzi_ad_02.NS_Lucinia_MotorShow_lunzi_ad_02",
+          "SocketName": "L_FanA_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_lunzi_ad_02.NS_Lucinia_MotorShow_lunzi_ad_02",
+          "SocketName": "R_FanA_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_lunzi_ad_02.NS_Lucinia_MotorShow_lunzi_ad_02",
+          "SocketName": "R_FanB_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_lunzi_ad_02.NS_Lucinia_MotorShow_lunzi_ad_02",
+          "SocketName": "L_FanB_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_fire_ad_02.NS_Lucinia_MotorShow_fire_ad_02",
+          "SocketName": "L_AccessoryJ_002_jnt",
+          "RelativeLoc": [
+            21.50779,
+            -1.353281,
+            6.796149
+          ],
+          "RelativeRot": [
+            18.602867,
+            0.000298,
+            -0.000338
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_fire_ad_02.NS_Lucinia_MotorShow_fire_ad_02",
+          "SocketName": "R_AccessoryJ_002_jnt",
+          "RelativeLoc": [
+            21.7591,
+            -1.353022,
+            -6.050678
+          ],
+          "RelativeRot": [
+            -18.602867,
+            0.000298,
+            -0.000338
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotorShow_lighting_ad_02.NS_Lucinia_MotorShow_lighting_ad_02",
+          "SocketName": "M_Gantan_001_jnt",
+          "RelativeLoc": [
+            0.0,
+            -50.0,
+            -30.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Lucinia/Ns_Advanced/NS_Lucinia_MotoShow_smoke_ad_01.NS_Lucinia_MotoShow_smoke_ad_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            0.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Lobby/AM_Lucinia_Lobby_Motorshow_1.AM_Lucinia_Lobby_Motorshow_1",
+      "AdditionalMeshAnim": {
+        "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Lobby/AM_Lucinia_Lobby_Motorshow_Bag_1.AM_Lucinia_Lobby_Motorshow_Bag_1"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Lobby/AM_Lucinia_Lobby_Motorshow_2.AM_Lucinia_Lobby_Motorshow_2",
+      "AdditionalMeshAnim": {
+        "Bag": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Lobby/AM_Lucinia_Lobby_Motorshow_Bag_2.AM_Lucinia_Lobby_Motorshow_Bag_2"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Lucinia/Animation/Lobby/AM_Lucinia_Lobby_Motorshow_SpecialIdle.AM_Lucinia_Lobby_Motorshow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Lucinia.SFX_System_Character_Lucinia"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -50.0,
+    10.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Lucinia.T_Dynamic_Motor_Lucinia",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Lucinia.T_Dynamic_GachaMotor_S_Lucinia"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -95.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Lucinia_AllAttack_VFX.LS_Lucinia_AllAttack_VFX"
+}

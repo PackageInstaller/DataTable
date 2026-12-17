@@ -1,0 +1,1264 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Yang.BP_Vehicle_Yang_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Yang_Display.BP_Vehichle_Yang_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Skill",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T18/Model/SK_T18_Skill.SK_T18_Skill",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Coin1",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yang/Prop/SK_Yang_Coin.SK_Yang_Coin",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Coin2",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yang/Prop/SK_Yang_Coin.SK_Yang_Coin",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Coin3",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yang/Prop/SK_Yang_Coin.SK_Yang_Coin",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Coin4",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yang/Prop/SK_Yang_Coin.SK_Yang_Coin",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Coin5",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yang/Prop/SK_Yang_Coin.SK_Yang_Coin",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Coin6",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yang/Prop/SK_Yang_Coin.SK_Yang_Coin",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bird",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yang/Prop/SK_Yang_Bird_02.SK_Yang_Bird_02",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T18/Model/SK_T18_Ctrl.SK_T18_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T18/Model/SK_T18.SK_T18",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T18/Model/MI_T18_Main.MI_T18_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T18/Model/MI_T18_Main_01.MI_T18_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/T18/Model/MI_T18_Tr.MI_T18_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_Quick_01.MI_T0X_Tyre_Quick_01"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_01.NS_Yang_MotorSkill_light_ad_low_01",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            54.154575,
+            27.856155,
+            -0.265762
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_01.NS_Yang_MotorSkill_light_ad_low_01",
+          "SocketName": "Eff_Light02",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_03.NS_Yang_MotorSkill_light_ad_low_03",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            7.567585,
+            0.859656,
+            5.199199
+          ],
+          "RelativeRot": [
+            50.928268,
+            0.888282,
+            90.561523
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_03.NS_Yang_MotorSkill_light_ad_low_03",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            7.898518,
+            0.876534,
+            -5.294452
+          ],
+          "RelativeRot": [
+            50.897198,
+            179.970413,
+            -90.713264
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_05.NS_Yang_MotorSkill_light_ad_low_05",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            1.070724,
+            19.126705,
+            36.192036
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_05.NS_Yang_MotorSkill_light_ad_low_05",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            1.189159,
+            18.91448,
+            -36.182709
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_06.NS_Yang_MotorSkill_light_ad_low_06",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            6.977116,
+            1.659014,
+            20.956423
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_06.NS_Yang_MotorSkill_light_ad_low_06",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            6.980324,
+            1.353687,
+            -20.763847
+          ],
+          "RelativeRot": [
+            0.0,
+            180.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_12.NS_Yang_MotorSkill_light_ad_low_12",
+          "SocketName": "body",
+          "RelativeLoc": [
+            10.483643,
+            35.061462,
+            -142.863953
+          ],
+          "RelativeRot": [
+            -83.941666,
+            -0.000451,
+            -4e-06
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_12.NS_Yang_MotorSkill_light_ad_low_12",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -10.422104,
+            35.126724,
+            -142.854004
+          ],
+          "RelativeRot": [
+            -82.780815,
+            -179.997299,
+            179.994476
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_12.NS_Yang_MotorSkill_light_ad_low_12",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -10.730618,
+            46.597534,
+            -146.308929
+          ],
+          "RelativeRot": [
+            -82.780815,
+            -179.997299,
+            179.994476
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_12.NS_Yang_MotorSkill_light_ad_low_12",
+          "SocketName": "body",
+          "RelativeLoc": [
+            10.681991,
+            46.565849,
+            -146.347778
+          ],
+          "RelativeRot": [
+            -83.941666,
+            -0.000451,
+            -4e-06
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_07.NS_Yang_MotorSkill_light_ad_low_07",
+          "SocketName": "L_lightOpen_jnt",
+          "RelativeLoc": [
+            -9.968472,
+            7.123242,
+            3.325233
+          ],
+          "RelativeRot": [
+            -3.05028,
+            0.001003,
+            -0.001037
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/Ns_Advanced_Low/NS_Yang_MotorSkill_light_ad_low_08.NS_Yang_MotorSkill_light_ad_low_08",
+          "SocketName": "R_lightOpen_jnt",
+          "RelativeLoc": [
+            9.518865,
+            -7.11416,
+            -3.123921
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T18/Model/SK_T18_Ctrl.SK_T18_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T18/Model/SK_T18.SK_T18",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T18/Model/MI_T18_Main.MI_T18_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T18/Model/MI_T18_Main_01.MI_T18_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/T18/Model/MI_T18_Tr.MI_T18_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_Quick_01.MI_T0X_Tyre_Quick_01"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_01.NS_Yang_MotorSkill_light_ad_01",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            54.154575,
+            27.856155,
+            -0.265762
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_01.NS_Yang_MotorSkill_light_ad_01",
+          "SocketName": "Eff_Light02",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_03.NS_Yang_MotorSkill_light_ad_03",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            7.898518,
+            0.876534,
+            -5.294452
+          ],
+          "RelativeRot": [
+            50.897198,
+            179.970413,
+            -90.713264
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_03.NS_Yang_MotorSkill_light_ad_03",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            7.567585,
+            0.859656,
+            5.199199
+          ],
+          "RelativeRot": [
+            50.928268,
+            0.888282,
+            90.561523
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_05.NS_Yang_MotorSkill_light_ad_05",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            1.189159,
+            18.91448,
+            -36.182709
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_05.NS_Yang_MotorSkill_light_ad_05",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            1.070724,
+            19.126705,
+            36.192036
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_06.NS_Yang_MotorSkill_light_ad_06",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            6.977116,
+            1.659014,
+            20.956423
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_06.NS_Yang_MotorSkill_light_ad_06",
+          "SocketName": "Eff_Light03",
+          "RelativeLoc": [
+            6.980324,
+            1.353687,
+            -20.763847
+          ],
+          "RelativeRot": [
+            0.0,
+            180.0,
+            -90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_09.NS_Yang_MotorSkill_light_ad_09",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -29.007151,
+            14.955269,
+            -8.826276
+          ],
+          "RelativeRot": [
+            4.707011,
+            -217.630157,
+            276.266785
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_09_2.NS_Yang_MotorSkill_light_ad_09_2",
+          "SocketName": "body",
+          "RelativeLoc": [
+            29.83462,
+            14.938515,
+            -8.798195
+          ],
+          "RelativeRot": [
+            5.467846,
+            37.609982,
+            84.729683
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_10.NS_Yang_MotorSkill_light_ad_10",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -27.978592,
+            52.800533,
+            -2.168186
+          ],
+          "RelativeRot": [
+            -1.572141,
+            -166.479767,
+            -82.307617
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_10.NS_Yang_MotorSkill_light_ad_10",
+          "SocketName": "body",
+          "RelativeLoc": [
+            27.972343,
+            52.694561,
+            -2.202114
+          ],
+          "RelativeRot": [
+            -1.868809,
+            -13.562901,
+            81.967644
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_12.NS_Yang_MotorSkill_light_ad_12",
+          "SocketName": "body",
+          "RelativeLoc": [
+            10.681991,
+            46.565849,
+            -146.347778
+          ],
+          "RelativeRot": [
+            -83.941666,
+            -0.000451,
+            -4e-06
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_12.NS_Yang_MotorSkill_light_ad_12",
+          "SocketName": "body",
+          "RelativeLoc": [
+            10.483643,
+            35.061462,
+            -142.863953
+          ],
+          "RelativeRot": [
+            -83.941666,
+            -0.000451,
+            -4e-06
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_12.NS_Yang_MotorSkill_light_ad_12",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -10.422104,
+            35.126724,
+            -142.854004
+          ],
+          "RelativeRot": [
+            -82.780815,
+            -179.997299,
+            179.994476
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_12.NS_Yang_MotorSkill_light_ad_12",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -10.730618,
+            46.597534,
+            -146.308929
+          ],
+          "RelativeRot": [
+            -82.780815,
+            -179.997299,
+            179.994476
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_02.NS_Yang_MotorSkill_light_ad_02",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -27.66568,
+            24.740583,
+            19.112568
+          ],
+          "RelativeRot": [
+            -0.663641,
+            -172.694839,
+            7.125501
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_04.NS_Yang_MotorSkill_light_ad_04",
+          "SocketName": "Eff_Light02",
+          "RelativeLoc": [
+            3.847519,
+            -4.991697,
+            6.3e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_04.NS_Yang_MotorSkill_light_ad_04",
+          "SocketName": "Eff_Light02",
+          "RelativeLoc": [
+            8.793695,
+            5.677787,
+            1.8e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            90.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_lunlight_ad_09.NS_Yang_MotorSkill_lunlight_ad_09",
+          "SocketName": "M_Knob_001_jnt",
+          "RelativeLoc": [
+            -0.000362,
+            4e-06,
+            0.271865
+          ],
+          "RelativeRot": [
+            90.0,
+            38.437374,
+            38.43742
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_lunlight_ad_09.NS_Yang_MotorSkill_lunlight_ad_09",
+          "SocketName": "M_Knob_002_jnt",
+          "RelativeLoc": [
+            -6e-05,
+            2e-06,
+            0.171507
+          ],
+          "RelativeRot": [
+            90.0,
+            0.949446,
+            0.949399
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_lunlight_ad_09.NS_Yang_MotorSkill_lunlight_ad_09",
+          "SocketName": "M_Knob_003_jnt",
+          "RelativeLoc": [
+            9.5e-05,
+            -1e-05,
+            -0.077032
+          ],
+          "RelativeRot": [
+            90.0,
+            -180.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_13.NS_Yang_MotorSkill_light_ad_13",
+          "SocketName": "M_Knob_001_jnt",
+          "RelativeLoc": [
+            -0.058255,
+            0.507478,
+            0.31412
+          ],
+          "RelativeRot": [
+            89.059128,
+            -96.459862,
+            -96.356873
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_13.NS_Yang_MotorSkill_light_ad_13",
+          "SocketName": "M_Knob_002_jnt",
+          "RelativeLoc": [
+            0.040166,
+            0.517888,
+            0.068723
+          ],
+          "RelativeRot": [
+            89.121063,
+            -95.932686,
+            -95.826576
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_13.NS_Yang_MotorSkill_light_ad_13",
+          "SocketName": "M_Knob_003_jnt",
+          "RelativeLoc": [
+            -0.227726,
+            0.661434,
+            0.137659
+          ],
+          "RelativeRot": [
+            89.055801,
+            -94.537491,
+            -95.260414
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_lunzi_ad_03.NS_Yang_MotorSkill_lunzi_ad_03",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_07.NS_Yang_MotorSkill_light_ad_07",
+          "SocketName": "L_lightOpen_jnt",
+          "RelativeLoc": [
+            -9.968472,
+            7.123242,
+            3.325233
+          ],
+          "RelativeRot": [
+            -3.05028,
+            0.001003,
+            -0.001037
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/Ns_Advanced/NS_Yang_MotorSkill_light_ad_08.NS_Yang_MotorSkill_light_ad_08",
+          "SocketName": "R_lightOpen_jnt",
+          "RelativeLoc": [
+            9.518865,
+            -7.11416,
+            -3.123921
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yang/NS_Resident/NS_Yang_MotorShow_Sparke_re_01.NS_Yang_MotorShow_Sparke_re_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            5.141693,
+            -80.807457,
+            47.177757
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_1.AM_Yang_Lobby_MotorShow_1",
+      "AdditionalMeshAnim": {
+        "Skill": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Skill_Montage_1.AM_Yang_Lobby_MotorShow_Skill_Montage_1",
+        "Coin1": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_01.AM_Yang_Lobby_MotorShow_Yang_Coin_01",
+        "Coin2": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_02.AM_Yang_Lobby_MotorShow_Yang_Coin_02",
+        "Coin3": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_03.AM_Yang_Lobby_MotorShow_Yang_Coin_03",
+        "Coin4": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_04.AM_Yang_Lobby_MotorShow_Yang_Coin_04",
+        "Coin5": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_05.AM_Yang_Lobby_MotorShow_Yang_Coin_05",
+        "Coin6": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_06.AM_Yang_Lobby_MotorShow_Yang_Coin_06"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_2.AM_Yang_Lobby_MotorShow_2",
+      "AdditionalMeshAnim": {
+        "Skill": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Skill_Montage_2.AM_Yang_Lobby_MotorShow_Skill_Montage_2",
+        "Coin1": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_01.AM_Yang_Lobby_MotorShow_Yang_Coin_01",
+        "Coin2": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_02.AM_Yang_Lobby_MotorShow_Yang_Coin_02",
+        "Coin3": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_03.AM_Yang_Lobby_MotorShow_Yang_Coin_03",
+        "Coin4": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_04.AM_Yang_Lobby_MotorShow_Yang_Coin_04",
+        "Coin5": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_05.AM_Yang_Lobby_MotorShow_Yang_Coin_05",
+        "Coin6": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_Yang_Coin_06.AM_Yang_Lobby_MotorShow_Yang_Coin_06"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_SpecialIdle.AM_Yang_Lobby_MotorShow_SpecialIdle",
+        "AdditionalMeshAnim": {
+          "Bird": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_SpecialIdle_Bird_02.AM_Yang_Lobby_MotorShow_SpecialIdle_Bird_02",
+          "Coin1": "/Game/SMG/Art/Character/Human/Yang/Animation/Lobby/AM_Yang_Lobby_MotorShow_SpecialIdle_Coin.AM_Yang_Lobby_MotorShow_SpecialIdle_Coin"
+        },
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Yang.SFX_System_Character_Yang"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -60.0,
+    40.0,
+    5.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Yang.T_Dynamic_Motor_Yang",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Yang.T_Dynamic_GachaMotor_S_Yang"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -100.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -20.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -70.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Yang_AllAttack_VFX.LS_Yang_AllAttack_VFX"
+}

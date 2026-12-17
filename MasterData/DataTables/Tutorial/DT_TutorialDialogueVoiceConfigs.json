@@ -1,0 +1,27 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueVoiceConfigRow.STutorialDialogueVoiceConfigRow",
+  "count": 5,
+  "rows": {
+    "Mute": {
+      "CfgID": -1,
+      "NameKey": "Mute"
+    },
+    "Kyre": {
+      "CfgID": 0,
+      "NameKey": "Kyre"
+    },
+    "Nana": {
+      "CfgID": 101,
+      "NameKey": "NaNa"
+    },
+    "NewRow": {
+      "CfgID": 104,
+      "NameKey": "Add"
+    },
+    "Prome": {
+      "CfgID": 105,
+      "NameKey": "Prome"
+    }
+  }
+}

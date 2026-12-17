@@ -1,0 +1,60 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1462169744",
+        "@GUID": "{91DEDA20-09B8-4EA9-8A7E-2DBEEAC7794E}",
+        "@Language": "SFX",
+        "@Hash": "889430532",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BP\\BNK_VO_Tutorial_BP",
+        "ShortName": "BNK_VO_Tutorial_BP",
+        "Path": "BNK_VO_Tutorial_BP.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4091692679",
+              "@Name": "Play_VO_Tutorial_BP_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BP\\Play_VO_Tutorial_BP_001_Kyre",
+              "@GUID": "{8C0CE5D0-0FBF-4DD3-9A82-2EE9297D35C2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1559275334",
+              "@Name": "Play_VO_Tutorial_BP_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_BP\\Play_VO_Tutorial_BP_002_Kyre",
+              "@GUID": "{DB410C28-27EC-49EB-B6F3-0452CFCBADB5}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2831318470",
+              "@Name": "VO_Tutorial_BP_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BP\\VO_Tutorial_BP\\VO_Tutorial_BP_001_Kyre\\VO_Tutorial_BP_001_Kyre",
+              "@GUID": "{C7E05193-2D64-4B0F-ACE0-61F4E583908E}"
+            },
+            {
+              "@Id": "1068768519",
+              "@Name": "VO_Tutorial_BP_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_BP\\VO_Tutorial_BP\\VO_Tutorial_BP_002_Kyre\\VO_Tutorial_BP_002_Kyre",
+              "@GUID": "{DEE27B3A-3EF2-4D6D-B797-323FD1C80E40}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

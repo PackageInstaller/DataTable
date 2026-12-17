@@ -1,0 +1,238 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 33,
+  "rows": {
+    "Area_SwitchRogueTab_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，快看！<TutorialTextSP>大都会巡查</>解锁了，进去看看喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_EnterLobby_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "初来乍到，我们先来一场模拟演练吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_OpenFormationList_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "先联系你要派遣的RIDER，一起参加大都会巡查吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroduceMonsterColor_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这次的癔兽属性颜色是红蓝，就让红蓝属性的RIDER上场吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_SelectMember_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "派遣<TutorialTextSP>游希、艾冻冻、普罗米和娜娜</>吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroduceMBTI_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "不错嘛，<TutorialTextSP>MBTI</>分布也很均匀，这在之后有大用处喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_StartEvent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "一切准备就绪，出发吧，领航员！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroMBTIEvent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这次事件中遇到了新RIDER。RIDER是完成大都会巡查的主力，多多益善，叫上她一起吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroAndSelectFirstMember_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "偷偷告诉你，本喵已经把最符合事件要求的RIDER排在了前面，上阵<TutorialTextSP>艾冻冻</>吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_009_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroMBTIEventRequirements_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当当~刚刚说的MBTI派上用场了，这次事件需要<TutorialTextSP>ENTP</>，艾冻冻是<TutorialTextSP>ENFP</>，挺符合的吧?",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_010_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_SelectMBTIEventOtherRider_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "但想要达到100%的成功率，还差一个拥有【思维】——也就是【T】特质的RIDER，就让<TutorialTextSP>普罗米</>去吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_011_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroActionPoints_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "RIDER们完成一次事件就会消耗<TutorialTextSP>行动力</>，艾冻冻和普罗米都会扣掉1点。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_012_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_StartMBTIEvent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "准备好了就出发吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_013_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroMBTIEventRewards_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "事件结束后可以拿到结算奖励，参与这次事件的RIDER们还可以获得MBTI经验。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_014_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroMBTIEventRiderSelection_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "邀请RIDER的时候，可以让她们MBTI分布得更均匀，也可以选择战力更高的RIDER。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_015_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_SelectFirstBattleEvent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "同一个节点里可以遇见多个事件，我们选战斗事件试试！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_016_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_BattlePointRequirements_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "战斗事件的成功率，是比较上阵RIDER的战力和事件要求的战力得出来的，用拼战力的方式效果会更好喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_017_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_SelectFirstBattleEventMembers_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "RIDER们看起来都跃跃欲试了，选择4位行动力高的RIDER优先上阵吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_018_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_StartFirstBattleEvent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "同样的，战斗事件也需要消耗行动力。如果上阵4名RIDER成功率不高时，领航员可以尝试手动战斗。即刻出发吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_019_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroBuilds_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这是<TutorialTextSP>造物</>，能让本次巡查进行得更加顺利。选择一个想要的收下吧喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_020_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroRecoverActionPoints_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "完成一个节点内的所有事件后，我们就会前往新的节点。这时，全员行动力会恢复1点。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_021_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroImprints_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这是<TutorialTextSP>印记</>，可以强化RIDER的战斗能力，在战斗中为你助力！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_022_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_CheckDoubleImprints_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "强力的<TutorialTextSP>双重印记</>会大幅强化RIDER们的战斗力，点击路径查看如何获得它们吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_023_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroDoubleImprints_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "走吧！我们的目标是，拿到更多双重印记！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_024_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_SelectFirstChanllengeEvent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵呜？我们好像来到了一个新的节点。这次的事件有些不同寻常，快去看看吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_025_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroEventDiff_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这个事件的要求和行动力消耗更高，不过奖励也更丰富。一起战胜它吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_026_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_SelectFixedBattleEvent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "看来我们已经抵达了最终节点。打起精神领航员，决战就要开始了！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_027_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_SelectFixedBattleEventMembers_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "派上最强的队伍，准备迎战吧！注意，第一个上阵的RIDER才是队长哦。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_028_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_End_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "干得漂亮，我们成功完成了本次巡查！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_029_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_EnterTalent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "为了后续的巡查任务顺利进行，先去激活更多<TutorialTextSP>战术</>吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_030_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_ActivateTalent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里的战术需要依次激活。我们先点击这个前置战术试试！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_031_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_IntroGifts_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "巡查完成能收获<TutorialTextSP>癔兽结晶</>，可以去巡查补给商店换成资源。注意，每周的获取量是有上限的喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_032_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_Rogue_EnterShop_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "一起去商店看看能采购些什么吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_033_Kyre",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3104929815",
+        "@GUID": "{2D4D5D46-EA7A-4B90-AA18-DBC4DF7D2B3A}",
+        "@Language": "SFX",
+        "@Hash": "4070980114",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MiniRogue\\BNK_VO_Tutorial_MiniRogue",
+        "ShortName": "BNK_VO_Tutorial_MiniRogue",
+        "Path": "BNK_VO_Tutorial_MiniRogue.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3853834540",
+              "@Name": "Play_VO_Tutorial_MiniRogue_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MiniRogue\\Play_VO_Tutorial_MiniRogue_001_Kyre",
+              "@GUID": "{836EBC39-6269-4D1E-A8E3-4D98D56FDF8D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3438390825",
+              "@Name": "Play_VO_Tutorial_MiniRogue_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MiniRogue\\Play_VO_Tutorial_MiniRogue_002_Kyre",
+              "@GUID": "{85B2D7B4-24D0-4AA5-A0C8-C1E750F9DCD6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3893570638",
+              "@Name": "Play_VO_Tutorial_MiniRogue_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MiniRogue\\Play_VO_Tutorial_MiniRogue_003_Kyre",
+              "@GUID": "{57DD0748-C7B0-4DA0-804E-2A9468EE23FB}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2249317331",
+              "@Name": "VO_Tutorial_MiniRogue_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MiniRogue\\VO_Tutorial_MiniRogue\\VO_Tutorial_MiniRogue_001_Kyre\\VO_Tutorial_MiniRogue_001_Kyre",
+              "@GUID": "{A1B4FA8B-0864-48A1-93B9-0AD5C7C99502}"
+            },
+            {
+              "@Id": "2475104946",
+              "@Name": "VO_Tutorial_MiniRogue_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MiniRogue\\VO_Tutorial_MiniRogue\\VO_Tutorial_MiniRogue_002_Kyre\\VO_Tutorial_MiniRogue_002_Kyre",
+              "@GUID": "{092D2684-18D3-451C-8F27-792607C8134F}"
+            },
+            {
+              "@Id": "1690336541",
+              "@Name": "VO_Tutorial_MiniRogue_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MiniRogue\\VO_Tutorial_MiniRogue\\VO_Tutorial_MiniRogue_003_Kyre\\VO_Tutorial_MiniRogue_003_Kyre",
+              "@GUID": "{6072D366-A286-46CC-BC16-7285ACC72960}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

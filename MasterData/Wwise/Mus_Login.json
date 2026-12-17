@@ -1,0 +1,376 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1856760896",
+        "@GUID": "{88768E03-0411-4C43-AC26-28B18D354026}",
+        "@Language": "SFX",
+        "@Hash": "2065255676",
+        "ObjectPath": "\\SoundBanks\\Music_Login\\Mus_Login",
+        "ShortName": "Mus_Login",
+        "Path": "Mus_Login.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3489947985",
+              "@Name": "Play_Mus_Login",
+              "@ObjectPath": "\\Events\\Music_Login\\Play_Mus_Login",
+              "@GUID": "{910CAA72-93C7-4D8B-9342-C50A892FB7D5}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "702479995",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Login\\Mus_System_Login_BPM160_250630.wav",
+                  "Path": "SFX\\Music\\Login\\Mus_System_Login_BPM160_250630_F69A0B32.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "702479995",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Login\\Mus_System_Login_BPM160_250630.wav",
+                  "Path": "SFX\\Music\\Login\\Mus_System_Login_BPM160_250630_F69A0B32.wem",
+                  "PrefetchSize": "4430"
+                }
+              }
+            },
+            {
+              "@Id": "4045322086",
+              "@Name": "Play_Mus_Login_Enter",
+              "@ObjectPath": "\\Events\\Music_Login\\Play_Mus_Login_Enter",
+              "@GUID": "{4640FBE1-FCF5-4631-84FE-68C9A8AC967E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.25",
+              "@DurationMax": "7.25",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "310301028",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\Jingle\\Music_Theme_Jingle_BPM160_250612.wav",
+                    "Path": "SFX\\Music\\DLG\\Jingle\\Music_Theme_Jingle_BPM160_250612_F69A0B32.wem"
+                  },
+                  {
+                    "@Id": "780869567",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\Jingle\\Music_Theme_Jingle_Long_BPM160_250612.wav",
+                    "Path": "SFX\\Music\\DLG\\Jingle\\Music_Theme_Jingle_Long_BPM160_250612_F69A0B32.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "310301028",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\Jingle\\Music_Theme_Jingle_BPM160_250612.wav",
+                    "Path": "SFX\\Music\\DLG\\Jingle\\Music_Theme_Jingle_BPM160_250612_F69A0B32.wem",
+                    "PrefetchSize": "1621"
+                  },
+                  {
+                    "@Id": "780869567",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\Jingle\\Music_Theme_Jingle_Long_BPM160_250612.wav",
+                    "Path": "SFX\\Music\\DLG\\Jingle\\Music_Theme_Jingle_Long_BPM160_250612_F69A0B32.wem",
+                    "PrefetchSize": "1568"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3866264364",
+              "@Name": "Set_State_Mus_Bus_LowPass_Off",
+              "@ObjectPath": "\\Events\\Music\\Music_Global\\Music_Bus\\Set_State_Mus_Bus_LowPass_Off",
+              "@GUID": "{FD51C38B-4429-416D-8505-E399ED4558B7}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "4089395871",
+                  "@Name": "Mus_Bus_LowPass_Off",
+                  "@ObjectPath": "\\States\\Music\\Music_Bus\\Mus_Bus_LowPass\\Mus_Bus_LowPass_Off",
+                  "@GUID": "{CE73ACE7-56F8-496A-B18C-EE0FC1416A52}"
+                }
+              }
+            },
+            {
+              "@Id": "1162683846",
+              "@Name": "Set_State_Mus_Bus_LowPass_On",
+              "@ObjectPath": "\\Events\\Music\\Music_Global\\Music_Bus\\Set_State_Mus_Bus_LowPass_On",
+              "@GUID": "{DCEC89C0-B78A-4958-9F87-1237C0EB175D}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "3710834891",
+                  "@Name": "Mus_Bus_LowPass_On",
+                  "@ObjectPath": "\\States\\Music\\Music_Bus\\Mus_Bus_LowPass\\Mus_Bus_LowPass_On",
+                  "@GUID": "{B54EE87B-6D15-483A-841A-951A2F5CDB84}"
+                }
+              }
+            },
+            {
+              "@Id": "1370803719",
+              "@Name": "Set_State_Mus_Login_Reset_All",
+              "@ObjectPath": "\\Events\\Music\\Music_Global\\Music_Reset\\Set_State_Mus_Login_Reset_All",
+              "@GUID": "{DEE820BA-2279-4C76-A4E3-C391237F0636}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music_Login\\Mus_Login\\None",
+                    "@GUID": "{97009BF1-C3A6-48D1-BA93-59F451CB168B}"
+                  },
+                  {
+                    "@Id": "1744713829",
+                    "@Name": "Mus_Battle_SlowMotion_Off",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_SlowMotion\\Mus_Battle_SlowMotion_Off",
+                    "@GUID": "{47EA73EB-8593-4A08-91B3-E9C59DAB7729}"
+                  },
+                  {
+                    "@Id": "3839093948",
+                    "@Name": "Mus_Battle_Idle_On",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+                    "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}"
+                  },
+                  {
+                    "@Id": "4089395871",
+                    "@Name": "Mus_Bus_LowPass_Off",
+                    "@ObjectPath": "\\States\\Music\\Music_Bus\\Mus_Bus_LowPass\\Mus_Bus_LowPass_Off",
+                    "@GUID": "{CE73ACE7-56F8-496A-B18C-EE0FC1416A52}"
+                  }
+                ]
+              },
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "2509919713",
+                  "@Name": "Music_Battle_SlowMotion_Off",
+                  "@ObjectPath": "\\Switches\\Music\\Music_Battle_SlowMotion\\Music_Battle_SlowMotion_Off",
+                  "@GUID": "{E5D72632-1FC7-4539-AB4D-8DB10D72D7EC}"
+                }
+              }
+            },
+            {
+              "@Id": "2269544605",
+              "@Name": "Set_State_Mus_Reset_All",
+              "@ObjectPath": "\\Events\\Music\\Music_Global\\Music_Reset\\Set_State_Mus_Reset_All",
+              "@GUID": "{D81DD19C-7FA7-4AE5-AD99-5D4B2B029857}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music_Login\\Mus_Login\\None",
+                    "@GUID": "{97009BF1-C3A6-48D1-BA93-59F451CB168B}"
+                  },
+                  {
+                    "@Id": "1744713829",
+                    "@Name": "Mus_Battle_SlowMotion_Off",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_SlowMotion\\Mus_Battle_SlowMotion_Off",
+                    "@GUID": "{47EA73EB-8593-4A08-91B3-E9C59DAB7729}"
+                  },
+                  {
+                    "@Id": "3839093948",
+                    "@Name": "Mus_Battle_Idle_On",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+                    "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}"
+                  },
+                  {
+                    "@Id": "4089395871",
+                    "@Name": "Mus_Bus_LowPass_Off",
+                    "@ObjectPath": "\\States\\Music\\Music_Bus\\Mus_Bus_LowPass\\Mus_Bus_LowPass_Off",
+                    "@GUID": "{CE73ACE7-56F8-496A-B18C-EE0FC1416A52}"
+                  }
+                ]
+              },
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "2509919713",
+                  "@Name": "Music_Battle_SlowMotion_Off",
+                  "@ObjectPath": "\\Switches\\Music\\Music_Battle_SlowMotion\\Music_Battle_SlowMotion_Off",
+                  "@GUID": "{E5D72632-1FC7-4539-AB4D-8DB10D72D7EC}"
+                }
+              }
+            },
+            {
+              "@Id": "4112722578",
+              "@Name": "Set_State_Mus_Reset_Battle",
+              "@ObjectPath": "\\Events\\Music\\Music_Global\\Music_Reset\\Set_State_Mus_Reset_Battle",
+              "@GUID": "{32DA4915-B2A4-4507-BFB3-D47CB5F6FB75}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Sections\\None",
+                    "@GUID": "{B88F51DC-9E3D-49CE-9704-E0A4DF6EA148}"
+                  },
+                  {
+                    "@Id": "1744713829",
+                    "@Name": "Mus_Battle_SlowMotion_Off",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_SlowMotion\\Mus_Battle_SlowMotion_Off",
+                    "@GUID": "{47EA73EB-8593-4A08-91B3-E9C59DAB7729}"
+                  },
+                  {
+                    "@Id": "3839093948",
+                    "@Name": "Mus_Battle_Idle_On",
+                    "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+                    "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}"
+                  }
+                ]
+              },
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "2509919713",
+                  "@Name": "Music_Battle_SlowMotion_Off",
+                  "@ObjectPath": "\\Switches\\Music\\Music_Battle_SlowMotion\\Music_Battle_SlowMotion_Off",
+                  "@GUID": "{E5D72632-1FC7-4539-AB4D-8DB10D72D7EC}"
+                }
+              }
+            },
+            {
+              "@Id": "3164929521",
+              "@Name": "Set_State_Mus_Reset_Drama",
+              "@ObjectPath": "\\Events\\Music\\Music_Global\\Music_Reset\\Set_State_Mus_Reset_Drama",
+              "@GUID": "{04151D9F-C400-4BEA-9E8F-728815C40BCC}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_Drama\\Mus_Drama_Triggers\\None",
+                    "@GUID": "{7DF7A42C-26A1-4F29-B0A4-AC7903B460D9}"
+                  },
+                  {
+                    "@Id": "4203043868",
+                    "@Name": "Mus_Drama_Silence_Off",
+                    "@ObjectPath": "\\States\\Music\\Music_Drama\\Mus_Drama_Triggers\\Mus_Drama_Silence_Off",
+                    "@GUID": "{63AD9917-CCC9-4620-9E2D-5ED7F0A54BE5}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3649037401",
+              "@Name": "Stop_Mus_All",
+              "@ObjectPath": "\\Events\\Music\\Music_Global\\Stop_Mus_All",
+              "@GUID": "{FCD088BD-C133-4CF5-A59D-499847600589}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1212287639",
+              "@Name": "Stop_Mus_Login",
+              "@ObjectPath": "\\Events\\Music_Login\\Stop_Mus_Login",
+              "@GUID": "{70365A0E-17DB-4B4F-92D8-075BA1D88011}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2389198911",
+              "@Name": "Stop_Mus_Login_All",
+              "@ObjectPath": "\\Events\\Music\\Music_Global\\Stop_Mus_Login_All",
+              "@GUID": "{347DB0C1-6205-4689-B7BF-09622E461E8C}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "StateGroups": {
+          "StateGroup": [
+            {
+              "@Id": "748895195",
+              "@Name": "None",
+              "@ObjectPath": "\\States\\Music_Login\\Mus_Login\\None",
+              "@GUID": "{97009BF1-C3A6-48D1-BA93-59F451CB168B}",
+              "States": {}
+            },
+            {
+              "@Id": "1744713829",
+              "@Name": "Mus_Battle_SlowMotion_Off",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_SlowMotion\\Mus_Battle_SlowMotion_Off",
+              "@GUID": "{47EA73EB-8593-4A08-91B3-E9C59DAB7729}",
+              "States": {}
+            },
+            {
+              "@Id": "3710834891",
+              "@Name": "Mus_Bus_LowPass_On",
+              "@ObjectPath": "\\States\\Music\\Music_Bus\\Mus_Bus_LowPass\\Mus_Bus_LowPass_On",
+              "@GUID": "{B54EE87B-6D15-483A-841A-951A2F5CDB84}",
+              "States": {}
+            },
+            {
+              "@Id": "3839093948",
+              "@Name": "Mus_Battle_Idle_On",
+              "@ObjectPath": "\\States\\Music\\Music_Battle\\Mus_Battle_Idle\\Mus_Battle_Idle_On",
+              "@GUID": "{7BFAFA58-019D-4474-A9BF-E8D4596720D5}",
+              "States": {}
+            },
+            {
+              "@Id": "4089395871",
+              "@Name": "Mus_Bus_LowPass_Off",
+              "@ObjectPath": "\\States\\Music\\Music_Bus\\Mus_Bus_LowPass\\Mus_Bus_LowPass_Off",
+              "@GUID": "{CE73ACE7-56F8-496A-B18C-EE0FC1416A52}",
+              "States": {}
+            },
+            {
+              "@Id": "4203043868",
+              "@Name": "Mus_Drama_Silence_Off",
+              "@ObjectPath": "\\States\\Music\\Music_Drama\\Mus_Drama_Triggers\\Mus_Drama_Silence_Off",
+              "@GUID": "{63AD9917-CCC9-4620-9E2D-5ED7F0A54BE5}",
+              "States": {}
+            }
+          ]
+        },
+        "SwitchGroups": {
+          "SwitchGroup": {
+            "@Id": "2509919713",
+            "@Name": "Music_Battle_SlowMotion_Off",
+            "@ObjectPath": "\\Switches\\Music\\Music_Battle_SlowMotion\\Music_Battle_SlowMotion_Off",
+            "@GUID": "{E5D72632-1FC7-4539-AB4D-8DB10D72D7EC}",
+            "Switches": {}
+          }
+        }
+      }
+    }
+  }
+}

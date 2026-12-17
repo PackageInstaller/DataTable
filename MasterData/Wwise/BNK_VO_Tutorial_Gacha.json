@@ -1,0 +1,125 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "200376872",
+        "@GUID": "{77E084BD-45D1-458F-8582-B9166EEF95B2}",
+        "@Language": "SFX",
+        "@Hash": "3900291132",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Gacha\\BNK_VO_Tutorial_Gacha",
+        "ShortName": "BNK_VO_Tutorial_Gacha",
+        "Path": "BNK_VO_Tutorial_Gacha.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1015363917",
+              "@Name": "Play_VO_Tutorial_Gacha_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Gacha\\Play_VO_Tutorial_Gacha_001_Kyre",
+              "@GUID": "{9BAA174C-E014-469C-BEA4-784780516AE2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "331451312",
+              "@Name": "Play_VO_Tutorial_Gacha_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Gacha\\Play_VO_Tutorial_Gacha_002_Kyre",
+              "@GUID": "{86806BA6-AC41-4950-8F9E-A9BCA53DDCF3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2562708803",
+              "@Name": "Play_VO_Tutorial_Gacha_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Gacha\\Play_VO_Tutorial_Gacha_003_Kyre",
+              "@GUID": "{43A564C2-2DE8-4B32-8250-AE5D7338F3FE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3041898086",
+              "@Name": "Play_VO_Tutorial_Gacha_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Gacha\\Play_VO_Tutorial_Gacha_004_Kyre",
+              "@GUID": "{222CAD8C-04E9-43D7-BF9C-2C615F922D51}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2538862884",
+              "@Name": "Play_VO_Tutorial_Gacha_006_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Gacha\\Play_VO_Tutorial_Gacha_006_Kyre",
+              "@GUID": "{11A052C2-3935-4F02-B9E5-6E72F9C8FD9B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "854890663",
+              "@Name": "Play_VO_Tutorial_Gacha_007_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Gacha\\Play_VO_Tutorial_Gacha_007_Kyre",
+              "@GUID": "{31B00413-E101-4D2F-8088-903593B019AB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1651849978",
+              "@Name": "Play_VO_Tutorial_Gacha_008_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Gacha\\Play_VO_Tutorial_Gacha_008_Kyre",
+              "@GUID": "{4146E6B9-72E0-4C9F-8C52-B2BD3D6C678C}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3836653998",
+              "@Name": "VO_Tutorial_Gacha_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha_001_Kyre\\VO_Tutorial_Gacha_001_Kyre",
+              "@GUID": "{563D5A16-CA28-4CBA-AB60-48420E773592}"
+            },
+            {
+              "@Id": "379174287",
+              "@Name": "VO_Tutorial_Gacha_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha_002_Kyre\\VO_Tutorial_Gacha_002_Kyre",
+              "@GUID": "{68CBBE5B-990B-418F-8496-D1DA37A8E695}"
+            },
+            {
+              "@Id": "4167980044",
+              "@Name": "VO_Tutorial_Gacha_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha_003_Kyre\\VO_Tutorial_Gacha_003_Kyre",
+              "@GUID": "{B29B1AB9-23BF-4E0D-A7B0-49FC13EE68EE}"
+            },
+            {
+              "@Id": "2644584245",
+              "@Name": "VO_Tutorial_Gacha_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha_004_Kyre\\VO_Tutorial_Gacha_004_Kyre",
+              "@GUID": "{47DBA493-206E-4E12-B7E8-8B52CDB030D3}"
+            },
+            {
+              "@Id": "2087095595",
+              "@Name": "VO_Tutorial_Gacha_006_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha_006_Kyre\\VO_Tutorial_Gacha_006_Kyre",
+              "@GUID": "{904D7F6E-902C-4387-B2B0-2C08D1FC0125}"
+            },
+            {
+              "@Id": "2544835320",
+              "@Name": "VO_Tutorial_Gacha_007_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha_007_Kyre\\VO_Tutorial_Gacha_007_Kyre",
+              "@GUID": "{66BA1C42-37A7-4790-81AC-4102C87760BE}"
+            },
+            {
+              "@Id": "1012970161",
+              "@Name": "VO_Tutorial_Gacha_008_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha\\VO_Tutorial_Gacha_008_Kyre\\VO_Tutorial_Gacha_008_Kyre",
+              "@GUID": "{27B085C3-D85E-4D4F-A26C-5931B840CD0D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

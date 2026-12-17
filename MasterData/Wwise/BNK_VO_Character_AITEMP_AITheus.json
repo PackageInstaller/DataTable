@@ -1,0 +1,73 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3242892587",
+        "@GUID": "{A158BAEB-B583-4625-98EA-859E858CD972}",
+        "@Language": "SFX",
+        "@Hash": "3372410082",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AITheus\\BNK_VO_Character_AITEMP_AITheus",
+        "ShortName": "BNK_VO_Character_AITEMP_AITheus",
+        "Path": "BNK_VO_Character_AITEMP_AITheus.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "783528191",
+              "@Name": "Play_VO_Character_AITEMP_AITheus_MainStory_2012008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AITheus\\Play_VO_Character_AITEMP_AITheus_MainStory_2012008",
+              "@GUID": "{A940345A-E465-4AC3-AB1F-C06A50682866}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "766750469",
+              "@Name": "Play_VO_Character_AITEMP_AITheus_MainStory_2012011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AITheus\\Play_VO_Character_AITEMP_AITheus_MainStory_2012011",
+              "@GUID": "{A97BDBBD-20BC-4B65-89BC-7A68F6437592}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "766750470",
+              "@Name": "Play_VO_Character_AITEMP_AITheus_MainStory_2012012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AITheus\\Play_VO_Character_AITEMP_AITheus_MainStory_2012012",
+              "@GUID": "{17996320-5F79-4BD3-8647-9508F32653AF}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1062492778",
+              "@Name": "VO_Character_AITEMP_AITheus_MainStory_2012008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AITheus\\VO_Character_AITEMP_AITheus\\VO_Character_AITEMP_AITheus_MainStory_2012008\\VO_Character_AITEMP_AITheus_MainStory_2012008",
+              "@GUID": "{A6B58777-D4C0-4BA6-8DAC-B4CE0EFA645D}"
+            },
+            {
+              "@Id": "1079270356",
+              "@Name": "VO_Character_AITEMP_AITheus_MainStory_2012011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AITheus\\VO_Character_AITEMP_AITheus\\VO_Character_AITEMP_AITheus_MainStory_2012011\\VO_Character_AITEMP_AITheus_MainStory_2012011",
+              "@GUID": "{F8039A10-FE24-4F96-AABB-F2DCC43F6C9F}"
+            },
+            {
+              "@Id": "1079270359",
+              "@Name": "VO_Character_AITEMP_AITheus_MainStory_2012012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AITheus\\VO_Character_AITEMP_AITheus\\VO_Character_AITEMP_AITheus_MainStory_2012012\\VO_Character_AITEMP_AITheus_MainStory_2012012",
+              "@GUID": "{6E52E865-B117-4CBA-921A-14391BA46C9E}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

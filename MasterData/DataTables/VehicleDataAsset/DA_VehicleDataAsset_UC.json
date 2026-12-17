@@ -1,0 +1,1079 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_UC.BP_Vehicle_UC_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_UC_Display.BP_Vehicle_UC_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Guitar",
+      "Mesh": "/Game/SMG/Art/Character/Human/UC/Weapon/SK_UC_Guitar.SK_UC_Guitar",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "AdditionalMeshPivot",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/SK_T01_New_Ctrl.SK_T01_New_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/SK_T01_New.SK_T01_New",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_TR_New.MI_T01_TR_New",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_9.MI_T0X_Tyre_9",
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_FX.MI_T01_FX",
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_MainA_New.MI_T01_MainA_New",
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_MainB_New.MI_T01_MainB_New"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Resident/NS_UC_JN_MotorShow_wind_Low_01.NS_UC_JN_MotorShow_wind_Low_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000122,
+            156.656525,
+            2.28
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Resident/NS_UC_JN_MotorShow_smoke_Low_01.NS_UC_JN_MotorShow_smoke_Low_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.001968,
+            105.980469,
+            -0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced_Low/NS_UC_MotorSkill_VehicleFire_Low_01.NS_UC_MotorSkill_VehicleFire_Low_01",
+          "SocketName": "R_exhaustB_jnt",
+          "RelativeLoc": [
+            -12.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -85.915627,
+            -0.345821,
+            -179.982147
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced_Low/NS_UC_MotorSkill_VehicleFire_Low_01.NS_UC_MotorSkill_VehicleFire_Low_01",
+          "SocketName": "L_exhaustB_jnt",
+          "RelativeLoc": [
+            11.545335,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            -171.207184,
+            171.207199
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced_Low/NS_UC_MotorSkill_VehicleFire_Low_02.NS_UC_MotorSkill_VehicleFire_Low_02",
+          "SocketName": "L_exhaustA_jnt",
+          "RelativeLoc": [
+            8.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            141.49794,
+            -141.497955
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced_Low/NS_UC_MotorSkill_VehicleFire_Low_02.NS_UC_MotorSkill_VehicleFire_Low_02",
+          "SocketName": "R_exhaustA_jnt",
+          "RelativeLoc": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -87.06501,
+            1.329483,
+            179.987778
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_Circle_01.NS_UC_MotorSkill_Circle_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -5.987525,
+            -1.800059,
+            31.073982
+          ],
+          "RelativeRot": [
+            90.0,
+            90.0,
+            -179.999969
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Show/NS_UC_MotorSkill_fire_01.NS_UC_MotorSkill_fire_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -78.166222,
+            -11.034399,
+            -2.210927
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/SK_T01_New_Ctrl.SK_T01_New_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/SK_T01_New.SK_T01_New",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_TR_New.MI_T01_TR_New",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_9.MI_T0X_Tyre_9",
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_FX.MI_T01_FX",
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_MainA_New.MI_T01_MainA_New",
+        "/Game/SMG/Art/Vehicle/T0X/T01/Model/New/MI_T01_MainB_New.MI_T01_MainB_New"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Resident/NS_UC_JN_MotorShow_wind_01.NS_UC_JN_MotorShow_wind_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000122,
+            156.656525,
+            2.28
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Resident/NS_UC_JN_MotorShow_Sparke_01.NS_UC_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000511,
+            -103.509132,
+            40.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_wheelshandian_01.NS_UC_MotorSkill_wheelshandian_01",
+          "SocketName": "R_exhaustB_jnt",
+          "RelativeLoc": [
+            -12.564794,
+            -2.689532,
+            3.57219
+          ],
+          "RelativeRot": [
+            -0.000605,
+            98.004082,
+            0.008565
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_wheelshandian_01.NS_UC_MotorSkill_wheelshandian_01",
+          "SocketName": "L_exhaustB_jnt",
+          "RelativeLoc": [
+            13.541438,
+            0.506638,
+            1.813353
+          ],
+          "RelativeRot": [
+            0.0,
+            -90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_star_01.NS_UC_MotorSkill_star_01",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            -1.421143,
+            33.63343,
+            12.10581
+          ],
+          "RelativeRot": [
+            83.280426,
+            -3.084224,
+            -5.461173
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_star_01.NS_UC_MotorSkill_star_01",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            -5.150568,
+            31.060329,
+            -8.9574
+          ],
+          "RelativeRot": [
+            83.280426,
+            -3.084224,
+            -5.461173
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_star_02.NS_UC_MotorSkill_star_02",
+          "SocketName": "L_foot_AttachPoint",
+          "RelativeLoc": [
+            -9.416481,
+            -13.11105,
+            71.610985
+          ],
+          "RelativeRot": [
+            58.756859,
+            79.403862,
+            82.752968
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_star_02.NS_UC_MotorSkill_star_02",
+          "SocketName": "L_foot_AttachPoint",
+          "RelativeLoc": [
+            -5.838436,
+            2.192547,
+            64.628845
+          ],
+          "RelativeRot": [
+            69.168663,
+            79.977043,
+            81.416229
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_star_02.NS_UC_MotorSkill_star_02",
+          "SocketName": "L_foot_AttachPoint",
+          "RelativeLoc": [
+            -31.002495,
+            -12.482607,
+            70.265869
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_star_02.NS_UC_MotorSkill_star_02",
+          "SocketName": "L_foot_AttachPoint",
+          "RelativeLoc": [
+            -35.107998,
+            2.314434,
+            64.805687
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_VehicleFire_01.NS_UC_MotorSkill_VehicleFire_01",
+          "SocketName": "L_exhaustB_jnt",
+          "RelativeLoc": [
+            12.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            -171.207184,
+            171.207199
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_VehicleFire_01.NS_UC_MotorSkill_VehicleFire_01",
+          "SocketName": "R_exhaustB_jnt",
+          "RelativeLoc": [
+            -12.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -85.915627,
+            -0.345821,
+            -179.982147
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_Rock_03.NS_UC_MotorSkill_Rock_03",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            7.491345,
+            -36.208817,
+            -0.353032
+          ],
+          "RelativeRot": [
+            -0.155789,
+            39.892143,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Show/NS_UC_MotorSkill_Rock_01.NS_UC_MotorSkill_Rock_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            8.050855,
+            -36.879421,
+            -0.349301
+          ],
+          "RelativeRot": [
+            0.649476,
+            -140.169769,
+            89.75531
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_Playloop_01.NS_UC_MotorSkill_Playloop_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -5.474886,
+            -3.935419,
+            31.027306
+          ],
+          "RelativeRot": [
+            5.629787,
+            -100.039444,
+            -73.470284
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_Circle_01.NS_UC_MotorSkill_Circle_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -5.987525,
+            -1.800059,
+            31.073982
+          ],
+          "RelativeRot": [
+            90.0,
+            90.0,
+            -179.999969
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Show/NS_UC_MotorSkill_fire_01.NS_UC_MotorSkill_fire_01",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            -78.166222,
+            -11.034399,
+            -2.210927
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_VehicleFire_02.NS_UC_MotorSkill_VehicleFire_02",
+          "SocketName": "L_exhaustA_jnt",
+          "RelativeLoc": [
+            8.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -90.0,
+            141.49794,
+            -141.497955
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/UC/NS_Advanced/NS_UC_MotorSkill_VehicleFire_02.NS_UC_MotorSkill_VehicleFire_02",
+          "SocketName": "R_exhaustA_jnt",
+          "RelativeLoc": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            -87.06501,
+            1.329483,
+            179.987778
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Motorshow_1.LS_UC_Lobby_Motorshow_1"
+      },
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AM_UC_Lobby_Motorshow_idle_Montage.AM_UC_Lobby_Motorshow_idle_Montage"
+    },
+    "LobbyShowHigh": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/LS_UC_Lobby_Motorshow_2.LS_UC_Lobby_Motorshow_2"
+      },
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AM_UC_Lobby_Motorshow_idle_Montage_3.AM_UC_Lobby_Motorshow_idle_Montage_3"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/UC/Animation/Lobby/AM_UC_Lobby_MotorShow_SpecialIdle.AM_UC_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_UC.SFX_System_Character_UC"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      0.437084,
+      -25.91922
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      4.170723,
+      11.849762
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -20.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -25.0,
+    18.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_UC.T_Dynamic_Motor_UC",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_UC.T_Dynamic_GachaMotor_S_UC"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -125.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -40.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -40.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_UC_AllAttack_VFX.LS_UC_AllAttack_VFX"
+}

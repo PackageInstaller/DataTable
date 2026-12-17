@@ -1,0 +1,1655 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "111320651",
+        "@GUID": "{FEEECE7F-B77A-4825-810F-E3B2F1962013}",
+        "@Language": "SFX",
+        "@Hash": "2227319242",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Hazuki",
+        "ShortName": "SFX_System_Character_Hazuki",
+        "Path": "SFX_System_Character_Hazuki.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3668330538",
+              "@Name": "Play_SFX_System_Hazuki_Comp_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_End",
+              "@GUID": "{88596750-BE06-45C5-91E2-03003CB09E64}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.823667",
+              "@DurationMax": "6.823667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "459635088",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2343581452",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter01_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter01_End",
+              "@GUID": "{AE959B79-D28C-447C-AA51-BEE60D6FE30D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.998375",
+              "@DurationMax": "5.998375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1010973973",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter01_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter01_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3227579695",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter01_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter01_Loop",
+              "@GUID": "{77C6CAFF-40A0-4AA6-B805-A63A7D27E828}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.898042",
+              "@DurationMax": "6.620328",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "643540452",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter01_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter01_Loop_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1972502487",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter01_QTE",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter01_QTE",
+              "@GUID": "{5A748A85-85AE-44AA-89CB-14860A5F1650}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.403271",
+              "@DurationMax": "6.403271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "226789486",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter01_QTE.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter01_QTE_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1244312431",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter01_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter01_Start",
+              "@GUID": "{F75EC1F3-A429-41C2-8C3C-CF71CB9BC0FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.309875",
+              "@DurationMax": "6.309875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "530064444",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter01_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter01_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1335283271",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter02_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter02_End",
+              "@GUID": "{EE1EA058-2AD2-4DA2-A14A-04EB32E9B197}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.275625",
+              "@DurationMax": "8.275625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "543483659",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter02_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter02_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2957687530",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter02_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter02_Loop",
+              "@GUID": "{CF7DD19B-F6D5-4118-A61B-D296CB898985}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.833333",
+              "@DurationMax": "7.670157",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "893516593",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter02_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter02_Loop_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "968147184",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter02_QTE",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter02_QTE",
+              "@GUID": "{23D763CA-555E-4A14-A367-4CB356AC87FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.285209",
+              "@DurationMax": "8.285209",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1056998700",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter02_QTE.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter02_QTE_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4245459764",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter02_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter02_Start",
+              "@GUID": "{C3D2BB77-5A6E-4D1A-97CC-450C11198B16}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.564188",
+              "@DurationMax": "5.564188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "844300752",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter02_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter02_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2655187322",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter03_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter03_End",
+              "@GUID": "{D6B1EE7C-AF2B-4F00-A86D-03C3087D9958}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.678125",
+              "@DurationMax": "7.678125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "974157580",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter03_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter03_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2591865661",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter03_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter03_Loop",
+              "@GUID": "{5720E704-B011-42E3-9A69-C4E4BFDDCCAF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.550771",
+              "@DurationMax": "5.108068",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "892877394",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter03_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter03_Loop_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3026266289",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter03_QTE",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter03_QTE",
+              "@GUID": "{37FFF97D-D9C0-4AFD-AB1D-3CC809388A8A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.438896",
+              "@DurationMax": "6.438896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "22760683",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter03_QTE.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter03_QTE_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4196358249",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Inter03_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Inter03_Start",
+              "@GUID": "{0F360701-9C7E-4A73-9204-0A195CE8A515}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.98075",
+              "@DurationMax": "4.98075",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "840280348",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter03_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Inter03_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3722908399",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Rand01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Rand01",
+              "@GUID": "{A2A7D326-C4EB-4563-AAAA-156807A5563A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.910896",
+              "@DurationMax": "6.910896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "549015147",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Rand01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Rand01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2841630489",
+              "@Name": "Play_SFX_System_Hazuki_Comp_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Comp_Start",
+              "@GUID": "{D5E0C52F-1A09-4B61-B091-410568FD3505}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.597271",
+              "@DurationMax": "6.597271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1068413926",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Comp_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2045878739",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_CharacterSelect",
+              "@GUID": "{D5DE82A8-591A-44C8-AF15-2B90B60D0587}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.673125",
+              "@DurationMax": "2.673125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "333355504",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hazuki_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hazuki_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2292456848",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Idle",
+              "@GUID": "{5F964490-0705-4407-A4CB-8112219F4F95}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.846417",
+              "@DurationMax": "3.846417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "404621054",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Lobby_Idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2586101301",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Inter01",
+              "@GUID": "{196F4FCE-FD5C-4D6D-8863-F0B345294758}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.554854",
+              "@DurationMax": "3.554854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "112166166",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Lobby_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hazuki_Lobby_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "705725662",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Motorshow_1",
+              "@GUID": "{D4BB0AC2-58B2-4295-8B72-BC5B62FEB226}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.",
+              "@DurationMax": "10.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "203246354",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "705725661",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Motorshow_2",
+              "@GUID": "{64C33CA3-6AC8-46ED-AF13-4242B06AE9A7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.",
+              "@DurationMax": "10.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "203246354",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "157076831",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Overview_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Overview_1",
+              "@GUID": "{8635B055-377C-4EF2-A57B-FDB4B30013C1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.782917",
+              "@DurationMax": "3.782917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "570661068",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hazuki_Lobby_Overview_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hazuki_Lobby_Overview_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "157076828",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Overview_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Overview_2",
+              "@GUID": "{B0F5ACA8-DF9A-4153-81F4-5A3640F5D38E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.37475",
+              "@DurationMax": "1.37475",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "827536220",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hazuki_Lobby_Overview_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hazuki_Lobby_Overview_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "157076829",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Overview_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Overview_3",
+              "@GUID": "{BCE9B8FA-7848-454A-A050-8B756A650809}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.873146",
+              "@DurationMax": "1.873146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "130607366",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hazuki_Lobby_Overview_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hazuki_Lobby_Overview_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "157076826",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Overview_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Overview_4",
+              "@GUID": "{21EB916E-6AF1-4FC9-88C9-EFB97EEE55FC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.666375",
+              "@DurationMax": "2.666375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1012052541",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hazuki_Lobby_Overview_4.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hazuki_Lobby_Overview_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "157076827",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Overview_5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Overview_5",
+              "@GUID": "{BFB4EC1B-23C2-4733-B1FA-D239DF212B17}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.441083",
+              "@DurationMax": "2.441083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "319625258",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hazuki_Lobby_Overview_5.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hazuki_Lobby_Overview_5_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "157076824",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Overview_6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Overview_6",
+              "@GUID": "{FB718B98-D0AC-4C17-9E0F-334FCCE8B854}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.206875",
+              "@DurationMax": "2.206875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "225755455",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hazuki_Lobby_Overview_6.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hazuki_Lobby_Overview_6_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "157076825",
+              "@Name": "Play_SFX_System_Hazuki_Lobby_Overview_7",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Hazuki_Lobby_Overview_7",
+              "@GUID": "{2B4B589F-880A-4F89-84DF-3CCFE20EB796}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.328708",
+              "@DurationMax": "4.328708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "258747153",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hazuki_Lobby_Overview_7.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hazuki_Lobby_Overview_7_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2840714299",
+              "@Name": "Play_SFX_System_Yeyue_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Gacha_Click",
+              "@GUID": "{08689F21-B6AB-4798-AD5A-FE406D7325EF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.194541",
+              "@DurationMax": "4.194541",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1026335724",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2650361131",
+              "@Name": "Play_SFX_System_Yeyue_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Gacha_Post",
+              "@GUID": "{12C0BF53-44AF-4B90-9B1E-51CEA6B80CDA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.75957",
+              "@DurationMax": "6.75957",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "313724446",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Gacha_Post_A33D795C.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2892173400",
+              "@Name": "Play_SFX_System_Yeyue_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Gacha_Pre",
+              "@GUID": "{42202CE5-B885-43FE-B5EF-4F7036A80937}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.709464",
+              "@DurationMax": "4.709464",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "515118605",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Gacha_Pre_8F8FA6A3.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "11142960",
+              "@Name": "Play_SFX_System_Yeyue_Lobby_Motorshow_Specialldle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Lobby_Motorshow_Specialldle",
+              "@GUID": "{6151B2CF-637C-499C-81BB-3F04265161AA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.240657",
+              "@DurationMax": "7.240657",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1007015009",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Lobby_Motorshow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Lobby_Motorshow_SpecialIdle_ECC1A6C5.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2833569987",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_0000_AMB",
+              "@GUID": "{A198D6DF-226B-4BD8-9532-E228F826C85D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "134.789993",
+              "@DurationMax": "134.789993",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "876709199",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_0000_AMB.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_0000_AMB_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2151090595",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_0023_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_0023_Foley",
+              "@GUID": "{4DC3F3A7-956E-4D9B-8A3E-5B2A08AC513B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.674989",
+              "@DurationMax": "9.674989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "694892304",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_0023_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_0023_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3153759645",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_0818_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_0818_SFX",
+              "@GUID": "{E0F98F0B-84D7-4091-A868-69F823D1672D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.104989",
+              "@DurationMax": "1.104989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1053641781",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_0818_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_0818_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1110094429",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_10330_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_10330_Foley",
+              "@GUID": "{EB025D1C-F30E-4F2D-9839-5E37DC2F44A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.245011",
+              "@DurationMax": "1.245011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "715830537",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_10330_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_10330_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1525796396",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_10490_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_10490_Foley",
+              "@GUID": "{89B1D0D7-C600-4F0B-8FDB-7D99CCF56117}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.075011",
+              "@DurationMax": "1.075011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "998011521",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_10490_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_10490_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "108878750",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_10751_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_10751_SFX",
+              "@GUID": "{30FB16F5-D1D0-4D7B-8923-F70CA802A370}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.774989",
+              "@DurationMax": "0.774989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "76827594",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_10751_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_10751_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1469632680",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_11062_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_11062_SFX",
+              "@GUID": "{C4C95096-B1F4-4234-A2F2-53782A80E4CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.024989",
+              "@DurationMax": "1.024989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "753272897",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_11062_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_11062_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1276854604",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_11178_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_11178_Foley",
+              "@GUID": "{D8042F4A-3219-4C2B-982D-F4B795A35A7E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.885011",
+              "@DurationMax": "1.885011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "98699200",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_11178_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_11178_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "564365402",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_11558_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_11558_Foley",
+              "@GUID": "{5BDFCB18-DA15-4919-8BA8-BD2CFAB26AE0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.944989",
+              "@DurationMax": "0.944989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "817671266",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_11558_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_11558_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1899874464",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_11732_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_11732_Foley",
+              "@GUID": "{923A42BD-E1DC-46C6-A1DC-6E6AE67E9A7E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.685011",
+              "@DurationMax": "1.685011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "48850937",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_11732_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_11732_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2332898947",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_12064_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_12064_Foley",
+              "@GUID": "{856A21B4-D5B7-4A33-8A92-796669564125}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.385011",
+              "@DurationMax": "1.385011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "526329540",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_12064_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_12064_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "218790074",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_1942_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_1942_Foley",
+              "@GUID": "{F7E4679A-2758-4823-BE95-197899D60129}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.075011",
+              "@DurationMax": "4.075011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "183271154",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_1942_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_1942_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "36498597",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_2382_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_2382_Foley",
+              "@GUID": "{CAD7471A-08CD-4F36-87C0-ACE3AF3D3A63}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.295012",
+              "@DurationMax": "5.295012",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "719986339",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_2382_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_2382_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1180711492",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_3524_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_3524_Foley",
+              "@GUID": "{1ABEB08F-D623-4D4E-8D29-814C442F326F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.185011",
+              "@DurationMax": "1.185011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "631474939",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_3524_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_3524_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4185041816",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_4226_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_4226_Foley",
+              "@GUID": "{A741D405-6861-4A89-BD93-5794A0984456}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.185011",
+              "@DurationMax": "1.185011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "801444418",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_4226_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_4226_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "227049232",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_4464_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_4464_Foley",
+              "@GUID": "{ACEC26C0-41D8-4716-A40F-9B1DAFA713D2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.014989",
+              "@DurationMax": "2.014989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "881342954",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_4464_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_4464_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "45642300",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_4774_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_4774_Foley",
+              "@GUID": "{90CA3047-AD89-47DA-A108-31E66873F631}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.154989",
+              "@DurationMax": "1.154989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "195000314",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_4774_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_4774_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2251472747",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_5060_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_5060_Foley",
+              "@GUID": "{4FFF30E4-3436-43B8-9191-8D90E49EE882}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.764989",
+              "@DurationMax": "1.764989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1051243789",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5060_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5060_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3127627398",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_5120_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_5120_SFX",
+              "@GUID": "{854857D0-EEE5-4EC9-851F-B5A923F2EE34}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.145011",
+              "@DurationMax": "0.145011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "357173003",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5120_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5120_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1031945541",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_5310_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_5310_Foley",
+              "@GUID": "{5670E9F5-0C96-4235-8479-EB99BF102CEB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.854989",
+              "@DurationMax": "0.854989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "476251908",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5310_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5310_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "757440560",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_5430_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_5430_SFX",
+              "@GUID": "{3860AE7E-061F-4E35-AD28-3B17219DD1A5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.715011",
+              "@DurationMax": "3.715011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "540633108",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5430_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5430_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1228450401",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_5822_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_5822_Foley",
+              "@GUID": "{4C68BF26-0D45-45A6-BA5A-AEB5B40AEC54}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.935011",
+              "@DurationMax": "0.935011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "853657832",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5822_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5822_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1719299222",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_5964_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_5964_Foley",
+              "@GUID": "{32EDCA43-6B74-49F1-B931-8E69B4389E21}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.714989",
+              "@DurationMax": "0.714989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "530998424",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5964_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_5964_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4178611375",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_6270_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_6270_Foley",
+              "@GUID": "{4E772A29-7B5D-4401-B1BF-159CA3DA4712}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.725011",
+              "@DurationMax": "5.725011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "385063247",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_6270_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_6270_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2314136665",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_7064_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_7064_Foley",
+              "@GUID": "{4D052191-D1FD-4963-9C80-61BA76A9C866}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.435011",
+              "@DurationMax": "2.435011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "629602219",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_7064_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_7064_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1706888117",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_7334_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_7334_Foley",
+              "@GUID": "{A35DD215-69D2-4D58-B6CF-344A4DECB641}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.425011",
+              "@DurationMax": "1.425011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "599667311",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_7334_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_7334_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2918642624",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_7645_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_7645_Foley",
+              "@GUID": "{29D2A9AF-6677-4F25-BCED-4B0B5A32C448}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.434989",
+              "@DurationMax": "1.434989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "700698059",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_7645_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_7645_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "273332439",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_8045_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_8045_Foley",
+              "@GUID": "{DF6B4DE7-083C-47A9-A4CE-AA6C55A2DC53}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.314989",
+              "@DurationMax": "2.314989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "190761944",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_8045_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_8045_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1919140615",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_8786_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_8786_Foley",
+              "@GUID": "{7DF84497-CC62-463A-B8D0-3893B01F711A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.845011",
+              "@DurationMax": "1.845011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "910495260",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_8786_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_8786_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2022402382",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_9102_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_9102_Foley",
+              "@GUID": "{AF370B0D-B414-4798-85F6-77C8DDDDE67C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.594989",
+              "@DurationMax": "1.594989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "666439751",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9102_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9102_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1643595522",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_9304_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_9304_SFX",
+              "@GUID": "{92872D5F-F91B-464F-B5CC-DDA9A5E8E005}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.794989",
+              "@DurationMax": "4.794989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "887785354",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9304_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9304_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2582870353",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_9488_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_9488_Foley",
+              "@GUID": "{DA2B6811-EF7E-4D75-8CDB-EC8DB91A52DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.425011",
+              "@DurationMax": "1.425011",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "108105642",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9488_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9488_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2325764696",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_9742_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_9742_Foley",
+              "@GUID": "{D541C563-56AB-4AED-A137-08EF7C34064F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.944989",
+              "@DurationMax": "0.944989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "346673286",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9742_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9742_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3498705592",
+              "@Name": "Play_SFX_System_Yeyue_Showlove_9908_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hazuki\\Play_SFX_System_Yeyue_Showlove_9908_Foley",
+              "@GUID": "{ACA8DFCD-88C8-436A-BC93-F140F627358A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.064989",
+              "@DurationMax": "1.064989",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "545583503",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9908_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Yeyue_Showlove_9908_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

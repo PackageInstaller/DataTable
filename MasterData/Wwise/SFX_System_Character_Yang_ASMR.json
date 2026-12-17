@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "601765700",
+        "@GUID": "{CDD813EE-4857-4183-BAC5-538D21CEF64C}",
+        "@Language": "Japanese",
+        "@Hash": "3013757770",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Yang_ASMR",
+        "ShortName": "SFX_System_Character_Yang_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Yang_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "965972675",
+              "@Name": "Play_SFX_System_Yang_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Yang_ASMR\\Play_SFX_System_Yang_ASMR",
+              "@GUID": "{8628A54D-E312-499A-A393-6EAC47F6ACD2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1254.17981",
+              "@DurationMax": "1254.17981",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "671621554",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_Yang_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_Yang_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2211776816",
+              "@Name": "Play_SFX_System_Yang_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Yang_ASMR\\Play_SFX_System_Yang_ASMR_Loop",
+              "@GUID": "{5626412B-D9D8-4404-A6A5-DF38E006241A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "58.248249",
+              "@DurationMax": "58.248249",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "727736472",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Yang_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System_Yang_ASMR_Loop_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

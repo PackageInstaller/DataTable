@@ -1,0 +1,1485 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.PathCfg",
+  "count": 45,
+  "rows": {
+    "1": {
+      "Layer": 0,
+      "SpawnNode": "SMGAISpawnNode2",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode10",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode14"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode14",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode4"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode4",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode10"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "Layer": 0,
+      "SpawnNode": "SMGAISpawnNode4",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode10",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode4",
+            "SMGPathNode"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode4",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode14"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode14",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode10"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "Layer": 0,
+      "SpawnNode": "SMGAISpawnNode5",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode10",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode14"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode14",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode4"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode4",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode10"
+          ]
+        }
+      ]
+    },
+    "11": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode4"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode4",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode"
+          ]
+        }
+      ]
+    },
+    "12": {
+      "Layer": 2,
+      "SpawnNode": "SMGAISpawnNode",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode4"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode4",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode"
+          ]
+        }
+      ]
+    },
+    "13": {
+      "Layer": 3,
+      "SpawnNode": "SMGAISpawnNode",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode4"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode4",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode"
+          ]
+        }
+      ]
+    },
+    "14": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode5",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode24",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode20"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode20",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode24"
+          ]
+        }
+      ]
+    },
+    "15": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode5",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode14",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode10"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode10",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode14"
+          ]
+        }
+      ]
+    },
+    "16": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode5",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode4",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode4"
+          ]
+        }
+      ]
+    },
+    "21": {
+      "Layer": 3,
+      "SpawnNode": "SMGAISpawnNode6",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode3",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode30"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode30",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "None"
+          ]
+        }
+      ]
+    },
+    "22": {
+      "Layer": 2,
+      "SpawnNode": "SMGAISpawnNode6",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode3",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode16"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode16",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "None"
+          ]
+        }
+      ]
+    },
+    "23": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode6",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode3",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode26"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode26",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "None"
+          ]
+        }
+      ]
+    },
+    "24": {
+      "Layer": 3,
+      "SpawnNode": "SMGAISpawnNode",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode1",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode29"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode29",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "None"
+          ]
+        }
+      ]
+    },
+    "25": {
+      "Layer": 2,
+      "SpawnNode": "SMGAISpawnNode",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode1",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode18"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode18",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "None"
+          ]
+        }
+      ]
+    },
+    "26": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode1",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode28"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode28",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "None"
+          ]
+        }
+      ]
+    },
+    "31": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode5",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode13",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode17"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode17",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode11"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode11",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode13"
+          ]
+        }
+      ]
+    },
+    "32": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode5",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode17",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode11"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode11",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode13"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode13",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode17"
+          ]
+        }
+      ]
+    },
+    "33": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode1",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode11",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode13"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode13",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode17"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode17",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode11"
+          ]
+        }
+      ]
+    },
+    "34": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode1",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode13"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode13",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode17"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode17",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode11"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode11",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        }
+      ]
+    },
+    "41": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode25",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode26"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode26",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode6"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode6",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "42": {
+      "Layer": 2,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode25",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode26"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode26",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode6"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode6",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "43": {
+      "Layer": 3,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode25",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode26"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode26",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode6"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode6",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "44": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode27",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode28"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode28",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode8"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode8",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "45": {
+      "Layer": 2,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode27",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode28"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode28",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode8"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode8",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "46": {
+      "Layer": 3,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode27",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode28"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode28",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode8"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode8",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "51": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode7"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "52": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode11"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode11",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "53": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode17"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode17",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "54": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode13"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode13",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "55": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode2"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode2",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "56": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode10"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode10",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "57": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode22"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode22",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "58": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode3",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode14"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode14",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "101": {
+      "Layer": 0,
+      "SpawnNode": "SMGAISpawnNode",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode3",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode2"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode2",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode3"
+          ]
+        }
+      ]
+    },
+    "102": {
+      "Layer": 0,
+      "SpawnNode": "SMGAISpawnNode6",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode6",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "103": {
+      "Layer": 0,
+      "SpawnNode": "SMGAISpawnNode6",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode12",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "111": {
+      "Layer": 1,
+      "SpawnNode": "SMGAISpawnNode",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode2",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    },
+    "112": {
+      "Layer": 2,
+      "SpawnNode": "SMGAISpawnNode4",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode4",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode4"
+          ]
+        }
+      ]
+    },
+    "113": {
+      "Layer": 3,
+      "SpawnNode": "SMGAISpawnNode2",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode1",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode3"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode3",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode1"
+          ]
+        }
+      ]
+    },
+    "121": {
+      "Layer": 4,
+      "SpawnNode": "SMGAISpawnNode2",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode10",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode14"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode14",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode10"
+          ]
+        }
+      ]
+    },
+    "122": {
+      "Layer": 4,
+      "SpawnNode": "SMGAISpawnNode2",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode15",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode19"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode19",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode15"
+          ]
+        }
+      ]
+    },
+    "123": {
+      "Layer": 4,
+      "SpawnNode": "SMGAISpawnNode2",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode20",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode24"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode24",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode20"
+          ]
+        }
+      ]
+    },
+    "124": {
+      "Layer": 4,
+      "SpawnNode": "SMGAISpawnNode2",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode25",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode29"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode29",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode25"
+          ]
+        }
+      ]
+    },
+    "125": {
+      "Layer": 4,
+      "SpawnNode": "SMGAISpawnNode2",
+      "PathNodes": [
+        {
+          "NodeName": "SMGPathNode30",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode34"
+          ]
+        },
+        {
+          "NodeName": "SMGPathNode34",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": [
+            "SMGPathNode30"
+          ]
+        }
+      ]
+    },
+    "DEMO_BOSS": {
+      "Layer": 0,
+      "SpawnNode": "SMGAISpawnNode7",
+      "PathNodes": [
+        {
+          "NodeName": "SMGAISpawnNode7",
+          "NodeType": "EAIPathNodeType::EAIPathNodeType_MAX",
+          "Weight": 0.0,
+          "MoveSpeed": 0.0,
+          "PassCount": 0,
+          "PassCondition": "EAIPathNodePassConditionType::EAIPathNodePassConditionType_MAX",
+          "LinkNodeNames": []
+        }
+      ]
+    }
+  }
+}

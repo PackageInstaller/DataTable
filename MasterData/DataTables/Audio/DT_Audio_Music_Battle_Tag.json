@@ -1,0 +1,548 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.AudioAction",
+  "count": 38,
+  "rows": {
+    "Mus_Battle_00_Prelude_01": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_01.Mus_Battle_Tag-Mus_Battle_00_Prelude_01",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Prelude.Play_Mus_Battle_Prelude"
+      ]
+    },
+    "Mus_Battle_00_Prelude_02": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_02.Mus_Battle_Tag-Mus_Battle_00_Prelude_02",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Prelude.Play_Mus_Battle_Prelude"
+      ]
+    },
+    "Mus_Battle_00_Prelude_03": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_03.Mus_Battle_Tag-Mus_Battle_00_Prelude_03",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Prelude_Boss.Play_Mus_Battle_Prelude_Boss"
+      ]
+    },
+    "Mus_Battle_00_Prelude_Boss": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_01_Campus_01": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_01_Campus_01.Mus_Battle_Tag-Mus_Battle_01_Campus_01",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Campus.Play_Mus_Battle_Campus"
+      ]
+    },
+    "Mus_Battle_01_Campus_02": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_01_Campus_02.Mus_Battle_Tag-Mus_Battle_01_Campus_02",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Campus.Play_Mus_Battle_Campus"
+      ]
+    },
+    "Mus_Battle_01_Campus_Boss": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_01_Campus_Boss.Mus_Battle_Tag-Mus_Battle_01_Campus_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Campus_Boss.Play_Mus_Battle_Campus_Boss"
+      ]
+    },
+    "Mus_Battle_02_Ocean_01": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_02_Ocean_01.Mus_Battle_Tag-Mus_Battle_02_Ocean_01",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Ocean.Play_Mus_Battle_Ocean"
+      ]
+    },
+    "Mus_Battle_02_Ocean_02": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_02_Ocean_02.Mus_Battle_Tag-Mus_Battle_02_Ocean_02",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Ocean.Play_Mus_Battle_Ocean"
+      ]
+    },
+    "Mus_Battle_02_Ocean_Boss": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_02_Ocean_Boss.Mus_Battle_Tag-Mus_Battle_02_Ocean_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        },
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_ZongGong-Mus_Battle_ZongGong_Boss_Ocean.Mus_Battle_ZongGong-Mus_Battle_ZongGong_Boss_Ocean",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Ocean_Boss.Play_Mus_Battle_Ocean_Boss"
+      ]
+    },
+    "Mus_Battle_03_Band_01": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_03_Band_01.Mus_Battle_Tag-Mus_Battle_03_Band_01",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Band.Play_Mus_Battle_Band"
+      ]
+    },
+    "Mus_Battle_03_Band_02": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_03_Band_02.Mus_Battle_Tag-Mus_Battle_03_Band_02",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Band.Play_Mus_Battle_Band"
+      ]
+    },
+    "Mus_Battle_03_Band_Boss": {
+      "Group": "Battle",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_03_Band_Boss.Mus_Battle_Tag-Mus_Battle_03_Band_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Band_Boss.Play_Mus_Battle_Band_Boss"
+      ]
+    },
+    "Mus_Battle_RogueLike_Default_01": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_RogueLike_Default_02": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_RogueLike_Campus_01": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_RogueLike_Campus_02": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_RogueLike_Ocean_01": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_RogueLike_Ocean_02": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_RogueLike_Band_01": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_RogueLike_Band_02": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": []
+    },
+    "Mus_Battle_MS0_2_4": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_01.Mus_Battle_Tag-Mus_Battle_00_Prelude_01",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_2_4.Play_Mus_DLG_MS_0_2_4"
+      ]
+    },
+    "Mus_Battle_MS0_3_1": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_02.Mus_Battle_Tag-Mus_Battle_00_Prelude_02",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_3_1.Play_Mus_DLG_MS_0_3_1"
+      ]
+    },
+    "Mus_Battle_MS0_3_2": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_03.Mus_Battle_Tag-Mus_Battle_00_Prelude_03",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_3_2.Play_Mus_DLG_MS_0_3_2"
+      ]
+    },
+    "Mus_Battle_MS0_4_1_Boss": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_0_4_1_Boss.Play_Mus_DLG_MS_0_4_1_Boss"
+      ]
+    },
+    "Mus_Battle_MS1_3_2": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_1_3_2.Play_Mus_DLG_MS_1_3_2"
+      ]
+    },
+    "Mus_Battle_MS1_10_1_Boss": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_1_10_2_Boss.Play_Mus_DLG_MS_1_10_2_Boss"
+      ]
+    },
+    "Mus_Battle_MS3_4_1": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_4_1.Play_Mus_DLG_MS_3_4_1"
+      ]
+    },
+    "Mus_Battle_MS3_5_1": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_5_1.Play_Mus_DLG_MS_3_5_1"
+      ]
+    },
+    "Mus_Battle_MS3_10_3": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_3_10_3.Play_Mus_DLG_MS_3_10_3"
+      ]
+    },
+    "Mus_Battle_MS3_10_Boss": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_Band_Boss.Play_Mus_Battle_Band_Boss"
+      ]
+    },
+    "Mus_Battle_Moliere_105": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Moliere_105_Boss.Play_Mus_DLG_Moliere_105_Boss"
+      ]
+    },
+    "Mus_Battle_MS1_4_2": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_1_4_2.Play_Mus_DLG_MS_1_4_2"
+      ]
+    },
+    "Mus_Battle_MS1_5_2": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_1_5_2.Play_Mus_DLG_MS_1_5_2"
+      ]
+    },
+    "Mus_Battle_MS1_6_2": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_1_6_2.Play_Mus_DLG_MS_1_6_2"
+      ]
+    },
+    "Mus_Battle_MS1_8_2": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_1_8_2.Play_Mus_DLG_MS_1_8_2"
+      ]
+    },
+    "Mus_Battle_MS1_9_2": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_1_9_2.Play_Mus_DLG_MS_1_9_2"
+      ]
+    },
+    "Mus_Battle_MS1_2_2": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss.Mus_Battle_Tag-Mus_Battle_00_Prelude_Boss",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_MS_1_3_2.Play_Mus_DLG_MS_1_3_2"
+      ]
+    }
+  }
+}

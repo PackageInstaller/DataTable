@@ -1,0 +1,147 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Nana_Low.BP_Vehicle_Nana_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Low_Display.BP_Vehichle_Low_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Card",
+      "Mesh": "/Game/SMG/Art/Character/Human/Nana/Prop/SK_Nana_Card.SK_Nana_Card",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T10/Model/SK_T10_Ctrl.SK_T10_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T10/Model/SK_T10_Classic.SK_T10_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T10/Model/MI_T10_Main_Classic.MI_T10_Main_Classic",
+        "/Game/SMG/Art/Vehicle/T0X/T10/Model/MI_T10_Tr.MI_T10_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_02_2.MI_T0X_Tyre_02_2"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      0.876289,
+      -40.976234
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      0.876297,
+      -14.598106
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    -21.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -30.0,
+    -20.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Nana_Low.T_Dynamic_Motor_Nana_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Nana_Low.T_Dynamic_GachaMotor_S_Nana_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -70.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -10.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Nana_AllAttack_VFX.LS_Nana_AllAttack_VFX"
+}

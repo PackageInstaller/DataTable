@@ -1,0 +1,705 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2611922010",
+        "@GUID": "{C1B89076-7643-461B-BD0A-0F1E0A71B53E}",
+        "@Language": "SFX",
+        "@Hash": "1652316500",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Riyuko",
+        "ShortName": "SFX_System_Character_Riyuko",
+        "Path": "SFX_System_Character_Riyuko.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3663815981",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_End01_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_End01_End",
+              "@GUID": "{C02D5E3A-0BBE-4F01-924B-3D9EB989F3A2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.",
+              "@DurationMax": "6.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "729781102",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_End01_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_End01_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "542938278",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_End01_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_End01_Start",
+              "@GUID": "{3067EA56-24BC-4D7E-AB02-3CF5615377CD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.38",
+              "@DurationMax": "3.38",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "151014436",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_End01_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_End01_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3793178024",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_End02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_End02",
+              "@GUID": "{035CFA83-3778-44A9-9FF4-289BD996E064}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.99",
+              "@DurationMax": "6.99",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "233360302",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_End02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_End02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4179367685",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_Idle",
+              "@GUID": "{900E406D-7BAC-4932-A6CA-76B83E9521BE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.49",
+              "@DurationMax": "6.49",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "167087023",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2110961596",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_Inter01_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_Inter01_End",
+              "@GUID": "{5967F2BE-102F-423C-B821-BA2CB4C0F6CB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.11",
+              "@DurationMax": "6.11",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "412731841",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Inter01_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Inter01_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1134126943",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_Inter01_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_Inter01_Start",
+              "@GUID": "{B7393707-FB9F-4429-B195-DFEAABE8511F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.52",
+              "@DurationMax": "3.52",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "788112044",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Inter01_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Inter01_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3089792181",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_Inter02",
+              "@GUID": "{CFFE0A20-FEDF-4389-A585-CC536D6ED5E6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "13.977",
+              "@DurationMax": "13.977",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "794729893",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Inter02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Inter02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1079118399",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_Rand01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_Rand01",
+              "@GUID": "{7B6DAB2F-AD8E-4A29-9A1C-B516C1957D06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.162",
+              "@DurationMax": "8.162",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "99889886",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Rand01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Rand01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3703122793",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Comp_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Comp_Start",
+              "@GUID": "{623A362C-9E30-437B-9EF9-85948C8279D0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.6",
+              "@DurationMax": "4.6",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "913223188",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Comp_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3549044495",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Idle",
+              "@GUID": "{1B09796F-851A-40B8-A54F-A17CC5A74C11}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.5",
+              "@DurationMax": "6.5",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "202384465",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1642815540",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Inter01",
+              "@GUID": "{BB048C85-09BB-4725-81BD-1FE2AECD723B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.47",
+              "@DurationMax": "7.47",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "185254549",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3166212657",
+              "@Name": "Play_SFX_System_Character_Riyuko_Lobby_Rand01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Character_Riyuko_Lobby_Rand01",
+              "@GUID": "{77FA260D-4864-406B-97F9-433D2890875A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.92",
+              "@DurationMax": "8.92",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "738268135",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Rand01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko_Lobby_Rand01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2978875843",
+              "@Name": "Play_SFX_System_Riyoko_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyoko_Gacha_Click",
+              "@GUID": "{F2FEC5EA-899C-4F30-88B3-7F0F51165833}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.472",
+              "@DurationMax": "0.472",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "970601136",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyoko_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyoko_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1606806115",
+              "@Name": "Play_SFX_System_Riyoko_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyoko_Gacha_Post",
+              "@GUID": "{1E5AA45D-7D60-4089-A147-86ECF0443916}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.926396",
+              "@DurationMax": "6.926396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "245647968",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "84339824",
+              "@Name": "Play_SFX_System_Riyoko_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyoko_Gacha_Pre",
+              "@GUID": "{4B1702A0-2327-4F98-B979-ADD00FF4E3E2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.915292",
+              "@DurationMax": "6.915292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "370043819",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3628740642",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_CharacterSelect",
+              "@GUID": "{6784BB11-96E0-4898-AD40-0F886E0005D3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.213667",
+              "@DurationMax": "9.213667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1072151774",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2536399031",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_MotorShow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_MotorShow_1",
+              "@GUID": "{4F1A5A93-3081-4ADF-B177-3D150D355A5C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.271996",
+              "@DurationMax": "10.271996",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "714919502",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_MotorShow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_MotorShow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2536399028",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_MotorShow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_MotorShow_2",
+              "@GUID": "{04C1D6D4-2CD7-4EB8-A1E5-B8D565BA3A4B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.039002",
+              "@DurationMax": "10.039002",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "175647882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_MotorShow_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_MotorShow_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1145878897",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_MotorShow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_MotorShow_SpecialIdle",
+              "@GUID": "{F29E8739-7A47-472D-A8EF-7667810CAB35}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.050525",
+              "@DurationMax": "8.050525",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748132996",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_MotorShow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_MotorShow_SpecialIdle_ADEC4FE6.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1950591155",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_Overview_1_2",
+              "@GUID": "{B1F6FE5B-AB93-448A-9DA5-BB8637C94CCD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.362667",
+              "@DurationMax": "6.362667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "428945227",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_1_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_1_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1950591154",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_Overview_1_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_Overview_1_3",
+              "@GUID": "{EEF0635C-2A38-4564-B98C-82CC655DFB47}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.688",
+              "@DurationMax": "5.688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "80129606",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_1_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_1_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1950591157",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_Overview_1_4",
+              "@GUID": "{BE3E77CE-7E8E-4CCE-9955-1070747FA946}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.673396",
+              "@DurationMax": "3.673396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "881457584",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3024800055",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_Overview_2_1",
+              "@GUID": "{9F701DEA-0C55-4AAD-A4C1-E60427AEBAC3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.832313",
+              "@DurationMax": "4.832313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "686776587",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_2_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3024800053",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_Overview_2_3",
+              "@GUID": "{E4063921-A384-4D12-8BAF-E77579062DDD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.999729",
+              "@DurationMax": "4.999729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "814352555",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_2_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2093061296",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_Overview_2_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_Overview_2_Idle",
+              "@GUID": "{6071452C-4872-4ECB-9D09-D4BAE3451B39}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.589063",
+              "@DurationMax": "4.589063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "934457309",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_2_Idle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_2_Idle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3024652894",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_Overview_3_1",
+              "@GUID": "{2115A9D7-995C-4C65-80B6-388DA9272012}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.732396",
+              "@DurationMax": "5.732396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "376912958",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3024652893",
+              "@Name": "Play_SFX_System_Riyuko_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Riyuko\\Play_SFX_System_Riyuko_Lobby_Overview_3_2",
+              "@GUID": "{E0141348-A6BD-4B99-862F-6B475CA5CB87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.772",
+              "@DurationMax": "4.772",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "422301967",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_3_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Riyuko_Lobby_Overview_3_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

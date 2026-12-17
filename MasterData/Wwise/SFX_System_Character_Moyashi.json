@@ -1,0 +1,680 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2934001407",
+        "@GUID": "{A0BE77FE-7A82-4CD7-A378-FF2A78EB9071}",
+        "@Language": "SFX",
+        "@Hash": "1063776136",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Moyashi",
+        "ShortName": "SFX_System_Character_Moyashi",
+        "Path": "SFX_System_Character_Moyashi.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3053995507",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Comp_Begin",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Comp_Begin",
+              "@GUID": "{BC04EAD2-843A-4573-B384-D9D76AB38389}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "16.",
+              "@DurationMax": "16.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "291549457",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Begin.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Begin_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "229348051",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Comp_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Comp_End",
+              "@GUID": "{4AF3B3E9-4766-4857-9D4C-0FC594E28972}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "20.67",
+              "@DurationMax": "20.67",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "145326209",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2933538749",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter01_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter01_End",
+              "@GUID": "{4308D412-D3EF-4141-B078-499E5902433C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.71",
+              "@DurationMax": "4.71",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "174899569",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter01_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter01_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3381058550",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter01_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter01_Start",
+              "@GUID": "{1F4C9517-389F-476D-AE29-B44470D2B27C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.38",
+              "@DurationMax": "10.38",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "81529340",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter01_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter01_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "465247774",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter02_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter02_End",
+              "@GUID": "{C988E4AB-96D9-43D5-AD8A-8F634E723C5D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.49",
+              "@DurationMax": "5.49",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "461319208",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter02_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter02_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2211146485",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter02_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter02_Start",
+              "@GUID": "{3B170000-7DB9-4835-B1B7-A9DC77D47688}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.91",
+              "@DurationMax": "10.91",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "943421736",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter02_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter02_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2408120283",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter03_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter03_End",
+              "@GUID": "{C73A9AA8-87DF-49BF-8951-0CB7EACDB3DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.55",
+              "@DurationMax": "8.55",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "231323679",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter03_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter03_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "546781952",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter03_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Comp_Inter03_Start",
+              "@GUID": "{D0C85F00-8364-4D8C-8284-BDA2D89FC1CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.44",
+              "@DurationMax": "9.44",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1063766651",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter03_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Comp_Inter03_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2522039475",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Inter01",
+              "@GUID": "{BB819189-4364-40FC-89E5-E9F6BA67538A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "18.",
+              "@DurationMax": "18.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "430560147",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2522039472",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Inter02",
+              "@GUID": "{AF24AF92-56F8-4766-9809-56EC341E3D43}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "16.41",
+              "@DurationMax": "16.41",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "135664605",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Inter02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Inter02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1623190432",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Rand01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Rand01",
+              "@GUID": "{F60FBA93-6890-4035-A656-E37334ED5E99}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "14.25",
+              "@DurationMax": "14.25",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "152590320",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Rand01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Rand01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1623190435",
+              "@Name": "Play_SFX_System_Character_Moyashi_Lobby_Rand02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Character_Moyashi_Lobby_Rand02",
+              "@GUID": "{F13D1CDA-90B1-4826-9D8E-DDAD33602494}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "13.75",
+              "@DurationMax": "13.75",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "837066555",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Rand02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi_Lobby_Rand02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "885643618",
+              "@Name": "Play_SFX_System_Moyashi_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Gacha_Click",
+              "@GUID": "{DFF65284-9EF9-4D0F-A4AC-EB0ABB6AC888}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.898521",
+              "@DurationMax": "1.898521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "724102141",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1093796552",
+              "@Name": "Play_SFX_System_Moyashi_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Gacha_Post",
+              "@GUID": "{44991354-FB97-4486-A884-1175B5264056}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.623021",
+              "@DurationMax": "5.623021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "271636309",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "999385701",
+              "@Name": "Play_SFX_System_Moyashi_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Gacha_Pre",
+              "@GUID": "{8406B877-F554-4E93-9212-5A462FFED101}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.964205",
+              "@DurationMax": "5.964205",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "86598012",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Gacha_Pre_D3A45B55.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2372567321",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_CharacterSelect",
+              "@GUID": "{8C8C3A40-650F-4F37-815B-542DE2372127}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.409292",
+              "@DurationMax": "4.409292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "79891676",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Moyashi_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Moyashi_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3937854664",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Motorshow_1",
+              "@GUID": "{229B1B11-86A8-4586-98FF-EDBA0F256199}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.267914",
+              "@DurationMax": "8.267914",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "598579120",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3937854667",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Motorshow_2",
+              "@GUID": "{B4F1D337-EBC8-4C9E-A16F-28DDC2D95E77}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.195987",
+              "@DurationMax": "8.195987",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "898267025",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Lobby_Motorshow_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Lobby_Motorshow_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2284783714",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_MotorShow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_MotorShow_SpecialIdle",
+              "@GUID": "{0754EE73-30C1-49FA-8A1E-3F91A19D99BC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.028979",
+              "@DurationMax": "4.028979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "833624735",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Lobby_MotorShow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Moyashi_Lobby_MotorShow_SpecialIdle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "897461225",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Overview_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Overview_1",
+              "@GUID": "{0C08132D-F709-425D-AC80-F13E71F0E075}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.049729",
+              "@DurationMax": "2.049729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "875231467",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Moyashi_Lobby_Overview_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Moyashi_Lobby_Overview_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "897461226",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Overview_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Overview_2",
+              "@GUID": "{CA492839-841C-40BE-A839-79B51A3A4F22}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.667125",
+              "@DurationMax": "2.667125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "312897902",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Moyashi_Lobby_Overview_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Moyashi_Lobby_Overview_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "897461227",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Overview_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Overview_3",
+              "@GUID": "{6E0B69A2-218D-4E17-BB98-A9D569B4102D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.87875",
+              "@DurationMax": "2.87875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "762395826",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Moyashi_Lobby_Overview_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Moyashi_Lobby_Overview_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "897461228",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Overview_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Overview_4",
+              "@GUID": "{3AC87E74-3C18-4937-A166-E4C5FAF8905A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.518125",
+              "@DurationMax": "2.518125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "674134108",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Moyashi_Lobby_Overview_4.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Moyashi_Lobby_Overview_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "897461229",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Overview_5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Overview_5",
+              "@GUID": "{1D1DE14C-A4B1-4D76-98F6-EC2FAD4A77E2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.11575",
+              "@DurationMax": "2.11575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "257521622",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Moyashi_Lobby_Overview_5.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Moyashi_Lobby_Overview_5_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "897461230",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Overview_6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Overview_6",
+              "@GUID": "{60583B39-5D83-4EFB-8986-7BED5D68248B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.830625",
+              "@DurationMax": "1.830625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "722617735",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Moyashi_Lobby_Overview_6.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Moyashi_Lobby_Overview_6_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "897461231",
+              "@Name": "Play_SFX_System_Moyashi_Lobby_Overview_7",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Moyashi\\Play_SFX_System_Moyashi_Lobby_Overview_7",
+              "@GUID": "{0BF52B3A-3D10-467E-AE3E-CC069B535207}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.14225",
+              "@DurationMax": "4.14225",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "450298312",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Moyashi_Lobby_Overview_7.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Moyashi_Lobby_Overview_7_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

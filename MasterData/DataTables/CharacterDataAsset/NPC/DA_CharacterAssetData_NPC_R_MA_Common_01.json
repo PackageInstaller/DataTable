@@ -1,0 +1,46 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_NPC_R_MA_Common_01_Display.BP_NPC_R_MA_Common_01_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_NPC_R_MA_Common_01_Display.BP_NPC_R_MA_Common_01_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        1.79183,
+        6.013672
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        -1.049011,
+        -104.661461
+      ],
+      "OffsetLevelUpCamera": [
+        40.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -145.0,
+        7.0,
+        -140.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "OffsetReferenceRootToZero": [
+    0.0,
+    1.79183,
+    6.013672
+  ],
+  "OffsetPelvisToZero": [
+    -0.0,
+    -1.049011,
+    -104.661461
+  ]
+}

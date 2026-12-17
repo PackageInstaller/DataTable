@@ -1,0 +1,133 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 18,
+  "rows": {
+    "Kaleido_EnterLobby_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "Waiting for config",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_EnterRiderUpgrade_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "提升RIDER的作战能力，是领航员的重要职责。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BaseLvUp_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_PutRiderUpgradeMaterials_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "来自意识海的特殊材料，可以提升RIDER的能力。快来试试吧喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BaseLvUp_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_SwitchVehiclePage_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "别忘了，升级机车也能使RIDER变得更强。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BaseLvUp_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_EnterVehicleUpgrade_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在这里可以培养机车。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BaseLvUp_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_PutVehicleUpgradeMaterials_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "升级机车需要消耗特定的材料，点击这里快捷放入吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BaseLvUp_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_EnterBadgeUpgrade_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "进入这里可以对藏卡进行升级。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_011_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_IntroduceBadgeUpgradeMaterials_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "升级藏卡需要<TutorialTextSP>蛤蜊币</>和<TutorialTextSP>思绪凝光</>。思绪凝光可以通过<TutorialTextSP>作战特训</>获得。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_012_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_UpgradeBadge_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击升级，来提升藏卡的能力吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_013_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_EnterBadgeImprint_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，<TutorialTextSP>铭刻</>系统开放了，快去看看吧喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_IntroduceBadgeImprint_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里会展示藏卡拥有的特质。现在还没有任何特质，我们先去铭刻一次吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_DoBadgeImprint_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击<TutorialTextSP>铭刻按钮</>，就能完成铭刻了喵。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_IntroduceBadgeImprintResult_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每次铭刻会赋予藏卡四种新的特质。如果找到了契合某位RIDER的特质，可以将它<TutorialTextSP>锁定</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_IntroduceBadgeImprintLock_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击想要锁定的<TutorialTextSP>镀层</>，就能固定相应的特质了喵。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_IntroduceBadgeImprintMaterials_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "锁定后，该镀层上的特质将不再刷新。不过，<TutorialTextSP>材料的消耗数量会有所提升</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_IntroduceBadgeImprintLockLimit_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员可以随时对各个镀层进行“<TutorialTextSP>锁定</>”与“<TutorialTextSP>解锁</>”，最多可以锁定其中三个镀层喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_OpenBadgeImprintDetails_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击<TutorialTextSP>放大镜</>就能看到可获取的所有特质。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_009_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Kaleido_IntroduceBadgeImprintDetails_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "特质有<TutorialTextSP>绿、蓝、紫、金</>四种等级。唔，祝领航员拥有多多的<TutorialTextSP>金色特质</>喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_EquipLvUp_010_Kyre",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

@@ -1,0 +1,3351 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGCameraStateData",
+  "count": 76,
+  "rows": {
+    "Forward": {
+      "Description": "佳宁建议远一些的版本",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        0.0,
+        19.5,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 90.0,
+      "CharacterFovCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthFov.Curve_ArmLengthFov",
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward5p": {
+      "Description": "9910用的低FOV版本",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -140.0,
+        20.0,
+        -40.0
+      ],
+      "CameraRelativeRotation": [
+        25.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward02": {
+      "Description": "有待AD调试",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        0.0,
+        19.5,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 60.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Backward": {
+      "Description": "朝后射击相机",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        125.0
+      ],
+      "PivotRelativeRotation": [
+        5.0,
+        200.0,
+        -3.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        -25.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Backward02": {
+      "Description": "有待AD调试",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        125.0
+      ],
+      "PivotRelativeRotation": [
+        5.0,
+        200.0,
+        -3.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        -25.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Left": {
+      "Description": "相机位于角色左侧",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        159.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        65.0,
+        -2.0
+      ],
+      "ArmLength": 120.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.25,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Left02": {
+      "Description": "有待AD调试",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        159.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        65.0,
+        -2.0
+      ],
+      "ArmLength": 120.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        -15.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.25,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Right": {
+      "Description": "相机位于角色右侧",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        143.0
+      ],
+      "PivotRelativeRotation": [
+        -10.0,
+        -58.0,
+        1.0
+      ],
+      "ArmLength": 110.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.25,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Right02": {
+      "Description": "有待AD调试",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        143.0
+      ],
+      "PivotRelativeRotation": [
+        -10.0,
+        -58.0,
+        1.0
+      ],
+      "ArmLength": 110.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.25,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward_TurnLeft": {
+      "Description": "追背视角相机下朝左转弯",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        165.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        -15.0
+      ],
+      "ArmLength": 100.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        5.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward_TurnRight": {
+      "Description": "追背视角相机下朝右转弯",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        165.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        15.0
+      ],
+      "ArmLength": 100.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        5.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        -10.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "DEMO_BOSS_BACKWARD_1": {
+      "Description": "BOSS关朝后相机",
+      "PivotRelativeLocation": [
+        0.0,
+        10.0,
+        120.0
+      ],
+      "PivotRelativeRotation": [
+        20.0,
+        165.0,
+        0.0
+      ],
+      "ArmLength": 120.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        50.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.25,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward_test1": {
+      "Description": "追背视角相机 ",
+      "PivotRelativeLocation": [
+        -40.0,
+        10.0,
+        122.0
+      ],
+      "PivotRelativeRotation": [
+        20.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        15.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward_test2": {
+      "Description": "佳宁建议远一些的版本",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        138.0
+      ],
+      "PivotRelativeRotation": [
+        -3.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 65.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        19.5,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        5.0,
+        -6.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "DEMO_BOSS_Left": {
+      "Description": "",
+      "PivotRelativeLocation": [
+        -160.0,
+        -190.0,
+        220.0
+      ],
+      "PivotRelativeRotation": [
+        10.0,
+        60.0,
+        0.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.2,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "DEMO_BOSS_Right": {
+      "Description": "",
+      "PivotRelativeLocation": [
+        -190.0,
+        200.0,
+        220.0
+      ],
+      "PivotRelativeRotation": [
+        10.0,
+        -70.0,
+        0.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.2,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "DEMO_BOSS_FORWARD": {
+      "Description": "",
+      "PivotRelativeLocation": [
+        50.0,
+        50.0,
+        120.0
+      ],
+      "PivotRelativeRotation": [
+        -10.0,
+        -20.0,
+        30.0
+      ],
+      "ArmLength": 100.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 60.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.517461,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "DEMO_BOSS_BACKWARD_2": {
+      "Description": "BOSS关朝后相机—测试",
+      "PivotRelativeLocation": [
+        0.0,
+        10.0,
+        120.0
+      ],
+      "PivotRelativeRotation": [
+        10.0,
+        165.0,
+        0.0
+      ],
+      "ArmLength": 400.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        50.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Roof_Forward_Right": {
+      "Description": "屋顶右视",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        159.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        20.0,
+        0.0
+      ],
+      "ArmLength": 65.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        0.0,
+        -30.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        8.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 0.1,
+        "LagSpeedZ": 0.05,
+        "CameraLagMaxDistanceX": 40.0,
+        "CameraLagMaxDistanceY": 100.0,
+        "CameraLagMaxDistanceZ": 200.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-5_021": {
+      "Description": "朝右后射击相机",
+      "PivotRelativeLocation": [
+        -90.0,
+        40.0,
+        160.0
+      ],
+      "PivotRelativeRotation": [
+        10.0,
+        195.0,
+        2.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-5_022": {
+      "Description": "朝左后射击相机",
+      "PivotRelativeLocation": [
+        -60.0,
+        -40.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        10.0,
+        165.0,
+        2.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-5_03": {
+      "Description": "朝左射击",
+      "PivotRelativeLocation": [
+        50.0,
+        50.0,
+        300.0
+      ],
+      "PivotRelativeRotation": [
+        -10.0,
+        60.0,
+        3.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "solintest1": {
+      "Description": "topdown test",
+      "PivotRelativeLocation": [
+        -100.0,
+        0.0,
+        400.0
+      ],
+      "PivotRelativeRotation": [
+        -45.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "solintest2": {
+      "Description": "forward_low",
+      "PivotRelativeLocation": [
+        0.0,
+        30.0,
+        90.0
+      ],
+      "PivotRelativeRotation": [
+        10.0,
+        0.0,
+        -10.0
+      ],
+      "ArmLength": 80.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        19.5,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-1_02": {
+      "Description": "顶视角相机",
+      "PivotRelativeLocation": [
+        0.0,
+        40.0,
+        800.0
+      ],
+      "PivotRelativeRotation": [
+        -60.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 60.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-1_031": {
+      "Description": "朝右射击",
+      "PivotRelativeLocation": [
+        100.0,
+        30.0,
+        80.0
+      ],
+      "PivotRelativeRotation": [
+        10.0,
+        100.0,
+        3.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-1_032": {
+      "Description": "朝右射击",
+      "PivotRelativeLocation": [
+        -30.0,
+        50.0,
+        200.0
+      ],
+      "PivotRelativeRotation": [
+        -10.0,
+        90.0,
+        3.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-1_033": {
+      "Description": "朝右射击",
+      "PivotRelativeLocation": [
+        10.0,
+        80.0,
+        150.0
+      ],
+      "PivotRelativeRotation": [
+        -2.0,
+        55.0,
+        3.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-2_012": {
+      "Description": "朝左射击",
+      "PivotRelativeLocation": [
+        -20.0,
+        -40.0,
+        250.0
+      ],
+      "PivotRelativeRotation": [
+        -25.0,
+        -75.0,
+        0.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 60.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-2_022": {
+      "Description": "第一人称视角",
+      "PivotRelativeLocation": [
+        300.0,
+        0.0,
+        170.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 60.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-2_023": {
+      "Description": "朝右射击",
+      "PivotRelativeLocation": [
+        50.0,
+        -30.0,
+        250.0
+      ],
+      "PivotRelativeRotation": [
+        10.0,
+        20.0,
+        0.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 60.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-2_024": {
+      "Description": "朝左后射击相机",
+      "PivotRelativeLocation": [
+        -60.0,
+        20.0,
+        155.0
+      ],
+      "PivotRelativeRotation": [
+        12.0,
+        190.0,
+        -1.5
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-2_025": {
+      "Description": "第一人称视角",
+      "PivotRelativeLocation": [
+        271.0,
+        -30.0,
+        50.0
+      ],
+      "PivotRelativeRotation": [
+        -32.0,
+        1.0,
+        0.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 60.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-3_011": {
+      "Description": "正视角",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        0.0,
+        19.5,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 80.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-4_011": {
+      "Description": "正视角",
+      "PivotRelativeLocation": [
+        -300.0,
+        0.0,
+        500.0
+      ],
+      "PivotRelativeRotation": [
+        -10.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        0.0,
+        19.5,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        5.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 80.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-4_012": {
+      "Description": "顶视角相机",
+      "PivotRelativeLocation": [
+        0.0,
+        40.0,
+        600.0
+      ],
+      "PivotRelativeRotation": [
+        -55.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 60.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-4_021": {
+      "Description": "朝左后射击相机",
+      "PivotRelativeLocation": [
+        -60.0,
+        20.0,
+        200.0
+      ],
+      "PivotRelativeRotation": [
+        -10.0,
+        -70.0,
+        -1.5
+      ],
+      "ArmLength": 250.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward_New": {
+      "Description": "9910wx测试",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -70.0,
+        40.0,
+        -25.0
+      ],
+      "CameraRelativeRotation": [
+        15.0,
+        -10.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward_high": {
+      "Description": "9910wx测试",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -200.0,
+        120.0,
+        450.0
+      ],
+      "CameraRelativeRotation": [
+        -18.0,
+        -15.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "99-13_forward": {
+      "Description": "9910wx测试",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -220.0,
+        240.0,
+        -45.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 280.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "99-13_Forward_New": {
+      "Description": "标准相机!!!!!!!!!!!!",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -130.0,
+        150.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "1-1_01": {
+      "Description": "横屏背视角",
+      "PivotRelativeLocation": [
+        -200.0,
+        160.0,
+        100.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        -10.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 80.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Forward_1230": {
+      "Description": "9910wx测试",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -220.0,
+        140.0,
+        -45.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "SkillSelf": {
+      "Description": "技能选择自己角色",
+      "PivotRelativeLocation": [
+        -2000.0,
+        300.0,
+        670.0
+      ],
+      "PivotRelativeRotation": [
+        -23.0,
+        -10.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "99-13_foward_preAir": {
+      "Description": "飞坡前镜头",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthPreAir.Curve_ArmLengthPreAir",
+      "CameraOffset": [
+        -220.0,
+        240.0,
+        -45.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 280.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "99-13_foward_InAir_New": {
+      "Description": "飞坡中镜头",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        140.0
+      ],
+      "PivotRelativeRotation": [
+        -9.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthInAir.Curve_ArmLengthInAir",
+      "CameraOffset": [
+        -130.0,
+        110.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 55.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "2d_level_test": {
+      "Description": "2d场景镜头调试",
+      "PivotRelativeLocation": [
+        -100.0,
+        0.0,
+        110.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -90.0,
+        180.0,
+        -60.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 80.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "CharacterInfo": {
+      "Description": "详细页看人镜头",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 85.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -130.0,
+        150.0,
+        -150.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "MonsterInfo": {
+      "Description": "详细页看怪镜头",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 85.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -130.0,
+        130.0,
+        -150.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 130.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Boss_Praefectus": {
+      "Description": "主脑Boss关相机",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -130.0,
+        200.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "MonsterInfo_Huge": {
+      "Description": "详情页-巨大单位",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -1800.0,
+        50.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -2.0,
+        4.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 3.5
+    },
+    "MonsterInfo_Medium": {
+      "Description": "详情页-中等单位",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -2500.0,
+        50.0,
+        200.0
+      ],
+      "CameraRelativeRotation": [
+        -4.0,
+        7.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.6
+    },
+    "MonsterInfo_Small": {
+      "Description": "详情页-小型单位",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -400.0,
+        50.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -2.0,
+        2.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.05
+    },
+    "99-13_LeftSide": {
+      "Description": "左侧标准相机!!!!!!!!!!!!",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -10.0,
+        330.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        2.5,
+        -52.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "99-13_RightSide": {
+      "Description": "右侧标准相机!!!!!!!!!!!!",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        70.0,
+        -350.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        62.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "99-13-LeftUP": {
+      "Description": "左侧标准相机!!!!!!!!!!!!",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -10.0,
+        330.0,
+        -25.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        -58.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "SkillSlef_Left": {
+      "Description": "技能选择自己角色",
+      "PivotRelativeLocation": [
+        -2850.0,
+        80.0,
+        870.0
+      ],
+      "PivotRelativeRotation": [
+        -23.0,
+        -10.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "MonsterInfo_Maximum": {
+      "Description": "详情页-最大单位",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        140000.0,
+        -5000.0,
+        -28000.0
+      ],
+      "CameraRelativeRotation": [
+        0.0,
+        10.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 3.5
+    },
+    "99-13_Forward_Fov75": {
+      "Description": "特殊玩法标准相机!!!!!!!!!!!!",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -130.0,
+        150.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 75.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "99-13_Forward_Fov80": {
+      "Description": "移动玩法特殊相机",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -130.0,
+        150.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 80.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "MonsterInfo_MLA": {
+      "Description": "莫里哀三阶段",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        -200.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -2300.0,
+        400.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        4.0,
+        10.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 3.5
+    },
+    "MonsterInfo_MLA01": {
+      "Description": "莫里哀一阶段",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        400.0,
+        50.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        8.0,
+        22.0,
+        0.0
+      ],
+      "EnvironmentFov": 65.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 3.5
+    },
+    "xiaoxiaole": {
+      "Description": "消消乐标准相机!!!!!!!!!!!!",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        70.0,
+        240.0,
+        85.0
+      ],
+      "CameraRelativeRotation": [
+        10.0,
+        0.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "MonsterInfo_NoEntry": {
+      "Description": "详情页-怪物-禁止通行",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -800.0,
+        50.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        2.0,
+        2.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.05
+    },
+    "MonsterInfo_CycleBoss_01": {
+      "Description": "循环篇Boss用镜头",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -130.0,
+        150.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "MonsterInfo_CycleBoss_02": {
+      "Description": "循环篇Boss用镜头",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -130.0,
+        150.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Music_01": {
+      "Description": "打地鼠关卡用镜头",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        -5.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -130.0,
+        150.0,
+        -50.0
+      ],
+      "CameraRelativeRotation": [
+        7.0,
+        -12.0,
+        0.0
+      ],
+      "EnvironmentFov": 70.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Maze_Boss_Side": {
+      "Description": "maze右侧相机",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -178.0,
+        566.0,
+        -73.0
+      ],
+      "CameraRelativeRotation": [
+        12.0,
+        -52.0,
+        0.0
+      ],
+      "EnvironmentFov": 75.0,
+      "CharacterFovCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Maze_Boss_Front": {
+      "Description": "maze正向相机",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        130.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 55.0,
+      "ArmLengthSpeedCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "CameraOffset": [
+        -285.0,
+        147.0,
+        -88.0
+      ],
+      "CameraRelativeRotation": [
+        18.0,
+        -2.0,
+        0.0
+      ],
+      "EnvironmentFov": 90.0,
+      "CharacterFovCurve": "/Game/SMG/Core/Camera/ArmLengthCurves/Curve_ArmLengthSpeed.Curve_ArmLengthSpeed",
+      "SeparateFovToggle": 0.0,
+      "bEnableSeparateRotationLag": true,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 1.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 1.0,
+        "LagSpeedY": 1.0,
+        "LagSpeedZ": 1.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Praefectus_01": {
+      "Description": "主脑远距离一阶段",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -100000.0,
+        18000.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -2.0,
+        2.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.0
+    },
+    "Praefectus_02": {
+      "Description": "主脑近距离二阶段",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -3200.0,
+        600.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -2.0,
+        4.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 3.5
+    },
+    "MonsterInfo_DiveBox": {
+      "Description": "详情页-怪物-箱潜王",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        200.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -2500.0,
+        50.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -4.0,
+        7.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.6
+    },
+    "MonsterInfo_Maze_01": {
+      "Description": "详情页-Maze-01",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        400.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -3500.0,
+        50.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -2.0,
+        4.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 3.5
+    },
+    "MonsterInfo_Maze_02": {
+      "Description": "详情页-Maze-巨大",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        800.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -15000.0,
+        50.0,
+        -2000.0
+      ],
+      "CameraRelativeRotation": [
+        -2.0,
+        4.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 3.5
+    },
+    "MonsterInfo_Maze_03": {
+      "Description": "详情页-Maze-召唤物",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -600.0,
+        50.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -2.0,
+        2.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.05
+    },
+    "MonsterInfo_SurpriseExposure": {
+      "Description": "详情页-惊奇曝光",
+      "PivotRelativeLocation": [
+        0.0,
+        0.0,
+        60.0
+      ],
+      "PivotRelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ArmLength": 0.0,
+      "ArmLengthSpeedCurve": null,
+      "CameraOffset": [
+        -600.0,
+        50.0,
+        0.0
+      ],
+      "CameraRelativeRotation": [
+        -2.0,
+        2.0,
+        0.0
+      ],
+      "EnvironmentFov": 50.0,
+      "CharacterFovCurve": null,
+      "SeparateFovToggle": 1.0,
+      "bEnableSeparateRotationLag": false,
+      "CameraRotationLagSpeed": 0.0,
+      "RotationLagSettings": {
+        "LagSpeedPitch": 0.0,
+        "LagSpeedYaw": 0.0,
+        "LagSpeedRoll": 0.0
+      },
+      "LocationLagSettings": {
+        "LagSpeedX": 0.0,
+        "LagSpeedY": 0.0,
+        "LagSpeedZ": 0.0,
+        "CameraLagMaxDistanceX": 0.0,
+        "CameraLagMaxDistanceY": 0.0,
+        "CameraLagMaxDistanceZ": 0.0
+      },
+      "ExtraArmLengthRatio": 0.05
+    }
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "11476582",
+        "@GUID": "{E70C9F51-2C50-41BB-843D-3A4DF0B488EB}",
+        "@Language": "SFX",
+        "@Hash": "481218364",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\BNK_VO_Character_Metis_Bark",
+        "ShortName": "BNK_VO_Character_Metis_Bark",
+        "Path": "BNK_VO_Character_Metis_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4089173569",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Afraid",
+              "@GUID": "{C98355A0-8298-45D5-9F5C-17263E41E97B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1753125018",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Aggrieved_A",
+              "@GUID": "{D4B753A3-0994-491E-A86F-DAC0A1472933}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1753125017",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Aggrieved_B",
+              "@GUID": "{B8544E94-EA7E-4F97-A714-2D63AFDB1AAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1753125016",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Aggrieved_C",
+              "@GUID": "{77F6E7F3-4AF4-421E-9FD7-8B7C070DDE01}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "916075140",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Agree",
+              "@GUID": "{7504CC5F-71CE-48CB-8440-A606E50FC19A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2478358216",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Amaze",
+              "@GUID": "{11BC5332-7FBC-48E7-AAE3-0365FCECA834}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "762392659",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Angry",
+              "@GUID": "{09B466BB-2A81-4562-BEBE-81F65D062A26}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1091365722",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Cough",
+              "@GUID": "{40423997-1F24-4EB8-A529-BCBDA41595E2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "928676784",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Disagree",
+              "@GUID": "{4023D4BD-DA2B-4693-9CFB-6A7558E93B39}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1584011836",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Disdain",
+              "@GUID": "{3BF0BA26-5255-410C-B1B9-8A2DA4A68431}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1945699818",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Doubt",
+              "@GUID": "{690D24D7-A205-4462-BE87-AC9A765EB942}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3754506239",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Embarrassed",
+              "@GUID": "{B13A012A-EDC6-4855-BDFF-A9A79897D6C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3802255969",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Exclaim",
+              "@GUID": "{3CABDCAE-5AC2-4F0D-86B5-2EBCF5DF2E77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1540939529",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Force_A",
+              "@GUID": "{83B6E22D-6C4A-4044-BC48-E3C3BEC7649B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1540939530",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Force_B",
+              "@GUID": "{4BD1C21B-FC86-4660-8F1C-FE028C16EA6F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1540939531",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Force_C",
+              "@GUID": "{BCD96EF9-A870-4BF7-9860-0D73E37DBA2D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "760011723",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Happy1",
+              "@GUID": "{8120C8B9-8508-478C-BB70-9985043ACABD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "760011720",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Happy2",
+              "@GUID": "{C19C1742-1FDA-4D6C-9C65-DB0AA817A0E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "760011721",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Happy3",
+              "@GUID": "{D570942C-12D2-4FCD-B806-937B9B9B6B50}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4200509221",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Hesitate",
+              "@GUID": "{705EA261-3306-4D29-B90A-0093EB8A63A4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "568173987",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Hit_A",
+              "@GUID": "{43C8DA73-C416-475D-8339-6D010D6A8272}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "568173984",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Hit_B",
+              "@GUID": "{8550589E-56C2-4B41-B753-7235A0AD5E1C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "568173985",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Hit_C",
+              "@GUID": "{9FF10645-E0DC-41E3-AF98-098796C5E07C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4091471231",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Perfunctory",
+              "@GUID": "{5236048B-7B05-44CD-9ED0-3AECF7C759F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2403556518",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Relax_A",
+              "@GUID": "{41626783-DD39-4E75-8A0C-792E69B0E99B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2403556517",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Relax_B",
+              "@GUID": "{A0B71A25-6B6C-4DA1-90DC-F87E293AA9A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2403556516",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Relax_C",
+              "@GUID": "{8AA8A000-900B-49A1-B3A9-8AB5C52F93D8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2264067624",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Sad",
+              "@GUID": "{98D8A929-323D-4F55-8F78-0353EA8DDB27}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1487762532",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Scare",
+              "@GUID": "{AFECD268-E365-4359-A208-08FE178BB216}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2415066126",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Shy",
+              "@GUID": "{0DDDCBDA-7BE4-446A-A8BD-C80B826C976D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2340445271",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Sign",
+              "@GUID": "{03A2EE09-0E04-4397-8443-94627723499A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "435236873",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Surprise_A",
+              "@GUID": "{69621A38-8873-47EC-81DF-CE88475FB3FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "435236874",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Surprise_B",
+              "@GUID": "{F3EC5679-8076-4665-822C-1E65915AAD5A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "435236875",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Surprise_C",
+              "@GUID": "{81261536-1E5C-4B9D-A8AF-7D10E35D9691}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "697208860",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Think",
+              "@GUID": "{04317883-C680-4B96-A082-A8D731CA41F6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2958949399",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Worry_A",
+              "@GUID": "{95201ED1-B2E6-43FA-8F17-9838195A4E06}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2958949396",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Worry_B",
+              "@GUID": "{33474476-CFE5-4D3A-8CB8-BD390A6CC421}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2958949397",
+              "@Name": "Play_VO_Character_Metis_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Metis_Bark\\Play_VO_Character_Metis_Bark_Mood_Worry_C",
+              "@GUID": "{BB011B4C-A456-4CF6-9F76-35457D242CDD}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1075899980",
+              "@Name": "VO_Character_Metis_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Afraid\\VO_Character_Metis_Bark_Mood_Afraid",
+              "@GUID": "{FA1BFC02-F62C-49CD-966A-DE0F2CCE5B43}"
+            },
+            {
+              "@Id": "3588869525",
+              "@Name": "VO_Character_Metis_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Aggrieved_A\\VO_Character_Metis_Bark_Mood_Aggrieved_A",
+              "@GUID": "{2131E206-287A-4C2D-A19D-522D10D26916}"
+            },
+            {
+              "@Id": "3588869526",
+              "@Name": "VO_Character_Metis_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Aggrieved_B\\VO_Character_Metis_Bark_Mood_Aggrieved_B",
+              "@GUID": "{70059E9C-71EC-4EF2-B465-83798915980F}"
+            },
+            {
+              "@Id": "3588869527",
+              "@Name": "VO_Character_Metis_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Aggrieved_C\\VO_Character_Metis_Bark_Mood_Aggrieved_C",
+              "@GUID": "{0CB47A8E-F242-445A-AE26-FD2603D54874}"
+            },
+            {
+              "@Id": "1545670275",
+              "@Name": "VO_Character_Metis_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Agree\\VO_Character_Metis_Bark_Mood_Agree",
+              "@GUID": "{E4DFFFF2-19B7-40FA-AF3A-E4ED4EB358EF}"
+            },
+            {
+              "@Id": "3074181279",
+              "@Name": "VO_Character_Metis_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Amaze\\VO_Character_Metis_Bark_Mood_Amaze",
+              "@GUID": "{69B677D6-E6EA-4288-8E78-647672EF3D4E}"
+            },
+            {
+              "@Id": "1900684536",
+              "@Name": "VO_Character_Metis_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Angry\\VO_Character_Metis_Bark_Mood_Angry",
+              "@GUID": "{ED5EE84F-F545-466C-8405-94EA54CF3CC9}"
+            },
+            {
+              "@Id": "73486289",
+              "@Name": "VO_Character_Metis_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Cough\\VO_Character_Metis_Bark_Mood_Cough",
+              "@GUID": "{C82BA1A6-A8AA-4B44-ABD2-E1BAB06DEDC8}"
+            },
+            {
+              "@Id": "3610746989",
+              "@Name": "VO_Character_Metis_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Disagree\\VO_Character_Metis_Bark_Mood_Disagree",
+              "@GUID": "{47822E89-FEE3-4009-AF38-F3254511FF68}"
+            },
+            {
+              "@Id": "1679533711",
+              "@Name": "VO_Character_Metis_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Disdain\\VO_Character_Metis_Bark_Mood_Disdain",
+              "@GUID": "{97236720-DC3C-45C1-92BF-E380CBC491BF}"
+            },
+            {
+              "@Id": "926819873",
+              "@Name": "VO_Character_Metis_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Doubt\\VO_Character_Metis_Bark_Mood_Doubt",
+              "@GUID": "{115EA234-8222-433C-8F22-CD4F10ECDE46}"
+            },
+            {
+              "@Id": "1468370772",
+              "@Name": "VO_Character_Metis_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Embarrassed\\VO_Character_Metis_Bark_Mood_Embarrassed",
+              "@GUID": "{F24A1B40-AB9A-4CB1-A975-E97AC8352EC0}"
+            },
+            {
+              "@Id": "3286720226",
+              "@Name": "VO_Character_Metis_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Exclaim\\VO_Character_Metis_Bark_Mood_Exclaim",
+              "@GUID": "{02A62778-5BAA-4BF1-97E6-FFFA53D639A3}"
+            },
+            {
+              "@Id": "3667509302",
+              "@Name": "VO_Character_Metis_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Force_A\\VO_Character_Metis_Bark_Mood_Force_A",
+              "@GUID": "{C912B7B8-51C3-4062-B779-DC47443C1A12}"
+            },
+            {
+              "@Id": "3667509301",
+              "@Name": "VO_Character_Metis_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Force_B\\VO_Character_Metis_Bark_Mood_Force_B",
+              "@GUID": "{114D34F5-C1AD-42F3-A0A6-EFB2E6CBAED9}"
+            },
+            {
+              "@Id": "3667509300",
+              "@Name": "VO_Character_Metis_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Force_C\\VO_Character_Metis_Bark_Mood_Force_C",
+              "@GUID": "{78CDA6D5-2FE4-4FA1-9175-214ED88EE588}"
+            },
+            {
+              "@Id": "1646268710",
+              "@Name": "VO_Character_Metis_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Happy1\\VO_Character_Metis_Bark_Mood_Happy1",
+              "@GUID": "{D0C844D3-FEFF-40E8-89A5-9CEC9BF59C2F}"
+            },
+            {
+              "@Id": "1646268709",
+              "@Name": "VO_Character_Metis_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Happy2\\VO_Character_Metis_Bark_Mood_Happy2",
+              "@GUID": "{E33E89CA-8A6E-41A3-A9E7-BB82B6B4ED23}"
+            },
+            {
+              "@Id": "1646268708",
+              "@Name": "VO_Character_Metis_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Happy3\\VO_Character_Metis_Bark_Mood_Happy3",
+              "@GUID": "{995DDEF1-5B9A-4026-8DF0-D710A34DE6E8}"
+            },
+            {
+              "@Id": "1581054388",
+              "@Name": "VO_Character_Metis_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Hesitate\\VO_Character_Metis_Bark_Mood_Hesitate",
+              "@GUID": "{DD41FCD1-E279-4827-8E58-3B70FDEF2AA9}"
+            },
+            {
+              "@Id": "2296244644",
+              "@Name": "VO_Character_Metis_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Hit_A\\VO_Character_Metis_Bark_Mood_Hit_A",
+              "@GUID": "{494DF45E-3B52-4A13-A52A-4464FB930C3F}"
+            },
+            {
+              "@Id": "2296244647",
+              "@Name": "VO_Character_Metis_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Hit_B\\VO_Character_Metis_Bark_Mood_Hit_B",
+              "@GUID": "{7CDAFFC3-4EA1-4849-A5C7-52D63DCD64CE}"
+            },
+            {
+              "@Id": "2296244646",
+              "@Name": "VO_Character_Metis_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Hit_C\\VO_Character_Metis_Bark_Mood_Hit_C",
+              "@GUID": "{87008D8D-9FDB-4D4E-9C72-FEE63CB6460B}"
+            },
+            {
+              "@Id": "2335515720",
+              "@Name": "VO_Character_Metis_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Perfunctory\\VO_Character_Metis_Bark_Mood_Perfunctory",
+              "@GUID": "{9E7674D2-E237-43B4-AB3B-771B5003D888}"
+            },
+            {
+              "@Id": "2613353465",
+              "@Name": "VO_Character_Metis_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Relax_A\\VO_Character_Metis_Bark_Mood_Relax_A",
+              "@GUID": "{FA429DC3-98CC-4E77-8087-EAB8C74A3242}"
+            },
+            {
+              "@Id": "2613353466",
+              "@Name": "VO_Character_Metis_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Relax_B\\VO_Character_Metis_Bark_Mood_Relax_B",
+              "@GUID": "{CE8C87C2-D51E-4166-BB4F-85C21114390C}"
+            },
+            {
+              "@Id": "2613353467",
+              "@Name": "VO_Character_Metis_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Relax_C\\VO_Character_Metis_Bark_Mood_Relax_C",
+              "@GUID": "{094EF81B-7D1F-49AB-8493-F874EF0E1930}"
+            },
+            {
+              "@Id": "3199316451",
+              "@Name": "VO_Character_Metis_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Sad\\VO_Character_Metis_Bark_Mood_Sad",
+              "@GUID": "{B5135650-8483-47ED-B42C-277F3E47B202}"
+            },
+            {
+              "@Id": "2628038151",
+              "@Name": "VO_Character_Metis_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Scare\\VO_Character_Metis_Bark_Mood_Scare",
+              "@GUID": "{D69710A8-B9A5-4072-A84C-4F446F4496E5}"
+            },
+            {
+              "@Id": "3048317733",
+              "@Name": "VO_Character_Metis_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Shy\\VO_Character_Metis_Bark_Mood_Shy",
+              "@GUID": "{0DF95E02-22FA-4926-84ED-FC3319273362}"
+            },
+            {
+              "@Id": "564527734",
+              "@Name": "VO_Character_Metis_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Sign\\VO_Character_Metis_Bark_Mood_Sign",
+              "@GUID": "{9C0A0F6C-1BBC-4394-A2CC-2C4E0442A73F}"
+            },
+            {
+              "@Id": "1706118672",
+              "@Name": "VO_Character_Metis_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Surprise_A\\VO_Character_Metis_Bark_Mood_Surprise_A",
+              "@GUID": "{AD2E2E11-5415-4D12-841F-883C5E9EBA61}"
+            },
+            {
+              "@Id": "1706118675",
+              "@Name": "VO_Character_Metis_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Surprise_B\\VO_Character_Metis_Bark_Mood_Surprise_B",
+              "@GUID": "{8403E3AB-EEB0-46DA-9117-6CFE0CC27F75}"
+            },
+            {
+              "@Id": "1706118674",
+              "@Name": "VO_Character_Metis_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Surprise_C\\VO_Character_Metis_Bark_Mood_Surprise_C",
+              "@GUID": "{D2D4C036-1301-4251-98DB-D9AC75934A6B}"
+            },
+            {
+              "@Id": "660889195",
+              "@Name": "VO_Character_Metis_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Think\\VO_Character_Metis_Bark_Mood_Think",
+              "@GUID": "{D67AD9DA-F8C5-4E75-A9D2-90CE7475F65E}"
+            },
+            {
+              "@Id": "1785384760",
+              "@Name": "VO_Character_Metis_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Worry_A\\VO_Character_Metis_Bark_Mood_Worry_A",
+              "@GUID": "{3B14BAA6-2F79-49DE-8C8C-A257CFF0C756}"
+            },
+            {
+              "@Id": "1785384763",
+              "@Name": "VO_Character_Metis_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Worry_B\\VO_Character_Metis_Bark_Mood_Worry_B",
+              "@GUID": "{2E4351EC-C5C5-4036-87B9-1CD525BB96EA}"
+            },
+            {
+              "@Id": "1785384762",
+              "@Name": "VO_Character_Metis_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark\\VO_Character_Metis_Bark_Mood_Worry_C\\VO_Character_Metis_Bark_Mood_Worry_C",
+              "@GUID": "{B15FC99A-1BD8-429D-8860-569F84DEF013}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

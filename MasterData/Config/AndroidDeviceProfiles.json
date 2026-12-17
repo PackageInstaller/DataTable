@@ -1,0 +1,56 @@
+{
+  "DeviceProfile": {
+    "*TextureLODGroups": "Group"
+  },
+  "Android DeviceProfile": {
+    "DeviceType": "Android",
+    "BaseProfileName": "",
+    "+CVars": "r.DefaultBackBufferPixelFormat=0",
+    "!PreviewAllowlistCVars": "ClearArray",
+    "+PreviewDenylistCVars": "slate.AbsoluteIndices",
+    "+TextureLODGroups": "(Group=TEXTUREGROUP_Project15,MinLODSize=1,MaxLODSize=2048,LODBias=0,MinMagFilter=linear,MipFilter=point,MipGenSettings=TMGS_SimpleAverage,Downscale=1)"
+  },
+  "Android_UltraSimple DeviceProfile": {
+    "DeviceType": "Android",
+    "BaseProfileName": "Android",
+    "+CVars": "r.OpenGL.AsyncPSOMaxConcurrency=4",
+    "+TextureLODGroups": "(Group=TEXTUREGROUP_Project15,MinLODSize=1,MaxLODSize=512,LODBias=0,MinMagFilter=linear,MipFilter=point,MipGenSettings=TMGS_SimpleAverage,Downscale=1)"
+  },
+  "Android_UltraLow DeviceProfile": {
+    "DeviceType": "Android",
+    "BaseProfileName": "Android",
+    "+CVars": "r.OpenGL.AsyncPSOMaxConcurrency=4",
+    "+TextureLODGroups": "(Group=TEXTUREGROUP_Project15,MinLODSize=1,MaxLODSize=2048,LODBias=0,MinMagFilter=linear,MipFilter=point,MipGenSettings=TMGS_SimpleAverage,Downscale=1)"
+  },
+  "Android_Low DeviceProfile": {
+    "DeviceType": "Android",
+    "BaseProfileName": "Android",
+    "+CVars": "r.Mobile.TranslucentScreenPercentage=75",
+    "+TextureLODGroups": "(Group=TEXTUREGROUP_Project15,MinLODSize=1,MaxLODSize=2048,LODBias=0,MinMagFilter=linear,MipFilter=point,MipGenSettings=TMGS_SimpleAverage,Downscale=1)"
+  },
+  "Android_Mid DeviceProfile": {
+    "DeviceType": "Android",
+    "BaseProfileName": "Android",
+    "+CVars": "r.Mobile.TranslucentScreenPercentage=75",
+    "+TextureLODGroups": "(Group=TEXTUREGROUP_Project15,MinLODSize=1,MaxLODSize=2048,LODBias=0,MinMagFilter=linear,MipFilter=point,MipGenSettings=TMGS_SimpleAverage,Downscale=1)"
+  },
+  "Android_High DeviceProfile": {
+    "DeviceType": "Android",
+    "BaseProfileName": "Android",
+    "+CVars": "r.Mobile.TranslucentScreenPercentage=75",
+    "+TextureLODGroups": "(Group=TEXTUREGROUP_Project15,MinLODSize=1,MaxLODSize=2048,LODBias=0,MinMagFilter=linear,MipFilter=point,MipGenSettings=TMGS_SimpleAverage,Downscale=1)"
+  },
+  "Android_Ultra DeviceProfile": {
+    "DeviceType": "Android",
+    "BaseProfileName": "Android",
+    "+CVars": "r.Mobile.TranslucentScreenPercentage=75",
+    "+TextureLODGroups": "(Group=TEXTUREGROUP_Project15,MinLODSize=1,MaxLODSize=2048,LODBias=0,MinMagFilter=linear,MipFilter=point,MipGenSettings=TMGS_SimpleAverage,Downscale=1)"
+  },
+  "Android_Emulator DeviceProfile": {
+    "DeviceType": "Android",
+    "BaseProfileName": "Android_Ultra"
+  },
+  "DeviceProfiles": {
+    "+DeviceProfileNameAndTypes": "Android_Emulator,Android"
+  }
+}

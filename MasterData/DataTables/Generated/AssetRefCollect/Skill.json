@@ -1,0 +1,4008 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGRefAssetConfig",
+  "count": 137,
+  "rows": {
+    "11120102": {
+      "RefAssets": [
+        "/Game/SMG/Art/Effect/Character/Human/Metis/Skill/NS/NS_Metis_Skill_Core_002.NS_Metis_Skill_Core_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        111201011
+      ],
+      "LinkBuffs": [
+        300105
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "11120101": {
+      "RefAssets": [
+        "/Game/SMG/Art/Effect/Character/Human/Metis/Skill/NS/NS_Metis_Skill_Core_002.NS_Metis_Skill_Core_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        111201011
+      ],
+      "LinkBuffs": [
+        300105
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "11010301": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Quiet/BP_Ability_QuiteBulletRush.BP_Ability_QuiteBulletRush",
+        "/Game/SMG/Core/Ability/Quiet/BP_Buff_QuiteBulletRush.BP_Buff_QuiteBulletRush",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_008.T_Buff_Icon_008",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_QuietSubAbility.BP_Projectile_QuietSubAbility",
+        "/Game/SMG/Art/Effect/Character/Human/Common/Skill/NS_Masonry_Skill_Bullet_001.NS_Masonry_Skill_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1010103
+      ],
+      "LinkBuffs": [
+        1010101
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        11008
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        13,
+        900006
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "11010101": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Quiet/Ability_RocketLocating.Ability_RocketLocating",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_QuietAbility.BP_Projectile_QuietAbility",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_RPG.Curve_ParticleScale_RPG",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        10101011
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12002
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        1010101
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1128050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1041
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1128030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Motoko/BP_Motoko_SmallSkill.BP_Motoko_SmallSkill",
+        "/Game/SMG/Art/Character/Human/Add/Animation/UltraSkill/LS_Add_Skill.LS_Add_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Long.Play_VOX_Battle_Character_ADD_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_ADD_NormalSkill.Play_SFX_Battle_Character_Hit_ADD_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Short.Play_VOX_Battle_Character_ADD_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_NormalSkill.Play_SFX_Battle_Character_Cast_ADD_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Long_001.Play_VOX_Battle_Character_ADD_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Short_001.Play_VOX_Battle_Character_ADD_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Short_002.Play_VOX_Battle_Character_ADD_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        128030
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1128020": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        128020
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1128010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Motoko/BP_Motoko_UltraSkill.BP_Motoko_UltraSkill",
+        "/Game/SMG/Art/Character/Human/Add/Animation/UltraSkill/LS_ADD_UltraSkill_New.LS_ADD_UltraSkill_New",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_UltraSkill__01.Play_SFX_Battle_Character_Cast_ADD_UltraSkill__01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_UltraSkill__02.Play_SFX_Battle_Character_Cast_ADD_UltraSkill__02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_ADD_UltraSkill.Play_SFX_Battle_Character_Hit_ADD_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_UltraSkill_Long.Play_VOX_Battle_Character_ADD_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_UltraSkill_Short.Play_VOX_Battle_Character_ADD_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Adodol_Intro.Play_MUS_Battle_UltraSkill_Adodol_Intro",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Adodol_End.Play_MUS_Battle_UltraSkill_Adodol_End"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        128010
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1127050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1041
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1127030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Metis/BP_Ability_MetisSmallSkill.BP_Ability_MetisSmallSkill",
+        "/Game/SMG/Art/Character/Human/Metis/Animation/UltraSkill/LS_Metis_Skill.LS_Metis_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Metis_NormalSkill.Play_SFX_Battle_Character_Cast_Metis_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Metis_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Metis_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Metis_NormalSkill.Play_SFX_Battle_Character_Hit_Metis_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Metis_Skill_Long_001.Play_VOX_Battle_Character_Metis_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Metis_Skill_Long_002.Play_VOX_Battle_Character_Metis_Skill_Long_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Metis_Skill_Short_001.Play_VOX_Battle_Character_Metis_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Metis_Skill_Short_002.Play_VOX_Battle_Character_Metis_Skill_Short_002",
+        "/Game/SMG/Core/Buff/BP_Buff_MetisTargetNum.BP_Buff_MetisTargetNum_C",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_001.T_Buff_Icon_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        127030
+      ],
+      "LinkBuffs": [
+        1270103
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        175,
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1127020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Metis/BP_Ability_MetisPassiveSkill.BP_Ability_MetisPassiveSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        127020
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1127010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Metis/BP_Ability_MetisUltraSkill.BP_Ability_MetisUltraSkill",
+        "/Game/SMG/Art/Character/Human/Metis/Animation/UltraSkill/LS_Metis_UltraSkill.LS_Metis_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Metis_UltraSkill.Play_SFX_Battle_Character_Cast_Metis_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Metis_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Metis_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Metis_UltraSkill.Play_SFX_Battle_Character_Hit_Metis_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Metis_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Metis_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Metis_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Metis_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Metis_UltraSkill_Music_Fast.Play_SFX_Battle_Character_Cast_Metis_UltraSkill_Music_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Metis_UltraSkill_Long_001.Play_VOX_Battle_Character_Metis_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Metis_UltraSkill_Short_001.Play_VOX_Battle_Character_Metis_UltraSkill_Short_001",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_METIS1.T_Buff_Icon_METIS1",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_74.T_Buff_Icon_74",
+        "/Game/SMG/Core/Buff/BP_Buff_MetisTargetNum.BP_Buff_MetisTargetNum_C",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_001.T_Buff_Icon_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        127010
+      ],
+      "LinkBuffs": [
+        1270101,
+        1270102,
+        1270103
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10,
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1126030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Sei/BP_Ability_SeiSmallSkill.BP_Ability_SeiSmallSkill",
+        "/Game/SMG/Art/Character/Human/Prome/Animation/UltraSkill/LS_Prome_Skill_Body.LS_Prome_Skill_Body",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_Skill_Short.Play_VOX_Battle_Character_Prome_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_Skill_Long.Play_VOX_Battle_Character_Prome_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Long_02.Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Prome_NormalSkill.Play_SFX_Battle_Character_Hit_Prome_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Long_01.Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Short.Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_Skill_Long_001.Play_VOX_Battle_Character_Prome_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_Skill_Short_001.Play_VOX_Battle_Character_Prome_Skill_Short_001",
+        "/Game/SMG/Art/Effect/Character/Human/Prome/Skill/MI/MI_Gun_Wire_002.MI_Gun_Wire_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11260301
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1126020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Sei/BP_Ability_SeiPassiveSkill.BP_Ability_SeiPassiveSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11260201
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1126010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Sei/BP_Ability_SeiUltraSkill.BP_Ability_SeiUltraSkill",
+        "/Game/SMG/Art/Character/Human/UC/Animation/UltraSkill/LS_UC_UltraSkill.LS_UC_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_UltraSkill.Play_SFX_Battle_Character_Cast_UC_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_UC_UltraSkill.Play_SFX_Battle_Character_Hit_UC_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music.Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music_Fast.Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_UltraSkill_Long_001.Play_VOX_Battle_Character_UC_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_UltraSkill_Short_001.Play_VOX_Battle_Character_UC_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_UltraSkill_Short_002.Play_VOX_Battle_Character_UC_UltraSkill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11260101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1125050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1036
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1125030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Lucinia/BP_Ability_LuciniaSmallSkill.BP_Ability_LuciniaSmallSkill",
+        "/Game/SMG/Art/Character/Human/Lucinia/Animation/UltraSkill/LS_Lucinia_Skill.LS_Lucinia_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill.Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Lucinia_NormalSkill.Play_SFX_Battle_Character_Hit_Lucinia_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_Skill_Long_001.Play_VOX_Battle_Character_Lucinia_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_Skill_Long_002.Play_VOX_Battle_Character_Lucinia_Skill_Long_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_Skill_Short_001.Play_VOX_Battle_Character_Lucinia_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_Skill_Short_002.Play_VOX_Battle_Character_Lucinia_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11250301
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1125020": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11250201
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1125010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Lucinia/BP_Ability_LuciniaUltraSkill.BP_Ability_LuciniaUltraSkill",
+        "/Game/SMG/Art/Character/Human/Lucinia/Animation/UltraSkill/LS_Lucinia_UltraSkill.LS_Lucinia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Lucinia_UltraSkill.Play_SFX_Battle_Character_Hit_Lucinia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_UltraSkill_Long_001.Play_VOX_Battle_Character_Lucinia_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_UltraSkill_Short_001.Play_VOX_Battle_Character_Lucinia_UltraSkill_Short_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11250101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        190
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1124050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1040
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1124030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Feiyu/BP_FeiyuSmallSkill.BP_FeiyuSmallSkill",
+        "/Game/SMG/Art/Character/Human/Riyuko/Animation/UltraSkill/LS_Riyuko_Skill.LS_Riyuko_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Riyuko_NormalSkill.Play_SFX_Battle_Character_Hit_Riyuko_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Riyuko_NormalSkill.Play_SFX_Battle_Character_Cast_Riyuko_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_Skill_Long_001.Play_VOX_Battle_Character_Riyuko_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_Skill_Long_002.Play_VOX_Battle_Character_Riyuko_Skill_Long_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_Skill_Short_001.Play_VOX_Battle_Character_Riyuko_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_Skill_Short_002.Play_VOX_Battle_Character_Riyuko_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        124030
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1124020": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        124020
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1124010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Feiyu/BP_FeiyuUltralSkill.BP_FeiyuUltralSkill",
+        "/Game/SMG/Art/Character/Human/Riyuko/Animation/UltraSkill/LS_Riyuko_UltraSkill.LS_Riyuko_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill.Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Riyuko_UltraSkill.Play_SFX_Battle_Character_Hit_Riyuko_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Riyuko_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_UltraSkill_Long_001.Play_VOX_Battle_Character_Riyuko_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_UltraSkill_Short_001.Play_VOX_Battle_Character_Riyuko_UltraSkill_Short_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        124010
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1123050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1037
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1123030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Yang/BP_Ability_YangSmallSkill.BP_Ability_YangSmallSkill",
+        "/Game/SMG/Art/Character/Human/Yang/Animation/UltraSkill/LS_Yang_Skill.LS_Yang_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Yang_NormalSkill.Play_SFX_Battle_Character_Cast_Yang_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Yang_NormalSkill.Play_SFX_Battle_Character_Hit_Yang_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Yang_Skill_Long_001.Play_VOX_Battle_Character_Yang_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Yang_Skill_Long_002.Play_VOX_Battle_Character_Yang_Skill_Long_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Yang_Skill_Short_001.Play_VOX_Battle_Character_Yang_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Yang_Skill_Short_002.Play_VOX_Battle_Character_Yang_Skill_Short_002",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_YANG1.T_Buff_Icon_YANG1"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        12310301
+      ],
+      "LinkBuffs": [
+        123103011
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1123020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Yang/BP_Ability_YangPassive.BP_Ability_YangPassive"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        12310201
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1123010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Yang/BP_Ability_YangUltraSkill.BP_Ability_YangUltraSkill",
+        "/Game/SMG/Art/Character/Human/Yang/Animation/UltraSkill/LS_Yang_UltraSkill.LS_Yang_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Yang_UltraSkill.Play_SFX_Battle_Character_Hit_Yang_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Yang_UltraSkill.Play_SFX_Battle_Character_Cast_Yang_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Yang_UltraSkill_Short_001.Play_VOX_Battle_Character_Yang_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Yang_UltraSkill_Long_001.Play_VOX_Battle_Character_Yang_UltraSkill_Long_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        123101011
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1122050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1034
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1122030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Chifuyu/BP_Ability_ChifuyuSmallSkill.BP_Ability_ChifuyuSmallSkill",
+        "/Game/SMG/Art/Effect/Character/Enemy/CMGB_6/NS_CMGB6_Weak_001.NS_CMGB6_Weak_001",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_97.T_Buff_Icon_97"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        122030
+      ],
+      "LinkBuffs": [
+        1220301
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1122022": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Chifuyu/BP_Ability_ChifuyuPassivePursuit_Strength.BP_Ability_ChifuyuPassivePursuit_Strength",
+        "/Game/SMG/Art/Character/Human/Chifuyu/Animation/BattleWave/AS_Chifuyu_Fire_05_Knife.AS_Chifuyu_Fire_05_Knife",
+        "/Game/SMG/Art/Character/Human/Chifuyu/Animation/BattleWave/AS_Chifuyu_Fire_05_Motor.AS_Chifuyu_Fire_05_Motor"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        122022
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1122021": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Chifuyu/BP_Ability_ChifuyuPassivePursuit.BP_Ability_ChifuyuPassivePursuit",
+        "/Game/SMG/Art/Character/Human/Chifuyu/Animation/BattleWave/AS_Chifuyu_Fire_04_Shotgun.AS_Chifuyu_Fire_04_Shotgun",
+        "/Game/SMG/Art/Character/Human/Chifuyu/Animation/BattleWave/AS_Chifuyu_Fire_04_Motor.AS_Chifuyu_Fire_04_Motor"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        122021
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1122020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Chifuyu/BP_Ability_ChifuyuPassive.BP_Ability_ChifuyuPassive",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_74.T_Buff_Icon_74"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        122020
+      ],
+      "LinkBuffs": [
+        1220201
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1122010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Chifuyu/BP_Ability_ChifuyuUltraSkill.BP_Ability_ChifuyuUltraSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_74.T_Buff_Icon_74"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        122010
+      ],
+      "LinkBuffs": [
+        1220101
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10,
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1121050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1039
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1121030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Giselle/BP_Ability_GiselleSmallSkill.BP_Ability_GiselleSmallSkill",
+        "/Game/SMG/Art/Character/Human/Giselle/Animation/UltraSkill/LS_Giselle_Skill.LS_Giselle_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Giselle_NormalSkill.Play_SFX_Battle_Character_Hit_Giselle_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Giselle_NormalSkill.Play_SFX_Battle_Character_Cast_Giselle_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Giselle_Skill_Long_001.Play_VOX_Battle_Character_Giselle_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Giselle_Skill_Long_002.Play_VOX_Battle_Character_Giselle_Skill_Long_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Giselle_Skill_Short_001.Play_VOX_Battle_Character_Giselle_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Giselle_Skill_Short_002.Play_VOX_Battle_Character_Giselle_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11210301
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1121020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Giselle/BP_Ability_GisellePassiveSkill.BP_Ability_GisellePassiveSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11210201
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1121011": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Giselle/BP_Ability_GiselleUltraSkill.BP_Ability_GiselleUltraSkill",
+        "/Game/SMG/Art/Character/Human/Giselle/Animation/UltraSkill/LS_Giselle_UltraSkill.LS_Giselle_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Giselle_UltraSkill.Play_SFX_Battle_Character_Hit_Giselle_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Giselle_UltraSkill.Play_SFX_Battle_Character_Cast_Giselle_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Giselle_UltraSkill_Long_001.Play_VOX_Battle_Character_Giselle_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Giselle_UltraSkill_Short_001.Play_VOX_Battle_Character_Giselle_UltraSkill_Short_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11210102
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1121010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Giselle/BP_Ability_GiselleUltraSkill.BP_Ability_GiselleUltraSkill",
+        "/Game/SMG/Art/Character/Human/Giselle/Animation/UltraSkill/LS_Giselle_UltraSkill.LS_Giselle_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Giselle_UltraSkill.Play_SFX_Battle_Character_Hit_Giselle_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Giselle_UltraSkill.Play_SFX_Battle_Character_Cast_Giselle_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Giselle_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Giselle_UltraSkill_Long_001.Play_VOX_Battle_Character_Giselle_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Giselle_UltraSkill_Short_001.Play_VOX_Battle_Character_Giselle_UltraSkill_Short_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11210101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1120050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1028
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1120040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Moyashi/BP_Ability_MoyashiSpecialAttack1.BP_Ability_MoyashiSpecialAttack1",
+        "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_SpecialAttack_Face.AS_Moyashi_SpecialAttack_Face",
+        "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_SpecialAttack_Cloth.AS_Moyashi_SpecialAttack_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Moyashi_SpecialAttack.Play_SFX_Battle_Character_Cast_Moyashi_SpecialAttack",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_SpecialAttack.Play_VOX_Battle_Character_Moyashi_SpecialAttack",
+        "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_SpecialAttack_Weapon.AS_Moyashi_SpecialAttack_Weapon",
+        "/Game/SMG/Art/Character/Human/Moyashi/Animation/BattleWave/AS_Moyashi_SpecialAttack_T11_Skill.AS_Moyashi_SpecialAttack_T11_Skill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1200401
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1120030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Moyashi/BP_Ability_MoyashiSmallSkill.BP_Ability_MoyashiSmallSkill",
+        "/Game/SMG/Art/Character/Human/Moyashi/Animation/UltraSkill/LS_Moyashi_Skill.LS_Moyashi_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_Skill_Short.Play_VOX_Battle_Character_Moyashi_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Moyashi_NormalSkill.Play_SFX_Battle_Character_Cast_Moyashi_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Moyashi_NormalSkill.Play_SFX_Battle_Character_Hit_Moyashi_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_Skill_Long.Play_VOX_Battle_Character_Moyashi_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_Skill_Long_001.Play_VOX_Battle_Character_Moyashi_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_Skill_Short_001.Play_VOX_Battle_Character_Moyashi_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_Skill_Short_002.Play_VOX_Battle_Character_Moyashi_Skill_Short_002",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_025.T_Buff_Icon_025"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1200301
+      ],
+      "LinkBuffs": [
+        1200201,
+        11200201
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1120020": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1200201
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1120010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Moyashi/BP_Ability_MoyashiUltraSkill.BP_Ability_MoyashiUltraSkill",
+        "/Game/SMG/Art/Character/Human/Moyashi/Animation/UltraSkill/LS_Moyashi_UltraSkill.LS_Moyashi_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_Skill_Short.Play_VOX_Battle_Character_Moyashi_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Moyashi_UltraSkill_01.Play_SFX_Battle_Character_Cast_Moyashi_UltraSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Moyashi_UltraSkill_02.Play_SFX_Battle_Character_Cast_Moyashi_UltraSkill_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Moyashi_UltraSkill_01.Play_SFX_Battle_Character_Hit_Moyashi_UltraSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_UltraSkill_Long.Play_VOX_Battle_Character_Moyashi_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Moyashi_UltraSkill_02.Play_SFX_Battle_Character_Hit_Moyashi_UltraSkill_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_UltraSkill_Long_001.Play_VOX_Battle_Character_Moyashi_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moyashi_UltraSkill_Short_001.Play_VOX_Battle_Character_Moyashi_UltraSkill_Short_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1200101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1119050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1030
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1119030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Ruci/BP_Ability_RuciSmallSkill.BP_Ability_RuciSmallSkill",
+        "/Game/SMG/Art/Character/Human/Ruci/Animation/UltraSkill/LS_Ruci_Skill_new.LS_Ruci_Skill_new",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_Skill_Long.Play_VOX_Battle_Character_Ruci_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_Skill_Short.Play_VOX_Battle_Character_Ruci_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Long.Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Short.Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Ruci_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Ruci_NormalSkill.Play_SFX_Battle_Character_Hit_Ruci_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_Skill_Long_001.Play_VOX_Battle_Character_Ruci_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_Skill_Short_001.Play_VOX_Battle_Character_Ruci_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_Skill_Short_002.Play_VOX_Battle_Character_Ruci_Skill_Short_002",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_122.T_Buff_Icon_122"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        119030
+      ],
+      "LinkBuffs": [
+        111100204
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1119020": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        119020
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1119010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Ruci/BP_Ability_RuciUltraSkill.BP_Ability_RuciUltraSkill",
+        "/Game/SMG/Art/Character/Human/Ruci/Animation/UltraSkill/LS_Ruci_UltraSkill.LS_Ruci_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_UltraSkill_Long.Play_VOX_Battle_Character_Ruci_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_UltraSkill_Short.Play_VOX_Battle_Character_Ruci_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Long.Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Short.Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Ruci_UltraSkill.Play_SFX_Battle_Character_Hit_Ruci_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Fast.Play_SFX_Battle_Character_Cast_Ruci_UltraSkill_Music_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_UltraSkill_Long_001.Play_VOX_Battle_Character_Ruci_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Ruci_UltraSkill_Short_001.Play_VOX_Battle_Character_Ruci_UltraSkill_Short_001",
+        "/Game/SMG/Art/Character/Human/Ruci/Model/MI_Rose.MI_Rose"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        119010
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1118020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Chifuyu/BP_Ability_ChifuyuPassive.BP_Ability_ChifuyuPassive"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        118020
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1117050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1029
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1117040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Hakurei/BP_Ability_HakureiSpecialSkill.BP_Ability_HakureiSpecialSkill",
+        "/Game/SMG/Art/Character/Human/Hakurei/Animation/BattleWave/AS_Hakurei_SpecialAttack_Face.AS_Hakurei_SpecialAttack_Face",
+        "/Game/SMG/Art/Character/Human/Hakurei/Animation/BattleWave/AS_Hakurei_SpecialAttack_Weapon.AS_Hakurei_SpecialAttack_Weapon",
+        "/Game/SMG/Art/Character/Human/Hakurei/Animation/BattleWave/AS_Hakurei_SpecialAttack_Motor.AS_Hakurei_SpecialAttack_Motor"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1170401
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1117030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Hakurei/BP_Hakurei_SmallSkill.BP_Hakurei_SmallSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1170301
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1117020": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_040.T_Buff_Icon_040"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1170201
+      ],
+      "LinkBuffs": [
+        116003
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12,
+        1020101
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1117010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Hakurei/BP_Hakurei_UltraSkill.BP_Hakurei_UltraSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1170101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1116050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1033
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1116040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Siro116/BP_Siro116SpecialSkill.BP_Siro116SpecialSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_003.T_Buff_Icon_003"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1160104
+      ],
+      "LinkBuffs": [
+        1160104
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        900010
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1116030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Siro116/BP_Siro116SmallSkill.BP_Siro116SmallSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_033.T_Buff_Icon_033",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_003.T_Buff_Icon_003"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        116030
+      ],
+      "LinkBuffs": [
+        1160301,
+        1160302,
+        1160303
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1116020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Liko/BP_Ability_LikoPassiveSkill.BP_Ability_LikoPassiveSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_92.T_Buff_Icon_92",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_005.T_Buff_Icon_005"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        116020
+      ],
+      "LinkBuffs": [
+        1160202,
+        1160201
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1116010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Siro116/BP_Siro116UltraSkill.BP_Siro116UltraSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_92.T_Buff_Icon_92"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        116010
+      ],
+      "LinkBuffs": [
+        1160202
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1115050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1021
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1115040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Siro/BP_Ability_SiroSpecialAttack.BP_Ability_SiroSpecialAttack",
+        "/Game/SMG/Art/Character/Human/Siro/Animation/BattleWave/AS_Siro_SpecialAttack_Face.AS_Siro_SpecialAttack_Face",
+        "/Game/SMG/Art/Character/Human/Siro/Animation/BattleWave/AS_Siro_SpecialAttack_Cloth.AS_Siro_SpecialAttack_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Siro_GunFire.Play_SFX_Battle_Character_Cast_Siro_GunFire",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Siro_Reload_01.Play_SFX_Battle_Character_Foley_Siro_Reload_01",
+        "/Game/SMG/Art/Character/Human/Siro/Animation/BattleWave/AS_Siro_SpecialAttack_Body_Weapon_Gun01.AS_Siro_SpecialAttack_Body_Weapon_Gun01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SiroSpecial.BP_Projectile_SiroSpecial",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Art/Effect/Character/Human/Siro/NS_Siro_SpecialBullet_001.NS_Siro_SpecialBullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1150401
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        -1,
+        12008
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10,
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1115030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Siro/BP_Ability_SiroSmallSkill.BP_Ability_SiroSmallSkill",
+        "/Game/SMG/Art/Character/Human/Siro/Animation/UltraSkill/LS_Siro_Skill.LS_Siro_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_Skill_Short.Play_VOX_Battle_Character_Siro_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_Skill_Long.Play_VOX_Battle_Character_Siro_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Siro_NormalSkill_01.Play_SFX_Battle_Character_Cast_Siro_NormalSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Siro_NormalSkill_02.Play_SFX_Battle_Character_Cast_Siro_NormalSkill_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Siro_NormalSkill.Play_SFX_Battle_Character_Hit_Siro_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_Skill_Long_001.Play_VOX_Battle_Character_Siro_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_Skill_Short_001.Play_VOX_Battle_Character_Siro_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_Skill_Short_002.Play_VOX_Battle_Character_Siro_Skill_Short_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_Skill_Short_003.Play_VOX_Battle_Character_Siro_Skill_Short_003",
+        "/Game/SMG/Art/Effect/Character/Human/Siro/Skill/Mat/MI_Siro_Weapon_Gun2.MI_Siro_Weapon_Gun2"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1150103
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1115020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Siro/BP_Ability_SiroPassiveSkill.BP_Ability_SiroPassiveSkill",
+        "/Game/SMG/Art/Effect/Character/Human/Common/Buff/NS_Common_Buff_dissolve_01.NS_Common_Buff_dissolve_01",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_015.T_Buff_Icon_015"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1150102
+      ],
+      "LinkBuffs": [
+        11150201
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1115010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Siro/BP_Ability_SiroUltraSkill.BP_Ability_SiroUltraSkill",
+        "/Game/SMG/Art/Character/Human/Siro/Animation/UltraSkill/LS_Siro_UltraSkill1.LS_Siro_UltraSkill1",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Siro_Intro.Play_Mus_Battle_UltraSkill_Siro_Intro",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Siro_End.Play_MUS_Battle_UltraSkill_Siro_End",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_UltraSkill_Short.Play_VOX_Battle_Character_Siro_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_UltraSkill_Long.Play_VOX_Battle_Character_Siro_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Siro_UltraSkill_02.Play_SFX_Battle_Character_Cast_Siro_UltraSkill_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Siro_UltraSkill_01.Play_SFX_Battle_Character_Cast_Siro_UltraSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Siro_UltraSkill.Play_SFX_Battle_Character_Hit_Siro_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_UltraSkill_Long_001.Play_VOX_Battle_Character_Siro_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_UltraSkill_Short_001.Play_VOX_Battle_Character_Siro_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_UltraSkill_Short_002.Play_VOX_Battle_Character_Siro_UltraSkill_Short_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Siro_UltraSkill_Short_003.Play_VOX_Battle_Character_Siro_UltraSkill_Short_003",
+        "/Game/SMG/Art/Effect/Character/Human/Siro/Skill/Mat/MI_Siro_Weapon_Gun2.MI_Siro_Weapon_Gun2"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1150101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1113050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaSpecialAttack.BP_Ability_NanaSpecialAttack",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/New/AS_NanaNew_SpecialFire_Face.AS_NanaNew_SpecialFire_Face",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/New/AS_NanaNew_SpecialFire_Cloth.AS_NanaNew_SpecialFire_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Nana_Reload_02.Play_SFX_Battle_Character_Foley_Nana_Reload_02",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/New/AS_NanaNew_SpecialFire_Gun.AS_NanaNew_SpecialFire_Gun",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/New/AS_NanaNew_SpecialFire_Card.AS_NanaNew_SpecialFire_Card"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1130501
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1113040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1029
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1113030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/NaNaGA/BP_NaNaGA_SmallSkill.BP_NaNaGA_SmallSkill",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/UltraSkill/LS_Nana_Skill.LS_Nana_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_01.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_02.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_NormalSkill.Play_SFX_Battle_Character_Hit_Nana_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Long_001.Play_VOX_Battle_Character_Nana_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Short_001.Play_VOX_Battle_Character_Nana_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Short_002.Play_VOX_Battle_Character_Nana_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1130106
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        900003
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1113020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/NaNaGA/BP_NaNaGA_PassiveSkill.BP_NaNaGA_PassiveSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1130105
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1113010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/NaNaGA/BP_NaNaGA_UltraSkill.BP_NaNaGA_UltraSkill",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/UltraSkill/LS_Nana_UltraSkill.LS_Nana_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Short.Play_VOX_Battle_Character_Nana_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Long.Play_VOX_Battle_Character_Nana_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_02.Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_01.Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Long_001.Play_VOX_Battle_Character_Nana_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Short_001.Play_VOX_Battle_Character_Nana_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Short_002.Play_VOX_Battle_Character_Nana_UltraSkill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1130101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1112050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1032
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1112040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Mauriat/BP_Mauriat_SpecialAttack.BP_Mauriat_SpecialAttack",
+        "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_SpecialAttack_Face.AS_Mauriat_SpecialAttack_Face",
+        "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_SpecialAttack_Cloth.AS_Mauriat_SpecialAttack_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mauriat_SpecialAttack.Play_SFX_Battle_Character_Cast_Mauriat_SpecialAttack",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_SpecialAttack.Play_VOX_Battle_Character_Moliere_SpecialAttack",
+        "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_SpecialAttack_Weapon.AS_Mauriat_SpecialAttack_Weapon",
+        "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_SpecialAttack_Motor.AS_Mauriat_SpecialAttack_Motor",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_Mauriat.BP_Projectile_Mauriat",
+        "/Game/SMG/Art/Effect/Character/Human/Mauriat/NS_Mauriat_Impact_001.NS_Mauriat_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mauriat_GunFire.Play_SFX_Battle_Character_Hit_Mauriat_GunFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Mauriat/NS_Mauriat_Bullet_001.NS_Mauriat_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1120401
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12024
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114,
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1112031": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Mauriat/BP_Mauriat_SmallSkill.BP_Mauriat_SmallSkill",
+        "/Game/SMG/Art/Character/Human/Mauriat/Animation/UltraSkill/LS_Mauriat_Skill.LS_Mauriat_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_Skill_Long.Play_VOX_Battle_Character_Moliere_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mauriat_NormalSkill.Play_SFX_Battle_Character_Cast_Mauriat_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mauriat_NormalSkill.Play_SFX_Battle_Character_Hit_Mauriat_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_Skill_Short.Play_VOX_Battle_Character_Moliere_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Lucinia_UltraSkill.Play_SFX_Battle_Character_Hit_Lucinia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_Skill_Long_001.Play_VOX_Battle_Character_Moliere_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_Skill_Short_001.Play_VOX_Battle_Character_Moliere_Skill_Short_001",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_019.T_Buff_Icon_019"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1120301
+      ],
+      "LinkBuffs": [
+        1120201
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1112030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Mauriat/BP_Mauriat_SmallSkill.BP_Mauriat_SmallSkill",
+        "/Game/SMG/Art/Character/Human/Mauriat/Animation/UltraSkill/LS_Mauriat_Skill.LS_Mauriat_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_Skill_Long.Play_VOX_Battle_Character_Moliere_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mauriat_NormalSkill.Play_SFX_Battle_Character_Cast_Mauriat_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mauriat_NormalSkill.Play_SFX_Battle_Character_Hit_Mauriat_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_Skill_Short.Play_VOX_Battle_Character_Moliere_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Lucinia_UltraSkill.Play_SFX_Battle_Character_Hit_Lucinia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Lucinia_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_Skill_Long_001.Play_VOX_Battle_Character_Moliere_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_Skill_Short_001.Play_VOX_Battle_Character_Moliere_Skill_Short_001",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_019.T_Buff_Icon_019"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1120301
+      ],
+      "LinkBuffs": [
+        1120201
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1112020": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1120201
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1112010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Mauriat/BP_Mauriat_UltraSkill.BP_Mauriat_UltraSkill",
+        "/Game/SMG/Art/Character/Human/Mauriat/Animation/UltraSkill/LS_Mauriat_UltraSkill_Sp.LS_Mauriat_UltraSkill_Sp",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_SP.Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_SP",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mauriat_UltraSkill_SP.Play_SFX_Battle_Character_Hit_Mauriat_UltraSkill_SP",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Fast.Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill_Music_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_UltraSkill_Long_001.Play_VOX_Battle_Character_Moliere_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Moliere_UltraSkill_Short_001.Play_VOX_Battle_Character_Moliere_UltraSkill_Short_001",
+        "/Game/SMG/Art/Character/Human/Mauriat/Animation/UltraSkill/LS_Mauriat_UltraSkill.LS_Mauriat_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill.Play_SFX_Battle_Character_Cast_Mauriat_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mauriat_UltraSkill.Play_SFX_Battle_Character_Hit_Mauriat_UltraSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1120101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1111050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1038
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1111030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/YMJ/BP_Ability_YMJSmallSkill.BP_Ability_YMJSmallSkill",
+        "/Game/SMG/Art/Character/Human/Jormungia/Animation/UltraSkill/LS_Jormungia_Skill.LS_Jormungia_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Jormungia_NormalSkill.Play_SFX_Battle_Character_Cast_Jormungia_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Jormungia_NormalSkill.Play_SFX_Battle_Character_Hit_Jormungia_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Jormungia_Skill_Short_001.Play_VOX_Battle_Character_Jormungia_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Jormungia_Skill_Short_002.Play_VOX_Battle_Character_Jormungia_Skill_Short_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Jormungia_Skill_Long_001.Play_VOX_Battle_Character_Jormungia_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Jormungia_Skill_Long_002.Play_VOX_Battle_Character_Jormungia_Skill_Long_002",
+        "/Game/SMG/Core/Ability/YMJ/BP_Buff_YmjSpreadBuff.BP_Buff_YmjSpreadBuff",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMGB_1/NS_EMGB_1_BeamChannel_002.NS_EMGB_1_BeamChannel_002",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_YEMUNJA1.T_Buff_Icon_YEMUNJA1"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        111030
+      ],
+      "LinkBuffs": [
+        1110301
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1111020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/YMJ/BP_Ability_YMJPassiveSkill.BP_Ability_YMJPassiveSkill",
+        "/Game/SMG/Core/Ability/YMJ/BP_Buff_YmjSpreadBuff.BP_Buff_YmjSpreadBuff",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMGB_1/NS_EMGB_1_BeamChannel_002.NS_EMGB_1_BeamChannel_002",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_YEMUNJA1.T_Buff_Icon_YEMUNJA1",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_97.T_Buff_Icon_97"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        111020
+      ],
+      "LinkBuffs": [
+        1110301,
+        1110302
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1111010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/YMJ/BP_Ability_YMJUltraSkill.BP_Ability_YMJUltraSkill",
+        "/Game/SMG/Art/Character/Human/Jormungia/Animation/UltraSkill/LS_Jormungia_UltraSkill_beifen.LS_Jormungia_UltraSkill_beifen",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Jormungia_UltraSkill.Play_SFX_Battle_Character_Cast_Jormungia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Jormungia_UltraSkill.Play_SFX_Battle_Character_Hit_Jormungia_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Jormungia_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Jormungia_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Jormungia_UltraSkill_Long_001.Play_VOX_Battle_Character_Jormungia_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Jormungia_UltraSkill_Short_001.Play_VOX_Battle_Character_Jormungia_UltraSkill_Short_001",
+        "/Game/SMG/Core/Ability/YMJ/BP_Buff_YmjSpreadBuff.BP_Buff_YmjSpreadBuff",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMGB_1/NS_EMGB_1_BeamChannel_002.NS_EMGB_1_BeamChannel_002",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_YEMUNJA1.T_Buff_Icon_YEMUNJA1"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        111010
+      ],
+      "LinkBuffs": [
+        1110301
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1110050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1026
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1110040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Haru/BP_Ability_HaruSpecialSkill2.BP_Ability_HaruSpecialSkill2_C",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_SpecialAttack_Face.AS_Haru_SpecialAttack_Face",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_SpecialAttack_Cloth.AS_Haru_SpecialAttack_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Haru_Bite.Play_SFX_Battle_Character_Foley_Haru_Bite",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_SpecialAttack_Motor.AS_Haru_SpecialAttack_Motor",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_SpecialAttack_Carrot.AS_Haru_SpecialAttack_Carrot",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_002.T_Buff_Icon_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1100104
+      ],
+      "LinkBuffs": [
+        11100301
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1110030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Haru/BP_Ability_HaruSmallSkill.BP_Ability_HaruSmallSkill",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/LS_Haru_SpecialSkill.LS_Haru_SpecialSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Haru_NormalSkill.Play_SFX_Battle_Character_Hit_Haru_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_SpecialAttack.Play_VOX_Battle_Character_Haru_SpecialAttack",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_NormalSkill.Play_SFX_Battle_Character_Cast_Haru_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_SpecialAttack_002.Play_VOX_Battle_Character_Haru_SpecialAttack_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_Skill_Long_001.Play_VOX_Battle_Character_Haru_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_Skill_Short_001.Play_VOX_Battle_Character_Haru_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_Skill_Short_002.Play_VOX_Battle_Character_Haru_Skill_Short_002",
+        "/Game/SMG/Art/Effect/Character/Human/Haru/Special/MI/MI_Haru_Weapon_Emissive_2U_001.MI_Haru_Weapon_Emissive_2U_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1100103
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1110020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Haru/BP_Ability_HaruPassiveSkill.BP_Ability_HaruPassiveSkill",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_2_Face.AS_Haru_Counter_2_Face",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_2_Cloth.AS_Haru_Counter_2_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_CounterAttack_Strong.Play_SFX_Battle_Character_Cast_Haru_CounterAttack_Strong",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_2_Motor.AS_Haru_Counter_2_Motor",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/BattleWave/AS_Haru_Counter_2_Weapon.AS_Haru_Counter_2_Weapon",
+        "/Game/SMG/Art/Effect/Character/Human/Haru/Counter/NS/NS_Haru_Counter_Hit_002.NS_Haru_Counter_Hit_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Haru_GunFire.Play_SFX_Battle_Character_Hit_Haru_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1100102
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        22
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1110010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Haru/BP_Ability_HaruUltraSkill.BP_Ability_HaruUltraSkill",
+        "/Game/SMG/Art/Character/Human/Haru/Animation/UltraSkill/LS_Haru_UltraSkill.LS_Haru_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_UltraSkill_Long.Play_VOX_Battle_Character_Haru_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Long_01.Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Long_02.Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Haru_Short.Play_Mus_Battle_UltraSkill_Haru_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Battle_UltraSkill_Haru_Long.Play_Mus_Battle_UltraSkill_Haru_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Short.Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Haru_UltraSkill.Play_SFX_Battle_Character_Hit_Haru_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Music_Fast.Play_SFX_Battle_Character_Cast_Haru_UltraSkill_Music_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_UltraSkill_Long_001.Play_VOX_Battle_Character_Haru_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_UltraSkill_Short_001.Play_VOX_Battle_Character_Haru_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Haru_UltraSkill_Short_002.Play_VOX_Battle_Character_Haru_UltraSkill_Short_002",
+        "/Game/SMG/Art/Effect/Character/Human/Haru/Special/MI/MI_Haru_Weapon_Emissive_2U_001.MI_Haru_Weapon_Emissive_2U_001",
+        "/Game/SMG/Core/Buff/BP_Buff_HaruChild_Ultraskill.BP_Buff_HaruChild_Ultraskill_C",
+        "/Game/SMG/Art/Effect/Character/Human/Haru/Skill/NEW/NS_Haru_Skill_rabbit_w_001.NS_Haru_Skill_rabbit_w_001",
+        "/Game/SMG/Art/Character/Human/Haru/Weapon/MI_Rabbit.MI_Rabbit",
+        "/Game/SMG/Art/Character/Human/Haru/Weapon/MaterialPerm/MI_Rabbit_Dis.MI_Rabbit_Dis",
+        "/Game/SMG/Art/Character/Human/Haru/Weapon/MI_Haru_Rabbit.MI_Haru_Rabbit",
+        "/Game/SMG/Art/Character/Human/Haru/Weapon/MaterialPerm/MI_Haru_Rabbit_Dis.MI_Haru_Rabbit_Dis",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_025.T_Buff_Icon_025"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1100101
+      ],
+      "LinkBuffs": [
+        11001011
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1109050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1031
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1109040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Siro/BP_Ability_SiroSpecialAttack.BP_Ability_SiroSpecialAttack",
+        "/Game/SMG/Art/Character/Human/Siro/Animation/BattleWave/AS_Siro_SpecialAttack_Face.AS_Siro_SpecialAttack_Face",
+        "/Game/SMG/Art/Character/Human/Siro/Animation/BattleWave/AS_Siro_SpecialAttack_Cloth.AS_Siro_SpecialAttack_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Siro_GunFire.Play_SFX_Battle_Character_Cast_Siro_GunFire",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Siro_Reload_01.Play_SFX_Battle_Character_Foley_Siro_Reload_01",
+        "/Game/SMG/Art/Character/Human/Siro/Animation/BattleWave/AS_Siro_SpecialAttack_Body_Weapon_Gun01.AS_Siro_SpecialAttack_Body_Weapon_Gun01",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_SiroSpecial.BP_Projectile_SiroSpecial",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Art/Effect/Character/Human/Siro/NS_Siro_SpecialBullet_001.NS_Siro_SpecialBullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1090401
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        -1,
+        12008
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10,
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1109030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/BR/BP_BRSmallSkillAbility.BP_BRSmallSkillAbility",
+        "/Game/SMG/Art/Character/Human/Mista/Animation/UltraSkill/LS_Mista_Skill.LS_Mista_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mista_NormalSkill.Play_SFX_Battle_Character_Hit_Mista_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mista_NormalSkill.Play_SFX_Battle_Character_Cast_Mista_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Mista_Skill_Long_001.Play_VOX_Battle_Character_Mista_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Mista_Skill_Long_002.Play_VOX_Battle_Character_Mista_Skill_Long_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Mista_Skill_Short_001.Play_VOX_Battle_Character_Mista_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Mista_Skill_Short_002.Play_VOX_Battle_Character_Mista_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1090103
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1109020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/BR/BP_MistaPassiveSkill.BP_MistaPassiveSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1090102
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1109011": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/BR/BP_BRSubUltraSkill.BP_BRSubUltraSkill",
+        "/Game/SMG/Art/Character/Human/Mista/Animation/UltraSkill/LS_Mista_UltSkill_Sub_Shot.LS_Mista_UltSkill_Sub_Shot",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mista_NormalSkill_New.Play_SFX_Battle_Character_Cast_Mista_NormalSkill_New",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mista_NormalSkill.Play_SFX_Battle_Character_Hit_Mista_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Mista_Skill_Short_001.Play_VOX_Battle_Character_Mista_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Mista_Skill_Short_002.Play_VOX_Battle_Character_Mista_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1090111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1109010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/BR/BP_BRUltraSkillAbility.BP_BRUltraSkillAbility",
+        "/Game/SMG/Art/Character/Human/Mista/Animation/UltraSkill/LS_Mista_UltraSkill.LS_Mista_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mista_UltraSkill.Play_SFX_Battle_Character_Hit_Mista_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mista_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Mista_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mista_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Mista_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Mista_UltraSkill_Music_Fast.Play_SFX_Battle_Character_Cast_Mista_UltraSkill_Music_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Mista_UltraSkill_Multi.Play_SFX_Battle_Character_Hit_Mista_UltraSkill_Multi",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Mista_UltraSkill_Long_001.Play_VOX_Battle_Character_Mista_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Mista_UltraSkill_Short_001.Play_VOX_Battle_Character_Mista_UltraSkill_Short_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1090101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1108080": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/Shikibu/BP_ShikibuAdditionalUltraSkill.BP_ShikibuAdditionalUltraSkill",
+        "/Game/SMG/Art/Character/Human/Shikibu/UltraSkill/LS_Shikibu_MotorAdditionalSkill.LS_Shikibu_MotorAdditionalSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1080801
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1108070": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/Shikibu/BP_ShikibuAdditionalSmallSkill.BP_ShikibuAdditionalSmallSkill",
+        "/Game/SMG/Art/Character/Human/Shikibu/UltraSkill/LS_Shikibu_MotorAdditionalSkill.LS_Shikibu_MotorAdditionalSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1080701
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1108050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1027
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1108040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Shikibu/BP_Ability_ShikibuSpecialAttack.BP_Ability_ShikibuSpecialAttack",
+        "/Game/SMG/Art/Character/Human/Shikibu/BattleWave/AS_Shikibu_SpecialAttack_Face.AS_Shikibu_SpecialAttack_Face",
+        "/Game/SMG/Art/Character/Human/Shikibu/BattleWave/AS_Shikibu_SpecialAttack_Fan.AS_Shikibu_SpecialAttack_Fan",
+        "/Game/SMG/Art/Character/Human/Shikibu/BattleWave/AS_Shikibu_SpecialAttack_Card.AS_Shikibu_SpecialAttack_Card",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_ShikibuSpecialAttack.BP_Projectile_ShikibuSpecialAttack",
+        "/Game/SMG/Configs/Curves/Curve_Nana_ParticleScale_Near.Curve_Nana_ParticleScale_Near",
+        "/Game/SMG/Art/Effect/Character/Human/NANA/Ultra/NS_NANA_Ultra_Connect_Single.NS_NANA_Ultra_Connect_Single"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1080106
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12009
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1108030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Shikibu/BP_Ability_ShikibuSmallSkill.BP_Ability_ShikibuSmallSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1080103
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1108020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Shikibu/BP_Ability_ShikibuPassiveSkill.BP_Ability_ShikibuPassiveSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1080104
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1108010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Shikibu/BP_Ability_ShikibuUltraSkill.BP_Ability_ShikibuUltraSkill",
+        "/Game/SMG/Art/UI/UIBP/HUD/930/WBP_HUD_CoupletEven_930.WBP_HUD_CoupletEven_930_C",
+        "/Game/SMG/Core/Ability/Shikibu/BP_Buff_ShikibuUltraSkill.BP_Buff_ShikibuUltraSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_002.T_Buff_Icon_002",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_95.T_Buff_Icon_95"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1080101
+      ],
+      "LinkBuffs": [
+        114125,
+        114126
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        13,
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1107050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1022
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1107040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Hazuki/BP_Ability_HazukiSpecialAttack.BP_Ability_HazukiSpecialAttack",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_SpecialAttack_Cloth.AS_Yeyue_SpecialAttack_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Hazuki_SpecialAttack.Play_SFX_Battle_Character_Cast_Hazuki_SpecialAttack",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_SpecialAttack.Play_VOX_Battle_Character_Hazuki_SpecialAttack",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_SpecialAttack_Weapon.AS_Yeyue_SpecialAttack_Weapon"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        107040
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        900010
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1107030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Hazuki/BP_Ability_HazukiSmallSkill.BP_Ability_HazukiSmallSkill",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/UltraSkill/LS_Yeyue_Skill.LS_Yeyue_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Hazuki_NormalSkill.Play_SFX_Battle_Character_Cast_Hazuki_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Hazuki_NormalSkill.Play_SFX_Battle_Character_Hit_Hazuki_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Hazuki_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Hazuki_NormalSkill_Fast",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MI_Hazuki_Face_Brow.MI_Hazuki_Face_Brow",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MaterialPerm/MI_Hazuki_Face_Brow_Dis.MI_Hazuki_Face_Brow_Dis",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MI_Hasuki_Face_Base.MI_Hasuki_Face_Base",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MaterialPerm/MI_Hasuki_Face_Base_Dis.MI_Hasuki_Face_Base_Dis",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MI_Hazuki_Hair_Transparent.MI_Hazuki_Hair_Transparent",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MaterialPerm/MI_Hazuki_Hair_Transparent_Dis.MI_Hazuki_Hair_Transparent_Dis",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MI_Hazuki_Hair.MI_Hazuki_Hair",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MaterialPerm/MI_Hazuki_Hair_Dis.MI_Hazuki_Hair_Dis",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MI_Hazuki_Qunzi.MI_Hazuki_Qunzi",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MaterialPerm/MI_Hazuki_Qunzi_Dis.MI_Hazuki_Qunzi_Dis",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MI_Hazuki_toushi.MI_Hazuki_toushi",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MaterialPerm/MI_Hazuki_toushi_Dis.MI_Hazuki_toushi_Dis",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MI_Hazuki_Stocking_New.MI_Hazuki_Stocking_New",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MaterialPerm/MI_Hazuki_Stocking_New_Dis.MI_Hazuki_Stocking_New_Dis",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MI_Hazuki_Glassess.MI_Hazuki_Glassess",
+        "/Game/SMG/Art/Character/Human/Yeyue/Model/MaterialPerm/MI_Hazuki_Glassess_Dis.MI_Hazuki_Glassess_Dis",
+        "/Game/SMG/Art/Character/Human/Siro/Model/Expression/DA_Expr_Siro.DA_Expr_Siro",
+        "/Game/SMG/Art/Character/Human/Siro/Model/Expression/T_Siro_Expr_02.T_Siro_Expr_02",
+        "/Game/SMG/Art/Character/Human/Siro/Model/Expression/T_Siro_Expr_01.T_Siro_Expr_01",
+        "/Game/SMG/Art/Character/Human/Siro/Model/Expression/T_Siro_Expr_03.T_Siro_Expr_03",
+        "/Game/SMG/Art/Character/Human/Siro/Model/Expression/T_Siro_Expr_04.T_Siro_Expr_04",
+        "/Game/SMG/Art/Character/Human/Siro/Model/Expression/T_Siro_Expr_05.T_Siro_Expr_05",
+        "/Game/SMG/Art/Character/Human/Siro/Model/Expression/T_Siro_Expr_06.T_Siro_Expr_06",
+        "/Game/SMG/Characters/Human/BP_Yeyue.BP_Yeyue_C",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_UI_Battle_UltraSkill_Tips.Play_UI_Battle_UltraSkill_Tips",
+        "/Game/SMG/Core/Characters/DisplayCharacter/BP_Yeyue_Display.BP_Yeyue_Display_C",
+        "/Game/SMG/Art/Character/Human/Yeyue/Prop/SK_Yeyue_Mask.SK_Yeyue_Mask",
+        "/Game/SMG/Art/Character/Human/Yeyue/Prop/SK_Yeyue_Weapon.SK_Yeyue_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Prop/MI_Hazuki_Weapon.MI_Hazuki_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Prop/MaterialPerm/MI_Hazuki_Weapon_Dis.MI_Hazuki_Weapon_Dis",
+        "/Game/SMG/Art/Character/Human/Navigator_Male/Model/SK_Navigator_Male_Cloth.SK_Navigator_Male_Cloth",
+        "/Game/SMG/Art/Character/Human/Navigator_Male/Model/MI_Navigator_Male_Cloth.MI_Navigator_Male_Cloth",
+        "/Game/SMG/Art/Character/Human/Navigator_Male/Model/MI_Navigator_Male_Body.MI_Navigator_Male_Body",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AS_Lobby_Yeyue_GotoWar_Face.AS_Lobby_Yeyue_GotoWar_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AS_Lobby_Yeyue_GotoWar_Cloth.AS_Lobby_Yeyue_GotoWar_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AS_Lobby_Yeyue_GotoWar_Weapon.AS_Lobby_Yeyue_GotoWar_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AS_Lobby_Yeyue_GotoWar_Motor.AS_Lobby_Yeyue_GotoWar_Motor",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Fire_1_Face.AS_Yeyue_Fire_1_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Fire_1_Cloth.AS_Yeyue_Fire_1_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Hazuki_GunFire.Play_SFX_Battle_Character_Cast_Hazuki_GunFire",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Hazuki_Reload_03.Play_SFX_Battle_Character_Foley_Hazuki_Reload_03",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Fire_1_Weapon.AS_Yeyue_Fire_1_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Fire_4_Face.AS_Yeyue_Fire_4_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Fire_4_Cloth.AS_Yeyue_Fire_4_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Fire_4_Weapon.AS_Yeyue_Fire_4_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Aiming_Face.AS_Yeyue_Aiming_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Aiming_Cloth.AS_Yeyue_Aiming_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Hazuki_Aim.Play_SFX_Battle_Character_Foley_Hazuki_Aim",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Aiming_Weapon.AS_Yeyue_Aiming_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Reload_1_Face.AS_Yeyue_Reload_1_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Reload_1_Cloth.AS_Yeyue_Reload_1_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Reload.Play_VOX_Battle_Character_Hazuki_Reload",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Hazuki_Reload_01.Play_SFX_Battle_Character_Foley_Hazuki_Reload_01",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Reload_1_Weapon.AS_Yeyue_Reload_1_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AM_Yeyue_Preskill_Face.AM_Yeyue_Preskill_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AM_Yeyue_Preskill_Cloth.AM_Yeyue_Preskill_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AM_Yeyue_Preskill_Weapon.AM_Yeyue_Preskill_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AM_Yeyue_Preskill_Motor.AM_Yeyue_Preskill_Motor",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Reload_2_Face.AS_Yeyue_Reload_2_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Reload_2_Cloth.AS_Yeyue_Reload_2_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Hazuki_Reload_02.Play_SFX_Battle_Character_Foley_Hazuki_Reload_02",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Reload_2_Weapon.AS_Yeyue_Reload_2_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_RidingShow_Face.AS_Yeyue_RidingShow_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_RidingShow_Cloth.AS_Yeyue_RidingShow_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Hazuki_Rideshow.Play_SFX_Battle_Character_Foley_Hazuki_Rideshow",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_RidingShow_Motor.AS_Yeyue_RidingShow_Motor",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AM_Yeyue_Dead_Face.AM_Yeyue_Dead_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AM_Yeyue_Dead_Cloth.AM_Yeyue_Dead_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AM_Yeyue_Dead_Motor.AM_Yeyue_Dead_Motor",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AM_Yeyue_Dead_Mask.AM_Yeyue_Dead_Mask",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_HitTwitch_Cloth.AS_Yeyue_HitTwitch_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Hurt.Play_VOX_Battle_Character_Hazuki_Hurt",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Show_Face.AS_Yeyue_Show_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Show_Cloth.AS_Yeyue_Show_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Show_Weapon.AS_Yeyue_Show_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_Show_Motor.AS_Yeyue_Show_Motor",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_HitBack_Face.AS_Yeyue_HitBack_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_HitBack_Cloth.AS_Yeyue_HitBack_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/BattleWave/New/AS_Yeyue_HitBack_Motor.AS_Yeyue_HitBack_Motor",
+        "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_yeyue.LS_WaveEnd_HandKeyed_Sabbisu_yeyue",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Level_SQ_WaveSwitch_Hazuki.Play_SFX_Battle_Level_SQ_WaveSwitch_Hazuki",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Wave.Play_VOX_Battle_Character_Hazuki_Wave",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Wave_001.Play_VOX_Battle_Character_Hazuki_Wave_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Wave_002.Play_VOX_Battle_Character_Hazuki_Wave_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Wave_003.Play_VOX_Battle_Character_Hazuki_Wave_003",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AS_Lobby_Yeyue_Formations_Face.AS_Lobby_Yeyue_Formations_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AS_Lobby_Yeyue_Formations_Cloth.AS_Lobby_Yeyue_Formations_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_CharacterSelect.LS_Yeyue_Lobby_CharacterSelect",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Hazuki_Lobby_CharacterSelect.Play_SFX_System_Hazuki_Lobby_CharacterSelect",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_CharacterSelect_Face.AM_Yeyue_Lobby_CharacterSelect_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_CharacterSelect_Cloth.AM_Yeyue_Lobby_CharacterSelect_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_CharacterSelect_Mask.AM_Yeyue_Lobby_CharacterSelect_Mask",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_CharacterSelect_Weapon.AM_Yeyue_Lobby_CharacterSelect_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_Overview_1_3.LS_Yeyue_Lobby_Overview_1_3",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Hazuki_Lobby_Overview_1.Play_SFX_System_Hazuki_Lobby_Overview_1",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_3_Face.AM_Yeyue_Lobby_Overview_1_3_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_3_Cloth.AM_Yeyue_Lobby_Overview_1_3_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_3_Weapon.AM_Yeyue_Lobby_Overview_1_3_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_Overview_3_2.LS_Yeyue_Lobby_Overview_3_2",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Hazuki_Lobby_Overview_2.Play_SFX_System_Hazuki_Lobby_Overview_2",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_3_2_Face.AM_Yeyue_Lobby_Overview_3_2_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_3_2_Cloth.AM_Yeyue_Lobby_Overview_3_2_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_3_2_Weapon.AM_Yeyue_Lobby_Overview_3_2_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_Overview_1_2.LS_Yeyue_Lobby_Overview_1_2",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Hazuki_Lobby_Overview_5.Play_SFX_System_Hazuki_Lobby_Overview_5",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_2_Face.AM_Yeyue_Lobby_Overview_1_2_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_2_Cloth.AM_Yeyue_Lobby_Overview_1_2_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_2_Weapon.AM_Yeyue_Lobby_Overview_1_2_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_Overview_1_4.LS_Yeyue_Lobby_Overview_1_4",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Hazuki_Lobby_Overview_7.Play_SFX_System_Hazuki_Lobby_Overview_7",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Character_1_4.Play_SFX_System_Character_1_4",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_4_Face.AM_Yeyue_Lobby_Overview_1_4_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_4_Cloth.AM_Yeyue_Lobby_Overview_1_4_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_4_Weapon.AM_Yeyue_Lobby_Overview_1_4_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_Overview_3_1.LS_Yeyue_Lobby_Overview_3_1",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Hazuki_Lobby_Overview_4.Play_SFX_System_Hazuki_Lobby_Overview_4",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_3_1_Face.AM_Yeyue_Lobby_Overview_3_1_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_3_1_Cloth.AM_Yeyue_Lobby_Overview_3_1_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_3_1_Weapon.AM_Yeyue_Lobby_Overview_3_1_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_Overview_2_1.LS_Yeyue_Lobby_Overview_2_1",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Hazuki_Lobby_Overview_6.Play_SFX_System_Hazuki_Lobby_Overview_6",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_2_1_Face.AM_Yeyue_Lobby_Overview_2_1_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_2_1_Cloth.AM_Yeyue_Lobby_Overview_2_1_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_2_1_Weapon.AM_Yeyue_Lobby_Overview_2_1_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_Overview_2_3.LS_Yeyue_Lobby_Overview_2_3",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Hazuki_Lobby_Overview_3.Play_SFX_System_Hazuki_Lobby_Overview_3",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_2_3_Face.AM_Yeyue_Lobby_Overview_2_3_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_2_3_Cloth.AM_Yeyue_Lobby_Overview_2_3_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_2_3_Weapon.AM_Yeyue_Lobby_Overview_2_3_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/LS_Yeyue_Lobby_Overview_1_Idle.LS_Yeyue_Lobby_Overview_1_Idle",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_Idle_Face.AM_Yeyue_Lobby_Overview_1_Idle_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_Idle_Cloth.AM_Yeyue_Lobby_Overview_1_Idle_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Overview_1_Idle_Weapon.AM_Yeyue_Lobby_Overview_1_Idle_Weapon",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AS_Hazuki_Lobby_Idle_Face.AS_Hazuki_Lobby_Idle_Face",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Accompany/AS_Hazuki_Lobby_Idle_Cloth.AS_Hazuki_Lobby_Idle_Cloth",
+        "/Game/SMG/Art/Mini/DLG/Dating/Hazuki_Dating/optimize/Favor_Idle/AS_Mini_Hazuki2026_Idle_Cloth.AS_Mini_Hazuki2026_Idle_Cloth",
+        "/Game/SMG/Art/Mini/DLG/Dating/Hazuki_Dating/optimize/Favor_Idle/AS_Hazuki_Favor_Idle_Start_Face.AS_Hazuki_Favor_Idle_Start_Face",
+        "/Game/SMG/Art/Mini/DLG/Dating/Hazuki_Dating/optimize/Favor_Idle/AS_Hazuki_Favor_Idle_Start_Cloth.AS_Hazuki_Favor_Idle_Start_Cloth",
+        "/Game/SMG/Art/Mini/DLG/Dating/Hazuki_Dating/optimize/Favor_Idle/AS_Hazuki_Favor_Idle_Loop_Face.AS_Hazuki_Favor_Idle_Loop_Face",
+        "/Game/SMG/Art/Mini/DLG/Dating/Hazuki_Dating/optimize/Favor_Idle/AS_Hazuki_Favor_Idle_Loop_Cloth.AS_Hazuki_Favor_Idle_Loop_Cloth",
+        "/Game/SMG/Art/Mini/DLG/Dating/Hazuki_Dating/optimize/Favor_Idle/AS_Hazuki_Favor_Idle_End_Face.AS_Hazuki_Favor_Idle_End_Face",
+        "/Game/SMG/Art/Mini/DLG/Dating/Hazuki_Dating/optimize/Favor_Idle/AS_Hazuki_Favor_Idle_End_Cloth.AS_Hazuki_Favor_Idle_End_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/UltraSkill/LS_Yeyue_LevelCompleteAnim.LS_Yeyue_LevelCompleteAnim",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_System_Character_Win_Hazuki.Play_VOX_System_Character_Win_Hazuki",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_CHR_Hazuki_LevelComplete.Play_SFX_Battle_CHR_Hazuki_LevelComplete",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Gacha/AS_GaCha_Start_Yeyue_Cloth.AS_GaCha_Start_Yeyue_Cloth",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Gacha/AS_GaCha_Start_Yeyue_Motor.AS_GaCha_Start_Yeyue_Motor",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/SK_T03_New.SK_T03_New",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MI_T03_New_Part.MI_T03_New_Part",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MaterialPerm/MI_T03_New_Part_Dis.MI_T03_New_Part_Dis",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Main.MI_T0X_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MaterialPerm/MI_T0X_Main_Dis.MI_T0X_Main_Dis",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MI_T03_New_Main.MI_T03_New_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MaterialPerm/MI_T03_New_Main_Dis.MI_T03_New_Main_Dis",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_11.MI_T0X_Tyre_11",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MaterialPerm/MI_T0X_Tyre_11_Dis.MI_T0X_Tyre_11_Dis",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/Gacha/LS_Yeyue_Gacha.LS_Yeyue_Gacha",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Yeyue_Gacha_Pre.Play_SFX_System_Yeyue_Gacha_Pre",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Yeyue_Gacha_Post.Play_SFX_System_Yeyue_Gacha_Post",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_List_Yeyue.T_Hud_Card_Chara_List_Yeyue",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara/T_Dynamic_GachaChara_Hazuki.T_Dynamic_GachaChara_Hazuki",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Hazuki.T_Dynamic_GachaChara_S_Hazuki",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Yeyue.T_Dynamic_CharaList_Yeyue",
+        "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Yeyue.T_Hud_Bubble_Head_Yeyue",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Yeyue.T_Dynamic_Chara_Loading_Yeyue",
+        "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_011.T_HUD_Image_Cardsurface_011",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Yeyue_930.T_Hud_Card_Chara_Big_Yeyue_930",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Yeyue.T_Dynamic_Skill_Base_Yeyue",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Yeyue.T_Dynamic_Skill_Passive_Yeyue",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_Yeyue_Ready.T_Hud_Card_Chara_Yeyue_Ready",
+        "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Yeyue.MI_HUD_RoleLine_Yeyue",
+        "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Lihua.T_Dynamic_CharaFav_Anecdote_Lihua",
+        "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Lihua_01.T_Dynamic_CharaFav_Anecdote_Lihua_01",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Hazuki.T_Dynamic_Chara_Name_Hazuki",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_Lihua.T_Dynamic_Dating_Role_Lihua",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_Lihua.T_Dynamic_Activity_CityWalk_Role_Lihua",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Lihua.T_Illustration_Chara_Body_Lihua",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Lihua.T_Illustration_Chara_Motor_Lihua",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Chunv.T_Dynamic_Chara_Constellation_Chunv",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role05.T_Chara_Skin_Role05",
+        "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+        "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/Hazuki/AS_Mini_Yeyue_gaoxing01_Loop_Face_Anim.AS_Mini_Yeyue_gaoxing01_Loop_Face_Anim",
+        "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Hazuki.SFX_System_Character_Hazuki",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Yeyue_Gacha_Click.Play_SFX_System_Yeyue_Gacha_Click",
+        "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+        "/Game/SMG/Art/Level/WaveEnd_Sequence/LevelSettlement/LS_Yeyue_LevelEnd.LS_Yeyue_LevelEnd",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Skill_Long_001.Play_VOX_Battle_Character_Hazuki_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Skill_Short_001.Play_VOX_Battle_Character_Hazuki_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Skill_Short_002.Play_VOX_Battle_Character_Hazuki_Skill_Short_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_Skill_Short_003.Play_VOX_Battle_Character_Hazuki_Skill_Short_003",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_75.T_Buff_Icon_75"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        107030
+      ],
+      "LinkBuffs": [
+        1070102
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        -1
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1107020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Hazuki/BP_Ability_HazukiPassiveSkill.BP_Ability_HazukiPassiveSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_74.T_Buff_Icon_74"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        107020
+      ],
+      "LinkBuffs": [
+        1070101
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1107010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Hazuki/BP_Ability_HazukiUltraSkill.BP_Ability_HazukiUltraSkill",
+        "/Game/SMG/Art/Character/Human/Yeyue/Animation/UltraSkill/LS_Yeyue_Ultraskill.LS_Yeyue_Ultraskill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Hazuki_UltraSkill_01.Play_SFX_Battle_Character_Cast_Hazuki_UltraSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Hazuki_UltraSkill_02.Play_SFX_Battle_Character_Cast_Hazuki_UltraSkill_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Hazuki_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Hazuki_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Hazuki_UltraSkill.Play_SFX_Battle_Character_Hit_Hazuki_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_UltraSkill_Long_001.Play_VOX_Battle_Character_Hazuki_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_001.Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_002.Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_002",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_75.T_Buff_Icon_75"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        107010
+      ],
+      "LinkBuffs": [
+        1070105
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1106050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1023
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1106040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Akiko/BP_Ability_AkikoSpecialAttack.BP_Ability_AkikoSpecialAttack"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        106104
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1106030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Akiko/BP_Ability_AkikoSmallSkill.BP_Ability_AkikoSmallSkill",
+        "/Game/SMG/Art/Character/Human/Akiko/Animation/UltraSkill/LS_Akiko_Skill.LS_Akiko_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_NormalSkill.Play_SFX_Battle_Character_Cast_Akiko_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Akiko_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Akiko_NormalSkill.Play_SFX_Battle_Character_Hit_Akiko_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_Skill_Long_001.Play_VOX_Battle_Character_Akiko_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_Skill_Short_001.Play_VOX_Battle_Character_Akiko_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_Skill_Short_002.Play_VOX_Battle_Character_Akiko_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        106103
+      ],
+      "LinkBuffs": [
+        106103
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10,
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1106020": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        106102
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1106010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Akiko/BP_Ability_AkikoUltraSkill.BP_Ability_AkikoUltraSkill",
+        "/Game/SMG/Art/Character/Human/Akiko/Animation/UltraSkill/LS_Akiko_UltraSkil_New.LS_Akiko_UltraSkil_New",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_01.Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_02.Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Akiko_UltraSkill_Long.Play_SFX_Battle_Character_Hit_Akiko_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Akiko_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Akiko_UltraSkill_Fast.Play_SFX_Battle_Character_Hit_Akiko_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_UltraSkill_Long.Play_VOX_Battle_Character_Akiko_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_UltraSkill_Short_002.Play_VOX_Battle_Character_Akiko_UltraSkill_Short_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_UltraSkill_Short.Play_VOX_Battle_Character_Akiko_UltraSkill_Short"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        106101
+      ],
+      "LinkBuffs": [
+        106101
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10,
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1105050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1025
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1105030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Prome/BP_Ability_PromeSmallSkill.BP_Ability_PromeSmallSkill",
+        "/Game/SMG/Art/Character/Human/Prome/Animation/UltraSkill/LS_Prome_Skill_Body.LS_Prome_Skill_Body",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_Skill_Short.Play_VOX_Battle_Character_Prome_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_Skill_Long.Play_VOX_Battle_Character_Prome_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Long_02.Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Prome_NormalSkill.Play_SFX_Battle_Character_Hit_Prome_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Long_01.Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Short.Play_SFX_Battle_Character_Cast_Prome_NormalSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_Skill_Long_001.Play_VOX_Battle_Character_Prome_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_Skill_Short_001.Play_VOX_Battle_Character_Prome_Skill_Short_001",
+        "/Game/SMG/Art/Effect/Character/Human/Prome/Skill/MI/MI_Gun_Wire_002.MI_Gun_Wire_002",
+        "/Game/SMG/Art/Effect/Character/Human/Prome/NS_Prome_Buff_001.NS_Prome_Buff_001",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_047.T_Buff_Icon_047"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        105103
+      ],
+      "LinkBuffs": [
+        114120
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1105020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Prome/BP_Ability_PromePassiveSkill.BP_Ability_PromePassiveSkill",
+        "/Game/SMG/Art/Effect/Character/Human/Prome/NS_Prome_Buff_001.NS_Prome_Buff_001",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_047.T_Buff_Icon_047"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        105102
+      ],
+      "LinkBuffs": [
+        114120
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1105010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Prome/BP_Ability_PromeUltraSkill.BP_Ability_PromeUltraSkill",
+        "/Game/SMG/Art/Character/Human/Prome/Animation/UltraSkill/LS_Prome_UltraSkill.LS_Prome_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Long_01.Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_UltraSkill_Short.Play_VOX_Battle_Character_Prome_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_UltraSkill_Long.Play_VOX_Battle_Character_Prome_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Prome_UltraSkill.Play_SFX_Battle_Character_Hit_Prome_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Long_02.Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_UltraSkill_Long_001.Play_VOX_Battle_Character_Prome_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_UltraSkill_Short_001.Play_VOX_Battle_Character_Prome_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Prome_UltraSkill_Short_002.Play_VOX_Battle_Character_Prome_UltraSkill_Short_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Short.Play_SFX_Battle_Character_Cast_Prome_UltraSkill_Short",
+        "/Game/SMG/Art/Effect/Character/Human/Prome/Ultra/Mat/MI_Gun_Wire_001.MI_Gun_Wire_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Prome_SkillD.Play_SFX_Battle_Character_Hit_Prome_SkillD"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        105101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1104050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1002
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1104040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Motoko/BP_Motoko_SpecialAttack.BP_Motoko_SpecialAttack",
+        "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_SpeciaAttack_Face.AS_ADD_SpeciaAttack_Face",
+        "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_SpeciaAttack_Cloth.AS_ADD_SpeciaAttack_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_SpecialAttack_01.Play_SFX_Battle_Character_Cast_ADD_SpecialAttack_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_SpecialAttack.Play_VOX_Battle_Character_ADD_SpecialAttack",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_SpecialAttack_03.Play_SFX_Battle_Character_Cast_ADD_SpecialAttack_03",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_SpecialAttack_02.Play_SFX_Battle_Character_Cast_ADD_SpecialAttack_02",
+        "/Game/SMG/Core/Ability/Motoko/BP_Motoko_SpecialAttack_FakeWeapon.BP_Motoko_SpecialAttack_FakeWeapon_C",
+        "/Game/SMG/Art/Character/Human/Add/Weapon/MI_ADD_Weapon.MI_ADD_Weapon",
+        "/Game/SMG/Art/Character/Human/Add/Weapon/MaterialPerm/MI_ADD_Weapon_Dis.MI_ADD_Weapon_Dis",
+        "/Game/SMG/Art/Effect/Character/Human/Adodol/NS_Grenade_Explo_001.NS_Grenade_Explo_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_ADD_SpecialAttack.Play_SFX_Battle_Character_Hit_ADD_SpecialAttack",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_2/NS_EMS2_impact_002.NS_EMS2_impact_002",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_AdodolSpecialAtt.BP_Projectile_AdodolSpecialAtt",
+        "/Game/SMG/Art/Effect/Character/Human/Adodol/NS_Adodol_Grenade_001.NS_Adodol_Grenade_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1040106
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12004
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        1020103,
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1104030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Motoko/BP_Motoko_SmallSkill.BP_Motoko_SmallSkill",
+        "/Game/SMG/Art/Character/Human/Add/Animation/UltraSkill/LS_Add_Skill.LS_Add_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Long.Play_VOX_Battle_Character_ADD_Skill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_ADD_NormalSkill.Play_SFX_Battle_Character_Hit_ADD_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Short.Play_VOX_Battle_Character_ADD_Skill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_NormalSkill.Play_SFX_Battle_Character_Cast_ADD_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Long_001.Play_VOX_Battle_Character_ADD_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Short_001.Play_VOX_Battle_Character_ADD_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_Skill_Short_002.Play_VOX_Battle_Character_ADD_Skill_Short_002",
+        "/Game/SMG/Core/Ability/Buff/ADD/BP_Buff_Add_SmallSkill.BP_Buff_Add_SmallSkill_C",
+        "/Game/SMG/Art/Effect/Character/Human/Adodol/Skill/new/NS/NS_ADD_Skill_new_loop_001_w.NS_ADD_Skill_new_loop_001_w",
+        "/Game/SMG/Art/Character/Human/Add/Weapon/MI_ADD_Weapon.MI_ADD_Weapon",
+        "/Game/SMG/Art/Character/Human/Add/Weapon/MaterialPerm/MI_ADD_Weapon_Dis.MI_ADD_Weapon_Dis",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_049.T_Buff_Icon_049"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1040103
+      ],
+      "LinkBuffs": [
+        10401031
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1104020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Motoko/BP_Ability_MotokoPassiveSkill.BP_Ability_MotokoPassiveSkill",
+        "/Game/SMG/Art/Effect/Character/Enemy/CMG_3/NS_CMG_3_Bullet_06.NS_CMG_3_Bullet_06",
+        "/Game/SMG/Art/Effect/Character/Enemy/CMG_3/NS_CMG_3_Bullet_07.NS_CMG_3_Bullet_07"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1040104
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1104010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Motoko/BP_Motoko_UltraSkill.BP_Motoko_UltraSkill",
+        "/Game/SMG/Art/Character/Human/Add/Animation/UltraSkill/LS_ADD_UltraSkill_New.LS_ADD_UltraSkill_New",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_UltraSkill__01.Play_SFX_Battle_Character_Cast_ADD_UltraSkill__01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_ADD_UltraSkill__02.Play_SFX_Battle_Character_Cast_ADD_UltraSkill__02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_ADD_UltraSkill.Play_SFX_Battle_Character_Hit_ADD_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_UltraSkill_Long.Play_VOX_Battle_Character_ADD_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_ADD_UltraSkill_Short.Play_VOX_Battle_Character_ADD_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Adodol_Intro.Play_MUS_Battle_UltraSkill_Adodol_Intro",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_MUS_Battle_UltraSkill_Adodol_End.Play_MUS_Battle_UltraSkill_Adodol_End"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1040101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1103050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1010
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1103040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Zola/BP_Ability_ZolaSpeicalSkill.BP_Ability_ZolaSpeicalSkill",
+        "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_SpecialAttack_Face.AS_Zola_SpecialAttack_Face",
+        "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_SpecialAttack_Cloth.AS_Zola_SpecialAttack_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Zola_SpecialAttack.Play_VOX_Battle_Character_Zola_SpecialAttack",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Zola_SpecialSkill.Play_SFX_Battle_Character_Foley_Zola_SpecialSkill",
+        "/Game/SMG/Art/Character/Human/Zola/Animation/BattleWave/New/AS_Zola_SpecialAttack_Gun.AS_Zola_SpecialAttack_Gun",
+        "/Game/SMG/Items/Projectiles/BP_Projectile_ZolaSpecial.BP_Projectile_ZolaSpecial",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/Special/NS_Zola_SP_Impact_001.NS_Zola_SP_Impact_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Zola_GunFire.Play_SFX_Battle_Character_Hit_Zola_GunFire",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault_Shield.Curve_ParticleScale_BulletDefault_Shield",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/Special/NS_Zola_SP_Bullet_001.NS_Zola_SP_Bullet_001"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1030403
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [
+        12012
+      ],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        900006
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1103030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Zola/BP_Ability_ZolaKick.BP_Ability_ZolaKick",
+        "/Game/SMG/Art/Character/Human/Zola/Animation/UltraSkill/LS_Zola_Skill.LS_Zola_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_NormalSkill_01.Play_SFX_Battle_Character_Cast_Zola_NormalSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Zola_NormalSkill.Play_SFX_Battle_Character_Hit_Zola_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_NormalSkill_02.Play_SFX_Battle_Character_Cast_Zola_NormalSkill_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Zola_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Zola_Skill_Long_001.Play_VOX_Battle_Character_Zola_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Zola_Skill_Short_001.Play_VOX_Battle_Character_Zola_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Zola_Skill_Short_002.Play_VOX_Battle_Character_Zola_Skill_Short_002",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/Ultra/Mat/MI_Wolf_Body_003.MI_Wolf_Body_003"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1030401
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1103020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Zola/BP_Ability_ZolaPassiveSkill.BP_Ability_ZolaPassiveSkill",
+        "/Game/SMG/Core/Ability/Zola/BP_Halo_ZolaPassive.BP_Halo_ZolaPassive"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1030201,
+        1030501
+      ],
+      "LinkBuffs": [
+        114107
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1103010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Zola/BP_Ability_ZolaUltraSkill.BP_Ability_ZolaUltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_ChrEnemy_CMS3_Hit_ShieldBreak.Play_SFX_Battle_ChrEnemy_CMS3_Hit_ShieldBreak",
+        "/Game/SMG/Art/Character/Human/Zola/Animation/UltraSkill/LS_Zola_UltraSkill_01.LS_Zola_UltraSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Zola_UltraSkill_Short.Play_VOX_Battle_Character_Zola_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Zola_UltraSkill_Long.Play_VOX_Battle_Character_Zola_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Fast.Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Long.Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Music_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Zola_UltraSkill.Play_SFX_Battle_Character_Hit_Zola_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Zola_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_NormalSkill_02.Play_SFX_Battle_Character_Cast_Zola_NormalSkill_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_UltraSkill_01.Play_SFX_Battle_Character_Cast_Zola_UltraSkill_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Zola_UltraSkill_02.Play_SFX_Battle_Character_Cast_Zola_UltraSkill_02",
+        "/Game/SMG/Art/Effect/Character/Human/Zola_new/Ultra/Mat/MI_Zola_Mask_001.MI_Zola_Mask_001",
+        "/Game/SMG/Art/Character/Human/Zola/Model/MI_Zola_Cloth.MI_Zola_Cloth",
+        "/Game/SMG/Art/Character/Human/Zola/Model/MaterialPerm/MI_Zola_Cloth_Dis.MI_Zola_Cloth_Dis"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1030101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1102050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1020
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1102040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/UC/BP_Ability_UCSpecialAttack.BP_Ability_UCSpecialAttack",
+        "/Game/SMG/Art/Effect/Character/Human/UC/NS_UC_SpecialFire_001.NS_UC_SpecialFire_001",
+        "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_SpecialFire_Cloth.AS_UC_SpecialFire_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_UC_SpecialAttack.Play_SFX_Battle_Character_Foley_UC_SpecialAttack",
+        "/Game/SMG/Art/Character/Human/UC/Animation/BattleWave/AS_UC_SpecialFire_Guitar.AS_UC_SpecialFire_Guitar",
+        "/Game/SMG/Art/Effect/Character/Human/Common/Buff/NS_Common_Buff_dissolve_01.NS_Common_Buff_dissolve_01",
+        "/Game/SMG/Core/Ability/UC/BP_Buff_UCSpecialAttack.BP_Buff_UCSpecialAttack",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_002.T_Buff_Icon_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1020401
+      ],
+      "LinkBuffs": [
+        114110
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        13,
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1102030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/UC/BP_Ability_UCSmallSkill.BP_Ability_UCSmallSkill",
+        "/Game/SMG/Art/Character/Human/UC/Animation/UltraSkill/LS_UC_Skill.LS_UC_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_NormalSkill.Play_SFX_Battle_Character_Cast_UC_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_UC_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_UC_NormalSkill.Play_SFX_Battle_Character_Hit_UC_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_NormalSkill_Music.Play_SFX_Battle_Character_Cast_UC_NormalSkill_Music",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_Skill_Long_001.Play_VOX_Battle_Character_UC_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_Skill_Short_001.Play_VOX_Battle_Character_UC_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_Skill_Short_002.Play_VOX_Battle_Character_UC_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1020301
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1102020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/UC/BP_Ability_UCPassiveSkill.BP_Ability_UCPassiveSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_100.T_Buff_Icon_100"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1020201
+      ],
+      "LinkBuffs": [
+        1020401
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1102010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/UC/BP_Ability_UCUltraSkill.BP_Ability_UCUltraSkill",
+        "/Game/SMG/Art/Character/Human/UC/Animation/UltraSkill/LS_UC_UltraSkill.LS_UC_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_UltraSkill.Play_SFX_Battle_Character_Cast_UC_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_UC_UltraSkill.Play_SFX_Battle_Character_Hit_UC_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music.Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music_Short.Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music_Fast.Play_SFX_Battle_Character_Cast_UC_UltraSkill_Music_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_UltraSkill_Long_001.Play_VOX_Battle_Character_UC_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_UltraSkill_Short_001.Play_VOX_Battle_Character_UC_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_UC_UltraSkill_Short_002.Play_VOX_Battle_Character_UC_UltraSkill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1020101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1101050": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaWeaponFire.BP_Ability_NanaWeaponFire",
+        "/Game/SMG/Art/Effect/Character/Enemy/EMS_3/NS_EMS3_laserImpact_002.NS_EMS3_laserImpact_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Common_Hit_Player.Play_SFX_Battle_Common_Hit_Player",
+        "/Game/SMG/Configs/Curves/Curve_ParticleScale_BulletDefault.Curve_ParticleScale_BulletDefault"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1003
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        114
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1101040": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaSpecialAttack.BP_Ability_NanaSpecialAttack",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/New/AS_NanaNew_SpecialFire_Face.AS_NanaNew_SpecialFire_Face",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/New/AS_NanaNew_SpecialFire_Cloth.AS_NanaNew_SpecialFire_Cloth",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Foley_Nana_Reload_02.Play_SFX_Battle_Character_Foley_Nana_Reload_02",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/New/AS_NanaNew_SpecialFire_Gun.AS_NanaNew_SpecialFire_Gun",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/New/AS_NanaNew_SpecialFire_Card.AS_NanaNew_SpecialFire_Card",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_84.T_Buff_Icon_84"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1010501
+      ],
+      "LinkBuffs": [
+        114112
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1101030": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaMiniTrick.BP_Ability_NanaMiniTrick",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/UltraSkill/LS_Nana_Skill.LS_Nana_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_01.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_02.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_NormalSkill.Play_SFX_Battle_Character_Hit_Nana_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Long_001.Play_VOX_Battle_Character_Nana_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Short_001.Play_VOX_Battle_Character_Nana_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Short_002.Play_VOX_Battle_Character_Nana_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11010301
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        900003,
+        900017
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1101020": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaPassiveSkill.BP_Ability_NanaPassiveSkill",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_119.T_Buff_Icon_119",
+        "/Game/SMG/Art/Effect/Character/Human/Common/Buff/NS_Common_Buff_dissolve_02.NS_Common_Buff_dissolve_02",
+        "/Game/SMG/Core/Ability/Nana/BP_Buff_NanaPassiveSkillBuff.BP_Buff_NanaPassiveSkillBuff",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_003.T_Buff_Icon_003"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        10101051
+      ],
+      "LinkBuffs": [
+        1141050,
+        1141051
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1101010": {
+      "RefAssets": [
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_Mainskill.BP_Ability_Mainskill",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/UltraSkill/LS_Nana_UltraSkill.LS_Nana_UltraSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Short.Play_VOX_Battle_Character_Nana_UltraSkill_Short",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Long.Play_VOX_Battle_Character_Nana_UltraSkill_Long",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_02.Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_01.Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Fast.Play_SFX_Battle_Character_Cast_Nana_UltraSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Long_001.Play_VOX_Battle_Character_Nana_UltraSkill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Short_001.Play_VOX_Battle_Character_Nana_UltraSkill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_UltraSkill_Short_002.Play_VOX_Battle_Character_Nana_UltraSkill_Short_002",
+        "/Game/SMG/Art/Effect/Character/Human/Common/Buff/NS_Common_Buff_dissolve_03.NS_Common_Buff_dissolve_03",
+        "/Game/SMG/Core/Ability/Nana/BP_Buff_NanaUltraSkillBuff.BP_Buff_NanaUltraSkillBuff",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_020.T_Buff_Icon_020"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1010101
+      ],
+      "LinkBuffs": [
+        1141041,
+        1141040
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1010004": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_019.T_HUD_Image_Cardsurface_019",
+        "/Game/SMG/Core/Ability/Nana/BP_Ability_NanaMiniTrick.BP_Ability_NanaMiniTrick",
+        "/Game/SMG/Art/Character/Human/Nana/Animation/UltraSkill/LS_Nana_Skill.LS_Nana_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_01.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_01",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_02.Play_SFX_Battle_Character_Cast_Nana_NormalSkill_Long_02",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Nana_NormalSkill.Play_SFX_Battle_Character_Hit_Nana_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Long_001.Play_VOX_Battle_Character_Nana_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Short_001.Play_VOX_Battle_Character_Nana_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Nana_Skill_Short_002.Play_VOX_Battle_Character_Nana_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11010301
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        900003,
+        900017
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1010003": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_020.T_HUD_Image_Cardsurface_020",
+        "/Game/SMG/Core/Ability/Lucinia/BP_Ability_LuciniaSmallSkill.BP_Ability_LuciniaSmallSkill",
+        "/Game/SMG/Art/Character/Human/Lucinia/Animation/UltraSkill/LS_Lucinia_Skill.LS_Lucinia_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill.Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Lucinia_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Lucinia_NormalSkill.Play_SFX_Battle_Character_Hit_Lucinia_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_Skill_Long_001.Play_VOX_Battle_Character_Lucinia_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_Skill_Long_002.Play_VOX_Battle_Character_Lucinia_Skill_Long_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_Skill_Short_001.Play_VOX_Battle_Character_Lucinia_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Lucinia_Skill_Short_002.Play_VOX_Battle_Character_Lucinia_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        11250301
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1010002": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_018.T_HUD_Image_Cardsurface_018",
+        "/Game/SMG/Core/Ability/Feiyu/BP_FeiyuSmallSkill.BP_FeiyuSmallSkill",
+        "/Game/SMG/Art/Character/Human/Riyuko/Animation/UltraSkill/LS_Riyuko_Skill.LS_Riyuko_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Riyuko_NormalSkill.Play_SFX_Battle_Character_Hit_Riyuko_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Riyuko_NormalSkill.Play_SFX_Battle_Character_Cast_Riyuko_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_Skill_Long_001.Play_VOX_Battle_Character_Riyuko_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_Skill_Long_002.Play_VOX_Battle_Character_Riyuko_Skill_Long_002",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_Skill_Short_001.Play_VOX_Battle_Character_Riyuko_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Riyuko_Skill_Short_002.Play_VOX_Battle_Character_Riyuko_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        124030
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1010001": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_017.T_HUD_Image_Cardsurface_017",
+        "/Game/SMG/Core/Ability/Akiko/BP_Ability_AkikoSmallSkill.BP_Ability_AkikoSmallSkill",
+        "/Game/SMG/Art/Character/Human/Akiko/Animation/UltraSkill/LS_Akiko_Skill.LS_Akiko_Skill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_NormalSkill.Play_SFX_Battle_Character_Cast_Akiko_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Cast_Akiko_NormalSkill_Fast.Play_SFX_Battle_Character_Cast_Akiko_NormalSkill_Fast",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Battle_Character_Hit_Akiko_NormalSkill.Play_SFX_Battle_Character_Hit_Akiko_NormalSkill",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_Skill_Long_001.Play_VOX_Battle_Character_Akiko_Skill_Long_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_Skill_Short_001.Play_VOX_Battle_Character_Akiko_Skill_Short_001",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_VOX_Battle_Character_Akiko_Skill_Short_002.Play_VOX_Battle_Character_Akiko_Skill_Short_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        106103
+      ],
+      "LinkBuffs": [
+        106103
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10,
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1001012": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Monster_930.T_Hud_Card_Chara_Monster_930",
+        "/Game/SMG/Core/Ability/AI/BP_EMG_1_AddCard.BP_EMG_1_AddCard"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        10010102
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1001011": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Monster_930.T_Hud_Card_Chara_Monster_930",
+        "/Game/SMG/Core/Ability/AI/BP_EMG_1_AddCard.BP_EMG_1_AddCard"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        10010101
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "1001010": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Monster_930.T_Hud_Card_Chara_Monster_930",
+        "/Game/SMG/Core/Ability/AI/BP_EMG_1_AddCard.BP_EMG_1_AddCard"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        10010100
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    }
+  }
+}

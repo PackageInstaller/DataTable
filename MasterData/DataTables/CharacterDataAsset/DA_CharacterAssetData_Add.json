@@ -1,0 +1,763 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 104,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Add.BP_Add_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Add_Display.BP_Add_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Add_Display.BP_Add_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        40.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -150.0,
+        4.0,
+        -138.5
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "Weapon",
+      "Mesh": "/Game/SMG/Art/Character/Human/Add/Weapon/SK_Add_Weapon.SK_Add_Weapon",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Pet",
+      "Mesh": "/Game/SMG/Art/Character/Human/Add/Weapon/SK_Add_Weapon_Pet.SK_Add_Weapon_Pet",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::BattleAndLobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Paint",
+      "Mesh": "/Game/SMG/Art/Character/Human/Add/Prop/SK_Add_Paint.SK_Add_Paint",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Pencil",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Prop/SK_Prome_Pencil.SK_Prome_Pencil",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Seat",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mista/Prop/SK_Band_Seat.SK_Band_Seat",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Pencil01",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Prop/SK_Prome_Pencil.SK_Prome_Pencil",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Pencil02",
+      "Mesh": "/Game/SMG/Art/Character/Human/Prome/Prop/SK_Prome_Pencil.SK_Prome_Pencil",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AS_Lobby_ADD_GotoWar_Face.AS_Lobby_ADD_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AS_Lobby_ADD_GotoWar_Cloth.AS_Lobby_ADD_GotoWar_Cloth",
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AS_Lobby_ADD_GotoWar_Motor.AS_Lobby_ADD_GotoWar_Motor",
+      "NonMontageLoopCount": 1
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Face.AS_ADD_Fire_01_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Cloth.AS_ADD_Fire_01_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Weapon.AS_ADD_Fire_01_Weapon"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Face.AS_ADD_Fire_01_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Cloth.AS_ADD_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Weapon.AS_ADD_Fire_01_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Face.AS_ADD_Fire_01_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Cloth.AS_ADD_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Weapon.AS_ADD_Fire_01_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Face.AS_ADD_Fire_01_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Cloth.AS_ADD_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Weapon.AS_ADD_Fire_01_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Face.AS_ADD_Fire_01_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Cloth.AS_ADD_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_01_Weapon.AS_ADD_Fire_01_Weapon"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_02_Face.AS_ADD_Fire_02_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_02_Cloth.AS_ADD_Fire_02_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_02_Weapon.AS_ADD_Fire_02_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_02_Motor.AS_ADD_Fire_02_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_02_Face.AS_ADD_Fire_02_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_02_Cloth.AS_ADD_Fire_02_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_02_Weapon.AS_ADD_Fire_02_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_02_Motor.AS_ADD_Fire_02_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_03_Face.AS_ADD_Fire_03_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_03_Cloth.AS_ADD_Fire_03_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Fire_03_Weapon.AS_ADD_Fire_03_Weapon"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "BasePose",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Aiming_Face.AS_ADD_Aiming_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Aiming_Cloth.AS_ADD_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Aiming_Weapon.AS_ADD_Aiming_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_1_Face.AS_ADD_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_1_Cloth.AS_ADD_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_1_Weapon.AS_ADD_Reload_1_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_1_Face.AS_ADD_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_1_Cloth.AS_ADD_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_1_Weapon.AS_ADD_Reload_1_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AM_ADD_Preskill_Face.AM_ADD_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AM_ADD_Preskill_Cloth.AM_ADD_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AM_ADD_Preskill_Motor.AM_ADD_Preskill_Motor"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_2_Face.AS_ADD_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_2_Cloth.AS_ADD_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_Reload_2_Weapon.AS_ADD_Reload_2_Weapon"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DriveShow": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_RidingShow_Face.AS_ADD_RidingShow_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_RidingShow_Cloth.AS_ADD_RidingShow_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_RidingShow_Motor_M.AS_ADD_RidingShow_Motor_M"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AM_ADD_Dead_Face.AM_ADD_Dead_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AM_ADD_Dead_Cloth.AM_ADD_Dead_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "None"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageLoopCount": 1
+    },
+    "HitTwitch": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_HitTwitche_Cloth.AS_ADD_HitTwitche_Cloth",
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_Add_Show_Face.AS_Add_Show_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_Add_Show_Cloth.AS_Add_Show_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "HitBack": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_HitBackBig_Face.AS_ADD_HitBackBig_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_HitBackBig_Cloth.AS_ADD_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/AS_ADD_HitBackBig_Motor_M.AS_ADD_HitBackBig_Motor_M"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.3,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Add.LS_WaveEnd_HandKeyed_Sabbisu_Add"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AS_Lobby_ADD_Formations_Face.AS_Lobby_ADD_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AS_Lobby_ADD_Formations_Cloth.AS_Lobby_ADD_Formations_Cloth"
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_CharacterSelect_SEquence.LS_ADD_Lobby_CharacterSelect_SEquence"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_CharacterSelect_Face_Montage.AM_Add_Lobby_CharacterSelect_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_CharacterSelect_Cloth_Montage.AM_Add_Lobby_CharacterSelect_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Pet": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_CharacterSelect_Pet.AM_Add_Lobby_CharacterSelect_Pet"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_1_2_Sequence.LS_ADD_Lobby_Overview_1_2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_2_Face_Montage.AM_Add_Lobby_Overview_1_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_2_Cloth_Montage.AM_Add_Lobby_Overview_1_2_Cloth_Montage"
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_2_3_Sequence.LS_ADD_Lobby_Overview_2_3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Face_Montage.AM_Add_Lobby_Overview_2_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Cloth_Montage.AM_Add_Lobby_Overview_2_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Weapon_Montage.AM_Add_Lobby_Overview_2_3_Weapon_Montage"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_1_2_Sequence.LS_ADD_Lobby_Overview_1_2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_2_Face_Montage.AM_Add_Lobby_Overview_1_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_2_Cloth_Montage.AM_Add_Lobby_Overview_1_2_Cloth_Montage"
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_1_3_Sequence.LS_ADD_Lobby_Overview_1_3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_3_Face_Montage.AM_Add_Lobby_Overview_1_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_3_Cloth_Montage.AM_Add_Lobby_Overview_1_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_3_Weapon_Montage.AM_Add_Lobby_Overview_1_3_Weapon_Montage"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_1_4_Sequence.LS_ADD_Lobby_Overview_1_4_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_4_Face_Montage.AM_Add_Lobby_Overview_1_4_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_4_Cloth_Montage.AM_Add_Lobby_Overview_1_4_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_4_Weapon_Montage.AM_Add_Lobby_Overview_1_4_Weapon_Montage"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_2_1_Sequence.LS_ADD_Lobby_Overview_2_1_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_1_Face_Montage.AM_Add_Lobby_Overview_2_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_1_Cloth_Montage.AM_Add_Lobby_Overview_2_1_Cloth_Montage"
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_2_3_Sequence.LS_ADD_Lobby_Overview_2_3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Face_Montage.AM_Add_Lobby_Overview_2_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Cloth_Montage.AM_Add_Lobby_Overview_2_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Weapon_Montage.AM_Add_Lobby_Overview_2_3_Weapon_Montage"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_3_1_Sequence.LS_ADD_Lobby_Overview_3_1_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_1_Face_Montage.AM_Add_Lobby_Overview_3_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_1_Cloth_Montage.AM_Add_Lobby_Overview_3_1_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_1_Weapon_Montage.AM_Add_Lobby_Overview_3_1_Weapon_Montage"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_3_2_Sequence.LS_ADD_Lobby_Overview_3_2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_2_Face_Montage.AM_Add_Lobby_Overview_3_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_2_Cloth_Montage.AM_Add_Lobby_Overview_3_2_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_2_Weapon.AM_Add_Lobby_Overview_3_2_Weapon"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_1_Idle_Sequence.LS_ADD_Lobby_Overview_1_Idle_Sequence"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_Idle_Face_Montage.AM_Add_Lobby_Overview_1_Idle_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_Idle_Cloth_Montage.AM_Add_Lobby_Overview_1_Idle_Cloth_Montage"
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_3_1_Sequence.LS_ADD_Lobby_Overview_3_1_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_1_Face_Montage.AM_Add_Lobby_Overview_3_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_1_Cloth_Montage.AM_Add_Lobby_Overview_3_1_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_3_1_Weapon_Montage.AM_Add_Lobby_Overview_3_1_Weapon_Montage"
+      }
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_1_2_Sequence.LS_ADD_Lobby_Overview_1_2_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_2_Face_Montage.AM_Add_Lobby_Overview_1_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_1_2_Cloth_Montage.AM_Add_Lobby_Overview_1_2_Cloth_Montage"
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/LS_ADD_Lobby_Overview_2_3_Sequence.LS_ADD_Lobby_Overview_2_3_Sequence"
+      },
+      "AkVoiceID": "Play_VO_Character_ADD_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Face_Montage.AM_Add_Lobby_Overview_2_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Cloth_Montage.AM_Add_Lobby_Overview_2_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Add/Animation/Lobby/AM_Add_Lobby_Overview_2_3_Weapon_Montage.AM_Add_Lobby_Overview_2_3_Weapon_Montage"
+      }
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Idle_Face.AM_Add_Lobby_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Idle_Cloth.AM_Add_Lobby_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Paint": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Idle_Paint.AM_Add_Lobby_Idle_Paint",
+        "Pencil": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Idle_Pencil.AM_Add_Lobby_Idle_Pencil",
+        "Pet": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Idle_Pet.AM_Add_Lobby_Idle_Pet",
+        "Seat": "/Game/SMG/Art/Character/Human/Add/Animation/Accompany/AM_Add_Lobby_Idle_Seat.AM_Add_Lobby_Idle_Seat"
+      },
+      "bAdditionalMeshCollision": true
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        -0.028911,
+        -0.005098,
+        -0.984383,
+        0.173573
+      ],
+      "Translation": [
+        208.99411,
+        98.999344,
+        119.0
+      ]
+    }
+  },
+  "CharaFavIdleAnimSets": {
+    "DefaultClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_Mini_ADD2026_Idle_Cloth.AS_Mini_ADD2026_Idle_Cloth",
+    "Start": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_Start_Face.AS_ADD_Favor_Idle_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_Start_Cloth.AS_ADD_Favor_Idle_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "Pet": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_Start_Pet.AS_ADD_Favor_Idle_Start_Pet"
+      }
+    },
+    "Loop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_2_Loop_Face.AS_ADD_Favor_Idle_2_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_2_Loop_Cloth.AS_ADD_Favor_Idle_2_Loop_Cloth"
+    },
+    "End": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_End_Face.AS_ADD_Favor_Idle_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_End_Cloth.AS_ADD_Favor_Idle_End_Cloth",
+      "AdditionalMeshAnim": {
+        "Pet": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_End_Pet.AS_ADD_Favor_Idle_End_Pet"
+      }
+    },
+    "SpecialStart": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_2_Start_Face.AS_ADD_Favor_Idle_2_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_2_Start_Cloth.AS_ADD_Favor_Idle_2_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "Pet": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_2_Start_Pet.AS_ADD_Favor_Idle_2_Start_Pet"
+      }
+    },
+    "SpecialLoop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_Loop_Face.AS_ADD_Favor_Idle_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_Loop_Cloth.AS_ADD_Favor_Idle_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "Pet": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_Loop_Pet.AS_ADD_Favor_Idle_Loop_Pet"
+      }
+    },
+    "SpecialEnd": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_2_End_Face.AS_ADD_Favor_Idle_2_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_2_End_Cloth.AS_ADD_Favor_Idle_2_End_Cloth",
+      "AdditionalMeshAnim": {
+        "Pet": "/Game/SMG/Art/Mini/DLG/Dating/Add_Dating/optimize/Favor_Idle/AS_ADD_Favor_Idle_2_End_Pet.AS_ADD_Favor_Idle_2_End_Pet"
+      }
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/BattleWave/LS_ADD_LevelCompleteAnim_Sequence.LS_ADD_LevelCompleteAnim_Sequence"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Add/Animation/GaCha/AS_GaCha_Start_ADD_Cloth.AS_GaCha_Start_ADD_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Add/Animation/GaCha/AS_GaCha_Start_ADD_Motor.AS_GaCha_Start_ADD_Motor",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T08/Model/SK_T08.SK_T08",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Add/Animation/GaCha/LS_ADD_Gacha.LS_ADD_Gacha"
+    }
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_List_Add.T_Hud_Card_Chara_List_Add",
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara/T_Dynamic_GachaChara_Add.T_Dynamic_GachaChara_Add",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Add.T_Dynamic_GachaChara_S_Add"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Add.T_Dynamic_CharaList_Add",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Add.T_Hud_Bubble_Head_Add",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Adodol.T_Dynamic_Chara_Loading_Adodol",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Add.T_Dynamic_CharaList_Add",
+    "Card_SmallSkillIcon": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_016.T_HUD_Image_Cardsurface_016",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Add_930.T_Hud_Card_Chara_Big_Add_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Add.T_Dynamic_Skill_Base_Add",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Add.T_Dynamic_Skill_Passive_Add",
+    "Card_Selected": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/T_Hud_Card_Chara_Add_Ready.T_Hud_Card_Chara_Add_Ready",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_ADD.T_Dynamic_CharaFav_Anecdote_ADD",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_ADD_01.T_Dynamic_CharaFav_Anecdote_ADD_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Adodol.T_Dynamic_Chara_Name_Adodol",
+    "CharaDatingEntryImg": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_ADD.T_Dynamic_Dating_Role_ADD",
+    "CharaDatingCityWalkImg": "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_ADD.T_Dynamic_Activity_CityWalk_Role_ADD",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_ADD.T_Illustration_Chara_Body_ADD",
+      "RecordColor": [
+        0.22,
+        0.02,
+        -0.354,
+        1.0
+      ],
+      "AchieveColor": [
+        0.105,
+        0.23,
+        0.47,
+        1.062
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_ADD.T_Illustration_Chara_Motor_ADD",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Sheshou.T_Dynamic_Chara_Constellation_Sheshou"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role13.T_Chara_Skin_Role13"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      1.0,
+      0.328125,
+      0.650306,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.560764,
+      0.114046,
+      0.308504,
+      1.0
+    ]
+  },
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.742819,
+    -98.647789
+  ],
+  "CharaFavLocation": [
+    -150.0,
+    4.0,
+    -138.5
+  ],
+  "CharaFavEyeHeight": -100.0,
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/ADD/XinADD/AS_Mini_Add_gaoxing01_Loop_Face_1_Anim.AS_Mini_Add_gaoxing01_Loop_Face_1_Anim",
+    "DefaultLookAtWeightEye": 0.0,
+    "CameraDistantView": {
+      "CameraLocation": [
+        0.0,
+        2.0,
+        0.0
+      ]
+    },
+    "CameraMidView": {
+      "CameraLocation": [
+        45.0,
+        1.5,
+        4.0
+      ],
+      "CameraFOV": 30.0
+    },
+    "CameraCloseView": {
+      "CameraLocation": [
+        -10.0,
+        2.0,
+        8.0
+      ],
+      "CameraFOV": 30.0
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Adodol.SFX_System_Character_Adodol"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_ADD_Gacha_Click"
+  },
+  "AudioBattleSuccess": {
+    "Name": "Play_VOX_System_Character_Win_ADD"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_ADD_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Add"
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.InputConfigDataRow",
+  "count": 27,
+  "rows": {
+    "101": {
+      "SkillID": 101,
+      "SkillName": "SystemReturn",
+      "PCKeyBind": {
+        "KeyName": "Escape"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_System",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "102": {
+      "SkillID": 102,
+      "SkillName": "SystemAccept",
+      "PCKeyBind": {
+        "KeyName": "SpaceBar"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_System",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "103": {
+      "SkillID": 103,
+      "SkillName": "UpCharacter",
+      "PCKeyBind": {
+        "KeyName": "Up"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_System",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "104": {
+      "SkillID": 104,
+      "SkillName": "DownCharacter",
+      "PCKeyBind": {
+        "KeyName": "Down"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_System",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "105": {
+      "SkillID": 105,
+      "SkillName": "LeftSwitch",
+      "PCKeyBind": {
+        "KeyName": "Q"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_System",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "106": {
+      "SkillID": 106,
+      "SkillName": "RightSwitch",
+      "PCKeyBind": {
+        "KeyName": "E"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_System",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "201": {
+      "SkillID": 201,
+      "SkillName": "Skill1",
+      "PCKeyBind": {
+        "KeyName": "Q"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "202": {
+      "SkillID": 202,
+      "SkillName": "Skill2",
+      "PCKeyBind": {
+        "KeyName": "W"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "203": {
+      "SkillID": 203,
+      "SkillName": "Skill3",
+      "PCKeyBind": {
+        "KeyName": "E"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "204": {
+      "SkillID": 204,
+      "SkillName": "Skill4",
+      "PCKeyBind": {
+        "KeyName": "R"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "214": {
+      "SkillID": 214,
+      "SkillName": "Skill5",
+      "PCKeyBind": {
+        "KeyName": "T"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "205": {
+      "SkillID": 205,
+      "SkillName": "Switch1",
+      "PCKeyBind": {
+        "KeyName": "One"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "206": {
+      "SkillID": 206,
+      "SkillName": "Switch2",
+      "PCKeyBind": {
+        "KeyName": "Two"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "207": {
+      "SkillID": 207,
+      "SkillName": "Switch3",
+      "PCKeyBind": {
+        "KeyName": "Three"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "208": {
+      "SkillID": 208,
+      "SkillName": "Switch4",
+      "PCKeyBind": {
+        "KeyName": "Four"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": true,
+      "bCustomChange": true
+    },
+    "209": {
+      "SkillID": 209,
+      "SkillName": "FinalAttack",
+      "PCKeyBind": {
+        "KeyName": "Tab"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": true
+    },
+    "210": {
+      "SkillID": 210,
+      "SkillName": "AutoBattle",
+      "PCKeyBind": {
+        "KeyName": "LeftShift"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "211": {
+      "SkillID": 211,
+      "SkillName": "AccelerateBattle",
+      "PCKeyBind": {
+        "KeyName": "LeftControl"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "212": {
+      "SkillID": 212,
+      "SkillName": "StopBattle",
+      "PCKeyBind": {
+        "KeyName": "Escape"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "215": {
+      "SkillID": 215,
+      "SkillName": "CancelSkill",
+      "PCKeyBind": {
+        "KeyName": "Y"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Battle",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": true
+    },
+    "301": {
+      "SkillID": 301,
+      "SkillName": "StopStory",
+      "PCKeyBind": {
+        "KeyName": "Escape"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Story",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "302": {
+      "SkillID": 302,
+      "SkillName": "StoryOption1",
+      "PCKeyBind": {
+        "KeyName": "A"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Story",
+      "bReleaseTrigger": false,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": false,
+      "bCustomChange": true
+    },
+    "303": {
+      "SkillID": 303,
+      "SkillName": "StoryOption2",
+      "PCKeyBind": {
+        "KeyName": "S"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Story",
+      "bReleaseTrigger": false,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": false,
+      "bCustomChange": true
+    },
+    "304": {
+      "SkillID": 304,
+      "SkillName": "StoryOption3",
+      "PCKeyBind": {
+        "KeyName": "D"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Story",
+      "bReleaseTrigger": false,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": false,
+      "bCustomChange": true
+    },
+    "305": {
+      "SkillID": 305,
+      "SkillName": "StoryOption4",
+      "PCKeyBind": {
+        "KeyName": "F"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Story",
+      "bReleaseTrigger": false,
+      "bShortPressTrigger": true,
+      "bLongPressTrigger": false,
+      "bCustomChange": true
+    },
+    "306": {
+      "SkillID": 306,
+      "SkillName": "NextSentence",
+      "PCKeyBind": {
+        "KeyName": "SpaceBar"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Story",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    },
+    "307": {
+      "SkillID": 307,
+      "SkillName": "SkipStory",
+      "PCKeyBind": {
+        "KeyName": "Enter"
+      },
+      "XBoxKeyBind": {
+        "KeyName": "None"
+      },
+      "SupportScene": "ESceneType::EST_Story",
+      "bReleaseTrigger": true,
+      "bShortPressTrigger": false,
+      "bLongPressTrigger": false,
+      "bCustomChange": false
+    }
+  }
+}

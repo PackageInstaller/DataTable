@@ -1,0 +1,710 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1212763907",
+        "@GUID": "{04FA5BD1-F729-4D6B-9BB4-F6A412DE5282}",
+        "@Language": "SFX",
+        "@Hash": "2950344553",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\BNK_VO_Character_AITEMP_AIGiselle",
+        "ShortName": "BNK_VO_Character_AITEMP_AIGiselle",
+        "Path": "BNK_VO_Character_AITEMP_AIGiselle.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2990035059",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021046",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021046",
+              "@GUID": "{A388A698-82FB-4B8E-81F5-FF9E6F239FAE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2990035058",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021047",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021047",
+              "@GUID": "{2A3FBD8E-8518-4F40-9FD3-F7DFCA5628CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2990035069",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021048",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021048",
+              "@GUID": "{07A5DDF0-65EA-4040-899D-AF64C0DAFE0F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2990035068",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021049",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021049",
+              "@GUID": "{7E57F601-ECE6-4AC9-9B3C-09687F61FBA7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257346",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021050",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021050",
+              "@GUID": "{4F33970D-6806-41B1-A78D-23B4C16AF9BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257347",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021051",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021051",
+              "@GUID": "{50E87C83-D2FA-4271-8E13-90CCC90027C6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257344",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021052",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021052",
+              "@GUID": "{6720D59B-6A05-4BAF-92D3-4578911232B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257345",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021053",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021053",
+              "@GUID": "{D588D740-1125-4ADA-9C68-47C83FE4F397}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257350",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021054",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021054",
+              "@GUID": "{B44FCC92-1B4E-44C8-9689-39DD4382E255}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257351",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021055",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021055",
+              "@GUID": "{1B097894-3CBE-458E-AB5A-180699EB96F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257348",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021056",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021056",
+              "@GUID": "{C3C14DB3-41A0-4AA2-BF2C-12A51F06782E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257349",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021057",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021057",
+              "@GUID": "{7ADA0B37-2A78-4DCB-B5D5-450D55B73C2D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2973257355",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021059",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021059",
+              "@GUID": "{3E9B2635-3656-4269-82C3-218206E70368}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2956479789",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021062",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021062",
+              "@GUID": "{35CED9D4-AD68-46BE-BE1D-8E53388C4836}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2956479788",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021063",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021063",
+              "@GUID": "{EFFC71C2-507B-4B62-B998-4614D4F7DD6A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2956479787",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021064",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021064",
+              "@GUID": "{667456A5-F006-47F7-A830-696937EA3063}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2956479785",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021066",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021066",
+              "@GUID": "{D71A6DCE-8685-4115-AB9A-42B87FC31AAE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2939702204",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021070",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021070",
+              "@GUID": "{C2BBE343-DD0D-426E-9BF4-DBAA14FEDBE1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2939702201",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021075",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021075",
+              "@GUID": "{3573AB74-45FC-43FB-90C8-4F344C4F53AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2939702196",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021078",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021078",
+              "@GUID": "{E907392E-CDCF-4F82-9C9A-9505A5CF6816}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2939702197",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2021079",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2021079",
+              "@GUID": "{3EBB67E4-2520-4F9D-A27F-B127B570A7D3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1705874242",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061054",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061054",
+              "@GUID": "{D30529F8-307A-4994-9B6C-94590F50837D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1705874243",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061055",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061055",
+              "@GUID": "{FDA9DFF3-46A9-4CB8-9782-AF8515A6D873}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1705874255",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061059",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061059",
+              "@GUID": "{DE473A8D-23D8-4065-AC48-0270E7A8B618}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1689096663",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061064",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061064",
+              "@GUID": "{B41B98C7-7D3B-43F5-90A7-8E14B2032547}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1689096661",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061066",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061066",
+              "@GUID": "{FE29369B-02E9-4B9A-B81C-DD749E66608E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1672319073",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061071",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061071",
+              "@GUID": "{37967ECD-240F-42FF-B3D5-429AFA7AF9D9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1672319074",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061072",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061072",
+              "@GUID": "{B9208EC4-6B7E-47E2-AF73-34D4587B9F43}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1672319078",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061076",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061076",
+              "@GUID": "{276B91C7-893A-4DE9-930C-FF4421F81CE6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1672319080",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061078",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061078",
+              "@GUID": "{775050A4-50B7-4126-977E-774E00EFF6DC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1923983324",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061081",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061081",
+              "@GUID": "{DF4A8AEA-3AC8-4DF6-99D7-2689541389C7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1923983321",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061084",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061084",
+              "@GUID": "{C0D865FF-F347-4191-9502-2A0C5AA67F87}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1923983320",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061085",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061085",
+              "@GUID": "{E027D8C5-BBBD-47A4-8D81-777C060E7C15}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1923983323",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2061086",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2061086",
+              "@GUID": "{DCF74ECD-2937-4411-BA65-3FC0ADC981A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4167669733",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2071023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2071023",
+              "@GUID": "{9AC2B292-4F9C-4433-BB87-4E15E36F5B60}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4201224911",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2071043",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2071043",
+              "@GUID": "{B86F7BBE-6DF6-483A-BFD0-9E664E60ACEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4201224904",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2071044",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2071044",
+              "@GUID": "{E028D082-B1DD-49C6-8A66-2668848756D3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4285113070",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2071095",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2071095",
+              "@GUID": "{482CBDD3-5824-4492-993D-3C35C39DD6A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1776274746",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2081063",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2081063",
+              "@GUID": "{F80E211C-7797-4FCA-8C70-BC00580BB2F2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1944050932",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2081083",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2081083",
+              "@GUID": "{FC38139D-A7A0-479D-AE25-4B145EB32B4B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3856449171",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2081105",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2081105",
+              "@GUID": "{0E35CFC5-EA3E-427D-A614-D706F6A9A58E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3856449168",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2081106",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2081106",
+              "@GUID": "{007DA8F8-EB46-4E74-89D0-FCD8BD1FD3AF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3856449169",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2081107",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2081107",
+              "@GUID": "{B9DBF07E-4277-47EE-A641-146087FC4DFA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3873226752",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2081119",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2081119",
+              "@GUID": "{C5BF75C9-FE2D-43B6-9E05-FF73E7EE4666}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3822894001",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2081121",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2081121",
+              "@GUID": "{C76B744D-89E7-487C-A710-36D2416C8F7B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2267957514",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2101042",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2101042",
+              "@GUID": "{E64B876D-3F33-4FFA-9A14-DB516128BF4B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2200847064",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2101084",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2101084",
+              "@GUID": "{EE332AD4-DE0D-4629-8575-260D6001938B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2018729629",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2112005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2112005",
+              "@GUID": "{24541CA0-D1EA-4694-831F-9CEF80714D19}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2018729630",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2112006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2112006",
+              "@GUID": "{B5E988A9-5AD4-4CBE-8BC0-2ABE5A416051}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2018729616",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2112008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2112008",
+              "@GUID": "{97A43F94-769E-499A-ADE0-4DEBD323657B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2018729617",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2112009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2112009",
+              "@GUID": "{CE1F5E47-E108-4916-A315-187A06CAE886}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2035507211",
+              "@Name": "Play_VO_Character_AITEMP_AIGiselle_MainStory_2112010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\Play_VO_Character_AITEMP_AIGiselle_MainStory_2112010",
+              "@GUID": "{13106447-7ECF-4F49-B2BF-E17FCBA37C41}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2599905810",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021046",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021046\\VO_Character_AITEMP_AIGiselle_MainStory_2021046",
+              "@GUID": "{2436174E-9E2C-4EDA-B047-BD7093490826}"
+            },
+            {
+              "@Id": "2599905811",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021047",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021047\\VO_Character_AITEMP_AIGiselle_MainStory_2021047",
+              "@GUID": "{F7A05866-17C7-4756-943A-81A74FAAE7DE}"
+            },
+            {
+              "@Id": "2599905820",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021048",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021048\\VO_Character_AITEMP_AIGiselle_MainStory_2021048",
+              "@GUID": "{0C42CA0D-3AC9-4D0E-9097-1B4CC1037488}"
+            },
+            {
+              "@Id": "2599905821",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021049",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021049\\VO_Character_AITEMP_AIGiselle_MainStory_2021049",
+              "@GUID": "{C6C2557B-8AB4-4A60-8CCA-79FAFA58A466}"
+            },
+            {
+              "@Id": "2616683399",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021050",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021050\\VO_Character_AITEMP_AIGiselle_MainStory_2021050",
+              "@GUID": "{8C1D366F-CB5A-499E-A3C1-7222B0DBD260}"
+            },
+            {
+              "@Id": "2616683398",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021051",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021051\\VO_Character_AITEMP_AIGiselle_MainStory_2021051",
+              "@GUID": "{A10A6897-9CE2-4E63-87F4-34603C68772C}"
+            },
+            {
+              "@Id": "2616683397",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021052",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021052\\VO_Character_AITEMP_AIGiselle_MainStory_2021052",
+              "@GUID": "{54D9CD08-B082-4FF9-93EF-30A72A2EFDC4}"
+            },
+            {
+              "@Id": "2616683396",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021053",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021053\\VO_Character_AITEMP_AIGiselle_MainStory_2021053",
+              "@GUID": "{C0A9BB36-3AE4-4E0D-A0CF-59ACDEAD6EA2}"
+            },
+            {
+              "@Id": "2616683395",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021054",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021054\\VO_Character_AITEMP_AIGiselle_MainStory_2021054",
+              "@GUID": "{821FD09C-31AE-44E7-971D-07A10E667774}"
+            },
+            {
+              "@Id": "2616683394",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021055",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021055\\VO_Character_AITEMP_AIGiselle_MainStory_2021055",
+              "@GUID": "{986547C4-4259-4EA4-B79C-2468EFBE9221}"
+            },
+            {
+              "@Id": "2616683393",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021056",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021056\\VO_Character_AITEMP_AIGiselle_MainStory_2021056",
+              "@GUID": "{15AE1DB6-0EB0-4EC9-8FCF-E10869681196}"
+            },
+            {
+              "@Id": "2616683392",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021057",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021057\\VO_Character_AITEMP_AIGiselle_MainStory_2021057",
+              "@GUID": "{D98FC9F8-96C8-40C6-A58B-1ADD1EAB471C}"
+            },
+            {
+              "@Id": "2616683406",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021059",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021059\\VO_Character_AITEMP_AIGiselle_MainStory_2021059",
+              "@GUID": "{267F17DD-1B5A-4FA4-AED2-8BA01584F378}"
+            },
+            {
+              "@Id": "2633461112",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021062",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021062\\VO_Character_AITEMP_AIGiselle_MainStory_2021062",
+              "@GUID": "{2E969154-3EA7-4439-8510-9D8EB19ED30E}"
+            },
+            {
+              "@Id": "2633461113",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021063",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021063\\VO_Character_AITEMP_AIGiselle_MainStory_2021063",
+              "@GUID": "{F0D9FE30-B0A7-460D-BC2E-E4BD733E2279}"
+            },
+            {
+              "@Id": "2633461118",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021064",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021064\\VO_Character_AITEMP_AIGiselle_MainStory_2021064",
+              "@GUID": "{08E16F22-E366-4000-915A-6F32CF1D665C}"
+            },
+            {
+              "@Id": "2633461116",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021066",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021066\\VO_Character_AITEMP_AIGiselle_MainStory_2021066",
+              "@GUID": "{5148DFBF-B582-42AA-9907-C276931DFD88}"
+            },
+            {
+              "@Id": "2650238701",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021070",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021070\\VO_Character_AITEMP_AIGiselle_MainStory_2021070",
+              "@GUID": "{E65078E8-AEB1-4173-8C0B-EAF8D4481C17}"
+            },
+            {
+              "@Id": "2650238696",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021075",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021075\\VO_Character_AITEMP_AIGiselle_MainStory_2021075",
+              "@GUID": "{188B6C18-3E04-42E9-972C-75A4BBE5D0F1}"
+            },
+            {
+              "@Id": "2650238693",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021078",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021078\\VO_Character_AITEMP_AIGiselle_MainStory_2021078",
+              "@GUID": "{6457547A-F205-4100-A7F1-82BD68A51864}"
+            },
+            {
+              "@Id": "2650238692",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2021079",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2021079\\VO_Character_AITEMP_AIGiselle_MainStory_2021079",
+              "@GUID": "{0687ADCC-F19A-46D9-9752-888EE384A895}"
+            },
+            {
+              "@Id": "3408670359",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061054",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061054\\VO_Character_AITEMP_AIGiselle_MainStory_2061054",
+              "@GUID": "{D7043401-3431-4B45-850C-37737F27B63F}"
+            },
+            {
+              "@Id": "3408670358",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061055",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061055\\VO_Character_AITEMP_AIGiselle_MainStory_2061055",
+              "@GUID": "{258DDF61-5B73-43C2-A76F-91D45E73E9FF}"
+            },
+            {
+              "@Id": "3408670362",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061059",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061059\\VO_Character_AITEMP_AIGiselle_MainStory_2061059",
+              "@GUID": "{6295FE6A-3F61-4EE1-9CA2-BA4E09986D5E}"
+            },
+            {
+              "@Id": "3425447938",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061064",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061064\\VO_Character_AITEMP_AIGiselle_MainStory_2061064",
+              "@GUID": "{6D617183-8783-4E96-9734-626F117F5E39}"
+            },
+            {
+              "@Id": "3425447936",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061066",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061066\\VO_Character_AITEMP_AIGiselle_MainStory_2061066",
+              "@GUID": "{93BCD2BE-3708-4477-AEE4-BA5E2D7BDE9F}"
+            },
+            {
+              "@Id": "3442225656",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061071",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061071\\VO_Character_AITEMP_AIGiselle_MainStory_2061071",
+              "@GUID": "{68FD5346-5E34-4FD0-8389-139FBB4AA143}"
+            },
+            {
+              "@Id": "3442225659",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061072",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061072\\VO_Character_AITEMP_AIGiselle_MainStory_2061072",
+              "@GUID": "{64940C2B-9980-4D6D-AF62-1FCC1FFF1BF2}"
+            },
+            {
+              "@Id": "3442225663",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061076",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061076\\VO_Character_AITEMP_AIGiselle_MainStory_2061076",
+              "@GUID": "{CCE1DA98-CC05-43EB-8D40-D7C5B424178E}"
+            },
+            {
+              "@Id": "3442225649",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061078",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061078\\VO_Character_AITEMP_AIGiselle_MainStory_2061078",
+              "@GUID": "{B40E2A59-C0CB-48C3-8D36-B199616842C9}"
+            },
+            {
+              "@Id": "3593224133",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061081",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061081\\VO_Character_AITEMP_AIGiselle_MainStory_2061081",
+              "@GUID": "{6AD9280E-4D48-4439-9AE3-96D599E5E942}"
+            },
+            {
+              "@Id": "3593224128",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061084",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061084\\VO_Character_AITEMP_AIGiselle_MainStory_2061084",
+              "@GUID": "{3AB8A1A5-8D55-46EA-87A0-ED2173B97863}"
+            },
+            {
+              "@Id": "3593224129",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061085",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061085\\VO_Character_AITEMP_AIGiselle_MainStory_2061085",
+              "@GUID": "{8B89E8B1-F489-4AE1-A4A5-EB381D1F6396}"
+            },
+            {
+              "@Id": "3593224130",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2061086",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2061086\\VO_Character_AITEMP_AIGiselle_MainStory_2061086",
+              "@GUID": "{24C5D025-5401-4D26-AC48-3A7D3EC04E03}"
+            },
+            {
+              "@Id": "2729122984",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2071023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2071023\\VO_Character_AITEMP_AIGiselle_MainStory_2071023",
+              "@GUID": "{AD02E867-CB1A-4749-88E4-DF319AD2A275}"
+            },
+            {
+              "@Id": "2829788734",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2071043",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2071043\\VO_Character_AITEMP_AIGiselle_MainStory_2071043",
+              "@GUID": "{A742F094-0568-4DE3-9EDE-04552C760579}"
+            },
+            {
+              "@Id": "2829788729",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2071044",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2071044\\VO_Character_AITEMP_AIGiselle_MainStory_2071044",
+              "@GUID": "{C70BF5FF-9C50-4A17-95E2-0F1C38F1944A}"
+            },
+            {
+              "@Id": "2611679651",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2071095",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2071095\\VO_Character_AITEMP_AIGiselle_MainStory_2071095",
+              "@GUID": "{F3E9B1DF-2127-495D-80EC-8A55CF7AB4B0}"
+            },
+            {
+              "@Id": "2525494679",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2081063",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2081063\\VO_Character_AITEMP_AIGiselle_MainStory_2081063",
+              "@GUID": "{11004C7E-BFAB-4955-AC38-2BC759276583}"
+            },
+            {
+              "@Id": "2357718485",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2081083",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2081083\\VO_Character_AITEMP_AIGiselle_MainStory_2081083",
+              "@GUID": "{7330B3D3-A205-48B2-AF2B-F27AE09BA00A}"
+            },
+            {
+              "@Id": "445320242",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2081105",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2081105\\VO_Character_AITEMP_AIGiselle_MainStory_2081105",
+              "@GUID": "{C2A56713-9A77-4949-A7C0-CB4D32C9E388}"
+            },
+            {
+              "@Id": "445320241",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2081106",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2081106\\VO_Character_AITEMP_AIGiselle_MainStory_2081106",
+              "@GUID": "{0B200EFE-7B86-4643-A883-5FD12743FEC9}"
+            },
+            {
+              "@Id": "445320240",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2081107",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2081107\\VO_Character_AITEMP_AIGiselle_MainStory_2081107",
+              "@GUID": "{6F7EB2F2-1169-400C-85A8-483E2685F782}"
+            },
+            {
+              "@Id": "428542541",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2081119",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2081119\\VO_Character_AITEMP_AIGiselle_MainStory_2081119",
+              "@GUID": "{5B1DDDBB-1CD5-4334-ADA0-62822881FB59}"
+            },
+            {
+              "@Id": "478875420",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2081121",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2081121\\VO_Character_AITEMP_AIGiselle_MainStory_2081121",
+              "@GUID": "{6320857D-9EB5-4DBE-B984-CF441C8D8FF6}"
+            },
+            {
+              "@Id": "4193957831",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2101042",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2101042\\VO_Character_AITEMP_AIGiselle_MainStory_2101042",
+              "@GUID": "{E8BED515-7CF2-4F4A-ADC7-7CF21B097BD3}"
+            },
+            {
+              "@Id": "4261068405",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2101084",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2101084\\VO_Character_AITEMP_AIGiselle_MainStory_2101084",
+              "@GUID": "{12830A31-33DA-422A-82BE-E1791D68E6EE}"
+            },
+            {
+              "@Id": "132653008",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2112005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2112005\\VO_Character_AITEMP_AIGiselle_MainStory_2112005",
+              "@GUID": "{2D52623D-5C50-4697-A1D7-7B1318765B95}"
+            },
+            {
+              "@Id": "132653011",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2112006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2112006\\VO_Character_AITEMP_AIGiselle_MainStory_2112006",
+              "@GUID": "{89BE64C0-23D3-4559-9636-CACBEC9E7A09}"
+            },
+            {
+              "@Id": "132653021",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2112008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2112008\\VO_Character_AITEMP_AIGiselle_MainStory_2112008",
+              "@GUID": "{988FB1E2-76E6-48D8-AC24-D84E0F8F673E}"
+            },
+            {
+              "@Id": "132653020",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2112009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2112009\\VO_Character_AITEMP_AIGiselle_MainStory_2112009",
+              "@GUID": "{362EFD17-C42C-49FC-9F77-4FB1341095A2}"
+            },
+            {
+              "@Id": "115875426",
+              "@Name": "VO_Character_AITEMP_AIGiselle_MainStory_2112010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle\\VO_Character_AITEMP_AIGiselle_MainStory_2112010\\VO_Character_AITEMP_AIGiselle_MainStory_2112010",
+              "@GUID": "{0F25B98B-5C54-41DF-B05D-82AC5979AC58}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

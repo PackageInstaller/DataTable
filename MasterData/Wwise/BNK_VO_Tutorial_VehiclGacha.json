@@ -1,0 +1,60 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "186579393",
+        "@GUID": "{C5CCDE15-55F7-4C94-974B-287E1243E2C7}",
+        "@Language": "SFX",
+        "@Hash": "3943006418",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_VehiclGacha\\BNK_VO_Tutorial_VehiclGacha",
+        "ShortName": "BNK_VO_Tutorial_VehiclGacha",
+        "Path": "BNK_VO_Tutorial_VehiclGacha.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "315413970",
+              "@Name": "Play_VO_Tutorial_VehiclGacha_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_VehiclGacha\\Play_VO_Tutorial_VehiclGacha_001_Kyre",
+              "@GUID": "{02C51CBA-747D-47F5-BB5B-4A08AD260ECF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "89626355",
+              "@Name": "Play_VO_Tutorial_VehiclGacha_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_VehiclGacha\\Play_VO_Tutorial_VehiclGacha_002_Kyre",
+              "@GUID": "{818E1C71-A535-475A-8DF9-49211D3EFA18}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "437189313",
+              "@Name": "VO_Tutorial_VehiclGacha_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_VehiclGacha\\VO_Tutorial_VehiclGacha\\VO_Tutorial_VehiclGacha_001_Kyre\\VO_Tutorial_VehiclGacha_001_Kyre",
+              "@GUID": "{8EE2344E-E266-4F90-819F-E6D180A61CF7}"
+            },
+            {
+              "@Id": "2123002148",
+              "@Name": "VO_Tutorial_VehiclGacha_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_VehiclGacha\\VO_Tutorial_VehiclGacha\\VO_Tutorial_VehiclGacha_002_Kyre\\VO_Tutorial_VehiclGacha_002_Kyre",
+              "@GUID": "{4F2371F9-86F2-4A6E-9B7A-000A4325F4DD}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

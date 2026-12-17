@@ -1,0 +1,1960 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 279,
+  "rows": {
+    "Prologue_001_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "我们RIDER有不同的能力。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0101_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_002_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "使用能力需要消耗<TutorialTextSP>能量</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0102_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_003_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "<TutorialTextSP>能量</>充沛的话，就可以释放技能。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0103_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_004_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "游希是擅长<TutorialTextSP>单体攻击</>的RIDER，利用她的特点来作战吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0104_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_005_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "癔兽是由不同的<TutorialTextSP>负面意识能量</>形成的。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0201_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_006_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "RIDER各自拥有克制它们的<TutorialTextSP>意识能量属性</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0202_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_007_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "攻击<TutorialTextSP>弱点</>，就能削减它们的<TutorialTextSP>韧性</>。这就叫<TutorialTextSP>削韧</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0203_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_008_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "试试艾冻冻的技能吧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0204_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_009_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "当韧性被削减到<TutorialTextSP>零</>，癔兽就会进入<TutorialTextSP>破韧状态</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0205_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_010_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "癔兽正在蓄力，此时破韧可以<TutorialTextSP>打断</>它们的行动。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0206_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_011_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "游希的战斗定位是<TutorialTextSP>主攻</>，拥有<TutorialTextSP>较高的输出能力</>。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0301_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_012_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "而我作为<TutorialTextSP>援护</>，承担着保护同伴的职责，也有着<TutorialTextSP>不错</>的<TutorialTextSP>削韧能力</>。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0302_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_013_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "艾冻冻擅长<TutorialTextSP>协击</>，拥有<TutorialTextSP>极强的削韧能力</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0303_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_014_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "请使用艾冻冻的技能<TutorialTextSP>打断</>癔兽行动吧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0304_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_015_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "注意，古代种召唤的癔兽，往往有特殊之处。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0401_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_016_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "若在癔兽「启行」激活前将其击败，<TutorialTextSP>可以对万径之王造成中量伤害</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0402_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_017_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "若「启行」成功激活，<TutorialTextSP>会对己方全体造成大量伤害</>。抓紧机会击败它吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0403_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_018_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "机车引擎已过载，总攻准备就绪。火力全开吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0405_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_019_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "总攻时，我们会额外<TutorialTextSP>获得1张手牌</>，同时<TutorialTextSP>能量回复会变快</>，领航员，请下达指示！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0407_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "PrologueMap_001": {
+      "CharacterID": 101,
+      "DialogueText": "领航员，我知道你心中还有很多疑问……但现在不是解释的时候。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Prologue_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "PrologueMap_002": {
+      "CharacterID": 101,
+      "DialogueText": "癔兽正在逼近，当务之急是摆脱它们，快抓紧我！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Prologue_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "为了对抗癔兽，我们需要更多的队友，领航员，来这边！",
+      "HintText": "点击集结",
+      "VoiceID": "Play_VO_Tutorial_Gacha_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这是灵泊巴士建造者留下的特殊电话，用来在紧急情况下联络RIDER。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这个电话只有领航员才能使用。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "激活电话需要使用寻海古币。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵，来试试联络RIDER吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "此刻你心中的数字，或许就是联络心仪RIDER的号码。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "快来拨通电话，联络RIDER吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_008_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "想要精准地联络到心仪的RIDER，可以点击这里。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_CharaGacha_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_009_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "选择想见的RIDER，达成条件就能^C_100%^与她相遇。马上试试吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_CharaGacha_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_010_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "想要精准地找到中意的机车，可以点击这里。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehiclGacha_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_011_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "选择想要的机车，就能大幅提升它的出现几率。快行动吧!",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_VehiclGacha_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Lobby_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "^C_25^年间究竟发生了什么？点击这里继续体验故事篇章，与RIDER一起踏上冒险旅程。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MainLevel_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Lobby_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "特米纳尔遍布着大大小小的场域。点击这里指挥RIDER进行战斗，净化污染区域。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，交融现象正在逐渐侵蚀特米纳尔的各个区域。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "我们刚刚监测到这片区域出现了癔兽场域，快过去看看！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里的场域浓度过高，先使用巴士上的装置对该区域进行净化吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "呼，这下空气清新多了喵~",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "不要放松警惕！击败场域核心的癔兽，才能将这里彻底清理干净。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "接下来的战斗，就交给你和RIDER们了喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_AreaPurify_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "前路凶险，叫上其他RIDER，和普罗米一起去击败癔兽吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Team_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_008_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "准备就绪，出击！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Team_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_009_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "嗯？前方出现了两个区域。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_AreaLock_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_010_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "先去哪里呢？领航员，你来决定吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_AreaLock_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_011_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵唔，领航员，前面的区域似乎有点不一样。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ShillTraining_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_012_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "看来这次的战斗有一些特殊规则。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ShillTraining_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_013_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "嗯？还有新的目标。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ShillTraining_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_014_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "应该难不倒你吧？出发！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ShillTraining_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_015_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵呜，领航员，出现了强力癔兽！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_CharacterLv_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_016_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "提升RIDER的作战能力，也是领航员的工作之一。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_CharacterLv_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_017_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "一些意识海的特殊材料，可以让RIDER变强。试试看吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_CharacterLv_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_018_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "升级需要的材料还有点库存，来提升一位RIDER的能力吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_CharacterLv_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_019_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵，这里是巴士的机车车库，试试提升机车性能吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleLv_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_020_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "机车升级需要准备相应的材料。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleLv_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_021_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "发现徽记！合适的徽记能大幅提升RIDER的战斗力。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Equip_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_022_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "不同栏位可以装备不同的徽记，这些徽记带来的能力也各不相同。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Equip_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_023_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "合理搭配，激发RIDER的全部潜能吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Equip_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_024_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵，领航员请注意，前方出现特殊空间。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MiniRogue_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_025_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "内部的道路错综复杂，要谨慎选择。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MiniRogue_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_026_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "出发吧，相信你应付得来，领航员！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MiniRogue_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_027_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵 喵 喵，获得机车引擎了！装备它可以大幅提升机车性能。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleEquip_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_028_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "装备之前先充能，才能激发它的真正潜力。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleEquip_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_029_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "充能机会有限，好好选择你想要的能力。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleEquip_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_030_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "引擎已装备，机车性能大幅提升！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehicleEquip_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_031_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "作战特训开放了，我们快去看看吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Training_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_032_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "可以在这里训练RIDER的作战技巧，获得RIDER提升能力的材料。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Training_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_033_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "让我们赶紧去获取材料吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Training_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Area_034_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这块地方利用了一部分意识海投射癔兽的原理，可以投影出和RIDER作战过的癔兽。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Training_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵，检测到了异常的场域波动！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这次波动的核心似乎在特米纳尔学区，我们去调查一下吧，领航员。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "请选择初始的巡查角色。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，快来看看这里发生了什么。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "根据关卡的要求，派出合适的RIDER去解决事件吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵， 领航员，出现了“虫笼”的信号。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "交融战争期间，负面意识聚集处容易诞生首领级癔兽。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "“虫笼”系统正在评估领航员的指挥能力，完成这些目标吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "了解首领的技能特性，才能更好地达成目标。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击这里可以查看另一位首领的信息。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "事不宜迟，赶紧出发吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BossRush_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每位RIDER<TutorialTextSP>只能上场一次</>，请领航员根据首领特性合理分配。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRush_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，巡游活动刚刚开启了，我们一起去看看吧喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "巡游活动有很多个玩法！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里是巡游场域玩法的入口，领航员可以探索全新的主题场域！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里是故事入口，领航员可以看到RIDER们的全新篇章哦。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "巡游任务、都市漫步、限定时光、限定约会等等玩法都在这里等着领航员尝试呢喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "参与任意玩法即可获得活动代币，记得在<TutorialTextSP>巡游礼物</>处及时兑换礼物呀！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员有不熟悉的地方，可以随时前来查看活动规则！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Talent_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "快看！在巡游场域中生效了一个特殊的辅助系统：「思维」！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Thought_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Talent_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在场域探索中，领航员有机会获得思维点数。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Thought_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Talent_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每个思维能力都可以进行激活和升级！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Thought_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Talent_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员可以<TutorialTextSP>随时修改</>思维的搭配哦。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Thought_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_020_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "很好，<TutorialTextSP>破韧状态</>的癔兽会受到<TutorialTextSP>更多伤害</>，持续开火吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0207_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_021_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "当总攻值获取达到上限时，按钮将会亮起，点击即可开启总攻。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0404_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_008_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "先来一起探索巡游场域吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，快看！<TutorialTextSP>通路</>出现了！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Tower_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击这里进入<TutorialTextSP>意识海</>喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Tower_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "标本事件过后，负面意识开始以水柱的形态互相聚集。领航员，点击这里进入<TutorialTextSP>本源支柱</>吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Tower_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "看起来这里能通向意识海的深处，但也许……会有意想不到的危险出现。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Tower_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "所有RIDER都能在这里提供帮助喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Tower_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "已培养的RIDER可以为探索<TutorialTextSP>提供更大的帮助</>！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TowerBuff_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Tower_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击这里进入<TutorialTextSP>意识海</>喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Tower_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BP_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，<TutorialTextSP>世界课题</>已经启封，快去看看吧喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BP_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "BP_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "另外，新一期的《<TutorialTextSP>一隅万花</>》也可以订阅啦，领航员感兴趣的话不要错过喵。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BP_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Nucleon_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "是小队核心！打造小队核心能增强RIDER全队的战斗能力，快来看看喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Nucleon_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "试试激活潜能点，激发出小队核心的不同能力吧喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Nucleon_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当某项能力的潜能点总数达到^C_5^、^C_10^、^C_15^时，似乎有特别的加成哦。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "SPLevel_Book_0201_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "攻击位于方阵侧边的书本，就可以实现纵向交换哦。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date1": {
+      "CharacterID": 0,
+      "DialogueText": "朝夕相伴的每一天，你和普罗米的距离都在逐步靠近。现在——已经可以去约会了。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date2": {
+      "CharacterID": 0,
+      "DialogueText": "点击照相机，前往与她的第一次正式约会吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date3": {
+      "CharacterID": 0,
+      "DialogueText": "今天想带她去哪里呢？选一个你们都想去的地方吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date4": {
+      "CharacterID": 0,
+      "DialogueText": "先试试从【游乐园】开始——亲密等级越高，以后能一起去的地方就越多。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date5": {
+      "CharacterID": 0,
+      "DialogueText": "约会前多了解她一点，会让相处更自然。这里记录着和普罗米约会时的小贴士。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date6": {
+      "CharacterID": 0,
+      "DialogueText": "关于普罗米，还有很多不为人知的故事和偏好。越接近她，就能了解到越多。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date7": {
+      "CharacterID": 0,
+      "DialogueText": "在这里，重温你和普罗米共同度过的每一个甜蜜瞬间。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date8": {
+      "CharacterID": 0,
+      "DialogueText": "朝夕相处的日子里，你会渐渐看见她只对你展露的笑容、羞涩，还有泪水……",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date9": {
+      "CharacterID": 0,
+      "DialogueText": "如果对约会还有什么不确定的地方，点这里即可查看更详细的提示。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Date10": {
+      "CharacterID": 0,
+      "DialogueText": "好了，一切准备就绪——现在就出发，前往和她的第一次约会吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift1": {
+      "CharacterID": 0,
+      "DialogueText": "提升与RIDER的<TutorialTextSP>亲密等级</>，可获得专属的<TutorialTextSP>亲密礼物</>。点击这里看看吧~",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift2": {
+      "CharacterID": 0,
+      "DialogueText": "亲密等级每提升一级，可获得对应的亲密礼物。<TutorialTextSP>部分等级</>需达成<TutorialTextSP>前置条件</>才可升级。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift3": {
+      "CharacterID": 0,
+      "DialogueText": "随着亲密等级提升，RIDER也会获得<TutorialTextSP>额外的属性加成</>！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift4": {
+      "CharacterID": 0,
+      "DialogueText": "在这里能查看你与RIDER的亲密等级。点击此处可查看<TutorialTextSP>亲密度的获取途径</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift5": {
+      "CharacterID": 0,
+      "DialogueText": "点点滴滴的日常，都在悄悄拉近你与RIDER的距离！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift7": {
+      "CharacterID": 0,
+      "DialogueText": "有让她更亲近你的<TutorialTextSP>亲密度礼物</>，也有让她更开心的<TutorialTextSP>心情礼物</>，请用心挑选吧！点击此处可查看<TutorialTextSP>礼物的获取途径</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift6": {
+      "CharacterID": 0,
+      "DialogueText": "将日常攒的礼物送给RIDER，是表达心意最直接的方式！来试试<TutorialTextSP>送礼</>吧~",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift8": {
+      "CharacterID": 0,
+      "DialogueText": "心意总是隐藏在<TutorialTextSP>日常</>中，礼物也是如此！你可以从多种<TutorialTextSP>玩法</>中获得礼物。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Gift9": {
+      "CharacterID": 0,
+      "DialogueText": "在这里选择你想要送出的礼物。如果想快速提升亲密度，别忘了给她赠送礼物哦！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，这里似乎有癔兽活动的痕迹。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Rogue_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "请选择出战的RIDER。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Rogue_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "DateCard1": {
+      "CharacterID": 0,
+      "DialogueText": "提升和RIDER的亲密等级后，获得了新的约会<TutorialTextSP>【灵感】</>！点击进入可查看详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "DateCard2": {
+      "CharacterID": 0,
+      "DialogueText": "与不同RIDER相处可以获得不同<TutorialTextSP>【灵感】</>，让约会更加顺利！比如，找到更符合她心意的回答！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "DateCard3": {
+      "CharacterID": 0,
+      "DialogueText": "点击“使用”，即可携带指定<TutorialTextSP>【灵感】</>进入约会。快来试试吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_00": {
+      "CharacterID": 0,
+      "DialogueText": "在癔兽连战玩法中，需要领航员面对多个有强化能力的癔兽。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_00",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_01": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，帮你收集了情报，请点击癔兽详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_01",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_02": {
+      "CharacterID": 0,
+      "DialogueText": "领航员可以在这里快捷查看癔兽的<TutorialTextSP>强化能力</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_02",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_03": {
+      "CharacterID": 0,
+      "DialogueText": "点击空白处关闭说明。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_03",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_04": {
+      "CharacterID": 0,
+      "DialogueText": "面对强大的癔兽，RIDER们也获得了思维的强化。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_04",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_05": {
+      "CharacterID": 0,
+      "DialogueText": "首次通关后，<TutorialTextSP>每日</>都能获得奖励，不同难度奖励可以<TutorialTextSP>累加</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_05",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_06": {
+      "CharacterID": 0,
+      "DialogueText": "通过关卡后，会获得得分，不同难度的最高分会计入<TutorialTextSP>巡游排行榜</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_06",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_07": {
+      "CharacterID": 0,
+      "DialogueText": "点击按钮查看得分详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_07",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_08": {
+      "CharacterID": 0,
+      "DialogueText": "领航员尽量多完成作战目标获得更高分数。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_08",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_09": {
+      "CharacterID": 0,
+      "DialogueText": "点击按钮关闭得分详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_09",
+      "bAutoGenVoiceID": false
+    },
+    "ContinuousCombat_10": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，快来挑战吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousCombat_10",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "<TutorialTextSP>属性相同</>的癔兽，会被此处的特殊法则消灭。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Erasure_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "癔兽<TutorialTextSP>受到攻击</>时，会根据一定的顺序<TutorialTextSP>改变</>自身<TutorialTextSP>属性</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Erasure_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "快使用技能，统一癔兽<TutorialTextSP>属性</>，消灭它吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Erasure_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "BOOM！RIDER的攻击会引发「侦察箱」爆炸，对相邻的四格造成爆炸伤害。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Boom_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "护盾箱可以抵挡一次攻击或爆炸。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Boom_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "<TutorialTextSP>红色</>「侦察箱」一旦遭遇爆炸，会连锁引爆！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Boom_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "<TutorialTextSP>绿色</>「寄居箱」无法飞行，一旦失去「侦察箱」的支撑就会坠落并引爆。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Boom_0401_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_008_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "常规状态下，我们无法攻击「合一频率」。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRushLevel_Moliere_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_009_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "释放<TutorialTextSP>总攻</>可以使「合一频率」暴露弱点。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_BossRushLevel_Moliere_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_010_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "它的弱点暴露出来了，快上吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_BossRushLevel_Moliere_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_011_Kyre": {
+      "CharacterID": 101,
+      "DialogueText": "很好！视觉共享完成。现在可以给RIDER下令，进入自主作战模式。来试试吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Area_0101_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_012_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "欢迎来到课间休息~本次行动需要让场上所有的「黑尺·暗」<TutorialTextSP>同时进入破韧状态</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_013_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "使用游希的技能让「黑尺·暗」<TutorialTextSP>破韧</>吧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_014_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "「黑尺·暗」在被<TutorialTextSP>破韧</>时会对其它所有「黑尺·暗」<TutorialTextSP>造成^C_1^点削韧</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_015_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "「诫条」会恢复「黑尺·暗」的韧性。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0104_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_016_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "「黑尺·暗」被打醒时失去了一半生命值，<TutorialTextSP>再次</>被打醒将直接<TutorialTextSP>死亡</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0105_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_017_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在，再次使用游希的技能，让所有「黑尺·暗」<TutorialTextSP>同时破韧</>吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0106_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_018_LUCINIA": {
+      "CharacterID": 125,
+      "DialogueText": "要帮忙吗？",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0201_Lucinia",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_019_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "出现了韧性超高的「黑尺·暗」，局面变得复杂了。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_020_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "尝试用鹿希尼亚的技能攻击左边两名「黑尺·暗」吧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0203_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_021_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "哇！破韧「黑尺·暗」的冲击，波及了其它的「黑尺·暗」！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0204_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_022_LUCINIA": {
+      "CharacterID": 125,
+      "DialogueText": "中间的「黑尺·暗」也顺利破韧了。不错的结果。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0205_Lucinia",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_023_Uc": {
+      "CharacterID": 102,
+      "DialogueText": "「黑尺·暗」们又恢复了，交给我吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_School_0206_UC",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_024_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "来复习一下吧，这是癔兽的<TutorialTextSP>弱点属性</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_025_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当<TutorialTextSP>卡蕾多属性</>和癔兽<TutorialTextSP>弱点</>类型一致时，普通攻击和技能都会造成高额的<TutorialTextSP>克制伤害</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_026_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "攻击<TutorialTextSP>弱点</>，<TutorialTextSP>削减</>癔兽的韧性吧喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_027_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "一旦癔兽进入破韧状态，受到的所有伤害都会被放大。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_028_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "处于<TutorialTextSP>破韧</>状态的癔兽不仅会受到更多伤害，还会暂时<TutorialTextSP>失去行动能力</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0302_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_029_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在癔兽<TutorialTextSP>蓄力</>的时候，<TutorialTextSP>破韧</>会<TutorialTextSP>打断</>它的行动。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0303_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_030_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "<TutorialTextSP>总攻</>是RIDER们最强大的必杀技。发动总攻时会直接获得一定的<TutorialTextSP>能量</>，能量上限也会提升。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_031_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在总攻期间，<TutorialTextSP>能量恢复速度</>会持续增加，<TutorialTextSP>手牌</>数量也会提升。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_032_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "<TutorialTextSP>削韧</>时我们会获得<TutorialTextSP>总攻值</>。击杀癔兽时，它剩余韧性值的一半，都会化作我们的总攻值哦！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0501_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_033_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当总攻值达到^C_100^%，就可以发起<TutorialTextSP>总攻</>了喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0502_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_034_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "发起总攻就能获得<TutorialTextSP>少许能量</>，并且在总攻过程中，还会持续<TutorialTextSP>加速获得能量</>！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0601_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_035_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "游希是擅长进攻的Rider，她的技能可以对单体敌人造成高额伤害并对其他敌人造成溅射伤害。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_036_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "游希的天赋可以让其在我方角色使用技能后为自己添加一层【共鸣】。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_037_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每层【共鸣】都会为游希提升攻击力，现在再使用一次游希的技能吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_038_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "【共鸣】的效果在总攻期间会获得加强，同时不再消耗持续时间。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_039_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在完成第一天赋的学习后，在总攻期间【共鸣】的上限还可以额外提升4层。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_040_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在发起一次总攻吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_041_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "游希的绝技在使用时如果有8层【共鸣】，在绝招使用后会消耗8层【共鸣】来使技能立刻回手。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_042_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "来尝试回手一次游希的绝招吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_043_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "游希的专属机车“燥点”根据驾驶者身上的增益效果层数额外提升攻击力，并且在总攻期间翻倍。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_044_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当游希使用时，在绝招回手时会为自己额外添加一层【共鸣】。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_045_Kyre": {
+      "CharacterID": 101,
+      "DialogueText": "干得漂亮！领航员，现在可以打开倍速模式了~",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Area_0201_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_046_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在来积攒总攻值发起一次总攻吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_047_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在发起总攻后，“燥点”会持续对敌方生命值最高的目标发动攻击，直到总攻结束。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_048_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "攻击的属性为热烈属性，伤害则取决于小队中攻击力最高的角色。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_049_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "场域的特殊规则生效了，<TutorialTextSP>只有克制伤害</>才能有效攻击呢喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Zuma_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_050_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "注意，当选中不同弱点的敌方，或伤害未造成克制时，<TutorialTextSP>伤害会失效</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Zuma_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_051_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "使用对应的意识能量属性攻击癔兽吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Zuma_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_052_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "看，「负重梦想」携带了染料，死亡后能将周围的癔兽<TutorialTextSP>染成自身的弱点属性</>呢。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Zuma_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_053_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "使用对应的意识能量属性攻击「负重梦想」吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Zuma_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_054_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "「侦察箱」<TutorialTextSP>【自爆】</>的伤害可以<TutorialTextSP>无视场域规则</>，直接造成伤害。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Zuma_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_055_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "使用对应的意识能量属性攻击「侦察箱」吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Zuma_0302_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_056_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当「O.G.A.S.无人机」位于「O.G.A.S.无人车」<TutorialTextSP>上方</>时，两者会进行<TutorialTextSP>合体</>，然后共同离开。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Box_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_057_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "「O.G.A.S.无人机」会在<TutorialTextSP>周围癔兽死亡</>时移动。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Box_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_058_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在，攻击「<TutorialTextSP>高效回收</>」，让「O.G.A.S.无人机」移动吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Box_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_059_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当场上存在多个「O.G.A.S.无人机」和「O.G.A.S.无人车」时，需要让他们先各自完成合体。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Box_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_060_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "多个「O.G.A.S.无人机」<TutorialTextSP>驶向同一个位置</>时，会由于<TutorialTextSP>阻塞</>而移动失败。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Box_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_061_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在，攻击「<TutorialTextSP>高效回收</>」，让「O.G.A.S.无人机」移动吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Box_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_062_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "世罗是擅长<TutorialTextSP>强化队友</>的RIDER，她的特技成功<TutorialTextSP>克制</>目标时会提供<TutorialTextSP>【努力】</>增益，强化全队的攻击力。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Siro_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_063_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "世罗的绝技是大范围削韧的杀招，同时也能提供<TutorialTextSP>【努力】</>增益。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Siro_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_064_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "获得<TutorialTextSP>【努力】</>后，<TutorialTextSP>任意队友</>的特技或绝技<TutorialTextSP>克制</>目标时，<TutorialTextSP>【努力】</>就能持续叠加。但如果命中<TutorialTextSP>非克制</>目标，<TutorialTextSP>【努力】</>层数将归零。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Siro_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_065_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "世罗的专属机车「四叶草」会为全队提升暴击率，同时在总攻期间，为生命值最高的敌方施加<TutorialTextSP>防御力衰减</>。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Siro_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_066_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "芽早是擅长<TutorialTextSP>援护队友</>的RIDER，她的特技能为生命值最低的队友提供护盾，同时对敌方造成高额削韧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moyashi_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_067_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "芽早的绝技能够为全队提供高额护盾，同时也是大范围削韧的杀招喵。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moyashi_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_068_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "解锁第一天赋后，当任意队友生命值低于^C_50^%时，芽早会获得一张<TutorialTextSP>无能量消耗</>的特技。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moyashi_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_069_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "芽早的专属机车「服侍者十三课」 会在释放护盾时为敌方施加易伤，并且在总攻期间持续为全体友方提供护盾。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moyashi_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_070_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "莫利哀是擅长<TutorialTextSP>施加减益</>的RIDER，她的特技与绝技能提高敌方受到的伤害，增加我方获取的总攻点数。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moliere_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_071_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "莫利哀的绝技可以与其它角色的特技或绝技组成<TutorialTextSP>合体技</>，将选中牌弃入牌库的同时造成二段绝技伤害。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moliere_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_072_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "莫利哀的特技或绝技命中敌方时，会逐步施加<TutorialTextSP>【注视我】</>、<TutorialTextSP>【爱上我】</>状态。其中<TutorialTextSP>【注视我】</>能增加我方获取的总攻点数，<TutorialTextSP>【爱上我】</>会增加敌方受到的伤害。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moliere_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_073_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "莫利哀完成第一天赋的学习后，在施加<TutorialTextSP>【注视我】</>、<TutorialTextSP>【爱上我】</>时，可以继续叠加减益<TutorialTextSP>【忘记我】</>、<TutorialTextSP>【属于我】</>，从而使敌方受到的伤害加剧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moliere_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_074_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "莫利哀的专属机车「莫利小惑星」，会在驾驶者使用特技或绝技克制目标时，为全队提供<TutorialTextSP>攻击力</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moliere_0401_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_075_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "开启总攻后，莫利哀的专属机车「莫利小惑星」会使所有绝技产生<TutorialTextSP>【易伤】</>的效果。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Moliere_0402_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_076_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "米思媞是擅长<TutorialTextSP>破韧输出</>的RIDER，她的特技造成破韧或命中已破韧的目标时，会回到手牌（限1次）。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Mista_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_077_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "米思媞的绝技造成破韧或命中已破韧目标时，会获得一张<TutorialTextSP>【十六分冲击】</>。该卡命中破韧状态的敌方时，会重新回到手牌（最多^C_2^次）。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Mista_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_078_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "她的特技造成破韧或命中已破韧的目标时，会回到手牌（限1次）。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Mista_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_079_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "队友造成破韧时米思媞会获得<TutorialTextSP>【重拍】</>，提高其下一次特技或绝技的伤害。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Mista_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_080_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "米思媞的专属机车「野火」 ，会提高驾驶者特技或绝技的伤害。总攻期间，每当队友造成破韧或命中破韧目标时，叠加<TutorialTextSP>【鼓点】</>，增加全队攻击力。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Mista_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_081_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在<TutorialTextSP>怪物狂潮</>中，我方每达到一定积分，即可获得巡查宝箱。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_MiniRogue_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_082_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "通过击败癔兽的方式来获得积分吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_MiniRogue_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_083_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在<TutorialTextSP>生存挑战</>中，我方每存活一定时间，即可获得巡查宝箱。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_MiniRogue_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_084_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在<TutorialTextSP>不死不休</>中，我方每击杀一次BOSS，即可获得巡查宝箱。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_MiniRogue_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_085_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "优先击杀BOSS吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_MiniRogue_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_086_Kyre": {
+      "CharacterID": 101,
+      "DialogueText": "干得漂亮！领航员，现在可以打开倍速模式了~",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Area_0201_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_087_Kyre": {
+      "CharacterID": 101,
+      "DialogueText": "领航员，在这里查看RIDER的详细信息吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Area_0301_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_088_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "黄色「侦察箱」会将相邻的箱子都染成黄色。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Boom_0501_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_089_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "相邻的黄色「侦察箱」会直接<TutorialTextSP>消除</>！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Boom_0502_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_090_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "发动攻击即可<TutorialTextSP>交换</>书本位置。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Book_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_091_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "哇，相同颜色的书本可以直接<TutorialTextSP>合并</>呢！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Book_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_092_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当书本拥有<TutorialTextSP>两颗星星</>，就可以被对应颜色的书包收纳了喵。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_SPLevel_Book_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "CommoinBattle_093_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "使用对应属性技能攻击癔兽即可削韧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "娜娜是擅长治疗的RIDER，她的特技和绝技都能为自己和队友提供治疗。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "合理使用娜娜的技能，一定能在最艰险的环境中生存下来吧喵。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "娜娜的特技，可以在攻击敌方的同时，治疗自己和生命值最低的一名队友。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "娜娜的绝技可以为全队持续回复生命值。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "而娜娜的天赋，可以在治疗后为目标提供<TutorialTextSP>【暖场】</>效果，提升防御力。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "利用娜娜的能力，坚持到时间结束吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0203_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "娜娜的专属机车「尼科洛的轮象」可以提高驾驶者的治疗量。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_008_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在来发起一次总攻吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0302_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_009_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "总攻期间，我方角色的生命值在减少或增加时，都会获得一次额外的治疗。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0303_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_010_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "如果角色生命值已满，则会改为提升攻击力。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Nana_0304_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_011_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "游希是擅长进攻的RIDER，可以在自己或队友使用技能后，为自己添加<TutorialTextSP>【共鸣】</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_012_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在总攻期间，游希的<TutorialTextSP>【共鸣】</>还会获得强化，并提升上限。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_013_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当<TutorialTextSP>【共鸣】</>达到^C_7^层时，游希可以在使用绝招后消耗^C_8^层的<TutorialTextSP>【共鸣】</>，使绝招回手。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_014_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "游希的所有技能，都会对目标以外的敌方造成溅射伤害。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_015_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在自身使用技能或者队友使用技能后，游希会为自己添加一层<TutorialTextSP>【共鸣】</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_016_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每层<TutorialTextSP>【共鸣】</>都会为游希提升攻击力。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0203_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_017_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "总攻期间，<TutorialTextSP>【共鸣】</>的效果会加强，持续时间也不会减少。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0204_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_018_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在解锁了相关天赋之后，总攻期间<TutorialTextSP>【共鸣】</>的上限最高可以提升至^C_8^层。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0205_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_019_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "游希的专属机车「燥点」根据驾驶者身上的增益效果层数额外提升攻击力，并且在总攻期间翻倍。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_020_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在来发起一次总攻吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0302_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_021_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "总攻期间，「燥点」会持续对生命值最高的敌方发动攻击，直到总攻结束。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0303_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_022_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "「燥点」会进行热烈属性的攻击，伤害则取决于小队中攻击力最高的角色。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_UC_0304_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_023_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "艾冻冻的特长是为全队获取更多的总攻点。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_024_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "艾冻冻的特技会给目标施加<TutorialTextSP>【点燃】</>状态。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_025_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当艾冻冻的绝技攻击处于<TutorialTextSP>【点燃】</>状态的敌方时，便可获得额外的总攻点。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_026_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "艾冻冻的被动技能可以让她获得更多总攻点，并在总攻期间为全队提升攻击力。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_027_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "她的特技会给敌方施加<TutorialTextSP>【点燃】</>状态，造成持续伤害。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_028_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当艾冻冻用绝技攻击处于<TutorialTextSP>【点燃】</>状态的敌方，能获得额外总攻点。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0203_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_029_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "而且在总攻期间，任意队友对处于<TutorialTextSP>【点燃】</>状态的敌方使用技能时，会获得暴击率的提升。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0204_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_030_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "艾冻冻的专属机车是「爆裂零式」。驾驶者对欲念属性的敌方使用技能时，伤害会提高！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_031_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在来发起一次总攻吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0302_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_032_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "总攻期间，任意队友对敌方使用技能时，都会追加一次无属性伤害，伤害取决于驾驶者的攻击力。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_ADD_0303_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_033_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "普罗米是擅长单体攻击的RIDER，可以通过攻击有<TutorialTextSP>【标记】</>的敌方，获得<TutorialTextSP>【慢热选手】</>效果。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0101_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_034_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "<TutorialTextSP>【慢热选手】</>效果可以为普罗米提升攻击力，还能减少绝技的能量消耗。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0102_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_035_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "普罗米会为一名随机敌方生成<TutorialTextSP>【标记】</>。她对有<TutorialTextSP>【标记】</>的敌方使用克制技能时，会获得一层<TutorialTextSP>【慢热选手】</>效果。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0103_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_036_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "目标被克制技能攻击后，<TutorialTextSP>【标记】</>就会消失。一段时间后，会再次随机生成！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0104_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_037_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "普罗米在使用特技时，也会为自己添加一层<TutorialTextSP>【慢热选手】</>效果。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0201_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_038_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每层<TutorialTextSP>【慢热选手】</>都会为普罗米提供攻击加成，并减少1点绝技的能量消耗。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0202_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_039_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在使用绝技之后，<TutorialTextSP>【慢热选手】</>的层数会被清空。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0203_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_040_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "普罗米的专属机车「闪击的华兹华斯」，可以根据驾驶者携带的增益效果层数，额外提升暴击率。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0301_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_041_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "现在来发起一次总攻吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0302_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_042_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "总攻期间，驾驶者的技能伤害会提升！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0303_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_043_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "而且，当其他队友使用技能时，驾驶者有概率将自己牌堆中的技能提至牌堆顶部。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0304_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "TrainLevel_044_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "自身的增益效果层数越多，概率就越大哦！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_TRLevel_Prome_0305_Kyre",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

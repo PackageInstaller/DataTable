@@ -1,0 +1,506 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1723401813",
+        "@GUID": "{5BE5990F-7793-4DB4-B1B0-0FA969C75A7F}",
+        "@Language": "SFX",
+        "@Hash": "3433331696",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang",
+        "ShortName": "SFX_Battle_Character_Yang",
+        "Path": "SFX_Battle_Character_Yang.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1935627194",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_FullAttack",
+              "@GUID": "{7ADA331B-DB6E-44ED-8ECB-59222CD646A9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.810437",
+              "@DurationMax": "9.810437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "483556477",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_FullAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_FullAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1073298753",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_GunFire_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_GunFire_01",
+              "@GUID": "{A3CF75C8-4131-46FF-BE9D-8D1C30EF04D8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.728167",
+              "@DurationMax": "0.736167",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "197408672",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_1_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "507681893",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_1_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1073298754",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_GunFire_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_GunFire_02",
+              "@GUID": "{995836C8-33C8-4397-B5ED-66626678D6CC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.019542",
+              "@DurationMax": "1.14025",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "779368308",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_2_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "800920075",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_2_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1073298755",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_GunFire_03",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_GunFire_03",
+              "@GUID": "{AAA65B4F-E594-4AE0-B725-B961E6A35A4E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.922208",
+              "@DurationMax": "1.207417",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "676630424",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_3_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_3_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "683689701",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_3_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_GunFire_3_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3645167391",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_NormalSkill",
+              "@GUID": "{21681B22-8D1A-4B21-8AAD-30432FF0C4FC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.868104",
+              "@DurationMax": "2.868104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "921984738",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_NormalSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_NormalSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2781515494",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_SpecialAttack",
+              "@GUID": "{E8C6BE9A-F93E-45EB-8AC8-53A4C7302B1E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.88325",
+              "@DurationMax": "3.88325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "866597590",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3302839276",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_UltraSkill",
+              "@GUID": "{DF19E648-4678-4EFF-ABDE-D343C8A1C92A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.213354",
+              "@DurationMax": "8.213354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "324552956",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_UltraSkill.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_UltraSkill_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1956465649",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Long",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Long",
+              "@GUID": "{601E8293-FD39-42D1-905F-E376F82BF4BE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.235291",
+              "@DurationMax": "8.235291",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "972581870",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Long_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3347464423",
+              "@Name": "Play_SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Short",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Cast\\Play_SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Short",
+              "@GUID": "{E7F59A42-B55C-480B-A537-A4F2CC241551}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.037099",
+              "@DurationMax": "7.037099",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "912870757",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Long.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Cast_Yang_UltraSkill_Music_Long_7025982A.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2117436648",
+              "@Name": "Play_SFX_Battle_Character_Foley_Yang_Reload_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Foley\\Play_SFX_Battle_Character_Foley_Yang_Reload_1",
+              "@GUID": "{CB44D8DC-BF19-42B7-8396-2E759FCE4E56}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.180583",
+              "@DurationMax": "3.180583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1072104491",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Foley_Yang_Reload_1.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Foley_Yang_Reload_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2117436651",
+              "@Name": "Play_SFX_Battle_Character_Foley_Yang_Reload_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Foley\\Play_SFX_Battle_Character_Foley_Yang_Reload_2",
+              "@GUID": "{28E767B1-FF23-4EDB-BCDC-138C3A32D323}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.098604",
+              "@DurationMax": "4.098604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "459446636",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Foley_Yang_Reload_2.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Foley_Yang_Reload_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "4234075006",
+              "@Name": "Play_SFX_Battle_Character_Hit_Yang_FullAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Hit\\Play_SFX_Battle_Character_Hit_Yang_FullAttack",
+              "@GUID": "{9C1EB7D0-503E-4179-ADD6-FA7CC1FF8083}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "2298495113",
+              "@Name": "Play_SFX_Battle_Character_Hit_Yang_GunFire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Hit\\Play_SFX_Battle_Character_Hit_Yang_GunFire",
+              "@GUID": "{DAA16E42-D9E5-48E2-AB12-BAF9F93156A8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.309917",
+              "@DurationMax": "2.01625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "71564105",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_2_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_2_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "551253601",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_3_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_3_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "800616854",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_1_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_1_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "829283170",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_2_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_2_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "888249412",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_3_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_3_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "970732924",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_1_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_GunFire_1_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "1710938891",
+              "@Name": "Play_SFX_Battle_Character_Hit_Yang_NormalSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Hit\\Play_SFX_Battle_Character_Hit_Yang_NormalSkill",
+              "@GUID": "{730F766C-2619-4D90-A0E3-B0B5B388238D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.675521",
+              "@DurationMax": "2.675521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "269207822",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_NormalSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_NormalSkill_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "793849522",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_NormalSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_NormalSkill_01_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "822605442",
+              "@Name": "Play_SFX_Battle_Character_Hit_Yang_SpecialAttack",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Hit\\Play_SFX_Battle_Character_Hit_Yang_SpecialAttack",
+              "@GUID": "{40FA1B2C-FA66-4444-8986-00D318ED445B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.393417",
+              "@DurationMax": "1.393417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "841747487",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_SpecialAttack.wav",
+                  "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_SpecialAttack_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            },
+            {
+              "@Id": "3151021272",
+              "@Name": "Play_SFX_Battle_Character_Hit_Yang_UltraSkill",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Character\\SFX_Battle_Character_Yang\\Hit\\Play_SFX_Battle_Character_Hit_Yang_UltraSkill",
+              "@GUID": "{EBBD4146-BD36-4EEC-807F-E81CE99C2C48}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.104187",
+              "@DurationMax": "2.116979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "296552620",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_UltraSkill_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_UltraSkill_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "875474050",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_UltraSkill_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Character\\Yang\\SFX_Battle_Character_Hit_Yang_UltraSkill_02_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "808513086",
+                  "@Name": "SFX_Battle_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+                  "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1136229671",
+              "@Name": "SFX_Battle_Slowmotion",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Slowmotion",
+              "@GUID": "{DDD334E0-E154-43F8-85A2-2E68E4EBB6BA}"
+            },
+            {
+              "@Id": "2035457160",
+              "@Name": "ListenerCone",
+              "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+              "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+            },
+            {
+              "@Id": "2759236667",
+              "@Name": "SFX_Battle_3D",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_3D",
+              "@GUID": "{AB582CAB-650C-4222-ACCD-DEFF5614277D}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

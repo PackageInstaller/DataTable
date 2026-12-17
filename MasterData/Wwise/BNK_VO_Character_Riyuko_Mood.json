@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2093041008",
+        "@GUID": "{3334B2F9-94AD-4144-9D4B-20DAE0C77666}",
+        "@Language": "SFX",
+        "@Hash": "3938296743",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\BNK_VO_Character_Riyuko_Mood",
+        "ShortName": "BNK_VO_Character_Riyuko_Mood",
+        "Path": "BNK_VO_Character_Riyuko_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2803274789",
+              "@Name": "Play_VO_Character_Riyuko_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_But",
+              "@GUID": "{32A40E05-0847-42E1-A2D8-C5957253DE82}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2736164448",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Bye",
+              "@GUID": "{66A4C624-ECDF-40CE-B30F-3D4166132622}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2201007188",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Comfort",
+              "@GUID": "{68A9F0FB-6BB8-4132-81AA-10A7A9E34B9C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2467972630",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Cuz",
+              "@GUID": "{314B8B3E-E39C-489E-AAA0-615091AB265E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2409928275",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Echo",
+              "@GUID": "{FC3846DE-4168-4858-9AE4-CC3F781C2CB0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4033796687",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Guess",
+              "@GUID": "{4282F55F-38EE-4AFB-B723-EC3C2ADEBBFA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3448349308",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Hello_A",
+              "@GUID": "{EF8AC324-E78D-4C2C-8048-EB524E988DFE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3448349311",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Hello_B",
+              "@GUID": "{D77CDD55-9EF0-4C03-80B7-21FCE73E12E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "366200621",
+              "@Name": "Play_VO_Character_Riyuko_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_HowAbout",
+              "@GUID": "{EE0D9ED4-1AC2-496D-B625-D03F826FB519}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1357711061",
+              "@Name": "Play_VO_Character_Riyuko_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_LookThis_A",
+              "@GUID": "{9EF27EA2-0F9E-4730-ABE8-3F5E7ADD3017}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1357711062",
+              "@Name": "Play_VO_Character_Riyuko_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_LookThis_B",
+              "@GUID": "{8C19BC29-47DE-4138-8EB9-981F6C8E3497}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1524251616",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Nani_A",
+              "@GUID": "{BEB41136-B572-470C-9590-428594A2F1A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1524251619",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Nani_B",
+              "@GUID": "{5AE3CD09-3214-41ED-84E9-1F4D90D06F73}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1282231133",
+              "@Name": "Play_VO_Character_Riyuko_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_No",
+              "@GUID": "{C6D02620-0804-491C-B360-0881D6F940C0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2903352080",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Now",
+              "@GUID": "{DB022957-C4E8-4FF2-8E49-2B46BD73EB35}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1299008686",
+              "@Name": "Play_VO_Character_Riyuko_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_OK",
+              "@GUID": "{7523A566-9438-46EC-A2A2-D47726DA6574}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2722322736",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Past_A",
+              "@GUID": "{2D5BB893-D5B8-4E3C-A731-2ADFD63FB446}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2722322739",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Past_B",
+              "@GUID": "{49D3CFB1-4C6A-4655-85E4-3FEEF0AE4BEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1634561070",
+              "@Name": "Play_VO_Character_Riyuko_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_So",
+              "@GUID": "{928CA858-C759-4991-9373-9A9E727B65C1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1791670294",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Soga",
+              "@GUID": "{F6FC9BEB-BBE1-4C9B-BCC9-4170A0B45BC7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1164880206",
+              "@Name": "Play_VO_Character_Riyuko_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_What",
+              "@GUID": "{53476891-08D8-4B33-A6D8-5FD0FECCFD3F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2267627105",
+              "@Name": "Play_VO_Character_Riyuko_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\Play_VO_Character_Riyuko_Mood_Yes",
+              "@GUID": "{EFDD72FF-4FE2-4C07-9BDB-A8E3AEA870CF}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3802593210",
+              "@Name": "VO_Character_Riyuko_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_But\\VO_Character_Riyuko_Mood_But",
+              "@GUID": "{F4BFB883-F347-433F-B487-D5FC1AF3355A}"
+            },
+            {
+              "@Id": "3735482855",
+              "@Name": "VO_Character_Riyuko_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Bye\\VO_Character_Riyuko_Mood_Bye",
+              "@GUID": "{2DBCC800-3AF3-4CEB-8A42-09F3B69C3DE5}"
+            },
+            {
+              "@Id": "1356186871",
+              "@Name": "VO_Character_Riyuko_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Comfort\\VO_Character_Riyuko_Mood_Comfort",
+              "@GUID": "{D4EBD123-6D8A-495D-B3A7-E2AE87B51237}"
+            },
+            {
+              "@Id": "3735335569",
+              "@Name": "VO_Character_Riyuko_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Cuz\\VO_Character_Riyuko_Mood_Cuz",
+              "@GUID": "{A3E6F1C4-0F18-4091-AF9F-0B4B79D2945A}"
+            },
+            {
+              "@Id": "792960170",
+              "@Name": "VO_Character_Riyuko_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Echo\\VO_Character_Riyuko_Mood_Echo",
+              "@GUID": "{129A39C0-D66D-4BD9-A1D0-1D064FA28EA2}"
+            },
+            {
+              "@Id": "3396767092",
+              "@Name": "VO_Character_Riyuko_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Guess\\VO_Character_Riyuko_Mood_Guess",
+              "@GUID": "{992346A8-20BD-44B3-9A6C-89FA61A15A75}"
+            },
+            {
+              "@Id": "1293486903",
+              "@Name": "VO_Character_Riyuko_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Hello_A\\VO_Character_Riyuko_Mood_Hello_A",
+              "@GUID": "{6085A683-C40C-4581-A225-54A120D3030C}"
+            },
+            {
+              "@Id": "1293486900",
+              "@Name": "VO_Character_Riyuko_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Hello_B\\VO_Character_Riyuko_Mood_Hello_B",
+              "@GUID": "{54ED0B1E-D954-4A7C-B0D4-AD8851FC73DD}"
+            },
+            {
+              "@Id": "2284206192",
+              "@Name": "VO_Character_Riyuko_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_HowAbout\\VO_Character_Riyuko_Mood_HowAbout",
+              "@GUID": "{3A26E5F8-0C94-4346-8B6F-2172CC208C0A}"
+            },
+            {
+              "@Id": "2571078980",
+              "@Name": "VO_Character_Riyuko_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_LookThis_A\\VO_Character_Riyuko_Mood_LookThis_A",
+              "@GUID": "{C83C629D-9881-4653-AB30-95AD1407E6F3}"
+            },
+            {
+              "@Id": "2571078983",
+              "@Name": "VO_Character_Riyuko_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_LookThis_B\\VO_Character_Riyuko_Mood_LookThis_B",
+              "@GUID": "{F226A51B-5F59-4037-A1C1-7CAD14EDDAF0}"
+            },
+            {
+              "@Id": "557320253",
+              "@Name": "VO_Character_Riyuko_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Nani_A\\VO_Character_Riyuko_Mood_Nani_A",
+              "@GUID": "{42EC2F87-CF0A-48CA-A233-DFFED49638C3}"
+            },
+            {
+              "@Id": "557320254",
+              "@Name": "VO_Character_Riyuko_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Nani_B\\VO_Character_Riyuko_Mood_Nani_B",
+              "@GUID": "{FDE15CA8-D585-422E-92D7-B5EEEBB20D0B}"
+            },
+            {
+              "@Id": "1081264244",
+              "@Name": "VO_Character_Riyuko_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_No\\VO_Character_Riyuko_Mood_No",
+              "@GUID": "{B08F58DD-AD36-4F70-9EBC-2411782AB320}"
+            },
+            {
+              "@Id": "3903950571",
+              "@Name": "VO_Character_Riyuko_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Now\\VO_Character_Riyuko_Mood_Now",
+              "@GUID": "{D053D28B-79AD-4956-8C14-3C181B1FE912}"
+            },
+            {
+              "@Id": "1064486627",
+              "@Name": "VO_Character_Riyuko_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_OK\\VO_Character_Riyuko_Mood_OK",
+              "@GUID": "{A2C25AEC-F2D7-43B5-A413-2ACBF2F316DC}"
+            },
+            {
+              "@Id": "1208718669",
+              "@Name": "VO_Character_Riyuko_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Past_A\\VO_Character_Riyuko_Mood_Past_A",
+              "@GUID": "{D2C60F63-C2A7-4FA3-8D8F-1DB230735E85}"
+            },
+            {
+              "@Id": "1208718670",
+              "@Name": "VO_Character_Riyuko_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Past_B\\VO_Character_Riyuko_Mood_Past_B",
+              "@GUID": "{66AED23F-D337-449B-8C2C-A0BCA9440CCB}"
+            },
+            {
+              "@Id": "728934243",
+              "@Name": "VO_Character_Riyuko_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_So\\VO_Character_Riyuko_Mood_So",
+              "@GUID": "{AB21C1A8-CF37-4F84-AA63-6D63C86F2F8B}"
+            },
+            {
+              "@Id": "1536273275",
+              "@Name": "VO_Character_Riyuko_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Soga\\VO_Character_Riyuko_Mood_Soga",
+              "@GUID": "{C5CFD547-439C-488D-BEF7-7E37CA6F043D}"
+            },
+            {
+              "@Id": "2699255599",
+              "@Name": "VO_Character_Riyuko_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_What\\VO_Character_Riyuko_Mood_What",
+              "@GUID": "{08586D2A-C2E6-471C-801C-BA7434AAE80E}"
+            },
+            {
+              "@Id": "3533018382",
+              "@Name": "VO_Character_Riyuko_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood\\VO_Character_Riyuko_Mood_Yes\\VO_Character_Riyuko_Mood_Yes",
+              "@GUID": "{01FD4BD6-99AA-466C-AFC8-78160C7CD8BA}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 41,
+  "rows": {
+    "MonthlyEvent_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，巡游活动刚刚开启了，我们一起去看看吧喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivityLobby_00": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，巡游活动有很多玩法，让本喵来告诉你吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里是巡游场域玩法的入口，领航员可以探索全新的主题场域！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里是故事入口，领航员可以看到RIDER们的全新篇章哦。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "巡游任务、都市漫步、限定时光、限定约会等等玩法都在这里等着领航员尝试呢喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "参与任意玩法即可获得活动代币，记得在<TutorialTextSP>巡游礼物</>处及时兑换礼物呀！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员有不熟悉的地方，可以随时前来查看活动规则！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyEvent_008_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "先来一起探索巡游场域吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Talent_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "快看！在巡游场域中生效了一个特殊的辅助系统：「思维」！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Thought_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Talent_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在场域探索中，领航员有机会获得思维点数。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Thought_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Talent_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "每个思维能力都可以进行激活和升级！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Thought_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Talent_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员可以<TutorialTextSP>随时修改</>思维的搭配哦。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Thought_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_EnterLobby_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，巡游活动解锁了，快来看一下喵！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_IntroAll_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "巡游活动里有很多玩法，先让本喵来给你讲讲吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_IntroHome_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里可以体验巡游活动的故事，净化巡游场域，还可以通过扭蛋机拿到巡游礼物。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_SwitchEncounter_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在巡游活动中，领航员还会与RIDER一起体验特别的邂逅玩法。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_IntroEncounter_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "快来和RIDER一起，进行一场特殊的巡游邂逅吧喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_SwitchTask_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "先来看看有哪些巡游任务吧。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_IntroTask_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "完成这些巡游任务，就可以拿到里程券，去扭蛋机那里兑换丰厚的奖品喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_SwitchHome_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "结束之后，可以从这里返回活动首页。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_EnterArea_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当务之急，我们先去处理一下巡游场域！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyEvent_009_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_IntroArea_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，巡游场域和我们平时见到的普通场域不太一样。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyArea_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_IntroAreaStages_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "巡游场域分成了多个轮次。只有到了解锁时间，处理完了上一轮的事件，才能进入下一轮。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyArea_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_SelectBlock_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "总之，先出发解决眼前的事件吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyArea_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_OpenTalent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "不愧是领航员！拿到思维点，可以用来进行思维强化。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyAbility_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ChooseTalentNode_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里能看到思维效果。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyAbility_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ActivateTalentNode_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击激活，这个思维就可以生效啦。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyAbility_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_IntroTalentOverview_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "已经<TutorialTextSP>激活</>的思维效果，还可以<TutorialTextSP>升级</>，，在这里可以看到所有生效的思维效果。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyAbility_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_CloseTalent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "准备就绪，回到巡游场域继续探索吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_MonthlyAbility_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_EnterContinuousCombat_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里的【癔兽连战】，都跟平时的场域不同，看来得好好探索一番了。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_IntroAll_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在癔兽连战玩法中，需要领航员面对多个有强化能力的癔兽。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_OpenDetails_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，帮你收集了情报，请点击癔兽详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_IntroDetails_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员可以在这里快捷查看癔兽的<TutorialTextSP>强化能力</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_CloseDetails_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击空白处关闭说明。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_IntroTalent_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "面对强大的癔兽，RIDER们也获得了思维的强化。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_IntroRewards_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "首次通关后，<TutorialTextSP>每日</>都能获得奖励，不同难度奖励可以<TutorialTextSP>累加</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_IntroRanking_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "通过关卡后，会获得得分，不同难度的最高分会计入<TutorialTextSP>巡游排行榜</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_OpenScoreDetails_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击按钮查看得分详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_IntroScoreDetails_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员尽量多完成作战目标获得更高分数。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_009_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_CloseScoreDetails_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击按钮关闭得分详情。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_010_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "MonthlyActivity_ContinuousCombat_Start_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，快来挑战吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_ContinuousComba_011_Kyre",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

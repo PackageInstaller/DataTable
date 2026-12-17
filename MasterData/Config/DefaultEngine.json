@@ -1,0 +1,457 @@
+{
+  "/Script/SMG.PackagingSettings": {
+    "bCopyExtrasToStagingDirectory": "false"
+  },
+  "/Script/EngineSettings.GameMapsSettings": {
+    "GameDefaultMap": "/Game/SMG/Maps/SMG_ResourceUpdate.SMG_ResourceUpdate",
+    "GameInstanceClass": "/Script/SMG.SMGGameInstance",
+    "EditorStartupMap": "/Game/SMG/Maps/GameEntry.GameEntry"
+  },
+  "/Script/HardwareTargeting.HardwareTargetingSettings": {
+    "TargetedHardwareClass": "Desktop",
+    "AppliedTargetedHardwareClass": "Desktop",
+    "DefaultGraphicsPerformance": "Maximum",
+    "AppliedDefaultGraphicsPerformance": "Maximum"
+  },
+  "/Script/Engine.Engine": {
+    "+ActiveGameNameRedirects": "(OldGameName=\"/Script/TP_Blank\",NewGameName=\"/Script/SMG\")",
+    "+ActiveClassRedirects": "(OldClassName=\"TP_BlankGameModeBase\",NewClassName=\"SMGGameModeBase\")",
+    "AssetManagerClassName": "/Script/SMG.SMGAssetManager",
+    "GameSingletonClassName": "/Script/Engine.Actor",
+    "WorldSettingsClassName": "/Script/SMG.SMGWorldSettings",
+    "NearClipPlane": "1.000000"
+  },
+  "DevOptions.Shaders": {
+    "NeedsShaderStableKeys": "True",
+    "bNeedsShaderStableKeys": "True"
+  },
+  "/Script/Engine.LocalPlayer": {
+    "AspectRatioAxisConstraint": "AspectRatio_MaintainXFOV"
+  },
+  "/Script/AndroidRuntimeSettings.AndroidRuntimeSettings": {
+    "bDisableVerifyOBBOnStartUp": "True",
+    "Orientation": "Landscape",
+    "bPackageDataInsideApk": "False",
+    "bBuildForES31": "True",
+    "bSupportsVulkan": "False",
+    "StoreVersion": "1541379",
+    "VersionDisplayName": "1.21057.101.0",
+    "bBuildForArm64": "True",
+    "bBuildForArmV7": "False",
+    "MaxAspectRatio": "2.400000",
+    "bSupportsVulkanSM5": "False",
+    "bAllowLargeOBBFiles": "True",
+    "bUseExternalFilesDir": "True",
+    "bPublicLogFiles": "True",
+    "ApplicationDisplayName": "KaleidoRIDER",
+    "DepthBufferPreference": "Bits32",
+    "bSupportSizeChanges": "True",
+    "bUseDisplayCutout": "True",
+    "PackageName": "com.fizzglee.rider",
+    "TargetSDKVersion": "36",
+    "MinSDKVersion": "24",
+    "bEnableBundle": "True",
+    "+ExtraManifestNodeTags": "xmlns:tools=\"http://schemas.android.com/tools\"",
+    "KeyStore": "rider.keystore",
+    "KeyAlias": "rider",
+    "bAndroidOpenGLSupportsBackbufferSampling": "True",
+    "bShowLaunchImage": "False",
+    "bAllowResizing": "False",
+    "bAllowIMU": "True",
+    "SDKAPILevelOverride": "android-36",
+    "bAllowForegroundService": "True",
+    "+ExtraPermissions": "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+    "bRestoreNotificationsOnReboot": "True",
+    "bEnableAdditonalLaunchActivity": "True",
+    "bBuildWithHiddenSymbolVisibility": "True",
+    "KeyStorePassword": "smg!@34%^"
+  },
+  "/Script/OpenHarmonyRuntimeSettings.OpenHarmonyRuntimeSettings": {
+    "Orientation": "auto_rotation_landscape",
+    "bBuildForES31": "True",
+    "bSupportsVulkan": "False",
+    "StoreVersion": "1",
+    "VersionDisplayName": "1.21057.101.0",
+    "bBuildForArm64": "True",
+    "bBuildForArmV7": "False",
+    "MaxAspectRatio": "2.400000",
+    "bSupportsVulkanSM5": "False",
+    "bUseExternalFilesDir": "True",
+    "bPublicLogFiles": "True",
+    "ApplicationDisplayName": "KaleidoRIDER",
+    "DepthBufferPreference": "Bits32",
+    "bSupportSizeChanges": "True",
+    "bUseDisplayCutout": "True",
+    "PackageName": "com.fizzglee.rider",
+    "bEnableBundle": "False",
+    "bAndroidOpenGLSupportsBackbufferSampling": "True",
+    "bShowLaunchImage": "False",
+    "bAllowResizing": "False",
+    "bAllowIMU": "True",
+    "bAllowForegroundService": "True",
+    "bRestoreNotificationsOnReboot": "True",
+    "bEnableAdditonalLaunchActivity": "False",
+    "KeyAlias": "\"tencent\"",
+    "CertPath": "tencent_txjsj_release.cer",
+    "StorePassword": "Tencent2024",
+    "Profile": "com.tencent.rider.hw.publish.p7b",
+    "StoreFile": "tencent.p12",
+    "VersionCode": "1541379",
+    "KeyPassword": "Tencent2024",
+    "bSkipSigning": "True"
+  },
+  "CoreRedirects": {
+    "+ClassRedirects": "(OldName=\"/Script/SMG.SMGTutorialTrigger_CustomEvent\",NewName=\"/Script/SMG.SMGTutorialTrigger_NoParamCustomEvent\")",
+    "+PropertyRedirects": "(OldName=\"MaterialExpression.bFullPrecison\",NewName=\"MaterialExpression.bFullPrecision\")",
+    "+StructRedirects": "(OldName=\"/Script/NyanNyanEditor.FaceSDFGenKeyframe\",NewName=\"/Script/NyanNyanEd.FaceSDFGenKeyframe\")",
+    "+FunctionRedirects": "(OldName=\"/Script/SMG.SMGLevelEventManager.ExecuteEventAction\",NewName=\"/Script/SMG.SMGLevelEventProcessor.ExecuteAction\")",
+    "+PackageRedirects": "(OldName=\"/Script/YnnkVoiceLipsync\",NewName=\"/Script/MaidLipsync\")",
+    "+EnumRedirects": "(OldName=\"/Script/SMG.ESMGBattleLevelSequenceGroupType\",NewName=\"/Script/SMG.ESMGLevelSequenceGroupType\")"
+  },
+  "/Script/Engine.RendererSettings": {
+    "r.D3D11.UseAllowTearing": "0",
+    "r.GBufferFormat": "1",
+    "r.Mobile.SceneColorFormat": "2",
+    "r.Mobile.ShadingPath": "0",
+    "r.Mobile.AntiAliasing": "3",
+    "r.MobileMSAA": "4",
+    "r.SMG.AAMethod": "4",
+    "r.SMG.EnableAARouting": "1",
+    "r.Mobile.MotionBlurHalfRes": "0",
+    "Slate.MemorylessDepthStencil": "1",
+    "FX.AllowGPUParticles": "0",
+    "r.Mobile.EnableNoPrecomputedLightingCSMShader": "True",
+    "CKRRampLUT": "/Game/SMG/Art/LookDev/RenderConfig/CA_SMG_Rampings.CA_SMG_Rampings",
+    "MatcapTextureArray": "/Game/SMG/Art/LookDev/RenderConfig/TA_SMG_Matcaps.TA_SMG_Matcaps",
+    "r.Mobile.EnableMovableSpotlights": "True",
+    "r.Mobile.DisableVertexFog": "False",
+    "r.Mobile.AmbientOcclusion": "False",
+    "r.DefaultFeature.MotionBlur": "False",
+    "r.TemporalAA.Upsampling": "True",
+    "r.Mobile.SupportsGen4TAA": "False",
+    "r.MobileHDR": "True",
+    "r.PostProcessAAQuality": "3",
+    "r.TemporalAA.R11G11B10History": "0",
+    "r.Mobile.SupportGPUScene": "0",
+    "r.SkinCache.CompileShaders": "False",
+    "r.ReflectionCaptureResolution": "128",
+    "r.Mobile.Forward.EnableClusteredReflections": "True",
+    "r.BasePassOutputsVelocity": "1",
+    "r.Shadow.UseCSMCache": "0",
+    "r.Mobile.AllowDistanceFieldShadows": "True",
+    "r.Mobile.EnableMovableSpotlightsShadow": "False",
+    "r.Mobile.UseLightStencilCulling": "False",
+    "r.Mobile.ReflectionCaptureCompression": "True",
+    "r.ForceMobileTAA": "1",
+    "r.TemporalAA.HistoryFormat": "1",
+    "r.Mobile.ShadowWriteDynamicMask": "1",
+    "r.Mobile.SeparateTranslucencyScreenPercentage": "50",
+    "r.DefaultFeature.AutoExposure": "False",
+    "r.DefaultFeature.AutoExposure.Method": "2",
+    "r.DefaultFeature.AutoExposure.Bias": "0.000000",
+    "r.Mobile.UseSceneColorCopyPass": "0",
+    "r.IndirectLightingCache": "0",
+    "r.SupportPointLightWholeSceneShadows": "True",
+    "r.SupportLowQualityLightmaps": "True",
+    "r.Mobile.EnableStaticAndCSMShadowReceivers": "True",
+    "r.AllowStaticLighting": "True",
+    "r.HighlightFactor": "0.5",
+    "r.HighlightSaturation": "0.5",
+    "r.FidelityFX.FSR.Enabled": "0",
+    "r.FidelityFX.FSR.Debug.ForcePS": "1",
+    "r.Qualcomm.SGSR.Enabled": "0",
+    "r.Qualcomm.SGSR.HalfPrecision": "1",
+    "r.FSR.RCAS.Enabled": "0",
+    "r.ForwardShading": "False",
+    "r.Shadow.CSM.MaxMobileCascades": "3",
+    "r.ProgramBinaryCache.RestartAndroidAfterPrecompile": "0",
+    "r.SeparateTonemapper": "1",
+    "r.ShaderPipelineCache.BackGroundCompileForSecondTime": "0",
+    "r.ShaderPipelineCache.PreCompileMask": "0",
+    "r.GlobalShadowSkeletalMeshLODBias": "2",
+    "r.ForceLODShadow": "2",
+    "r.AllowGlobalClipPlane": "False",
+    "r.OpenGL.IgnoreLinkFailure": "1",
+    "r.Mobile.DisableSceneCaptureRuntime": "0",
+    "r.SupportSkyAtmosphere": "0",
+    "r.SkyAtmosphere": "0",
+    "r.PostProcessing.PropagateAlpha": "3",
+    "r.PostProcessing.SMGGaussianBlur.HalfRes": "0",
+    "r.SMGBasePass.SeparateBlendMasked": "1",
+    "r.SMG.RenderVelocityControl": "1",
+    "r.Mobile.DistortionHighPrecision": "1",
+    "r.SMG.TAA.AntiFlicker": "0",
+    "bShowNiagaraSupportHighlight": "True"
+  },
+  "/Script/Engine.PhysicsSettings": {
+    "PhysicErrorCorrection": "(PingExtrapolation=0.100000,PingLimit=100.000000,ErrorPerLinearDifference=1.000000,ErrorPerAngularDifference=1.000000,MaxRestoredStateError=1.000000,MaxLinearHardSnapDistance=400.000000,PositionLerp=0.000000,AngleLerp=0.400000,LinearVelocityCoefficient=100.000000,AngularVelocityCoefficient=10.000000,ErrorAccumulationSeconds=0.500000,ErrorAccumulationDistanceSq=15.000000,ErrorAccumulationSimilarity=100.000000)",
+    "DefaultDegreesOfFreedom": "Full3D",
+    "bSuppressFaceRemapTable": "False",
+    "bSupportUVFromHitResults": "False",
+    "bDisableActiveActors": "False",
+    "bDisableKinematicStaticPairs": "False",
+    "bDisableKinematicKinematicPairs": "False",
+    "bDisableCCD": "False",
+    "bEnableEnhancedDeterminism": "False",
+    "AnimPhysicsMinDeltaTime": "0.000000",
+    "bSimulateAnimPhysicsAfterReset": "False",
+    "MaxPhysicsDeltaTime": "0.033333",
+    "bSubstepping": "False",
+    "bSubsteppingAsync": "False",
+    "MaxSubstepDeltaTime": "0.016667",
+    "MaxSubsteps": "6",
+    "SyncSceneSmoothingFactor": "0.000000",
+    "InitialAverageFrameRate": "0.016667",
+    "PhysXTreeRebuildRate": "10",
+    "+PhysicalSurfaces": "(Type=SurfaceType5,Name=\"EnemyRetaliate\")",
+    "DefaultBroadphaseSettings": "(bUseMBPOnClient=False,bUseMBPOnServer=False,bUseMBPOuterBounds=False,MBPBounds=(Min=(X=0.000000,Y=0.000000,Z=0.000000),Max=(X=0.000000,Y=0.000000,Z=0.000000),IsValid=0),MBPOuterBounds=(Min=(X=0.000000,Y=0.000000,Z=0.000000),Max=(X=0.000000,Y=0.000000,Z=0.000000),IsValid=0),MBPNumSubdivs=2)",
+    "MinDeltaVelocityForHitEvents": "0.000000",
+    "ChaosSettings": "(DefaultThreadingModel=TaskGraph,DedicatedThreadTickMode=VariableCappedWithTarget,DedicatedThreadBufferMode=Double)"
+  },
+  "/Script/Engine.CollisionProfile": {
+    "-Profiles": "(Name=\"UI\",CollisionEnabled=QueryOnly,ObjectTypeName=\"WorldDynamic\",CustomResponses=((Channel=\"WorldStatic\",Response=ECR_Overlap),(Channel=\"Pawn\",Response=ECR_Overlap),(Channel=\"Visibility\",Response=ECR_Block),(Channel=\"WorldDynamic\",Response=ECR_Overlap),(Channel=\"Camera\",Response=ECR_Overlap),(Channel=\"PhysicsBody\",Response=ECR_Overlap),(Channel=\"Vehicle\",Response=ECR_Overlap),(Channel=\"Destructible\",Response=ECR_Overlap)),HelpMessage=\"WorldStatic object that overlaps all actors by default. All new custom channels will use its own default response. \",bCanModify=False)",
+    "+Profiles": "(Name=\"DefaultPlayer\",CollisionEnabled=QueryAndPhysics,bCanModify=True,ObjectTypeName=\"Pawn\",CustomResponses=((Channel=\"Camera\",Response=ECR_Ignore),(Channel=\"EnemyDamage\")),HelpMessage=\"Needs description\")",
+    "+DefaultChannelResponses": "(Channel=ECC_GameTraceChannel4,DefaultResponse=ECR_Ignore,bTraceType=True,bStaticObject=False,Name=\"EnemyDamage\")",
+    "+EditProfiles": "(Name=\"OverlapAllDynamic\",CustomResponses=((Channel=\"PlayerDamage\",Response=ECR_Ignore),(Channel=\"EnemyDamage\",Response=ECR_Ignore)))",
+    "-ProfileRedirects": "(OldName=\"InvisibleActor\",NewName=\"InvisibleWallDynamic\")",
+    "+ProfileRedirects": "(OldName=\"InvisibleActor\",NewName=\"InvisibleWallDynamic\")",
+    "-CollisionChannelRedirects": "(OldName=\"PawnMovement\",NewName=\"Pawn\")",
+    "+CollisionChannelRedirects": "(OldName=\"Damage\",NewName=\"PlayerDamage\")"
+  },
+  "/Script/Engine.UserInterfaceSettings": {
+    "UIScaleRule": "Custom",
+    "CustomScalingRuleClass": "/Game/SMG/Core/HUD/BP_DPIScalingRule.BP_DPIScalingRule_C",
+    "DesignScreenSize": "(X=2340,Y=1080)",
+    "RenderFocusRule": "Never"
+  },
+  "/Script/LuminRuntimeSettings.LuminRuntimeSettings": {
+    "IconModelPath": "(Path=\"\")",
+    "IconPortalPath": "(Path=\"\")",
+    "VulkanValidationLayerLibs": "(Path=\"\")"
+  },
+  "/Script/WindowsTargetPlatform.WindowsTargetSettings": {
+    "Compiler": "Default",
+    "+TargetedRHIs": "PCD3D_ES31",
+    "DefaultGraphicsRHI": "DefaultGraphicsRHI_Default",
+    "MinimumOSVersion": "MSOS_Vista",
+    "AudioSampleRate": "48000",
+    "AudioCallbackBufferFrameSize": "1024",
+    "AudioNumBuffersToEnqueue": "1",
+    "AudioMaxChannels": "0",
+    "AudioNumSourceWorkers": "4",
+    "SpatializationPlugin": "",
+    "ReverbPlugin": "",
+    "OcclusionPlugin": "",
+    "CompressionOverrides": "(bOverrideCompressionTimes=False,DurationThreshold=5.000000,MaxNumRandomBranches=0,SoundCueQualityIndex=0)",
+    "bUseAudioStreamCaching": "False",
+    "CacheSizeKB": "0",
+    "MaxChunkSizeOverrideKB": "0",
+    "bResampleForDevice": "False",
+    "MaxSampleRate": "0.000000",
+    "HighSampleRate": "0.000000",
+    "MedSampleRate": "0.000000",
+    "LowSampleRate": "0.000000",
+    "MinSampleRate": "0.000000",
+    "CompressionQualityModifier": "0.000000",
+    "AutoStreamingThreshold": "0.000000",
+    "SoundCueCookQualityIndex": "-1",
+    "bCookHighQualityLightmaps": "false",
+    "bCookLowQualityLightmaps": "true"
+  },
+  "/Script/IOSRuntimeSettings.IOSRuntimeSettings": {
+    "BundleDisplayName": "KaleidoRIDER",
+    "BundleName": "KaleidoRIDER",
+    "BundleIdentifier": "com.fizzglee.rider",
+    "MobileProvision": "2eb2860c-5b44-423e-b816-d39be7ebde6a.mobileprovision",
+    "SigningCertificate": "Apple Distribution: Tao Wang (59HUZ8GCLX)",
+    "VersionInfo": "1.21057.101",
+    "bSupportsPortraitOrientation": "False",
+    "bSupportsLandscapeLeftOrientation": "True",
+    "bSupportsLandscapeRightOrientation": "True",
+    "bEnableRemoteNotificationsSupport": "True",
+    "bEnableSignInWithAppleSupport": "True",
+    "bSupportsAssociatedDomains": "True",
+    "FrameRateLock": "PUFRL_60",
+    "bShipForBitcode": "False",
+    "bCookPVRTCTextures": "False",
+    "bCookASTCTextures": "True",
+    "bProjectSupportsMRTs": "False",
+    "PreferredLandscapeOrientation": "LandscapeLeft",
+    "AdditionalPlistData": "<key>GCloud</key>  <dict> <key>GameId</key> <string>925012801</string> <key>GameKey</key> <string>a33311d939cb1324ac5fa9d6e2c5f3fa</string>  </dict> <key>NSMicrophoneUsageDescription</key>  <string>Apply microphone permission</string>  <key>TDM</key> <dict> <key>Test</key> <false/> <key>AppChannel</key>  <string>AppStore</string>  <key>AppId</key>  <string>925012801</string> </dict>  <key>LSApplicationQueriesSchemes</key> <array> <string>weixin</string>  <string>wechat</string>  <string>mqq</string>  <string>mqqapi</string>  <string>mqqwpa</string>  <string>mqqbrowser</string>  <string>mttbrowser</string>  <string>mqqOpensdkSSoLogin</string>  <string>mqqopensdkapiV2</string>  <string>mqqopensdkapiV3</string>  <string>mqqopensdkapiV4</string>  <string>wtloginmqq2</string>  <string>mqzone</string>  <string>mqzoneopensdk</string>  <string>mqzoneopensdkapi</string>  <string>mqzoneopensdkapi19</string>  <string>mqzoneopensdkapiV2</string>  <string>mqqapiwallet</string>  <string>mqqopensdkfriend</string>  <string>mqqopensdkdataline</string>  <string>mqqgamebindinggroup</string>  <string>mqqopensdkgrouptribeshare</string>  <string>tencentapi.qq.reqContent</string>  <string>tencentapi.qzone.reqContent</string>  <string>fb-messenger-api</string>  <string>fbshareextension</string>  <string>fbauth2</string>  <string>fb-messenger-share-api</string>  <string>fbapi</string> </array> <key>NSAppTransportSecurity</key> <dict> <key>NSAllowsArbitraryLoads</key> <true/></dict><key>FacebookAppID</key><string>1272122370589632</string><key>FacebookClientToken</key><string>f26fa12a5f95f6839589c72b86df43bf</string><key>FacebookDisplayName</key><string>SMG</string><key>NSAppleIDUsageDescription</key><string>This app uses Sign in with Apple to create a user account</string><key>NSMotionUsageDescription</key><string>Used to display your daily steps on the home screen widget</string>",
+    "bSupportsITunesFileSharing": "True",
+    "bSupportsFilesApp": "True",
+    "bGeneratedSYMFile": "True",
+    "bEnableBackgroundDownload": "True",
+    "MinimumiOSVersion": "IOS_15",
+    "bUseSceneBasedLifecycle": "True",
+    "IdleTimerEnablePeriod": "0.0",
+    "bEnableIdleTimer": "False",
+    "bFileSharingEnabled": "True",
+    "MaxShaderLanguageVersion": "4",
+    "bUseIntegratedKeyboard": "False",
+    "+AssociatedDomains": "applinks:kaleidorider.com"
+  },
+  "/Script/Engine.GarbageCollectionSettings": {
+    "gc.MaxObjectsNotConsideredByGC": "1",
+    "gc.SizeOfPermanentObjectPool": "0",
+    "gc.MinGCClusterSize": "5",
+    "gc.ActorClusteringEnabled": "True",
+    "gc.MaxObjectsInEditor": "102400000"
+  },
+  "CrashReportClient": {
+    "bSendLogFile": "false"
+  },
+  "MemReportCommands": {
+    "+Cmd": "\"ListSpawnedActors\""
+  },
+  "MemReportFullCommands": {
+    "+Cmd": "\"obj list class=NiagaraEmitter -COUNTSORT\""
+  },
+  "EnumRemap": {
+    "TEXTUREGROUP_Project01.DisplayName": "Monster",
+    "TEXTUREGROUP_Project02.DisplayName": "MonsterNormal",
+    "TEXTUREGROUP_Project03.DisplayName": "MonsterSpecular",
+    "TEXTUREGROUP_Project04.DisplayName": "Boss",
+    "TEXTUREGROUP_Project05.DisplayName": "BossNormal",
+    "TEXTUREGROUP_Project06.DisplayName": "BossSpecular",
+    "TEXTUREGROUP_Project07.DisplayName": "SmallObject",
+    "TEXTUREGROUP_Project08.DisplayName": "SmallObjectNormalMap",
+    "TEXTUREGROUP_Project09.DisplayName": "RoadMap",
+    "TEXTUREGROUP_Project10.DisplayName": "MiniBackground",
+    "TEXTUREGROUP_Project11.DisplayName": "CharacterIllustration",
+    "TEXTUREGROUP_Project14.DisplayName": "Other",
+    "TEXTUREGROUP_Project15.DisplayName": "UIScaleBackground"
+  },
+  "/Script/YnnkVoiceLipsync.YnnkLipsyncSettings": {
+    "Language": "jp",
+    "ModelPath": "\"{plugin}/Resources/vosk-model-small-ja-0.22\"",
+    "TranscriptionDictionaryPath": "\"{plugin}/Resources/transcription.cn\"",
+    "PackagedDataDirectory": "Resources/",
+    "CustomVisemeBinding": "()",
+    "bStretchCurves": "True",
+    "CurvesSofteningPower": "0.150000",
+    "CurvesSmoothing": "0.000000",
+    "bGeneratePhonemesData": "False",
+    "SampleRate": "16000",
+    "AnimationSettings": "(AnimationTargets=((YV_Ah, (Targets=(\"LS_Aa\"))),(YV_BMP, (Targets=(\"LS_BMP\"))),(YV_ChShZh, (Targets=(\"LS_SH\"))),(YV_Ee, (Targets=(\"LS_Eh\"))),(YV_FV, (Targets=(\"LS_VF\"))),(YV_Ih, (Targets=(\"LS_Ih\"))),(YV_KG, (Targets=(\"LS_G\"))),(YV_N, (Targets=(\"LS_N\"))),(YV_Oh, (Targets=(\"LS_O\"))),(YV_R, (Targets=(\"LS_R\"))),(YV_DSTL, (Targets=(\"LS_DST\"))),(YV_WU, (Targets=(\"LS_Uw\")))),TimeOffset=0.000000,Intensity=1.000000,bCreateSoundNotify=False,bBakeCurves=False,BakeSampleRate=60.000000,bNormalizeCurves=True,bUseWeightedTangents=True,bFlattenTangents=True,TangentWeightMultiplier_Value=1.200000,TangentWeightMultiplier_Zero=0.900000)",
+    "LanguageModelMap": "((\"jp\", \"{plugin}/Resources/vosk-model-small-ja-0.22\"),(\"cn\", \"{plugin}/Resources/vosk-model-small-cn-0.22\"),(\"en\", \"{plugin}/Resources/vosk-model-small-en-us-0.15\"))"
+  },
+  "/Script/UnrealEd.CookerSettings": {
+    "DefaultASTCQualityBySize": "3",
+    "cook.ASTCTextureCompressor": "1",
+    "cook.AllowASTCHDRProfile": "False"
+  },
+  "/Script/Engine.StreamingSettings": {
+    "s.AsyncLoadingThreadEnabled": "True"
+  },
+  "DerivedDataBackendGraph": {
+    "Shared": "(Type=FileSystem, ReadOnly=false, Clean=false, Flush=false, DeleteUnused=false, UnusedFileAge=60, FoldersToClean=10, MaxFileChecksPerSec=1, ConsiderSlowAt=70, PromptIfMissing=false, Path=Y:\\, EnvPathOverride=UE-SharedDataCachePath, EditorOverrideSetting=SharedDerivedDataCache)"
+  },
+  "ForwardShadingQuality_SF_METAL ShaderPlatformQualitySettings": {
+    "QualityOverrides[0]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Low, MaterialQuality=Low)",
+    "QualityOverrides[1]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=1, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=High, MaterialQuality=High)",
+    "QualityOverrides[2]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Medium, MaterialQuality=Medium)",
+    "QualityOverrides[3]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=2, bDisableClusterReflection=False, bDisableLocalLight=False, SkylightBlendQuality=High, MaterialQuality=Epic)"
+  },
+  "ForwardShadingQuality_SF_VULKAN_ES31_ANDROID ShaderPlatformQualitySettings": {
+    "QualityOverrides[0]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Low, MaterialQuality=Low)",
+    "QualityOverrides[1]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=1, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=High, MaterialQuality=High)",
+    "QualityOverrides[2]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Medium, MaterialQuality=Medium)",
+    "QualityOverrides[3]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=2, bDisableClusterReflection=False, bDisableLocalLight=False, SkylightBlendQuality=High, MaterialQuality=Epic)"
+  },
+  "ForwardShadingQuality_SF_VULKAN_ES31 ShaderPlatformQualitySettings": {
+    "QualityOverrides[0]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Low, MaterialQuality=Low)",
+    "QualityOverrides[1]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=1, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=High, MaterialQuality=High)",
+    "QualityOverrides[2]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Medium, MaterialQuality=Medium)",
+    "QualityOverrides[3]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=2, bDisableClusterReflection=False, bDisableLocalLight=False, SkylightBlendQuality=High, MaterialQuality=Epic)"
+  },
+  "ForwardShadingQuality_GLSL_ES3_1_ANDROID ShaderPlatformQualitySettings": {
+    "QualityOverrides[0]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Low, MaterialQuality=Low)",
+    "QualityOverrides[1]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=1, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=High, MaterialQuality=High)",
+    "QualityOverrides[2]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Medium, MaterialQuality=Medium)",
+    "QualityOverrides[3]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=2, bDisableClusterReflection=False, bDisableLocalLight=False, SkylightBlendQuality=High, MaterialQuality=Epic)"
+  },
+  "ForwardShadingQuality_PCD3D_SM5 ShaderPlatformQualitySettings": {
+    "QualityOverrides[0]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Low, MaterialQuality=Low)",
+    "QualityOverrides[1]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=2, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=High, MaterialQuality=High)",
+    "QualityOverrides[2]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=1, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Medium, MaterialQuality=Medium)",
+    "QualityOverrides[3]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=3, bDisableClusterReflection=False, bDisableLocalLight=False, SkylightBlendQuality=High, MaterialQuality=Epic)"
+  },
+  "ForwardShadingQuality_GLSL_ES3_1_OPENHARMONY ShaderPlatformQualitySettings": {
+    "QualityOverrides[0]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Low, MaterialQuality=Low)",
+    "QualityOverrides[1]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=1, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=High, MaterialQuality=High)",
+    "QualityOverrides[2]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Medium, MaterialQuality=Medium)",
+    "QualityOverrides[3]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=2, bDisableClusterReflection=False, bDisableLocalLight=False, SkylightBlendQuality=High, MaterialQuality=Epic)"
+  },
+  "ForwardShadingQuality_SF_VULKAN_ES31_OPENHARMONY ShaderPlatformQualitySettings": {
+    "QualityOverrides[0]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Low, MaterialQuality=Low)",
+    "QualityOverrides[1]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=1, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=High, MaterialQuality=High)",
+    "QualityOverrides[2]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Medium, MaterialQuality=Medium)",
+    "QualityOverrides[3]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=2, bDisableClusterReflection=False, bDisableLocalLight=False, SkylightBlendQuality=High, MaterialQuality=Epic)"
+  },
+  "ForwardShadingQuality_PCD3D_ES31 ShaderPlatformQualitySettings": {
+    "QualityOverrides[0]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=0, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Low, MaterialQuality=Low)",
+    "QualityOverrides[1]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=2, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=High, MaterialQuality=High)",
+    "QualityOverrides[2]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=True,  bDisableMaterialNormalCalculation=True,  MobileShadowQuality=1, bDisableClusterReflection=True,  bDisableLocalLight=True, SkylightBlendQuality=Medium, MaterialQuality=Medium)",
+    "QualityOverrides[3]": "(bDiscardQualityDuringCook=False, bEnableOverride=1, bForceFullyRough=False,  bForceNonMetal=False, bForceDisableLMDirectionality=False, bForceLQReflections=False, bForceDisablePreintegratedGF=False, bDisableMaterialNormalCalculation=False, MobileShadowQuality=3, bDisableClusterReflection=False, bDisableLocalLight=False, SkylightBlendQuality=High, MaterialQuality=Epic)"
+  },
+  "LogFiles": {
+    "LogTimes": "Local"
+  },
+  "/Script/Slate.SlateSettings": {
+    "bExplicitCanvasChildZOrder": "False"
+  },
+  "StaticMeshLODSettings": {
+    "LevelArchitecture": "(NumLODs=4,MaxNumStreamedLODs=0,bSupportLODStreaming=0,LightMapResolution=32,LODPercentTriangles=50,PixelError=12,SilhouetteImportance=4,Name=LOCTEXT(\"LevelArchitectureLOD\",\"Level Architecture\"))",
+    "SmallProp": "(NumLODs=4,MaxNumStreamedLODs=0,bSupportLODStreaming=0,LODPercentTriangles=50,PixelError=10,Name=LOCTEXT(\"SmallPropLOD\",\"Small Prop\"))",
+    "LargeProp": "(NumLODs=4,MaxNumStreamedLODs=0,bSupportLODStreaming=0,LODPercentTriangles=50,PixelError=10,Name=LOCTEXT(\"LargePropLOD\",\"Large Prop\"))",
+    "Deco": "(NumLODs=4,MaxNumStreamedLODs=0,bSupportLODStreaming=0,LODPercentTriangles=50,PixelError=10,Name=LOCTEXT(\"DecoLOD\",\"Deco\"))",
+    "Vista": "(NumLODs=1,MaxNumStreamedLODs=0,bSupportLODStreaming=0,Name=LOCTEXT(\"VistaLOD\",\"Vista\"))",
+    "Foliage": "(NumLODs=1,MaxNumStreamedLODs=0,bSupportLODStreaming=0,Name=LOCTEXT(\"FoliageLOD\",\"Foliage\"))",
+    "HighDetail": "(NumLODs=6,MaxNumStreamedLODs=0,bSupportLODStreaming=0,LODPercentTriangles=50,PixelError=6,Name=LOCTEXT(\"HighDetailLOD\",\"High Detail\"))"
+  },
+  "Core.Log": {
+    "LogAkAudio": "Warning",
+    "LogWwiseHints": "Warning",
+    "LogLongPackageNames": "Log",
+    "LogSMGAssetRegistry": "Warning"
+  },
+  "ConsoleVariables": {
+    "Slate.Font.AsyncLazyLoad": "1",
+    "Slate.MaxFontAtlasPagesBeforeFlush": "2",
+    "fx.NiagaraAllowRuntimeScalabilityChanges": "1",
+    "Log.Obfuscate.Enable": "true",
+    "r.Camera.GlobalAspectRatioOverride": "0",
+    "r.Camera.GlobalConstrainAspectRatio": "1",
+    "r.SMG.CustomNodeCodeFile": "1"
+  },
+  "/Script/INTLSDK.Settings": {
+    "bEnableConfigIniEncryption": "true"
+  },
+  "SlateRenderer": {
+    "GrayscaleFontAtlasSize": "2048"
+  },
+  "/Script/GooglePADEditor.GooglePADRuntimeSettings": {
+    "bOnlyDistribution": "True",
+    "bEnablePlugin": "True",
+    "bOnlyShipping": "True"
+  },
+  "UEProfileReportUploader": {
+    "bEnabled": "true",
+    "ServerHost": "memreport.woa.com",
+    "ServerPort": "8000",
+    "UploaderName": "MyDevice",
+    "bUseAI": "true",
+    "AIModel": "timiai-gpt4.1",
+    "UploadTimeout": "300.0",
+    "PollInterval": "5.0",
+    "MaxPollRetries": "60"
+  },
+  "/Script/PythonScriptPlugin.PythonScriptPluginSettings": {
+    "+AdditionalPaths": "(Path=\"../../../../SMG/External/Tools/SMG_TATools\")",
+    "bRemoteExecution": "True"
+  },
+  "SystemSettings": {
+    "r.Material.SimulateFP16OnPC": "0"
+  }
+}

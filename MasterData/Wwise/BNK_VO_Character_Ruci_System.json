@@ -1,0 +1,1035 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4178016406",
+        "@GUID": "{728C3F52-CE13-4C3A-8CFB-74B24D437C7E}",
+        "@Language": "SFX",
+        "@Hash": "985339541",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\BNK_VO_Character_Ruci_System",
+        "ShortName": "BNK_VO_Character_Ruci_System",
+        "Path": "BNK_VO_Character_Ruci_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "984443044",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Change_01",
+              "@GUID": "{60CC0D2D-EA2B-44C9-BA64-222210A606E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "625378104",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Change_01_1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Change_01_1",
+              "@GUID": "{A4FE43FD-3555-45E1-A8F7-A19A4B3B89E6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "625378107",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Change_01_2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Change_01_2",
+              "@GUID": "{5AD90177-3C7B-46A2-84F0-7C94F2D056DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "984443047",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Change_02",
+              "@GUID": "{DF10218B-7D9B-41E0-899C-4EE641785FA0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "625819391",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Change_02_1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Change_02_1",
+              "@GUID": "{C55C5240-55B9-4BFC-A0A2-1654AC30C775}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "625819388",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Change_02_2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Change_02_2",
+              "@GUID": "{C2A48501-4F54-4E63-AB03-1A3070045741}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "984443046",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Change_03",
+              "@GUID": "{3E6FC145-A880-40D1-A610-16CEEC8AC818}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3117205453",
+              "@Name": "Play_VO_Character_Ruci_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_CoreActive_001",
+              "@GUID": "{562A77B1-4E52-46ED-8D11-C7D494A535E1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2353698389",
+              "@Name": "Play_VO_Character_Ruci_System_Character_get_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_get_B",
+              "@GUID": "{C66F86F9-8095-4FC0-B4E3-96B039AF31AA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "441579006",
+              "@Name": "Play_VO_Character_Ruci_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_get_B_Post",
+              "@GUID": "{54CF0523-5603-4344-A222-09A4FC53C3D4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3924842451",
+              "@Name": "Play_VO_Character_Ruci_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_get_B_Pre",
+              "@GUID": "{EA667C92-F223-44D6-AF4C-7833F93ADAD5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4256694800",
+              "@Name": "Play_VO_Character_Ruci_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_RisingStar_001",
+              "@GUID": "{3A6BDE76-A284-47B5-9878-A04F57ADE99D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3510276810",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Select_001",
+              "@GUID": "{27EED09B-8452-4252-A673-330D3AF7541A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4107733548",
+              "@Name": "Play_VO_Character_Ruci_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_UltimateUp_001",
+              "@GUID": "{62241F20-BFF6-4934-B90E-9EB66760214C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3061053250",
+              "@Name": "Play_VO_Character_Ruci_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Character_Upgrade_001",
+              "@GUID": "{7E3AF19B-C4C3-4FDB-98E6-9C68E92F1DB3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3976914763",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Gift_001",
+              "@GUID": "{AD87C737-A4F5-45F1-B4CC-444975BDFD88}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3976914760",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Gift_002",
+              "@GUID": "{AF95BE97-631F-47B7-8B1B-FC899477281E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3976914761",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Gift_003",
+              "@GUID": "{02877E9C-89C9-449C-A3BD-B077E4143F6D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2479232763",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_011",
+              "@GUID": "{7099629B-0C57-4D24-9CF0-DE073DA14AA7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2479232760",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_012",
+              "@GUID": "{BD1CCC7A-8838-4EFF-AC58-6E749DB238B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2479232761",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_013",
+              "@GUID": "{2F677BB7-4445-4852-8F22-26224AD47B5C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2462455046",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_021",
+              "@GUID": "{EA78D189-FA62-426B-8142-9390D97BDE5C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2462455045",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_022",
+              "@GUID": "{86820421-5559-4F93-BAD0-98966B121315}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2462455044",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_023",
+              "@GUID": "{A16E9687-B492-41A6-9BE4-11D381693019}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2445677461",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_031",
+              "@GUID": "{2158BCE3-5045-447A-9F23-23637D7F110C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2445677462",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_032",
+              "@GUID": "{633CCF2C-5CA9-4A92-AFDD-663AA3872BF8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2445677463",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Greet_033",
+              "@GUID": "{AF95BE14-BBEF-474D-9D49-5B26B2AB644B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1195532256",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_011",
+              "@GUID": "{57F8C14F-09B5-4B08-96CA-B42F2F7DC8B4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1195532259",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_012",
+              "@GUID": "{99F12CC6-F86A-4205-9E91-6ACAF924D58F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1195532258",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_013",
+              "@GUID": "{D7EB536F-96E7-4DA7-8A06-E246FC084D14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1145199401",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_021",
+              "@GUID": "{2636D0D3-5A35-441E-83D9-1F50A06ED641}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1145199402",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_022",
+              "@GUID": "{D378812A-84AC-4E4C-9AF1-1170C69BFD39}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1145199403",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_023",
+              "@GUID": "{AB16372B-6E6F-4402-89EA-496E9581DB22}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1161976986",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_031",
+              "@GUID": "{6F907F06-9359-4623-963F-46F00A3CF172}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1161976985",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_032",
+              "@GUID": "{3EFA0D1C-651F-4C01-98BF-9A4FF1A91770}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1161976984",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_Interact_033",
+              "@GUID": "{609779C1-1F2B-46D0-9437-2F833840ECE3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2016314156",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_RankUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_RankUp_001",
+              "@GUID": "{4F9A8DE3-3A16-4998-940E-254E17FC464F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2016314159",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_RankUp_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_RankUp_002",
+              "@GUID": "{B047D85B-5FF1-4F7C-B91C-7B3C711F2A47}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2016314158",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_RankUp_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_RankUp_003",
+              "@GUID": "{628B2252-9434-4A12-BC47-644381E9671E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1800836521",
+              "@Name": "Play_VO_Character_Ruci_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Favor_RiderGift_001",
+              "@GUID": "{3280033E-B515-4AC8-93EE-1A470F0E3115}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "444644526",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Begin_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Begin_001",
+              "@GUID": "{AC4876B5-9AEF-463E-B244-0DB4C6EFFFC9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "444644525",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Begin_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Begin_002",
+              "@GUID": "{6547F028-F9AA-4D43-B863-E2A702CD471F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "444644524",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Begin_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Begin_003",
+              "@GUID": "{032150D5-1784-4E5E-BAA5-B99C09BDC363}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "378726698",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_End_001",
+              "@GUID": "{8DA90A0D-C289-4FC9-8163-660482CC5DC0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "378726697",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_End_002",
+              "@GUID": "{34B761E7-CB54-48E1-9D72-BAC9FC681C22}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "378726696",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_End_003",
+              "@GUID": "{5667A2DB-8BC6-4152-B053-98F3820FE56B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2482084566",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_001_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_001_001",
+              "@GUID": "{5E1CD410-1FFF-44D9-BE97-4AEB676272AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2482084565",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_001_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_001_002",
+              "@GUID": "{42C5D63D-008F-4D17-A5D3-8CA9E077E3F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1276103561",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_002_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_002_001",
+              "@GUID": "{DDA2B425-925A-424E-874C-13ACA63E4ECB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1276103562",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_002_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_002_002",
+              "@GUID": "{D2E180E7-617A-4EC1-AB69-F16526EA2647}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1830903436",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{58FEB32B-D59D-48C6-903D-60479C372682}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177441",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{7C00AB6A-B942-4B37-A735-6FD76DFF9471}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177442",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{3518EA78-EF0E-4097-81AD-517F982806C6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177443",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{CDB43EE0-47FF-4E1F-84A9-D3C250828216}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177444",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_004",
+              "@GUID": "{0A0D7384-5CF8-4A27-A9E4-00E418D3C172}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177445",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_005",
+              "@GUID": "{F4294CAE-E4B0-4C0D-BCDA-759086EEF1FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177446",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_006",
+              "@GUID": "{21327662-F3D1-4CCF-A3E3-2C2BDA4C9D76}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177447",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_007",
+              "@GUID": "{732DE6DD-F0BF-4EBE-9D11-CC75709FD6E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177448",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_008",
+              "@GUID": "{9B60D8B7-613B-43D6-84FC-E8AA09D57BB3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2560177449",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter02_009",
+              "@GUID": "{123B817F-4624-4302-B158-03F79DEDB687}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640066064",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{06CA873A-A7BE-4C0E-A3DD-8A117306DE68}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640066067",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{7CB726CD-44A7-4716-8C69-CC5C830406C4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640066066",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{58A04DA6-ED26-4B9D-BD52-D87877B5A1E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640066069",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_004",
+              "@GUID": "{9ECDA9D2-3AE1-48F3-B276-57F620CED72F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640066068",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_005",
+              "@GUID": "{31A54E37-7D32-429E-A321-A174D2FD9FF5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640066071",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_006",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_006",
+              "@GUID": "{B07880CB-C23E-4D6E-9D43-E8D63FC4D26E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640066070",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_007",
+              "@GUID": "{5B09D5DC-F48A-4E15-A41C-F148E450B0E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3640066073",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_008",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Comp_Inter03_008",
+              "@GUID": "{85E6651E-8A0C-4F89-B56E-4FCB14653B5C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "7129695",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Inter02_001",
+              "@GUID": "{5B908512-0170-4929-AC85-0C7CB76FDDE7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "7129692",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Inter02_002",
+              "@GUID": "{582E749F-675C-49C1-AFDE-0925DEE3675A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "7129693",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Inter02_003",
+              "@GUID": "{FBA3C988-9747-41C2-BD4F-199E1ABD8E90}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2222645541",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Inter04_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Inter04_001",
+              "@GUID": "{64B08E10-CD66-4BC5-AD2E-3BCC92DA1793}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2222645542",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Inter04_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Inter04_002",
+              "@GUID": "{CCBC2F8A-7118-4312-827D-D0F0876FCFF3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2222645543",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Inter04_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Inter04_003",
+              "@GUID": "{F6130690-7BD1-46D1-8449-DA959477542E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1442596652",
+              "@Name": "Play_VO_Character_Ruci_System_Lobby_Login",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_Lobby_Login",
+              "@GUID": "{11BBE814-2D94-47D5-AD2A-08DC77C245B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3233253516",
+              "@Name": "Play_VO_Character_Ruci_System_PrePare_Stage",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_PrePare_Stage",
+              "@GUID": "{8E9BEED6-A52A-4EBB-91CD-FCA50A163EA1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "465805321",
+              "@Name": "Play_VO_Character_Ruci_System_PrePare_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Ruci_System\\Play_VO_Character_Ruci_System_PrePare_Team",
+              "@GUID": "{A0724B71-4E7D-493D-8C6F-310DBD4800A2}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2443835419",
+              "@Name": "VO_Character_Ruci_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Change_01\\VO_Character_Ruci_System_Character_Change_01",
+              "@GUID": "{7F2FFCFF-340B-4F5B-8962-35A7632C8E31}"
+            },
+            {
+              "@Id": "237646667",
+              "@Name": "VO_Character_Ruci_System_Character_Change_01_1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Change_01_1\\VO_Character_Ruci_System_Character_Change_01_1",
+              "@GUID": "{977052B4-933C-466E-B5AA-4558528E1B2A}"
+            },
+            {
+              "@Id": "237646664",
+              "@Name": "VO_Character_Ruci_System_Character_Change_01_2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Change_01_2\\VO_Character_Ruci_System_Character_Change_01_2",
+              "@GUID": "{E47DC37A-2874-4E48-AEA2-918DD21C135C}"
+            },
+            {
+              "@Id": "2443835416",
+              "@Name": "VO_Character_Ruci_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Change_02\\VO_Character_Ruci_System_Character_Change_02",
+              "@GUID": "{829BEBDD-232E-445C-83CA-2B7EA284081F}"
+            },
+            {
+              "@Id": "237102212",
+              "@Name": "VO_Character_Ruci_System_Character_Change_02_1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Change_02_1\\VO_Character_Ruci_System_Character_Change_02_1",
+              "@GUID": "{7F827766-77D0-48D8-AB09-BB6406CC8B2C}"
+            },
+            {
+              "@Id": "237102215",
+              "@Name": "VO_Character_Ruci_System_Character_Change_02_2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Change_02_2\\VO_Character_Ruci_System_Character_Change_02_2",
+              "@GUID": "{B1ADEF79-0A7A-46AB-8A0C-50755459EE67}"
+            },
+            {
+              "@Id": "2443835417",
+              "@Name": "VO_Character_Ruci_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Change_03\\VO_Character_Ruci_System_Character_Change_03",
+              "@GUID": "{FBB17E4E-B9D3-4391-A716-A218914E87C1}"
+            },
+            {
+              "@Id": "2479478356",
+              "@Name": "VO_Character_Ruci_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_CoreActive_001\\VO_Character_Ruci_System_Character_CoreActive_001",
+              "@GUID": "{E05A8117-71A3-47EE-B9DD-925BF74AD742}"
+            },
+            {
+              "@Id": "3970240706",
+              "@Name": "VO_Character_Ruci_System_Character_get_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_get_B\\VO_Character_Ruci_System_Character_get_B",
+              "@GUID": "{71ADDF49-BFC2-494A-AB41-4C774EA5C7DB}"
+            },
+            {
+              "@Id": "3634463359",
+              "@Name": "VO_Character_Ruci_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_get_B_Post\\VO_Character_Ruci_System_Character_get_B_Post",
+              "@GUID": "{A695C8E8-5A27-4A09-A60E-66ACB5C898C2}"
+            },
+            {
+              "@Id": "2064154172",
+              "@Name": "VO_Character_Ruci_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_get_B_Pre\\VO_Character_Ruci_System_Character_get_B_Pre",
+              "@GUID": "{52A75C8F-78DB-4F09-A35D-0D5FAD9C29B8}"
+            },
+            {
+              "@Id": "617122417",
+              "@Name": "VO_Character_Ruci_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_RisingStar_001\\VO_Character_Ruci_System_Character_RisingStar_001",
+              "@GUID": "{7364F32A-AB68-4812-A102-BF9BAF3C9613}"
+            },
+            {
+              "@Id": "3938324831",
+              "@Name": "VO_Character_Ruci_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Select_001\\VO_Character_Ruci_System_Character_Select_001",
+              "@GUID": "{00347835-1D6E-4F90-9046-9EF8E40B8445}"
+            },
+            {
+              "@Id": "1170191429",
+              "@Name": "VO_Character_Ruci_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_UltimateUp_001\\VO_Character_Ruci_System_Character_UltimateUp_001",
+              "@GUID": "{BE7CC39A-5710-4603-BB9F-8E4F4AC421CD}"
+            },
+            {
+              "@Id": "3664034929",
+              "@Name": "VO_Character_Ruci_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Character_Upgrade_001\\VO_Character_Ruci_System_Character_Upgrade_001",
+              "@GUID": "{96B3035D-5707-4484-BB8C-451E6ED530B7}"
+            },
+            {
+              "@Id": "3799523978",
+              "@Name": "VO_Character_Ruci_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Gift_001\\VO_Character_Ruci_System_Favor_Gift_001",
+              "@GUID": "{3FF804A2-1336-4ED7-B2AB-EB46F551C03B}"
+            },
+            {
+              "@Id": "3799523977",
+              "@Name": "VO_Character_Ruci_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Gift_002\\VO_Character_Ruci_System_Favor_Gift_002",
+              "@GUID": "{D496986D-2F44-4C69-9C63-05E25087AA46}"
+            },
+            {
+              "@Id": "3799523976",
+              "@Name": "VO_Character_Ruci_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Gift_003\\VO_Character_Ruci_System_Favor_Gift_003",
+              "@GUID": "{4FA9CFF7-7D0E-45D4-AB3B-885D176542A2}"
+            },
+            {
+              "@Id": "72162692",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_011\\VO_Character_Ruci_System_Favor_Greet_011",
+              "@GUID": "{CCDB86E7-01AA-40EF-8A34-CE95431BE6A0}"
+            },
+            {
+              "@Id": "72162695",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_012\\VO_Character_Ruci_System_Favor_Greet_012",
+              "@GUID": "{5A202B73-15D7-4530-9B20-72EE222B16D6}"
+            },
+            {
+              "@Id": "72162694",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_013\\VO_Character_Ruci_System_Favor_Greet_013",
+              "@GUID": "{5A7A55EA-2342-4033-B1DE-04B7EC4027B1}"
+            },
+            {
+              "@Id": "21829837",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_021\\VO_Character_Ruci_System_Favor_Greet_021",
+              "@GUID": "{CA1CACCC-D424-447B-8C35-28FA9479161F}"
+            },
+            {
+              "@Id": "21829838",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_022\\VO_Character_Ruci_System_Favor_Greet_022",
+              "@GUID": "{A392F43C-DB63-439D-8DA6-89124E3FFEE1}"
+            },
+            {
+              "@Id": "21829839",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_023\\VO_Character_Ruci_System_Favor_Greet_023",
+              "@GUID": "{74A77FEE-8983-418E-AAF7-D7491A8B0D96}"
+            },
+            {
+              "@Id": "38607550",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_031\\VO_Character_Ruci_System_Favor_Greet_031",
+              "@GUID": "{61F1E287-92E8-489E-B1DF-ED8DAFD7C7BB}"
+            },
+            {
+              "@Id": "38607549",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_032\\VO_Character_Ruci_System_Favor_Greet_032",
+              "@GUID": "{89157A7F-8A30-4B00-BC92-004B208CB283}"
+            },
+            {
+              "@Id": "38607548",
+              "@Name": "VO_Character_Ruci_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Greet_033\\VO_Character_Ruci_System_Favor_Greet_033",
+              "@GUID": "{79F9C91C-4685-4DC5-A567-C1DE799CD4F3}"
+            },
+            {
+              "@Id": "3691580121",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_011\\VO_Character_Ruci_System_Favor_Interact_011",
+              "@GUID": "{931246D6-63F8-4B42-B3FB-16EF08180D36}"
+            },
+            {
+              "@Id": "3691580122",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_012\\VO_Character_Ruci_System_Favor_Interact_012",
+              "@GUID": "{F8D5A2F9-FC6C-46F5-9A99-CE43370F94B7}"
+            },
+            {
+              "@Id": "3691580123",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_013\\VO_Character_Ruci_System_Favor_Interact_013",
+              "@GUID": "{AFA92248-9278-4FA0-8DAB-D793C5DF1F36}"
+            },
+            {
+              "@Id": "3741912976",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_021\\VO_Character_Ruci_System_Favor_Interact_021",
+              "@GUID": "{9763CD9E-139A-4CA8-8CC4-B474A990309C}"
+            },
+            {
+              "@Id": "3741912979",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_022\\VO_Character_Ruci_System_Favor_Interact_022",
+              "@GUID": "{EC349AA4-1A9F-4E09-929E-C51C1100C472}"
+            },
+            {
+              "@Id": "3741912978",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_023\\VO_Character_Ruci_System_Favor_Interact_023",
+              "@GUID": "{3D372ABD-0952-434C-981D-E6776CE3BFD0}"
+            },
+            {
+              "@Id": "3725135423",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_031\\VO_Character_Ruci_System_Favor_Interact_031",
+              "@GUID": "{FDE7848A-5E54-41E1-A761-859D265B6E31}"
+            },
+            {
+              "@Id": "3725135420",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_032\\VO_Character_Ruci_System_Favor_Interact_032",
+              "@GUID": "{184D9D0B-0452-417D-B110-EF00A63A922F}"
+            },
+            {
+              "@Id": "3725135421",
+              "@Name": "VO_Character_Ruci_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_Interact_033\\VO_Character_Ruci_System_Favor_Interact_033",
+              "@GUID": "{BB6D0558-E2F0-4C4E-8B75-2DD5FA9FA0C4}"
+            },
+            {
+              "@Id": "3034065181",
+              "@Name": "VO_Character_Ruci_System_Favor_RankUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_RankUp_001\\VO_Character_Ruci_System_Favor_RankUp_001",
+              "@GUID": "{D1A3BB90-0B6A-4F4A-A187-E9D91672363E}"
+            },
+            {
+              "@Id": "3034065182",
+              "@Name": "VO_Character_Ruci_System_Favor_RankUp_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_RankUp_002\\VO_Character_Ruci_System_Favor_RankUp_002",
+              "@GUID": "{7C638BB4-F47B-4D6D-A926-A6FBFCA26286}"
+            },
+            {
+              "@Id": "3034065183",
+              "@Name": "VO_Character_Ruci_System_Favor_RankUp_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_RankUp_003\\VO_Character_Ruci_System_Favor_RankUp_003",
+              "@GUID": "{A2A7A40F-2053-4789-8C2A-A6A62A6DFE47}"
+            },
+            {
+              "@Id": "1724859906",
+              "@Name": "VO_Character_Ruci_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Favor_RiderGift_001\\VO_Character_Ruci_System_Favor_RiderGift_001",
+              "@GUID": "{8A8190FB-34AB-42F8-9CE1-0D9C270EB202}"
+            },
+            {
+              "@Id": "1100271787",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Begin_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Begin_001\\VO_Character_Ruci_System_Lobby_Comp_Begin_001",
+              "@GUID": "{04A30963-F8FE-48EB-A2BF-236D68A27D8F}"
+            },
+            {
+              "@Id": "1100271784",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Begin_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Begin_002\\VO_Character_Ruci_System_Lobby_Comp_Begin_002",
+              "@GUID": "{10E409D3-9D37-4239-9F96-9248B47238BE}"
+            },
+            {
+              "@Id": "1100271785",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Begin_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Begin_003\\VO_Character_Ruci_System_Lobby_Comp_Begin_003",
+              "@GUID": "{10FD2205-599C-48D4-A669-F1F0046E7C7C}"
+            },
+            {
+              "@Id": "1591358203",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_End_001\\VO_Character_Ruci_System_Lobby_Comp_End_001",
+              "@GUID": "{338720B8-1D0B-47B1-811B-1F667A560B80}"
+            },
+            {
+              "@Id": "1591358200",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_End_002\\VO_Character_Ruci_System_Lobby_Comp_End_002",
+              "@GUID": "{7FC0D335-B8F4-4A5E-9668-C0D916A44154}"
+            },
+            {
+              "@Id": "1591358201",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_End_003\\VO_Character_Ruci_System_Lobby_Comp_End_003",
+              "@GUID": "{A1DE7FE9-068D-447F-9FCE-9E60C20AA41A}"
+            },
+            {
+              "@Id": "3168211027",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter01_001_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter01_001_001\\VO_Character_Ruci_System_Lobby_Comp_Inter01_001_001",
+              "@GUID": "{00222143-8C5F-4F77-A7EF-B8B62550A2B5}"
+            },
+            {
+              "@Id": "3168211024",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter01_001_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter01_001_002\\VO_Character_Ruci_System_Lobby_Comp_Inter01_001_002",
+              "@GUID": "{0DE95337-83A1-4434-9AE4-9505FD93EC07}"
+            },
+            {
+              "@Id": "1225411140",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter01_002_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter01_002_001\\VO_Character_Ruci_System_Lobby_Comp_Inter01_002_001",
+              "@GUID": "{DCA496AE-AC9D-4F58-80A4-25859ACEBF85}"
+            },
+            {
+              "@Id": "1225411143",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter01_002_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter01_002_002\\VO_Character_Ruci_System_Lobby_Comp_Inter01_002_002",
+              "@GUID": "{F058EDF0-FE9F-49B6-927B-18C3ABDF0BB1}"
+            },
+            {
+              "@Id": "3892718433",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter01_003\\VO_Character_Ruci_System_Lobby_Comp_Inter01_003",
+              "@GUID": "{B2B1416D-0287-4A2D-A596-7EF159CCB189}"
+            },
+            {
+              "@Id": "3554232212",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_001\\VO_Character_Ruci_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{1D9164A7-B4C5-491C-9195-C473BC6B0C02}"
+            },
+            {
+              "@Id": "3554232215",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_002\\VO_Character_Ruci_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{0980F518-EE62-4AAB-BB7F-EA7659D7B58A}"
+            },
+            {
+              "@Id": "3554232214",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_003\\VO_Character_Ruci_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{AB66AADB-67D5-4523-95B5-AC6FE58E9D1A}"
+            },
+            {
+              "@Id": "3554232209",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_004\\VO_Character_Ruci_System_Lobby_Comp_Inter02_004",
+              "@GUID": "{CD187921-8FF3-4C9E-91E3-D448446E7F79}"
+            },
+            {
+              "@Id": "3554232208",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_005\\VO_Character_Ruci_System_Lobby_Comp_Inter02_005",
+              "@GUID": "{FD35AE65-0200-405C-B826-A2394A5B4A98}"
+            },
+            {
+              "@Id": "3554232211",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_006\\VO_Character_Ruci_System_Lobby_Comp_Inter02_006",
+              "@GUID": "{51EA9F39-822E-4705-A6AC-1860824F8D36}"
+            },
+            {
+              "@Id": "3554232210",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_007\\VO_Character_Ruci_System_Lobby_Comp_Inter02_007",
+              "@GUID": "{91718B96-FBCC-4E70-BE53-AAB23CC62DF5}"
+            },
+            {
+              "@Id": "3554232221",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_008\\VO_Character_Ruci_System_Lobby_Comp_Inter02_008",
+              "@GUID": "{507AD712-3911-4791-A226-E114EAFB4B4B}"
+            },
+            {
+              "@Id": "3554232220",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter02_009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter02_009\\VO_Character_Ruci_System_Lobby_Comp_Inter02_009",
+              "@GUID": "{DC411965-48E2-43AA-A4AD-7F0186A1734E}"
+            },
+            {
+              "@Id": "651514949",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter03_001\\VO_Character_Ruci_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{D7AE608C-E794-4D50-AE26-F289A3084BBB}"
+            },
+            {
+              "@Id": "651514950",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter03_002\\VO_Character_Ruci_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{8703014C-641B-47D5-9AF9-D7223191C117}"
+            },
+            {
+              "@Id": "651514951",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter03_003\\VO_Character_Ruci_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{19F9CECB-2EBC-4888-BE83-7443016BEEAF}"
+            },
+            {
+              "@Id": "651514944",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter03_004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter03_004\\VO_Character_Ruci_System_Lobby_Comp_Inter03_004",
+              "@GUID": "{D7EE59B2-75FD-4876-9070-2A5B0E451399}"
+            },
+            {
+              "@Id": "651514945",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter03_005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter03_005\\VO_Character_Ruci_System_Lobby_Comp_Inter03_005",
+              "@GUID": "{BB515DF7-94F3-44C3-89E0-C2DF78D32B42}"
+            },
+            {
+              "@Id": "651514946",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter03_006",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter03_006\\VO_Character_Ruci_System_Lobby_Comp_Inter03_006",
+              "@GUID": "{B8AF33A4-10FA-41FB-B57C-1FA8A075731D}"
+            },
+            {
+              "@Id": "651514947",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter03_007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter03_007\\VO_Character_Ruci_System_Lobby_Comp_Inter03_007",
+              "@GUID": "{4DD6FE25-5F52-479B-9DC6-8FB382186783}"
+            },
+            {
+              "@Id": "651514956",
+              "@Name": "VO_Character_Ruci_System_Lobby_Comp_Inter03_008",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Comp_Inter03_008\\VO_Character_Ruci_System_Lobby_Comp_Inter03_008",
+              "@GUID": "{73A31798-8E40-44C4-A8AD-6B642DE9127E}"
+            },
+            {
+              "@Id": "600318140",
+              "@Name": "VO_Character_Ruci_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Inter02_001\\VO_Character_Ruci_System_Lobby_Inter02_001",
+              "@GUID": "{C4ACFEF8-AB75-4020-8B22-30F4DEBBD0CE}"
+            },
+            {
+              "@Id": "600318143",
+              "@Name": "VO_Character_Ruci_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Inter02_002\\VO_Character_Ruci_System_Lobby_Inter02_002",
+              "@GUID": "{D86C3B8D-8DAB-49DC-84AC-34A545383751}"
+            },
+            {
+              "@Id": "600318142",
+              "@Name": "VO_Character_Ruci_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Inter02_003\\VO_Character_Ruci_System_Lobby_Inter02_003",
+              "@GUID": "{EE626C7A-981B-4F30-A2A1-F3CF7657BAF7}"
+            },
+            {
+              "@Id": "3859625750",
+              "@Name": "VO_Character_Ruci_System_Lobby_Inter04_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Inter04_001\\VO_Character_Ruci_System_Lobby_Inter04_001",
+              "@GUID": "{E93AA698-19EF-4A3B-A55D-7E8F4E2CD682}"
+            },
+            {
+              "@Id": "3859625749",
+              "@Name": "VO_Character_Ruci_System_Lobby_Inter04_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Inter04_002\\VO_Character_Ruci_System_Lobby_Inter04_002",
+              "@GUID": "{C3B1DDF3-B68C-4DC0-A0EA-75186B55D7AF}"
+            },
+            {
+              "@Id": "3859625748",
+              "@Name": "VO_Character_Ruci_System_Lobby_Inter04_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Inter04_003\\VO_Character_Ruci_System_Lobby_Inter04_003",
+              "@GUID": "{B8CB8130-B546-473D-B3E3-55E1100F47C2}"
+            },
+            {
+              "@Id": "2810169795",
+              "@Name": "VO_Character_Ruci_System_Lobby_Login",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_Lobby_Login\\VO_Character_Ruci_System_Lobby_Login",
+              "@GUID": "{8493CDC1-2D1D-484F-9D45-3984AF8265D4}"
+            },
+            {
+              "@Id": "3569537179",
+              "@Name": "VO_Character_Ruci_System_PrePare_Stage",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_PrePare_Stage\\VO_Character_Ruci_System_PrePare_Stage",
+              "@GUID": "{114FFFAF-BEC4-4491-BC33-73DAFC4DE2C5}"
+            },
+            {
+              "@Id": "3084679064",
+              "@Name": "VO_Character_Ruci_System_PrePare_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System\\VO_Character_Ruci_System_PrePare_Team\\VO_Character_Ruci_System_PrePare_Team",
+              "@GUID": "{F9A94907-6D00-420A-A22C-236123A0A2FF}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1675 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3034190360",
+        "@GUID": "{EE19A1FA-40F5-4D9B-B049-BF13A917F096}",
+        "@Language": "SFX",
+        "@Hash": "4220925119",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Akiko",
+        "ShortName": "SFX_System_Character_Akiko",
+        "Path": "SFX_System_Character_Akiko.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1266225645",
+              "@Name": "Play_SFX_System_Akiko_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Gacha_Click",
+              "@GUID": "{160AF7EC-E3B5-439D-8B2B-311DE0416E8D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.287104",
+              "@DurationMax": "0.287104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1056785959",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2643366693",
+              "@Name": "Play_SFX_System_Akiko_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Gacha_Post",
+              "@GUID": "{42896F0D-731F-49F2-80BE-787FACED774C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.254013",
+              "@DurationMax": "6.254013",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "877947874",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Gacha_Post_85821318.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3687893642",
+              "@Name": "Play_SFX_System_Akiko_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Gacha_Pre",
+              "@GUID": "{9E72D9DF-B2B6-45B4-AC22-60DD36B7E2F2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.340021",
+              "@DurationMax": "3.340021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "458367843",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2577733604",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Begin_001",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Begin_001",
+              "@GUID": "{EF5BA975-38CB-4F5B-A55E-A1D0DB219630}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.186208",
+              "@DurationMax": "4.186208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "616960846",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Begin_001.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Begin_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2577733607",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Begin_002",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Begin_002",
+              "@GUID": "{3D6C3D84-5EC4-497B-BD24-10A43B1F9DC9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.858292",
+              "@DurationMax": "3.858292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "778189213",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Begin_002.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Begin_002_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "150736682",
+              "@Name": "Play_SFX_System_Akiko_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_CharacterSelect",
+              "@GUID": "{DCC2D4D2-AED0-48D2-B6F2-E553F84F94D4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.125",
+              "@DurationMax": "5.125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "792783337",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Akiko_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Akiko_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1490111168",
+              "@Name": "Play_SFX_System_Akiko_Lobby_End_001",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_End_001",
+              "@GUID": "{65E1243A-6A19-4077-B9B2-C21EDC632A1A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.644938",
+              "@DurationMax": "9.644938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "802607287",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_End_001.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_End_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1490111171",
+              "@Name": "Play_SFX_System_Akiko_Lobby_End_002",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_End_002",
+              "@GUID": "{322CA6F2-13F6-4FB0-8C7F-30E540E966AF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.358687",
+              "@DurationMax": "6.358687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "430970879",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_End_002.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_End_002_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2940866802",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Fl0ip",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Fl0ip",
+              "@GUID": "{8E6209E1-E277-4423-A646-5C660250DA79}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.820907",
+              "@DurationMax": "1.034279",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "940644803",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Fl0ip.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Fl0ip_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3616438108",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Idle04_Answer",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Idle04_Answer",
+              "@GUID": "{F0CEFAEE-5F89-4FF2-9C79-AA278B366E74}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3532776501",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Idle04_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Idle04_End",
+              "@GUID": "{78AD9C98-25EF-4BF7-8FFD-7AD509B84D5B}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2641948100",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter01",
+              "@GUID": "{AFBFBFFE-6215-4754-BB18-BDC391364FEE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.934563",
+              "@DurationMax": "4.934563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1044255407",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_Lobby_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_Lobby_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1997484608",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter01_001",
+              "@GUID": "{153F48D9-2CF6-4DD0-AED5-5A727F11662A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.493208",
+              "@DurationMax": "3.493208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "813961083",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter01_001.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter01_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1997484611",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter01_002",
+              "@GUID": "{8431C3D2-2001-400C-9638-30F3A0EE0FDC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.453458",
+              "@DurationMax": "6.453458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "829344283",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter01_002.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter01_002_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "618115919",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter02_001",
+              "@GUID": "{71E36B18-3194-4C35-A592-07AF6DE28811}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.409667",
+              "@DurationMax": "6.409667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "707870950",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter02_001.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter02_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "618115916",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter02_002",
+              "@GUID": "{4F94C75B-BB1F-48BA-83E6-C4E23FE9A867}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.696312",
+              "@DurationMax": "7.696312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "662983596",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter02_002.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter02_002_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "618115917",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter02_003",
+              "@GUID": "{3E959C30-9242-4E17-9DBA-C728F19411AD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.187208",
+              "@DurationMax": "6.187208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "819701688",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter02_003.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter02_003_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3255740716",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter02_a1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter02_a1",
+              "@GUID": "{5254E5AB-18A4-4AEE-9C49-A9E3313C11E2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.561354",
+              "@DurationMax": "2.561354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1068323578",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_Lobby_Inter02_a1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_Lobby_Inter02_a1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3255740719",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter02_a2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter02_a2",
+              "@GUID": "{BE965383-586C-475B-A849-19716E33A002}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.061396",
+              "@DurationMax": "3.061396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "14015271",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_Lobby_Inter02_a2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_Lobby_Inter02_a2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3303433214",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter03_001",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter03_001",
+              "@GUID": "{BDE5D3C9-D31C-4E17-BE62-DFC385707DD3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.760458",
+              "@DurationMax": "8.760458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "152828707",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter03_001.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter03_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3303433213",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Inter03_002",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Inter03_002",
+              "@GUID": "{90AFCA91-DAA4-43E6-B3F1-4F8523C024CD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.501375",
+              "@DurationMax": "4.501375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "341809439",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter03_002.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Inter03_002_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "802921055",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Motorshow_1",
+              "@GUID": "{46BC239C-7728-4E4B-9903-CFF259350D4A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.363375",
+              "@DurationMax": "6.363375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "906591665",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "802921052",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Motorshow_2",
+              "@GUID": "{D3EDC047-CB5B-4ED4-BAD4-5F4C26CC75D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.363375",
+              "@DurationMax": "6.363375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "906591665",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "610055225",
+              "@Name": "Play_SFX_System_Akiko_Lobby_MotorShow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_MotorShow_SpecialIdle",
+              "@GUID": "{B5D18FCE-B6B0-4EAE-BF21-221CB6437900}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.41575",
+              "@DurationMax": "7.41575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1013064740",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_MotorShow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Lobby_MotorShow_SpecialIdle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "778412084",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Overview_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Overview_1",
+              "@GUID": "{906EFBA6-E66F-4CCD-9902-83927A4FD244}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.201813",
+              "@DurationMax": "3.201813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "543526299",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Akiko_Lobby_Overview_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Akiko_Lobby_Overview_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "778412087",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Overview_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Overview_2",
+              "@GUID": "{7064B11A-7216-448C-809B-0ED2134EF603}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.378062",
+              "@DurationMax": "3.378062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "378759163",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Akiko_Lobby_Overview_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Akiko_Lobby_Overview_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "778412086",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Overview_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Overview_3",
+              "@GUID": "{460F3A60-D0D9-4626-B479-760A0207D877}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.952708",
+              "@DurationMax": "2.952708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "192430995",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Akiko_Lobby_Overview_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Akiko_Lobby_Overview_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "778412081",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Overview_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Overview_4",
+              "@GUID": "{9F851D5A-197C-495A-A9C5-046F7F5A2CD2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.453333",
+              "@DurationMax": "3.453333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "139081607",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Akiko_Lobby_Overview_4.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Akiko_Lobby_Overview_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "778412080",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Overview_5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Overview_5",
+              "@GUID": "{1A2B4FED-5B51-4ED3-97EE-888786F901EE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.198437",
+              "@DurationMax": "3.198437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1033767388",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Akiko_Lobby_Overview_5.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Akiko_Lobby_Overview_5_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "778412083",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Overview_6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Overview_6",
+              "@GUID": "{2CDCD299-B29C-4B3A-BA1B-9172CF16A1C4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.515",
+              "@DurationMax": "3.515",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "991203885",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Akiko_Lobby_Overview_6.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Akiko_Lobby_Overview_6_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "778412082",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Overview_7",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Overview_7",
+              "@GUID": "{E18C98F3-5F87-4291-8926-90C08045A6EC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.651396",
+              "@DurationMax": "3.651396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "986034039",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Akiko_Lobby_Overview_7.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Akiko_Lobby_Overview_7_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1190078914",
+              "@Name": "Play_SFX_System_Akiko_Lobby_Rand02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Lobby_Rand02",
+              "@GUID": "{5FCC3B21-A5B2-4790-B58B-8CCAE570F6D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.829271",
+              "@DurationMax": "4.829271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "828925363",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_Lobby_Rand02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_Lobby_Rand02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2284625597",
+              "@Name": "Play_SFX_System_Akiko_Showlove_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_0000_AMB",
+              "@GUID": "{662DF09D-6D9E-4996-B10A-28D8D689DA14}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "122.455956",
+              "@DurationMax": "122.455956",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "661705741",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0000_AMB.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0000_AMB_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2478474521",
+              "@Name": "Play_SFX_System_Akiko_Showlove_0051_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_0051_Foot",
+              "@GUID": "{3CCFEE4F-41C9-4A3D-A290-66B2A7D5F636}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.955917",
+              "@DurationMax": "5.955917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "619438160",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0051_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0051_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2541167267",
+              "@Name": "Play_SFX_System_Akiko_Showlove_0431_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_0431_Foot",
+              "@GUID": "{14BA5CF3-6DE5-4C2B-BAFD-58B51C81E017}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.477979",
+              "@DurationMax": "1.477979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "720347989",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0431_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0431_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3140668118",
+              "@Name": "Play_SFX_System_Akiko_Showlove_0684_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_0684_Foley",
+              "@GUID": "{75FEEA1A-1E51-4ADD-97CD-B1FEEF6A3C20}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.344104",
+              "@DurationMax": "1.344104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "419438240",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0684_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0684_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3044845598",
+              "@Name": "Play_SFX_System_Akiko_Showlove_0824_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_0824_Foley",
+              "@GUID": "{21AB02EA-B604-4736-8B94-0392B08D7D93}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.832729",
+              "@DurationMax": "1.832729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "938122287",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0824_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_0824_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3213979354",
+              "@Name": "Play_SFX_System_Akiko_Showlove_10151_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_10151_Foley",
+              "@GUID": "{77FBE58F-774B-411D-B50E-CC2DCA6CDD84}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.010313",
+              "@DurationMax": "1.010313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "880747599",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_10151_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_10151_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1130884662",
+              "@Name": "Play_SFX_System_Akiko_Showlove_10278_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_10278_Foley",
+              "@GUID": "{57525D09-AB6D-47B9-82F2-7925618666E3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.984896",
+              "@DurationMax": "1.984896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "700634826",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_10278_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_10278_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4031705398",
+              "@Name": "Play_SFX_System_Akiko_Showlove_11765_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_11765_Foley",
+              "@GUID": "{6D6E42DC-4ED1-4EA2-842C-05DFC1F71BE5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.337708",
+              "@DurationMax": "3.337708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "213478109",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_11765_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_11765_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1405316343",
+              "@Name": "Play_SFX_System_Akiko_Showlove_1291_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_1291_Foley",
+              "@GUID": "{277B7D2D-AE5B-4A9B-B5AC-2EC7B000DB79}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.371625",
+              "@DurationMax": "1.371625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "929413699",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1291_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1291_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2363625668",
+              "@Name": "Play_SFX_System_Akiko_Showlove_1384_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_1384_Foley",
+              "@GUID": "{C4C68231-4F63-4F4C-99F6-4DBC21FF53B9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.479021",
+              "@DurationMax": "1.479021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "32242412",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1384_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1384_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2016156338",
+              "@Name": "Play_SFX_System_Akiko_Showlove_1614_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_1614_Foley",
+              "@GUID": "{ADAD070D-BAFC-4C59-92D1-CFBD2C13560E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.282083",
+              "@DurationMax": "1.282083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "413817914",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1614_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1614_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "343421846",
+              "@Name": "Play_SFX_System_Akiko_Showlove_1751_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_1751_Foley",
+              "@GUID": "{6C682D4E-2F41-49D2-B66B-7B62806D3685}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.951083",
+              "@DurationMax": "0.951083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "552686067",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1751_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1751_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3981608800",
+              "@Name": "Play_SFX_System_Akiko_Showlove_1851_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_1851_Foot",
+              "@GUID": "{80355784-2E36-4AB3-AA3F-475FCEBB3A9F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.999458",
+              "@DurationMax": "1.999458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "626773011",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1851_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_1851_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2803052048",
+              "@Name": "Play_SFX_System_Akiko_Showlove_2061_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_2061_Foot",
+              "@GUID": "{F572D585-F050-4335-88D5-78EBB97B34BF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.483854",
+              "@DurationMax": "3.483854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "513305946",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_2061_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_2061_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2926708978",
+              "@Name": "Play_SFX_System_Akiko_Showlove_2434_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_2434_Foot",
+              "@GUID": "{B86FBD60-C7EE-4AB5-8FAB-D3938C3437E3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.097917",
+              "@DurationMax": "4.097917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "639179516",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_2434_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_2434_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "730291400",
+              "@Name": "Play_SFX_System_Akiko_Showlove_2861_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_2861_Foot",
+              "@GUID": "{265282C1-330F-48F4-8341-7CABEB7DC69C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.324292",
+              "@DurationMax": "6.324292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "420500015",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_2861_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_2861_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1806834642",
+              "@Name": "Play_SFX_System_Akiko_Showlove_3514_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_3514_Foot",
+              "@GUID": "{A8D219E8-5BCF-4859-8AD5-BB3AA789FF1A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.241604",
+              "@DurationMax": "10.241604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "749457154",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_3514_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_3514_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "993925096",
+              "@Name": "Play_SFX_System_Akiko_Showlove_4715_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_4715_Foot",
+              "@GUID": "{40316D04-2C0E-4787-B2D2-7F52F197B50F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.732083",
+              "@DurationMax": "0.732083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "346119024",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_4715_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_4715_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "920836875",
+              "@Name": "Play_SFX_System_Akiko_Showlove_4894_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_4894_Foley",
+              "@GUID": "{A57A8569-506D-4B54-9917-2FB658DE5E0E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.076854",
+              "@DurationMax": "3.076854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "976173803",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_4894_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_4894_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1066548617",
+              "@Name": "Play_SFX_System_Akiko_Showlove_5801_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_5801_Foot",
+              "@GUID": "{9FF0B26C-BE2E-4EE2-AB8D-D1FC3E69E2B8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.289083",
+              "@DurationMax": "1.289083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "140972001",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_5801_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_5801_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2835386766",
+              "@Name": "Play_SFX_System_Akiko_Showlove_6291_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_6291_Foley",
+              "@GUID": "{5B755171-E138-4129-A67F-AD578FE07D87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.130917",
+              "@DurationMax": "1.130917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "715222287",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_6291_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_6291_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "259866361",
+              "@Name": "Play_SFX_System_Akiko_Showlove_6528_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_6528_Foley",
+              "@GUID": "{F0739C66-F96A-4B64-BD9A-CA25D5F901A8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.804458",
+              "@DurationMax": "1.804458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "650798879",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_6528_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_6528_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2509973243",
+              "@Name": "Play_SFX_System_Akiko_Showlove_6768_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_6768_Foley",
+              "@GUID": "{E0D847B6-C49A-499A-AF51-C299505535BA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.236917",
+              "@DurationMax": "1.236917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "159869578",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_6768_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_6768_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4274279570",
+              "@Name": "Play_SFX_System_Akiko_Showlove_6941_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_6941_Foley",
+              "@GUID": "{5D602ACD-ED15-4F33-A1CF-E3EFD79B4D05}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.829854",
+              "@DurationMax": "0.829854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "457008718",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_6941_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_6941_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1204447305",
+              "@Name": "Play_SFX_System_Akiko_Showlove_7044_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_7044_Foley",
+              "@GUID": "{A90C37E7-888C-4428-8F83-720E80A2EA4A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.724458",
+              "@DurationMax": "0.724458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "329756188",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_7044_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_7044_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "348924282",
+              "@Name": "Play_SFX_System_Akiko_Showlove_7168_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_7168_Foley",
+              "@GUID": "{08E6EBD5-2C78-4EA1-ADCC-B9478B32418A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.074792",
+              "@DurationMax": "2.074792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "463895544",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_7168_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_7168_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "756087218",
+              "@Name": "Play_SFX_System_Akiko_Showlove_7418_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_7418_Foley",
+              "@GUID": "{84D2F7A9-21C7-48A8-9D11-5A8D961FDDF8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.366917",
+              "@DurationMax": "1.366917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "631269707",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_7418_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_7418_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2842739327",
+              "@Name": "Play_SFX_System_Akiko_Showlove_8014_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_8014_Foley",
+              "@GUID": "{68B72578-A469-482C-A025-650883895392}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.859042",
+              "@DurationMax": "2.859042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "501515618",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_8014_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_8014_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1252697393",
+              "@Name": "Play_SFX_System_Akiko_Showlove_8401_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_8401_Foley",
+              "@GUID": "{5BA8D40E-C746-43CF-8C51-115A54CA6B12}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.848875",
+              "@DurationMax": "2.848875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "610287462",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_8401_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_8401_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3023351978",
+              "@Name": "Play_SFX_System_Akiko_Showlove_9074_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_9074_Foley",
+              "@GUID": "{E4BB2627-0DD2-466D-A8D5-846D3D66F4C2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.555083",
+              "@DurationMax": "1.555083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "441999584",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9074_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9074_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2551507270",
+              "@Name": "Play_SFX_System_Akiko_Showlove_9144_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_9144_Foley",
+              "@GUID": "{FC71CA35-C024-4276-AC8D-59A07E9FF7A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.107312",
+              "@DurationMax": "1.107312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "288665371",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9144_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9144_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3119704173",
+              "@Name": "Play_SFX_System_Akiko_Showlove_9244_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_9244_Foley",
+              "@GUID": "{8B2590BF-7427-48A5-975E-ED0627965E80}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.229167",
+              "@DurationMax": "1.229167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "379073476",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9244_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9244_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3262462171",
+              "@Name": "Play_SFX_System_Akiko_Showlove_9398_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_9398_Foley",
+              "@GUID": "{D7453001-9E5B-4CEA-82B1-C602046F80E0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.021958",
+              "@DurationMax": "2.021958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "919230257",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9398_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9398_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2431137986",
+              "@Name": "Play_SFX_System_Akiko_Showlove_9694_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_9694_Foley",
+              "@GUID": "{DCAA4034-7592-4EB1-BA60-C770C4D6C4F1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.999604",
+              "@DurationMax": "0.999604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "435987984",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9694_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9694_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3616613889",
+              "@Name": "Play_SFX_System_Akiko_Showlove_9998_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko\\Play_SFX_System_Akiko_Showlove_9998_Foley",
+              "@GUID": "{A63854E5-5C89-4964-90E3-6DD44A52EA38}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.879375",
+              "@DurationMax": "0.879375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "428322516",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9998_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_Showlove_9998_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

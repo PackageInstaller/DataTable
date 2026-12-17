@@ -1,0 +1,2243 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3103254992",
+        "@GUID": "{5FEE7311-6514-4D8D-ABDE-8FBE0DE9E9F5}",
+        "@Language": "SFX",
+        "@Hash": "1061568849",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_DLG\\Mus_DLG_Customized",
+        "ShortName": "Mus_DLG_Customized",
+        "Path": "Mus_DLG_Customized.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3041855872",
+              "@Name": "Play_Mus_DLG_101_1_Adodol_Hurried",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_101_1_Adodol_Hurried",
+              "@GUID": "{B0D490DA-FCC1-48DF-8ED6-FA1ADCACD937}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "466784030",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Riders\\Mus_Drama_Riders_Adodol_Hurried_BPM135.wav",
+                  "Path": "SFX\\Music\\Drama\\Riders\\Mus_Drama_Riders_Adodol_Hurried_BPM135_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "466784030",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Riders\\Mus_Drama_Riders_Adodol_Hurried_BPM135.wav",
+                  "Path": "SFX\\Music\\Drama\\Riders\\Mus_Drama_Riders_Adodol_Hurried_BPM135_4766FE73.wem",
+                  "PrefetchSize": "2604"
+                }
+              }
+            },
+            {
+              "@Id": "2476818873",
+              "@Name": "Play_Mus_DLG_101_2_Adodol_Whimsical",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_101_2_Adodol_Whimsical",
+              "@GUID": "{5C768190-9A13-4690-84C5-41E2554D84BB}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "732586410",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_Drama_Adodol_Fun_BPM97.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_Drama_Adodol_Fun_BPM97_3D1D1BA5.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "732586410",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_Drama_Adodol_Fun_BPM97.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_Drama_Adodol_Fun_BPM97_3D1D1BA5.wem",
+                  "PrefetchSize": "1366"
+                }
+              }
+            },
+            {
+              "@Id": "2914695676",
+              "@Name": "Play_Mus_DLG_Mini_Mista_Handdrawn",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Mini_Mista_Handdrawn",
+              "@GUID": "{088E287B-A596-4C24-9142-65CECEED9E9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "115.541496",
+              "@DurationMax": "115.541496",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "353168132",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Mini_Mista_Handdrawn.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Mini_Mista_Handdrawn_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "353168132",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Mini_Mista_Handdrawn.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Mini_Mista_Handdrawn_4766FE73.wem",
+                  "PrefetchSize": "3523"
+                }
+              }
+            },
+            {
+              "@Id": "3811877968",
+              "@Name": "Play_Mus_DLG_Mista_Summer_WithNatsuki",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Mista_Summer_WithNatsuki",
+              "@GUID": "{9E3C8FE6-3F4E-42CF-AEC4-DBC901D9256C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "227.989502",
+              "@DurationMax": "227.989502",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "852893103",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Mista_Summer_WithNatsuki.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Mista_Summer_WithNatsuki_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "852893103",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Mista_Summer_WithNatsuki.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Mista_Summer_WithNatsuki_4766FE73.wem",
+                  "PrefetchSize": "5041"
+                }
+              }
+            },
+            {
+              "@Id": "2297722902",
+              "@Name": "Play_Mus_DLG_Moliere_101_HackDebut",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Moliere_101_HackDebut",
+              "@GUID": "{DE5B247C-E9CD-4AB7-8BE5-9080A71D45EF}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "465443169",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Moliere_HackDebut_BPM176.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Moliere_HackDebut_BPM176_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "465443169",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Moliere_HackDebut_BPM176.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Moliere_HackDebut_BPM176_4766FE73.wem",
+                  "PrefetchSize": "2645"
+                }
+              }
+            },
+            {
+              "@Id": "23267910",
+              "@Name": "Play_Mus_DLG_Moliere_102_Zola_Relaxed",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Moliere_102_Zola_Relaxed",
+              "@GUID": "{56A54F8A-69FD-4EC7-B18B-7E461EA29A95}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "451822532",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Riders\\Mus_Drama_Zola_Relaxed_BPM73.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Riders\\Mus_Drama_Zola_Relaxed_BPM73_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "451822532",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Riders\\Mus_Drama_Zola_Relaxed_BPM73.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Riders\\Mus_Drama_Zola_Relaxed_BPM73_4766FE73.wem",
+                  "PrefetchSize": "3318"
+                }
+              }
+            },
+            {
+              "@Id": "1680413175",
+              "@Name": "Play_Mus_DLG_MS000_S02_S1",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS000_S02_S1",
+              "@GUID": "{AD25C8B4-AFD6-4835-9982-79606D29EA14}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "18.316587",
+              "@DurationMax": "18.316587",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "280507209",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "280507209",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_CreateRole_Finished_4766FE73.wem",
+                  "PrefetchSize": "219"
+                }
+              }
+            },
+            {
+              "@Id": "1680413172",
+              "@Name": "Play_Mus_DLG_MS000_S02_S2",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS000_S02_S2",
+              "@GUID": "{C1B10E52-85E9-4A5C-A19D-6210D38E9203}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "30.799999",
+              "@DurationMax": "30.799999",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1034708479",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Login\\Mus_CreateRole_Finished_BPM150_250612.wav",
+                  "Path": "SFX\\Music\\Login\\Mus_CreateRole_Finished_BPM150_250612_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1034708479",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Login\\Mus_CreateRole_Finished_BPM150_250612.wav",
+                  "Path": "SFX\\Music\\Login\\Mus_CreateRole_Finished_BPM150_250612_4766FE73.wem",
+                  "PrefetchSize": "2704"
+                }
+              }
+            },
+            {
+              "@Id": "2546673996",
+              "@Name": "Play_Mus_DLG_MS0_0_1_S1",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS0_0_1_S1",
+              "@GUID": "{1D087F35-EE4A-4107-8BAF-30CE72A8354C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "71.759064",
+              "@DurationMax": "71.759064",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "572438980",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S1.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S1_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "572438980",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S1.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S1_4766FE73.wem",
+                  "PrefetchSize": "2400"
+                }
+              }
+            },
+            {
+              "@Id": "2546673999",
+              "@Name": "Play_Mus_DLG_MS0_0_1_S2",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS0_0_1_S2",
+              "@GUID": "{97793FE3-D66A-4A2C-AF52-37F50FBE99CB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "37.508106",
+              "@DurationMax": "37.508106",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "921227850",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S2.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S2_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "921227850",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S2.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S2_4766FE73.wem",
+                  "PrefetchSize": "2850"
+                }
+              }
+            },
+            {
+              "@Id": "4227321897",
+              "@Name": "Play_Mus_DLG_MS0_0_1_S3_LP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS0_0_1_S3_LP",
+              "@GUID": "{72C9FA3D-ADA8-4E4A-8815-2132EC27885D}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "398264613",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S3_LP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S3_LP_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "398264613",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S3_LP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S3_LP_4766FE73.wem",
+                  "PrefetchSize": "2673"
+                }
+              }
+            },
+            {
+              "@Id": "2546673993",
+              "@Name": "Play_Mus_DLG_MS0_0_1_S4",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS0_0_1_S4",
+              "@GUID": "{09C28ECF-209E-44BF-BFD7-6F1DB7E39C41}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "26.881479",
+              "@DurationMax": "26.881479",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "839879674",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S4.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S4_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "839879674",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S4.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS0_0_1_S4_4766FE73.wem",
+                  "PrefetchSize": "2736"
+                }
+              }
+            },
+            {
+              "@Id": "278308987",
+              "@Name": "Play_Mus_DLG_MS_0_2_3_Escape01",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_0_2_3_Escape01",
+              "@GUID": "{69ACC784-4EC0-4B32-8F3B-5F097ECC7D98}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "63.019356",
+              "@DurationMax": "63.019356",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "159280423",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_Escape.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_Escape_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "159280423",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_Escape.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_Escape_4766FE73.wem",
+                  "PrefetchSize": "2559"
+                }
+              }
+            },
+            {
+              "@Id": "1866002879",
+              "@Name": "Play_Mus_DLG_MS_0_3_3_Escape02",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_0_3_3_Escape02",
+              "@GUID": "{4D4F4B16-8FB1-4E5F-B28A-950C1919D42F}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "20377544",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_01_BPM150.wav",
+                  "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_01_BPM150_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "20377544",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_01_BPM150.wav",
+                  "Path": "SFX\\Music\\Battle\\Boss_2412_Sebao_Band\\Mus_Battle_Boss_2412_Sebao_Band_Stage_01_BPM150_4766FE73.wem",
+                  "PrefetchSize": "2233"
+                }
+              }
+            },
+            {
+              "@Id": "1039593448",
+              "@Name": "Play_Mus_DLG_MS_0_4_1_TangoFight",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_0_4_1_TangoFight",
+              "@GUID": "{CD62B18A-C4B7-49D5-9AF7-54D07B36CB0A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "51.780819",
+              "@DurationMax": "51.780819",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "803822066",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_TangoFight.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_TangoFight_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "803822066",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_TangoFight.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_TangoFight_4766FE73.wem",
+                  "PrefetchSize": "4791"
+                }
+              }
+            },
+            {
+              "@Id": "882718309",
+              "@Name": "Play_Mus_DLG_MS_0_4_2_25YearsLater",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_0_4_2_25YearsLater",
+              "@GUID": "{FF5FAF32-B8BB-4615-82A2-6C8942732A9F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "32.519085",
+              "@DurationMax": "32.519085",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "293903240",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_25YearsLater.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_25YearsLater_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "293903240",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_25YearsLater.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_25YearsLater_4766FE73.wem",
+                  "PrefetchSize": "4532"
+                }
+              }
+            },
+            {
+              "@Id": "43030378",
+              "@Name": "Play_Mus_DLG_MS_0_4_2_NanaFarewell",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_0_4_2_NanaFarewell",
+              "@GUID": "{A6FA754E-6891-429B-8E8F-26429C119BC8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "38.931313",
+              "@DurationMax": "38.931313",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "379631052",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_NanaFarewell.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_NanaFarewell_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "379631052",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_NanaFarewell.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Main\\Mus_Drama_Main_00_NanaFarewell_4766FE73.wem",
+                  "PrefetchSize": "4916"
+                }
+              }
+            },
+            {
+              "@Id": "3718447001",
+              "@Name": "Play_Mus_DLG_MS_2_1_part4_Song",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_1_part4_Song",
+              "@GUID": "{D41745DA-D11A-409C-AC26-4E46E3ED4D4D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "167.885376",
+              "@DurationMax": "167.885376",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "398808222",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_1_part4_Song.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_1_part4_Song_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "398808222",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_1_part4_Song.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_1_part4_Song_4766FE73.wem",
+                  "PrefetchSize": "4319"
+                }
+              }
+            },
+            {
+              "@Id": "1639293857",
+              "@Name": "Play_Mus_DLG_MS_2_4_CanCan",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_4_CanCan",
+              "@GUID": "{F034A708-9F65-46AF-9B5C-FAC481283EFD}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "995942484",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_CanCan.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_CanCan_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "995942484",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_CanCan.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_CanCan_4766FE73.wem",
+                  "PrefetchSize": "2632"
+                }
+              }
+            },
+            {
+              "@Id": "1602156909",
+              "@Name": "Play_Mus_DLG_MS_2_4_Metis",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_4_Metis",
+              "@GUID": "{5BC13328-3C45-4C11-8E7F-8439D0B36D72}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "54.016018",
+              "@DurationMax": "54.016018",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "564497018",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_Metis.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_Metis_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "564497018",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_Metis.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_Metis_4766FE73.wem",
+                  "PrefetchSize": "964"
+                }
+              }
+            },
+            {
+              "@Id": "3058086374",
+              "@Name": "Play_Mus_DLG_MS_2_4_Song",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_4_Song",
+              "@GUID": "{267BEC3A-CBBC-4F8B-B629-8C74131D41D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "64.589828",
+              "@DurationMax": "64.589828",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "65406948",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_Song.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_Song_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "65406948",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_Song.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_Song_4766FE73.wem",
+                  "PrefetchSize": "2883"
+                }
+              }
+            },
+            {
+              "@Id": "1845065827",
+              "@Name": "Play_Mus_DLG_MS_2_4_SongEnding",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_4_SongEnding",
+              "@GUID": "{727245CC-AB9E-452E-9CAD-08B8BF71FC77}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "29.883688",
+              "@DurationMax": "29.883688",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "465161439",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_SongEnding.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_SongEnding_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "465161439",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_SongEnding.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_4_SongEnding_4766FE73.wem",
+                  "PrefetchSize": "2516"
+                }
+              }
+            },
+            {
+              "@Id": "2105681205",
+              "@Name": "Play_Mus_DLG_MS_2_6_Battle",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_6_Battle",
+              "@GUID": "{249BA40D-1877-4CB6-BD64-88B628E4D08B}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "155082397",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "229499489",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "619429695",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "155082397",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition_4766FE73.wem",
+                    "PrefetchSize": "3037"
+                  },
+                  {
+                    "@Id": "229499489",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2_4766FE73.wem",
+                    "PrefetchSize": "2523"
+                  },
+                  {
+                    "@Id": "619429695",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1_4766FE73.wem",
+                    "PrefetchSize": "3944"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{E863B310-9D3B-4068-897C-3BCD123E6D12}",
+                    "Media": {
+                      "File": {
+                        "@Id": "155082397"
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{30A54A3F-ABA0-45DC-ADD2-FB285AC5A4E2}",
+                    "Media": {
+                      "File": {
+                        "@Id": "619429695"
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{38418BD2-14CB-43E2-8200-7FFDAEF39D74}",
+                    "Media": {
+                      "File": {
+                        "@Id": "229499489"
+                      }
+                    }
+                  }
+                ]
+              },
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "864145993",
+                  "@Name": "LP2",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\LP2",
+                  "@GUID": "{38418BD2-14CB-43E2-8200-7FFDAEF39D74}"
+                }
+              }
+            },
+            {
+              "@Id": "3964280777",
+              "@Name": "Play_Mus_DLG_MS_2_6_Battle_Ending",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_6_Battle_Ending",
+              "@GUID": "{116CE78B-4902-4001-B33F-8065F0066B38}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "155082397",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "229499489",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "619429695",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "155082397",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition_4766FE73.wem",
+                    "PrefetchSize": "3037"
+                  },
+                  {
+                    "@Id": "229499489",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2_4766FE73.wem",
+                    "PrefetchSize": "2523"
+                  },
+                  {
+                    "@Id": "619429695",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1_4766FE73.wem",
+                    "PrefetchSize": "3944"
+                  }
+                ]
+              },
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "3495945697",
+                  "@Name": "trans",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\trans",
+                  "@GUID": "{E863B310-9D3B-4068-897C-3BCD123E6D12}"
+                }
+              }
+            },
+            {
+              "@Id": "4029555133",
+              "@Name": "Play_Mus_DLG_MS_2_6_Battle_LP1",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_6_Battle_LP1",
+              "@GUID": "{15DB6ABD-304A-4C9E-988C-87FF344BD595}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "155082397",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "229499489",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "619429695",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "155082397",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition_4766FE73.wem",
+                    "PrefetchSize": "3037"
+                  },
+                  {
+                    "@Id": "229499489",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2_4766FE73.wem",
+                    "PrefetchSize": "2523"
+                  },
+                  {
+                    "@Id": "619429695",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1_4766FE73.wem",
+                    "PrefetchSize": "3944"
+                  }
+                ]
+              },
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "864145994",
+                  "@Name": "LP1",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\LP1",
+                  "@GUID": "{30A54A3F-ABA0-45DC-ADD2-FB285AC5A4E2}"
+                }
+              }
+            },
+            {
+              "@Id": "1070494973",
+              "@Name": "Play_Mus_DLG_MS_2_8_SongMMA",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_8_SongMMA",
+              "@GUID": "{207D30CC-BA32-4C35-9912-4F8B2BC5FDFB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "97.512901",
+              "@DurationMax": "97.512901",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "925652462",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_8_SongMMA.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_8_SongMMA_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "925652462",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_8_SongMMA.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_8_SongMMA_4766FE73.wem",
+                  "PrefetchSize": "1001"
+                }
+              }
+            },
+            {
+              "@Id": "2155029847",
+              "@Name": "Play_Mus_DLG_MS_2_S4_Priate",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_S4_Priate",
+              "@GUID": "{8BB8C299-F602-4B7B-9157-66637F59D363}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "89.114792",
+              "@DurationMax": "89.114792",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "653113448",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_S4_Priate.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_S4_Priate_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1652879260",
+              "@Name": "Play_Mus_DLG_MS_2_S4_Priate_Female_vo",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_S4_Priate_Female_vo",
+              "@GUID": "{2F122F78-3B36-47B6-9A58-3F1B2202FEAA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "87.875435",
+              "@DurationMax": "87.875435",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "772905619",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_S4_Priate_Female_vo.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_S4_Priate_Female_vo_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "530993249",
+              "@Name": "Play_Mus_DLG_MS_2_S4_Priate_Male_vo",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_S4_Priate_Male_vo",
+              "@GUID": "{33F7CBC0-A9C2-43FC-B4AB-B7753CCCAB37}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "87.875435",
+              "@DurationMax": "87.875435",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "863563371",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_S4_Priate_Male_vo.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_2_S4_Priate_Male_vo_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1982847818",
+              "@Name": "Play_Mus_DLG_MS_2_S5",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_2_S5",
+              "@GUID": "{97886D58-91CA-46C0-9A81-1E9D2E509385}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "40.45623",
+              "@DurationMax": "40.45623",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1035464985",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS02_S5.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS02_S5_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2952855299",
+              "@Name": "Play_Mus_DLG_MS_3_10_2_MGSAlert",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_10_2_MGSAlert",
+              "@GUID": "{19789A6C-3A8A-4C82-81F3-B3D207D06343}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "315444540",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_DLG_MS_3_10_2.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_DLG_MS_3_10_2_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "315444540",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_DLG_MS_3_10_2.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_DLG_MS_3_10_2_4766FE73.wem",
+                  "PrefetchSize": "4901"
+                }
+              }
+            },
+            {
+              "@Id": "348473217",
+              "@Name": "Play_Mus_DLG_MS_3_22_1_Moliere_Ending",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_22_1_Moliere_Ending",
+              "@GUID": "{1C4B4C8C-654A-46D3-878B-B03411D0E666}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "68.564285",
+              "@DurationMax": "68.564285",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "532171341",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Crying Waltz 11.04 CutScene Ver..wav",
+                  "Path": "SFX\\Music_Temp\\Crying Waltz 11.04 CutScene Ver._4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "532171341",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Crying Waltz 11.04 CutScene Ver..wav",
+                  "Path": "SFX\\Music_Temp\\Crying Waltz 11.04 CutScene Ver._4766FE73.wem",
+                  "PrefetchSize": "2687"
+                }
+              }
+            },
+            {
+              "@Id": "661969193",
+              "@Name": "Play_Mus_DLG_MS_3_22_1_Moliere_Memories",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_22_1_Moliere_Memories",
+              "@GUID": "{82079B10-CD58-4EB7-AC71-DB23C5713BD0}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "539779041",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\MUS_DLG_Moliere_Memories.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\MUS_DLG_Moliere_Memories_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "539779041",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\MUS_DLG_Moliere_Memories.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\MUS_DLG_Moliere_Memories_4766FE73.wem",
+                  "PrefetchSize": "881"
+                }
+              }
+            },
+            {
+              "@Id": "323563716",
+              "@Name": "Play_Mus_DLG_MS_3_22_1_Moliere_Musicbox",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_22_1_Moliere_Musicbox",
+              "@GUID": "{AAFDE159-B09E-4AD1-97AB-D98464C5ACCF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "202.919998",
+              "@DurationMax": "202.919998",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "289048866",
+                  "@Language": "SFX",
+                  "ShortName": "Music_AI\\Mus_DLG_Moliere_Musicbox.wav",
+                  "Path": "SFX\\Music_AI\\Mus_DLG_Moliere_Musicbox_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "289048866",
+                  "@Language": "SFX",
+                  "ShortName": "Music_AI\\Mus_DLG_Moliere_Musicbox.wav",
+                  "Path": "SFX\\Music_AI\\Mus_DLG_Moliere_Musicbox_4766FE73.wem",
+                  "PrefetchSize": "4781"
+                }
+              }
+            },
+            {
+              "@Id": "985617799",
+              "@Name": "Play_Mus_DLG_MS_3_22_1_Moliere_Rise",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_22_1_Moliere_Rise",
+              "@GUID": "{3DCDFF37-96C0-4811-88A2-96F2BC8C1350}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "782837273",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Moliere Birth Rise Temp.wav",
+                  "Path": "SFX\\Music_Temp\\Moliere Birth Rise Temp_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "782837273",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Moliere Birth Rise Temp.wav",
+                  "Path": "SFX\\Music_Temp\\Moliere Birth Rise Temp_4766FE73.wem",
+                  "PrefetchSize": "1890"
+                }
+              }
+            },
+            {
+              "@Id": "3637164481",
+              "@Name": "Play_Mus_DLG_MS_3_26",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_26",
+              "@GUID": "{EEEC74C7-E594-4C2C-A667-F7F3A3F48E78}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "519.895996",
+              "@DurationMax": "519.895996",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "619396410",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_3_26.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_3_26_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "619396410",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_3_26.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_3_26_4766FE73.wem",
+                  "PrefetchSize": "8192"
+                }
+              }
+            },
+            {
+              "@Id": "252247385",
+              "@Name": "Play_Mus_DLG_MS_3_27_2_Part6",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_27_2_Part6",
+              "@GUID": "{1526F8C7-9A72-4B36-B206-C89ACB1A7240}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "169.559326",
+              "@DurationMax": "169.559326",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "885022616",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_3_28.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_3_28_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "885022616",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_MS_3_28.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_MS_3_28_4766FE73.wem",
+                  "PrefetchSize": "3550"
+                }
+              }
+            },
+            {
+              "@Id": "1608852569",
+              "@Name": "Play_Mus_DLG_MS_3_30_Battle",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_30_Battle",
+              "@GUID": "{A8FF094C-C45B-447E-A03F-F4A30A6A6EB6}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "155082397",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "229499489",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "537094441",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Outro.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Outro_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "619429695",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "629850230",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Intro.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Intro_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "155082397",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Transition_4766FE73.wem",
+                    "PrefetchSize": "3037"
+                  },
+                  {
+                    "@Id": "229499489",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Loop2_4766FE73.wem",
+                    "PrefetchSize": "2523"
+                  },
+                  {
+                    "@Id": "537094441",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Outro.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Outro_4766FE73.wem",
+                    "PrefetchSize": "1127"
+                  },
+                  {
+                    "@Id": "619429695",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_loop1_4766FE73.wem",
+                    "PrefetchSize": "3944"
+                  },
+                  {
+                    "@Id": "629850230",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Intro.wav",
+                    "Path": "SFX\\Music\\Drama\\Neutral\\Mus_DLG_Neutral_Bettle_93bpm_v3_Intro_4766FE73.wem",
+                    "PrefetchSize": "2023"
+                  }
+                ]
+              },
+              "SwitchContainers": {
+                "SwitchContainer": [
+                  {
+                    "@SwitchValue": "{E863B310-9D3B-4068-897C-3BCD123E6D12}",
+                    "Media": {
+                      "File": {
+                        "@Id": "155082397"
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{30A54A3F-ABA0-45DC-ADD2-FB285AC5A4E2}",
+                    "Media": {
+                      "File": [
+                        {
+                          "@Id": "619429695"
+                        },
+                        {
+                          "@Id": "629850230"
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{38418BD2-14CB-43E2-8200-7FFDAEF39D74}",
+                    "Media": {
+                      "File": {
+                        "@Id": "229499489"
+                      }
+                    }
+                  },
+                  {
+                    "@SwitchValue": "{89844C23-7A1E-4323-8FAA-290F800E97BF}",
+                    "Media": {
+                      "File": {
+                        "@Id": "537094441"
+                      }
+                    }
+                  }
+                ]
+              },
+              "ActionPostEvent": {
+                "ActionPostEventEntry": {
+                  "@Id": "2001828510",
+                  "@Name": "Set_Switch_LP1",
+                  "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Set_Switch_LP1",
+                  "@GUID": "{9B5BB7EB-E9A9-4034-BB0C-BCEE4AF68E83}"
+                }
+              }
+            },
+            {
+              "@Id": "2067601733",
+              "@Name": "Play_Mus_DLG_MS_3_30_Battle_Ending",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_30_Battle_Ending",
+              "@GUID": "{5599B804-ED34-4847-9F5D-07019FDA890E}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "3966194980",
+                  "@Name": "Ending",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\Ending",
+                  "@GUID": "{89844C23-7A1E-4323-8FAA-290F800E97BF}"
+                }
+              }
+            },
+            {
+              "@Id": "2369289666",
+              "@Name": "Play_Mus_DLG_MS_3_30_Battle_LP2",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_30_Battle_LP2",
+              "@GUID": "{4A1AE769-5B47-4FF5-8876-E3692E2874DB}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "864145993",
+                  "@Name": "LP2",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\LP2",
+                  "@GUID": "{38418BD2-14CB-43E2-8200-7FFDAEF39D74}"
+                }
+              }
+            },
+            {
+              "@Id": "1035914490",
+              "@Name": "Play_Mus_DLG_MS_3_30_Battle_Trans",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_30_Battle_Trans",
+              "@GUID": "{413A61AE-978A-4E46-9510-1330CB794B57}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "3495945697",
+                  "@Name": "trans",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\trans",
+                  "@GUID": "{E863B310-9D3B-4068-897C-3BCD123E6D12}"
+                }
+              }
+            },
+            {
+              "@Id": "1282668717",
+              "@Name": "Play_Mus_DLG_MS_3_3_1_MoliereMV",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_3_1_MoliereMV",
+              "@GUID": "{4E9010C9-633C-49CE-B492-EB63133127AF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "60.",
+              "@DurationMax": "60.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "457214616",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\FLASHBANG_MP250701_T01_Full_250713.wav",
+                  "Path": "SFX\\Music_Temp\\FLASHBANG_MP250701_T01_Full_250713_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "457214616",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\FLASHBANG_MP250701_T01_Full_250713.wav",
+                  "Path": "SFX\\Music_Temp\\FLASHBANG_MP250701_T01_Full_250713_4766FE73.wem",
+                  "PrefetchSize": "4448"
+                }
+              }
+            },
+            {
+              "@Id": "2611549783",
+              "@Name": "Play_Mus_DLG_MS_3_4_4_BusDeparture",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_4_4_BusDeparture",
+              "@GUID": "{2D057957-ECD6-4BEE-9E22-015818D84FF1}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1041593968",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\SMG-Mus_DLG_Neutral_Departure-0721.wav",
+                  "Path": "SFX\\Music_Temp\\SMG-Mus_DLG_Neutral_Departure-0721_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1041593968",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\SMG-Mus_DLG_Neutral_Departure-0721.wav",
+                  "Path": "SFX\\Music_Temp\\SMG-Mus_DLG_Neutral_Departure-0721_4766FE73.wem",
+                  "PrefetchSize": "5277"
+                }
+              }
+            },
+            {
+              "@Id": "130523436",
+              "@Name": "Play_Mus_DLG_MS_3_9_1_MoliereDebut",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_MS_3_9_1_MoliereDebut",
+              "@GUID": "{8BE98F3B-91C6-4109-9411-E5CC6A6FDE55}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "187.300003",
+              "@DurationMax": "187.300003",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "159890165",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_moonlight.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_moonlight_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "159890165",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Mus_moonlight.wav",
+                  "Path": "SFX\\Music_Temp\\Mus_moonlight_4766FE73.wem",
+                  "PrefetchSize": "1980"
+                }
+              }
+            },
+            {
+              "@Id": "1320900779",
+              "@Name": "Play_Mus_DLG_Nana_105_Kagura",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Nana_105_Kagura",
+              "@GUID": "{9763064E-0331-4D19-9C81-C6EDAD431831}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "181554199",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Mini\\Mus_Drama_Nana_05_Kagura.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Mini\\Mus_Drama_Nana_05_Kagura_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "181554199",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Mini\\Mus_Drama_Nana_05_Kagura.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Mini\\Mus_Drama_Nana_05_Kagura_4766FE73.wem",
+                  "PrefetchSize": "2745"
+                }
+              }
+            },
+            {
+              "@Id": "4089887289",
+              "@Name": "Play_Mus_DLG_RideOn_3_32_CHN",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_RideOn_3_32_CHN",
+              "@GUID": "{726AB4CE-B30C-44F3-A1F3-E73E2B7669CB}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "203960306",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_3-32_CHN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_3-32_CHN_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "203960306",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_3-32_CHN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_3-32_CHN_4766FE73.wem",
+                  "PrefetchSize": "1356"
+                }
+              }
+            },
+            {
+              "@Id": "4191549882",
+              "@Name": "Play_Mus_DLG_RideOn_3_32_JP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_RideOn_3_32_JP",
+              "@GUID": "{346830D0-F94B-4599-BEB6-F3FA982B27DE}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "231803110",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_3-32_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_3-32_JP_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "231803110",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_3-32_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_3-32_JP_4766FE73.wem",
+                  "PrefetchSize": "3360"
+                }
+              }
+            },
+            {
+              "@Id": "1125478104",
+              "@Name": "Play_Mus_DLG_Rideon_Ballad",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Ballad",
+              "@GUID": "{D6C2A541-C75E-42CA-9DF9-4DF52378569C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "65.423042",
+              "@DurationMax": "65.423042",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "834962388",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Ballad_Inst.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Ballad_Inst_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "834962388",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Ballad_Inst.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Ballad_Inst_4766FE73.wem",
+                  "PrefetchSize": "1088"
+                }
+              }
+            },
+            {
+              "@Id": "4003184701",
+              "@Name": "Play_Mus_DLG_Rideon_Ballad_JP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Ballad_JP",
+              "@GUID": "{E972E15F-739E-4BF0-A0D2-A27F1C939799}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "65.423042",
+              "@DurationMax": "65.423042",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "834962388",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Ballad_Inst.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Ballad_Inst_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "834962388",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Ballad_Inst.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Ballad_Inst_4766FE73.wem",
+                  "PrefetchSize": "1088"
+                }
+              }
+            },
+            {
+              "@Id": "827403860",
+              "@Name": "Play_Mus_DLG_Rideon_BurningVer_CHN",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_BurningVer_CHN",
+              "@GUID": "{DBDA4AA2-3C81-4274-A2C4-CCC10385D36B}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "19023244",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_CHN.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_CHN_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "177390515",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_Inst.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_Inst_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "19023244",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_CHN.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_CHN_4766FE73.wem",
+                    "PrefetchSize": "4720"
+                  },
+                  {
+                    "@Id": "177390515",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_Inst.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_Inst_4766FE73.wem",
+                    "PrefetchSize": "4228"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2730914769",
+              "@Name": "Play_Mus_DLG_Rideon_BurningVer_JP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_BurningVer_JP",
+              "@GUID": "{70D56BDB-4F9A-4485-A264-6A1CBFFC2BCF}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "177390515",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_Inst.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_Inst_4766FE73.wem"
+                  },
+                  {
+                    "@Id": "918243563",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\burning ride on temp 0428.wav",
+                    "Path": "SFX\\Music_Temp\\burning ride on temp 0428_4766FE73.wem"
+                  }
+                ]
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "177390515",
+                    "@Language": "SFX",
+                    "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_Inst.wav",
+                    "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Pots_People_Inst_4766FE73.wem",
+                    "PrefetchSize": "4228"
+                  },
+                  {
+                    "@Id": "918243563",
+                    "@Language": "SFX",
+                    "ShortName": "Music_Temp\\burning ride on temp 0428.wav",
+                    "Path": "SFX\\Music_Temp\\burning ride on temp 0428_4766FE73.wem",
+                    "PrefetchSize": "4336"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2033183482",
+              "@Name": "Play_Mus_DLG_Rideon_BurningVer_S31_CN",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_BurningVer_S31_CN",
+              "@GUID": "{933F22B6-5FB4-4A84-831A-C17B59494E94}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "110.690475",
+              "@DurationMax": "110.690475",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "453652339",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_BurningVer_S31_CN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_BurningVer_S31_CN_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "453652339",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_BurningVer_S31_CN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_BurningVer_S31_CN_4766FE73.wem",
+                  "PrefetchSize": "1608"
+                }
+              }
+            },
+            {
+              "@Id": "1915740159",
+              "@Name": "Play_Mus_DLG_Rideon_BurningVer_S31_JP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_BurningVer_S31_JP",
+              "@GUID": "{5A82FD51-0276-44B1-B766-38156B945E60}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "110.690475",
+              "@DurationMax": "110.690475",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "246676627",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_BurningVer_S31_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_BurningVer_S31_JP_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "246676627",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_BurningVer_S31_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_BurningVer_S31_JP_4766FE73.wem",
+                  "PrefetchSize": "1608"
+                }
+              }
+            },
+            {
+              "@Id": "1689781058",
+              "@Name": "Play_Mus_DLG_Rideon_Chorus_CHN",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Chorus_CHN",
+              "@GUID": "{2B477274-FF95-4FBC-87F1-2797141C39B9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "140.16481",
+              "@DurationMax": "140.16481",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "757644120",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_CHN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_CHN_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "757644120",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_CHN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_CHN_4766FE73.wem",
+                  "PrefetchSize": "3668"
+                }
+              }
+            },
+            {
+              "@Id": "787590969",
+              "@Name": "Play_Mus_DLG_Rideon_Chorus_Inst",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Chorus_Inst",
+              "@GUID": "{82ED1828-30CE-4F44-9155-234F1C8718D3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "139.578949",
+              "@DurationMax": "139.578949",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "605377175",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_Inst.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_Inst_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "605377175",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_Inst.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_Inst_4766FE73.wem",
+                  "PrefetchSize": "4278"
+                }
+              }
+            },
+            {
+              "@Id": "4027689351",
+              "@Name": "Play_Mus_DLG_Rideon_Chorus_JP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Chorus_JP",
+              "@GUID": "{53474939-E6B2-4240-9385-08280C16FAEB}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "221662225",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_JP_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "221662225",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Chorus_JP_4766FE73.wem",
+                  "PrefetchSize": "4056"
+                }
+              }
+            },
+            {
+              "@Id": "4102663570",
+              "@Name": "Play_Mus_DLG_Rideon_DailyVer",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_DailyVer",
+              "@GUID": "{6851556C-4A84-4574-88C0-B4E6FE5DF6A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "100.",
+              "@DurationMax": "100.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "761490798",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Riders\\Mus_Drama_UC_Song_QianZiVariation.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Riders\\Mus_Drama_UC_Song_QianZiVariation_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "761490798",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Riders\\Mus_Drama_UC_Song_QianZiVariation.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Riders\\Mus_Drama_UC_Song_QianZiVariation_4766FE73.wem",
+                  "PrefetchSize": "3010"
+                }
+              }
+            },
+            {
+              "@Id": "2919991472",
+              "@Name": "Play_Mus_DLG_Rideon_Emotional",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Emotional",
+              "@GUID": "{C78CFB96-73A9-4601-A636-20D6FD15BB03}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "928184652",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Rideon Emotional Temp.wav",
+                  "Path": "SFX\\Music_Temp\\Rideon Emotional Temp_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "928184652",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Rideon Emotional Temp.wav",
+                  "Path": "SFX\\Music_Temp\\Rideon Emotional Temp_4766FE73.wem",
+                  "PrefetchSize": "4402"
+                }
+              }
+            },
+            {
+              "@Id": "1889701980",
+              "@Name": "Play_Mus_DLG_Rideon_Musicbox",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Musicbox",
+              "@GUID": "{E89EEF9A-6E85-4D8C-B6B3-D7BB6F493C74}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "29967167",
+                  "@Language": "SFX",
+                  "ShortName": "Music_AI\\Mus_DLG_Rideon_Musicbox.wav",
+                  "Path": "SFX\\Music_AI\\Mus_DLG_Rideon_Musicbox_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "29967167",
+                  "@Language": "SFX",
+                  "ShortName": "Music_AI\\Mus_DLG_Rideon_Musicbox.wav",
+                  "Path": "SFX\\Music_AI\\Mus_DLG_Rideon_Musicbox_4766FE73.wem",
+                  "PrefetchSize": "2020"
+                }
+              }
+            },
+            {
+              "@Id": "1219113385",
+              "@Name": "Play_Mus_DLG_RideOn_MV_CHN",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_RideOn_MV_CHN",
+              "@GUID": "{F3A1F73F-342A-46C5-BB54-977ABE1D1812}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "150208745",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_MV_CHN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_MV_CHN_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "150208745",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_MV_CHN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_MV_CHN_4766FE73.wem",
+                  "PrefetchSize": "3301"
+                }
+              }
+            },
+            {
+              "@Id": "3280538218",
+              "@Name": "Play_Mus_DLG_RideOn_MV_JP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_RideOn_MV_JP",
+              "@GUID": "{81C7033D-217A-4D5C-83F5-0BAB0B9B7CB2}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "570720834",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_MV_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_MV_JP_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "570720834",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_MV_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_MV_JP_4766FE73.wem",
+                  "PrefetchSize": "3341"
+                }
+              }
+            },
+            {
+              "@Id": "2123338797",
+              "@Name": "Play_Mus_DLG_Rideon_Original_CHN",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Original_CHN",
+              "@GUID": "{D9826FAD-0C7F-4D5E-A164-8F2D69A8773D}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "305214221",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Original_Instrumental.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Original_Instrumental_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "305214221",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Original_Instrumental.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Original_Instrumental_4766FE73.wem",
+                  "PrefetchSize": "4432"
+                }
+              }
+            },
+            {
+              "@Id": "52730766",
+              "@Name": "Play_Mus_DLG_Rideon_Original_JP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_Original_JP",
+              "@GUID": "{22B14C9F-A137-4E0E-851B-542789077467}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "305214221",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Original_Instrumental.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Original_Instrumental_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "305214221",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Original_Instrumental.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_Original_Instrumental_4766FE73.wem",
+                  "PrefetchSize": "4432"
+                }
+              }
+            },
+            {
+              "@Id": "1108764357",
+              "@Name": "Play_Mus_DLG_Rideon_PreChorus_CHN",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_PreChorus_CHN",
+              "@GUID": "{479664CD-D2CB-48E2-8E61-539615949919}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "158.143997",
+              "@DurationMax": "158.143997",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "450894298",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_Prechorus_CHN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_Prechorus_CHN_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "450894298",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_Prechorus_CHN.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_Prechorus_CHN_4766FE73.wem",
+                  "PrefetchSize": "3921"
+                }
+              }
+            },
+            {
+              "@Id": "3842607046",
+              "@Name": "Play_Mus_DLG_Rideon_PreChorus_JP",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_PreChorus_JP",
+              "@GUID": "{15A574F9-382C-40B2-BEE2-BD2087F0F636}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "158.143997",
+              "@DurationMax": "158.143997",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "200862432",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_Prechorus_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_Prechorus_JP_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "200862432",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_Prechorus_JP.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_RideOn_Prechorus_JP_4766FE73.wem",
+                  "PrefetchSize": "4061"
+                }
+              }
+            },
+            {
+              "@Id": "2478208556",
+              "@Name": "Play_Mus_DLG_Rideon_UC_GuitarSolo",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Rideon_UC_GuitarSolo",
+              "@GUID": "{BE0A11AC-B61D-49C3-8ED6-486B55950A72}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "30.374699",
+              "@DurationMax": "30.374699",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "410821136",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_UC_GuitarSolo.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_UC_GuitarSolo_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "410821136",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_UC_GuitarSolo.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_Rideon_UC_GuitarSolo_4766FE73.wem",
+                  "PrefetchSize": "478"
+                }
+              }
+            },
+            {
+              "@Id": "2037958702",
+              "@Name": "Play_Mus_DLG_Sections_01",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Sections_01",
+              "@GUID": "{6FA0EB1C-6795-483B-B463-862B4F106844}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "479417617",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\MS_00\\Mus_DLG_Sections_01_bpm150_Loop.wav",
+                  "Path": "SFX\\Music\\Battle\\MS_00\\Mus_DLG_Sections_01_bpm150_Loop_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "479417617",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Battle\\MS_00\\Mus_DLG_Sections_01_bpm150_Loop.wav",
+                  "Path": "SFX\\Music\\Battle\\MS_00\\Mus_DLG_Sections_01_bpm150_Loop_4766FE73.wem",
+                  "PrefetchSize": "2306"
+                }
+              }
+            },
+            {
+              "@Id": "2037958701",
+              "@Name": "Play_Mus_DLG_Sections_02",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Sections_02",
+              "@GUID": "{55E9A50E-B8F2-48E8-ADDB-800E2B86162E}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "78988333",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Prelude_Battle_Music_BGM_Tr02_Leadless.wav",
+                  "Path": "SFX\\Music_Temp\\Prelude_Battle_Music_BGM_Tr02_Leadless_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "78988333",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Prelude_Battle_Music_BGM_Tr02_Leadless.wav",
+                  "Path": "SFX\\Music_Temp\\Prelude_Battle_Music_BGM_Tr02_Leadless_4766FE73.wem",
+                  "PrefetchSize": "3072"
+                }
+              }
+            },
+            {
+              "@Id": "2037958700",
+              "@Name": "Play_Mus_DLG_Sections_03",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_Sections_03",
+              "@GUID": "{53DFF1D6-9489-4916-9D8B-84F2ED6B395A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "63.059727",
+              "@DurationMax": "63.059727",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "985335985",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Prelude_Battle_Music_BGM_Tr04_250616_2.wav",
+                  "Path": "SFX\\Music_Temp\\Prelude_Battle_Music_BGM_Tr04_250616_2_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "985335985",
+                  "@Language": "SFX",
+                  "ShortName": "Music_Temp\\Prelude_Battle_Music_BGM_Tr04_250616_2.wav",
+                  "Path": "SFX\\Music_Temp\\Prelude_Battle_Music_BGM_Tr04_250616_2_4766FE73.wem",
+                  "PrefetchSize": "3506"
+                }
+              }
+            },
+            {
+              "@Id": "1790015835",
+              "@Name": "Play_Mus_DLG_UC_300_Theme_Qianzi",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_UC_300_Theme_Qianzi",
+              "@GUID": "{55E1ABDC-79B0-42F3-A97B-96B4470E9646}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "100.",
+              "@DurationMax": "100.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "761490798",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Riders\\Mus_Drama_UC_Song_QianZiVariation.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Riders\\Mus_Drama_UC_Song_QianZiVariation_4766FE73.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "761490798",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\Drama\\Special\\Riders\\Mus_Drama_UC_Song_QianZiVariation.wav",
+                  "Path": "SFX\\Music\\Drama\\Special\\Riders\\Mus_Drama_UC_Song_QianZiVariation_4766FE73.wem",
+                  "PrefetchSize": "3010"
+                }
+              }
+            },
+            {
+              "@Id": "2025728569",
+              "@Name": "Play_Mus_DLG_UC_Date_Song",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Play_Mus_DLG_UC_Date_Song",
+              "@GUID": "{1F7D3952-10EC-4DBA-ABF2-523AA953675F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "70.625",
+              "@DurationMax": "70.625",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "724598953",
+                  "@Language": "SFX",
+                  "ShortName": "Music\\DLG\\DLG_Customized\\Mus_DLG_UC_Date_Song.wav",
+                  "Path": "SFX\\Music\\DLG\\DLG_Customized\\Mus_DLG_UC_Date_Song_4766FE73.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3018162116",
+              "@Name": "Set_State_Mus_DLG_Sections_01",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Set_State_Mus_DLG_Sections_01",
+              "@GUID": "{5D106761-24A5-4489-9DBE-36728EFF1EBF}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "777624407",
+                  "@Name": "Mus_DLG_Sections_01",
+                  "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_Sections\\Mus_DLG_Sections_01",
+                  "@GUID": "{B4CC6C8E-D393-4D39-ACF6-6B91C4F4E9C1}"
+                }
+              }
+            },
+            {
+              "@Id": "3018162119",
+              "@Name": "Set_State_Mus_DLG_Sections_02",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Set_State_Mus_DLG_Sections_02",
+              "@GUID": "{F6FA7D72-A21D-4D76-B743-F15655E6F440}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "777624404",
+                  "@Name": "Mus_DLG_Sections_02",
+                  "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_Sections\\Mus_DLG_Sections_02",
+                  "@GUID": "{2F091854-C12D-457F-B404-955396011230}"
+                }
+              }
+            },
+            {
+              "@Id": "3018162118",
+              "@Name": "Set_State_Mus_DLG_Sections_03",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Set_State_Mus_DLG_Sections_03",
+              "@GUID": "{DFB8FEDD-8800-47A3-8C26-6849EC68D1FC}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetState": {
+                "ActionSetStateEntry": {
+                  "@Id": "777624405",
+                  "@Name": "Mus_DLG_Sections_03",
+                  "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_Sections\\Mus_DLG_Sections_03",
+                  "@GUID": "{C3137D8D-8946-4BE5-A815-4631AC70D60C}"
+                }
+              }
+            },
+            {
+              "@Id": "2001828510",
+              "@Name": "Set_Switch_LP1",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Customized\\Set_Switch_LP1",
+              "@GUID": "{9B5BB7EB-E9A9-4034-BB0C-BCEE4AF68E83}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.",
+              "ActionSetSwitch": {
+                "ActionSetSwitchEntry": {
+                  "@Id": "864145994",
+                  "@Name": "LP1",
+                  "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\LP1",
+                  "@GUID": "{30A54A3F-ABA0-45DC-ADD2-FB285AC5A4E2}"
+                }
+              }
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "1669332086",
+              "@Name": "Music_Playback_Speed",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_Playback_Speed",
+              "@GUID": "{E3A34DB7-927C-4A7B-AC9C-102179F1C5AA}"
+            },
+            {
+              "@Id": "3964657321",
+              "@Name": "Music_DLG_Dynamic_Rhythm",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_DLG_Dynamic_Rhythm",
+              "@GUID": "{7BD311B9-FA84-4B43-9B21-EEC333539F3D}"
+            }
+          ]
+        },
+        "StateGroups": {
+          "StateGroup": [
+            {
+              "@Id": "777624404",
+              "@Name": "Mus_DLG_Sections_02",
+              "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_Sections\\Mus_DLG_Sections_02",
+              "@GUID": "{2F091854-C12D-457F-B404-955396011230}",
+              "States": {}
+            },
+            {
+              "@Id": "777624405",
+              "@Name": "Mus_DLG_Sections_03",
+              "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_Sections\\Mus_DLG_Sections_03",
+              "@GUID": "{C3137D8D-8946-4BE5-A815-4631AC70D60C}",
+              "States": {}
+            },
+            {
+              "@Id": "777624407",
+              "@Name": "Mus_DLG_Sections_01",
+              "@ObjectPath": "\\States\\Music\\Music_DLG\\Mus_DLG_Sections\\Mus_DLG_Sections_01",
+              "@GUID": "{B4CC6C8E-D393-4D39-ACF6-6B91C4F4E9C1}",
+              "States": {}
+            }
+          ]
+        },
+        "SwitchGroups": {
+          "SwitchGroup": [
+            {
+              "@Id": "864145993",
+              "@Name": "LP2",
+              "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\LP2",
+              "@GUID": "{38418BD2-14CB-43E2-8200-7FFDAEF39D74}",
+              "Switches": {}
+            },
+            {
+              "@Id": "864145994",
+              "@Name": "LP1",
+              "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\LP1",
+              "@GUID": "{30A54A3F-ABA0-45DC-ADD2-FB285AC5A4E2}",
+              "Switches": {}
+            },
+            {
+              "@Id": "1653998285",
+              "@Name": "Music_DLG_Battle",
+              "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle",
+              "@GUID": "{92D80B97-C004-49CB-8920-8CBFBEDD70A7}",
+              "Switches": {
+                "Switch": [
+                  {
+                    "@Id": "3495945697",
+                    "@Name": "trans",
+                    "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\trans",
+                    "@GUID": "{E863B310-9D3B-4068-897C-3BCD123E6D12}"
+                  },
+                  {
+                    "@Id": "864145994",
+                    "@Name": "LP1",
+                    "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\LP1",
+                    "@GUID": "{30A54A3F-ABA0-45DC-ADD2-FB285AC5A4E2}"
+                  },
+                  {
+                    "@Id": "864145993",
+                    "@Name": "LP2",
+                    "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\LP2",
+                    "@GUID": "{38418BD2-14CB-43E2-8200-7FFDAEF39D74}"
+                  },
+                  {
+                    "@Id": "3966194980",
+                    "@Name": "Ending",
+                    "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\Ending",
+                    "@GUID": "{89844C23-7A1E-4323-8FAA-290F800E97BF}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3495945697",
+              "@Name": "trans",
+              "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\trans",
+              "@GUID": "{E863B310-9D3B-4068-897C-3BCD123E6D12}",
+              "Switches": {}
+            },
+            {
+              "@Id": "3964657321",
+              "@Name": "Music_DLG_Dynamic_Rhythm",
+              "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm",
+              "@GUID": "{EDDEE518-7BC3-431D-B9F9-B08F8363EA7F}",
+              "Switches": {
+                "Switch": [
+                  {
+                    "@Id": "422662156",
+                    "@Name": "Music_DLG_Dynamic_Rhythm_0",
+                    "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm\\Music_DLG_Dynamic_Rhythm_0",
+                    "@GUID": "{DE39FB00-E31E-4996-8712-8A4BA39A2398}"
+                  },
+                  {
+                    "@Id": "422662157",
+                    "@Name": "Music_DLG_Dynamic_Rhythm_1",
+                    "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm\\Music_DLG_Dynamic_Rhythm_1",
+                    "@GUID": "{EFF01835-0A58-43B0-BD3B-896855ED8DD4}"
+                  },
+                  {
+                    "@Id": "422662158",
+                    "@Name": "Music_DLG_Dynamic_Rhythm_2",
+                    "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm\\Music_DLG_Dynamic_Rhythm_2",
+                    "@GUID": "{847B1DA5-4566-493B-9651-4A74C8539838}"
+                  },
+                  {
+                    "@Id": "422662159",
+                    "@Name": "Music_DLG_Dynamic_Rhythm_3",
+                    "@ObjectPath": "\\Switches\\Music\\Music_DLG_Dynamic_Rhythm\\Music_DLG_Dynamic_Rhythm_3",
+                    "@GUID": "{6CC31789-5CA1-46BD-8BFA-80590035620C}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3966194980",
+              "@Name": "Ending",
+              "@ObjectPath": "\\Switches\\Music\\Music_DLG_Battle\\Ending",
+              "@GUID": "{89844C23-7A1E-4323-8FAA-290F800E97BF}",
+              "Switches": {}
+            }
+          ]
+        }
+      }
+    }
+  }
+}

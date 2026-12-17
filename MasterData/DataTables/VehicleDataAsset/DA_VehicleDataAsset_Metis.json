@@ -1,0 +1,567 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Metis.BP_Vehicle_Metis_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Metis_Display.BP_Vehichle_Metis_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Fish_01",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T22/Prop/SK_Metis_Fish_01.SK_Metis_Fish_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Fish_02",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T22/Prop/SK_Metis_Fish_02.SK_Metis_Fish_02",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Fish_03",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T22/Prop/SK_Metis_Fish_03.SK_Metis_Fish_03",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Fish_04",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T22/Prop/SK_Metis_Fish_04.SK_Metis_Fish_04",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T22/Model/SK_T22_Ctrl.SK_T22_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T22/Model/SK_T22.SK_T22",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/Low/NS_Metis_Motoshow_Qi_Trail_002_Low.NS_Metis_Motoshow_Qi_Trail_002_Low",
+          "SocketName": "M_Jiao_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/Low/NS_Metis_MS_Eye_002_Low.NS_Metis_MS_Eye_002_Low",
+          "SocketName": "M_Jiao_jnt",
+          "RelativeLoc": [
+            -9.940186,
+            16.180969,
+            21.337297
+          ],
+          "RelativeRot": [
+            -60.749477,
+            -172.100677,
+            134.715027
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/Low/NS_Metis_MS_Eye_003_Low.NS_Metis_MS_Eye_003_Low",
+          "SocketName": "M_Jiao_jnt",
+          "RelativeLoc": [
+            -9.81636,
+            15.77795,
+            -21.198298
+          ],
+          "RelativeRot": [
+            -60.82515,
+            7.552929,
+            -43.381187
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/Low/NS_Metis_Motoshow_Wei_Trail_001_Low.NS_Metis_Motoshow_Wei_Trail_001_Low",
+          "SocketName": "M_tail_D_02_jnt",
+          "RelativeLoc": [
+            -6.944879,
+            -7.437626,
+            -0.102266
+          ],
+          "RelativeRot": [
+            0.0011,
+            -15.000985,
+            -89.998917
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/Low/NS_Metis_Motoshow_Splash_07_Low.NS_Metis_Motoshow_Splash_07_Low",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -0.000941,
+            77.348358,
+            96.265396
+          ],
+          "RelativeRot": [
+            -90.0,
+            159.443954,
+            110.557739
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/Low/NS_Metis_Motoshow_Splash_07_Low.NS_Metis_Motoshow_Splash_07_Low",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -0.001268,
+            79.8881,
+            -99.869293
+          ],
+          "RelativeRot": [
+            -90.0,
+            49.398705,
+            -139.396881
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/Low/NS_Metis_Motoshow_Qi_Trail_001_Low.NS_Metis_Motoshow_Qi_Trail_001_Low",
+          "SocketName": "R_Yuqi_A_001_jnt",
+          "RelativeLoc": [
+            0.001807,
+            0.000386,
+            0.001786
+          ],
+          "RelativeRot": [
+            -4.092711,
+            182.873505,
+            -35.098755
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/Low/NS_Metis_Motoshow_Qi_Trail_001_Low.NS_Metis_Motoshow_Qi_Trail_001_Low",
+          "SocketName": "L_Yuqi_A_001_jnt",
+          "RelativeLoc": [
+            0.001805,
+            0.000384,
+            0.001786
+          ],
+          "RelativeRot": [
+            4.08947,
+            362.874115,
+            -144.904785
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T22/Model/SK_T22_Ctrl.SK_T22_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T22/Model/SK_T22.SK_T22",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/NS_Metis_Motoshow_Qi_Trail_002.NS_Metis_Motoshow_Qi_Trail_002",
+          "SocketName": "M_Jiao_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/NS_Metis_MS_Eye_002.NS_Metis_MS_Eye_002",
+          "SocketName": "M_Jiao_jnt",
+          "RelativeLoc": [
+            -9.940186,
+            16.180969,
+            21.337297
+          ],
+          "RelativeRot": [
+            -60.749477,
+            -172.100677,
+            134.715027
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/NS_Metis_MS_Eye_003.NS_Metis_MS_Eye_003",
+          "SocketName": "M_Jiao_jnt",
+          "RelativeLoc": [
+            -9.81636,
+            15.77795,
+            -21.198298
+          ],
+          "RelativeRot": [
+            -60.82515,
+            7.552929,
+            -43.381187
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/NS_Metis_Motoshow_Wei_Trail_001.NS_Metis_Motoshow_Wei_Trail_001",
+          "SocketName": "M_tail_D_02_jnt",
+          "RelativeLoc": [
+            -6.944879,
+            -7.437626,
+            -0.102266
+          ],
+          "RelativeRot": [
+            0.0011,
+            -15.000985,
+            -89.998917
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/NS_Metis_Motoshow_Splash_07.NS_Metis_Motoshow_Splash_07",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -0.000941,
+            77.348358,
+            96.265396
+          ],
+          "RelativeRot": [
+            -90.0,
+            159.443954,
+            110.557739
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/NS_Metis_Motoshow_Splash_07.NS_Metis_Motoshow_Splash_07",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -0.001268,
+            79.8881,
+            -99.869293
+          ],
+          "RelativeRot": [
+            -90.0,
+            49.398705,
+            -139.396881
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/NS_Metis_Motoshow_Qi_Trail_001.NS_Metis_Motoshow_Qi_Trail_001",
+          "SocketName": "R_Yuqi_A_001_jnt",
+          "RelativeLoc": [
+            0.001807,
+            0.000386,
+            0.001786
+          ],
+          "RelativeRot": [
+            -4.092711,
+            182.873505,
+            -35.098755
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/Ns_Show/NS_Metis_Motoshow_Qi_Trail_001.NS_Metis_Motoshow_Qi_Trail_001",
+          "SocketName": "L_Yuqi_A_001_jnt",
+          "RelativeLoc": [
+            0.001805,
+            0.000384,
+            0.001786
+          ],
+          "RelativeRot": [
+            4.08947,
+            362.874115,
+            -144.904785
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Metis/NS_Resident/NS_Metis_MotorShow_sparkesline_ad_01.NS_Metis_MotorShow_sparkesline_ad_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            -115.345627,
+            39.937977
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_Motorshow_1.LS_Metis_Lobby_Motorshow_1"
+      },
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Idle_1.AM_Metis_Lobby_Motorshow_Idle_1"
+    },
+    "LobbyShowHigh": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/LS_Metis_Lobby_Motorshow_2.LS_Metis_Lobby_Motorshow_2"
+      },
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Idle_2.AM_Metis_Lobby_Motorshow_Idle_2"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_SpecialIdle.AM_Metis_Lobby_Motorshow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Metis.SFX_System_Character_Metis"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -60.0,
+    -1.0,
+    3.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Metis.T_Dynamic_Motor_Metis",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Metis.T_Dynamic_GachaMotor_S_Metis"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        5.0,
+        0.0,
+        14.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -100.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -80.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Metis_AllAttack_VFX.LS_Metis_AllAttack_VFX"
+}

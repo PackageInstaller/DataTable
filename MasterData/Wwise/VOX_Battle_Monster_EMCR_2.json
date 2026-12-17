@@ -1,0 +1,173 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1861819419",
+        "@GUID": "{1A421850-1E99-459C-87D6-C7EFE062F4B2}",
+        "@Language": "SFX",
+        "@Hash": "2110678207",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\VOX_Battle_Monster_EMCR_2",
+        "ShortName": "VOX_Battle_Monster_EMCR_2",
+        "Path": "VOX_Battle_Monster_EMCR_2.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3697185074",
+              "@Name": "Play_VOX_Battle_Monster_Mob_EMCR_2_BreakIn",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\04Cycle\\EMCR_2\\Play_VOX_Battle_Monster_Mob_EMCR_2_BreakIn",
+              "@GUID": "{9AD1C64A-54A8-495B-8BBB-3357158EEDD3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.645938",
+              "@DurationMax": "0.645938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "735863450",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_BreakIn.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_BreakIn_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2865944028",
+              "@Name": "Play_VOX_Battle_Monster_Mob_EMCR_2_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\04Cycle\\EMCR_2\\Play_VOX_Battle_Monster_Mob_EMCR_2_Death",
+              "@GUID": "{6F183AA4-E591-49E4-9D58-ABDD5BD5E5CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.926938",
+              "@DurationMax": "0.926938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "545217209",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Death.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Death_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3720709108",
+              "@Name": "Play_VOX_Battle_Monster_Mob_EMCR_2_Entrance",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\04Cycle\\EMCR_2\\Play_VOX_Battle_Monster_Mob_EMCR_2_Entrance",
+              "@GUID": "{1814F67E-905F-4F96-ACDB-A701D5F7E7A4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.090437",
+              "@DurationMax": "2.090437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "586369247",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Entrance.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Entrance_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "46517625",
+              "@Name": "Play_VOX_Battle_Monster_Mob_EMCR_2_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\04Cycle\\EMCR_2\\Play_VOX_Battle_Monster_Mob_EMCR_2_Hurt",
+              "@GUID": "{DB38EFE5-E8F0-4F98-95A5-1A75470F6C2B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.516583",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "113931262",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Hurt_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Hurt_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "224426859",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Hurt_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Hurt_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3789344188",
+              "@Name": "Play_VOX_Battle_Monster_Mob_EMCR_2_HurtBack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\04Cycle\\EMCR_2\\Play_VOX_Battle_Monster_Mob_EMCR_2_HurtBack",
+              "@GUID": "{4010BA06-95D8-4EFF-9DB3-3A367386583C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.664375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "452100087",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_HurtBack.wav",
+                  "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_HurtBack_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3619051372",
+              "@Name": "Play_VOX_Battle_Monster_Mob_EMCR_2_Skill01",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\04Cycle\\EMCR_2\\Play_VOX_Battle_Monster_Mob_EMCR_2_Skill01",
+              "@GUID": "{A1CFF24B-1659-4E0B-A537-1729A629DA0F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.553083",
+              "@DurationMax": "1.744583",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "243557347",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Skill01_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Skill01_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "469080319",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Skill01_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Skill01_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3619051375",
+              "@Name": "Play_VOX_Battle_Monster_Mob_EMCR_2_Skill02",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\04Cycle\\EMCR_2\\Play_VOX_Battle_Monster_Mob_EMCR_2_Skill02",
+              "@GUID": "{B3DAB12E-6726-4E24-92CC-D95D4C04903D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.487083",
+              "@DurationMax": "0.487083",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "471997367",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Skill02_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Skill02_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "488279363",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Skill02_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Monster\\Mob\\VOX_Battle_Monster_Mob_EMCR_2_Skill02_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

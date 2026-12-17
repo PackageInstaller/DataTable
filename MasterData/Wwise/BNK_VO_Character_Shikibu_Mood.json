@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4035829944",
+        "@GUID": "{3CE4B17D-4A0C-4FAB-8161-542D014DA0FD}",
+        "@Language": "SFX",
+        "@Hash": "208479967",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\BNK_VO_Character_Shikibu_Mood",
+        "ShortName": "BNK_VO_Character_Shikibu_Mood",
+        "Path": "BNK_VO_Character_Shikibu_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "346066583",
+              "@Name": "Play_VO_Character_Shikibu_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_But",
+              "@GUID": "{F27B87A4-B798-427F-81A0-7E485EE1EBD0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "547398050",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Bye",
+              "@GUID": "{9DB4C232-B322-499C-A308-6A1FD42BD26B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2117665982",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Comfort",
+              "@GUID": "{24C04990-F99A-442E-86F9-085532D353F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "413324220",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Cuz",
+              "@GUID": "{561A00EE-F62E-4953-BCC3-A453426F9D22}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3135277813",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Echo",
+              "@GUID": "{A5EF3729-4B2D-4550-9975-3A5F88BDCA8A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2403101001",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Guess",
+              "@GUID": "{BE02CCB5-49E5-4D93-8E0F-4D4897805E1B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2652643138",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Hello_A",
+              "@GUID": "{DE379AD1-9413-43BD-BA72-618C78E56008}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2652643137",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Hello_B",
+              "@GUID": "{1F2771B6-59B0-4BE9-8350-E746C3F373EC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3938895783",
+              "@Name": "Play_VO_Character_Shikibu_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_HowAbout",
+              "@GUID": "{D1A9C806-AEEA-4074-A81A-F86E35FF71D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "82156379",
+              "@Name": "Play_VO_Character_Shikibu_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_LookThis_A",
+              "@GUID": "{177E0652-26C2-4A15-90AB-FDD5F3D9F2F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "82156376",
+              "@Name": "Play_VO_Character_Shikibu_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_LookThis_B",
+              "@GUID": "{068C3996-143C-4329-B85B-853FFA206345}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3122056526",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Nani_A",
+              "@GUID": "{4FB3BB02-444C-48A3-BEB2-CAAD66602DD1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3122056525",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Nani_B",
+              "@GUID": "{49EBB18B-256C-47EF-91BA-16DB1A794520}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "679394383",
+              "@Name": "Play_VO_Character_Shikibu_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_No",
+              "@GUID": "{9D790731-CA9F-4DAA-970D-8157D267572D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "243429418",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Now",
+              "@GUID": "{AE7185A5-3F44-4024-A13C-851E147885B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "696171992",
+              "@Name": "Play_VO_Character_Shikibu_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_OK",
+              "@GUID": "{05551859-ABDF-48D7-ACA0-99B8D3E43038}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4190336378",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Past_A",
+              "@GUID": "{0000E338-80F4-46D7-928B-B3B5348BFC6F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4190336377",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Past_B",
+              "@GUID": "{EE787874-F8DC-4DDE-BD4B-6462C8D6D0C7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1165945256",
+              "@Name": "Play_VO_Character_Shikibu_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_So",
+              "@GUID": "{5C07B20A-49B5-4546-B2BE-660DD9A122E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1723292076",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Soga",
+              "@GUID": "{CB5807F7-CAF7-49F8-84F9-BA72276BD96E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2355599468",
+              "@Name": "Play_VO_Character_Shikibu_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_What",
+              "@GUID": "{79415F53-7307-4E1D-ADDA-B7F8D63D9AF0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "616229859",
+              "@Name": "Play_VO_Character_Shikibu_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\Play_VO_Character_Shikibu_Mood_Yes",
+              "@GUID": "{438052AC-3D98-48C4-AE1A-C508561F267B}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2866018174",
+              "@Name": "VO_Character_Shikibu_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_But\\VO_Character_Shikibu_Mood_But",
+              "@GUID": "{8C74E0FB-3968-4676-8030-22054BB28C70}"
+            },
+            {
+              "@Id": "2664686659",
+              "@Name": "VO_Character_Shikibu_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Bye\\VO_Character_Shikibu_Mood_Bye",
+              "@GUID": "{D25E1C9A-DC23-4B23-A292-B26871992E6B}"
+            },
+            {
+              "@Id": "830055731",
+              "@Name": "VO_Character_Shikibu_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Comfort\\VO_Character_Shikibu_Mood_Comfort",
+              "@GUID": "{99AF723A-A22B-4902-B7B2-ECCADE23E13F}"
+            },
+            {
+              "@Id": "2798760541",
+              "@Name": "VO_Character_Shikibu_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Cuz\\VO_Character_Shikibu_Mood_Cuz",
+              "@GUID": "{9237F6A1-A294-4E3B-9764-9B46E5663C7E}"
+            },
+            {
+              "@Id": "2431377990",
+              "@Name": "VO_Character_Shikibu_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Echo\\VO_Character_Shikibu_Mood_Echo",
+              "@GUID": "{9EC5CBA4-3467-45C1-805A-6652709C2701}"
+            },
+            {
+              "@Id": "2314081936",
+              "@Name": "VO_Character_Shikibu_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Guess\\VO_Character_Shikibu_Mood_Guess",
+              "@GUID": "{8B0B8F11-23B6-484A-A71B-9171F904221C}"
+            },
+            {
+              "@Id": "2134578083",
+              "@Name": "VO_Character_Shikibu_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Hello_A\\VO_Character_Shikibu_Mood_Hello_A",
+              "@GUID": "{81F3C8C3-4051-4AE5-A422-51602B279C10}"
+            },
+            {
+              "@Id": "2134578080",
+              "@Name": "VO_Character_Shikibu_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Hello_B\\VO_Character_Shikibu_Mood_Hello_B",
+              "@GUID": "{E2A5F7A8-35B6-436F-8258-0662D0575C8D}"
+            },
+            {
+              "@Id": "3670114564",
+              "@Name": "VO_Character_Shikibu_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_HowAbout\\VO_Character_Shikibu_Mood_HowAbout",
+              "@GUID": "{E10839B7-BDB6-4DE3-B4F5-72E7665B913C}"
+            },
+            {
+              "@Id": "1012802776",
+              "@Name": "VO_Character_Shikibu_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_LookThis_A\\VO_Character_Shikibu_Mood_LookThis_A",
+              "@GUID": "{6BFAB555-706C-4B87-8340-0355957D707D}"
+            },
+            {
+              "@Id": "1012802779",
+              "@Name": "VO_Character_Shikibu_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_LookThis_B\\VO_Character_Shikibu_Mood_LookThis_B",
+              "@GUID": "{7A32E78D-1613-4ADC-98DB-396B492C58A8}"
+            },
+            {
+              "@Id": "3748022049",
+              "@Name": "VO_Character_Shikibu_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Nani_A\\VO_Character_Shikibu_Mood_Nani_A",
+              "@GUID": "{D2C76D46-64A3-46FA-9512-8B59025C1D0B}"
+            },
+            {
+              "@Id": "3748022050",
+              "@Name": "VO_Character_Shikibu_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Nani_B\\VO_Character_Shikibu_Mood_Nani_B",
+              "@GUID": "{ABBBFA4E-03C5-436E-9396-31DF0AF942E5}"
+            },
+            {
+              "@Id": "1410151744",
+              "@Name": "VO_Character_Shikibu_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_No\\VO_Character_Shikibu_Mood_No",
+              "@GUID": "{540BB2B9-1A85-4BD9-B0E0-F7256E035A38}"
+            },
+            {
+              "@Id": "2429211575",
+              "@Name": "VO_Character_Shikibu_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Now\\VO_Character_Shikibu_Mood_Now",
+              "@GUID": "{58A6B257-5EF6-4B00-AC18-21EB2977CB99}"
+            },
+            {
+              "@Id": "1393374199",
+              "@Name": "VO_Character_Shikibu_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_OK\\VO_Character_Shikibu_Mood_OK",
+              "@GUID": "{FE8AE3DA-0CD2-453B-8C9A-68E854895EA1}"
+            },
+            {
+              "@Id": "3637613465",
+              "@Name": "VO_Character_Shikibu_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Past_A\\VO_Character_Shikibu_Mood_Past_A",
+              "@GUID": "{1CFE1FBA-42B8-4C58-A871-56ED67841878}"
+            },
+            {
+              "@Id": "3637613466",
+              "@Name": "VO_Character_Shikibu_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Past_B\\VO_Character_Shikibu_Mood_Past_B",
+              "@GUID": "{EB62D15B-CBD5-493F-A95A-7A02B491A72E}"
+            },
+            {
+              "@Id": "1192042711",
+              "@Name": "VO_Character_Shikibu_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_So\\VO_Character_Shikibu_Mood_So",
+              "@GUID": "{E04B6910-1CB5-4C00-ABBB-9F52230A5789}"
+            },
+            {
+              "@Id": "783700535",
+              "@Name": "VO_Character_Shikibu_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Soga\\VO_Character_Shikibu_Mood_Soga",
+              "@GUID": "{414866D3-EC92-40CA-90A2-2E221ECF88A5}"
+            },
+            {
+              "@Id": "3305585547",
+              "@Name": "VO_Character_Shikibu_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_What\\VO_Character_Shikibu_Mood_What",
+              "@GUID": "{C758630E-F3AD-4A01-9755-55A2CCCEEACA}"
+            },
+            {
+              "@Id": "2325441642",
+              "@Name": "VO_Character_Shikibu_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood\\VO_Character_Shikibu_Mood_Yes\\VO_Character_Shikibu_Mood_Yes",
+              "@GUID": "{CF567409-415D-4989-B8C7-B59A50C464E9}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

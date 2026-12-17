@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2606365345",
+        "@GUID": "{096CB6BF-A275-4688-AF0B-872618E65BC6}",
+        "@Language": "SFX",
+        "@Hash": "1977888973",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\BNK_VO_Character_AITEMP_AILucinia",
+        "ShortName": "BNK_VO_Character_AITEMP_AILucinia",
+        "Path": "BNK_VO_Character_AITEMP_AILucinia.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1772707157",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2021060",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2021060",
+              "@GUID": "{EC2A7E50-325D-40C9-BC40-659C2B72AF7A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1772707165",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2021068",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2021068",
+              "@GUID": "{3C250E3A-A7AE-4BB9-B2B9-1EA8513D990F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1772707164",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2021069",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2021069",
+              "@GUID": "{C015C302-0CB5-486F-A920-4D09985953E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1755929573",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2021077",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2021077",
+              "@GUID": "{7A10FD44-F57D-46A3-959A-6252BD6A7699}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3263422154",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2061052",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2061052",
+              "@GUID": "{493BAF7B-A7F9-417D-9ECF-8DDB77EBE59D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3263422155",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2061053",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2061053",
+              "@GUID": "{B702E2D7-780F-42DB-B98C-F69E612518D4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3313755012",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2061065",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2061065",
+              "@GUID": "{CD5D6809-CCAB-44D5-ACC2-8FFAAEC04B03}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3296977453",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2061073",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2061073",
+              "@GUID": "{6C4634EB-464F-43C2-AE1F-3ACD4CE3000C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3296977450",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2061074",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2061074",
+              "@GUID": "{E5600ABC-B6E9-4693-86FA-EB594BD90CDF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3296977451",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2061075",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2061075",
+              "@GUID": "{4BE0642E-BDA9-43FF-8226-130591875E8A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3213089287",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2061088",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2061088",
+              "@GUID": "{B1C6B0FB-A44E-4B44-9E55-C2E83E0743E2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3196311704",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2061094",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2061094",
+              "@GUID": "{D848AB74-573C-4152-BB2F-48B533A456E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2119935123",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071016",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071016",
+              "@GUID": "{EF7FBB9B-7759-446D-9280-B80C86380B8C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2119935122",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071017",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071017",
+              "@GUID": "{9F733CFF-FE66-417B-B836-53F4994AB608}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086379855",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071030",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071030",
+              "@GUID": "{83E638B1-5CD1-4AA8-BC01-3A3AE5A356DE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086379854",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071031",
+              "@GUID": "{E4FAB6D7-C587-41A9-B8AA-A05F284944AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086379853",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071032",
+              "@GUID": "{79B45F4E-F5FD-4A9B-A5D7-0A68FE736B00}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086379850",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071035",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071035",
+              "@GUID": "{E0642059-9AA0-4854-8D44-AEACC438D47B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086379849",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071036",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071036",
+              "@GUID": "{1AB85F70-5A92-4665-9F22-A29E3686AF89}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086379848",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071037",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071037",
+              "@GUID": "{3E3D8BC4-0EA6-466D-9079-B4B5B2713B50}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086379847",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071038",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071038",
+              "@GUID": "{354AC3A4-689F-4142-AD2C-4536BC9A437F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2237378460",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071086",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071086",
+              "@GUID": "{3D4D6C8C-D8A2-41F8-A9E9-74C7361C3AC4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2237378461",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071087",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071087",
+              "@GUID": "{2367B9AA-05B6-4495-AC93-B54C8BE496E5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2237378450",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071088",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071088",
+              "@GUID": "{1C2E105A-9463-4F26-A30D-E6F60A036520}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2237378451",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071089",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071089",
+              "@GUID": "{15EEDA7B-171C-406D-8D4A-D76EFC79E1C0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2254156045",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071090",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071090",
+              "@GUID": "{559BCA6C-B03B-4C5B-A978-8908ABED2DC3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2254156044",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071091",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071091",
+              "@GUID": "{A3CCDC7E-174C-4C16-9306-BDBF64C91A6B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2254156047",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071092",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071092",
+              "@GUID": "{A96F8541-6406-4FA2-9C32-DD21A0E3BAC1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2254156046",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071093",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071093",
+              "@GUID": "{D79954BE-E649-4E7E-BD3B-076F7CC16AA2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2254156041",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2071094",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2071094",
+              "@GUID": "{150CDF84-1058-4A55-8A1A-20AA5E9D42B4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2216225975",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2081020",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2081020",
+              "@GUID": "{62BFA5E1-151E-45EC-883F-F323E9C3E30D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2216225974",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2081021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2081021",
+              "@GUID": "{3F74F04C-A52C-45E1-B2CA-46D870CFAE7A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2216225973",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2081022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2081022",
+              "@GUID": "{1267C812-8B41-43E3-B884-B47502E2BE48}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2165893116",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2081052",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2081052",
+              "@GUID": "{17ED31B9-0E7E-4EA8-95FD-569391988A65}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "265314615",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2101038",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2101038",
+              "@GUID": "{B0D53839-46EE-4F57-BD8A-E830A6A59ADE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "265314614",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2101039",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2101039",
+              "@GUID": "{64D06620-C53C-4D65-B6B3-D02306F16F5F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "214981734",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2101040",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2101040",
+              "@GUID": "{2DC440FF-F780-439E-AB0C-F2AF1C74ABF9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "981345893",
+              "@Name": "Play_VO_Character_AITEMP_AILucinia_MainStory_2112007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\Play_VO_Character_AITEMP_AILucinia_MainStory_2112007",
+              "@GUID": "{72C2ECF0-4492-431A-B02B-2FE1B226985E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3056860548",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2021060",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2021060\\VO_Character_AITEMP_AILucinia_MainStory_2021060",
+              "@GUID": "{69A49996-F5A5-4E73-940D-F8E3EF081497}"
+            },
+            {
+              "@Id": "3056860556",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2021068",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2021068\\VO_Character_AITEMP_AILucinia_MainStory_2021068",
+              "@GUID": "{7C350B94-BCE1-4E88-99E9-F7BFE6B3BA95}"
+            },
+            {
+              "@Id": "3056860557",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2021069",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2021069\\VO_Character_AITEMP_AILucinia_MainStory_2021069",
+              "@GUID": "{9861D7DB-8F8F-4590-9392-D068D99B879D}"
+            },
+            {
+              "@Id": "3073638256",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2021077",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2021077\\VO_Character_AITEMP_AILucinia_MainStory_2021077",
+              "@GUID": "{C2A0A22F-313D-4BD6-A92B-8F56A57F69A0}"
+            },
+            {
+              "@Id": "1767210571",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2061052",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2061052\\VO_Character_AITEMP_AILucinia_MainStory_2061052",
+              "@GUID": "{9AEE4162-BE27-4BE7-A6D2-3D1A3D7D9B40}"
+            },
+            {
+              "@Id": "1767210570",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2061053",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2061053\\VO_Character_AITEMP_AILucinia_MainStory_2061053",
+              "@GUID": "{266CA333-6C50-4C49-B25C-FABC4B9E4B34}"
+            },
+            {
+              "@Id": "1716877813",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2061065",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2061065\\VO_Character_AITEMP_AILucinia_MainStory_2061065",
+              "@GUID": "{814D5CA7-E221-48E1-A1AA-89F6635A4B97}"
+            },
+            {
+              "@Id": "1733655392",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2061073",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2061073\\VO_Character_AITEMP_AILucinia_MainStory_2061073",
+              "@GUID": "{3177A0EE-6B1E-497D-8D21-119DFFE761A1}"
+            },
+            {
+              "@Id": "1733655399",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2061074",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2061074\\VO_Character_AITEMP_AILucinia_MainStory_2061074",
+              "@GUID": "{128583F4-5DB9-458C-AFC1-E63FDB689D5C}"
+            },
+            {
+              "@Id": "1733655398",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2061075",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2061075\\VO_Character_AITEMP_AILucinia_MainStory_2061075",
+              "@GUID": "{6B53C133-D22A-41DA-9C10-45B9F76FFAF9}"
+            },
+            {
+              "@Id": "1951764466",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2061088",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2061088\\VO_Character_AITEMP_AILucinia_MainStory_2061088",
+              "@GUID": "{D6C07062-FB60-4353-8FF5-570D493199F2}"
+            },
+            {
+              "@Id": "1968542057",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2061094",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2061094\\VO_Character_AITEMP_AILucinia_MainStory_2061094",
+              "@GUID": "{47916AAB-DD19-46F6-98AF-E61E93F3CA9F}"
+            },
+            {
+              "@Id": "1109663698",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071016",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071016\\VO_Character_AITEMP_AILucinia_MainStory_2071016",
+              "@GUID": "{924005FF-6E44-4949-B628-E439ABFD9090}"
+            },
+            {
+              "@Id": "1109663699",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071017",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071017\\VO_Character_AITEMP_AILucinia_MainStory_2071017",
+              "@GUID": "{CAA21928-1AF6-4A08-AA77-608FF9A88985}"
+            },
+            {
+              "@Id": "1143219002",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071030",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071030\\VO_Character_AITEMP_AILucinia_MainStory_2071030",
+              "@GUID": "{125C276E-54BC-4CD9-92B5-8EC6B7E86635}"
+            },
+            {
+              "@Id": "1143219003",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071031\\VO_Character_AITEMP_AILucinia_MainStory_2071031",
+              "@GUID": "{3DD3AD75-3355-42D9-92E2-9595B94B2F06}"
+            },
+            {
+              "@Id": "1143219000",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071032\\VO_Character_AITEMP_AILucinia_MainStory_2071032",
+              "@GUID": "{678ABD82-AB0D-4641-A860-3539B945D26C}"
+            },
+            {
+              "@Id": "1143219007",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071035",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071035\\VO_Character_AITEMP_AILucinia_MainStory_2071035",
+              "@GUID": "{1CC2EC8F-5D09-4A02-A62A-A4F632CC388C}"
+            },
+            {
+              "@Id": "1143219004",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071036",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071036\\VO_Character_AITEMP_AILucinia_MainStory_2071036",
+              "@GUID": "{9E21D550-7BC7-42A8-9DCE-8E58EBB2CF7E}"
+            },
+            {
+              "@Id": "1143219005",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071037",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071037\\VO_Character_AITEMP_AILucinia_MainStory_2071037",
+              "@GUID": "{4BFB8EF6-F5D8-4272-B7F4-584E7A16705B}"
+            },
+            {
+              "@Id": "1143218994",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071038",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071038\\VO_Character_AITEMP_AILucinia_MainStory_2071038",
+              "@GUID": "{1FE8C138-BBCC-4222-9576-A6AA98C23CD8}"
+            },
+            {
+              "@Id": "992220393",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071086",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071086\\VO_Character_AITEMP_AILucinia_MainStory_2071086",
+              "@GUID": "{7C48CBF3-E1FD-4B04-94F1-D8E80C960C47}"
+            },
+            {
+              "@Id": "992220392",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071087",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071087\\VO_Character_AITEMP_AILucinia_MainStory_2071087",
+              "@GUID": "{384D81A2-170F-4ED5-9493-F34A19187798}"
+            },
+            {
+              "@Id": "992220391",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071088",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071088\\VO_Character_AITEMP_AILucinia_MainStory_2071088",
+              "@GUID": "{3F8DE646-56A1-4004-BC03-F06AAE200C64}"
+            },
+            {
+              "@Id": "992220390",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071089",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071089\\VO_Character_AITEMP_AILucinia_MainStory_2071089",
+              "@GUID": "{464C5F7B-FBB2-4E6C-96F0-B9DE4380775E}"
+            },
+            {
+              "@Id": "975442812",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071090",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071090\\VO_Character_AITEMP_AILucinia_MainStory_2071090",
+              "@GUID": "{05CDA61C-0A8D-4146-9D22-E570A61B7D92}"
+            },
+            {
+              "@Id": "975442813",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071091",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071091\\VO_Character_AITEMP_AILucinia_MainStory_2071091",
+              "@GUID": "{9AA440C4-1B5E-48BB-B240-379C79E593D7}"
+            },
+            {
+              "@Id": "975442814",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071092",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071092\\VO_Character_AITEMP_AILucinia_MainStory_2071092",
+              "@GUID": "{D9521188-8F08-4278-8A0A-6AA17C7B0E14}"
+            },
+            {
+              "@Id": "975442815",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071093",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071093\\VO_Character_AITEMP_AILucinia_MainStory_2071093",
+              "@GUID": "{5D981C6B-E3A5-4BC5-AD45-03F2A27A0852}"
+            },
+            {
+              "@Id": "975442808",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2071094",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2071094\\VO_Character_AITEMP_AILucinia_MainStory_2071094",
+              "@GUID": "{ECFB3ED9-EAF1-44BC-9596-5A7122BB849E}"
+            },
+            {
+              "@Id": "738004158",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2081020",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2081020\\VO_Character_AITEMP_AILucinia_MainStory_2081020",
+              "@GUID": "{492E4699-4556-48A7-9D03-B681A1FA6F0E}"
+            },
+            {
+              "@Id": "738004159",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2081021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2081021\\VO_Character_AITEMP_AILucinia_MainStory_2081021",
+              "@GUID": "{2300222E-61FA-4E5C-8014-A127C043014A}"
+            },
+            {
+              "@Id": "738004156",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2081022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2081022\\VO_Character_AITEMP_AILucinia_MainStory_2081022",
+              "@GUID": "{142AADEF-93E4-40C8-8061-FCBEBC5038B6}"
+            },
+            {
+              "@Id": "788337013",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2081052",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2081052\\VO_Character_AITEMP_AILucinia_MainStory_2081052",
+              "@GUID": "{37114982-944B-4C13-892D-E64B3A5E9A82}"
+            },
+            {
+              "@Id": "917850158",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2101038",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2101038\\VO_Character_AITEMP_AILucinia_MainStory_2101038",
+              "@GUID": "{5406D8D6-AC42-4905-AEA7-8D2283C6FABC}"
+            },
+            {
+              "@Id": "917850159",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2101039",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2101039\\VO_Character_AITEMP_AILucinia_MainStory_2101039",
+              "@GUID": "{F6BA0EFE-13E8-40BC-B153-A263A76FAB8D}"
+            },
+            {
+              "@Id": "968183039",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2101040",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2101040\\VO_Character_AITEMP_AILucinia_MainStory_2101040",
+              "@GUID": "{58683142-6F49-4164-BC13-2004CE036944}"
+            },
+            {
+              "@Id": "201818852",
+              "@Name": "VO_Character_AITEMP_AILucinia_MainStory_2112007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia\\VO_Character_AITEMP_AILucinia_MainStory_2112007\\VO_Character_AITEMP_AILucinia_MainStory_2112007",
+              "@GUID": "{87ECEBDF-F50C-4A76-95C2-D0EA28181790}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2483 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1888183557",
+        "@GUID": "{4C8DC6D8-5545-4560-A06E-551C741D6C4D}",
+        "@Language": "SFX",
+        "@Hash": "3762693350",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_UC",
+        "ShortName": "SFX_System_Character_UC",
+        "Path": "SFX_System_Character_UC.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "270530369",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Adjust",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Adjust",
+              "@GUID": "{9DB213B7-61AE-40CE-8674-A0807F6AD23A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.069583",
+              "@DurationMax": "7.069583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1033896117",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Adjust.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Adjust_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3175899379",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_End",
+              "@GUID": "{5F0BACE2-395A-4429-95A6-3AFA572BEF1F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.267708",
+              "@DurationMax": "6.267708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "104535263",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_End_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_End_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "937915134",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_Inter02_end",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_Inter02_end",
+              "@GUID": "{9018D93A-9753-48AD-928B-A758B3C99357}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.694896",
+              "@DurationMax": "10.694896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "230893380",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter02_end_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter02_end_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3269555157",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_Inter02_start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_Inter02_start",
+              "@GUID": "{2793DFFD-146D-4B7B-877C-87555DF4CB2B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.1535",
+              "@DurationMax": "6.1535",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "110889728",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter02_start_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter02_start_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2839210683",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_Inter03_end",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_Inter03_end",
+              "@GUID": "{CB7EDC87-E4AB-43CF-ADF9-678904D0749F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.248229",
+              "@DurationMax": "6.248229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "694596360",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter03_end.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter03_end_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "842224214",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_Inter03_start_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_Inter03_start_01",
+              "@GUID": "{5DF1DDD1-6239-436D-B58D-0FB220D4FC7C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.572729",
+              "@DurationMax": "6.572729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "95952143",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter03_start_01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter03_start_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "842224213",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_Inter03_start_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_Inter03_start_02",
+              "@GUID": "{F3F63477-4B5C-4BB0-AF51-01D25D8BCA85}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.746188",
+              "@DurationMax": "4.746188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1003035916",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter03_start_02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Inter03_start_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "737368856",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_PutOn",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_PutOn",
+              "@GUID": "{BE7B1FF0-617C-485C-A071-3A7FB773CC52}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.444417",
+              "@DurationMax": "4.444417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "764977425",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_PutOn.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_PutOn_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1720659848",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_Start",
+              "@GUID": "{F216F327-FE69-4038-915B-4EDAC4A834D3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.993583",
+              "@DurationMax": "4.993583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1061326567",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3459372",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Comp_TakeOff",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Comp_TakeOff",
+              "@GUID": "{2FE68586-31F8-4216-8FB4-769677013173}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.780833",
+              "@DurationMax": "3.780833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "825460182",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_TakeOff.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Comp_TakeOff_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3766465251",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Idle01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Idle01",
+              "@GUID": "{E79492FA-A7E9-4F7D-A075-7417499BE461}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.378146",
+              "@DurationMax": "12.378146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1046919708",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Idle01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Idle01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3766465248",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Idle02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Idle02",
+              "@GUID": "{F6A63A78-5AAD-403A-8C7E-38AF71FC8A06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.662333",
+              "@DurationMax": "12.662333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "218661896",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Idle02_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Idle02_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2829542663",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Inter01_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Inter01_01",
+              "@GUID": "{D4AE2D3E-B919-47D3-A7F1-D873CE798F6C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.737688",
+              "@DurationMax": "5.737688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "968316997",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Inter01_01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Inter01_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2829542660",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Inter01_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Inter01_02",
+              "@GUID": "{0ED70EA5-CE54-4D2C-9B2F-F13B11D1CFDC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.918229",
+              "@DurationMax": "7.918229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "475167291",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Inter01_02_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Inter01_02_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "512215568",
+              "@Name": "Play_SFX_System_Character_UC_Lobby_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Lobby_Inter02",
+              "@GUID": "{D8CCDF71-2708-4C82-9F93-7D0771DB2A5A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.548333",
+              "@DurationMax": "4.548333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "853777798",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Inter02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC_Lobby_Inter02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2114945877",
+              "@Name": "Play_SFX_System_Character_UC_Mute_Mus_System_Lobby",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_Mute_Mus_System_Lobby",
+              "@GUID": "{04C44FD6-36C3-4F19-87FD-C00CB4711F23}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3792826162",
+              "@Name": "Play_SFX_System_Character_UC_UnMute_Mus_System_Lobby",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_Character_UC_UnMute_Mus_System_Lobby",
+              "@GUID": "{B7796348-18C3-4E44-B5EB-FC73D8E9DB63}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3261873090",
+              "@Name": "Play_SFX_System_UC_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Gacha_Click",
+              "@GUID": "{F2A2E01D-9874-44C2-8C4C-C77D637A5B4E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.915521",
+              "@DurationMax": "0.915521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "991825017",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1622188712",
+              "@Name": "Play_SFX_System_UC_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Gacha_Post",
+              "@GUID": "{EE373985-FC5A-48E2-9EF2-4FD6E5DD91B7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.525354",
+              "@DurationMax": "5.525354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "561406135",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "591715781",
+              "@Name": "Play_SFX_System_UC_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Gacha_Pre",
+              "@GUID": "{BD3B2072-6CFB-4AE9-A5C9-00E8F02B4275}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.132",
+              "@DurationMax": "5.132",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1025994410",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4078310649",
+              "@Name": "Play_SFX_System_UC_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_CharacterSelect",
+              "@GUID": "{22B68BEF-8C34-4E0E-9EB2-83DE768D780A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.223125",
+              "@DurationMax": "3.223125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "208704751",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_UC_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_UC_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2190266088",
+              "@Name": "Play_SFX_System_UC_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Motorshow_1",
+              "@GUID": "{42321F0A-5F85-44BF-B50E-9393654BF686}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.628208",
+              "@DurationMax": "12.628208",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "440713391",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Motorshow_1_Mus.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Motorshow_1_Mus_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "969445920",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Motorshow_1_SFX.wav",
+                    "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Motorshow_1_SFX_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2190266091",
+              "@Name": "Play_SFX_System_UC_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Motorshow_2",
+              "@GUID": "{73BD1783-DE2F-48A4-A476-84C88AA80D9C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.018666",
+              "@DurationMax": "9.018666",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "301460935",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Motorshow_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Motorshow_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "148364162",
+              "@Name": "Play_SFX_System_UC_Lobby_MotorShow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_MotorShow_SpecialIdle",
+              "@GUID": "{2ABDB23E-0BF7-4BCE-A990-3AAEBC5637A0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.357458",
+              "@DurationMax": "7.357458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "993770426",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_MotorShow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_MotorShow_SpecialIdle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "394627849",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_1",
+              "@GUID": "{C211146B-4395-413C-8055-D5EBC3ED1C90}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.938",
+              "@DurationMax": "1.938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "431646251",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_UC_Lobby_Overview_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_UC_Lobby_Overview_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4279944104",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_1_4",
+              "@GUID": "{6E1D00E0-7E0D-4A19-A91B-123E1F502EB1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.963562",
+              "@DurationMax": "3.963562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "67223622",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "394627850",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_2",
+              "@GUID": "{3C8445AB-E12A-403D-BE68-D57476D430EB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.595625",
+              "@DurationMax": "1.595625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "43718308",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_UC_Lobby_Overview_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_UC_Lobby_Overview_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "394627851",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_3",
+              "@GUID": "{D188D19E-072E-47AD-8038-35EDC4B40599}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.203125",
+              "@DurationMax": "1.203125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "785097838",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_UC_Lobby_Overview_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_UC_Lobby_Overview_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3206470715",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_3_1",
+              "@GUID": "{248A93C9-5868-4525-B61C-40CF7F56A4B5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.212979",
+              "@DurationMax": "2.212979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "253003898",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "394627852",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_4",
+              "@GUID": "{75E3A2C2-16DB-40C2-8AB0-A17C3CCF261A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.418792",
+              "@DurationMax": "1.418792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "144011581",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_UC_Lobby_Overview_4.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_UC_Lobby_Overview_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "394627853",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_5",
+              "@GUID": "{7DFEED4B-E53D-4F70-8AB4-1898A50F0503}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.4145",
+              "@DurationMax": "1.4145",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "696381584",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_UC_Lobby_Overview_5.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_UC_Lobby_Overview_5_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "394627854",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_6",
+              "@GUID": "{C3294453-9F3B-471D-8115-0ABF0DD6D825}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.439375",
+              "@DurationMax": "1.439375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "242573626",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_UC_Lobby_Overview_6.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_UC_Lobby_Overview_6_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "394627855",
+              "@Name": "Play_SFX_System_UC_Lobby_Overview_7",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Lobby_Overview_7",
+              "@GUID": "{480FEBE0-3DFA-4376-BBF8-D1F10F139F7B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.268354",
+              "@DurationMax": "2.268354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "731799940",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_UC_Lobby_Overview_7.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_UC_Lobby_Overview_7_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2412696030",
+              "@Name": "Play_SFX_System_UC_Showlove_0000_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_0000_AMB",
+              "@GUID": "{6C734056-15B4-44A3-8B99-B9CB4D59C6BD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "137.192352",
+              "@DurationMax": "137.192352",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "333423937",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0000_AMB.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0000_AMB_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4172219820",
+              "@Name": "Play_SFX_System_UC_Showlove_0137_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_0137_Foley",
+              "@GUID": "{EB928978-A8DD-480F-A7EB-C21700BC8706}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.848729",
+              "@DurationMax": "2.848729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "692452069",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0137_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0137_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2428365837",
+              "@Name": "Play_SFX_System_UC_Showlove_0434_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_0434_Foot",
+              "@GUID": "{BE65A2AE-6673-42C0-B9DE-836E0D499EE5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.177187",
+              "@DurationMax": "1.177187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "158086912",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0434_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0434_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4222507476",
+              "@Name": "Play_SFX_System_UC_Showlove_0434_Motor",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_0434_Motor",
+              "@GUID": "{E30C3E91-AB6A-4A80-8A1C-476B2F893C5B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.186167",
+              "@DurationMax": "1.186167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "530284439",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0434_Motor.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0434_Motor_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "567634782",
+              "@Name": "Play_SFX_System_UC_Showlove_0484_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_0484_Foot",
+              "@GUID": "{4036A28E-6071-40BC-877C-092BCEC6B49A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.209667",
+              "@DurationMax": "1.209667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "258116379",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0484_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0484_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "146330378",
+              "@Name": "Play_SFX_System_UC_Showlove_0581_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_0581_Foot",
+              "@GUID": "{71D04B11-2ABD-4702-BA9B-C52F6BCB450B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.323792",
+              "@DurationMax": "1.323792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "93498090",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0581_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0581_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1446172523",
+              "@Name": "Play_SFX_System_UC_Showlove_0804_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_0804_Foley",
+              "@GUID": "{7996FBAE-955D-4935-919A-399BE597FF85}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.884729",
+              "@DurationMax": "1.884729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "486616494",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0804_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0804_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3084141830",
+              "@Name": "Play_SFX_System_UC_Showlove_0904_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_0904_SFX",
+              "@GUID": "{5F6EBCD4-F6F6-4946-9858-4B1445FF85FC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.412438",
+              "@DurationMax": "1.412438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "37104101",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0904_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_0904_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2032446270",
+              "@Name": "Play_SFX_System_UC_Showlove_10172_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_10172_Foley",
+              "@GUID": "{FBF877DD-8CE3-4EB1-9775-19E45BD0B1DF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.992063",
+              "@DurationMax": "0.992063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "189383802",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_10172_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_10172_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3130492681",
+              "@Name": "Play_SFX_System_UC_Showlove_10345_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_10345_Foot",
+              "@GUID": "{92D51683-74D6-4180-875B-7F51DCA74E30}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.138687",
+              "@DurationMax": "1.138687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "398783225",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_10345_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_10345_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1064403026",
+              "@Name": "Play_SFX_System_UC_Showlove_10572_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_10572_Foley",
+              "@GUID": "{BCB6F933-A46D-44B5-A232-FA196D67CE90}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.988875",
+              "@DurationMax": "1.988875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1002175512",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_10572_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_10572_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1561241231",
+              "@Name": "Play_SFX_System_UC_Showlove_11022_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_11022_Foley",
+              "@GUID": "{E53FA82D-468B-4A5D-8895-86DE07ABDED0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.160271",
+              "@DurationMax": "1.160271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "893685069",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11022_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11022_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3792386653",
+              "@Name": "Play_SFX_System_UC_Showlove_11305_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_11305_Foley",
+              "@GUID": "{80333E64-AC32-4164-8995-610B0518267C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.799104",
+              "@DurationMax": "0.799104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "230458610",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11305_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11305_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2455964878",
+              "@Name": "Play_SFX_System_UC_Showlove_11395_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_11395_Foley",
+              "@GUID": "{32DA5FC6-1CF6-48E3-92CF-800D5F818011}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.214229",
+              "@DurationMax": "2.214229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "631350695",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11395_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11395_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "758593207",
+              "@Name": "Play_SFX_System_UC_Showlove_11655_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_11655_Foley",
+              "@GUID": "{E9CCFCFE-A6D5-4502-86B5-C9CA7217AF58}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.704792",
+              "@DurationMax": "0.704792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "929566456",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11655_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11655_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "306299143",
+              "@Name": "Play_SFX_System_UC_Showlove_11822_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_11822_Foley",
+              "@GUID": "{F842EEE2-9F9F-4614-B524-91C8F740191E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.992063",
+              "@DurationMax": "0.992063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1042813215",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11822_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11822_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2104217534",
+              "@Name": "Play_SFX_System_UC_Showlove_11939_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_11939_Foley",
+              "@GUID": "{1DFD9486-986C-49B0-995B-1BCE2F9F7BEE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.526729",
+              "@DurationMax": "0.526729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "992437297",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11939_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11939_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2698498216",
+              "@Name": "Play_SFX_System_UC_Showlove_11999_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_11999_Foley",
+              "@GUID": "{45B20173-C381-4181-8ABA-5981074CC0AA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.098771",
+              "@DurationMax": "2.098771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "71682211",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11999_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_11999_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4212579526",
+              "@Name": "Play_SFX_System_UC_Showlove_12347_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_12347_Foley",
+              "@GUID": "{58F04B69-7206-4EE1-B729-0F046E45F5AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.435562",
+              "@DurationMax": "1.435562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "855977788",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_12347_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_12347_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2371898603",
+              "@Name": "Play_SFX_System_UC_Showlove_12755_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_12755_Foley",
+              "@GUID": "{EB64D463-92E8-4EF1-B6AC-98A2215FDAB8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.739792",
+              "@DurationMax": "1.739792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "736800475",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_12755_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_12755_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1214752172",
+              "@Name": "Play_SFX_System_UC_Showlove_13030_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_13030_Foley",
+              "@GUID": "{87E8F352-77DC-4A4D-98F2-B37689A93B87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.141958",
+              "@DurationMax": "2.141958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "538965980",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_13030_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_13030_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "636630008",
+              "@Name": "Play_SFX_System_UC_Showlove_1314_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_1314_Foley",
+              "@GUID": "{20E091E3-9FA7-402D-99F4-784C9C2A277B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.994229",
+              "@DurationMax": "0.994229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "383217870",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1314_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1314_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2602343866",
+              "@Name": "Play_SFX_System_UC_Showlove_13270_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_13270_Foley",
+              "@GUID": "{5FFF7500-B3AD-49EE-A989-0A9692B13F06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.992063",
+              "@DurationMax": "0.992063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "436723082",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_13270_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_13270_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1524510343",
+              "@Name": "Play_SFX_System_UC_Showlove_13419_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_13419_Foley",
+              "@GUID": "{5C5E5919-4D75-4DCC-9BCE-BDC83EE08F51}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.62325",
+              "@DurationMax": "1.62325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "567896815",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_13419_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_13419_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "968610104",
+              "@Name": "Play_SFX_System_UC_Showlove_1413_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_1413_SFX",
+              "@GUID": "{7864F697-CEB6-4DDA-AB0E-FF28AE795BDA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.467417",
+              "@DurationMax": "0.467417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "207572261",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1413_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1413_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "403645834",
+              "@Name": "Play_SFX_System_UC_Showlove_1418_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_1418_Foot",
+              "@GUID": "{CFDE3C69-132C-4A53-A40B-3947AD6BF9A2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.381333",
+              "@DurationMax": "0.381333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "200721123",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1418_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1418_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3975750844",
+              "@Name": "Play_SFX_System_UC_Showlove_1435_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_1435_Foley",
+              "@GUID": "{51C3A1F7-F00D-4A27-8284-B58F9C5BB65D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.714771",
+              "@DurationMax": "0.714771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1021916891",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1435_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1435_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2574288565",
+              "@Name": "Play_SFX_System_UC_Showlove_1672_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_1672_Foley",
+              "@GUID": "{CB58AC7D-AEC4-4436-AE33-C82FEFF653E9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.649417",
+              "@DurationMax": "0.649417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "806959404",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1672_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1672_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2338294272",
+              "@Name": "Play_SFX_System_UC_Showlove_1747_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_1747_Foley",
+              "@GUID": "{A85F0745-C44D-4E8D-B3CC-1B186F15A99D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.169812",
+              "@DurationMax": "1.169812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "520712789",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1747_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1747_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2582617560",
+              "@Name": "Play_SFX_System_UC_Showlove_1866_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_1866_Foley",
+              "@GUID": "{9C29B80E-7A93-4D07-B9F6-C951A5A7B4AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.548833",
+              "@DurationMax": "1.548833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "648070155",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1866_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_1866_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1843243994",
+              "@Name": "Play_SFX_System_UC_Showlove_2055_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_2055_Foot",
+              "@GUID": "{FA46210C-3AEE-434F-9D6D-ACFBD9355445}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.393583",
+              "@DurationMax": "1.393583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "9708523",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_2055_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_2055_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1213579695",
+              "@Name": "Play_SFX_System_UC_Showlove_2200_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_2200_Foley",
+              "@GUID": "{D0D4C050-E05D-4AFD-AD02-E91A9054B8D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.461646",
+              "@DurationMax": "0.461646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "252696700",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_2200_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_2200_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "574514260",
+              "@Name": "Play_SFX_System_UC_Showlove_2272_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_2272_Foley",
+              "@GUID": "{C53320F2-9BC0-4296-8EED-926652296D6C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.699271",
+              "@DurationMax": "1.699271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "40096568",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_2272_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_2272_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "202265583",
+              "@Name": "Play_SFX_System_UC_Showlove_2815_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_2815_Foley",
+              "@GUID": "{734CB0AB-2335-4DA5-B358-5F64440847AA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.830229",
+              "@DurationMax": "0.830229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "603483476",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_2815_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_2815_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "115704958",
+              "@Name": "Play_SFX_System_UC_Showlove_3005_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_3005_Foot",
+              "@GUID": "{4311A4F2-4CDB-405F-A82E-30E468208655}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.962854",
+              "@DurationMax": "0.962854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "244266971",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3005_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3005_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2129447638",
+              "@Name": "Play_SFX_System_UC_Showlove_3145_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_3145_Foley",
+              "@GUID": "{139545B1-759F-4173-86A2-C3266A9C8322}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.583021",
+              "@DurationMax": "0.583021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "294661194",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3145_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3145_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "112849808",
+              "@Name": "Play_SFX_System_UC_Showlove_3288_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_3288_Foley",
+              "@GUID": "{35CA035C-F976-40B3-9263-E0484B99E350}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.282083",
+              "@DurationMax": "1.282083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "806009070",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3288_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3288_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3585781874",
+              "@Name": "Play_SFX_System_UC_Showlove_3512_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_3512_Foley",
+              "@GUID": "{7FF8F418-3B23-410B-9155-E19FD1B45ABA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.343",
+              "@DurationMax": "1.343",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "141103299",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3512_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3512_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1712115333",
+              "@Name": "Play_SFX_System_UC_Showlove_3652_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_3652_Foley",
+              "@GUID": "{B4BE7BD7-83CB-4107-9AB1-440674424C86}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.966458",
+              "@DurationMax": "0.966458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "184434764",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3652_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_3652_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "737773819",
+              "@Name": "Play_SFX_System_UC_Showlove_4163_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_4163_Foley",
+              "@GUID": "{C705040E-3068-4AD4-88C8-541E1F9495A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.183563",
+              "@DurationMax": "1.183563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "153871231",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_4163_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_4163_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2922535250",
+              "@Name": "Play_SFX_System_UC_Showlove_4315_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_4315_Foley",
+              "@GUID": "{492F1E09-6914-46EA-AEB9-D0D5E7D16B1F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.779708",
+              "@DurationMax": "2.779708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "778593591",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_4315_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_4315_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "425237588",
+              "@Name": "Play_SFX_System_UC_Showlove_4604_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_4604_Foot",
+              "@GUID": "{DED30513-4912-4AB5-A920-21197E8875EE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.136083",
+              "@DurationMax": "1.136083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "242213217",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_4604_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_4604_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3934233757",
+              "@Name": "Play_SFX_System_UC_Showlove_4994_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_4994_Foley",
+              "@GUID": "{2B3CD187-832D-41C7-971F-B71D25FFEFE6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.368417",
+              "@DurationMax": "3.368417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "188231761",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_4994_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_4994_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2357159918",
+              "@Name": "Play_SFX_System_UC_Showlove_5420_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_5420_Foley",
+              "@GUID": "{C8DD2089-CC2F-4167-BCF2-2D248B478334}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.802521",
+              "@DurationMax": "0.802521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "427904107",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5420_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5420_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3827023171",
+              "@Name": "Play_SFX_System_UC_Showlove_5537_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_5537_Foley",
+              "@GUID": "{10AAC668-3C49-49E0-80DA-64C2FC0A09C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.10125",
+              "@DurationMax": "1.10125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "439120647",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5537_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5537_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1976746237",
+              "@Name": "Play_SFX_System_UC_Showlove_5687_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_5687_Foley",
+              "@GUID": "{9EE88D5A-395C-4A9B-9230-98283C294F68}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.170958",
+              "@DurationMax": "0.170958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "437272839",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5687_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5687_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2514490491",
+              "@Name": "Play_SFX_System_UC_Showlove_5717_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_5717_Foley",
+              "@GUID": "{A70DD89B-D614-4BF1-84FA-729D7D78F9A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.291167",
+              "@DurationMax": "1.291167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "773495327",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5717_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5717_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4294735843",
+              "@Name": "Play_SFX_System_UC_Showlove_5854_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_5854_Foley",
+              "@GUID": "{64187A66-C3C6-45BC-A56F-E8D98EB83E87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.992063",
+              "@DurationMax": "0.992063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "866672303",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5854_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_5854_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1072335477",
+              "@Name": "Play_SFX_System_UC_Showlove_6000_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_6000_Foley",
+              "@GUID": "{4CF4FE76-AC1F-44A0-855E-EB82BB589944}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.265437",
+              "@DurationMax": "1.265437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "951500278",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6000_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6000_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1666050250",
+              "@Name": "Play_SFX_System_UC_Showlove_6087_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_6087_SFX",
+              "@GUID": "{68B72153-CCC9-4711-8CB4-938AC48FBBD7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.888687",
+              "@DurationMax": "0.888687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1066141935",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6087_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6087_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3178484493",
+              "@Name": "Play_SFX_System_UC_Showlove_6220_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_6220_Foley",
+              "@GUID": "{A4DD1F8C-F781-410D-BF7C-26D78EF67B02}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.756333",
+              "@DurationMax": "1.756333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "79421799",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6220_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6220_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "744848972",
+              "@Name": "Play_SFX_System_UC_Showlove_6364_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_6364_SFX",
+              "@GUID": "{F3ED699C-5911-4679-97C7-4EECEDD76350}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.539667",
+              "@DurationMax": "0.539667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "714038452",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6364_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6364_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3856327743",
+              "@Name": "Play_SFX_System_UC_Showlove_6420_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_6420_Foley",
+              "@GUID": "{5CFB3BA7-8D44-43CC-8E31-2F530EC65DF1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.170938",
+              "@DurationMax": "1.170938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "439164648",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6420_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6420_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1447999400",
+              "@Name": "Play_SFX_System_UC_Showlove_6504_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_6504_SFX",
+              "@GUID": "{C9803483-7C10-47BC-A39A-98A276D66D7A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.705312",
+              "@DurationMax": "0.705312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "641613934",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6504_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6504_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2243889483",
+              "@Name": "Play_SFX_System_UC_Showlove_6983_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_6983_Foley",
+              "@GUID": "{3DF626AB-E5CC-4D18-ABB0-FDCD707F2762}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.851958",
+              "@DurationMax": "1.851958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1070717408",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6983_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_6983_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1737681629",
+              "@Name": "Play_SFX_System_UC_Showlove_7205_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_7205_Foley",
+              "@GUID": "{E785F689-F129-404A-8AC9-AA5D772B16ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.301729",
+              "@DurationMax": "1.301729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "179546121",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7205_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7205_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3832465117",
+              "@Name": "Play_SFX_System_UC_Showlove_7638_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_7638_Foley",
+              "@GUID": "{9879FFB3-984B-4939-9158-09375899FE4B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.398417",
+              "@DurationMax": "1.398417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "475131822",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7638_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7638_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1504758006",
+              "@Name": "Play_SFX_System_UC_Showlove_7848_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_7848_Foley",
+              "@GUID": "{070306E8-C2CA-4E5E-B1C1-2EADB5CD972E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.637458",
+              "@DurationMax": "0.637458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "363479762",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7848_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7848_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1449716606",
+              "@Name": "Play_SFX_System_UC_Showlove_7848_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_7848_SFX",
+              "@GUID": "{C32B593E-F992-41DB-856C-5CF609A79C6D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.398104",
+              "@DurationMax": "1.398104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1002249629",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7848_SFX.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7848_SFX_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2261078879",
+              "@Name": "Play_SFX_System_UC_Showlove_7971_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_7971_Foley",
+              "@GUID": "{663A26C7-9EA1-4FD8-8662-BAA49F066B25}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.583625",
+              "@DurationMax": "0.583625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "251827515",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7971_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_7971_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1607987953",
+              "@Name": "Play_SFX_System_UC_Showlove_8171_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_8171_Foot",
+              "@GUID": "{7C9DC0BB-68F9-4394-A1A2-D3A554DA1EA3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.743062",
+              "@DurationMax": "0.743062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "651355",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_8171_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_8171_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1481813293",
+              "@Name": "Play_SFX_System_UC_Showlove_8428_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_8428_Foley",
+              "@GUID": "{859DDDBD-AB8C-44BF-A4C8-49F92F3784D0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.918479",
+              "@DurationMax": "0.918479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1032035699",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_8428_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_8428_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "122927273",
+              "@Name": "Play_SFX_System_UC_Showlove_8845_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_8845_Foot",
+              "@GUID": "{C8C7828E-A842-479F-B490-65D62529E1AF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.911417",
+              "@DurationMax": "0.911417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "952142197",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_8845_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_8845_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1108280564",
+              "@Name": "Play_SFX_System_UC_Showlove_9085_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_9085_Foot",
+              "@GUID": "{83EC27F9-1CCB-47B9-85C5-C7DC08BC4CB1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.813271",
+              "@DurationMax": "0.813271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "601200259",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_9085_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_9085_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "410067920",
+              "@Name": "Play_SFX_System_UC_Showlove_9548_Foot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_9548_Foot",
+              "@GUID": "{82B993BB-4B75-4D27-8841-8B71CB52B086}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.153062",
+              "@DurationMax": "1.153062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "105548377",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_9548_Foot.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_9548_Foot_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3752357609",
+              "@Name": "Play_SFX_System_UC_Showlove_9795_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_UC\\Play_SFX_System_UC_Showlove_9795_Foley",
+              "@GUID": "{07547F62-FBDB-4B06-A2E7-80DDDAF25362}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.284188",
+              "@DurationMax": "1.284188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "28629404",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_9795_Foley.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_UC_Showlove_9795_Foley_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

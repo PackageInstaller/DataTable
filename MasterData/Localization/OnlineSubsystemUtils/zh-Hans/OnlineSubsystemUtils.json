@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "string_count": 20,
+  "namespaces": {
+    "EPartyReservationResult": {
+      "Accepted": "已接受",
+      "InvalidReservation": "无效的预留请求",
+      "DuplicateReservation": "检测到重复预留",
+      "FullGame": "游戏已满",
+      "ReservationNotFound": "无预留",
+      "NoResponse": "无响应",
+      "DeniedResponse": "未接受连接",
+      "ContainsExistingPlayers": "队伍成员已在会话中",
+      "BannedResponse": "玩家被禁",
+      "GeneralError": "未知错误"
+    },
+    "K2Node": {
+      "FlushLeaderboards": "刷新排行榜",
+      "K2Node_LeaderboardFlush_Tooltip": "刷新一个会话的排行榜",
+      "LeaderboardFlushCategory": "在线|排行榜"
+    },
+    "NetworkErrors": {
+      "GenericBeaconConnectionFailed": "Beacon连接失败。",
+      "BeaconSpawnFailureError": "加入失败，无法产生beacon。",
+      "BeaconSpawnClientWorldPackageNameError": "加入失败，存在ClientWorldPackageName。",
+      "BeaconSpawnExistingActorError": "加入失败，存在beacon actor。",
+      "BeaconSpawnNetGUIDAckError2": "加入失败，NetGUIDAck无actor。",
+      "BeaconSpawnNetGUIDAckError1": "加入失败，NetGUIDAck无宿主对象。",
+      "BeaconSpawnUnexpectedError": "加入失败，意外控制消息。"
+    }
+  }
+}

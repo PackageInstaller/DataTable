@@ -1,0 +1,1641 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.AudioAction",
+  "count": 163,
+  "rows": {
+    "Mus_Drama": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_AMB_System.Stop_AMB_System",
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_State_Mus_Reset_Drama.Set_State_Mus_Reset_Drama",
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_System.Stop_Mus_System",
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_Login.Stop_Mus_Login",
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_State_Mus_Reset_Drama.Set_State_Mus_Reset_Drama"
+      ]
+    },
+    "Mus_DLG_Temp": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Library.Play_Mus_DLG_Library"
+      ]
+    },
+    "Music_DLG_Library": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Library.Play_Mus_DLG_Library"
+      ]
+    },
+    "Mus_DLG_Loudness_0_Silence": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Louness_00.Set_GP_DLG_Dynamic_Louness_00"
+      ]
+    },
+    "Mus_DLG_Loudness_25": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Louness_25.Set_GP_DLG_Dynamic_Louness_25"
+      ]
+    },
+    "Mus_DLG_Loudness_50": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Louness_50.Set_GP_DLG_Dynamic_Louness_50"
+      ]
+    },
+    "Mus_DLG_Loudness_80": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Louness_80.Set_GP_DLG_Dynamic_Louness_80"
+      ]
+    },
+    "Mus_DLG_Loudness_100_Reset": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Louness_100.Set_GP_DLG_Dynamic_Louness_100"
+      ]
+    },
+    "Mus_DLG_Loudness_110": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Louness_110.Set_GP_DLG_Dynamic_Louness_110"
+      ]
+    },
+    "Mus_DLG_Loudness_125": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Louness_125.Set_GP_DLG_Dynamic_Louness_125"
+      ]
+    },
+    "Mus_DLG_Rhythm_0": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Rhythm_0.Set_GP_DLG_Dynamic_Rhythm_0"
+      ]
+    },
+    "Mus_DLG_Rhythm_1": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Rhythm_1.Set_GP_DLG_Dynamic_Rhythm_1"
+      ]
+    },
+    "Mus_DLG_Rhythm_2": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Rhythm_2.Set_GP_DLG_Dynamic_Rhythm_2"
+      ]
+    },
+    "Mus_DLG_Rhythm_3_Reset": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_GP_DLG_Dynamic_Rhythm_3.Set_GP_DLG_Dynamic_Rhythm_3"
+      ]
+    },
+    "Mus_DLG_Anger_Aggressive": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Aggressive.Play_Mus_DLG_Anger_Aggressive"
+      ]
+    },
+    "Mus_DLG_Anger_Chaos": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Chaos.Play_Mus_DLG_Anger_Chaos"
+      ]
+    },
+    "Mus_DLG_Anger_Crisis": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Crisis.Play_Mus_DLG_Anger_Crisis"
+      ]
+    },
+    "Mus_DLG_Anger_Grievous": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Grievous.Play_Mus_DLG_Anger_Grievous"
+      ]
+    },
+    "Mus_DLG_Anger_Provocative": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Provocative.Play_Mus_DLG_Anger_Provocative"
+      ]
+    },
+    "Mus_DLG_Anger_Ride": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Ride.Play_Mus_DLG_Anger_Ride"
+      ]
+    },
+    "Mus_DLG_Anger_Seriously": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Seriously.Play_Mus_DLG_Anger_Seriously"
+      ]
+    },
+    "Mus_DLG_Fear_Anxious": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Anxious.Play_Mus_DLG_Fear_Anxious"
+      ]
+    },
+    "Mus_DLG_Fear_Chaos": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Chaos.Play_Mus_DLG_Fear_Chaos"
+      ]
+    },
+    "Mus_DLG_Fear_Crisis": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Crisis.Play_Mus_DLG_Fear_Crisis"
+      ]
+    },
+    "Mus_DLG_Fear_Drone_01": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Drone_01.Play_Mus_DLG_Fear_Drone_01"
+      ]
+    },
+    "Mus_DLG_Fear_Drone_02": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Drone_02.Play_Mus_DLG_Fear_Drone_02"
+      ]
+    },
+    "Mus_DLG_Fear_Drone_03": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Drone_03.Play_Mus_DLG_Fear_Drone_03"
+      ]
+    },
+    "Mus_DLG_Fear_Drone_04": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Drone_04.Play_Mus_DLG_Fear_Drone_04"
+      ]
+    },
+    "Mus_DLG_Fear_Drone_05": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Drone_05.Play_Mus_DLG_Fear_Drone_05"
+      ]
+    },
+    "Mus_DLG_Fear_Danger": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Danger.Play_Mus_DLG_Fear_Danger"
+      ]
+    },
+    "Mus_DLG_Fear_Mysterious": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Mysterious.Play_Mus_DLG_Fear_Mysterious"
+      ]
+    },
+    "Mus_DLG_Fear_Ominous": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Ominous.Play_Mus_DLG_Fear_Ominous"
+      ]
+    },
+    "Mus_DLG_Fear_Quiet": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Quiet.Play_Mus_DLG_Fear_Quiet"
+      ]
+    },
+    "Mus_DLG_Fear_Serious": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Serious.Play_Mus_DLG_Fear_Serious"
+      ]
+    },
+    "Mus_DLG_Fear_Suspense": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Suspense.Play_Mus_DLG_Fear_Suspense"
+      ]
+    },
+    "Mus_DLG_Fear_Unknown": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Unknown.Play_Mus_DLG_Fear_Unknown"
+      ]
+    },
+    "Mus_DLG_Joy_Aggressive": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Aggressive.Play_Mus_DLG_Joy_Aggressive"
+      ]
+    },
+    "Mus_DLG_Joy_Brisk": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Brisk.Play_Mus_DLG_Joy_Brisk"
+      ]
+    },
+    "Mus_DLG_Joy_Casual": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Casual.Play_Mus_DLG_Joy_Casual"
+      ]
+    },
+    "Mus_DLG_Joy_Chaos": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Chaos.Play_Mus_DLG_Joy_Chaos"
+      ]
+    },
+    "Mus_DLG_Joy_Comic_01": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Comic_01.Play_Mus_DLG_Joy_Comic_01"
+      ]
+    },
+    "Mus_DLG_Joy_Comic_02": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Comic_02.Play_Mus_DLG_Joy_Comic_02"
+      ]
+    },
+    "Mus_DLG_Joy_Comic_03": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Comic_03.Play_Mus_DLG_Joy_Comic_03"
+      ]
+    },
+    "Mus_DLG_Joy_Comic_04": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Comic_04.Play_Mus_DLG_Joy_Comic_04"
+      ]
+    },
+    "Mus_DLG_Joy_Energetic": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Energetic.Play_Mus_DLG_Joy_Energetic"
+      ]
+    },
+    "Mus_DLG_Joy_Excited": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Excited.Play_Mus_DLG_Joy_Excited"
+      ]
+    },
+    "Mus_DLG_Joy_Graceful": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Graceful.Play_Mus_DLG_Joy_Graceful"
+      ]
+    },
+    "Mus_DLG_Joy_Heartwarming": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Heartwarming.Play_Mus_DLG_Joy_Heartwarming"
+      ]
+    },
+    "Mus_DLG_Joy_Leisurely": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Leisurely.Play_Mus_DLG_Joy_Leisurely"
+      ]
+    },
+    "Mus_DLG_Joy_Night": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Night.Play_Mus_DLG_Joy_Night"
+      ]
+    },
+    "Mus_DLG_Joy_Metropolis": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Metropolis.Play_Mus_DLG_Joy_Metropolis"
+      ]
+    },
+    "Mus_DLG_Joy_Playful": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Playful.Play_Mus_DLG_Joy_Playful"
+      ]
+    },
+    "Mus_DLG_Joy_Relaxed": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Relaxed.Play_Mus_DLG_Joy_Relaxed"
+      ]
+    },
+    "Mus_DLG_Joy_Tennen": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Tennen.Play_Mus_DLG_Joy_Tennen"
+      ]
+    },
+    "Mus_DLG_Joy_Touching": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Touching.Play_Mus_DLG_Joy_Touching"
+      ]
+    },
+    "Mus_DLG_Joy_Blissful": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Blissful.Play_Mus_DLG_Joy_Blissful"
+      ]
+    },
+    "Mus_DLG_Joy_Gentle": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Gentle.Play_Mus_DLG_Joy_Gentle"
+      ]
+    },
+    "Mus_DLG_Joy_Seductive": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Seductive.Play_Mus_DLG_Joy_Seductive"
+      ]
+    },
+    "Mus_DLG_Joy_Soothe": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Soothe.Play_Mus_DLG_Joy_Soothe"
+      ]
+    },
+    "Mus_DLG_Joy_Transparent": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Transparent.Play_Mus_DLG_Joy_Transparent"
+      ]
+    },
+    "Mus_DLG_Joy_Whimsical": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Whimsical.Play_Mus_DLG_Joy_Whimsical"
+      ]
+    },
+    "Mus_DLG_Joy_Warm": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Warm.Play_Mus_DLG_Joy_Warm"
+      ]
+    },
+    "Mus_DLG_Sorrow_AncientTale": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_AncientTale.Play_Mus_DLG_Sorrow_AncientTale"
+      ]
+    },
+    "Mus_DLG_Sorrow_Crisis": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Crisis.Play_Mus_DLG_Sorrow_Crisis"
+      ]
+    },
+    "Mus_DLG_Sorrow_Doomed": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Doomed.Play_Mus_DLG_Sorrow_Doomed"
+      ]
+    },
+    "Mus_DLG_Sorrow_Fatal": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Fatal.Play_Mus_DLG_Sorrow_Fatal"
+      ]
+    },
+    "Mus_DLG_Sorrow_Melancholy": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Melancholy.Play_Mus_DLG_Sorrow_Melancholy"
+      ]
+    },
+    "Mus_DLG_Sorrow_Sad": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Sad.Play_Mus_DLG_Sorrow_Sad"
+      ]
+    },
+    "Mus_DLG_Neutral_Action": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Action.Play_Mus_DLG_Neutral_Action"
+      ]
+    },
+    "Mus_DLG_Neutral_Confident": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Confident.Play_Mus_DLG_Neutral_Confident"
+      ]
+    },
+    "Mus_DLG_Neutral_Securely": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Securely.Play_Mus_DLG_Neutral_Securely"
+      ]
+    },
+    "Mus_DLG_Neutral_SoC": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_SoC.Play_Mus_DLG_Neutral_SoC"
+      ]
+    },
+    "Mus_DLG_Neutral_Tempting": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Tempting.Play_Mus_DLG_Neutral_Tempting"
+      ]
+    },
+    "Mus_DLG_Neutral_Calm": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Calm.Play_Mus_DLG_Neutral_Calm"
+      ]
+    },
+    "Mus_DLG_Neutral_Contemplative": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Contemplative.Play_Mus_DLG_Neutral_Contemplative"
+      ]
+    },
+    "Mus_DLG_Neutral_Gentle": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Gentle.Play_Mus_DLG_Neutral_Gentle"
+      ]
+    },
+    "Mus_DLG_Neutral_Quiet": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Quiet.Play_Mus_DLG_Neutral_Quiet"
+      ]
+    },
+    "Mus_DLG_Neutral_Serenity": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Serenity.Play_Mus_DLG_Neutral_Serenity"
+      ]
+    },
+    "Mus_DLG_Neutral_Tender": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Tender.Play_Mus_DLG_Neutral_Tender"
+      ]
+    },
+    "Mus_DLG_Neutral_ZoneOut": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_ZoneOut.Play_Mus_DLG_Neutral_ZoneOut"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Impact_Crisis_b": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Impact_Crisis_b.Play_Mus_DLG_Jingle_End_Impact_Crisis_b"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Impact_Suspense_a": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Impact_Suspense_a.Play_Mus_DLG_Jingle_End_Impact_Suspense_a"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Impact_Suspense_d": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Impact_Suspense_d.Play_Mus_DLG_Jingle_End_Impact_Suspense_d"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Mellow_E": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Mellow_E.Play_Mus_DLG_Jingle_End_Theme_Mellow_E"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Mysterious_e": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Mysterious_e.Play_Mus_DLG_Jingle_End_Theme_Mysterious_e"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Neutral_Guitar_b": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Neutral_Guitar_b.Play_Mus_DLG_Jingle_End_Theme_Neutral_Guitar_b"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Neutral_Piano_b": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Neutral_Piano_b.Play_Mus_DLG_Jingle_End_Theme_Neutral_Piano_b"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Sad_b": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Sad_b.Play_Mus_DLG_Jingle_End_Theme_Sad_b"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Sad_Guitar_e": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Sad_Guitar_e.Play_Mus_DLG_Jingle_End_Theme_Sad_Guitar_e"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Sad_Piano_e": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Sad_Piano_e.Play_Mus_DLG_Jingle_End_Theme_Sad_Piano_e"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Warm_A": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Warm_A.Play_Mus_DLG_Jingle_End_Theme_Warm_A"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Warm_Piano_A": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Warm_Piano_A.Play_Mus_DLG_Jingle_End_Theme_Warm_Piano_A"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Warm_Piano_E": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Warm_Piano_E.Play_Mus_DLG_Jingle_End_Theme_Warm_Piano_E"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Theme_Whimsical_E": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Theme_Whimsical_E.Play_Mus_DLG_Jingle_End_Theme_Whimsical_E"
+      ]
+    },
+    "Mus_DLG_Jingle_End_Whimsical_E": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_End_Whimsical_E.Play_Mus_DLG_Jingle_End_Whimsical_E"
+      ]
+    },
+    "Mus_DLG_Jingle_Win_Stinger_D": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_Win_Stinger_D.Play_Mus_DLG_Jingle_Win_Stinger_D"
+      ]
+    },
+    "Mus_DLG_Jingle_Opening_Beauty_E": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_Opening_Beauty_E.Play_Mus_DLG_Jingle_Opening_Beauty_E"
+      ]
+    },
+    "Mus_DLG_Jingle_Opening_Fresh_E": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Jingle_Opening_Fresh_E.Play_Mus_DLG_Jingle_Opening_Fresh_E"
+      ]
+    },
+    "Mus_DLG_Anger_Theme_Qianzi": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Theme_Qianzi.Play_Mus_DLG_Anger_Theme_Qianzi"
+      ]
+    },
+    "Mus_DLG_Anger_Theme_Qianzi_Interactive": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Theme_Qianzi_Interactive.Play_Mus_DLG_Anger_Theme_Qianzi_Interactive"
+      ]
+    },
+    "Mus_DLG_Anger_GameChanger": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_GameChanger.Play_Mus_DLG_Anger_GameChanger"
+      ]
+    },
+    "Mus_DLG_Sorrow_PastStory": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_PastStory.Play_Mus_DLG_Sorrow_PastStory"
+      ]
+    },
+    "Mus_DLG_Sorrow_LonelyPiano": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_LonelyPiano.Play_Mus_DLG_Sorrow_LonelyPiano"
+      ]
+    },
+    "Mus_DLG_Sorrow_PastYoung": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_PastYoung.Play_Mus_DLG_Sorrow_PastYoung"
+      ]
+    },
+    "Mus_DLG_Joy_Theme_FunDebut": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Theme_FunDebut.Play_Mus_DLG_Joy_Theme_FunDebut"
+      ]
+    },
+    "Mus_DLG_Neutral_Tired": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Tired.Play_Mus_DLG_Neutral_Tired"
+      ]
+    },
+    "Mus_DLG_Joy_LightHearted": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_LightHearted.Play_Mus_DLG_Joy_LightHearted"
+      ]
+    },
+    "Mus_DLG_Joy_Mellow": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Mellow.Play_Mus_DLG_Joy_Mellow"
+      ]
+    },
+    "Mus_DLG_Joy_Nurturing": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Nurturing.Play_Mus_DLG_Joy_Nurturing"
+      ]
+    },
+    "Mus_DLG_Joy_Serene": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Serene.Play_Mus_DLG_Joy_Serene"
+      ]
+    },
+    "Mus_DLG_Neutral_Tension": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Tension.Play_Mus_DLG_Neutral_Tension"
+      ]
+    },
+    "Mus_DLG_Sorrow_Majesty": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Majesty.Play_Mus_DLG_Sorrow_Majesty"
+      ]
+    },
+    "Mus_DLG_Sorrow_Elegiac": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Elegiac.Play_Mus_DLG_Sorrow_Elegiac"
+      ]
+    },
+    "Mus_DLG_Fear_Dissonance": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Dissonance.Play_Mus_DLG_Fear_Dissonance"
+      ]
+    },
+    "Mus_DLG_Fear_Cult": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Cult.Play_Mus_DLG_Fear_Cult"
+      ]
+    },
+    "Mus_DLG_Fear_Chant": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Chant.Play_Mus_DLG_Fear_Chant"
+      ]
+    },
+    "Mus_DLG_Anger_Dissonance": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Dissonance.Play_Mus_DLG_Anger_Dissonance"
+      ]
+    },
+    "Mus_DLG_Anger_Epic_Battle": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Epic_Battle.Play_Mus_DLG_Anger_Epic_Battle"
+      ]
+    },
+    "Mus_DLG_Anger_Epic_PreBattle": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Epic_PreBattle.Play_Mus_DLG_Anger_Epic_PreBattle"
+      ]
+    },
+    "Mus_DLG_Fear_Supernatural": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Supernatural.Play_Mus_DLG_Fear_Supernatural"
+      ]
+    },
+    "Mus_DLG_Sorrow_Sorrowful": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Sorrowful.Play_Mus_DLG_Sorrow_Sorrowful"
+      ]
+    },
+    "Mus_DLG_Fear_PreBattle": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_PreBattle.Play_Mus_DLG_Fear_PreBattle"
+      ]
+    },
+    "Mus_DLG_Fear_ToughBattle": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_ToughBattle.Play_Mus_DLG_Fear_ToughBattle"
+      ]
+    },
+    "Mus_DLG_Joy_Blissful_New": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Blissful_New.Play_Mus_DLG_Joy_Blissful_New"
+      ]
+    },
+    "Mus_DLG_Sorrow_Wistful": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_Wistful.Play_Mus_DLG_Sorrow_Wistful"
+      ]
+    },
+    "Mus_DLG_Anger_Dominance": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Dominance.Play_Mus_DLG_Anger_Dominance"
+      ]
+    },
+    "Mus_DLG_Anger_Oppressiveness": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Oppressiveness.Play_Mus_DLG_Anger_Oppressiveness"
+      ]
+    },
+    "Mus_DLG_Anger_Intimidation": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Intimidation.Play_Mus_DLG_Anger_Intimidation"
+      ]
+    },
+    "Mus_DLG_Neutral_BattlePrepared": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_BattlePrepared.Play_Mus_DLG_Neutral_BattlePrepared"
+      ]
+    },
+    "Mus_DLG_Anger_Combat": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Combat.Play_Mus_DLG_Anger_Combat"
+      ]
+    },
+    "Mus_DLG_Anger_Mystical": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Mystical.Play_Mus_DLG_Anger_Mystical"
+      ]
+    },
+    "Mus_DLG_Joy_Departure": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Departure.Play_Mus_DLG_Joy_Departure"
+      ]
+    },
+    "Mus_DLG_Joy_Tavern": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Tavern.Play_Mus_DLG_Joy_Tavern"
+      ]
+    },
+    "Mus_DLG_Neutral_Mysterious": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Mysterious.Play_Mus_DLG_Neutral_Mysterious"
+      ]
+    },
+    "Mus_DLG_Fear_Collapse": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Collapse.Play_Mus_DLG_Fear_Collapse"
+      ]
+    },
+    "Mus_DLG_Fear_Tension": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Tension.Play_Mus_DLG_Fear_Tension"
+      ]
+    },
+    "Mus_DLG_Joy_Relief": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Relief.Play_Mus_DLG_Joy_Relief"
+      ]
+    },
+    "Mus_DLG_Neutral_Awkward": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Awkward.Play_Mus_DLG_Neutral_Awkward"
+      ]
+    },
+    "Mus_DLG_Neutral_Lyrical": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Lyrical.Play_Mus_DLG_Neutral_Lyrical"
+      ]
+    },
+    "Mus_DLG_Neutral_MemoryVeil": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_MemoryVeil.Play_Mus_DLG_Neutral_MemoryVeil"
+      ]
+    },
+    "Mus_DLG_Neutral_Memory_Full": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Memory_Full.Play_Mus_DLG_Neutral_Memory_Full"
+      ]
+    },
+    "Mus_DLG_Neutral_Memory_Simple": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Memory_Simple.Play_Mus_DLG_Neutral_Memory_Simple"
+      ]
+    },
+    "Mus_DLG_Neutral_Narrative": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Narrative.Play_Mus_DLG_Neutral_Narrative"
+      ]
+    },
+    "Mus_DLG_Fear_Narrative": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Narrative.Play_Mus_DLG_Fear_Narrative"
+      ]
+    },
+    "Mus_DLG_Neutral_Battle": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Battle.Play_Mus_DLG_Neutral_Battle"
+      ]
+    },
+    "Mus_DLG_Neutral_BettleStirring": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_BettleStirring.Play_Mus_DLG_Neutral_BettleStirring"
+      ]
+    },
+    "Mus_DLG_Neutral_BettleTrans": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_BettleTrans.Play_Mus_DLG_Neutral_BettleTrans"
+      ]
+    },
+    "Mus_DLG_Joy_Cozy": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Joy_Cozy.Play_Mus_DLG_Joy_Cozy"
+      ]
+    },
+    "Mus_DLG_Confess_Crystal": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Confess_Crystal.Play_Mus_DLG_Confess_Crystal"
+      ]
+    },
+    "Mus_DLG_Confess_Quiet": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Confess_Quiet.Play_Mus_DLG_Confess_Quiet"
+      ]
+    },
+    "Mus_DLG_Confess_Touch": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Confess_Touch.Play_Mus_DLG_Confess_Touch"
+      ]
+    },
+    "Mus_DLG_Confess_Warm": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Confess_Warm.Play_Mus_DLG_Confess_Warm"
+      ]
+    },
+    "Mus_DLG_Confess_WarmPink": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Confess_WarmPink.Play_Mus_DLG_Confess_WarmPink"
+      ]
+    },
+    "Mus_DLG_Neutral_BettleEnd": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_BettleEnd.Play_Mus_DLG_Neutral_BettleEnd"
+      ]
+    },
+    "Mus_DLG_Fear_Suffering": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Fear_Suffering.Play_Mus_DLG_Fear_Suffering"
+      ]
+    },
+    "Mus_DLG_Neutral_Tension_LT": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Tension_LT.Play_Mus_DLG_Neutral_Tension_LT"
+      ]
+    },
+    "Mus_DLG_Anger_Tension": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Tension.Play_Mus_DLG_Anger_Tension"
+      ]
+    },
+    "Mus_DLG_Anger_LeadToSuccess": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_LeadToSuccess.Play_Mus_DLG_Anger_LeadToSuccess"
+      ]
+    },
+    "Mus_DLG_Sorrow_PastStory_Heavy": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_PastStory_Heavy.Play_Mus_DLG_Sorrow_PastStory_Heavy"
+      ]
+    },
+    "Mus_DLG_Sorrow_SlowMotionReplay": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Sorrow_SlowMotionReplay.Play_Mus_DLG_Sorrow_SlowMotionReplay"
+      ]
+    },
+    "Mus_DLG_Neutral_Medieval": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Neutral_Medieval.Play_Mus_DLG_Neutral_Medieval"
+      ]
+    },
+    "Mus_DLG_UC_Date_Song": {
+      "Group": "DLG",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_UC_Date_Song.Play_Mus_DLG_UC_Date_Song"
+      ]
+    },
+    "Mus_DLG_Anger_Symphonic​": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_DLG_Anger_Symphonic.Play_Mus_DLG_Anger_Symphonic"
+      ]
+    }
+  }
+}

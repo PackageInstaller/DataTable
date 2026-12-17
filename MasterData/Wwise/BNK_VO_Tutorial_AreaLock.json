@@ -1,0 +1,60 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3179321040",
+        "@GUID": "{29F29476-5418-4E45-AE06-36358EB94D56}",
+        "@Language": "SFX",
+        "@Hash": "3466229713",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaLock\\BNK_VO_Tutorial_AreaLock",
+        "ShortName": "BNK_VO_Tutorial_AreaLock",
+        "Path": "BNK_VO_Tutorial_AreaLock.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "926880923",
+              "@Name": "Play_VO_Tutorial_AreaLock_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaLock\\Play_VO_Tutorial_AreaLock_001_Kyre",
+              "@GUID": "{920A8199-593B-4F13-AA4D-350656186419}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "663270810",
+              "@Name": "Play_VO_Tutorial_AreaLock_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_AreaLock\\Play_VO_Tutorial_AreaLock_002_Kyre",
+              "@GUID": "{2628CFAF-5A3E-404A-96BD-B2BC777D5CDA}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2325435114",
+              "@Name": "VO_Tutorial_AreaLock_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaLock\\VO_Tutorial_AreaLock\\VO_Tutorial_AreaLock_001_Kyre\\VO_Tutorial_AreaLock_001_Kyre",
+              "@GUID": "{B2582168-5963-44E5-9650-D3CAA6D5FE5B}"
+            },
+            {
+              "@Id": "3960393259",
+              "@Name": "VO_Tutorial_AreaLock_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_AreaLock\\VO_Tutorial_AreaLock\\VO_Tutorial_AreaLock_002_Kyre\\VO_Tutorial_AreaLock_002_Kyre",
+              "@GUID": "{AA7AD0DA-F90C-4AEB-A142-039B152BB3A1}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

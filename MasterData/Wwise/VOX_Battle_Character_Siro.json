@@ -1,0 +1,1096 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2713337309",
+        "@GUID": "{0AA12F56-3137-425F-A650-91F8F322DD99}",
+        "@Language": "Japanese",
+        "@Hash": "470234236",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro",
+        "ShortName": "VOX_Battle_Character_Siro",
+        "Path": "Japanese\\VOX_Battle_Character_Siro.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "651165854",
+              "@Name": "Play_VOX_Battle_Character_Siro_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Birth",
+              "@GUID": "{201546FD-02C9-4ACB-8584-045AD8CD0FD1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.344042",
+              "@DurationMax": "5.344042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "175742627",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3211276198",
+              "@Name": "Play_VOX_Battle_Character_Siro_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Birth_001",
+              "@GUID": "{A5620EC1-F995-46C8-9576-C69C352A8E72}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.844042",
+              "@DurationMax": "3.844042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "175742627",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "659274528",
+              "@Name": "Play_VOX_Battle_Character_Siro_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_Birth_CP_001",
+              "@GUID": "{48C86544-B5DC-4AAC-AE73-2B89E9CFAEF3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.625813",
+              "@DurationMax": "5.625813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "297828613",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1313479047",
+              "@Name": "Play_VOX_Battle_Character_Siro_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_Birth_Member_CP_001",
+              "@GUID": "{BF84063F-3588-4F44-9BBD-782C1BEADC84}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.678187",
+              "@DurationMax": "4.678187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1068831025",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1911833965",
+              "@Name": "Play_VOX_Battle_Character_Siro_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_Chat_CP_001",
+              "@GUID": "{E909315D-8868-4D4D-AB52-2FF73ED54838}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.164062",
+              "@DurationMax": "8.164062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "368619654",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1911833966",
+              "@Name": "Play_VOX_Battle_Character_Siro_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_Chat_CP_002",
+              "@GUID": "{ACDEC269-900B-41FC-BA31-BFE59FB8F134}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.844417",
+              "@DurationMax": "3.844417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "965381989",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "601441379",
+              "@Name": "Play_VOX_Battle_Character_Siro_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Death",
+              "@GUID": "{EBDA34CC-A71D-43A2-9796-AB04C15628FD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.25375",
+              "@DurationMax": "4.041062",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "517775066",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "697024555",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4110596435",
+              "@Name": "Play_VOX_Battle_Character_Siro_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Death_001",
+              "@GUID": "{53C458B8-6146-40D2-B773-EC36F56C76E8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.25375",
+              "@DurationMax": "3.25375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "517775066",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4110596432",
+              "@Name": "Play_VOX_Battle_Character_Siro_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Death_002",
+              "@GUID": "{B8DF07CC-72C8-49B7-A6A8-553014873009}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.041062",
+              "@DurationMax": "4.041062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "697024555",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2244890276",
+              "@Name": "Play_VOX_Battle_Character_Siro_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_FinallyKill",
+              "@GUID": "{66C6F779-8B46-406A-8F42-03D2A9B200AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.144542",
+              "@DurationMax": "2.144542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "416323908",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3467638496",
+              "@Name": "Play_VOX_Battle_Character_Siro_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_FinallyKill_001",
+              "@GUID": "{0E360779-5D21-42FE-AA33-7510FF5DCD19}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.144542",
+              "@DurationMax": "2.144542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "416323908",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1659997148",
+              "@Name": "Play_VOX_Battle_Character_Siro_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_FullAttack",
+              "@GUID": "{C2C20C91-D178-49AE-9AE4-C27FAA0283C5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.737146",
+              "@DurationMax": "2.726312",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "327272876",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "747947786",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1055167745",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "228829192",
+              "@Name": "Play_VOX_Battle_Character_Siro_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_FullAttack_001",
+              "@GUID": "{2E458D27-A55B-41FC-B071-6075D86D4CA1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.726312",
+              "@DurationMax": "2.726312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "327272876",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "228829195",
+              "@Name": "Play_VOX_Battle_Character_Siro_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_FullAttack_002",
+              "@GUID": "{E355A47C-0483-4965-BAF1-6A7894F0F735}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.737146",
+              "@DurationMax": "1.737146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1055167745",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "228829194",
+              "@Name": "Play_VOX_Battle_Character_Siro_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_FullAttack_003",
+              "@GUID": "{3039BA8D-3F6D-4B7B-9847-4B6FE0A50AE4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.864854",
+              "@DurationMax": "1.864854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "747947786",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1081383678",
+              "@Name": "Play_VOX_Battle_Character_Siro_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_FullAttack_CP_001",
+              "@GUID": "{AAA47494-F471-4F5E-992B-BFB19DC29B46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.998188",
+              "@DurationMax": "2.998188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "84787420",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1081383677",
+              "@Name": "Play_VOX_Battle_Character_Siro_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_FullAttack_CP_002",
+              "@GUID": "{C61B77C2-0052-4EC9-AF22-9A1AA38EFB74}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.688396",
+              "@DurationMax": "1.688396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "904049684",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4238715896",
+              "@Name": "Play_VOX_Battle_Character_Siro_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Hint_001",
+              "@GUID": "{BABFEFD7-2080-4573-B143-1979D39FAA97}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.088396",
+              "@DurationMax": "3.088396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "358489316",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3787947276",
+              "@Name": "Play_VOX_Battle_Character_Siro_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Hurt",
+              "@GUID": "{32EC467A-FF50-4744-9161-F01734F0AA50}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.335542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "70571153",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_007.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_007_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "554661523",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_004.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_004_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "959481517",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "284897272",
+              "@Name": "Play_VOX_Battle_Character_Siro_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Hurt_001",
+              "@GUID": "{4A103733-015C-47C1-9F95-8663514EC5FB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.62",
+              "@DurationMax": "0.62",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "959481517",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "284897277",
+              "@Name": "Play_VOX_Battle_Character_Siro_Hurt_004",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Hurt_004",
+              "@GUID": "{CFF0DEB0-02B6-4D44-BAC1-369FB0822C36}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.335542",
+              "@DurationMax": "2.335542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "554661523",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_004.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_004_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "284897278",
+              "@Name": "Play_VOX_Battle_Character_Siro_Hurt_007",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Hurt_007",
+              "@GUID": "{6E3482FC-81AF-4979-89DF-960A3E0E57C5}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.001104",
+              "@DurationMax": "1.001104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "70571153",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_007.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Hurt_007_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2264443078",
+              "@Name": "Play_VOX_Battle_Character_Siro_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Injury",
+              "@GUID": "{8430A0D4-79D8-43B3-95E1-391EE71B2616}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "4.234687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "872428515",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3647393534",
+              "@Name": "Play_VOX_Battle_Character_Siro_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Injury_001",
+              "@GUID": "{B0BAF8B2-1EEC-43BA-8701-EB28A822E574}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.234687",
+              "@DurationMax": "4.234687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "872428515",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1165580440",
+              "@Name": "Play_VOX_Battle_Character_Siro_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_Injury_CP_001",
+              "@GUID": "{94CF5E73-8A5E-415B-AE31-295EE6B4C345}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.3105",
+              "@DurationMax": "4.3105",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "444197633",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "108749830",
+              "@Name": "Play_VOX_Battle_Character_Siro_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_NormalKill",
+              "@GUID": "{29DA4CC6-00FF-41C7-A528-BDE873B0C276}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.777375",
+              "@DurationMax": "2.144542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "248485771",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "996056406",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_NormalKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "953178302",
+              "@Name": "Play_VOX_Battle_Character_Siro_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_NormalKill_001",
+              "@GUID": "{7CCA760D-9311-4EA8-95AC-9453F6627831}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.144542",
+              "@DurationMax": "2.144542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "996056406",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "953178301",
+              "@Name": "Play_VOX_Battle_Character_Siro_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_NormalKill_002",
+              "@GUID": "{3B6916DB-F568-406A-8156-0EBC8994B9BC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.777375",
+              "@DurationMax": "0.777375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "248485771",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1091973592",
+              "@Name": "Play_VOX_Battle_Character_Siro_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Reload",
+              "@GUID": "{0200150F-3FC0-45DD-A455-5FB07AD13112}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.928063",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "222897192",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Reload_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "998915485",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Reload_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "848818380",
+              "@Name": "Play_VOX_Battle_Character_Siro_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Reload_001",
+              "@GUID": "{B4C74E09-C885-4E2E-9711-99FF42D3E60F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.928063",
+              "@DurationMax": "1.928063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "998915485",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "848818383",
+              "@Name": "Play_VOX_Battle_Character_Siro_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Reload_002",
+              "@GUID": "{D4B022C3-5133-496E-AB5E-F388370AEE63}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.429583",
+              "@DurationMax": "1.429583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "222897192",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "509474067",
+              "@Name": "Play_VOX_Battle_Character_Siro_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Skill_Long",
+              "@GUID": "{3E78DFC4-2ED8-40E9-A0AE-C0D0212E84FD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.163542",
+              "@DurationMax": "2.163542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "720360212",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2605835075",
+              "@Name": "Play_VOX_Battle_Character_Siro_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Skill_Long_001",
+              "@GUID": "{2EC2B4F3-3957-4905-8BBD-DB4D2D29A168}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.163542",
+              "@DurationMax": "2.163542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "720360212",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1687555341",
+              "@Name": "Play_VOX_Battle_Character_Siro_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Skill_Short",
+              "@GUID": "{F4E5CA57-4386-423B-82CD-BD22E7A73B9E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.155271",
+              "@DurationMax": "2.4085",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "356912638",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "437013616",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "890066597",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1874911753",
+              "@Name": "Play_VOX_Battle_Character_Siro_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Skill_Short_001",
+              "@GUID": "{969A0664-F0D5-45BD-8C2F-B502D6254608}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.155271",
+              "@DurationMax": "1.155271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "890066597",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1874911754",
+              "@Name": "Play_VOX_Battle_Character_Siro_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Skill_Short_002",
+              "@GUID": "{DCBDF182-5998-41B2-88D0-63EB40ABB46E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.234187",
+              "@DurationMax": "1.234187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "356912638",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1874911755",
+              "@Name": "Play_VOX_Battle_Character_Siro_Skill_Short_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Skill_Short_003",
+              "@GUID": "{E6076A43-9117-49C1-9DC7-6872DDC40D77}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.4085",
+              "@DurationMax": "2.4085",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "437013616",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Skill_Short_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1770659520",
+              "@Name": "Play_VOX_Battle_Character_Siro_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_SpecialAttack",
+              "@GUID": "{F8453F00-458F-44A6-AEF0-73F23FFD39A0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.210104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "371069656",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_SpecialAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_SpecialAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "578562339",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_SpecialAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_SpecialAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2104978788",
+              "@Name": "Play_VOX_Battle_Character_Siro_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_SpecialAttack_001",
+              "@GUID": "{AAB5DEE5-9FC0-44BD-8A84-DF0679DD6B2B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.210104",
+              "@DurationMax": "2.210104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "578562339",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2104978791",
+              "@Name": "Play_VOX_Battle_Character_Siro_SpecialAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_SpecialAttack_002",
+              "@GUID": "{B8959953-4BB6-4F3D-B2E7-71A661D679FC}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.261188",
+              "@DurationMax": "1.261188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "371069656",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_SpecialAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_SpecialAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1825262399",
+              "@Name": "Play_VOX_Battle_Character_Siro_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Switch",
+              "@GUID": "{66B1E032-029D-402E-ADFA-7FD54203C802}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "3.401896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "126489778",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2207224855",
+              "@Name": "Play_VOX_Battle_Character_Siro_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Switch_001",
+              "@GUID": "{768F9E4D-AD3E-43BE-ABC0-F6EB0457FA93}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.401896",
+              "@DurationMax": "3.401896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "126489778",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "63641047",
+              "@Name": "Play_VOX_Battle_Character_Siro_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_Switch_CP_001",
+              "@GUID": "{5FA0C665-C645-4A8F-9908-6EAF540E8E46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.346229",
+              "@DurationMax": "3.346229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "193235727",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "63641044",
+              "@Name": "Play_VOX_Battle_Character_Siro_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\CP\\Play_VOX_Battle_Character_Siro_Switch_CP_002",
+              "@GUID": "{35A9909B-D205-49B7-B839-F4473B4235B8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.800167",
+              "@DurationMax": "4.800167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "204158676",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2110554131",
+              "@Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_UltraSkill_Long",
+              "@GUID": "{3ABC9FA5-EA61-4405-AD60-0CF3AB04DB6E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.037292",
+              "@DurationMax": "3.037292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "902451075",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "165551683",
+              "@Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_UltraSkill_Long_001",
+              "@GUID": "{938D4AA1-D06E-4C4F-BA57-C49B29C37CB7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.037292",
+              "@DurationMax": "3.037292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "902451075",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2677726733",
+              "@Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_UltraSkill_Short",
+              "@GUID": "{EDC2AAE5-89C6-466F-AE79-B346E9E59662}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.856854",
+              "@DurationMax": "1.3225",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "509396903",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "616640865",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1046649032",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1988215561",
+              "@Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_UltraSkill_Short_001",
+              "@GUID": "{C1898985-4469-4C89-9279-9979797E861F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.3225",
+              "@DurationMax": "1.3225",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "616640865",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1988215562",
+              "@Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_UltraSkill_Short_002",
+              "@GUID": "{B0FEE839-92B9-4CC3-BC59-F153BD693595}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.962937",
+              "@DurationMax": "0.962937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "509396903",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1988215563",
+              "@Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Short_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_UltraSkill_Short_003",
+              "@GUID": "{FB52445F-7F01-4404-850C-CF1BADAC0403}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.856854",
+              "@DurationMax": "0.856854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1046649032",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_UltraSkill_Short_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1867647256",
+              "@Name": "Play_VOX_Battle_Character_Siro_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_Battle_Character_Siro_Wave",
+              "@GUID": "{482E5DA7-F96F-4C0D-8B71-59B6E73AA4A2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.975708",
+              "@DurationMax": "5.029562",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "238744510",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "306283722",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "438109392",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2318423692",
+              "@Name": "Play_VOX_Battle_Character_Siro_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Wave_001",
+              "@GUID": "{DF985E57-1BD0-4EE1-BC94-F7283778D9C6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.009542",
+              "@DurationMax": "2.009542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "306283722",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2318423695",
+              "@Name": "Play_VOX_Battle_Character_Siro_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Wave_002",
+              "@GUID": "{ACCAFF9C-82DF-42AC-92A9-C4D72D76DEAD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.975708",
+              "@DurationMax": "1.975708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "438109392",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2318423694",
+              "@Name": "Play_VOX_Battle_Character_Siro_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_Battle_Character_Siro_Wave_003",
+              "@GUID": "{89225751-F77E-4259-B27E-CF2D3B5A99E9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.029562",
+              "@DurationMax": "4.029562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "238744510",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_Battle_Character_Siro_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1933934830",
+              "@Name": "Play_VOX_System_Character_Win_Siro",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\Old\\Play_VOX_System_Character_Win_Siro",
+              "@GUID": "{9047EE0B-E95F-4302-B2D6-5B925E0A5E18}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.668708",
+              "@DurationMax": "2.668708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "136118807",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_System_Character_Win_Siro_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_System_Character_Win_Siro_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2293190134",
+              "@Name": "Play_VOX_System_Character_Win_Siro_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Siro\\Siro\\New\\Play_VOX_System_Character_Win_Siro_001",
+              "@GUID": "{39DDEF2D-0D7E-4ED6-9E1D-09C94D8583CC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.668708",
+              "@DurationMax": "2.668708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "136118807",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Siro\\VOX_System_Character_Win_Siro_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Siro\\VOX_System_Character_Win_Siro_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

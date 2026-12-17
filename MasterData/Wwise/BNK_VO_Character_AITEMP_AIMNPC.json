@@ -1,0 +1,43 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2815184788",
+        "@GUID": "{D9165F9D-7810-4859-9B99-AB97EF651DEC}",
+        "@Language": "SFX",
+        "@Hash": "1299365216",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMNPC\\BNK_VO_Character_AITEMP_AIMNPC",
+        "ShortName": "BNK_VO_Character_AITEMP_AIMNPC",
+        "Path": "BNK_VO_Character_AITEMP_AIMNPC.bnk",
+        "IncludedEvents": {
+          "Event": {
+            "@Id": "3392050529",
+            "@Name": "Play_VO_Character_AITEMP_AIMNPC_SideStory_0200165",
+            "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIMNPC\\Play_VO_Character_AITEMP_AIMNPC_SideStory_0200165",
+            "@GUID": "{EAA4F0B1-0D49-43B1-A00B-4F443802D2CA}",
+            "@DurationType": "Unknown"
+          }
+        },
+        "ExternalSources": {
+          "Source": {
+            "@Id": "3731021270",
+            "@Name": "VO_Character_AITEMP_AIMNPC_SideStory_0200165",
+            "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIMNPC\\VO_Character_AITEMP_AIMNPC\\VO_Character_AITEMP_AIMNPC_SideStory_0200165\\VO_Character_AITEMP_AIMNPC_SideStory_0200165",
+            "@GUID": "{FCC18D73-E127-4E4B-A271-34F4DF8F0F79}"
+          }
+        }
+      }
+    }
+  }
+}

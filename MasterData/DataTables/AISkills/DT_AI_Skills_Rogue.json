@@ -1,0 +1,1561 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGAISkillSettings",
+  "count": 44,
+  "rows": {
+    "222001": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_RoadJKCharge.Ability_RoadJKCharge_C",
+      "Notice": "通学路JK蓄力",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "蓄意复仇",
+      "LOC_Desc": "”黑尺“蓄力完成时会使”禁止通行“攻击力增加",
+      "DevName": "通学路JK蓄力",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "None"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222002": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_RoadJKAtk.Ability_RoadJKAtk_C",
+      "Notice": "通学路JK攻击",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "通学路JK攻击",
+      "LOC_Desc": "通学路JK攻击",
+      "DevName": "通学路JK攻击",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100002"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "atk": {
+          "Settlement": {
+            "Name": "100002_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222003": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_BoardAtk60.Ability_BoardAtk60_C",
+      "Notice": "黑板低于60额外伤害",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "迷茫惩戒",
+      "LOC_Desc": "技能【迷茫惩戒】会对所有血量不足60%的角色额外造成一次伤害。",
+      "DevName": "黑板低于60额外伤害",
+      "TargetPicker": {
+        "ID": 111
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100005"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "60mul": {
+          "Settlement": {
+            "Name": "100003"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222004": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_BoardBreak.Ability_BoardBreak_C",
+      "Notice": "黑板怪30血苏醒",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "禁止作弊",
+      "LOC_Desc": "生命值第一次达到30%以下时会强制锁血并持续5秒无敌，如果当前处于击破状态会立刻恢复，没有处于击破状态则恢复全部韧性，同时清除自身所有debuff以及所有Rider的护盾和正向buff",
+      "DevName": "黑板怪30血苏醒",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100004"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "Clear": {
+          "Settlement": {
+            "Name": "100004_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222005": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_DeskBoom.Ability_DeskBoom_C",
+      "Notice": "rogue-期中课桌-炸自己",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "违禁物品",
+      "LOC_Desc": "炸伤自己",
+      "DevName": "炸自己",
+      "TargetPicker": {
+        "ID": 130
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100006_0"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "clear": {
+          "Settlement": {
+            "Name": "100006_1"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222006": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_EatHeal.Ability_EatHeal_C",
+      "Notice": "课桌-治疗自己",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 2,
+      "LOC_Name": "没收零食",
+      "LOC_Desc": "吃东西回血",
+      "DevName": "吃东西回血",
+      "TargetPicker": {
+        "ID": 106
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100006"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222007": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_ChargingBreak.Ability_ChargingBreak_C",
+      "Notice": "rogue-课桌蓄力状态下break",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "蓄力中断，击破期间受到攻击将治疗我方角色",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "课桌蓄力状态下break",
+      "LOC_Desc": "课桌蓄力状态下break",
+      "DevName": "课桌蓄力状态下break",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100007"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "heal": {
+          "Settlement": {
+            "Name": "100007_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222008": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_DeskSummonDeath.Ability_DeskSummonDeath_C",
+      "Notice": "rogue期中课桌召唤物被炸死",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "rogue期中课桌召唤物被炸死",
+      "LOC_Desc": "rogue期中课桌召唤物被炸死",
+      "DevName": "rogue期中课桌召唤物被炸死",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100008"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222009": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_DeskSummon.Ability_DeskSummon_C",
+      "Notice": "rogue-期中课桌-召唤小怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "召唤敌兵",
+      "DevName": "召唤书本书包",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100009"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222010": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_GLtoR.Ability_GLtoR_C",
+      "Notice": "地灯攻击变红",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "此路不通",
+      "LOC_Desc": "对我方单体造成伤害。",
+      "DevName": "地灯攻击变红",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100010"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222011": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_GLRtoY.Ability_GLRtoY_C",
+      "Notice": "地灯攻击红变黄",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "此路不通",
+      "LOC_Desc": "对我方单体造成伤害。",
+      "DevName": "地灯攻击红变黄",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100010"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222012": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_GLtoG.Ability_GLtoG_C",
+      "Notice": "地灯攻击变绿",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "此路不通",
+      "LOC_Desc": "对我方单体造成伤害。",
+      "DevName": "地灯攻击变绿",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100010"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222013": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_GLGtoY.Ability_GLGtoY_C",
+      "Notice": "地灯攻击绿变黄",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "此路不通",
+      "LOC_Desc": "对我方单体造成伤害。",
+      "DevName": "地灯攻击绿变黄",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100010"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222014": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_GLSummon.Ability_GLSummon_C",
+      "Notice": "地灯召唤",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "地灯召唤",
+      "LOC_Desc": "地灯召唤",
+      "DevName": "地灯召唤",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100014"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222015": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_ALRtoY.Ability_ALRtoY_C",
+      "Notice": "空灯攻击红变黄",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "典型违章",
+      "LOC_Desc": "对我方单体造成伤害。",
+      "DevName": "空灯攻击红变黄",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100011"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222016": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_ALGtoY.Ability_ALGtoY_C",
+      "Notice": "空灯攻击绿变黄",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "典型违章",
+      "LOC_Desc": "对我方单体造成伤害。",
+      "DevName": "空灯攻击绿变黄",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100011"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222017": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_ALtoG.Ability_ALtoG_C",
+      "Notice": "空灯攻击变绿",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "典型违章",
+      "LOC_Desc": "对我方单体造成伤害。",
+      "DevName": "空灯攻击变绿",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100011"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222018": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_ALtoR.Ability_ALtoR_C",
+      "Notice": "空灯攻击变红",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "典型违章",
+      "LOC_Desc": "对我方单体造成伤害。",
+      "DevName": "空灯攻击变红",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100011"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222019": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_ALSummon.Ability_ALSummon_C",
+      "Notice": "空灯召唤",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "空灯召唤",
+      "LOC_Desc": "空灯召唤",
+      "DevName": "空灯召唤",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100019"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222020": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_SSDDDeath.Ability_SSDDDeath_C",
+      "Notice": "书与师书本死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "书与师书本死亡",
+      "LOC_Desc": "书与师书本死亡",
+      "DevName": "书与师书本死亡",
+      "TargetPicker": {
+        "ID": 10
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100020"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": "ability/Monster/230033.lua"
+    },
+    "222021": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_SLLListen.Ability_SLLListen_C",
+      "Notice": "rogue书与师黑板粉笔",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "专心听讲",
+      "LOC_Desc": "指定我方生命值最低的单体角色，对其造成伤害，并移除目标所有增益buff。",
+      "DevName": "rogue书与师黑板粉笔",
+      "TargetPicker": {
+        "ID": 111
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100021"
+        },
+        "Impact": {
+          "Name": "SchoolImpact"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222022": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_SALChangeColor.Ability_SALChangeColor_C",
+      "Notice": "鬼火路灯随机换色",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "鬼火路灯随机换色",
+      "LOC_Desc": "鬼火路灯随机换色",
+      "DevName": "鬼火路灯随机换色",
+      "TargetPicker": {
+        "ID": 18
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100022"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222023": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_toR.Ability_toR_C",
+      "Notice": "变为红色",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "变为红色",
+      "LOC_Desc": "变为红色",
+      "DevName": "变为红色",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100023"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222024": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_toG.Ability_toG_C",
+      "Notice": "变为绿色",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "变为绿色",
+      "LOC_Desc": "变为绿色",
+      "DevName": "变为绿色",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100024"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222025": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_reBag.Ability_reBag_C",
+      "Notice": "知识积累书包反击",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "负重梦想受到攻击，即将施放[压力释放]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "压力释放",
+      "LOC_Desc": "每次受到技能攻击时，对攻击者施放一道激光，造成单体多段伤害。",
+      "DevName": "知识积累书包反击",
+      "TargetPicker": {
+        "ID": 115
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "200171"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "atk": {
+          "Settlement": {
+            "Name": "100025"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222026": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_MisDeskSummon.Ability_MisDeskSummon_C",
+      "Notice": "rogue课桌-召唤小怪",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "次元班会",
+      "LOC_Desc": "召唤敌兵",
+      "DevName": "rogue课桌-召唤小怪",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100026"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222027": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_bagreBlast.Ability_bagreBlast_C",
+      "Notice": "书包强力反击",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "负重梦想受到攻击，即将施放[压力释放]。",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "压力释放",
+      "LOC_Desc": "每次受到技能攻击时，对攻击者施放一道激光，造成单体多段伤害。",
+      "DevName": "书包强力反击",
+      "TargetPicker": {
+        "ID": 115
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100027"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222028": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_PowerBookDeath.Ability_PowerBookDeath_C",
+      "Notice": "power书本死亡回血",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [
+        "TagName"
+      ],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "power书本死亡回血",
+      "LOC_Desc": "power书本死亡回血",
+      "DevName": "power书本死亡回血",
+      "TargetPicker": {
+        "ID": 10
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100028"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222029": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_DangerEJKBreak.Ability_DangerEJKBreak_C",
+      "Notice": "rogue危险精英JK蓄力状态下被break",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "蓄力中断，击破期间受伤会溅射其他敌人",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "精英JK蓄力状态下被break",
+      "LOC_Desc": "精英JK蓄力状态下被break",
+      "DevName": "rogue危险精英JK蓄力状态下被break",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100029"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222030": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_DangerJKAtk.Ability_DangerJKAtk_C",
+      "Notice": "JK近战攻击（重制版）",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "伤痕的教训",
+      "LOC_Desc": "蓄力一段时间后，对我方单体造成伤害。",
+      "DevName": "伤痕的教训",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100030"
+        },
+        "Impact": {
+          "Name": "ComJK_LargeAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222031": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_DarkJKAtk.Ability_DarkJKAtk_C",
+      "Notice": "不良JK近战攻击（重制版）",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "伤痕的教训",
+      "LOC_Desc": "蓄力一段时间后，对我方单体造成伤害。",
+      "DevName": "不良JK近战攻击（重制版）",
+      "TargetPicker": {
+        "ID": 122
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100031"
+        },
+        "Impact": {
+          "Name": "ComJK_LargeAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "buff": {
+          "Settlement": {
+            "Name": "100031_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222032": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_DarkEJKAtk.Ability_DarkEJKAtk_C",
+      "Notice": "精英JK蓄力",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "蓄力开始，击破以中断蓄力",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "不语的耻辱",
+      "LOC_Desc": "进入蓄力状态，一段时间后对仇恨最高的我方角色造成大量伤害，如果蓄力期间被击破，则击破期间受到技能伤害时会对其他敌人造成额外溅射伤害",
+      "DevName": "精英JK蓄力",
+      "TargetPicker": {
+        "ID": 101
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100032"
+        },
+        "Impact": {
+          "Name": "EliteJK_ProtractorHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "buff": {
+          "Settlement": {
+            "Name": "100032_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222033": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_PraeEyes.Ability_PraeEyes_C",
+      "Notice": "rogue老师boss技能光束轰炸（群体）",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "都别想逃，一起受罚！！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "感受眼神",
+      "LOC_Desc": "对我方全体单位造成伤害。",
+      "DevName": "rogue老师boss技能光束轰炸（群体）",
+      "TargetPicker": {
+        "ID": 116
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100033"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "60": {
+          "Settlement": {
+            "Name": "100033_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": "ability/Monster/230033.lua"
+    },
+    "222034": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_fanmiandianxing.Ability_fanmiandianxing_C",
+      "Notice": "rogue老师boss技能大吼大叫（单体）",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": true,
+      "LOC_AlertText": "有人被盯上了！",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 1,
+      "LOC_Name": "反面典型",
+      "LOC_Desc": "对我方单位造成伤害。",
+      "DevName": "rogue老师boss技能大吼大叫（单体）",
+      "TargetPicker": {
+        "ID": 118
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100034"
+        },
+        "Impact": {
+          "Name": "GlooBombHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222035": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_PraeRecover.Ability_PraeRecover_C",
+      "Notice": "主脑30血回韧消buff",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "禁止作弊",
+      "LOC_Desc": "生命值第一次达到30%以下时会强制锁血并持续5秒无敌，如果当前处于击破状态会立刻恢复，没有处于击破状态则恢复全部韧性，同时清除自身所有debuff以及所有Rider的护盾和正向buff",
+      "DevName": "主脑30血回韧消buff",
+      "TargetPicker": {
+        "ID": 12
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100035"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {
+        "Clear": {
+          "Settlement": {
+            "Name": "100035_0"
+          },
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0
+        }
+      },
+      "ScriptPath": ""
+    },
+    "222036": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_RogueJKDeath.Ability_RogueJKDeath_C",
+      "Notice": "rogueJK死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "rogueJK死亡",
+      "LOC_Desc": "rogueJK死亡",
+      "DevName": "rogueJK死亡",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100036"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222037": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_RogueBagDeath.Ability_RogueBagDeath_C",
+      "Notice": "rogue书包死亡",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "rogue书包死亡",
+      "LOC_Desc": "rogue书包死亡",
+      "DevName": "rogue书包死亡",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100037"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222038": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_LJKAtk.Ability_LJKAtk_C",
+      "Notice": "大将的教训",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "大将的教训",
+      "LOC_Desc": "大将的教训",
+      "DevName": "大将的教训",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100038"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222039": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_MJKAtk.Ability_MJKAtk_C",
+      "Notice": "中将的教训",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "中将的教训",
+      "LOC_Desc": "中将的教训",
+      "DevName": "中将的教训",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100039"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222040": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/RogueSkill/Ability_SJKAtk.Ability_SJKAtk_C",
+      "Notice": "小将的教训",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 0,
+      "LOC_Name": "小将的教训",
+      "LOC_Desc": "小将的教训",
+      "DevName": "小将的教训",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100040"
+        },
+        "Impact": {
+          "Name": "ComJK_NearAtkHitPlayer"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222041": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Ability_PraeRBJK.Ability_PraeRBJK_C",
+      "Notice": "普通关 老师boss召唤JK（第2阶段用1次）",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "教尺正义",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100041"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222042": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_PraeRBJK2.Ability_PraeRBJK2_C",
+      "Notice": "二阶段角尺正义",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "教尺正义",
+      "LOC_Desc": "召唤随从「忠诚的黑尺·暗」。",
+      "DevName": "二阶段角尺正义",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100042"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222043": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_PraeRBBag.Ability_PraeRBBag_C",
+      "Notice": "普通关 老师boss 召唤书包",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "不要想偷懒",
+      "LOC_Desc": "召唤随从「忠诚的负重梦想」",
+      "DevName": "不要想偷懒",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100043"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    },
+    "222044": {
+      "SkillClass": "/Game/SMG/Core/Ability/AI/SchoolMonsters/Boss_Praefectus/Ability_PraeRB_Book.Ability_PraeRB_Book_C",
+      "Notice": "普通关 老师boss 召唤书本（第1阶段用1次）",
+      "LOC_MonsterSkillTypeDisplays": [],
+      "MonsterSkillTag": [],
+      "CmdQueue_TGT_Display": "TagName",
+      "bUseAlert": false,
+      "LOC_AlertText": "",
+      "bUseNotice": false,
+      "LOC_NoticeText": "",
+      "bUseWarningTip": false,
+      "LOC_InterruptMessage": "",
+      "bIsDangerousSkill": false,
+      "SkillFunctionType": 3,
+      "LOC_Name": "罚你们抄书",
+      "LOC_Desc": "召唤随从「忠诚的宣科」。",
+      "DevName": "罚你们抄书",
+      "TargetPicker": {
+        "ID": 0
+      },
+      "bDeathWhisper": false,
+      "Settlement": {
+        "Settlement": {
+          "Name": "100044"
+        },
+        "Impact": {
+          "Name": "None"
+        },
+        "ImpactDelay": 0.0
+      },
+      "MultiSettlements": {},
+      "ScriptPath": ""
+    }
+  }
+}

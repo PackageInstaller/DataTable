@@ -1,0 +1,138 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1494629257",
+        "@GUID": "{4E7DE8A1-C5E3-42DA-A458-93D8535A2918}",
+        "@Language": "SFX",
+        "@Hash": "2830319139",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\BNK_VO_Character_AITEMP_AIAkiko",
+        "ShortName": "BNK_VO_Character_AITEMP_AIAkiko",
+        "Path": "BNK_VO_Character_AITEMP_AIAkiko.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1783761801",
+              "@Name": "Play_VO_Character_AITEMP_AIAkiko_MainStory_0200007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\Play_VO_Character_AITEMP_AIAkiko_MainStory_0200007",
+              "@GUID": "{C2E5EC9E-A919-441E-B32D-6720B42499D6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2101358417",
+              "@Name": "Play_VO_Character_AITEMP_AIAkiko_SideStory_0200012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\Play_VO_Character_AITEMP_AIAkiko_SideStory_0200012",
+              "@GUID": "{13629DCC-ED46-48DE-B46F-53894CD8603A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2185246578",
+              "@Name": "Play_VO_Character_AITEMP_AIAkiko_SideStory_0200060",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\Play_VO_Character_AITEMP_AIAkiko_SideStory_0200060",
+              "@GUID": "{69F4DEA2-A957-481A-A974-C73751F9D8C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2185393641",
+              "@Name": "Play_VO_Character_AITEMP_AIAkiko_SideStory_0200100",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\Play_VO_Character_AITEMP_AIAkiko_SideStory_0200100",
+              "@GUID": "{800B282A-4DC1-4BAC-8B5D-65453CE1967B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2168616052",
+              "@Name": "Play_VO_Character_AITEMP_AIAkiko_SideStory_0200112",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\Play_VO_Character_AITEMP_AIAkiko_SideStory_0200112",
+              "@GUID": "{F3260AAC-30C1-414F-9EF7-BE9D89E53367}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2168616049",
+              "@Name": "Play_VO_Character_AITEMP_AIAkiko_SideStory_0200117",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\Play_VO_Character_AITEMP_AIAkiko_SideStory_0200117",
+              "@GUID": "{DF2A865C-933C-423E-850D-8558C3945A36}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2151838339",
+              "@Name": "Play_VO_Character_AITEMP_AIAkiko_SideStory_0200120",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\Play_VO_Character_AITEMP_AIAkiko_SideStory_0200120",
+              "@GUID": "{33ECAFB6-20D7-4E4F-81CF-386C1BD30DA5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2135060760",
+              "@Name": "Play_VO_Character_AITEMP_AIAkiko_SideStory_0200138",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\Play_VO_Character_AITEMP_AIAkiko_SideStory_0200138",
+              "@GUID": "{82F8C095-FFBA-4D7F-BC63-F78236937BEE}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1470575792",
+              "@Name": "VO_Character_AITEMP_AIAkiko_MainStory_0200007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko_MainStory_0200007\\VO_Character_AITEMP_AIAkiko_MainStory_0200007",
+              "@GUID": "{D1336654-B354-456D-8687-E4309DC31A5B}"
+            },
+            {
+              "@Id": "2197490124",
+              "@Name": "VO_Character_AITEMP_AIAkiko_SideStory_0200012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko_SideStory_0200012\\VO_Character_AITEMP_AIAkiko_SideStory_0200012",
+              "@GUID": "{A04713C1-4499-41F2-A8F6-4E44BD7C44F6}"
+            },
+            {
+              "@Id": "2247822983",
+              "@Name": "VO_Character_AITEMP_AIAkiko_SideStory_0200060",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko_SideStory_0200060\\VO_Character_AITEMP_AIAkiko_SideStory_0200060",
+              "@GUID": "{E6E43936-A026-40C0-BEA4-DCBE4D40CA68}"
+            },
+            {
+              "@Id": "2113455032",
+              "@Name": "VO_Character_AITEMP_AIAkiko_SideStory_0200100",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko_SideStory_0200100\\VO_Character_AITEMP_AIAkiko_SideStory_0200100",
+              "@GUID": "{4102ECA9-1D19-4B71-8857-E90E5C10BCA5}"
+            },
+            {
+              "@Id": "2130232617",
+              "@Name": "VO_Character_AITEMP_AIAkiko_SideStory_0200112",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko_SideStory_0200112\\VO_Character_AITEMP_AIAkiko_SideStory_0200112",
+              "@GUID": "{967FAECE-DDC1-4A7D-8012-5741DB325BEB}"
+            },
+            {
+              "@Id": "2130232620",
+              "@Name": "VO_Character_AITEMP_AIAkiko_SideStory_0200117",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko_SideStory_0200117\\VO_Character_AITEMP_AIAkiko_SideStory_0200117",
+              "@GUID": "{126E6979-32CF-43D8-96C8-DC01C5773EF4}"
+            },
+            {
+              "@Id": "2147010206",
+              "@Name": "VO_Character_AITEMP_AIAkiko_SideStory_0200120",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko_SideStory_0200120\\VO_Character_AITEMP_AIAkiko_SideStory_0200120",
+              "@GUID": "{48698C97-124C-42F4-A83F-786C6991C51E}"
+            },
+            {
+              "@Id": "2163787897",
+              "@Name": "VO_Character_AITEMP_AIAkiko_SideStory_0200138",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko\\VO_Character_AITEMP_AIAkiko_SideStory_0200138\\VO_Character_AITEMP_AIAkiko_SideStory_0200138",
+              "@GUID": "{ABDA888E-16CC-4C63-BB55-DDDB7762F0C8}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

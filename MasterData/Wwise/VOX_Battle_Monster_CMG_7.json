@@ -1,0 +1,140 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2061333486",
+        "@GUID": "{0AD3D3B3-7A92-4252-B25E-8CA9D5776E54}",
+        "@Language": "Japanese",
+        "@Hash": "3686486944",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\VOX_Battle_Monster_CMG_7",
+        "ShortName": "VOX_Battle_Monster_CMG_7",
+        "Path": "Japanese\\VOX_Battle_Monster_CMG_7.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3095695572",
+              "@Name": "Play_VOX_Battle_Monster_Mob_CM_CMG_7_BreakIn",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_7\\Play_VOX_Battle_Monster_Mob_CM_CMG_7_BreakIn",
+              "@GUID": "{C96E9A41-19FC-4105-A48C-DDF62F1AD29F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.824229",
+              "@DurationMax": "0.824229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "625938640",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_BreakIn.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_BreakIn_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1086760766",
+              "@Name": "Play_VOX_Battle_Monster_Mob_CM_CMG_7_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_7\\Play_VOX_Battle_Monster_Mob_CM_CMG_7_Death",
+              "@GUID": "{C4F876C9-000C-4999-AA99-20DF6EE45FC9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.043875",
+              "@DurationMax": "2.043875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "131499747",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Death.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Death_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3550888194",
+              "@Name": "Play_VOX_Battle_Monster_Mob_CM_CMG_7_Entrance",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_7\\Play_VOX_Battle_Monster_Mob_CM_CMG_7_Entrance",
+              "@GUID": "{F2FD9EC3-B852-4175-A31F-272A76DECDFF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.599875",
+              "@DurationMax": "1.599875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "325801921",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Entrance.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Entrance_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3466515619",
+              "@Name": "Play_VOX_Battle_Monster_Mob_CM_CMG_7_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_7\\Play_VOX_Battle_Monster_Mob_CM_CMG_7_Hurt",
+              "@GUID": "{9F7AA287-7AB1-49C3-812E-CB650AF11EEF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.638",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "418291931",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Hit.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Hit_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3699475442",
+              "@Name": "Play_VOX_Battle_Monster_Mob_CM_CMG_7_HurtBack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_7\\Play_VOX_Battle_Monster_Mob_CM_CMG_7_HurtBack",
+              "@GUID": "{01228E85-BE4B-4DC7-B0E8-8B38B7869716}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.838104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "947128601",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_HitBack.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_HitBack_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "591235252",
+              "@Name": "Play_VOX_Battle_Monster_Mob_CM_CMG_7_Skill1",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\00Generic\\CMG_7\\Play_VOX_Battle_Monster_Mob_CM_CMG_7_Skill1",
+              "@GUID": "{1CEA7CE7-13CA-41AF-8BC3-DA5D9739012A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.497292",
+              "@DurationMax": "0.514813",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "432009550",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Skill01_01.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Skill01_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "968208637",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Skill01_02.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Mob\\CMG_7\\VOX_Battle_Monster_Mob_CMG_7_Skill01_02_C1F52A07.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

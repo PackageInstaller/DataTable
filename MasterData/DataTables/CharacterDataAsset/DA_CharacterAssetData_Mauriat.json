@@ -1,0 +1,746 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 112,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Mauriat.BP_Mauriat_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Mauriat_Display.BP_Mauriat_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Mauriat_Display.BP_Mauriat_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        25.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -155.0,
+        4.0,
+        -135.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        -6.0,
+        0.0
+      ]
+    },
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Mauriat_Barefoot_Display.BP_Mauriat_Barefoot_Display_C",
+      "bIsDefault": false,
+      "UseScenes": [
+        "LobbyAccompany"
+      ],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        40.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -145.0,
+        7.0,
+        -140.0
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "PhoneInBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mauriat/Prop/SK_Mauriat_Phone.SK_Mauriat_Phone",
+      "MeshVariants": [],
+      "AnimInstanceClass": "/Game/SMG/Art/Character/Human/Mauriat/Prop/ABP_Mauriat_Phone.ABP_Mauriat_Phone_C",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "Phone_R",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Weapon",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mauriat/Weapon/SK_Mauriat_Weapon_01.SK_Mauriat_Weapon_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Phone",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mauriat/Prop/SK_Mauriat_Phone.SK_Mauriat_Phone",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bed",
+      "Mesh": "/Game/SMG/Art/Env/MiniProps/Mesh/SK_Mini_Bed_01.SK_Mini_Bed_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Weapon02InBattle",
+      "Mesh": "/Game/SMG/Art/Character/Human/Mauriat/Weapon/SK_Mauriat_Weapon_02.SK_Mauriat_Weapon_02",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AS_Mauriat_Lobby_GotoWar_Face.AS_Mauriat_Lobby_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AS_Mauriat_Lobby_GotoWar_Cloth.AS_Mauriat_Lobby_GotoWar_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AS_Mauriat_Lobby_GotoWar_Weapon.AS_Mauriat_Lobby_GotoWar_Weapon"
+      }
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AS_Mauriat_Lobby_GotoWar_Motor.AS_Mauriat_Lobby_GotoWar_Motor"
+    },
+    "Fire": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Face.AS_Mauriat_Fire_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Cloth.AS_Mauriat_Fire_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Weapon.AS_Mauriat_Fire_1_Weapon",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Motor.AS_Mauriat_Fire_1_Motor"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Face.AS_Mauriat_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Cloth.AS_Mauriat_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Weapon.AS_Mauriat_Fire_1_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Motor.AS_Mauriat_Fire_1_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_2_Face.AS_Mauriat_Fire_2_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_2_Cloth.AS_Mauriat_Fire_2_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_2_Weapon.AS_Mauriat_Fire_2_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_2_Motor.AS_Mauriat_Fire_2_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_3_Face.AS_Mauriat_Fire_3_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_3_Cloth.AS_Mauriat_Fire_3_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_3_Weapon_01.AS_Mauriat_Fire_3_Weapon_01",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_3_Motor.AS_Mauriat_Fire_3_Motor",
+            "Weapon02InBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_3_Weapon_02.AS_Mauriat_Fire_3_Weapon_02"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Face.AS_Mauriat_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Cloth.AS_Mauriat_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Weapon.AS_Mauriat_Fire_1_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Motor.AS_Mauriat_Fire_1_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Face.AS_Mauriat_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Cloth.AS_Mauriat_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Weapon.AS_Mauriat_Fire_1_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Motor.AS_Mauriat_Fire_1_Motor"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Face.AS_Mauriat_Fire_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Cloth.AS_Mauriat_Fire_1_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Weapon.AS_Mauriat_Fire_1_Weapon",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Fire_1_Motor.AS_Mauriat_Fire_1_Motor"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Aiming_Face.AS_Mauriat_Aiming_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Aiming_Cloth.AS_Mauriat_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Aiming_Motor.AS_Mauriat_Aiming_Motor",
+        "PhoneInBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Aiming_Phone.AS_Mauriat_Aiming_Phone"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Face.AS_Mauriat_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Cloth.AS_Mauriat_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Motor.AS_Mauriat_Reload_2_Motor",
+        "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Weapon_01.AS_Mauriat_Reload_2_Weapon_01",
+        "PhoneInBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Phone.AS_Mauriat_Reload_2_Phone"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Face.AS_Mauriat_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Cloth.AS_Mauriat_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Motor.AS_Mauriat_Reload_2_Motor",
+        "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Weapon_01.AS_Mauriat_Reload_2_Weapon_01",
+        "PhoneInBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_2_Phone.AS_Mauriat_Reload_2_Phone"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AM_Mauriat_Preskill_Face.AM_Mauriat_Preskill_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AM_Mauriat_Preskill_Cloth.AM_Mauriat_Preskill_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AM_Mauriat_Preskill_Motor.AM_Mauriat_Preskill_Motor",
+        "PhoneInBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AM_Mauriat_Preskill_Phone.AM_Mauriat_Preskill_Phone"
+      },
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_3_Face.AS_Mauriat_Reload_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_3_Cloth.AS_Mauriat_Reload_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_3_Motor.AS_Mauriat_Reload_3_Motor",
+        "Weapon": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_3_Weapon.AS_Mauriat_Reload_3_Weapon",
+        "PhoneInBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Reload_3_Phone.AS_Mauriat_Reload_3_Phone"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DriveShow": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Ridingshow_Face.AS_Mauriat_Ridingshow_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Ridingshow_Cloth.AS_Mauriat_Ridingshow_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Ridingshow_Motor.AS_Mauriat_Ridingshow_Motor"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AM_Mauriat_Dead_Face.AM_Mauriat_Dead_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AM_Mauriat_Dead_Cloth.AM_Mauriat_Dead_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AM_Mauriat_Dead_Motor.AM_Mauriat_Dead_Motor"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageBlendOutTime": 0.35,
+      "NonMontageLoopCount": 1
+    },
+    "HitTwitch": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_HitTwitch_Face.AS_Mauriat_HitTwitch_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_HitTwitch_Cloth.AS_Mauriat_HitTwitch_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_HitTwitch_Motor.AS_Mauriat_HitTwitch_Motor",
+        "PhoneInBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_HitTwitch_Phone.AS_Mauriat_HitTwitch_Phone"
+      },
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Show_Face.AS_Mauriat_Show_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Show_Cloth.AS_Mauriat_Show_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Show_Motor.AS_Mauriat_Show_Motor",
+        "PhoneInBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Show_Phone.AS_Mauriat_Show_Phone"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Show_Face.AS_Mauriat_Show_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Show_Cloth.AS_Mauriat_Show_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Show_Motor.AS_Mauriat_Show_Motor",
+        "PhoneInBattle": "/Game/SMG/Art/Character/Human/Mauriat/Animation/BattleWave/AS_Mauriat_Show_Phone.AS_Mauriat_Show_Phone"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Mauriat.LS_WaveEnd_HandKeyed_Sabbisu_Mauriat"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AS_Mauriat_Lobby_Formations_Face.AS_Mauriat_Lobby_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AS_Mauriat_Lobby_Formations_Cloth.AS_Mauriat_Lobby_Formations_Cloth"
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_CharacterSelect.LS_Mauriat_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_CharacterSelect_Face.AM_Mauriat_Lobby_CharacterSelect_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_CharacterSelect_Cloth.AM_Mauriat_Lobby_CharacterSelect_Cloth"
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_1_2.LS_Mauriat_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_2_Face.AM_Mauriat_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_2_Cloth.AM_Mauriat_Lobby_Overview_1_2_Cloth"
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_1_3.LS_Mauriat_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Face.AM_Mauriat_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Cloth.AM_Mauriat_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Phone.AM_Mauriat_Lobby_Overview_1_3_Phone"
+      }
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_1_2.LS_Mauriat_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_2_Face.AM_Mauriat_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_2_Cloth.AM_Mauriat_Lobby_Overview_1_2_Cloth"
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_1_3.LS_Mauriat_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Face.AM_Mauriat_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Cloth.AM_Mauriat_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Phone.AM_Mauriat_Lobby_Overview_1_3_Phone"
+      }
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_1_4.LS_Mauriat_Lobby_Overview_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_4_Face.AM_Mauriat_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_4_Cloth.AM_Mauriat_Lobby_Overview_1_4_Cloth",
+      "AdditionalMeshAnim": {
+        "Motor": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_4_Motor.AM_Mauriat_Lobby_Overview_1_4_Motor"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_2_1.LS_Mauriat_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_2_1_Face.AM_Mauriat_Lobby_Overview_2_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_2_1_Cloth.AM_Mauriat_Lobby_Overview_2_1_Cloth"
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_2_3.LS_Mauriat_Lobby_Overview_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_2_3_Face.AM_Mauriat_Lobby_Overview_2_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_2_3_Cloth.AM_Mauriat_Lobby_Overview_2_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_2_3_Phone.AM_Mauriat_Lobby_Overview_2_3_Phone"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_3_1.LS_Mauriat_Lobby_Overview_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_1_Face.AM_Mauriat_Lobby_Overview_3_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_1_Cloth.AM_Mauriat_Lobby_Overview_3_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_1_Phone.AM_Mauriat_Lobby_Overview_3_1_Phone"
+      }
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_3_2.LS_Mauriat_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Moliere_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_2_Face.AM_Mauriat_Lobby_Overview_3_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_2_Cloth.AM_Mauriat_Lobby_Overview_3_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_2_Phone.AM_Mauriat_Lobby_Overview_3_2_Phone"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_1_Idle.LS_Mauriat_Lobby_Overview_1_Idle"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_Idle_Face.AM_Mauriat_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_Idle_Cloth.AM_Mauriat_Lobby_Overview_1_Idle_Cloth"
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_3_1.LS_Mauriat_Lobby_Overview_3_1"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_1_Face.AM_Mauriat_Lobby_Overview_3_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_1_Cloth.AM_Mauriat_Lobby_Overview_3_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_3_1_Phone.AM_Mauriat_Lobby_Overview_3_1_Phone"
+      }
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_1_2.LS_Mauriat_Lobby_Overview_1_2"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_2_Face.AM_Mauriat_Lobby_Overview_1_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_2_Cloth.AM_Mauriat_Lobby_Overview_1_2_Cloth"
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/LS_Mauriat_Lobby_Overview_1_3.LS_Mauriat_Lobby_Overview_1_3"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Face.AM_Mauriat_Lobby_Overview_1_3_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Cloth.AM_Mauriat_Lobby_Overview_1_3_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Lobby/AM_Mauriat_Lobby_Overview_1_3_Phone.AM_Mauriat_Lobby_Overview_1_3_Phone"
+      }
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Idle_Face.AS_Mauriat_Lobby_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Moliere_Lobby_Idle01_Cloth.AS_Moliere_Lobby_Idle01_Cloth",
+      "AdditionalMeshAnim": {
+        "Bed": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Idle_Bed.AS_Mauriat_Lobby_Idle_Bed",
+        "Phone": "/Game/SMG/Art/Character/Human/Mauriat/Animation/Accompany/AS_Mauriat_Lobby_Idle_Phone.AS_Mauriat_Lobby_Idle_Phone"
+      },
+      "bAdditionalMeshCollision": true
+    }
+  },
+  "CharaFavIdleAnimSets": {
+    "DefaultClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mini_Mauriat2026_Idle_Cloth.AS_Mini_Mauriat2026_Idle_Cloth",
+    "Start": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_Start_Face.AS_Mauriat_Favor_Idle_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_Start_Cloth.AS_Mauriat_Favor_Idle_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_Start_Phone.AS_Mauriat_Favor_Idle_Start_Phone"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "Loop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_Loop_Face.AS_Mauriat_Favor_Idle_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_Loop_Cloth.AS_Mauriat_Favor_Idle_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_Loop_Phone.AS_Mauriat_Favor_Idle_Loop_Phone"
+      },
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageBlendOutTime": 0.2
+    },
+    "End": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_End_Face.AS_Mauriat_Favor_Idle_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_End_Cloth.AS_Mauriat_Favor_Idle_End_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_End_Phone.AS_Mauriat_Favor_Idle_End_Phone"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "SpecialLoop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_2_Loop_Face.AS_Mauriat_Favor_Idle_2_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_2_Loop_Cloth.AS_Mauriat_Favor_Idle_2_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "Phone": "/Game/SMG/Art/Mini/DLG/Dating/Mauriat_Dating/optimize/Favor_Idle/AS_Mauriat_Favor_Idle_2_Loop_Phone.AS_Mauriat_Favor_Idle_2_Loop_Phone"
+      },
+      "NonMontageBlendInTime": 0.2,
+      "NonMontageBlendOutTime": 0.2,
+      "NonMontageLoopCount": 1
+    }
+  },
+  "GachaAsset": {
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Mauriat/Animation/GaCha/LS_Mauriat_Gacha.LS_Mauriat_Gacha"
+    },
+    "FakeCharaIdList": [
+      {
+        "ID": 101
+      },
+      {
+        "ID": 102
+      },
+      {
+        "ID": 104
+      },
+      {
+        "ID": 115
+      },
+      {
+        "ID": 107
+      },
+      {
+        "ID": 120
+      },
+      {
+        "ID": 124
+      },
+      {
+        "ID": 125
+      }
+    ]
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_List_Mauriat_930.T_Hud_Card_Chara_List_Mauriat_930",
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Moliere.T_Dynamic_GachaChara_S_Moliere",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Moliere.T_Dynamic_GachaChara_S_Moliere"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Mauriat.T_Dynamic_CharaList_Mauriat",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Moliere.T_Hud_Bubble_Head_Moliere",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Mauriat.T_Dynamic_Chara_Loading_Mauriat",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Mauriat.T_Dynamic_CharaList_Mauriat",
+    "Card_SmallSkillIcon": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_021.T_HUD_Image_Cardsurface_021",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Mauriat_930.T_Hud_Card_Chara_Big_Mauriat_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Mauriat.T_Dynamic_Skill_Base_Mauriat",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Mauriat.T_Dynamic_Skill_Passive_Mauriat",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Mauriat.MI_HUD_RoleLine_Mauriat",
+    "AdditiveCardIconMap": {
+      "MiniHeal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Navigator_930.T_Hud_Card_Chara_Navigator_930"
+    },
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Moyashi.T_Dynamic_CharaFav_Anecdote_Moyashi",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Moyashi_01.T_Dynamic_CharaFav_Anecdote_Moyashi_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Moliere.T_Dynamic_Chara_Name_Moliere",
+    "CharaDatingEntryImg": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_Moyashi.T_Dynamic_Dating_Role_Moyashi",
+    "CharaDatingCityWalkImg": "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_Moyashi.T_Dynamic_Activity_CityWalk_Role_Moyashi",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Moyashi.T_Illustration_Chara_Body_Moyashi",
+      "RecordColor": [
+        0.216,
+        -0.038,
+        -0.37,
+        1.0
+      ],
+      "AchieveColor": [
+        0.105,
+        0.23,
+        0.4,
+        1.054
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Moliere.T_Illustration_Chara_Motor_Moliere",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Shuangyu.T_Dynamic_Chara_Constellation_Shuangyu"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role03.T_Chara_Skin_Role03"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.242281,
+      0.215861,
+      0.376262,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.088656,
+      0.304987,
+      0.361307,
+      1.0
+    ]
+  },
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.742819,
+    -98.647789
+  ],
+  "OffsetLevelUpCamera": [
+    25.0,
+    0.0,
+    10.0
+  ],
+  "CharaFavLocation": [
+    -155.0,
+    4.0,
+    -135.0
+  ],
+  "CharaFavEyeHeight": 0.0,
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle",
+    "DefaultFaceAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Face/AS_Mini_idle_01_Loop1.AS_Mini_idle_01_Loop1",
+    "CameraMidView": {
+      "CameraLocation": [
+        50.0,
+        1.5,
+        4.5
+      ],
+      "CameraFOV": 30.0
+    },
+    "CameraCloseView": {
+      "CameraLocation": [
+        -10.0,
+        2.0,
+        8.0
+      ],
+      "CameraFOV": 30.0
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Mauriat.SFX_System_Character_Mauriat"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Mauriat_Gacha_Click"
+  },
+  "AudioBattleLoading": {
+    "Name": "Play_VO_Character_Moliere_System_PrePare_Team"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Mauriat"
+  }
+}

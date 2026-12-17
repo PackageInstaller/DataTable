@@ -1,0 +1,99 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2538415237",
+        "@GUID": "{15D144C3-3DFF-40BE-B178-9B7E0BD60F1A}",
+        "@Language": "SFX",
+        "@Hash": "1205122705",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\BNK_VO_Character_AITEMP_AIPlayer",
+        "ShortName": "BNK_VO_Character_AITEMP_AIPlayer",
+        "Path": "BNK_VO_Character_AITEMP_AIPlayer.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1381824479",
+              "@Name": "Play_VO_Character_AITEMP_AIPlayer_MainStory_2061002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\Play_VO_Character_AITEMP_AIPlayer_MainStory_2061002",
+              "@GUID": "{30B186E5-5EFA-46DE-AECC-BCD8DD00C59E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1381824478",
+              "@Name": "Play_VO_Character_AITEMP_AIPlayer_MainStory_2061003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\Play_VO_Character_AITEMP_AIPlayer_MainStory_2061003",
+              "@GUID": "{ECDCCD89-FFA2-489F-BA50-869DA8500D24}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1381824474",
+              "@Name": "Play_VO_Character_AITEMP_AIPlayer_MainStory_2061007",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\Play_VO_Character_AITEMP_AIPlayer_MainStory_2061007",
+              "@GUID": "{79C370CF-2D28-48EE-A75E-7B2E1C95457A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1381824468",
+              "@Name": "Play_VO_Character_AITEMP_AIPlayer_MainStory_2061009",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\Play_VO_Character_AITEMP_AIPlayer_MainStory_2061009",
+              "@GUID": "{C608BE55-F06E-4763-96F7-1D49343DE322}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2899512207",
+              "@Name": "Play_VO_Character_AITEMP_AIPlayer_MainStory_4021004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\Play_VO_Character_AITEMP_AIPlayer_MainStory_4021004",
+              "@GUID": "{7A24F44E-0FB0-466E-9968-60AE617C6826}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3242707244",
+              "@Name": "VO_Character_AITEMP_AIPlayer_MainStory_2061002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer_MainStory_2061002\\VO_Character_AITEMP_AIPlayer_MainStory_2061002",
+              "@GUID": "{D7891E56-AC91-48DE-A0A5-8AB49262369A}"
+            },
+            {
+              "@Id": "3242707245",
+              "@Name": "VO_Character_AITEMP_AIPlayer_MainStory_2061003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer_MainStory_2061003\\VO_Character_AITEMP_AIPlayer_MainStory_2061003",
+              "@GUID": "{35E67790-22CA-4971-B6B0-A26FEF2D4082}"
+            },
+            {
+              "@Id": "3242707241",
+              "@Name": "VO_Character_AITEMP_AIPlayer_MainStory_2061007",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer_MainStory_2061007\\VO_Character_AITEMP_AIPlayer_MainStory_2061007",
+              "@GUID": "{0837E620-D13D-4D6F-B7C2-4683207B7511}"
+            },
+            {
+              "@Id": "3242707239",
+              "@Name": "VO_Character_AITEMP_AIPlayer_MainStory_2061009",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer_MainStory_2061009\\VO_Character_AITEMP_AIPlayer_MainStory_2061009",
+              "@GUID": "{03529C11-4EDD-4391-993E-382E33EEE329}"
+            },
+            {
+              "@Id": "38679908",
+              "@Name": "VO_Character_AITEMP_AIPlayer_MainStory_4021004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer\\VO_Character_AITEMP_AIPlayer_MainStory_4021004\\VO_Character_AITEMP_AIPlayer_MainStory_4021004",
+              "@GUID": "{281CBEC8-49F6-4440-9161-31840F40F1B4}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

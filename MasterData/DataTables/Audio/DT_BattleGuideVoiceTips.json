@@ -1,0 +1,1086 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.BattleVoiceTips",
+  "count": 83,
+  "rows": {
+    "Prologue0-3VT1": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100035002
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-3VT2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_437_UC"
+      },
+      "CharacterId": {
+        "ID": 102
+      },
+      "DialogueString": {
+        "ID": 100035003
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-3VT3": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_438_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 100035004
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-3VT4": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_439_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 100035005
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-3VT5": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_440_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 100035006
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-1VT1": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_053_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100024010
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-1VT2": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_054_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100024011
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-1VT3": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_003_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100024012
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-1VT4": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_005_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100024013
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-1VT5": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_006_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100024016
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-1VT6": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_007_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100024017
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-2VT1": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_009_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100034006
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-2VT2": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_010_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100034007
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-2VT3": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_011_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100034010
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-2VT4": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_012_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100034011
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-2VT5": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_013_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100034012
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-2VT6": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_014_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 100034013
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-2VT7": {
+      "VoiceId": {
+        "Name": "Play_VO_NoviceGuide_NG001_015_UC"
+      },
+      "CharacterId": {
+        "ID": 102
+      },
+      "DialogueString": {
+        "ID": 100034014
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-4VT1": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_447_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100042007
+      },
+      "Priority": 2,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-4VT2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_448_Nana"
+      },
+      "CharacterId": {
+        "ID": 101
+      },
+      "DialogueString": {
+        "ID": 100042008
+      },
+      "Priority": 3,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-4VT_Opening1": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_444_UC"
+      },
+      "CharacterId": {
+        "ID": 102
+      },
+      "DialogueString": {
+        "ID": 100042004
+      },
+      "Priority": 1,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-4VT1_Opening2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_445_Prome"
+      },
+      "CharacterId": {
+        "ID": 105
+      },
+      "DialogueString": {
+        "ID": 100042005
+      },
+      "Priority": 1,
+      "bStopOtherBattleVoice": true
+    },
+    "Prologue0-4VT1_Opening3": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS000_446_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 100042006
+      },
+      "Priority": 1,
+      "bStopOtherBattleVoice": true
+    },
+    "School1-4VT1": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 101142001
+      },
+      "Priority": 1,
+      "bStopOtherBattleVoice": true
+    },
+    "School1-4VT2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_196_Prome"
+      },
+      "CharacterId": {
+        "ID": 105
+      },
+      "DialogueString": {
+        "ID": 101142002
+      },
+      "Priority": 1,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-1-1": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_112_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135001
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-1-2": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_113_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135002
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-1-3": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_114_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135003
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-1-4": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_115_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135004
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-2-1": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_116_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135005
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-2-2": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_117_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135006
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-2-3": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_118_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135007
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-2-4": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_119_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135008
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-3-1": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_120_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135009
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-3-2": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_121_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135010
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MoliereMini1-3-3": {
+      "VoiceId": {
+        "Name": "Play_VO_CharacterStory_Moliere001_122_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 200135011
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS1-10-2-1": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_428_Halu"
+      },
+      "CharacterId": {
+        "ID": 110
+      },
+      "DialogueString": {
+        "ID": 101182001
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS1-10-2-2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_429_MS001NPC04"
+      },
+      "CharacterId": {
+        "ID": 998
+      },
+      "DialogueString": {
+        "ID": 101182002
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS1-10-2-3": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_430_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 101182003
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS1-10-2-4": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_435_Akiko"
+      },
+      "CharacterId": {
+        "ID": 106
+      },
+      "DialogueString": {
+        "ID": 101182008
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS1-10-2-5": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_437_MS001NPC04"
+      },
+      "CharacterId": {
+        "ID": 998
+      },
+      "DialogueString": {
+        "ID": 101182010
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS1-3-2-1": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_151_Akiko"
+      },
+      "CharacterId": {
+        "ID": 106
+      },
+      "DialogueString": {
+        "ID": 101132001
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS1-3-2-2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_152_Hazuki"
+      },
+      "CharacterId": {
+        "ID": 107
+      },
+      "DialogueString": {
+        "ID": 101132002
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS1-3-2-3": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_153_Akiko"
+      },
+      "CharacterId": {
+        "ID": 106
+      },
+      "DialogueString": {
+        "ID": 101132003
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS3-3-3-1": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS003_106_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 103060104
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS3-3-3-2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS003_107_Moliere"
+      },
+      "CharacterId": {
+        "ID": 112
+      },
+      "DialogueString": {
+        "ID": 103060105
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS3-3-13-2_1": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS004_064_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 103142000
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS3-3-13-2_2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS004_065_UC"
+      },
+      "CharacterId": {
+        "ID": 102
+      },
+      "DialogueString": {
+        "ID": 103142001
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MS3-16-2-1": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS004_233_Mista"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 103162000
+      },
+      "Priority": 4,
+      "bStopOtherBattleVoice": true
+    },
+    "MS3-16-2-2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS004_234_UC"
+      },
+      "CharacterId": {
+        "ID": 102
+      },
+      "DialogueString": {
+        "ID": 103162001
+      },
+      "Priority": 3,
+      "bStopOtherBattleVoice": true
+    },
+    "MS3-16-2-3": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS004_235_Mista"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 103162002
+      },
+      "Priority": 2,
+      "bStopOtherBattleVoice": true
+    },
+    "MS3-16-2-4": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS004_909_Mista"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 103162003
+      },
+      "Priority": 1,
+      "bStopOtherBattleVoice": true
+    },
+    "MSN1-3-2-1": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_647_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 101031122
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MSN1-3-2-2": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_648_Akiko"
+      },
+      "CharacterId": {
+        "ID": 106
+      },
+      "DialogueString": {
+        "ID": 101031123
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MSN1-3-2-3": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_649_Akiko"
+      },
+      "CharacterId": {
+        "ID": 106
+      },
+      "DialogueString": {
+        "ID": 101031124
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MSN1-3-2-4": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_650_ADD"
+      },
+      "CharacterId": {
+        "ID": 104
+      },
+      "DialogueString": {
+        "ID": 101031125
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MSN1-3-2-5": {
+      "VoiceId": {
+        "Name": "Play_VO_MainStory_MS001_762_Akiko"
+      },
+      "CharacterId": {
+        "ID": 106
+      },
+      "DialogueString": {
+        "ID": 101031126
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-1-1": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123091
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-1-2": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123092
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-2-1": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123093
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-2-2": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123094
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-2-3": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123095
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-3-1": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123096
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-3-2": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123097
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-3-3": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123098
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-3-4": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123099
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-3-5": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123100
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-1": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123101
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-2": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123102
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-3": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123103
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-4": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123104
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-5": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123105
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-6": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123106
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-7": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123107
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-8": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123108
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-9": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123109
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-10": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123110
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-11": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123111
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-12": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123112
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-13": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123113
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-14": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123114
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-15": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 109
+      },
+      "DialogueString": {
+        "ID": 200123115
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    },
+    "MistaMini103-4-16": {
+      "VoiceId": {
+        "Name": "None"
+      },
+      "CharacterId": {
+        "ID": 999
+      },
+      "DialogueString": {
+        "ID": 200123116
+      },
+      "Priority": 0,
+      "bStopOtherBattleVoice": true
+    }
+  }
+}

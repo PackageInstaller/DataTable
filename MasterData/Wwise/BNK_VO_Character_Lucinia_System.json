@@ -1,0 +1,1126 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1800971684",
+        "@GUID": "{29B27BFA-B0D0-48D2-B52D-4710B508CCE9}",
+        "@Language": "SFX",
+        "@Hash": "2606255831",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\BNK_VO_Character_Lucinia_System",
+        "ShortName": "BNK_VO_Character_Lucinia_System",
+        "Path": "BNK_VO_Character_Lucinia_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1172078876",
+              "@Name": "Play_VO_Character_Lucinia_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Character_Change_01",
+              "@GUID": "{4A5E7805-09E6-4AB0-A13B-BF1D27F78DEC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1172078879",
+              "@Name": "Play_VO_Character_Lucinia_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Character_Change_02",
+              "@GUID": "{3A3C6831-1D57-44A0-9D52-D9C4AEB03E7D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1172078878",
+              "@Name": "Play_VO_Character_Lucinia_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Character_Change_03",
+              "@GUID": "{48A648A9-611F-4D4C-A001-DEABF486ADA5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3449112550",
+              "@Name": "Play_VO_Character_Lucinia_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Character_get_B_Post",
+              "@GUID": "{E30847E4-83A2-43C0-B1F5-B9C3CFC01EAC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3931965691",
+              "@Name": "Play_VO_Character_Lucinia_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Character_get_B_Pre",
+              "@GUID": "{51B59E01-6946-4548-AACE-57172F0DEDE5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3114313826",
+              "@Name": "Play_VO_Character_Lucinia_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Character_Select_001",
+              "@GUID": "{D1714D6E-BC9C-4A64-BD6E-91EADE850059}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1258616685",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_CharacterBirthday",
+              "@GUID": "{6B0446F4-F1E2-4614-951A-5B8C9C322E19}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "86437155",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Gift_001",
+              "@GUID": "{53822E66-897A-4180-AF5B-89FF312CCF2E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "86437152",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Gift_002",
+              "@GUID": "{677F31CB-36ED-4F28-AD1B-556AB23162C6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "86437153",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Gift_003",
+              "@GUID": "{7508DBDC-4D8B-4967-A821-3582A6ECC516}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "731308563",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_011",
+              "@GUID": "{05F4ED47-B56E-49FD-A06D-0407D088C6F5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "731308560",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_012",
+              "@GUID": "{ECDA5457-D8E1-431A-92E4-341ED2F702CA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "731308561",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_013",
+              "@GUID": "{D0E7A0C6-0C0E-4AB9-9855-E353FFE3DF96}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "714531006",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_021",
+              "@GUID": "{3736D7B2-945C-4F3D-9591-F9ACB214F966}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "714531005",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_022",
+              "@GUID": "{6B642811-A626-4E6D-ABFE-2602658701F8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "714531004",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_023",
+              "@GUID": "{EE05BD40-8A57-4FBD-A7C3-B032D23A9BE0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "697753293",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_031",
+              "@GUID": "{44DB24A7-738D-448A-9E53-DB62935B761B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "697753294",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_032",
+              "@GUID": "{8FD44195-23BC-4503-8D64-681190DE7F16}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "697753295",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Greet_033",
+              "@GUID": "{BE5E3EE3-B4E5-4E51-B491-1F242B7EDE49}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "964761032",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_011",
+              "@GUID": "{CA4A3FED-88A0-47FD-9C1E-C80347C807D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "964761035",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_012",
+              "@GUID": "{649306F3-731D-4E98-8FA7-C9F348426AD1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "964761034",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_013",
+              "@GUID": "{245FE101-989B-470D-A07B-52D405E1855C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "914428273",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_021",
+              "@GUID": "{0AF81B73-E64C-4445-AA00-7958895DF492}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "914428274",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_022",
+              "@GUID": "{83198CB2-DB9B-4861-9365-827ABE1B44BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "914428275",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_023",
+              "@GUID": "{7D90F7CB-BFDD-4461-B8A2-6ECECC9614AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "931205858",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_031",
+              "@GUID": "{4A0ADF51-5FA6-4082-B5F7-9D2F81272AB5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "931205857",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_032",
+              "@GUID": "{71CA2C7E-E130-4E85-9126-CB2E7F5AF67D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "931205856",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_Interact_033",
+              "@GUID": "{0D5C1695-D122-4728-9CFC-F6EAD33B6E4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3230104325",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_PlayerBirthday",
+              "@GUID": "{585A7E61-B600-4E48-A89B-83068BED0D7C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "339907169",
+              "@Name": "Play_VO_Character_Lucinia_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Favor_RiderGift_001",
+              "@GUID": "{141B115C-9439-4D06-9BD4-81BAC95826A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2540350552",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR",
+              "@GUID": "{EB870866-6BFC-4F4A-8184-F2248C7751C1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "386921130",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{816701DD-81BF-465E-9BE4-329C865DCBE8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "386921129",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{954AEDF1-A0A8-43D2-A45C-17044976BACA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "386921128",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{F1C8D880-8BFE-40E7-9564-583BC11095A8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "468016059",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{C27C6B73-8335-4FDD-B028-3A56DCF494BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "468016056",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{53DE9413-8282-4749-A813-3796989E3617}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "468016057",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{79C05CC8-A048-40E6-B931-670A078F014A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "304954049",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Return_001",
+              "@GUID": "{F661CB5B-471F-4829-8E2A-D63A0A7D5F11}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "304954050",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Return_002",
+              "@GUID": "{3308044B-FADD-44B6-9611-0E9E03F72D14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "304954051",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_ASMR_Return_003",
+              "@GUID": "{CFF7CB56-2009-47B7-A414-EFDA35FF6FDC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4095946930",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_End_001",
+              "@GUID": "{0A8D3AE9-7CC6-4843-89D1-9AB19CFC1DDB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4095946929",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_End_002",
+              "@GUID": "{10A3E95D-E617-49C9-AFBB-69A5128438B1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4095946928",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_End_003",
+              "@GUID": "{328D333A-7872-4D4C-B988-083386AE42A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "159751686",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_001",
+              "@GUID": "{CFB15FC6-2457-4AF9-A43F-3808CB8A574B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "159751685",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_002",
+              "@GUID": "{32C14945-B339-460D-B974-6B64D5807DB0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "267369270",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_001",
+              "@GUID": "{3B51D7B8-4E8D-4B48-879F-EAFBDE2D0EEF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "267369269",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_002",
+              "@GUID": "{1E8B2697-BA68-480C-BE13-6FB8DFA1CD57}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "267369268",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_003",
+              "@GUID": "{AB5206DB-B0E3-43B6-8159-7999236436BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704120121",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{E6071BA0-6009-4D91-9A73-0DE267EB463E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704120122",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{1FA777CC-3ECC-4CEC-A4B4-31D9DF92624A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2704120123",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{2C3C1206-AF65-46FF-8810-82A8C6445C8E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1073681640",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{E4C122BE-008E-4EDF-A33E-90FC1432708D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1073681643",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{BB8FBCB1-EEDB-445F-A926-1DD196A96187}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1073681642",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{3CF4DD1D-AB5E-40F5-A5DD-C6ADA47AF641}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2376959780",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_Q_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Inter03_Q_001",
+              "@GUID": "{62553B13-A49F-45A1-A0EE-A03EE8C41C9A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4200295567",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Rand01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Rand01_001",
+              "@GUID": "{245CA9F1-557E-4C1B-9D6C-E0EBF6331D53}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4200295564",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Rand01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Rand01_002",
+              "@GUID": "{D69A52D9-2968-4A38-8198-F98428DEC412}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4200295565",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Rand01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Rand01_003",
+              "@GUID": "{C8A04DD0-3DE7-49C2-857F-D52FFE93C7FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1709154435",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Rand02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Rand02_002",
+              "@GUID": "{BC952734-0E4A-4C0C-8DA3-B718DEB42245}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4279217125",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Start_001",
+              "@GUID": "{A222A62D-5C0E-447E-B379-AB08B1AE4C14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4279217126",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Start_002",
+              "@GUID": "{8D71E2E0-C157-47C8-8679-68452DC33D50}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4279217127",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Start_003",
+              "@GUID": "{D6E60C63-6C39-4BC1-99A9-787CD99AA66C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2551788743",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Switch_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Switch_001",
+              "@GUID": "{666B70C1-A924-483A-B8A2-B7B156027D6F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2551788740",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Switch_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Switch_002",
+              "@GUID": "{2FABFEA2-231F-4976-A800-B2A5F59CDED5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2551788741",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Comp_Switch_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Comp_Switch_003",
+              "@GUID": "{119A74C8-A9A1-4D72-AEFD-7BC5C7DC6F6C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2285910376",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Inter01_001",
+              "@GUID": "{044DB91D-4B94-447C-8E12-C70B32CEDA63}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2285910379",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Inter01_002",
+              "@GUID": "{91C551A7-DE98-4A04-871D-D93888DB6A4A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2285910378",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Inter01_003",
+              "@GUID": "{965BDFB1-8133-4104-8CAB-9ECCA5A69AC6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "906541655",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Inter02_001",
+              "@GUID": "{24DDB098-94EE-417E-B426-CB59E21C35FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "906541652",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Inter02_002",
+              "@GUID": "{6E51B329-F485-4418-A507-ECECB7B5F3A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "906541653",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Inter02_003",
+              "@GUID": "{B390874A-3CB2-4234-92A6-29D6A8A8CF94}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2190404876",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_001",
+              "@GUID": "{7B703CA2-F4CC-4283-A0A8-B6D16BCEE149}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2190404879",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_002",
+              "@GUID": "{0AFB3D08-8910-4BF4-BD46-CD887B17AEDF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2190404878",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_003",
+              "@GUID": "{426EDB4D-6F44-437D-8826-F5964F1695E0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1346220710",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{46EDF91F-0E66-4441-9590-BA07F640B9BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2666127685",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{2D650FF3-B739-4CC7-B862-7C8DF8D21887}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1056327994",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{05C9A6EA-DD84-417E-A255-BA49624A59E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1163986709",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{8296AD15-B5D7-4858-8723-B75A20FDD7FF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1528881155",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_Date_001",
+              "@GUID": "{2A1D0EBE-7BE6-4AC3-86D2-D11F1EBB7A05}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2325097222",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{73C3F855-172C-48CB-9FB2-4E94D3783D86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4147167888",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Promotion_001",
+              "@GUID": "{9EE47D10-3F4F-43AD-9299-BA2DC2B0CE2B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4147167891",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Promotion_002",
+              "@GUID": "{BB2362DA-CC20-489F-B467-73B35826D942}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4147167890",
+              "@Name": "Play_VO_Character_Lucinia_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_System_Lobby_Promotion_003",
+              "@GUID": "{A79FB169-8C62-4513-A87D-7C420BD8D9EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2127358337",
+              "@Name": "Play_VO_Character_Lucinia_SystemLobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Lucinia_System\\Play_VO_Character_Lucinia_SystemLobby_Comp_Inter03_001",
+              "@GUID": "{49BA2A24-94EB-4706-9D6A-59EF10B1B55D}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1263868733",
+              "@Name": "VO_Character_Lucinia_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Character_Change_01\\VO_Character_Lucinia_System_Character_Change_01",
+              "@GUID": "{87623B82-4F8A-408B-8FA3-DF94D6B45C09}"
+            },
+            {
+              "@Id": "1263868734",
+              "@Name": "VO_Character_Lucinia_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Character_Change_02\\VO_Character_Lucinia_System_Character_Change_02",
+              "@GUID": "{1C56A59D-DF77-4B3F-85AF-04D3640560AC}"
+            },
+            {
+              "@Id": "1263868735",
+              "@Name": "VO_Character_Lucinia_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Character_Change_03\\VO_Character_Lucinia_System_Character_Change_03",
+              "@GUID": "{1C192653-7CCF-4EDB-ABE7-C091907836EF}"
+            },
+            {
+              "@Id": "4065119549",
+              "@Name": "VO_Character_Lucinia_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Character_get_B_Post\\VO_Character_Lucinia_System_Character_get_B_Post",
+              "@GUID": "{6C8054D6-DECB-44D4-A819-9C73F08C6149}"
+            },
+            {
+              "@Id": "1837358210",
+              "@Name": "VO_Character_Lucinia_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Character_get_B_Pre\\VO_Character_Lucinia_System_Character_get_B_Pre",
+              "@GUID": "{95BCB7AB-6FC9-46B7-82F8-16AE10856C0B}"
+            },
+            {
+              "@Id": "4080351705",
+              "@Name": "VO_Character_Lucinia_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Character_Select_001\\VO_Character_Lucinia_System_Character_Select_001",
+              "@GUID": "{BFA3481C-52A3-456B-9629-4D369F9EFA11}"
+            },
+            {
+              "@Id": "2059539908",
+              "@Name": "VO_Character_Lucinia_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_CharacterBirthday\\VO_Character_Lucinia_System_Favor_CharacterBirthday",
+              "@GUID": "{F6FF448C-5980-4AE5-91B2-109CDB707D0E}"
+            },
+            {
+              "@Id": "1085817884",
+              "@Name": "VO_Character_Lucinia_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Gift_001\\VO_Character_Lucinia_System_Favor_Gift_001",
+              "@GUID": "{0D2C4D6E-59D3-4676-AF25-C5F49BE633D0}"
+            },
+            {
+              "@Id": "1085817887",
+              "@Name": "VO_Character_Lucinia_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Gift_002\\VO_Character_Lucinia_System_Favor_Gift_002",
+              "@GUID": "{BAC5E04E-8663-44D8-A09A-8D9A76BF227D}"
+            },
+            {
+              "@Id": "1085817886",
+              "@Name": "VO_Character_Lucinia_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Gift_003\\VO_Character_Lucinia_System_Favor_Gift_003",
+              "@GUID": "{1299E739-44D9-433B-8527-37CB00453158}"
+            },
+            {
+              "@Id": "2025098074",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_011\\VO_Character_Lucinia_System_Favor_Greet_011",
+              "@GUID": "{86148836-F04F-465C-8F11-EB26D16D8B76}"
+            },
+            {
+              "@Id": "2025098073",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_012\\VO_Character_Lucinia_System_Favor_Greet_012",
+              "@GUID": "{5A9B1AC1-1426-4423-B8E1-CDEC97A59E5E}"
+            },
+            {
+              "@Id": "2025098072",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_013\\VO_Character_Lucinia_System_Favor_Greet_013",
+              "@GUID": "{D99EFD82-A295-4DFC-BADA-069A8132C14E}"
+            },
+            {
+              "@Id": "2041875663",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_021\\VO_Character_Lucinia_System_Favor_Greet_021",
+              "@GUID": "{632E205F-E85A-4DC5-9106-C2D64F2A3E8C}"
+            },
+            {
+              "@Id": "2041875660",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_022\\VO_Character_Lucinia_System_Favor_Greet_022",
+              "@GUID": "{54346185-A659-47B4-B41A-AF711D90DA14}"
+            },
+            {
+              "@Id": "2041875661",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_023\\VO_Character_Lucinia_System_Favor_Greet_023",
+              "@GUID": "{CFA38672-B308-4FFE-8D0F-3143B8EEF501}"
+            },
+            {
+              "@Id": "2058653344",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_031\\VO_Character_Lucinia_System_Favor_Greet_031",
+              "@GUID": "{556B0FDF-E823-43E4-A14A-371A23B25C48}"
+            },
+            {
+              "@Id": "2058653347",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_032\\VO_Character_Lucinia_System_Favor_Greet_032",
+              "@GUID": "{66F7BCFC-5BD0-43CD-95C6-3B8FFEE8BCF7}"
+            },
+            {
+              "@Id": "2058653346",
+              "@Name": "VO_Character_Lucinia_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Greet_033\\VO_Character_Lucinia_System_Favor_Greet_033",
+              "@GUID": "{BABBA106-FAAE-4AD9-9A34-C5BA04C7F867}"
+            },
+            {
+              "@Id": "3998750567",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_011\\VO_Character_Lucinia_System_Favor_Interact_011",
+              "@GUID": "{C941605E-03F7-42BA-A6D9-3D1101756495}"
+            },
+            {
+              "@Id": "3998750564",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_012\\VO_Character_Lucinia_System_Favor_Interact_012",
+              "@GUID": "{F5FE5626-0E89-46BE-8BCB-0391A8E14D66}"
+            },
+            {
+              "@Id": "3998750565",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_013\\VO_Character_Lucinia_System_Favor_Interact_013",
+              "@GUID": "{B623C875-7D12-411A-AA54-DB98AB4F413D}"
+            },
+            {
+              "@Id": "3981972978",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_021\\VO_Character_Lucinia_System_Favor_Interact_021",
+              "@GUID": "{EFD442F9-ADEF-4820-B7CF-05208E442709}"
+            },
+            {
+              "@Id": "3981972977",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_022\\VO_Character_Lucinia_System_Favor_Interact_022",
+              "@GUID": "{AF7C68FA-25D2-4F3A-AE9C-4B4B85B34F6F}"
+            },
+            {
+              "@Id": "3981972976",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_023\\VO_Character_Lucinia_System_Favor_Interact_023",
+              "@GUID": "{8BD983BA-CD95-43B4-9274-7669B7E1961E}"
+            },
+            {
+              "@Id": "3965195265",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_031\\VO_Character_Lucinia_System_Favor_Interact_031",
+              "@GUID": "{BBD81F12-98C3-4F5C-AEAA-1339F64BEC44}"
+            },
+            {
+              "@Id": "3965195266",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_032\\VO_Character_Lucinia_System_Favor_Interact_032",
+              "@GUID": "{5878CDFB-F519-4286-9B4E-67DD9E35EA8D}"
+            },
+            {
+              "@Id": "3965195267",
+              "@Name": "VO_Character_Lucinia_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_Interact_033\\VO_Character_Lucinia_System_Favor_Interact_033",
+              "@GUID": "{D24D23B9-1265-4C86-8D3C-D4712F0A0C2E}"
+            },
+            {
+              "@Id": "352874366",
+              "@Name": "VO_Character_Lucinia_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_PlayerBirthday\\VO_Character_Lucinia_System_Favor_PlayerBirthday",
+              "@GUID": "{9ADE03EA-4B41-48D5-BDA1-E62FCDDFA4FF}"
+            },
+            {
+              "@Id": "3293494352",
+              "@Name": "VO_Character_Lucinia_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Favor_RiderGift_001\\VO_Character_Lucinia_System_Favor_RiderGift_001",
+              "@GUID": "{F66898B4-381F-4C26-B967-7CD0331350C0}"
+            },
+            {
+              "@Id": "1069915147",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR\\VO_Character_Lucinia_System_Lobby_ASMR",
+              "@GUID": "{FBBFD298-1D0C-4554-9ED3-9A9A36D3149E}"
+            },
+            {
+              "@Id": "523689093",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Inter01_001\\VO_Character_Lucinia_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{DB35E87F-1658-4CA0-8E9F-0170B2AB6E77}"
+            },
+            {
+              "@Id": "523689094",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Inter01_002\\VO_Character_Lucinia_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{C6173DE8-EBB6-4129-8A1B-0C48A8340B88}"
+            },
+            {
+              "@Id": "523689095",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Inter01_003\\VO_Character_Lucinia_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{25F37E90-7775-4323-9CAE-D168515AAFE5}"
+            },
+            {
+              "@Id": "1011403432",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Intro_001\\VO_Character_Lucinia_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{1EFB2AF6-314E-40DB-991C-DD5F99D3CBA3}"
+            },
+            {
+              "@Id": "1011403435",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Intro_002\\VO_Character_Lucinia_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{3BAC2F53-6148-478F-A09A-F3DBC4485DCC}"
+            },
+            {
+              "@Id": "1011403434",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Intro_003\\VO_Character_Lucinia_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{3361F17D-5C28-4DDF-9C01-179B79730B76}"
+            },
+            {
+              "@Id": "1492965496",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Return_001\\VO_Character_Lucinia_System_Lobby_ASMR_Return_001",
+              "@GUID": "{20EDA7F8-8F49-4836-B422-52D6EC8D0DEE}"
+            },
+            {
+              "@Id": "1492965499",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Return_002\\VO_Character_Lucinia_System_Lobby_ASMR_Return_002",
+              "@GUID": "{FB9CAF67-C19F-4E30-841E-AE5DBF90ADC1}"
+            },
+            {
+              "@Id": "1492965498",
+              "@Name": "VO_Character_Lucinia_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_ASMR_Return_003\\VO_Character_Lucinia_System_Lobby_ASMR_Return_003",
+              "@GUID": "{69C8CF0D-A9A9-4E4C-921B-A3D31383D0AE}"
+            },
+            {
+              "@Id": "2617980889",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_End_001\\VO_Character_Lucinia_System_Lobby_Comp_End_001",
+              "@GUID": "{2F61D07C-D5D0-4431-A1A7-D16366F1A870}"
+            },
+            {
+              "@Id": "2617980890",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_End_002\\VO_Character_Lucinia_System_Lobby_Comp_End_002",
+              "@GUID": "{3E58B881-0796-4063-9A5D-76A38E718167}"
+            },
+            {
+              "@Id": "2617980891",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_End_003\\VO_Character_Lucinia_System_Lobby_Comp_End_003",
+              "@GUID": "{D4F55D61-7E1B-4C86-B680-30EEC4B7B745}"
+            },
+            {
+              "@Id": "3608031377",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_001\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_001",
+              "@GUID": "{E49DBB10-DB3E-4712-BA4F-5FD90A37E797}"
+            },
+            {
+              "@Id": "3608031378",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_002\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_A_002",
+              "@GUID": "{D36B02B2-2B0B-4BA2-9512-8484B1C30FB9}"
+            },
+            {
+              "@Id": "576794785",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_001\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_001",
+              "@GUID": "{B0C606EE-9ECB-429D-AFAA-59C4AF03E466}"
+            },
+            {
+              "@Id": "576794786",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_002\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_002",
+              "@GUID": "{716BAD77-0312-4394-AE46-9BC5DE82DD4F}"
+            },
+            {
+              "@Id": "576794787",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_003\\VO_Character_Lucinia_System_Lobby_Comp_Inter01_Q_003",
+              "@GUID": "{006B5526-D9ED-45E2-9EB8-C698D7E3417E}"
+            },
+            {
+              "@Id": "3283463234",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter02_001\\VO_Character_Lucinia_System_Lobby_Comp_Inter02_001",
+              "@GUID": "{9FCD66A0-DCDC-461B-8963-54DFD52F72A1}"
+            },
+            {
+              "@Id": "3283463233",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter02_002\\VO_Character_Lucinia_System_Lobby_Comp_Inter02_002",
+              "@GUID": "{AAA31E04-42C9-4269-BF8C-94A1F14F8C0D}"
+            },
+            {
+              "@Id": "3283463232",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter02_003\\VO_Character_Lucinia_System_Lobby_Comp_Inter02_003",
+              "@GUID": "{D6ACF3FB-7D49-4937-97CD-D466C223EC7F}"
+            },
+            {
+              "@Id": "1581390643",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter03_001\\VO_Character_Lucinia_System_Lobby_Comp_Inter03_001",
+              "@GUID": "{4F802BD5-CC80-417D-8CF7-4691D9A0A025}"
+            },
+            {
+              "@Id": "1581390640",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter03_002\\VO_Character_Lucinia_System_Lobby_Comp_Inter03_002",
+              "@GUID": "{ACA4938B-EACE-4E4B-B4B8-5583C2B1DC67}"
+            },
+            {
+              "@Id": "1581390641",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter03_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter03_003\\VO_Character_Lucinia_System_Lobby_Comp_Inter03_003",
+              "@GUID": "{BB7997C2-5839-447F-BB47-91F1DFE2F408}"
+            },
+            {
+              "@Id": "2797027027",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Inter03_Q_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Inter03_Q_001\\VO_Character_Lucinia_System_Lobby_Comp_Inter03_Q_001",
+              "@GUID": "{1028188C-CB7B-47AB-80EE-D73483F2715E}"
+            },
+            {
+              "@Id": "4235714818",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Rand01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Rand01_001\\VO_Character_Lucinia_System_Lobby_Comp_Rand01_001",
+              "@GUID": "{D6248808-9EB2-4478-91DD-A4EA652FC440}"
+            },
+            {
+              "@Id": "4235714817",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Rand01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Rand01_002\\VO_Character_Lucinia_System_Lobby_Comp_Rand01_002",
+              "@GUID": "{93D26116-427D-4C62-830C-97029E55A372}"
+            },
+            {
+              "@Id": "4235714816",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Rand01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Rand01_003\\VO_Character_Lucinia_System_Lobby_Comp_Rand01_003",
+              "@GUID": "{2BD92DCC-8C74-453F-949E-CD540B4B6AEA}"
+            },
+            {
+              "@Id": "3375125718",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Rand02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Rand02_002\\VO_Character_Lucinia_System_Lobby_Comp_Rand02_002",
+              "@GUID": "{BF3FBCFB-F02A-43B3-B208-213F7A1C3308}"
+            },
+            {
+              "@Id": "949301454",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Start_001\\VO_Character_Lucinia_System_Lobby_Comp_Start_001",
+              "@GUID": "{D7A5F37F-D251-46DF-80EC-878792C800E1}"
+            },
+            {
+              "@Id": "949301453",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Start_002\\VO_Character_Lucinia_System_Lobby_Comp_Start_002",
+              "@GUID": "{121F0E8D-4B6F-4D5D-B68F-69CCA4553CBE}"
+            },
+            {
+              "@Id": "949301452",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Start_003\\VO_Character_Lucinia_System_Lobby_Comp_Start_003",
+              "@GUID": "{F89C2A2B-C5E8-4268-AB4C-082DB324E94C}"
+            },
+            {
+              "@Id": "1425039438",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Switch_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Switch_001\\VO_Character_Lucinia_System_Lobby_Comp_Switch_001",
+              "@GUID": "{3011CB96-0CD9-4D8A-8692-6AB7B2321C0B}"
+            },
+            {
+              "@Id": "1425039437",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Switch_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Switch_002\\VO_Character_Lucinia_System_Lobby_Comp_Switch_002",
+              "@GUID": "{F27CC26E-764E-40E3-849D-6DAC899C7D87}"
+            },
+            {
+              "@Id": "1425039436",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Comp_Switch_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Comp_Switch_003\\VO_Character_Lucinia_System_Lobby_Comp_Switch_003",
+              "@GUID": "{EC5D03CB-35D0-4CFD-A677-80AEDBCDEAD6}"
+            },
+            {
+              "@Id": "3478508445",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Inter01_001\\VO_Character_Lucinia_System_Lobby_Inter01_001",
+              "@GUID": "{68EE6BF6-5AC6-4C65-BAC0-15A4F413B9DC}"
+            },
+            {
+              "@Id": "3478508446",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Inter01_002\\VO_Character_Lucinia_System_Lobby_Inter01_002",
+              "@GUID": "{2140C825-4D10-4326-A058-641216D27E7E}"
+            },
+            {
+              "@Id": "3478508447",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Inter01_003\\VO_Character_Lucinia_System_Lobby_Inter01_003",
+              "@GUID": "{44DD6C59-44D2-4CE7-96D8-6AF718779673}"
+            },
+            {
+              "@Id": "2531834442",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Inter02_001\\VO_Character_Lucinia_System_Lobby_Inter02_001",
+              "@GUID": "{93918736-AE05-4311-91F5-B9C8E5E5B315}"
+            },
+            {
+              "@Id": "2531834441",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Inter02_002\\VO_Character_Lucinia_System_Lobby_Inter02_002",
+              "@GUID": "{AA456BAA-603F-4D0E-95C1-AF552BDA748F}"
+            },
+            {
+              "@Id": "2531834440",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Inter02_003\\VO_Character_Lucinia_System_Lobby_Inter02_003",
+              "@GUID": "{F8147F03-9E13-4585-864F-AAC3DC9BB362}"
+            },
+            {
+              "@Id": "2879414651",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_001\\VO_Character_Lucinia_System_Lobby_Invitation_001",
+              "@GUID": "{7188E320-AF10-4A5A-B41E-2B7B87F80CCF}"
+            },
+            {
+              "@Id": "2879414648",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_002\\VO_Character_Lucinia_System_Lobby_Invitation_002",
+              "@GUID": "{FAE6A035-B849-4206-BCFC-C4D8211A946A}"
+            },
+            {
+              "@Id": "2879414649",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_003\\VO_Character_Lucinia_System_Lobby_Invitation_003",
+              "@GUID": "{D1FD75C9-A731-42EF-BA95-8AD5FE35BDFD}"
+            },
+            {
+              "@Id": "3391612931",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_Comp_001\\VO_Character_Lucinia_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{0CA15237-A5EC-4F00-8A3C-1610B4CE1EAB}"
+            },
+            {
+              "@Id": "708565054",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Lucinia_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{DDC699D3-C708-48E2-8324-DAD31B7063C7}"
+            },
+            {
+              "@Id": "541536105",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Lucinia_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{84AF57E7-9FAB-46E5-8072-5ADAF15EDDC6}"
+            },
+            {
+              "@Id": "2125383894",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Lucinia_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{57DF4533-3CDD-4402-8D2F-1FE11B26F7A8}"
+            },
+            {
+              "@Id": "431628570",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_Date_001\\VO_Character_Lucinia_System_Lobby_Invitation_Date_001",
+              "@GUID": "{8ACDD79E-4832-4007-9597-1C0563A52FC9}"
+            },
+            {
+              "@Id": "2948707617",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Invitation_Greet_001\\VO_Character_Lucinia_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{A18BE6D7-1053-408B-B8EB-C5DE50202720}"
+            },
+            {
+              "@Id": "295292437",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Promotion_001\\VO_Character_Lucinia_System_Lobby_Promotion_001",
+              "@GUID": "{CF724244-0C44-4E3E-B176-582AE500E763}"
+            },
+            {
+              "@Id": "295292438",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Promotion_002\\VO_Character_Lucinia_System_Lobby_Promotion_002",
+              "@GUID": "{8D32E9A5-BB78-4821-9C79-B36FCC304BD3}"
+            },
+            {
+              "@Id": "295292439",
+              "@Name": "VO_Character_Lucinia_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System_Lobby_Promotion_003\\VO_Character_Lucinia_System_Lobby_Promotion_003",
+              "@GUID": "{3E433DC4-15E7-4D63-91F1-85F197166FD5}"
+            },
+            {
+              "@Id": "823009516",
+              "@Name": "VO_Character_Lucinia_SystemLobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_System\\VO_Character_Lucinia_SystemLobby_Comp_Inter03_001\\VO_Character_Lucinia_SystemLobby_Comp_Inter03_001",
+              "@GUID": "{B28DA1DB-DE74-4987-BD4B-9A7F07115A63}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

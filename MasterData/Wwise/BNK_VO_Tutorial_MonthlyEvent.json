@@ -1,0 +1,151 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1088262987",
+        "@GUID": "{8439BE9F-ED16-4806-A4A8-4D0D7D68864B}",
+        "@Language": "SFX",
+        "@Hash": "3415059873",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\BNK_VO_Tutorial_MonthlyEvent",
+        "ShortName": "BNK_VO_Tutorial_MonthlyEvent",
+        "Path": "BNK_VO_Tutorial_MonthlyEvent.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3607196186",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_001_Kyre",
+              "@GUID": "{DFDE5F61-33CE-4803-9B68-7FCD84ED1A9C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3870806299",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_002_Kyre",
+              "@GUID": "{8F96109F-17A8-41A0-A3C5-B3B26B0C9031}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4281163240",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_003_Kyre",
+              "@GUID": "{37B8884A-706A-4A59-A4DC-DED9C0879C8E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2612628025",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_004_Kyre",
+              "@GUID": "{0BE6FCBE-9FB2-4CAD-8F95-5B951ABE4651}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3020424862",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_005_Kyre",
+              "@GUID": "{FE74CFE1-212C-474B-9E82-1893CC13E5CC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2121308543",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_006_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_006_Kyre",
+              "@GUID": "{3CFC1C1B-68AB-4397-8F45-297DDE2EC62C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2033798204",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_007_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_007_Kyre",
+              "@GUID": "{1ECC69BE-CE5E-4020-A8F9-9D0DC60B8232}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2917418221",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_008_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_008_Kyre",
+              "@GUID": "{005C3D2B-458B-4E6D-BCD5-0AD414E79783}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3749569346",
+              "@Name": "Play_VO_Tutorial_MonthlyEvent_009_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\Play_VO_Tutorial_MonthlyEvent_009_Kyre",
+              "@GUID": "{52FD5A40-4B67-4282-A50D-F4677AC6AB87}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2908675019",
+              "@Name": "VO_Tutorial_MonthlyEvent_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_001_Kyre\\VO_Tutorial_MonthlyEvent_001_Kyre",
+              "@GUID": "{55CDE860-2E9B-4EBB-9016-C87D5643938B}"
+            },
+            {
+              "@Id": "1644881930",
+              "@Name": "VO_Tutorial_MonthlyEvent_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_002_Kyre\\VO_Tutorial_MonthlyEvent_002_Kyre",
+              "@GUID": "{097F0101-5964-4A23-A196-6AE32276A661}"
+            },
+            {
+              "@Id": "3837225813",
+              "@Name": "VO_Tutorial_MonthlyEvent_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_003_Kyre\\VO_Tutorial_MonthlyEvent_003_Kyre",
+              "@GUID": "{6D4EF1E4-8048-4F82-939B-A4A1C8DBF964}"
+            },
+            {
+              "@Id": "1490214956",
+              "@Name": "VO_Tutorial_MonthlyEvent_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_004_Kyre\\VO_Tutorial_MonthlyEvent_004_Kyre",
+              "@GUID": "{B40E21F0-4531-41D7-9F3E-BAAA06C4378E}"
+            },
+            {
+              "@Id": "1943084335",
+              "@Name": "VO_Tutorial_MonthlyEvent_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_005_Kyre\\VO_Tutorial_MonthlyEvent_005_Kyre",
+              "@GUID": "{899FE107-8A55-42EE-8B65-5A5521C10C25}"
+            },
+            {
+              "@Id": "1529951054",
+              "@Name": "VO_Tutorial_MonthlyEvent_006_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_006_Kyre\\VO_Tutorial_MonthlyEvent_006_Kyre",
+              "@GUID": "{9E294117-33E1-47AF-A95F-537E5949E613}"
+            },
+            {
+              "@Id": "1074771241",
+              "@Name": "VO_Tutorial_MonthlyEvent_007_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_007_Kyre\\VO_Tutorial_MonthlyEvent_007_Kyre",
+              "@GUID": "{7E936700-6F45-4C4D-B89A-74DF5FEEEEDE}"
+            },
+            {
+              "@Id": "1318757056",
+              "@Name": "VO_Tutorial_MonthlyEvent_008_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_008_Kyre\\VO_Tutorial_MonthlyEvent_008_Kyre",
+              "@GUID": "{82A15DB5-7FAA-4CE3-B539-9BF6EBE66FEE}"
+            },
+            {
+              "@Id": "2514267283",
+              "@Name": "VO_Tutorial_MonthlyEvent_009_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent\\VO_Tutorial_MonthlyEvent_009_Kyre\\VO_Tutorial_MonthlyEvent_009_Kyre",
+              "@GUID": "{27746E79-EF23-4F7D-A061-343798C4B875}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

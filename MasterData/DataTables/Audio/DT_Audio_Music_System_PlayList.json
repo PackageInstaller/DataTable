@@ -1,0 +1,377 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.AudioAction",
+  "count": 37,
+  "rows": {
+    "Music_System_Lobby_PlayList_Stop": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_System_PlayList.Stop_Mus_System_PlayList"
+      ]
+    },
+    "Music_System_Lobby_UC_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Lobby_UC_OneShot.Play_Mus_System_Lobby_UC_OneShot"
+      ]
+    },
+    "Music_System_05_NoMP_Kaleido_Qianzi_Theme_BPM150_Mix6_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_05_NoMP_Kaleido_Qianzi_Theme_BPM150_Mix6_OneShot.Play_Mus_System_05_NoMP_Kaleido_Qianzi_Theme_BPM150_Mix6_OneShot"
+      ]
+    },
+    "Music_System_AMSRLobby_Temp_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_AMSRLobby_Temp_OneShot.Play_Mus_System_AMSRLobby_Temp_OneShot"
+      ]
+    },
+    "Music_System_Battle_Band_24_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Battle_Band_24_OneShot.Play_Mus_System_Battle_Band_24_OneShot"
+      ]
+    },
+    "Music_System_Battle_Band_26_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Battle_Band_26_OneShot.Play_Mus_System_Battle_Band_26_OneShot"
+      ]
+    },
+    "Music_System_Battle_PreLude_01_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Battle_PreLude_01_OneShot.Play_Mus_System_Battle_PreLude_01_OneShot"
+      ]
+    },
+    "Music_System_Crying_Waltz_11_04_CutScene_Ver_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Crying_Waltz_11_04_CutScene_Ver_OneShot.Play_Mus_System_Crying_Waltz_11_04_CutScene_Ver_OneShot"
+      ]
+    },
+    "Music_System_DLG_Fear_ToughBattle_R03_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Fear_ToughBattle_R03_OneShot.Play_Mus_System_DLG_Fear_ToughBattle_R03_OneShot"
+      ]
+    },
+    "Music_System_DLG_Joy_LightHearted_NewVersion_1114_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Joy_LightHearted_NewVersion_1114_OneShot.Play_Mus_System_DLG_Joy_LightHearted_NewVersion_1114_OneShot"
+      ]
+    },
+    "Music_System_DLG_Joy_Soothe_R03_BPM110_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Joy_Soothe_R03_BPM110_OneShot.Play_Mus_System_DLG_Joy_Soothe_R03_BPM110_OneShot"
+      ]
+    },
+    "Music_System_DLG_Moliere_Memories_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Moliere_Memories_OneShot.Play_Mus_System_DLG_Moliere_Memories_OneShot"
+      ]
+    },
+    "Music_System_DLG_Neutral_Departure_0721_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Neutral_Departure_0721_OneShot.Play_Mus_System_DLG_Neutral_Departure_0721_OneShot"
+      ]
+    },
+    "Music_System_DLG_Neutral_Tired_1015_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Neutral_Tired_1015_OneShot.Play_Mus_System_DLG_Neutral_Tired_1015_OneShot"
+      ]
+    },
+    "Music_System_DLG_Rideon_Orchestral_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Rideon_Orchestral_OneShot.Play_Mus_System_DLG_Rideon_Orchestral_OneShot"
+      ]
+    },
+    "Music_System_DLG_Sorrow_LonelyPiano_1015_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Sorrow_LonelyPiano_1015_OneShot.Play_Mus_System_DLG_Sorrow_LonelyPiano_1015_OneShot"
+      ]
+    },
+    "Music_System_DLG_Sorrow_PastStory_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Sorrow_PastStory_OneShot.Play_Mus_System_DLG_Sorrow_PastStory_OneShot"
+      ]
+    },
+    "Music_System_DLG_Sorrow_Sorrowful_BPM93_306_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_DLG_Sorrow_Sorrowful_BPM93_306_OneShot.Play_Mus_System_DLG_Sorrow_Sorrowful_BPM93_306_OneShot"
+      ]
+    },
+    "Music_System_Drama_Main_00_25YearsLater_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Drama_Main_00_25YearsLater_OneShot.Play_Mus_System_Drama_Main_00_25YearsLater_OneShot"
+      ]
+    },
+    "Music_System_Drama_Main_00_NanaFarewell_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Drama_Main_00_NanaFarewell_OneShot.Play_Mus_System_Drama_Main_00_NanaFarewell_OneShot"
+      ]
+    },
+    "Music_System_Drama_Main_00_TangoFight_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Drama_Main_00_TangoFight_OneShot.Play_Mus_System_Drama_Main_00_TangoFight_OneShot"
+      ]
+    },
+    "Music_System_Drama_Moods_Joy_Graceful_BPM100_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Drama_Moods_Joy_Graceful_BPM100_OneShot.Play_Mus_System_Drama_Moods_Joy_Graceful_BPM100_OneShot"
+      ]
+    },
+    "Music_System_Drama_Moods_Joy_Night_BPM69_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Drama_Moods_Joy_Night_BPM69_OneShot.Play_Mus_System_Drama_Moods_Joy_Night_BPM69_OneShot"
+      ]
+    },
+    "Music_System_Drama_Moods_Joy_Tennen_BPM100_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Drama_Moods_Joy_Tennen_BPM100_OneShot.Play_Mus_System_Drama_Moods_Joy_Tennen_BPM100_OneShot"
+      ]
+    },
+    "Music_System_FLASHBANG_MP250701_T01_Full_250713_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_FLASHBANG_MP250701_T01_Full_250713_OneShot.Play_Mus_System_FLASHBANG_MP250701_T01_Full_250713_OneShot"
+      ]
+    },
+    "Music_System_Lobby_Default_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Lobby_Default_OneShot.Play_Mus_System_Lobby_Default_OneShot"
+      ]
+    },
+    "Music_System_Moliere_Birth_Rise_Temp_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Moliere_Birth_Rise_Temp_OneShot.Play_Mus_System_Moliere_Birth_Rise_Temp_OneShot"
+      ]
+    },
+    "Music_System_Rideon_Emotional_Temp_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_Rideon_Emotional_Temp_OneShot.Play_Mus_System_Rideon_Emotional_Temp_OneShot"
+      ]
+    },
+    "Music_System_System_Lobby_2412_Prome_MMA_BPM120_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Lobby_2412_Prome_MMA_BPM120_OneShot.Play_Mus_System_System_Lobby_2412_Prome_MMA_BPM120_OneShot"
+      ]
+    },
+    "Music_System_System_Lobby_Adodol_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Lobby_Adodol_OneShot.Play_Mus_System_System_Lobby_Adodol_OneShot"
+      ]
+    },
+    "Music_System_System_Lobby_Bus_0710_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Lobby_Bus_0710_OneShot.Play_Mus_System_System_Lobby_Bus_0710_OneShot"
+      ]
+    },
+    "Music_System_System_Lobby_Collections_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Lobby_Collections_OneShot.Play_Mus_System_System_Lobby_Collections_OneShot"
+      ]
+    },
+    "Music_System_System_Lobby_Gacha_SSR_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Lobby_Gacha_SSR_OneShot.Play_Mus_System_System_Lobby_Gacha_SSR_OneShot"
+      ]
+    },
+    "Music_System_System_Lobby_KizunaV3_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Lobby_KizunaV3_OneShot.Play_Mus_System_System_Lobby_KizunaV3_OneShot"
+      ]
+    },
+    "Music_System_System_Lobby_Mista_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Lobby_Mista_OneShot.Play_Mus_System_System_Lobby_Mista_OneShot"
+      ]
+    },
+    "Music_System_System_Lobby_Moliere_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Lobby_Moliere_OneShot.Play_Mus_System_System_Lobby_Moliere_OneShot"
+      ]
+    },
+    "Music_System_System_Login_BPM160_250630_OneShot": {
+      "Group": "System",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_System_System_Login_BPM160_250630_OneShot.Play_Mus_System_System_Login_BPM160_250630_OneShot"
+      ]
+    }
+  }
+}

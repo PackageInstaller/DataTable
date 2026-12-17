@@ -1,0 +1,12 @@
+{
+  "/Script/MessageTags.MessageTagsSettings": {
+    "ImportTagsFromConfig": "True",
+    "WarnOnInvalidTags": "True",
+    "ClearInvalidTags": "False",
+    "FastReplication": "False",
+    "InvalidTagCharacters": "\"\\\"\\',\"",
+    "NumBitsForContainerSize": "6",
+    "NetIndexFirstBitSegment": "16",
+    "+MessageTagList": "(Tag=\"Skill.Shikibu.PoetryCard\",DevComment=\"选择的诗卡ID\",Parameters=((Name=\"Index\",Type=\"int32\")),ResponseTypes=)"
+  }
+}

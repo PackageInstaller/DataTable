@@ -1,0 +1,1026 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1173616757",
+        "@GUID": "{B9717B19-4A08-4408-ADC0-421CC08EB57E}",
+        "@Language": "SFX",
+        "@Hash": "4124778999",
+        "ObjectPath": "\\SoundBanks\\SFX_Drama\\SFX_Drama_Hakurei_HighLight",
+        "ShortName": "SFX_Drama_Hakurei_HighLight",
+        "Path": "SFX_Drama_Hakurei_HighLight.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "599931314",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_000_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_000_Foley",
+              "@GUID": "{96E0C9D2-5EDB-47BC-A6D5-75CFD0AB465A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.754875",
+              "@DurationMax": "6.754875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "530283799",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_000_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_000_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3260299956",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_1283_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_1283_Foley",
+              "@GUID": "{7F426073-3FDD-40CB-BF7D-13E16B346BF2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.095854",
+              "@DurationMax": "2.095854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "882108664",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_1283_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_1283_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3307995028",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_1571_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_1571_Foley",
+              "@GUID": "{21568503-E9E5-482C-AD8C-D1EAEEE2D99E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.795917",
+              "@DurationMax": "1.795917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "521516524",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_1571_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_1571_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3911060656",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_2149_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_2149_Foley",
+              "@GUID": "{C013FF26-0D84-496E-A770-0177A013E1D5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.281333",
+              "@DurationMax": "2.281333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "405432743",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_2149_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_2149_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "872152273",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_2571_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_2571_Foley",
+              "@GUID": "{4DAC01DB-610E-477E-B260-4BB1DA975F7C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.239375",
+              "@DurationMax": "1.239375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "23413130",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_2571_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_2571_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1402101561",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_2966_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_2966_Foley",
+              "@GUID": "{DB7E20FC-E000-48BD-B7ED-8C84E82898D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.180104",
+              "@DurationMax": "10.180104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "874002334",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_2966_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_2966_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "659678732",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_4420_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_4420_Foley",
+              "@GUID": "{919452DF-FAE8-46FD-B8BF-0937B8200B40}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.659187",
+              "@DurationMax": "5.659187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "33926450",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_4420_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_4420_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "350084490",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_5010_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_5010_Foley",
+              "@GUID": "{2D96EC30-6D70-4131-8AB6-F29E7F678186}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.333479",
+              "@DurationMax": "7.333479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "561379132",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_5010_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_5010_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1812207861",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_5963_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_5963_Foley",
+              "@GUID": "{953135D6-190B-4977-96BC-8026E2A53738}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.964271",
+              "@DurationMax": "5.964271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "937444498",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_5963_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_5963_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2341093186",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_6815_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_6815_Foley",
+              "@GUID": "{30BA3535-51FD-4C33-AF23-500F4762DC1A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.313021",
+              "@DurationMax": "4.313021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "654430656",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_6815_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_6815_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1907062632",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_688_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_688_Foley",
+              "@GUID": "{A44074F9-64A4-487A-87D3-F95C249994ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.845313",
+              "@DurationMax": "5.845313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "78381279",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_688_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_688_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2675892692",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_7317_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_7317_Foley",
+              "@GUID": "{C11FB9AE-80CD-43F2-8187-5C3137BFC189}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.529875",
+              "@DurationMax": "1.529875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "540415519",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_7317_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_7317_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "997828964",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_7317_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_7317_SFX",
+              "@GUID": "{F2D783D9-9507-4DFB-AA63-878FA2BD9044}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.710021",
+              "@DurationMax": "5.710021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "663593214",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_7317_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_7317_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3199704590",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_02_ending04_AMB",
+              "@GUID": "{58B46FEE-820A-41D9-A1F2-0576F2F4F3A8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "79.507065",
+              "@DurationMax": "79.507065",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "445981737",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_02_ending04_AMB_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4097743357",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0203_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0203_Foley",
+              "@GUID": "{CCE9B10A-028C-4793-B59E-88A11EEEB297}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.076062",
+              "@DurationMax": "2.076062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "41596169",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0203_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0203_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3606001540",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0426_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0426_Foley",
+              "@GUID": "{0D02D848-BA65-4A5D-B501-12C909E29AF0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.6985",
+              "@DurationMax": "2.6985",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "568513989",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0426_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0426_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "579318865",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0913_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0913_Foley",
+              "@GUID": "{2966DD60-5C9F-4FF7-91D1-1B2C294F9B7C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.110333",
+              "@DurationMax": "3.110333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "463664636",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0913_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_0913_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3630718739",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_1228_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_1228_Foley",
+              "@GUID": "{59AC0A50-FBBB-44BD-B5FA-F93EA0751EAA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.293125",
+              "@DurationMax": "5.293125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "28822623",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_1228_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_1228_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2306640018",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_1827_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_1827_Foley",
+              "@GUID": "{DB154B6E-FBD3-4106-88FB-C3F8BB41B71A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.156",
+              "@DurationMax": "4.156",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "493744323",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_1827_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_1827_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2152229503",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2218_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2218_Foley",
+              "@GUID": "{45A78CE7-444C-4CFB-8B3C-3D4A452A431A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.923917",
+              "@DurationMax": "1.923917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "575506843",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2218_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2218_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2313155832",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2709_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2709_Foley",
+              "@GUID": "{56D62621-D2B9-41EF-8E87-AC7CC6445C6D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.697854",
+              "@DurationMax": "0.697854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "193032477",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2709_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2709_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "453585825",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2919_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2919_Foley",
+              "@GUID": "{4BEDC739-2A54-48CE-BB10-A121C58FC3FE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.762542",
+              "@DurationMax": "0.762542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "337942628",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2919_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_2919_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1921402568",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3218_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3218_Foley",
+              "@GUID": "{FB4C7D08-48A2-476A-AD90-46BEB5FCD4F3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.598583",
+              "@DurationMax": "2.598583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "247755773",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3218_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3218_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4158100521",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3512_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3512_Foley",
+              "@GUID": "{357B4001-8558-40E5-AE9D-3036773BC3DF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.468083",
+              "@DurationMax": "3.468083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "225703357",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3512_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3512_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1085347396",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3827_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3827_Foley",
+              "@GUID": "{B0689E6A-2071-493F-87B0-E0392D8C9498}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.021375",
+              "@DurationMax": "2.021375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "30166510",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3827_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_3827_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2063111416",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_4206_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_4206_Foley",
+              "@GUID": "{80840563-613F-443A-A9DF-85A30F90D67C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.746542",
+              "@DurationMax": "1.746542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "534815043",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_4206_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_4206_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1170657376",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_4703_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_4703_Foley",
+              "@GUID": "{6F28909A-2E07-4174-972F-EE5E037DC759}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.906625",
+              "@DurationMax": "1.906625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "543473818",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_4703_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_4703_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "497063456",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Opera",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Opera",
+              "@GUID": "{A8F97F3C-20E3-4CAA-9896-9297BA7DAE47}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "50.909668",
+              "@DurationMax": "50.909668",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "148337704",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Opera.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Opera_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3993886965",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Rain",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Rain",
+              "@GUID": "{B5525264-06B0-4DDC-8F31-4808316B2C0F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "50.909668",
+              "@DurationMax": "50.909668",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "138430307",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Rain.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Rain_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1562380139",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Umbrella",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Umbrella",
+              "@GUID": "{0A527366-62E5-425D-88DA-CFB885A12D87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "50.909668",
+              "@DurationMax": "50.909668",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1023749964",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Umbrella.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117212_AMB_Umbrella_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "362528781",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_041_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_041_Foley",
+              "@GUID": "{C9BE145E-A9E8-4036-B950-1D9829879C82}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.427646",
+              "@DurationMax": "4.427646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "168632433",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_041_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_041_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1667290181",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_1284_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_1284_Foley",
+              "@GUID": "{5951287A-2021-444C-B572-CEF4CDFE580A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.357021",
+              "@DurationMax": "4.357021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "237346417",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_1284_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_1284_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "542487247",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_1901_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_1901_Foley",
+              "@GUID": "{C59B151D-7292-4779-8985-ED9E437E01FD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.942312",
+              "@DurationMax": "2.942312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "844278949",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_1901_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_1901_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2728143562",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_2570_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_2570_Foley",
+              "@GUID": "{42C6A5B7-4478-4662-BA7B-01A44F1A14C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.598583",
+              "@DurationMax": "2.598583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "406864221",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_2570_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_2570_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1657325942",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_2835_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_2835_Foley",
+              "@GUID": "{3BC836A9-D4F4-402F-A9F5-617B021D26AA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.364792",
+              "@DurationMax": "6.364792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1053934213",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_2835_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_2835_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "881297762",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_3663_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_3663_Foley",
+              "@GUID": "{346A1486-13CB-41B5-8A0C-4E5CC1A3264D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.232604",
+              "@DurationMax": "2.232604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "837028921",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_3663_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_3663_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "275704641",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_3909_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_3909_Foley",
+              "@GUID": "{B232B513-2C00-464C-B973-338E765F9F83}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.465917",
+              "@DurationMax": "1.465917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "206887423",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_3909_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_3909_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3568279954",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4110_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4110_Foley",
+              "@GUID": "{4648A3D9-3E1D-4D1C-A912-905E22D93653}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.525875",
+              "@DurationMax": "1.525875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "671705890",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4110_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4110_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4155592850",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4110_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4110_SFX",
+              "@GUID": "{0DA427D6-29B2-4454-9595-FFCCFD36E720}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.621917",
+              "@DurationMax": "1.621917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "591773688",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4110_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4110_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2135902218",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4257_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4257_Foley",
+              "@GUID": "{6078295D-551F-4FA8-99E8-AAD9C28349C2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.828042",
+              "@DurationMax": "1.828042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "282689886",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4257_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4257_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2596400327",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4454_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4454_Foley",
+              "@GUID": "{6A1CAD06-5FE1-4976-98E0-06A505FAE625}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.938479",
+              "@DurationMax": "1.938479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "209611610",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4454_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4454_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3959198471",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4771_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4771_Foley",
+              "@GUID": "{068A5AD3-A355-4EC3-A1BD-8EAC720F76A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.234542",
+              "@DurationMax": "3.234542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "491660533",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4771_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_4771_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "625370337",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5143_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5143_Foley",
+              "@GUID": "{43A964D3-2C98-4551-8BCE-3F171FE9B5BB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.355313",
+              "@DurationMax": "3.355313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "13335158",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5143_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5143_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "380268634",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5500_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5500_Foley",
+              "@GUID": "{267A82E3-AC65-4860-8771-24797C671626}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.703146",
+              "@DurationMax": "3.703146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "359841316",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5500_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5500_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3310136001",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5910_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5910_Foley",
+              "@GUID": "{98140DEF-2FA2-4556-8B19-D8ABBCCB061C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.465896",
+              "@DurationMax": "1.465896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "406381640",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5910_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_5910_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "190554156",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_6288_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_6288_Foley",
+              "@GUID": "{1127B0C2-23CB-48C8-86B8-DE01FB985F9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.318333",
+              "@DurationMax": "7.318333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "514679806",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_6288_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_6288_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4143488892",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_691_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_691_Foley",
+              "@GUID": "{6D53DFE7-1F3A-4DB6-A0E0-3CBD3F59A9E4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.884396",
+              "@DurationMax": "5.884396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1016876483",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_691_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_691_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3314336174",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_7058_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117223_7058_Foley",
+              "@GUID": "{866B8B96-0858-4846-8F9A-C9B3FFB6A5B8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.56625",
+              "@DurationMax": "3.56625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "376951092",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_7058_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117223_7058_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2004892940",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_1470_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_1470_Foley",
+              "@GUID": "{D1438554-286F-4459-814E-7B4AFAAE3D5F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.236167",
+              "@DurationMax": "1.236167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "386497253",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_1470_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_1470_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "554853263",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_1918_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_1918_Foley",
+              "@GUID": "{256646B6-1927-459B-BBE2-B43C128C42F5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.341084",
+              "@DurationMax": "6.341084",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "36997245",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_1918_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_1918_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1518927588",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_2628_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_2628_Foley",
+              "@GUID": "{A7D8452E-7615-42A0-A355-09DE7BE717ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.061021",
+              "@DurationMax": "2.061021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1036402745",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_2628_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_2628_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3859679937",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_3037_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_3037_Foley",
+              "@GUID": "{3208D376-3440-4254-AE87-C7020E5A8AEF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.252958",
+              "@DurationMax": "1.252958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "981136751",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_3037_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_3037_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "863162810",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_3971_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_3971_Foley",
+              "@GUID": "{73A9A1AA-9531-4202-AE3D-458D57B111F4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.673167",
+              "@DurationMax": "2.673167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "841090616",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_3971_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_3971_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1084307235",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_4445_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_4445_Foley",
+              "@GUID": "{0B647BB5-7472-4996-A98A-97DE383FBB9C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.520271",
+              "@DurationMax": "1.520271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "776942679",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_4445_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_4445_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3326794302",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_4794_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_4794_Foley",
+              "@GUID": "{4D59267B-0A10-4BC2-8DCE-5FD0279DC571}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.927354",
+              "@DurationMax": "1.927354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "320109715",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_4794_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_4794_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1176192143",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_5055_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_5055_Foley",
+              "@GUID": "{7DCB70B5-96B4-43AD-8539-9BF9F2B91BC5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.823854",
+              "@DurationMax": "2.823854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "202074964",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_5055_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_5055_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3206754028",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_5452_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_5452_Foley",
+              "@GUID": "{7CE4E094-2B51-4F58-8F7B-EC78DB9E03AC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.452792",
+              "@DurationMax": "3.452792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "765526049",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_5452_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_5452_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1585438327",
+              "@Name": "Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_834_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Play_SFX_Drama_DLG_Hakurei_HL_Mood_02117333_834_Foley",
+              "@GUID": "{4DD19E32-DD31-48F8-A37A-BC8914EC02DE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.288042",
+              "@DurationMax": "6.288042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "249553151",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_834_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Hakurei_HighLight\\SFX_Drama_DLG_Hakurei_HL_Mood_02117333_834_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2973927556",
+              "@Name": "Stop_SFX_Drama_DLG_Hakurei_HL_02_ending04_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Hakurei_HighLight\\Stop_SFX_Drama_DLG_Hakurei_HL_02_ending04_AMB",
+              "@GUID": "{2ED3E9FA-3153-44D7-918F-70F17EAF559C}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

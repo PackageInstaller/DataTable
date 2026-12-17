@@ -1,0 +1,437 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1492771232",
+        "@GUID": "{11217A82-051E-4D8C-92E3-DD1F89106536}",
+        "@Language": "SFX",
+        "@Hash": "289677275",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\BNK_VO_Tutorial_CityWalk",
+        "ShortName": "BNK_VO_Tutorial_CityWalk",
+        "Path": "BNK_VO_Tutorial_CityWalk.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1616661036",
+              "@Name": "Play_VO_Tutorial_CityWalk_001_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_001_Nana",
+              "@GUID": "{B9754053-59ED-449C-B4A2-4860E923A805}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3123105217",
+              "@Name": "Play_VO_Tutorial_CityWalk_002_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_002_Nana",
+              "@GUID": "{DE856EAD-E8B0-4E19-BD8C-DE84E31C2999}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1408488038",
+              "@Name": "Play_VO_Tutorial_CityWalk_003_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_003_Nana",
+              "@GUID": "{4942F03B-8B23-48EA-ACF1-66BB04316175}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2108385651",
+              "@Name": "Play_VO_Tutorial_CityWalk_004_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_004_Nana",
+              "@GUID": "{A0BE1DDB-D702-4555-8A96-167DD4A37A51}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2090396184",
+              "@Name": "Play_VO_Tutorial_CityWalk_005_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_005_Nana",
+              "@GUID": "{EC90D7C0-7EA1-4FD5-A933-39213F8DA792}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3805405197",
+              "@Name": "Play_VO_Tutorial_CityWalk_006_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_006_Nana",
+              "@GUID": "{6E5EFB23-7453-4AD5-BB36-BE2E288D41AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4253450162",
+              "@Name": "Play_VO_Tutorial_CityWalk_007_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_007_Nana",
+              "@GUID": "{7D295977-B848-42BD-8C52-1C548771A00F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4063315951",
+              "@Name": "Play_VO_Tutorial_CityWalk_008_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_008_Nana",
+              "@GUID": "{BB79A741-ED79-4781-8594-B92BC34E6B33}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2847665140",
+              "@Name": "Play_VO_Tutorial_CityWalk_009_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_009_Nana",
+              "@GUID": "{9EE8B718-CD7D-49D2-949F-A2925AB0C83D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1260739158",
+              "@Name": "Play_VO_Tutorial_CityWalk_010_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_010_Nana",
+              "@GUID": "{6563BFE3-27D6-42E9-B0D8-3953559FA245}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3044404657",
+              "@Name": "Play_VO_Tutorial_CityWalk_011_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_011_Nana",
+              "@GUID": "{20E424B1-E2A2-438E-A720-C2B3FB846DF7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1792694748",
+              "@Name": "Play_VO_Tutorial_CityWalk_012_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_012_Nana",
+              "@GUID": "{6B5B2E99-1090-4E53-9A33-494209F03081}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2341658391",
+              "@Name": "Play_VO_Tutorial_CityWalk_013_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_013_Nana",
+              "@GUID": "{AD3EC739-B78F-4E9C-9FBD-813B0E7FAC20}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "622113122",
+              "@Name": "Play_VO_Tutorial_CityWalk_014_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_014_Nana",
+              "@GUID": "{A61EA60E-47E5-400A-954C-586C4EA35D77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "231896829",
+              "@Name": "Play_VO_Tutorial_CityWalk_015_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_015_Nana",
+              "@GUID": "{F5A90DC7-9B04-4D23-B5F9-4AA262219C39}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3795682696",
+              "@Name": "Play_VO_Tutorial_CityWalk_016_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_016_Nana",
+              "@GUID": "{91123931-07C4-4B7F-AA8E-2BDB36C3B5BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3023958563",
+              "@Name": "Play_VO_Tutorial_CityWalk_017_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_017_Nana",
+              "@GUID": "{0A88B5E6-A434-4289-95FF-C03865D70063}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4144993150",
+              "@Name": "Play_VO_Tutorial_CityWalk_018_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_018_Nana",
+              "@GUID": "{0A351AC8-3137-472D-9195-09A2A28B1E39}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3414742297",
+              "@Name": "Play_VO_Tutorial_CityWalk_019_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_019_Nana",
+              "@GUID": "{49F9E572-4F18-4968-87D0-8FB1877E2787}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3165251253",
+              "@Name": "Play_VO_Tutorial_CityWalk_020_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_020_Nana",
+              "@GUID": "{90AF4747-B074-427A-B1E9-2965AC55F671}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1295361402",
+              "@Name": "Play_VO_Tutorial_CityWalk_021_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_021_Nana",
+              "@GUID": "{D1E120DB-F1F3-48DC-BF8D-1DA44F1C9D86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "631031963",
+              "@Name": "Play_VO_Tutorial_CityWalk_022_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_022_Nana",
+              "@GUID": "{81FD075E-B13E-49DB-BF6B-E1D4D60978B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4097765856",
+              "@Name": "Play_VO_Tutorial_CityWalk_023_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_023_Nana",
+              "@GUID": "{1A50AFFE-08D4-401B-B3FD-51E42E520103}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3717652873",
+              "@Name": "Play_VO_Tutorial_CityWalk_024_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_024_Nana",
+              "@GUID": "{462DCE26-0348-4486-ADE2-5D28B5BCFB87}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4124121134",
+              "@Name": "Play_VO_Tutorial_CityWalk_025_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_025_Nana",
+              "@GUID": "{032FC4A6-5E93-4830-B019-113E8F3DBA79}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "325703311",
+              "@Name": "Play_VO_Tutorial_CityWalk_026_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_026_Nana",
+              "@GUID": "{8EAFF65B-CE74-48C1-A96C-454BEC336311}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3363546260",
+              "@Name": "Play_VO_Tutorial_CityWalk_027_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_027_Nana",
+              "@GUID": "{C4FE3C1B-7A88-4953-88FD-FE863E3E60D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "67792813",
+              "@Name": "Play_VO_Tutorial_CityWalk_028_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_028_Nana",
+              "@GUID": "{F63119E7-B600-486D-9C23-AE77B55088C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "474364242",
+              "@Name": "Play_VO_Tutorial_CityWalk_029_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_029_Nana",
+              "@GUID": "{D017FFBE-58F4-43DF-99E3-2565E2126371}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4037515076",
+              "@Name": "Play_VO_Tutorial_CityWalk_030_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_030_Nana",
+              "@GUID": "{EF58D4C8-E55F-49A0-AC6A-31C7492B3FA8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1612437695",
+              "@Name": "Play_VO_Tutorial_CityWalk_031_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_CityWalk\\Play_VO_Tutorial_CityWalk_031_Nana",
+              "@GUID": "{C27BAEFD-09AA-4D9A-A3D7-201F107761E1}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1048644741",
+              "@Name": "VO_Tutorial_CityWalk_001_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_001_Nana\\VO_Tutorial_CityWalk_001_Nana",
+              "@GUID": "{9BC8A4F3-8988-4F04-9180-4F1E8C2E020B}"
+            },
+            {
+              "@Id": "2018302832",
+              "@Name": "VO_Tutorial_CityWalk_002_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_002_Nana\\VO_Tutorial_CityWalk_002_Nana",
+              "@GUID": "{5F014930-B824-4B7F-A240-1230035409FD}"
+            },
+            {
+              "@Id": "4211872107",
+              "@Name": "VO_Tutorial_CityWalk_003_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_003_Nana\\VO_Tutorial_CityWalk_003_Nana",
+              "@GUID": "{254748B7-BC62-4C05-AC5E-61880775F79C}"
+            },
+            {
+              "@Id": "3409993790",
+              "@Name": "VO_Tutorial_CityWalk_004_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_004_Nana\\VO_Tutorial_CityWalk_004_Nana",
+              "@GUID": "{36800873-4A02-4C18-8CAB-B295A4F83CAA}"
+            },
+            {
+              "@Id": "3380600281",
+              "@Name": "VO_Tutorial_CityWalk_005_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_005_Nana\\VO_Tutorial_CityWalk_005_Nana",
+              "@GUID": "{AC8E7F5F-0162-4B80-A682-4B9C9A3C9296}"
+            },
+            {
+              "@Id": "1671397476",
+              "@Name": "VO_Tutorial_CityWalk_006_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_006_Nana\\VO_Tutorial_CityWalk_006_Nana",
+              "@GUID": "{407BD084-AAF0-4072-87BB-EF897345404D}"
+            },
+            {
+              "@Id": "3487995231",
+              "@Name": "VO_Tutorial_CityWalk_007_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_007_Nana\\VO_Tutorial_CityWalk_007_Nana",
+              "@GUID": "{A9EAEBF5-4927-41AC-A050-AFD3ACA18770}"
+            },
+            {
+              "@Id": "3757623586",
+              "@Name": "VO_Tutorial_CityWalk_008_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_008_Nana\\VO_Tutorial_CityWalk_008_Nana",
+              "@GUID": "{E6EA0729-D323-4FB6-B2E8-489166AD5646}"
+            },
+            {
+              "@Id": "3367407293",
+              "@Name": "VO_Tutorial_CityWalk_009_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_009_Nana\\VO_Tutorial_CityWalk_009_Nana",
+              "@GUID": "{76461783-C29F-486A-B23C-12D6135D6A14}"
+            },
+            {
+              "@Id": "4004810555",
+              "@Name": "VO_Tutorial_CityWalk_010_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_010_Nana\\VO_Tutorial_CityWalk_010_Nana",
+              "@GUID": "{27C245D0-6533-489A-AF9C-ADC8E3653C80}"
+            },
+            {
+              "@Id": "3123284736",
+              "@Name": "VO_Tutorial_CityWalk_011_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_011_Nana\\VO_Tutorial_CityWalk_011_Nana",
+              "@GUID": "{313E3336-D02B-4772-B167-C1C4F04A0373}"
+            },
+            {
+              "@Id": "2190770389",
+              "@Name": "VO_Tutorial_CityWalk_012_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_012_Nana\\VO_Tutorial_CityWalk_012_Nana",
+              "@GUID": "{5383D862-4A0C-4BE6-B8F1-261B3BE4295B}"
+            },
+            {
+              "@Id": "4244682266",
+              "@Name": "VO_Tutorial_CityWalk_013_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_013_Nana\\VO_Tutorial_CityWalk_013_Nana",
+              "@GUID": "{0868015E-F6C9-44CC-AD95-A5A7C86A46CC}"
+            },
+            {
+              "@Id": "2903859119",
+              "@Name": "VO_Tutorial_CityWalk_014_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_014_Nana\\VO_Tutorial_CityWalk_014_Nana",
+              "@GUID": "{6847CBF7-7EC5-4774-8346-4E8B31D43090}"
+            },
+            {
+              "@Id": "1646734772",
+              "@Name": "VO_Tutorial_CityWalk_015_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_015_Nana\\VO_Tutorial_CityWalk_015_Nana",
+              "@GUID": "{A58C8DEF-3F79-46A6-B127-9AF42B71DAD5}"
+            },
+            {
+              "@Id": "2796361001",
+              "@Name": "VO_Tutorial_CityWalk_016_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_016_Nana\\VO_Tutorial_CityWalk_016_Nana",
+              "@GUID": "{C7B50994-2527-4B36-8C15-380783C47028}"
+            },
+            {
+              "@Id": "2778474958",
+              "@Name": "VO_Tutorial_CityWalk_017_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_017_Nana\\VO_Tutorial_CityWalk_017_Nana",
+              "@GUID": "{1AA0BDF4-C828-482B-AF73-FB1DE7B9F450}"
+            },
+            {
+              "@Id": "907352115",
+              "@Name": "VO_Tutorial_CityWalk_018_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_018_Nana\\VO_Tutorial_CityWalk_018_Nana",
+              "@GUID": "{0C89E01E-AFFD-4218-8C0E-9C6A7AE126B4}"
+            },
+            {
+              "@Id": "1355397080",
+              "@Name": "VO_Tutorial_CityWalk_019_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_019_Nana\\VO_Tutorial_CityWalk_019_Nana",
+              "@GUID": "{395BA00C-55ED-4230-9A45-8265C788D169}"
+            },
+            {
+              "@Id": "1016813720",
+              "@Name": "VO_Tutorial_CityWalk_020_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_020_Nana\\VO_Tutorial_CityWalk_020_Nana",
+              "@GUID": "{69A89700-A36A-4BD0-8A4D-D1F942540CED}"
+            },
+            {
+              "@Id": "1034803187",
+              "@Name": "VO_Tutorial_CityWalk_021_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_021_Nana\\VO_Tutorial_CityWalk_021_Nana",
+              "@GUID": "{BEDE5DCD-A87D-4CB8-8B14-5F08A9DAC6F7}"
+            },
+            {
+              "@Id": "3179867698",
+              "@Name": "VO_Tutorial_CityWalk_022_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_022_Nana\\VO_Tutorial_CityWalk_022_Nana",
+              "@GUID": "{A9E2C8A6-ABDA-4C11-8071-04FD610267EF}"
+            },
+            {
+              "@Id": "2731822733",
+              "@Name": "VO_Tutorial_CityWalk_023_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_023_Nana\\VO_Tutorial_CityWalk_023_Nana",
+              "@GUID": "{933716B5-EC8B-4B0C-B019-450C1399420E}"
+            },
+            {
+              "@Id": "543078572",
+              "@Name": "VO_Tutorial_CityWalk_024_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_024_Nana\\VO_Tutorial_CityWalk_024_Nana",
+              "@GUID": "{86585BAC-EC8C-4CCE-A4EF-67B7D7EB4D92}"
+            },
+            {
+              "@Id": "3853117287",
+              "@Name": "VO_Tutorial_CityWalk_025_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_025_Nana\\VO_Tutorial_CityWalk_025_Nana",
+              "@GUID": "{9E765DE4-2EE0-4AE1-888B-BB0ED00396BB}"
+            },
+            {
+              "@Id": "334905574",
+              "@Name": "VO_Tutorial_CityWalk_026_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_026_Nana\\VO_Tutorial_CityWalk_026_Nana",
+              "@GUID": "{3FB24256-7A49-415F-80AA-30A1697F557B}"
+            },
+            {
+              "@Id": "2049522753",
+              "@Name": "VO_Tutorial_CityWalk_027_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_027_Nana\\VO_Tutorial_CityWalk_027_Nana",
+              "@GUID": "{029AB105-D40A-4688-8A15-CD32169C48A2}"
+            },
+            {
+              "@Id": "2466828480",
+              "@Name": "VO_Tutorial_CityWalk_028_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_028_Nana\\VO_Tutorial_CityWalk_028_Nana",
+              "@GUID": "{B984E31D-D932-411B-A8B8-BC721EBC789B}"
+            },
+            {
+              "@Id": "3707700987",
+              "@Name": "VO_Tutorial_CityWalk_029_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_029_Nana\\VO_Tutorial_CityWalk_029_Nana",
+              "@GUID": "{7C523F6E-99C2-48A4-B77C-BB443825551E}"
+            },
+            {
+              "@Id": "3683407689",
+              "@Name": "VO_Tutorial_CityWalk_030_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_030_Nana\\VO_Tutorial_CityWalk_030_Nana",
+              "@GUID": "{ECA827F9-7181-4806-8EFD-1A67DD79F469}"
+            },
+            {
+              "@Id": "4131452654",
+              "@Name": "VO_Tutorial_CityWalk_031_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk\\VO_Tutorial_CityWalk_031_Nana\\VO_Tutorial_CityWalk_031_Nana",
+              "@GUID": "{3DDBA8C8-D415-42BD-B7C8-A13BB5658A85}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

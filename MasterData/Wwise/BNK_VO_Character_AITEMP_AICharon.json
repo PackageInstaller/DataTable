@@ -1,0 +1,86 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3850356545",
+        "@GUID": "{0511F41B-9E2A-4EB9-B8B3-0859D289394B}",
+        "@Language": "SFX",
+        "@Hash": "1907774799",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AICharon\\BNK_VO_Character_AITEMP_AICharon",
+        "ShortName": "BNK_VO_Character_AITEMP_AICharon",
+        "Path": "BNK_VO_Character_AITEMP_AICharon.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1239981709",
+              "@Name": "Play_VO_Character_AITEMP_AICharon_MainStory_2012020",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AICharon\\Play_VO_Character_AITEMP_AICharon_MainStory_2012020",
+              "@GUID": "{13DDCA10-3E9C-4E00-9560-F05717F9F932}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1239981704",
+              "@Name": "Play_VO_Character_AITEMP_AICharon_MainStory_2012025",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AICharon\\Play_VO_Character_AITEMP_AICharon_MainStory_2012025",
+              "@GUID": "{4FA6C558-9886-4ECA-AA9E-2D8C748E2858}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1139316092",
+              "@Name": "Play_VO_Character_AITEMP_AICharon_MainStory_2012047",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AICharon\\Play_VO_Character_AITEMP_AICharon_MainStory_2012047",
+              "@GUID": "{BA772E97-EE1B-436A-8B1B-FBE0115F0AC9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1139316083",
+              "@Name": "Play_VO_Character_AITEMP_AICharon_MainStory_2012048",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AICharon\\Play_VO_Character_AITEMP_AICharon_MainStory_2012048",
+              "@GUID": "{34E3D5E1-B426-413E-A884-20990A11C73D}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1479542126",
+              "@Name": "VO_Character_AITEMP_AICharon_MainStory_2012020",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AICharon\\VO_Character_AITEMP_AICharon\\VO_Character_AITEMP_AICharon_MainStory_2012020\\VO_Character_AITEMP_AICharon_MainStory_2012020",
+              "@GUID": "{EB92DDD4-D5EB-4082-91D7-963B2BFA96C3}"
+            },
+            {
+              "@Id": "1479542123",
+              "@Name": "VO_Character_AITEMP_AICharon_MainStory_2012025",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AICharon\\VO_Character_AITEMP_AICharon\\VO_Character_AITEMP_AICharon_MainStory_2012025\\VO_Character_AITEMP_AICharon_MainStory_2012025",
+              "@GUID": "{155ACD23-5A54-4B23-AEF5-B830160556FE}"
+            },
+            {
+              "@Id": "1513097395",
+              "@Name": "VO_Character_AITEMP_AICharon_MainStory_2012047",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AICharon\\VO_Character_AITEMP_AICharon\\VO_Character_AITEMP_AICharon_MainStory_2012047\\VO_Character_AITEMP_AICharon_MainStory_2012047",
+              "@GUID": "{DAD7A209-5EF3-475C-BE7A-DFD7FF059EAC}"
+            },
+            {
+              "@Id": "1513097404",
+              "@Name": "VO_Character_AITEMP_AICharon_MainStory_2012048",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AICharon\\VO_Character_AITEMP_AICharon\\VO_Character_AITEMP_AICharon_MainStory_2012048\\VO_Character_AITEMP_AICharon_MainStory_2012048",
+              "@GUID": "{C58DEA95-E2C4-4832-AB62-76697ECDC03A}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

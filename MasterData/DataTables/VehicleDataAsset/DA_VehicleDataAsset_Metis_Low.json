@@ -1,0 +1,136 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Metis_Low.BP_Vehicle_Metis_Low_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Metis_Low_Display.BP_Vehichle_Metis_Low_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T22/Model/SK_T22_Ctrl.SK_T22_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T22/Model/SK_T22_Classic.SK_T22_Classic",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T22/Model/MI_Classic_T22_Tyre.MI_Classic_T22_Tyre",
+        "/Game/SMG/Art/Vehicle/T0X/T22/Model/MI_T22_Tr.MI_T22_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/T22/Model/MI_T22_Classic_Main_02.MI_T22_Classic_Main_02",
+        "/Game/SMG/Art/Vehicle/T0X/T22/Model/MI_T22_Classic_Main_01.MI_T22_Classic_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/T22/Model/MI_T22_Tr_02.MI_T22_Tr_02"
+      ],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Classic.AM_Metis_Lobby_Motorshow_Classic"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Metis/Animation/Lobby/AM_Metis_Lobby_Motorshow_Classic.AM_Metis_Lobby_Motorshow_Classic"
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Common.SFX_System_Character_Common"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -20.0,
+    10.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Metis_Low.T_Dynamic_Motor_Metis_Low",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Metis_Low.T_Dynamic_GachaMotor_S_Metis_Low"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        5.0,
+        0.0,
+        14.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -30.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      70.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -10.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Metis_AllAttack_VFX.LS_Metis_AllAttack_VFX"
+}

@@ -1,0 +1,80 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2238636898",
+        "@GUID": "{71C436A1-6C33-4195-9CDF-61EDCBCE3C3C}",
+        "@Language": "Japanese",
+        "@Hash": "2805599413",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Akiko_ASMR",
+        "ShortName": "SFX_System_Character_Akiko_ASMR",
+        "Path": "Japanese\\SFX_System_Character_Akiko_ASMR.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2187219971",
+              "@Name": "Play_SFX_System_Akiko_ASMR",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_ASMR\\Play_SFX_System_Akiko_ASMR",
+              "@GUID": "{15B3B1F8-0745-4045-A87E-9000CCBF4BF4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "726.872253",
+              "@DurationMax": "726.872253",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "13042924",
+                  "@Language": "Japanese",
+                  "ShortName": "SFX_System_Akiko_ASMR.wav",
+                  "Path": "Voices\\Japanese\\SFX_System_Akiko_ASMR_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3403296112",
+              "@Name": "Play_SFX_System_Akiko_ASMR_Loop",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Akiko_ASMR\\Play_SFX_System_Akiko_ASMR_Loop",
+              "@GUID": "{D40E07EF-8EE2-431B-A234-9C68CBB7BB4A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "60.",
+              "@DurationMax": "60.",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "1040457936",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Akiko_ASMR_Loop.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Akiko_ASMR_Loop_3DEC425A.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

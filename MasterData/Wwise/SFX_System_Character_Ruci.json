@@ -1,0 +1,715 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1152972270",
+        "@GUID": "{45AE7EB2-91F1-4873-AD16-5F03B811020B}",
+        "@Language": "SFX",
+        "@Hash": "3761062623",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Ruci",
+        "ShortName": "SFX_System_Character_Ruci",
+        "Path": "SFX_System_Character_Ruci.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3050945240",
+              "@Name": "New_Event",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\New_Event",
+              "@GUID": "{8050D832-A49B-4830-8BF5-BE00512900F5}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "4226992852",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp",
+              "@GUID": "{CADF275D-FD17-4D8C-B18F-01952A7128B5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.777563",
+              "@DurationMax": "5.777563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "643027530",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "909144518",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp_Inter01",
+              "@GUID": "{525F90B4-9C01-45BF-85CA-DA2DE117CEA4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.543833",
+              "@DurationMax": "5.543833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "601809349",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "909144517",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp_Inter02",
+              "@GUID": "{26D989AD-F2FA-4A36-9F11-1347BCACF13A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.783562",
+              "@DurationMax": "3.783562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "444674198",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1958409792",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp_Inter03_001",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp_Inter03_001",
+              "@GUID": "{00BD739B-CA0D-49C5-B95E-E0FD534F5297}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.190542",
+              "@DurationMax": "4.190542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "231259367",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter03_001.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter03_001_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1958409795",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp_Inter03_002",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp_Inter03_002",
+              "@GUID": "{BFA5E4DB-1CAF-42E1-AAD2-5C3F17234FD9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.816479",
+              "@DurationMax": "1.816479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "523238001",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter03_002.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter03_002_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "490306458",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp_Inter03_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp_Inter03_End",
+              "@GUID": "{A4CADD38-DEA4-4550-B8CA-1F808A62B052}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.352313",
+              "@DurationMax": "5.352313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "762511221",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter03_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter03_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "797164494",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp_Inter04_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp_Inter04_Start",
+              "@GUID": "{72B86494-40C7-4CBC-A45C-85BF77A61131}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.053041",
+              "@DurationMax": "6.053041",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "877869455",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter04_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Inter04_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "657330127",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp_Rand01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp_Rand01",
+              "@GUID": "{E05C929D-24FE-485B-9C45-8DC38BFC3E91}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.819042",
+              "@DurationMax": "3.819042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "122593553",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Rand01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Rand01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "657330124",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Comp_Rand02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Comp_Rand02",
+              "@GUID": "{1E46EAE6-D5EE-4461-A819-86E8F6D4DBD7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.5865",
+              "@DurationMax": "4.5865",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "371902773",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Rand02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Comp_Rand02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "344295652",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Inter01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Inter01",
+              "@GUID": "{F0FB7BCE-7CC7-4A36-B3CF-8B8DC3A2AD94}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.81775",
+              "@DurationMax": "5.81775",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1027115882",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Inter01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Inter01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "344295655",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Inter02",
+              "@GUID": "{4F913600-04A0-46DF-920D-6C48D9B2A1FC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.139709",
+              "@DurationMax": "4.139709",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "355495569",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Inter02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Inter02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "344295649",
+              "@Name": "Play_SFX_System_Character_Ruci_Lobby_Inter04",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Character_Ruci_Lobby_Inter04",
+              "@GUID": "{953F1D50-25EC-4495-B4EC-42441D4E266E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.338042",
+              "@DurationMax": "4.338042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "254193242",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Inter04.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci_Lobby_Inter04_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2090909429",
+              "@Name": "Play_SFX_System_Ruci_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Gacha_Click",
+              "@GUID": "{515667C6-8B60-4948-9F0B-2A1E4395AA32}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.847167",
+              "@DurationMax": "0.847167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "2598101",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1289783485",
+              "@Name": "Play_SFX_System_Ruci_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Gacha_Post",
+              "@GUID": "{F18A01E3-0C82-491E-BC4C-8477B0D6439B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.799583",
+              "@DurationMax": "11.799583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "840808843",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1153721090",
+              "@Name": "Play_SFX_System_Ruci_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Gacha_Pre",
+              "@GUID": "{0180DAE3-D703-48CE-951A-E618E9458274}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.776917",
+              "@DurationMax": "5.776917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "403889231",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1139095778",
+              "@Name": "Play_SFX_System_Ruci_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_CharacterSelect",
+              "@GUID": "{F7B1F0EF-B2A1-4067-9224-CE820B1286A0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.616",
+              "@DurationMax": "7.616",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "969176581",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3877164791",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Motorshow_1",
+              "@GUID": "{54580CEE-8DCC-4A84-A5ED-7F310F00490F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.005578",
+              "@DurationMax": "8.005578",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "984077133",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3877164788",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Motorshow_2",
+              "@GUID": "{E2336C9A-2C10-4E8C-821B-35BC3C673C46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.005578",
+              "@DurationMax": "8.005578",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "984077133",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1154812721",
+              "@Name": "Play_SFX_System_Ruci_Lobby_MotorShow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_MotorShow_SpecialIdle",
+              "@GUID": "{2D4FFC01-8466-4600-8779-603F856B0AD8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.319458",
+              "@DurationMax": "4.319458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "260986717",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_MotorShow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_MotorShow_SpecialIdle_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2680177523",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Overview_1_2",
+              "@GUID": "{C4FD7C70-4A6A-4E48-9D93-4D0894A222E3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.837208",
+              "@DurationMax": "2.837208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "976129890",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_1_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_1_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2680177522",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Overview_1_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Overview_1_3",
+              "@GUID": "{DEB3954D-FB27-4444-807C-FA0C03ABBD5D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.798271",
+              "@DurationMax": "4.798271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "998219948",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_1_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_1_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2680177525",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Overview_1_4",
+              "@GUID": "{24F6C7B9-B7CD-4508-AB4C-EA7CD4A400FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.218333",
+              "@DurationMax": "3.218333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "474487004",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3754386423",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Overview_2_1",
+              "@GUID": "{C2939324-78E9-40D7-9E5D-037E00A9A3D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.409062",
+              "@DurationMax": "3.409062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "318583407",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_2_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3754386421",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Overview_2_3",
+              "@GUID": "{20B85BC2-0966-40BE-9CE0-EC0325BA524D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.119313",
+              "@DurationMax": "3.119313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "803635657",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_2_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3754239262",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Overview_3_1",
+              "@GUID": "{2DB2F3CE-D71B-4F3E-82F9-63443F222DE8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.384063",
+              "@DurationMax": "3.384063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "751229972",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3754239261",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Overview_3_2",
+              "@GUID": "{B8CD8AA8-3463-4270-A056-F3906224AE55}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.225063",
+              "@DurationMax": "2.225063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "817385319",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_3_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_3_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "4282691511",
+              "@Name": "Play_SFX_System_Ruci_Lobby_Overview_Select",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Ruci\\Play_SFX_System_Ruci_Lobby_Overview_Select",
+              "@GUID": "{4380479C-F373-4786-8201-C0B15212E591}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.333438",
+              "@DurationMax": "8.333438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "361737034",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_Select.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Ruci_Lobby_Overview_Select_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

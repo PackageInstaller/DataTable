@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2181837835",
+        "@GUID": "{9D9032BA-2053-485B-A4B2-EE77EAADC93E}",
+        "@Language": "SFX",
+        "@Hash": "3191511099",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\BNK_VO_Character_Shikibu_Bark",
+        "ShortName": "BNK_VO_Character_Shikibu_Bark",
+        "Path": "BNK_VO_Character_Shikibu_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "189444664",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Afraid",
+              "@GUID": "{BFD2BA00-5E2E-4705-BB01-505670F190DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2329107793",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Aggrieved_A",
+              "@GUID": "{1CE4B34D-E73F-4A76-B5D5-2D8AF591FB03}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2329107794",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Aggrieved_B",
+              "@GUID": "{4EA9ACF5-ABA9-4B51-9E44-333D4B544915}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2329107795",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Aggrieved_C",
+              "@GUID": "{69DEE28F-5E5A-405D-8760-4813AA3C0080}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3526829167",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Agree",
+              "@GUID": "{43CE1C46-A638-4544-82E5-23EB8B93707A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1163546563",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Amaze",
+              "@GUID": "{9194FB10-4D56-4273-ACCE-FB4AAC086C9A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "33009308",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Angry",
+              "@GUID": "{CF80FA82-8D2B-40CA-A677-191707D7A89F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "937613005",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Cough",
+              "@GUID": "{4FF3037B-5894-4E75-9F72-CD9C345C9195}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1067453193",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Disagree",
+              "@GUID": "{71118D51-E7AA-408C-8DB2-9A3282533758}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "105469611",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Disdain",
+              "@GUID": "{FFE7573D-B696-43BF-AB5D-EFED90016B76}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1022722325",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Doubt",
+              "@GUID": "{2024D94F-E667-46DF-BC4D-21BADCB91D52}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3289689464",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Embarrassed",
+              "@GUID": "{C7F41B1F-9C9A-4CBA-9922-75094E406F5D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "158038686",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Exclaim",
+              "@GUID": "{B5450610-11D1-4EE7-8C71-5CC066895283}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "485738570",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Force_A",
+              "@GUID": "{647D3462-9201-4BBC-8B38-9118CE46BBF7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "485738569",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Force_B",
+              "@GUID": "{760F3F7D-57F2-47DB-9D2C-6AC616AF2358}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "485738568",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Force_C",
+              "@GUID": "{ED65AB78-D42A-46F7-91D0-A0DEFAA0AD80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3163229938",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Happy1",
+              "@GUID": "{07BC9AE7-096A-4716-9816-CA7E6ED4742E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3163229937",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Happy2",
+              "@GUID": "{2B06BC1A-D05D-4EA2-9D8B-125ABCA68101}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3163229936",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Happy3",
+              "@GUID": "{B65AE875-9F02-44D5-B9D1-A6AA7BA7A4E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4164465296",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Hesitate",
+              "@GUID": "{8D8E5F05-BEDE-4003-B044-C353C5B375F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "773082792",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Hit_A",
+              "@GUID": "{1AA8961B-DEB6-4DB8-ABA0-25E911E08A35}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "773082795",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Hit_B",
+              "@GUID": "{BAA69095-F4CD-4E8D-A15D-0AC654AA2F49}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "773082794",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Hit_C",
+              "@GUID": "{6D7622A0-66B8-4034-9408-7D4CA86558DD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "543811724",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Perfunctory",
+              "@GUID": "{9B85532C-9A92-4C0F-B529-B6B25B5ED19A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1711394949",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Relax_A",
+              "@GUID": "{9F5AE823-0604-44AC-A362-51FEDF4BD753}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1711394950",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Relax_B",
+              "@GUID": "{CF0DC1E1-9CD8-4C52-B86F-463509137C00}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1711394951",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Relax_C",
+              "@GUID": "{BC984C76-9F81-4D06-8871-FC43EA135DC2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2382618959",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Sad",
+              "@GUID": "{36175B76-10D9-48B6-87C2-F747E1031098}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "649590947",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Scare",
+              "@GUID": "{BEED316D-F3F6-474F-B00E-3A00D9DDC7E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2231620473",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Shy",
+              "@GUID": "{8CFC874A-CA2B-4D91-B60E-DEC08663BA40}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3959962738",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Sign",
+              "@GUID": "{DF076DCD-47B1-47D2-8757-606B82DBD950}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1619538308",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Surprise_A",
+              "@GUID": "{1A09A98E-E0C2-4CD9-9E9F-B6A9631EA46A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1619538311",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Surprise_B",
+              "@GUID": "{8F0324FF-18A3-49CF-A0A6-1DBC22F1D7FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1619538310",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Surprise_C",
+              "@GUID": "{705CD55D-F943-4AE5-9746-4A3485FCB45A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2347782383",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Think",
+              "@GUID": "{E57E99FE-CA87-45AC-BFFB-B1E101AFF686}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2553840340",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Worry_A",
+              "@GUID": "{50A35A31-3215-44F1-8131-33274386FFF3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2553840343",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Worry_B",
+              "@GUID": "{1A17EAB0-947F-4882-B7BD-0DD02E7E3D77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2553840342",
+              "@Name": "Play_VO_Character_Shikibu_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\Play_VO_Character_Shikibu_Bark_Mood_Worry_C",
+              "@GUID": "{10CF04A0-631B-4DAA-A50E-7EFE3F9A828E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1792958965",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Afraid\\VO_Character_Shikibu_Bark_Mood_Afraid",
+              "@GUID": "{3BB8F7FD-7CA9-4D71-80DA-CE23BA0695F4}"
+            },
+            {
+              "@Id": "939550654",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Aggrieved_A\\VO_Character_Shikibu_Bark_Mood_Aggrieved_A",
+              "@GUID": "{0200CAD3-397C-4C1F-B032-2BEDA0EF9E30}"
+            },
+            {
+              "@Id": "939550653",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Aggrieved_B\\VO_Character_Shikibu_Bark_Mood_Aggrieved_B",
+              "@GUID": "{F694E02A-D111-4AA4-BBB6-D048D8292D5B}"
+            },
+            {
+              "@Id": "939550652",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Aggrieved_C\\VO_Character_Shikibu_Bark_Mood_Aggrieved_C",
+              "@GUID": "{7254DEA9-240A-4845-9C39-C6054883FA64}"
+            },
+            {
+              "@Id": "3747540328",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Agree\\VO_Character_Shikibu_Bark_Mood_Agree",
+              "@GUID": "{84F3F610-A3B3-40C6-9A75-6179B8DFC43C}"
+            },
+            {
+              "@Id": "74798228",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Amaze\\VO_Character_Shikibu_Bark_Mood_Amaze",
+              "@GUID": "{3ADFB7CF-AFFE-49F1-8E5E-5FA0BD1293B3}"
+            },
+            {
+              "@Id": "2383975167",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Angry\\VO_Character_Shikibu_Bark_Mood_Angry",
+              "@GUID": "{2D82F4DF-8D88-4741-A76E-B90ECFB74F0E}"
+            },
+            {
+              "@Id": "895791342",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Cough\\VO_Character_Shikibu_Bark_Mood_Cough",
+              "@GUID": "{D45551CD-E3D6-4BCB-8A99-1235BF2A3CEC}"
+            },
+            {
+              "@Id": "2922200292",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Disagree\\VO_Character_Shikibu_Bark_Mood_Disagree",
+              "@GUID": "{7B6BD03D-650C-4026-B6B4-36380D1298D8}"
+            },
+            {
+              "@Id": "3607504048",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Disdain\\VO_Character_Shikibu_Bark_Mood_Disdain",
+              "@GUID": "{95056EA7-3641-439B-BAEA-C642C3CE5801}"
+            },
+            {
+              "@Id": "2238913654",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Doubt\\VO_Character_Shikibu_Bark_Mood_Doubt",
+              "@GUID": "{ABEC832D-7E55-4220-9196-749C009E5F96}"
+            },
+            {
+              "@Id": "2686107179",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Embarrassed\\VO_Character_Shikibu_Bark_Mood_Embarrassed",
+              "@GUID": "{AB0955F1-FD30-4199-A3C2-972E0B08C0AC}"
+            },
+            {
+              "@Id": "3359505861",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Exclaim\\VO_Character_Shikibu_Bark_Mood_Exclaim",
+              "@GUID": "{6BAE2F8A-37BB-4C24-BA77-250D6945080C}"
+            },
+            {
+              "@Id": "2226217077",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Force_A\\VO_Character_Shikibu_Bark_Mood_Force_A",
+              "@GUID": "{103EF5A3-4778-4083-B10A-6ACD1395020A}"
+            },
+            {
+              "@Id": "2226217078",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Force_B\\VO_Character_Shikibu_Bark_Mood_Force_B",
+              "@GUID": "{12524D79-1267-47FE-98D4-053B770ABF2B}"
+            },
+            {
+              "@Id": "2226217079",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Force_C\\VO_Character_Shikibu_Bark_Mood_Force_C",
+              "@GUID": "{AB90A955-BBA8-4DDD-94C6-D2165E7E888B}"
+            },
+            {
+              "@Id": "1908379135",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Happy1\\VO_Character_Shikibu_Bark_Mood_Happy1",
+              "@GUID": "{9FA3A244-D24B-496E-A619-600F3C4ED114}"
+            },
+            {
+              "@Id": "1908379132",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Happy2\\VO_Character_Shikibu_Bark_Mood_Happy2",
+              "@GUID": "{CA734E7F-EBAA-426F-A931-086B2F542965}"
+            },
+            {
+              "@Id": "1908379133",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Happy3\\VO_Character_Shikibu_Bark_Mood_Happy3",
+              "@GUID": "{59F70CD7-F69B-42D3-916F-3FB087795272}"
+            },
+            {
+              "@Id": "2792400809",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Hesitate\\VO_Character_Shikibu_Bark_Mood_Hesitate",
+              "@GUID": "{207A02CD-AA5D-482A-BB2E-C88F64B35C43}"
+            },
+            {
+              "@Id": "1448176143",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Hit_A\\VO_Character_Shikibu_Bark_Mood_Hit_A",
+              "@GUID": "{CD263330-212B-4C47-A9B3-CEB038FDD837}"
+            },
+            {
+              "@Id": "1448176140",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Hit_B\\VO_Character_Shikibu_Bark_Mood_Hit_B",
+              "@GUID": "{7D0CE1E1-53E6-4A4C-AC71-552AF4C5220D}"
+            },
+            {
+              "@Id": "1448176141",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Hit_C\\VO_Character_Shikibu_Bark_Mood_Hit_C",
+              "@GUID": "{8D050DDC-FE8D-4CC0-BB0F-E9E7534D063F}"
+            },
+            {
+              "@Id": "3250478203",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Perfunctory\\VO_Character_Shikibu_Bark_Mood_Perfunctory",
+              "@GUID": "{1DF68F41-22EE-44FD-975D-F933A5CED636}"
+            },
+            {
+              "@Id": "1665629386",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Relax_A\\VO_Character_Shikibu_Bark_Mood_Relax_A",
+              "@GUID": "{5069FB6A-6E54-48F4-B1CC-B237EF7026D2}"
+            },
+            {
+              "@Id": "1665629385",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Relax_B\\VO_Character_Shikibu_Bark_Mood_Relax_B",
+              "@GUID": "{FDEF3DA3-EC03-4395-911F-78F6032DFEA1}"
+            },
+            {
+              "@Id": "1665629384",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Relax_C\\VO_Character_Shikibu_Bark_Mood_Relax_C",
+              "@GUID": "{5CBF8CC2-AC59-4A39-A584-5B7BB405A80F}"
+            },
+            {
+              "@Id": "2652459948",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Sad\\VO_Character_Shikibu_Bark_Mood_Sad",
+              "@GUID": "{E468DF72-CD98-443D-A2C4-43D4D89F9C83}"
+            },
+            {
+              "@Id": "4139984856",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Scare\\VO_Character_Shikibu_Bark_Mood_Scare",
+              "@GUID": "{D10B5613-14B9-4148-B51E-CA037B66F98D}"
+            },
+            {
+              "@Id": "2535016634",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Shy\\VO_Character_Shikibu_Bark_Mood_Shy",
+              "@GUID": "{98335FEE-A31E-4B89-B4E8-134FF9068EE9}"
+            },
+            {
+              "@Id": "2697678235",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Sign\\VO_Character_Shikibu_Bark_Mood_Sign",
+              "@GUID": "{F09E94E5-7DFB-40EA-AC09-9B4586D5E0E2}"
+            },
+            {
+              "@Id": "3485618981",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Surprise_A\\VO_Character_Shikibu_Bark_Mood_Surprise_A",
+              "@GUID": "{D756231B-83AB-4EFA-A8AC-8FA1037A33CB}"
+            },
+            {
+              "@Id": "3485618982",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Surprise_B\\VO_Character_Shikibu_Bark_Mood_Surprise_B",
+              "@GUID": "{901CDB7E-D33A-4C79-B2F8-16E05D9898C8}"
+            },
+            {
+              "@Id": "3485618983",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Surprise_C\\VO_Character_Shikibu_Bark_Mood_Surprise_C",
+              "@GUID": "{0C68EDD5-7EDB-4CDF-9C2F-D50B811FE88B}"
+            },
+            {
+              "@Id": "2378495176",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Think\\VO_Character_Shikibu_Bark_Mood_Think",
+              "@GUID": "{CFEB826E-0271-4697-8759-04A1A563701B}"
+            },
+            {
+              "@Id": "669501051",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Worry_A\\VO_Character_Shikibu_Bark_Mood_Worry_A",
+              "@GUID": "{430F24D3-9DFC-4DE8-9DF1-FA9BB8155301}"
+            },
+            {
+              "@Id": "669501048",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Worry_B\\VO_Character_Shikibu_Bark_Mood_Worry_B",
+              "@GUID": "{51F46DE7-735A-49FD-9EBF-36EC55C57BEF}"
+            },
+            {
+              "@Id": "669501049",
+              "@Name": "VO_Character_Shikibu_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark\\VO_Character_Shikibu_Bark_Mood_Worry_C\\VO_Character_Shikibu_Bark_Mood_Worry_C",
+              "@GUID": "{964BDE1E-42BC-4072-80E6-DB7385E77A9A}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

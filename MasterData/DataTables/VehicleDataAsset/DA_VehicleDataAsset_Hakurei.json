@@ -1,0 +1,719 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Hakurei.BP_Vehicle_Hakurei_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Hakurei_Display.BP_Vehicle_Hakurei_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T12/Model/SK_T12_Ctrl.SK_T12_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T12/Model/SK_T12.SK_T12",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T12/Model/MI_T12_Main.MI_T12_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_03_2.MI_T0X_Tyre_03_2"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_fire_Low_Ad_01.NS_Hakurei_MotorShow_fire_Low_Ad_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -34.163418,
+            9.862808,
+            -26.629343
+          ],
+          "RelativeRot": [
+            3.702882,
+            -27.967583,
+            -90.480598
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_fire_Low_Ad_01.NS_Hakurei_MotorShow_fire_Low_Ad_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -34.18726,
+            9.882943,
+            26.728321
+          ],
+          "RelativeRot": [
+            3.702882,
+            -27.967583,
+            -90.480598
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_fire_Low_Ad_02.NS_Hakurei_MotorShow_fire_Low_Ad_02",
+          "SocketName": "PiPe_L_03",
+          "RelativeLoc": [
+            0.999997,
+            6e-06,
+            -2e-06
+          ],
+          "RelativeRot": [
+            10.0,
+            -180.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_fire_Low_Ad_02.NS_Hakurei_MotorShow_fire_Low_Ad_02",
+          "SocketName": "PiPe_R_03",
+          "RelativeLoc": [
+            -1.0,
+            1e-06,
+            -1e-06
+          ],
+          "RelativeRot": [
+            -5.0,
+            0.0,
+            180.000046
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_star_Low_Ad_03.NS_Hakurei_MotorShow_star_Low_Ad_03",
+          "SocketName": "back_Skirt_07",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/NS_Generalattack/NS_Hakurei_bashou_Low_GA_01.NS_Hakurei_bashou_Low_GA_01",
+          "SocketName": "back_Skirt_07",
+          "RelativeLoc": [
+            6.937901,
+            -2.4e-05,
+            1.9e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/NS_Generalattack/NS_Hakurei_bashou_Low_GA_01.NS_Hakurei_bashou_Low_GA_01",
+          "SocketName": "L_handle",
+          "RelativeLoc": [
+            -6.78363,
+            0.000133,
+            -8.7e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_wave_Low_Ad_05.NS_Hakurei_MotorShow_wave_Low_Ad_05",
+          "SocketName": "L_handle",
+          "RelativeLoc": [
+            11.33161,
+            10.951839,
+            5.792138
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_wave_Low_Ad_05.NS_Hakurei_MotorShow_wave_Low_Ad_05",
+          "SocketName": "R_handle",
+          "RelativeLoc": [
+            -11.3,
+            -10.9,
+            -5.7
+          ],
+          "RelativeRot": [
+            180.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_wave_Low_Ad_03.NS_Hakurei_MotorShow_wave_Low_Ad_03",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            3.376729,
+            -4.951251,
+            19.91223
+          ],
+          "RelativeRot": [
+            81.962212,
+            -83.718643,
+            -81.382812
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_wave_Low_Ad_03.NS_Hakurei_MotorShow_wave_Low_Ad_03",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            3.492429,
+            -4.770494,
+            -19.827335
+          ],
+          "RelativeRot": [
+            -81.27758,
+            -83.424187,
+            -156.825394
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_wave_Low_Ad_02.NS_Hakurei_MotorShow_wave_Low_Ad_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -4.512056,
+            -6.523844,
+            1.047373
+          ],
+          "RelativeRot": [
+            87.598404,
+            176.088379,
+            96.458046
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/Ns_Advanced_Low/NS_Hakurei_MotorShow_wave_Low_Ad_04.NS_Hakurei_MotorShow_wave_Low_Ad_04",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            -21.122732,
+            -14.850249,
+            8.4e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T12/Model/SK_T12_Ctrl.SK_T12_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T12/Model/SK_T12.SK_T12",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T12/Model/MI_T12_Main.MI_T12_Main",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_04_2.MI_T0X_Tyre_04_2"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_fire_Ad_01.NS_Hakurei_MotorShow_fire_Ad_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -34.18726,
+            9.88294,
+            26.728313
+          ],
+          "RelativeRot": [
+            3.702882,
+            -27.967583,
+            -90.480598
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_fire_Ad_01.NS_Hakurei_MotorShow_fire_Ad_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -34.163418,
+            9.862811,
+            -26.629356
+          ],
+          "RelativeRot": [
+            3.702882,
+            -27.967583,
+            -90.480598
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_fire_Ad_02.NS_Hakurei_MotorShow_fire_Ad_02",
+          "SocketName": "PiPe_L_03",
+          "RelativeLoc": [
+            1.000001,
+            -1e-06,
+            -3e-06
+          ],
+          "RelativeRot": [
+            10.0,
+            -180.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_fire_Ad_02.NS_Hakurei_MotorShow_fire_Ad_02",
+          "SocketName": "PiPe_R_03",
+          "RelativeLoc": [
+            -1.0,
+            1e-06,
+            -1e-06
+          ],
+          "RelativeRot": [
+            -5.0,
+            0.0,
+            180.000046
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_star_Ad_01.NS_Hakurei_MotorShow_star_Ad_01",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -0.473204,
+            -17.898363,
+            20.438179
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_star_Ad_02.NS_Hakurei_MotorShow_star_Ad_02",
+          "SocketName": "back_Skirt_01",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_star_Ad_03.NS_Hakurei_MotorShow_star_Ad_03",
+          "SocketName": "back_Skirt_07",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_wave_Ad_06.NS_Hakurei_MotorShow_wave_Ad_06",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_wave_Ad_06.NS_Hakurei_MotorShow_wave_Ad_06",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_wave_Ad_02.NS_Hakurei_MotorShow_wave_Ad_02",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -4.512058,
+            -6.523845,
+            1.047368
+          ],
+          "RelativeRot": [
+            87.598404,
+            176.088318,
+            96.457993
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_wave_Ad_03.NS_Hakurei_MotorShow_wave_Ad_03",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            3.492429,
+            -4.770494,
+            -19.827335
+          ],
+          "RelativeRot": [
+            -81.27758,
+            -83.424187,
+            -156.825394
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_wave_Ad_03.NS_Hakurei_MotorShow_wave_Ad_03",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            3.376733,
+            -4.951246,
+            19.912237
+          ],
+          "RelativeRot": [
+            81.962212,
+            -83.718643,
+            -81.382812
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_wave_Ad_04.NS_Hakurei_MotorShow_wave_Ad_04",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            -21.122732,
+            -14.850249,
+            8.4e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_wave_Ad_05.NS_Hakurei_MotorShow_wave_Ad_05",
+          "SocketName": "L_handle",
+          "RelativeLoc": [
+            11.33161,
+            10.951839,
+            5.792138
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/Ns_Advanced/NS_Hakurei_MotorShow_wave_Ad_05.NS_Hakurei_MotorShow_wave_Ad_05",
+          "SocketName": "R_handle",
+          "RelativeLoc": [
+            -11.3,
+            -10.9,
+            -5.7
+          ],
+          "RelativeRot": [
+            180.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "None",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/NS_Resident/NS_Hakurei_MotorShow_Re_Line_01.NS_Hakurei_MotorShow_Re_Line_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -8e-06,
+            -108.537216,
+            39.963928
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/NS_Resident/NS_Hakurei_Smoke_Re_01.NS_Hakurei_Smoke_Re_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -0.000221,
+            -86.148628,
+            47.301193
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/NS_Generalattack/NS_Hakurei_bashou_GA_01.NS_Hakurei_bashou_GA_01",
+          "SocketName": "L_handle",
+          "RelativeLoc": [
+            -6.78363,
+            0.000133,
+            -8.7e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Hakurei/NS_Generalattack/NS_Hakurei_bashou_GA_01.NS_Hakurei_bashou_GA_01",
+          "SocketName": "R_handle",
+          "RelativeLoc": [
+            6.937901,
+            -2.4e-05,
+            1.9e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Motorshow_1_Montage.AM_Hakurei_Lobby_Motorshow_1_Montage"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_Motorshow_2_Montage.AM_Hakurei_Lobby_Motorshow_2_Montage"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Hakurei/Animation/Lobby/AM_Hakurei_Lobby_MotorShow_SpecialIdle.AM_Hakurei_Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Hakurei.SFX_System_Character_Hakurei"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -0.05381,
+      -0.000156,
+      -8.842018
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -9.9e-05,
+      -0.000244
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -35.0,
+    18.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Hakurei.T_Dynamic_Motor_Hakurei",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Hakurei.T_Dynamic_GachaMotor_S_Hakurei"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        -10.823177,
+        7.164329,
+        19.498236
+      ],
+      "RelativeRotation": [
+        5.270754,
+        -17.430925,
+        -97.562065
+      ],
+      "CollectionType": []
+    }
+  },
+  "TargetRotation": {
+    "Socket_MiddleCollection": [
+      0.0,
+      -135.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Hakurei_AllAttack_VFX.LS_Hakurei_AllAttack_VFX"
+}

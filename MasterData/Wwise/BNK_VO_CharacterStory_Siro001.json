@@ -1,0 +1,775 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1667303310",
+        "@GUID": "{C075BD7D-658E-4492-8281-975A4967E39D}",
+        "@Language": "SFX",
+        "@Hash": "3263064227",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\BNK_VO_CharacterStory_Siro001",
+        "ShortName": "BNK_VO_CharacterStory_Siro001",
+        "Path": "BNK_VO_CharacterStory_Siro001.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3622431757",
+              "@Name": "Play_VO_CharacterStory_Siro001_001_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_001_Siro",
+              "@GUID": "{97D69EDF-F82B-4EEF-AA8D-CDA1C187FB6B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "708635196",
+              "@Name": "Play_VO_CharacterStory_Siro001_002_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_002_Siro",
+              "@GUID": "{392C6FEB-1C7B-4E4C-8D25-EF06A0209E38}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1596175947",
+              "@Name": "Play_VO_CharacterStory_Siro001_003_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_003_Siro",
+              "@GUID": "{99035AEC-1062-4A2D-A49F-E9810C01CB91}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "279769674",
+              "@Name": "Play_VO_CharacterStory_Siro001_004_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_004_Siro",
+              "@GUID": "{8D85459E-8FF1-4ECE-8275-C398E2722D0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1464963017",
+              "@Name": "Play_VO_CharacterStory_Siro001_005_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_005_Siro",
+              "@GUID": "{484E8587-63E7-4189-BDF3-D6406E9FEB35}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3338194504",
+              "@Name": "Play_VO_CharacterStory_Siro001_006_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_006_Siro",
+              "@GUID": "{7CA56CB4-BD24-4E2D-943B-EE2CC71616E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2083087447",
+              "@Name": "Play_VO_CharacterStory_Siro001_007_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_007_Siro",
+              "@GUID": "{29629A1B-2E40-41A2-9DF0-3C515B0842A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2035073702",
+              "@Name": "Play_VO_CharacterStory_Siro001_008_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_008_Siro",
+              "@GUID": "{F8EBEBD1-08EB-4FA9-BE2C-C9FA1CC5CCDB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1311627573",
+              "@Name": "Play_VO_CharacterStory_Siro001_009_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_009_Siro",
+              "@GUID": "{32663BE0-F999-4D14-807E-D07C55E59239}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "127500859",
+              "@Name": "Play_VO_CharacterStory_Siro001_010_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_010_Siro",
+              "@GUID": "{5D91DF21-7EB9-4D59-BC69-7F37B5C5482F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3911898924",
+              "@Name": "Play_VO_CharacterStory_Siro001_011_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_011_Siro",
+              "@GUID": "{C996F4B7-81F6-442F-97F9-153A5200FECF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2112180221",
+              "@Name": "Play_VO_CharacterStory_Siro001_012_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_012_Siro",
+              "@GUID": "{FCF489BF-44DA-4C90-BFFE-9155A3C8DE56}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1714037134",
+              "@Name": "Play_VO_CharacterStory_Siro001_013_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_013_Siro",
+              "@GUID": "{97944E2A-4918-4BA7-9142-3ED164CABE62}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "185418375",
+              "@Name": "Play_VO_CharacterStory_Siro001_014_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_014_Siro",
+              "@GUID": "{8327A7EF-B687-424F-BEF6-0CF0123D78E6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1116846328",
+              "@Name": "Play_VO_CharacterStory_Siro001_015_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_015_Siro",
+              "@GUID": "{6B774A64-217E-486C-B497-770E5E6D8807}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3114124665",
+              "@Name": "Play_VO_CharacterStory_Siro001_016_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_016_Siro",
+              "@GUID": "{9B9ECEAD-6D89-4906-BA29-005C9BAA5523}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3101525434",
+              "@Name": "Play_VO_CharacterStory_Siro001_017_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_017_Siro",
+              "@GUID": "{3CDEADAE-CF7C-48C4-9B51-B763B4A238F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1156128835",
+              "@Name": "Play_VO_CharacterStory_Siro001_018_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_018_Siro",
+              "@GUID": "{1F6CC0B2-DBF3-497F-89D4-51CEC31CE0A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2824767380",
+              "@Name": "Play_VO_CharacterStory_Siro001_019_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_019_Siro",
+              "@GUID": "{D38B7EEF-41E9-4090-A490-11F50B091AFF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "632769000",
+              "@Name": "Play_VO_CharacterStory_Siro001_020_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_020_Siro",
+              "@GUID": "{194658B5-E119-4F0F-8143-2B9C8F873AC1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3672526071",
+              "@Name": "Play_VO_CharacterStory_Siro001_021_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_021_Siro",
+              "@GUID": "{9F968B4F-36C4-4679-8595-CF0104A6C641}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "868572541",
+              "@Name": "Play_VO_CharacterStory_Siro001_022_Npc01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_022_Npc01",
+              "@GUID": "{9A01A0EB-6A92-43C2-AC05-82978F9D1AF4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3479273127",
+              "@Name": "Play_VO_CharacterStory_Siro001_023_Npc02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_023_Npc02",
+              "@GUID": "{CD7CB90A-E566-46C0-96A1-F8D140A3F4E2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2627765596",
+              "@Name": "Play_VO_CharacterStory_Siro001_024_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_024_Siro",
+              "@GUID": "{0987DE82-A32C-480B-B323-F4E60EF48B05}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "57538539",
+              "@Name": "Play_VO_CharacterStory_Siro001_025_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_025_Siro",
+              "@GUID": "{16BB4422-FD98-4F7D-82FF-2F47E6A39792}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "895834814",
+              "@Name": "Play_VO_CharacterStory_Siro001_026_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_026_Siro",
+              "@GUID": "{1726CC03-C977-4836-B3DD-80D7B4597BB3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1712629037",
+              "@Name": "Play_VO_CharacterStory_Siro001_027_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_027_Siro",
+              "@GUID": "{2F6FB7CF-7F69-4A34-849C-27F196722537}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "324588283",
+              "@Name": "Play_VO_CharacterStory_Siro001_028_Npc01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_028_Npc01",
+              "@GUID": "{36B98313-D728-4BC1-A50A-EB85B37DFEEC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2472281855",
+              "@Name": "Play_VO_CharacterStory_Siro001_029_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_029_Siro",
+              "@GUID": "{CBF9AF3C-32D3-4141-BD00-8DB094869BB8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1809465797",
+              "@Name": "Play_VO_CharacterStory_Siro001_030_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_030_Siro",
+              "@GUID": "{1A0AB32A-3AA5-42E4-8EDD-1FCB4F1A5975}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3749423858",
+              "@Name": "Play_VO_CharacterStory_Siro001_031_Npc02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_031_Npc02",
+              "@GUID": "{C8B0FD7D-1CBB-4797-97DA-6461C2AD14CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3541293411",
+              "@Name": "Play_VO_CharacterStory_Siro001_032_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_032_Siro",
+              "@GUID": "{34E4FE23-AEB1-468C-99E7-7B70DACA9D35}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1653799751",
+              "@Name": "Play_VO_CharacterStory_Siro001_033_Npc01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_033_Npc01",
+              "@GUID": "{57E7D3D6-C86E-49E1-9CC5-088FB9278C66}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3517387105",
+              "@Name": "Play_VO_CharacterStory_Siro001_034_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_034_Siro",
+              "@GUID": "{EAB59221-376F-4D32-8321-624CB9AE0CD5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "480189698",
+              "@Name": "Play_VO_CharacterStory_Siro001_035_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_035_Siro",
+              "@GUID": "{ADB09451-FDB8-4634-88CC-0C213BF2164A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "951584367",
+              "@Name": "Play_VO_CharacterStory_Siro001_036_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_036_Siro",
+              "@GUID": "{88124654-860B-463A-A9EE-85CC7EE45140}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "558767424",
+              "@Name": "Play_VO_CharacterStory_Siro001_037_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_037_Siro",
+              "@GUID": "{96DA36F4-CFA9-4FE9-944B-C293FAECACBA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4072783901",
+              "@Name": "Play_VO_CharacterStory_Siro001_038_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_038_Siro",
+              "@GUID": "{E8DEBE51-A39E-483E-965E-349A44EF9FA8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4099201710",
+              "@Name": "Play_VO_CharacterStory_Siro001_039_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_039_Siro",
+              "@GUID": "{3D48BFE2-1ED8-4418-921C-38553D3F6112}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2553705650",
+              "@Name": "Play_VO_CharacterStory_Siro001_040_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_040_Siro",
+              "@GUID": "{354860B5-6B4E-472D-81FC-EB52D1811255}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1248449617",
+              "@Name": "Play_VO_CharacterStory_Siro001_041_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_041_Siro",
+              "@GUID": "{417AC534-1478-4117-B79E-6F1C7750C9CA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2632283376",
+              "@Name": "Play_VO_CharacterStory_Siro001_042_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_042_Siro",
+              "@GUID": "{3AC59ED9-D713-4A2D-9D68-786DA369BF8A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3359328287",
+              "@Name": "Play_VO_CharacterStory_Siro001_043_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_043_Siro",
+              "@GUID": "{55B4C3D8-EDCF-4127-88A2-6052BD3486A8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1012317670",
+              "@Name": "Play_VO_CharacterStory_Siro001_044_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_044_Siro",
+              "@GUID": "{58287693-2AA2-4F50-B78C-596FB1C61CA5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4159278197",
+              "@Name": "Play_VO_CharacterStory_Siro001_045_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_045_Siro",
+              "@GUID": "{4B3231FD-4F56-4211-BBB5-FB185440085C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3322605604",
+              "@Name": "Play_VO_CharacterStory_Siro001_046_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_046_Siro",
+              "@GUID": "{B3D30AF6-5EA0-4DAF-97C8-EF0C86B40B3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1643624403",
+              "@Name": "Play_VO_CharacterStory_Siro001_047_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_047_Siro",
+              "@GUID": "{26A54CBF-EB95-4214-BECD-A9E71F7CF6FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3593454218",
+              "@Name": "Play_VO_CharacterStory_Siro001_048_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_048_Siro",
+              "@GUID": "{893AADBC-61C9-4567-BDD9-740718193757}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3570385929",
+              "@Name": "Play_VO_CharacterStory_Siro001_049_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_049_Siro",
+              "@GUID": "{983B8E64-3F35-43FA-8BF5-4D32E5BB4DD4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1137876879",
+              "@Name": "Play_VO_CharacterStory_Siro001_050_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_050_Siro",
+              "@GUID": "{20EFAC0F-B670-4C34-8F8B-552940F563F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1577798091",
+              "@Name": "Play_VO_CharacterStory_Siro001_051_Npc01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_051_Npc01",
+              "@GUID": "{CC1B0B52-7815-4DDF-8F04-EEF713BA59CE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4074741761",
+              "@Name": "Play_VO_CharacterStory_Siro001_052_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_052_Siro",
+              "@GUID": "{85872F41-8063-4253-9E39-EEB8A7F07610}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1037544610",
+              "@Name": "Play_VO_CharacterStory_Siro001_053_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_053_Siro",
+              "@GUID": "{C1BEAFD0-1C38-4765-864F-F5E722CD41F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "174949251",
+              "@Name": "Play_VO_CharacterStory_Siro001_054_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_054_Siro",
+              "@GUID": "{952DCBD0-6EB8-4F8C-B114-075895A2A207}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1101154260",
+              "@Name": "Play_VO_CharacterStory_Siro001_055_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_055_Siro",
+              "@GUID": "{BE0998D4-C924-453D-A958-8BCFB996A5A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2325244005",
+              "@Name": "Play_VO_CharacterStory_Siro001_056_Siro",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_056_Siro",
+              "@GUID": "{5A7FD6FA-1C46-4DCE-9717-BA996E23158D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4183100762",
+              "@Name": "Play_VO_CharacterStory_Siro001_900_MergeTemp",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Siro001\\Play_VO_CharacterStory_Siro001_900_MergeTemp",
+              "@GUID": "{4DB8DEF0-AAD5-4B86-BEE2-D4D86C5413A5}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "40564418",
+              "@Name": "VO_CharacterStory_Siro001_001_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_001_Siro\\VO_CharacterStory_Siro001_001_Siro",
+              "@GUID": "{A3CED7FA-2C34-4C6C-BCF6-A2BF49436B53}"
+            },
+            {
+              "@Id": "553638703",
+              "@Name": "VO_CharacterStory_Siro001_002_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_002_Siro\\VO_CharacterStory_Siro001_002_Siro",
+              "@GUID": "{12BAAC1E-0445-43F8-BC90-8FEDC4310F97}"
+            },
+            {
+              "@Id": "585176064",
+              "@Name": "VO_CharacterStory_Siro001_003_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_003_Siro\\VO_CharacterStory_Siro001_003_Siro",
+              "@GUID": "{E794E3DE-DD79-4F90-B557-533259A9A527}"
+            },
+            {
+              "@Id": "2112170885",
+              "@Name": "VO_CharacterStory_Siro001_004_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_004_Siro\\VO_CharacterStory_Siro001_004_Siro",
+              "@GUID": "{26E75C48-B1D3-4F08-BCF6-8C4760175C42}"
+            },
+            {
+              "@Id": "2501595190",
+              "@Name": "VO_CharacterStory_Siro001_005_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_005_Siro\\VO_CharacterStory_Siro001_005_Siro",
+              "@GUID": "{C9726AF4-C790-4F32-B3B8-ACBCE4D0F508}"
+            },
+            {
+              "@Id": "3885575203",
+              "@Name": "VO_CharacterStory_Siro001_006_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_006_Siro\\VO_CharacterStory_Siro001_006_Siro",
+              "@GUID": "{3F6FCD02-10A7-40A8-ABDB-B48D36405CEB}"
+            },
+            {
+              "@Id": "846504692",
+              "@Name": "VO_CharacterStory_Siro001_007_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_007_Siro\\VO_CharacterStory_Siro001_007_Siro",
+              "@GUID": "{D67242D2-CDA5-4AA3-A53A-ECBAD08407C2}"
+            },
+            {
+              "@Id": "1507027033",
+              "@Name": "VO_CharacterStory_Siro001_008_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_008_Siro\\VO_CharacterStory_Siro001_008_Siro",
+              "@GUID": "{ADAA1CBE-2A73-403B-833F-BBB3F6C9159D}"
+            },
+            {
+              "@Id": "1111547034",
+              "@Name": "VO_CharacterStory_Siro001_009_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_009_Siro\\VO_CharacterStory_Siro001_009_Siro",
+              "@GUID": "{37A112C2-9C87-43A9-9A20-2BB26694BEDC}"
+            },
+            {
+              "@Id": "2367098948",
+              "@Name": "VO_CharacterStory_Siro001_010_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_010_Siro\\VO_CharacterStory_Siro001_010_Siro",
+              "@GUID": "{3081595E-D5CD-4ECA-9DEF-8D70DED7FEEC}"
+            },
+            {
+              "@Id": "1059386227",
+              "@Name": "VO_CharacterStory_Siro001_011_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_011_Siro\\VO_CharacterStory_Siro001_011_Siro",
+              "@GUID": "{ABE557D1-A9B7-4BF6-9BFD-846933BD5716}"
+            },
+            {
+              "@Id": "427976070",
+              "@Name": "VO_CharacterStory_Siro001_012_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_012_Siro\\VO_CharacterStory_Siro001_012_Siro",
+              "@GUID": "{F0934F76-3433-4F50-9BAA-00A6A2E82F2B}"
+            },
+            {
+              "@Id": "3999497237",
+              "@Name": "VO_CharacterStory_Siro001_013_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_013_Siro\\VO_CharacterStory_Siro001_013_Siro",
+              "@GUID": "{18661F87-EBBF-4952-A6DE-1FAFF53C3BF3}"
+            },
+            {
+              "@Id": "2419210256",
+              "@Name": "VO_CharacterStory_Siro001_014_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_014_Siro\\VO_CharacterStory_Siro001_014_Siro",
+              "@GUID": "{89F342B9-3677-466F-969F-E77AE9AFAAC4}"
+            },
+            {
+              "@Id": "3199547583",
+              "@Name": "VO_CharacterStory_Siro001_015_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_015_Siro\\VO_CharacterStory_Siro001_015_Siro",
+              "@GUID": "{A7C58019-0B29-455D-ACB9-57B2945E582E}"
+            },
+            {
+              "@Id": "1927890770",
+              "@Name": "VO_CharacterStory_Siro001_016_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_016_Siro\\VO_CharacterStory_Siro001_016_Siro",
+              "@GUID": "{610BCEE5-BA67-4A9B-8F7E-481CB00E6891}"
+            },
+            {
+              "@Id": "1035376753",
+              "@Name": "VO_CharacterStory_Siro001_017_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_017_Siro\\VO_CharacterStory_Siro001_017_Siro",
+              "@GUID": "{4746E479-DD32-4163-A395-F2F95B7E6C89}"
+            },
+            {
+              "@Id": "3396504860",
+              "@Name": "VO_CharacterStory_Siro001_018_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_018_Siro\\VO_CharacterStory_Siro001_018_Siro",
+              "@GUID": "{55BFE26D-033E-462E-8865-A38337AF2A2A}"
+            },
+            {
+              "@Id": "3954457003",
+              "@Name": "VO_CharacterStory_Siro001_019_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_019_Siro\\VO_CharacterStory_Siro001_019_Siro",
+              "@GUID": "{B7977B94-5BCC-4119-A015-65FD67905FDF}"
+            },
+            {
+              "@Id": "211827271",
+              "@Name": "VO_CharacterStory_Siro001_020_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_020_Siro\\VO_CharacterStory_Siro001_020_Siro",
+              "@GUID": "{D4922B96-679E-4806-92D5-331E3BA9BAF1}"
+            },
+            {
+              "@Id": "1419551416",
+              "@Name": "VO_CharacterStory_Siro001_021_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_021_Siro\\VO_CharacterStory_Siro001_021_Siro",
+              "@GUID": "{75948779-91C4-4662-AEEA-5D33A719F810}"
+            },
+            {
+              "@Id": "2619016820",
+              "@Name": "VO_CharacterStory_Siro001_022_Npc01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_022_Npc01\\VO_CharacterStory_Siro001_022_Npc01",
+              "@GUID": "{D2EB99A3-8DFE-46EA-B4D2-412D090D9DE9}"
+            },
+            {
+              "@Id": "2995624078",
+              "@Name": "VO_CharacterStory_Siro001_023_Npc02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_023_Npc02\\VO_CharacterStory_Siro001_023_Npc02",
+              "@GUID": "{6A9D2379-F835-461D-B256-24E89B280D48}"
+            },
+            {
+              "@Id": "112333051",
+              "@Name": "VO_CharacterStory_Siro001_024_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_024_Siro\\VO_CharacterStory_Siro001_024_Siro",
+              "@GUID": "{71D9F095-F30A-42B7-9F99-005C2D18894F}"
+            },
+            {
+              "@Id": "3472376812",
+              "@Name": "VO_CharacterStory_Siro001_025_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_025_Siro\\VO_CharacterStory_Siro001_025_Siro",
+              "@GUID": "{3E3D063E-C0CE-4E01-B92A-50BB0B362C6B}"
+            },
+            {
+              "@Id": "2138588861",
+              "@Name": "VO_CharacterStory_Siro001_026_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_026_Siro\\VO_CharacterStory_Siro001_026_Siro",
+              "@GUID": "{F12C73DB-E45B-4BE8-A9D0-675F4439D58A}"
+            },
+            {
+              "@Id": "1740549198",
+              "@Name": "VO_CharacterStory_Siro001_027_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_027_Siro\\VO_CharacterStory_Siro001_027_Siro",
+              "@GUID": "{5A36AB29-1F46-4158-AEFE-43CEF2084979}"
+            },
+            {
+              "@Id": "1548594450",
+              "@Name": "VO_CharacterStory_Siro001_028_Npc01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_028_Npc01\\VO_CharacterStory_Siro001_028_Npc01",
+              "@GUID": "{AE0F714D-9581-4BB0-AA33-835EC0947A7B}"
+            },
+            {
+              "@Id": "2494979040",
+              "@Name": "VO_CharacterStory_Siro001_029_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_029_Siro\\VO_CharacterStory_Siro001_029_Siro",
+              "@GUID": "{C79052DD-2692-4C20-87DE-0B16672B9A75}"
+            },
+            {
+              "@Id": "1048508938",
+              "@Name": "VO_CharacterStory_Siro001_030_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_030_Siro\\VO_CharacterStory_Siro001_030_Siro",
+              "@GUID": "{8CEA2486-F9FF-4A26-AFF2-F7716152EFAE}"
+            },
+            {
+              "@Id": "3091359943",
+              "@Name": "VO_CharacterStory_Siro001_031_Npc02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_031_Npc02\\VO_CharacterStory_Siro001_031_Npc02",
+              "@GUID": "{B47E9643-79C1-4CDA-88BD-01BA220FCB2B}"
+            },
+            {
+              "@Id": "2940248840",
+              "@Name": "VO_CharacterStory_Siro001_032_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_032_Siro\\VO_CharacterStory_Siro001_032_Siro",
+              "@GUID": "{B7E614D3-5D5B-4063-B533-466E6D18AA3E}"
+            },
+            {
+              "@Id": "3620286362",
+              "@Name": "VO_CharacterStory_Siro001_033_Npc01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_033_Npc01\\VO_CharacterStory_Siro001_033_Npc01",
+              "@GUID": "{FF26B3A5-8998-4A53-ACD9-A38989918587}"
+            },
+            {
+              "@Id": "3627772382",
+              "@Name": "VO_CharacterStory_Siro001_034_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_034_Siro\\VO_CharacterStory_Siro001_034_Siro",
+              "@GUID": "{4EC03CDC-79F5-44B7-93A8-D5733F9D552C}"
+            },
+            {
+              "@Id": "54627277",
+              "@Name": "VO_CharacterStory_Siro001_035_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_035_Siro\\VO_CharacterStory_Siro001_035_Siro",
+              "@GUID": "{6019D6AF-798F-4F26-89CA-9DACCA0C6BBC}"
+            },
+            {
+              "@Id": "1435798012",
+              "@Name": "VO_CharacterStory_Siro001_036_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_036_Siro\\VO_CharacterStory_Siro001_036_Siro",
+              "@GUID": "{EDAC00B6-AF42-48EF-B650-1DD122352653}"
+            },
+            {
+              "@Id": "2364915211",
+              "@Name": "VO_CharacterStory_Siro001_037_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_037_Siro\\VO_CharacterStory_Siro001_037_Siro",
+              "@GUID": "{9CF53F9E-EF01-4FC2-952C-F792AE22C3C5}"
+            },
+            {
+              "@Id": "8760370",
+              "@Name": "VO_CharacterStory_Siro001_038_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_038_Siro\\VO_CharacterStory_Siro001_038_Siro",
+              "@GUID": "{A27D1506-272D-49DF-BAE3-3CA6875808BC}"
+            },
+            {
+              "@Id": "2998471633",
+              "@Name": "VO_CharacterStory_Siro001_039_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_039_Siro\\VO_CharacterStory_Siro001_039_Siro",
+              "@GUID": "{151F9EB5-28EB-42CC-96BD-685A95A0B371}"
+            },
+            {
+              "@Id": "1527838621",
+              "@Name": "VO_CharacterStory_Siro001_040_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_040_Siro\\VO_CharacterStory_Siro001_040_Siro",
+              "@GUID": "{D214288B-10F4-4C3C-83BA-8E3AF6E2CE5C}"
+            },
+            {
+              "@Id": "1554256430",
+              "@Name": "VO_CharacterStory_Siro001_041_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_041_Siro\\VO_CharacterStory_Siro001_041_Siro",
+              "@GUID": "{B19741E2-4798-41F2-999A-D31FEDB35545}"
+            },
+            {
+              "@Id": "3891522139",
+              "@Name": "VO_CharacterStory_Siro001_042_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_042_Siro\\VO_CharacterStory_Siro001_042_Siro",
+              "@GUID": "{95BA861E-12B7-4BAE-BA03-8EBE358CB5FA}"
+            },
+            {
+              "@Id": "2914918732",
+              "@Name": "VO_CharacterStory_Siro001_043_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_043_Siro\\VO_CharacterStory_Siro001_043_Siro",
+              "@GUID": "{085AF29C-AB5A-4C0D-BEBE-30A25E1081CC}"
+            },
+            {
+              "@Id": "2912767001",
+              "@Name": "VO_CharacterStory_Siro001_044_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_044_Siro\\VO_CharacterStory_Siro001_044_Siro",
+              "@GUID": "{9FFDB511-0C81-4D57-AEF9-4E3554051C74}"
+            },
+            {
+              "@Id": "2517184090",
+              "@Name": "VO_CharacterStory_Siro001_045_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_045_Siro\\VO_CharacterStory_Siro001_045_Siro",
+              "@GUID": "{97D18ECE-3098-429A-AD43-1010AB92E00C}"
+            },
+            {
+              "@Id": "3896044327",
+              "@Name": "VO_CharacterStory_Siro001_046_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_046_Siro\\VO_CharacterStory_Siro001_046_Siro",
+              "@GUID": "{96B2A5B3-EADC-4479-B78A-A7CEEFE0B734}"
+            },
+            {
+              "@Id": "903670040",
+              "@Name": "VO_CharacterStory_Siro001_047_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_047_Siro\\VO_CharacterStory_Siro001_047_Siro",
+              "@GUID": "{A8C6EBE8-6A31-403D-87BE-08B75CC7ED0A}"
+            },
+            {
+              "@Id": "3559487813",
+              "@Name": "VO_CharacterStory_Siro001_048_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_048_Siro\\VO_CharacterStory_Siro001_048_Siro",
+              "@GUID": "{F090A9E3-FF89-4F27-BA00-32E330C4799B}"
+            },
+            {
+              "@Id": "4225105398",
+              "@Name": "VO_CharacterStory_Siro001_049_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_049_Siro\\VO_CharacterStory_Siro001_049_Siro",
+              "@GUID": "{C4CF4C2C-EC84-42BB-A16B-647CB18CCEB2}"
+            },
+            {
+              "@Id": "3534419232",
+              "@Name": "VO_CharacterStory_Siro001_050_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_050_Siro\\VO_CharacterStory_Siro001_050_Siro",
+              "@GUID": "{2DB7514E-ED44-448C-B6BD-E04BB328BC2F}"
+            },
+            {
+              "@Id": "2333016402",
+              "@Name": "VO_CharacterStory_Siro001_051_Npc01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_051_Npc01\\VO_CharacterStory_Siro001_051_Npc01",
+              "@GUID": "{11A77DB9-0AE2-443F-9962-781C7AB9E80A}"
+            },
+            {
+              "@Id": "3084676450",
+              "@Name": "VO_CharacterStory_Siro001_052_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_052_Siro\\VO_CharacterStory_Siro001_052_Siro",
+              "@GUID": "{FBF3209E-198D-4956-8CD7-B8BD7B92DD6A}"
+            },
+            {
+              "@Id": "1826906305",
+              "@Name": "VO_CharacterStory_Siro001_053_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_053_Siro\\VO_CharacterStory_Siro001_053_Siro",
+              "@GUID": "{134A60C2-43E9-44F7-81C2-4C49CC0D4BE7}"
+            },
+            {
+              "@Id": "3466158996",
+              "@Name": "VO_CharacterStory_Siro001_054_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_054_Siro\\VO_CharacterStory_Siro001_054_Siro",
+              "@GUID": "{BF75A685-E572-4321-A39C-8E42741D60D8}"
+            },
+            {
+              "@Id": "1797520451",
+              "@Name": "VO_CharacterStory_Siro001_055_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_055_Siro\\VO_CharacterStory_Siro001_055_Siro",
+              "@GUID": "{57139CBB-9A8C-4537-9AE0-4E75ECE84076}"
+            },
+            {
+              "@Id": "1197344598",
+              "@Name": "VO_CharacterStory_Siro001_056_Siro",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_056_Siro\\VO_CharacterStory_Siro001_056_Siro",
+              "@GUID": "{A2DD93DF-79F0-4116-810D-ED69FE7AEB77}"
+            },
+            {
+              "@Id": "2549662831",
+              "@Name": "VO_CharacterStory_Siro001_900_MergeTemp",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001\\VO_CharacterStory_Siro001_900_MergeTemp\\VO_CharacterStory_Siro001_900_MergeTemp",
+              "@GUID": "{8DA67412-93F2-4DF8-A5B7-350A2B3C5886}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

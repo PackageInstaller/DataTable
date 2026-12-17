@@ -1,0 +1,572 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4243684457",
+        "@GUID": "{30969D51-6B23-454A-BACB-86D22B6FF139}",
+        "@Language": "SFX",
+        "@Hash": "3094499613",
+        "ObjectPath": "\\SoundBanks\\UI\\UI_Login",
+        "ShortName": "UI_Login",
+        "Path": "UI_Login.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4239328934",
+              "@Name": "ASMR_End",
+              "@ObjectPath": "\\Events\\GeneralSetting\\ASMR_End",
+              "@GUID": "{AE2CE122-C39C-4131-AFFF-9072CC61B8C7}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "324475533",
+              "@Name": "ASMR_Start",
+              "@ObjectPath": "\\Events\\GeneralSetting\\ASMR_Start",
+              "@GUID": "{34230FE5-E741-46CB-89C5-AC3FEEBA8466}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1717832255",
+              "@Name": "Battle_End_Sequence_Ducking",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Battle_End_Sequence_Ducking",
+              "@GUID": "{4575BB77-CB5F-4FD2-AE7B-AA348856BF9F}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "4054412281",
+              "@Name": "Battle_Enter_Dialogue_Ducking",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Battle_Enter_Dialogue_Ducking",
+              "@GUID": "{981AF486-184D-48C0-8F17-0EA5C5926D0A}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1050881640",
+              "@Name": "Battle_Enter_Sequence_Ducking",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Battle_Enter_Sequence_Ducking",
+              "@GUID": "{B542C3A6-86C8-4DFA-B901-4BF468D3DB67}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3581115201",
+              "@Name": "Battle_Sequence_Ducking_Resume",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Battle_Sequence_Ducking_Resume",
+              "@GUID": "{83EE6BC8-982E-429A-B66B-E9183904010A}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3819989136",
+              "@Name": "Battle_Trans_Sequence_Ducking",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Battle_Trans_Sequence_Ducking",
+              "@GUID": "{4F7C35CE-D3AD-4130-81CB-94494D17FEAF}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "367261156",
+              "@Name": "BattleReport_2D_In",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\BattleReport\\BattleReport_2D_In",
+              "@GUID": "{7CA305C8-8F8C-47F7-B90A-70DF11D894D8}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1892495331",
+              "@Name": "BattleReport_2D_Out",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\BattleReport\\BattleReport_2D_Out",
+              "@GUID": "{19F2E085-4F76-47D3-9FAE-F0C5B5D64541}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "718951001",
+              "@Name": "BattleReport_3D_In",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\BattleReport\\BattleReport_3D_In",
+              "@GUID": "{5F2D0D38-84AA-42C0-BCF5-3B0001D4DB21}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3014326808",
+              "@Name": "BattleReport_3D_Out",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\BattleReport\\BattleReport_3D_Out",
+              "@GUID": "{50CC658B-26ED-4E72-9A9B-7CA84F1E2CFB}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3199413728",
+              "@Name": "Dialogue_Pause",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Dialogue_Pause",
+              "@GUID": "{7038C768-894C-43F6-B774-87F50B8DDEB8}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3003077179",
+              "@Name": "Dialogue_Resume",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Dialogue_Resume",
+              "@GUID": "{8A4BFD7B-9458-4228-AD75-8B35F435B6A4}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3011821733",
+              "@Name": "Enable_Bypass_VOX_Character_Battle_Reverb",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Enable_Bypass_VOX_Character_Battle_Reverb",
+              "@GUID": "{AA5D5498-DDF2-4651-BB87-BA5410C27A55}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2194609780",
+              "@Name": "Login_Refresh_All",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Login_Refresh_All",
+              "@GUID": "{18A3BE2E-7375-4199-90F5-5C3F56524B1F}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "4101489106",
+              "@Name": "Music_Charashow_Enter",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Music_Charashow_Enter",
+              "@GUID": "{33D1072F-E046-4709-B7BB-49F963280323}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2895730321",
+              "@Name": "Music_Charashow_Resume",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Music_Charashow_Resume",
+              "@GUID": "{F62AF0F3-3D5B-464F-BA62-04CA817C2505}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2476585003",
+              "@Name": "Music_Map_Radio_Off",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Music_Map_Radio_Off",
+              "@GUID": "{314E4BCB-AD6A-47B9-B7F1-F6E8059862EC}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2738500247",
+              "@Name": "Music_Map_Radio_On",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Music_Map_Radio_On",
+              "@GUID": "{F578D30F-D04C-4F0B-A5CE-9702317450E7}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "328261327",
+              "@Name": "Mute_Master_Audio_Bus",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Mute_Master_Audio_Bus",
+              "@GUID": "{BC6C03CC-D656-4C1B-A95F-AF146E312276}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2741649490",
+              "@Name": "Mute_Music",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Mute_Music",
+              "@GUID": "{421A98AA-1CEB-47CF-AC07-A9F8C6F2327E}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2876752973",
+              "@Name": "Mute_VOX_Character_Battle",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Mute_VOX_Character_Battle",
+              "@GUID": "{E0CA3002-31A6-42FD-B3A5-E582CF8881FB}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3485367157",
+              "@Name": "Network_Connected",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Network_Connected",
+              "@GUID": "{F1FD6803-EFED-4075-8815-18C378E0662E}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "973261617",
+              "@Name": "Network_Disconnected",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Network_Disconnected",
+              "@GUID": "{1BB74D22-21A4-4940-B0FA-DD34DC7FCD04}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2622794708",
+              "@Name": "Pause_Battle_SFX_VOX",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Pause_Battle_SFX_VOX",
+              "@GUID": "{DA1764A4-6A51-48EB-B9B5-0B05A468E36A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.395833",
+              "@DurationMax": "0.395833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "886130051",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Pause_Enter.wav",
+                  "Path": "SFX\\UI_Battle_Pause_Enter_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1819894774",
+              "@Name": "Play_SFX_Download",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Play_SFX_Download",
+              "@GUID": "{CDA0B0F1-584C-41A0-A758-25D112DE4FA2}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "139526478",
+              "@Name": "Play_SFX_System_Level_SQ_BattleStart",
+              "@ObjectPath": "\\Events\\UI\\UI_Login\\Play_SFX_System_Level_SQ_BattleStart",
+              "@GUID": "{054026DD-35AB-4239-BBF2-0BFEA168E291}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.834667",
+              "@DurationMax": "8.834667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "83202715",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_LS_Lobby_Setout .wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_LS_Lobby_Setout _CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3345685085",
+              "@Name": "Play_SFX_System_LS_Lobby_Setout",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\old\\Play_SFX_System_LS_Lobby_Setout",
+              "@GUID": "{43139C41-4B3B-4234-ABFE-1048A938F27E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.834667",
+              "@DurationMax": "7.834667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "83202715",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_LS_Lobby_Setout .wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_LS_Lobby_Setout _CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3111234877",
+              "@Name": "Play_UI_BattleReport_Hud",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\BattleReport\\Play_UI_BattleReport_Hud",
+              "@GUID": "{5DED1059-D8C7-4881-83E6-0E6ED861C154}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.133333",
+              "@DurationMax": "1.133333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "202179716",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_System\\UI_System_LoveConfession_PageOpen_02.wav",
+                    "Path": "SFX\\UI\\UI_System\\UI_System_LoveConfession_PageOpen_02_D9E532F2.wem"
+                  },
+                  {
+                    "@Id": "372590739",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_Menu\\SFX_UI_SysMenu_Button_Click_CANCL.wav",
+                    "Path": "SFX\\UI\\UI_Menu\\SFX_UI_SysMenu_Button_Click_CANCL_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "385273779",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_System\\SFX_UI_System_WindowOpen2nd_Click_V3.wav",
+                    "Path": "SFX\\UI\\UI_System\\SFX_UI_System_WindowOpen2nd_Click_V3_32A340B3.wem"
+                  },
+                  {
+                    "@Id": "980411457",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_UI_System_Detail.wav",
+                    "Path": "SFX\\SFX_UI_System_Detail_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2846895232",
+              "@Name": "Play_UI_BattleReport_Score",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\BattleReport\\Play_UI_BattleReport_Score",
+              "@GUID": "{55550524-4608-4D51-9C7F-EA6F9894D6B6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.968503",
+              "@DurationMax": "3.968503",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "40645053",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_System\\SFX_UI_System_Date_Progress.wav",
+                  "Path": "SFX\\UI\\UI_System\\SFX_UI_System_Date_Progress_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "786843695",
+              "@Name": "Reset_Bypass_VOX_Character_Battle_Reverb",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Reset_Bypass_VOX_Character_Battle_Reverb",
+              "@GUID": "{6D8A6D0B-8BC2-4682-95E0-FA5F2089E089}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1776775603",
+              "@Name": "Resume_Battle_SFX_VOX",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Resume_Battle_SFX_VOX",
+              "@GUID": "{8D8D2F44-FA39-4C7A-8456-EB6270BF7129}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.338208",
+              "@DurationMax": "0.338208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "343262332",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Pause_Exit.wav",
+                  "Path": "SFX\\UI_Battle_Pause_Exit_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "452547817",
+              "@Name": "Stop_All",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Stop_All",
+              "@GUID": "{12C714FB-C00F-4392-B152-1CF992FD2E6D}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "287728669",
+              "@Name": "Stop_SFX",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Stop_SFX",
+              "@GUID": "{AA34C7DE-B907-41C4-A031-BA24E799F4B0}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2440630297",
+              "@Name": "Stop_SFX_Batte_Loop",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Stop_SFX_Batte_Loop",
+              "@GUID": "{C089D0DE-3310-4BF1-BF7D-5079EED9AA6B}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2319386135",
+              "@Name": "Stop_SFX_Battle_Motorcycle_Loop",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\Stop_SFX_Battle_Motorcycle_Loop",
+              "@GUID": "{7EA53DEF-B497-4CFB-A6D8-E697D0B69504}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1456208040",
+              "@Name": "Stop_SFX_Download",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Stop_SFX_Download",
+              "@GUID": "{09FB06D5-D64F-44B8-B4E1-9D8FDE9A57C7}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1430112299",
+              "@Name": "Stop_SFX_GameObject",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Stop_SFX_GameObject",
+              "@GUID": "{ADB9AFFC-DE34-414F-9FDC-8A5030BF7542}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "373024538",
+              "@Name": "Stop_UI_BattleReport_Score",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\BattleReport\\Stop_UI_BattleReport_Score",
+              "@GUID": "{9C08E003-8A5E-4CB0-9F67-CA5BA4447395}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2926944661",
+              "@Name": "Stop_VO",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Stop_VO",
+              "@GUID": "{F3D793B4-FE81-418F-9239-0FFEBC9BB450}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2077849011",
+              "@Name": "Stop_VO_GameObject",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Stop_VO_GameObject",
+              "@GUID": "{D8FEAE28-AB94-402D-8581-F7CB668214FE}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3388570462",
+              "@Name": "Stop_VOX_System_Character_Battle",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Stop_VOX_System_Character_Battle",
+              "@GUID": "{29DA88CC-DA61-4E92-9A0D-2AE33F264417}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1717005581",
+              "@Name": "System_Character_Switch",
+              "@ObjectPath": "\\Events\\GeneralSetting\\System_Character_Switch",
+              "@GUID": "{11A0E2E5-496C-4A52-87E8-C55E22FE8803}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2463970277",
+              "@Name": "Tutorial_End",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Tutorial_End",
+              "@GUID": "{E209C9FE-FBC0-4633-832C-806BD6F27A04}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "687730286",
+              "@Name": "Tutorial_Start",
+              "@ObjectPath": "\\Events\\GeneralSetting\\Tutorial_Start",
+              "@GUID": "{D460D19F-27A9-426D-BB4F-8737D7E462BB}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "506340276",
+              "@Name": "UnMute_Master_Audio_Bus",
+              "@ObjectPath": "\\Events\\GeneralSetting\\UnMute_Master_Audio_Bus",
+              "@GUID": "{9BCDAD32-541B-4FD4-A4F3-CDDCCEBE928C}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1441918971",
+              "@Name": "UnMute_Music",
+              "@ObjectPath": "\\Events\\GeneralSetting\\UnMute_Music",
+              "@GUID": "{E844EC0C-EF54-4D9A-8247-20D40A740455}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1659678674",
+              "@Name": "UnMute_VOX_Character_Battle",
+              "@ObjectPath": "\\Events\\GeneralSetting\\GeneralSetting_Battle\\Battle\\UnMute_VOX_Character_Battle",
+              "@GUID": "{ED58230D-D46D-493D-A195-80B8843EB996}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

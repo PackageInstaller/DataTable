@@ -1,0 +1,837 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Hazuki.BP_Vehicle_Hazuki_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Hazuki_Display.BP_Vehicle_Hazuki_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Butterfly",
+      "Mesh": "/Game/SMG/Art/Character/Human/Yeyue/Prop/SK_Butterfly.SK_Butterfly",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Wing",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/SK_T03_New_Wing.SK_T03_New_Wing",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::None",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/SK_T03_New_Ctrl.SK_T03_New_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/SK_T03_New.SK_T03_New",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MI_T03_Part.MI_T03_Part",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MI_T03_Main.MI_T03_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/MI_T0X_Tyre_03.MI_T0X_Tyre_03"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_deng_001.NS_Yeyue_advanced_J5_deng_001",
+          "SocketName": "M_ftWheel_ring_02_jnt",
+          "RelativeLoc": [
+            -0.359334,
+            1e-05,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_deng_001.NS_Yeyue_advanced_J5_deng_001",
+          "SocketName": "R_propRing_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_deng_001.NS_Yeyue_advanced_J5_deng_001",
+          "SocketName": "L_propRing_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_hudie_JN.NS_Yeyue_advanced_J5_hudie_JN",
+          "SocketName": "R_prop_02_jnt",
+          "RelativeLoc": [
+            -18.905115,
+            -1.393165,
+            11.36195
+          ],
+          "RelativeRot": [
+            -8.549504,
+            -8.484455,
+            -0.000334
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_hudie_JN.NS_Yeyue_advanced_J5_hudie_JN",
+          "SocketName": "L_prop_02_jnt",
+          "RelativeLoc": [
+            15.556252,
+            12.304708,
+            -15.775702
+          ],
+          "RelativeRot": [
+            31.544436,
+            -156.233566,
+            -192.137512
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_small.NS_Yeyue_advanced_J5_light_small",
+          "SocketName": "body",
+          "RelativeLoc": [
+            14.450319,
+            66.216591,
+            23.257263
+          ],
+          "RelativeRot": [
+            65.162216,
+            -20.507227,
+            -170.480881
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_small.NS_Yeyue_advanced_J5_light_small",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -15.968486,
+            65.889435,
+            23.398102
+          ],
+          "RelativeRot": [
+            59.688854,
+            -145.766922,
+            2.023491
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J1_wheel.NS_Yeyue_advanced_J1_wheel",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J1_wheel.NS_Yeyue_advanced_J1_wheel",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J1_light_lb_2.NS_Yeyue_advanced_J1_light_lb_2",
+          "SocketName": "L_prop_02_jnt",
+          "RelativeLoc": [
+            42.437481,
+            26.700859,
+            -2.190428
+          ],
+          "RelativeRot": [
+            -76.027512,
+            -23.998056,
+            141.029053
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J1_light_lb_2.NS_Yeyue_advanced_J1_light_lb_2",
+          "SocketName": "R_prop_02_jnt",
+          "RelativeLoc": [
+            -50.204948,
+            5.505501,
+            -3.302907
+          ],
+          "RelativeRot": [
+            -78.023148,
+            -28.226875,
+            -72.768028
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_JN.NS_Yeyue_advanced_J5_light_JN",
+          "SocketName": "L_prop_02_jnt",
+          "RelativeLoc": [
+            40.52396,
+            25.566702,
+            2.426727
+          ],
+          "RelativeRot": [
+            -68.348244,
+            -2.606137,
+            115.154411
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_JN.NS_Yeyue_advanced_J5_light_JN",
+          "SocketName": "R_prop_02_jnt",
+          "RelativeLoc": [
+            -48.252033,
+            6.561021,
+            7.22485
+          ],
+          "RelativeRot": [
+            -73.899429,
+            178.092468,
+            74.472748
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/SK_T03_New_Ctrl.SK_T03_New_Ctrl",
+      "VehicleMeshMaterials": [
+        "/Game/SMG/Art/LookDev/Materials/MI_Unlit_Black.MI_Unlit_Black"
+      ],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T03_New/Model/SK_T03_New.SK_T03_New",
+      "DerivedMeshMaterials": [
+        "None"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_ll.NS_Yeyue_advanced_J5_light_ll",
+          "SocketName": "L_prop_02_jnt",
+          "RelativeLoc": [
+            42.437481,
+            26.700859,
+            -2.190428
+          ],
+          "RelativeRot": [
+            -76.027512,
+            -23.998056,
+            141.029053
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_lb.NS_Yeyue_advanced_J5_light_lb",
+          "SocketName": "R_prop_02_jnt",
+          "RelativeLoc": [
+            -50.248993,
+            4.831264,
+            -3.703811
+          ],
+          "RelativeRot": [
+            -78.023148,
+            -28.226875,
+            -72.768028
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_hudie_JN.NS_Yeyue_advanced_J5_hudie_JN",
+          "SocketName": "R_prop_02_jnt",
+          "RelativeLoc": [
+            -18.905115,
+            -1.393165,
+            11.36195
+          ],
+          "RelativeRot": [
+            -8.549504,
+            -8.484455,
+            -0.000334
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_hudie_JN.NS_Yeyue_advanced_J5_hudie_JN",
+          "SocketName": "L_prop_02_jnt",
+          "RelativeLoc": [
+            15.556252,
+            12.304708,
+            -15.775702
+          ],
+          "RelativeRot": [
+            31.544436,
+            -156.233566,
+            -192.137512
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_small.NS_Yeyue_advanced_J5_light_small",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -15.968486,
+            65.889435,
+            23.398102
+          ],
+          "RelativeRot": [
+            59.688854,
+            -145.766922,
+            2.023491
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_small.NS_Yeyue_advanced_J5_light_small",
+          "SocketName": "body",
+          "RelativeLoc": [
+            14.450319,
+            66.216591,
+            23.257263
+          ],
+          "RelativeRot": [
+            65.162216,
+            -20.507227,
+            -170.480881
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_wheel_rear.NS_Yeyue_advanced_J5_wheel_rear",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            -165.96373,
+            104.036102
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_wheel_front.NS_Yeyue_advanced_J5_wheel_front",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -0.000847,
+            2.935911,
+            2e-06
+          ],
+          "RelativeRot": [
+            -90.0,
+            -18.90769,
+            18.907742
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_deng_001.NS_Yeyue_advanced_J5_deng_001",
+          "SocketName": "M_ftWheel_ring_02_jnt",
+          "RelativeLoc": [
+            -0.359334,
+            1e-05,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_deng_001.NS_Yeyue_advanced_J5_deng_001",
+          "SocketName": "R_propRing_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_deng_001.NS_Yeyue_advanced_J5_deng_001",
+          "SocketName": "L_propRing_02_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_rear.NS_Yeyue_advanced_J5_rear",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            -52.744026,
+            0.000702,
+            -18.268545
+          ],
+          "RelativeRot": [
+            -66.826469,
+            179.999146,
+            -179.999985
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_front_trail.NS_Yeyue_advanced_J5_front_trail",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            -4.964897,
+            25.824074,
+            8.019396
+          ],
+          "RelativeRot": [
+            90.0,
+            90.0,
+            85.17392
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_body_trail.NS_Yeyue_advanced_J5_body_trail",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -9.419494,
+            -5.991653,
+            73.203537
+          ],
+          "RelativeRot": [
+            -4.192905,
+            -179.932587,
+            179.657944
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_jian_001.NS_Yeyue_advanced_J5_jian_001",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            31.0,
+            -30.0,
+            11.0
+          ],
+          "RelativeRot": [
+            38.551468,
+            -180.0,
+            180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_jian_002.NS_Yeyue_advanced_J5_jian_002",
+          "SocketName": "R_prop_01_jnt",
+          "RelativeLoc": [
+            -17.073778,
+            4.605651,
+            -0.352638
+          ],
+          "RelativeRot": [
+            28.164734,
+            97.858215,
+            104.972702
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_hudie.NS_Yeyue_advanced_J5_hudie",
+          "SocketName": "seatB",
+          "RelativeLoc": [
+            4.85,
+            0.45,
+            -0.95
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_JN.NS_Yeyue_advanced_J5_light_JN",
+          "SocketName": "L_prop_02_jnt",
+          "RelativeLoc": [
+            40.52396,
+            25.566702,
+            2.426727
+          ],
+          "RelativeRot": [
+            -68.348244,
+            -2.606137,
+            115.154411
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Advanced/NS_Yeyue_advanced_J5_light_JN.NS_Yeyue_advanced_J5_light_JN",
+          "SocketName": "R_prop_02_jnt",
+          "RelativeLoc": [
+            -48.252033,
+            6.561021,
+            7.22485
+          ],
+          "RelativeRot": [
+            -73.899429,
+            178.092468,
+            74.472748
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Yeyue/NS_Resident/NS_YEYUE_attack_Sparke.NS_YEYUE_attack_Sparke",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            -115.345627,
+            39.937977
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_1_Montage.AM_Yeyue_Lobby_Motorshow_1_Montage",
+      "AdditionalMeshAnim": {
+        "Butterfly": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_Butterfly_Montage.AM_Yeyue_Lobby_Motorshow_Butterfly_Montage"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_2_Montage.AM_Yeyue_Lobby_Motorshow_2_Montage",
+      "AdditionalMeshAnim": {
+        "Butterfly": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_Butterfly_Montage.AM_Yeyue_Lobby_Motorshow_Butterfly_Montage",
+        "Wing": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_Wing_2_Montage.AM_Yeyue_Lobby_Motorshow_Wing_2_Montage"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_Specialldle_Montage.AM_Yeyue_Lobby_Motorshow_Specialldle_Montage",
+        "AdditionalMeshAnim": {
+          "Butterfly": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_Specialldle_Butterfly.AM_Yeyue_Lobby_Motorshow_Specialldle_Butterfly",
+          "Wing": "/Game/SMG/Art/Character/Human/Yeyue/Animation/Lobby/New/AM_Yeyue_Lobby_Motorshow_Specialldle_Wing.AM_Yeyue_Lobby_Motorshow_Specialldle_Wing"
+        },
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Hazuki.SFX_System_Character_Hazuki"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      -0.000183,
+      -9.120674
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      -0.018097,
+      4.469086
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -45.0,
+    14.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Hazuki.T_Dynamic_Motor_Hazuki",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Hazuki.T_Dynamic_GachaMotor_S_Hazuki"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -120.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -20.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -50.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Yeyue_AllAttack_VFX.LS_Yeyue_AllAttack_VFX"
+}

@@ -1,0 +1,60 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "759996064",
+        "@GUID": "{8AFCE209-28C6-47A8-9AB2-38D5D8B02BC1}",
+        "@Language": "SFX",
+        "@Hash": "2982420665",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_VehicleLv\\BNK_VO_Tutorial_VehicleLv",
+        "ShortName": "BNK_VO_Tutorial_VehicleLv",
+        "Path": "BNK_VO_Tutorial_VehicleLv.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1444210749",
+              "@Name": "Play_VO_Tutorial_VehicleLv_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_VehicleLv\\Play_VO_Tutorial_VehicleLv_001_Kyre",
+              "@GUID": "{B398C457-D9B8-453F-ACA0-374910A2DAF6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "807681056",
+              "@Name": "Play_VO_Tutorial_VehicleLv_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_VehicleLv\\Play_VO_Tutorial_VehicleLv_002_Kyre",
+              "@GUID": "{3E7385D8-5DCA-4197-A16A-58CF3D35B545}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "107297018",
+              "@Name": "VO_Tutorial_VehicleLv_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_VehicleLv\\VO_Tutorial_VehicleLv\\VO_Tutorial_VehicleLv_001_Kyre\\VO_Tutorial_VehicleLv_001_Kyre",
+              "@GUID": "{E8410A4C-B5CE-4B79-ACCF-4F424A8E4907}"
+            },
+            {
+              "@Id": "424199291",
+              "@Name": "VO_Tutorial_VehicleLv_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_VehicleLv\\VO_Tutorial_VehicleLv\\VO_Tutorial_VehicleLv_002_Kyre\\VO_Tutorial_VehicleLv_002_Kyre",
+              "@GUID": "{3EE0FC05-E34E-4AF2-A852-5857904C3EE0}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

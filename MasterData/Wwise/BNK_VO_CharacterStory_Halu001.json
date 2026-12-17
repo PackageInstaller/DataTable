@@ -1,0 +1,1022 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "113259333",
+        "@GUID": "{39D3CE74-5E4F-4FF3-A753-D4CBE72E352E}",
+        "@Language": "SFX",
+        "@Hash": "676589039",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\BNK_VO_CharacterStory_Halu001",
+        "ShortName": "BNK_VO_CharacterStory_Halu001",
+        "Path": "BNK_VO_CharacterStory_Halu001.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1873448027",
+              "@Name": "Play_VO_CharacterStory_Halu001_001_HLNPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_001_HLNPC01",
+              "@GUID": "{270FDB6B-738F-47CE-A87E-6529DBFD4201}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3164224988",
+              "@Name": "Play_VO_CharacterStory_Halu001_002_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_002_Halu",
+              "@GUID": "{4B2C95B8-A6B0-4431-80B1-5A70A2F55466}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2768099447",
+              "@Name": "Play_VO_CharacterStory_Halu001_003_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_003_Halu",
+              "@GUID": "{44E9F41B-DB1A-4B8A-8E37-8131A327A5D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "49366346",
+              "@Name": "Play_VO_CharacterStory_Halu001_004_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_004_Halu",
+              "@GUID": "{5E7525A7-93E2-4675-A0B5-9E71B48A3BFA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2290421517",
+              "@Name": "Play_VO_CharacterStory_Halu001_005_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_005_Halu",
+              "@GUID": "{28878798-0057-4C36-8265-12A940C74D7E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "680600184",
+              "@Name": "Play_VO_CharacterStory_Halu001_006_HLNPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_006_HLNPC01",
+              "@GUID": "{A48FA38F-4535-43CA-9A6D-DF9B6CEFFED9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "312714491",
+              "@Name": "Play_VO_CharacterStory_Halu001_007_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_007_Halu",
+              "@GUID": "{05459F5E-6E78-418C-8549-5318678A622C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "669371002",
+              "@Name": "Play_VO_CharacterStory_Halu001_008_HLNPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_008_HLNPC01",
+              "@GUID": "{76442928-8B1D-4330-AD70-77A38144D6A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "950166883",
+              "@Name": "Play_VO_CharacterStory_Halu001_009_HLNPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_009_HLNPC01",
+              "@GUID": "{1461B842-9FA2-4C57-8BA1-120E0CF0BDE4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2794880615",
+              "@Name": "Play_VO_CharacterStory_Halu001_010_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_010_Halu",
+              "@GUID": "{5C55E560-32FF-4C6D-960D-2717EC412636}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3195439436",
+              "@Name": "Play_VO_CharacterStory_Halu001_011_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_011_Halu",
+              "@GUID": "{E6EE4E41-FBE4-431D-BC0C-CC649005D035}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "866957625",
+              "@Name": "Play_VO_CharacterStory_Halu001_012_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_012_Halu",
+              "@GUID": "{1555A739-866B-4143-B642-F0A592BE3DDC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1566064226",
+              "@Name": "Play_VO_CharacterStory_Halu001_013_HLNPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_013_HLNPC01",
+              "@GUID": "{B8D24A4D-A310-494D-9BEC-7FDA2BDCD4F2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1388380345",
+              "@Name": "Play_VO_CharacterStory_Halu001_014_HLNPC01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_014_HLNPC01",
+              "@GUID": "{46F6131C-847F-4B0E-9556-5548ECD249E1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4292691120",
+              "@Name": "Play_VO_CharacterStory_Halu001_015_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_015_Halu",
+              "@GUID": "{83600EBF-C3EF-4720-B38B-9C5B6E9E1DA5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1768774196",
+              "@Name": "Play_VO_CharacterStory_Halu001_016_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_016_HLNPC02",
+              "@GUID": "{BB35513B-82CA-4DB4-9FBC-05A37EBC0B4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3588478989",
+              "@Name": "Play_VO_CharacterStory_Halu001_017_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_017_HLNPC02",
+              "@GUID": "{B8D65AF8-5759-4DFD-91D3-623AB1FA576C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1591462319",
+              "@Name": "Play_VO_CharacterStory_Halu001_018_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_018_Halu",
+              "@GUID": "{0BABC388-E86E-4AD6-B9DC-79289FCD5E2C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3651180436",
+              "@Name": "Play_VO_CharacterStory_Halu001_019_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_019_Halu",
+              "@GUID": "{0E4E8FCD-7B16-4DE1-A20D-7EF5C0EB9A8D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2971330855",
+              "@Name": "Play_VO_CharacterStory_Halu001_020_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_020_HLNPC02",
+              "@GUID": "{40B79A69-A21F-4577-84E5-CF7E653CFBC0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1383869535",
+              "@Name": "Play_VO_CharacterStory_Halu001_021_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_021_Halu",
+              "@GUID": "{4577AB64-7D4A-4DFB-809D-AA1195D4EDA3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2035883545",
+              "@Name": "Play_VO_CharacterStory_Halu001_022_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_022_HLNPC02",
+              "@GUID": "{101A85EB-15A6-4E96-8946-330352624645}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "392391441",
+              "@Name": "Play_VO_CharacterStory_Halu001_023_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_023_Halu",
+              "@GUID": "{C48DEED5-5B65-4A13-995B-ECD7233BC8DB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1386965027",
+              "@Name": "Play_VO_CharacterStory_Halu001_024_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_024_HLNPC02",
+              "@GUID": "{6C963F35-593E-4572-9E06-91194FD5B109}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3832905298",
+              "@Name": "Play_VO_CharacterStory_Halu001_025_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_025_HLNPC02",
+              "@GUID": "{CEE1C409-7A08-4F8B-AED9-CF08E7655D00}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4075344978",
+              "@Name": "Play_VO_CharacterStory_Halu001_026_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_026_Halu",
+              "@GUID": "{ADF438D3-06B9-40C1-A692-EFCE65272125}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1659697868",
+              "@Name": "Play_VO_CharacterStory_Halu001_027_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_027_HLNPC02",
+              "@GUID": "{F69E54ED-4438-41BB-923E-DC87A9DF485E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1253182239",
+              "@Name": "Play_VO_CharacterStory_Halu001_028_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_028_HLNPC02",
+              "@GUID": "{30BA280A-D1B6-484A-AD4D-8D5326175B4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3655145879",
+              "@Name": "Play_VO_CharacterStory_Halu001_029_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_029_Halu",
+              "@GUID": "{0F3A8450-8594-49B3-8149-25CEB3268ABF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2964497437",
+              "@Name": "Play_VO_CharacterStory_Halu001_030_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_030_Halu",
+              "@GUID": "{2D3ECB3A-506D-4D62-857C-D7AC7BD6C60E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1417679533",
+              "@Name": "Play_VO_CharacterStory_Halu001_031_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_031_HLNPC02",
+              "@GUID": "{9B5918DA-B54E-4F4A-BF3D-42D3A1369A1A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2812008538",
+              "@Name": "Play_VO_CharacterStory_Halu001_032_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_032_HLNPC02",
+              "@GUID": "{FEA2CF46-0F85-4F55-872A-A82A4EE2ED4A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1350804688",
+              "@Name": "Play_VO_CharacterStory_Halu001_033_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_033_Halu",
+              "@GUID": "{5D9B0DA1-7F3F-46B3-B3D7-415D4BBDDB8F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1011673689",
+              "@Name": "Play_VO_CharacterStory_Halu001_034_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_034_Halu",
+              "@GUID": "{6C57C05C-38C9-44DD-A1DE-A60FAE883DAB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1412335654",
+              "@Name": "Play_VO_CharacterStory_Halu001_035_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_035_Halu",
+              "@GUID": "{2FD940E2-BEC7-498D-90B8-C42F8E9234C4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1272558814",
+              "@Name": "Play_VO_CharacterStory_Halu001_036_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_036_HLNPC02",
+              "@GUID": "{048F6A42-171D-4CE2-A7DB-F12F107D0E02}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3172699695",
+              "@Name": "Play_VO_CharacterStory_Halu001_037_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_037_HLNPC02",
+              "@GUID": "{2B606A24-4DD8-4406-BA35-ED9505C6135D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3871718917",
+              "@Name": "Play_VO_CharacterStory_Halu001_038_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_038_Halu",
+              "@GUID": "{C60ABE3C-51D8-430F-BCA0-9D173331026A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3364331970",
+              "@Name": "Play_VO_CharacterStory_Halu001_039_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_039_Halu",
+              "@GUID": "{0844D19B-7F02-41BE-B811-D94D79AFFEAC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1842703205",
+              "@Name": "Play_VO_CharacterStory_Halu001_040_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_040_HLNPC02",
+              "@GUID": "{8CD5EFAD-FDD8-44C7-BCBF-477F50FA2A41}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "730219628",
+              "@Name": "Play_VO_CharacterStory_Halu001_041_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_041_HLNPC02",
+              "@GUID": "{19E9BCE1-0C12-499C-9252-57EBEF723A3B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3984656872",
+              "@Name": "Play_VO_CharacterStory_Halu001_042_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_042_Halu",
+              "@GUID": "{74FED24E-1B44-4721-85CB-AE23D18243B9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1473355075",
+              "@Name": "Play_VO_CharacterStory_Halu001_043_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_043_Halu",
+              "@GUID": "{A3ACB97B-10D6-435E-BA03-4CC3FB7703A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2792270009",
+              "@Name": "Play_VO_CharacterStory_Halu001_044_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_044_HLNPC02",
+              "@GUID": "{FA7EE0E8-3A7D-4118-B905-7628148BA9A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "962743712",
+              "@Name": "Play_VO_CharacterStory_Halu001_045_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_045_HLNPC02",
+              "@GUID": "{08524AAB-C8A1-4034-AF0D-F76E5BD81316}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2103600996",
+              "@Name": "Play_VO_CharacterStory_Halu001_046_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_046_Halu",
+              "@GUID": "{A4B00913-07BD-47E5-8C89-D1AF9166B17C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2223543830",
+              "@Name": "Play_VO_CharacterStory_Halu001_047_HLNPC02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_047_HLNPC02",
+              "@GUID": "{0CE0C983-7506-4DFF-9478-B476D44290AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2938696586",
+              "@Name": "Play_VO_CharacterStory_Halu001_048_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_048_Halu",
+              "@GUID": "{833A3C6E-CBC5-4704-B48A-05046A92801C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "884784717",
+              "@Name": "Play_VO_CharacterStory_Halu001_049_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_049_Halu",
+              "@GUID": "{EB475969-DCFD-46FB-AE6E-F2528F5A2CE0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1139313651",
+              "@Name": "Play_VO_CharacterStory_Halu001_050_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_050_Halu",
+              "@GUID": "{9AC463B0-1B8C-4C77-B55C-71488B83B44B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3348601368",
+              "@Name": "Play_VO_CharacterStory_Halu001_051_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_051_Halu",
+              "@GUID": "{47D4394C-97D4-4E33-9C9D-E02D489FA157}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1166293413",
+              "@Name": "Play_VO_CharacterStory_Halu001_052_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_052_Halu",
+              "@GUID": "{C7D5E7D0-348B-45FF-8D20-0C7F0B03E74D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "988495074",
+              "@Name": "Play_VO_CharacterStory_Halu001_053_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_053_Halu",
+              "@GUID": "{17F045C4-A7D8-4E9D-8C05-615E8018813F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3696782319",
+              "@Name": "Play_VO_CharacterStory_Halu001_054_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_054_Halu",
+              "@GUID": "{3130CA83-77C7-46F7-B97B-9D90515409EE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1503213012",
+              "@Name": "Play_VO_CharacterStory_Halu001_055_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_055_Halu",
+              "@GUID": "{69EB894C-0C11-4F40-A115-BB7F06CFBD2F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2098551073",
+              "@Name": "Play_VO_CharacterStory_Halu001_056_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_056_Halu",
+              "@GUID": "{C8E31EB0-439F-44DB-B8F5-9FDE4DFFF195}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1270317486",
+              "@Name": "Play_VO_CharacterStory_Halu001_057_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_057_Halu",
+              "@GUID": "{8DAB47DE-7B0F-49D6-8273-ABDB55469AAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2910849579",
+              "@Name": "Play_VO_CharacterStory_Halu001_058_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_058_Halu",
+              "@GUID": "{32F3261C-F1B3-4907-B780-A424E498E771}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3311408624",
+              "@Name": "Play_VO_CharacterStory_Halu001_059_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_059_Halu",
+              "@GUID": "{80901A9A-5BE0-42E1-94C3-E47D23EE66C5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2230494640",
+              "@Name": "Play_VO_CharacterStory_Halu001_060_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_060_Halu",
+              "@GUID": "{5CC13D9A-E2F4-4FDF-A7BA-CB53777E6467}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1871409387",
+              "@Name": "Play_VO_CharacterStory_Halu001_061_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_061_Halu",
+              "@GUID": "{F2BBA5B5-1ACC-460C-8B51-76AF3E2F31AA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3424159610",
+              "@Name": "Play_VO_CharacterStory_Halu001_062_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_062_Halu",
+              "@GUID": "{9D78453F-BFA5-48F4-9AB1-F6155FC017A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "386419837",
+              "@Name": "Play_VO_CharacterStory_Halu001_063_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_063_Halu",
+              "@GUID": "{69730C45-8FFE-4335-8E04-CE36B1A3D5BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1133242956",
+              "@Name": "Play_VO_CharacterStory_Halu001_064_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_064_Halu",
+              "@GUID": "{CBB3F716-FBC2-43BA-9DEB-18D6112A9E8C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "732684135",
+              "@Name": "Play_VO_CharacterStory_Halu001_065_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_065_Halu",
+              "@GUID": "{0D0D7741-7D35-4151-94AE-14329B39759D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3087648390",
+              "@Name": "Play_VO_CharacterStory_Halu001_066_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_066_Halu",
+              "@GUID": "{E4C98D34-66F9-47BC-B980-F3A57F3AE8D4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3099728441",
+              "@Name": "Play_VO_CharacterStory_Halu001_067_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_067_Halu",
+              "@GUID": "{380E7EE0-D3AA-4041-AC2D-A9AD5924BF20}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3051491800",
+              "@Name": "Play_VO_CharacterStory_Halu001_068_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_068_Halu",
+              "@GUID": "{BE2A5782-E659-4734-87FF-84A3B52DBA9D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "99976371",
+              "@Name": "Play_VO_CharacterStory_Halu001_069_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_069_Halu",
+              "@GUID": "{EF550C24-469E-41AC-8F34-9E9740648A78}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2048788265",
+              "@Name": "Play_VO_CharacterStory_Halu001_070_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_070_Halu",
+              "@GUID": "{9AB8ADA2-E17B-4EC2-812E-1BDAF25582C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2455256502",
+              "@Name": "Play_VO_CharacterStory_Halu001_071_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_071_Halu",
+              "@GUID": "{04A274C3-41E6-4967-B5FF-CADCB6CBB25C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3040163159",
+              "@Name": "Play_VO_CharacterStory_Halu001_072_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_072_Halu",
+              "@GUID": "{46876AF3-3B16-4625-B664-97EBA2D32CD5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3436288700",
+              "@Name": "Play_VO_CharacterStory_Halu001_073_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_073_Halu",
+              "@GUID": "{44888721-FAF3-4741-9B7D-1B050FD4212B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2509193325",
+              "@Name": "Play_VO_CharacterStory_Halu001_074_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_074_Halu",
+              "@GUID": "{991149D0-9449-4798-A9A7-56FBCFAE4F1E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "321430058",
+              "@Name": "Play_VO_CharacterStory_Halu001_075_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_075_Halu",
+              "@GUID": "{A23D08D4-4687-47E3-A82F-AD3DCBC16C69}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "584778203",
+              "@Name": "Play_VO_CharacterStory_Halu001_076_Halu",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterStory\\VO_CharacterStory_Halu001\\Play_VO_CharacterStory_Halu001_076_Halu",
+              "@GUID": "{5E3A51B4-346A-4358-910C-583DD41A9D6D}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3901468386",
+              "@Name": "VO_CharacterStory_Halu001_001_HLNPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_001_HLNPC01\\VO_CharacterStory_Halu001_001_HLNPC01",
+              "@GUID": "{F2D7964F-AD51-4A48-99FD-CDC769F68878}"
+            },
+            {
+              "@Id": "3145334759",
+              "@Name": "VO_CharacterStory_Halu001_002_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_002_Halu\\VO_CharacterStory_Halu001_002_Halu",
+              "@GUID": "{3B0D5EE2-EABB-42ED-9C58-823F54F94CA3}"
+            },
+            {
+              "@Id": "3545893580",
+              "@Name": "VO_CharacterStory_Halu001_003_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_003_Halu\\VO_CharacterStory_Halu001_003_Halu",
+              "@GUID": "{73627822-7372-4F7F-AA99-5FA02949C4AF}"
+            },
+            {
+              "@Id": "2799070461",
+              "@Name": "VO_CharacterStory_Halu001_004_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_004_Halu\\VO_CharacterStory_Halu001_004_Halu",
+              "@GUID": "{27FD824A-2B6A-4028-AE01-217CB2B12BA7}"
+            },
+            {
+              "@Id": "1541842938",
+              "@Name": "VO_CharacterStory_Halu001_005_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_005_Halu\\VO_CharacterStory_Halu001_005_Halu",
+              "@GUID": "{68D6976F-BDB3-4BCB-834E-D68811CD55B4}"
+            },
+            {
+              "@Id": "3723784505",
+              "@Name": "VO_CharacterStory_Halu001_006_HLNPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_006_HLNPC01\\VO_CharacterStory_Halu001_006_HLNPC01",
+              "@GUID": "{512C7436-9C27-4892-8EC4-38434CB77044}"
+            },
+            {
+              "@Id": "348177968",
+              "@Name": "VO_CharacterStory_Halu001_007_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_007_Halu\\VO_CharacterStory_Halu001_007_Halu",
+              "@GUID": "{2F72AC99-4A81-464D-ABDD-1E273F8C9A24}"
+            },
+            {
+              "@Id": "1348660787",
+              "@Name": "VO_CharacterStory_Halu001_008_HLNPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_008_HLNPC01\\VO_CharacterStory_Halu001_008_HLNPC01",
+              "@GUID": "{735D5CA9-CCD9-4C60-AB76-A07140D6DA0A}"
+            },
+            {
+              "@Id": "3726373450",
+              "@Name": "VO_CharacterStory_Halu001_009_HLNPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_009_HLNPC01\\VO_CharacterStory_Halu001_009_HLNPC01",
+              "@GUID": "{4D8522D2-4982-4519-87F5-811E33664691}"
+            },
+            {
+              "@Id": "1069636608",
+              "@Name": "VO_CharacterStory_Halu001_010_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_010_Halu\\VO_CharacterStory_Halu001_010_Halu",
+              "@GUID": "{DC9E7BC5-1D4C-43C4-AF32-311FBC7ED10C}"
+            },
+            {
+              "@Id": "663168635",
+              "@Name": "VO_CharacterStory_Halu001_011_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_011_Halu\\VO_CharacterStory_Halu001_011_Halu",
+              "@GUID": "{B57A8302-9DFC-4013-BEDC-8C574D5413C3}"
+            },
+            {
+              "@Id": "399820490",
+              "@Name": "VO_CharacterStory_Halu001_012_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_012_Halu\\VO_CharacterStory_Halu001_012_Halu",
+              "@GUID": "{7F25F455-62D4-48EA-87E7-F669143367F0}"
+            },
+            {
+              "@Id": "4142897511",
+              "@Name": "VO_CharacterStory_Halu001_013_HLNPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_013_HLNPC01\\VO_CharacterStory_Halu001_013_HLNPC01",
+              "@GUID": "{F5E84455-EEDA-4942-B22A-E2FE3764A5DC}"
+            },
+            {
+              "@Id": "2937348988",
+              "@Name": "VO_CharacterStory_Halu001_014_HLNPC01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_014_HLNPC01\\VO_CharacterStory_Halu001_014_HLNPC01",
+              "@GUID": "{9772CFC6-DA3B-4D46-AF5A-36ED9279329B}"
+            },
+            {
+              "@Id": "3118553591",
+              "@Name": "VO_CharacterStory_Halu001_015_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_015_Halu\\VO_CharacterStory_Halu001_015_Halu",
+              "@GUID": "{9FED441E-6453-4E45-92C8-F28656BDD55F}"
+            },
+            {
+              "@Id": "3931361233",
+              "@Name": "VO_CharacterStory_Halu001_016_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_016_HLNPC02\\VO_CharacterStory_Halu001_016_HLNPC02",
+              "@GUID": "{28C5B97D-67F5-4AC9-998A-95DDC053927D}"
+            },
+            {
+              "@Id": "4208852184",
+              "@Name": "VO_CharacterStory_Halu001_017_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_017_HLNPC02\\VO_CharacterStory_Halu001_017_HLNPC02",
+              "@GUID": "{D3686CB4-B00F-4F19-8B24-7791A9374366}"
+            },
+            {
+              "@Id": "1021426216",
+              "@Name": "VO_CharacterStory_Halu001_018_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_018_Halu\\VO_CharacterStory_Halu001_018_Halu",
+              "@GUID": "{6A15FD0C-F262-4E8E-97AD-323F2A5A283F}"
+            },
+            {
+              "@Id": "2805091715",
+              "@Name": "VO_CharacterStory_Halu001_019_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_019_Halu\\VO_CharacterStory_Halu001_019_Halu",
+              "@GUID": "{289FB548-C1A7-435D-8EE1-C97C39294DD8}"
+            },
+            {
+              "@Id": "3012349042",
+              "@Name": "VO_CharacterStory_Halu001_020_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_020_HLNPC02\\VO_CharacterStory_Halu001_020_HLNPC02",
+              "@GUID": "{4FC41FED-F625-4A4C-9451-954DEC537660}"
+            },
+            {
+              "@Id": "2102340200",
+              "@Name": "VO_CharacterStory_Halu001_021_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_021_Halu\\VO_CharacterStory_Halu001_021_Halu",
+              "@GUID": "{9D3C81FB-4A53-4C9F-B91A-93CB9CE84109}"
+            },
+            {
+              "@Id": "2695055852",
+              "@Name": "VO_CharacterStory_Halu001_022_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_022_HLNPC02\\VO_CharacterStory_Halu001_022_HLNPC02",
+              "@GUID": "{E271D8D0-4638-465D-94F7-8DFC52E30426}"
+            },
+            {
+              "@Id": "4112158706",
+              "@Name": "VO_CharacterStory_Halu001_023_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_023_Halu\\VO_CharacterStory_Halu001_023_Halu",
+              "@GUID": "{EBC37758-CF7E-4D18-9E19-5D6C0103CCDC}"
+            },
+            {
+              "@Id": "4188380054",
+              "@Name": "VO_CharacterStory_Halu001_024_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_024_HLNPC02\\VO_CharacterStory_Halu001_024_HLNPC02",
+              "@GUID": "{3414615E-B7B3-4C64-B600-C29FDCA16E38}"
+            },
+            {
+              "@Id": "1189229767",
+              "@Name": "VO_CharacterStory_Halu001_025_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_025_HLNPC02\\VO_CharacterStory_Halu001_025_HLNPC02",
+              "@GUID": "{3E2650F9-A2FA-4F3A-AE1D-407F00E13F32}"
+            },
+            {
+              "@Id": "99616561",
+              "@Name": "VO_CharacterStory_Halu001_026_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_026_Halu\\VO_CharacterStory_Halu001_026_Halu",
+              "@GUID": "{239691AA-4865-4079-B2E3-A6AC3097E7E7}"
+            },
+            {
+              "@Id": "462138937",
+              "@Name": "VO_CharacterStory_Halu001_027_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_027_HLNPC02\\VO_CharacterStory_Halu001_027_HLNPC02",
+              "@GUID": "{7E93559D-0274-4CB8-ABFA-3E078CEA6068}"
+            },
+            {
+              "@Id": "1906991338",
+              "@Name": "VO_CharacterStory_Halu001_028_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_028_HLNPC02\\VO_CharacterStory_Halu001_028_HLNPC02",
+              "@GUID": "{C67D4F3E-8111-4AE5-A18F-A98F425710ED}"
+            },
+            {
+              "@Id": "1408219968",
+              "@Name": "VO_CharacterStory_Halu001_029_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_029_Halu\\VO_CharacterStory_Halu001_029_Halu",
+              "@GUID": "{CC7B7247-9CD4-4AAA-8825-8EAAB9128695}"
+            },
+            {
+              "@Id": "34698370",
+              "@Name": "VO_CharacterStory_Halu001_030_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_030_Halu\\VO_CharacterStory_Halu001_030_Halu",
+              "@GUID": "{A48AFD75-8EBD-43C5-98A6-571758682293}"
+            },
+            {
+              "@Id": "1139373468",
+              "@Name": "VO_CharacterStory_Halu001_031_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_031_HLNPC02\\VO_CharacterStory_Halu001_031_HLNPC02",
+              "@GUID": "{AA563B20-7083-463F-B9AA-993E66D7BAD1}"
+            },
+            {
+              "@Id": "3508321267",
+              "@Name": "VO_CharacterStory_Halu001_032_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_032_HLNPC02\\VO_CharacterStory_Halu001_032_HLNPC02",
+              "@GUID": "{5BAD3912-88F3-474E-8AA0-91E3CE3FAE33}"
+            },
+            {
+              "@Id": "3738256787",
+              "@Name": "VO_CharacterStory_Halu001_033_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_033_Halu\\VO_CharacterStory_Halu001_033_Halu",
+              "@GUID": "{EDBBA307-53CB-4805-84DE-DE08CF8584A6}"
+            },
+            {
+              "@Id": "3869260878",
+              "@Name": "VO_CharacterStory_Halu001_034_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_034_Halu\\VO_CharacterStory_Halu001_034_Halu",
+              "@GUID": "{90F08A3F-94B2-4CFD-AA1F-738A97C6784D}"
+            },
+            {
+              "@Id": "1198149953",
+              "@Name": "VO_CharacterStory_Halu001_035_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_035_Halu\\VO_CharacterStory_Halu001_035_Halu",
+              "@GUID": "{B09FBD5E-D364-41CC-A224-18FC84DF7EAC}"
+            },
+            {
+              "@Id": "3214372407",
+              "@Name": "VO_CharacterStory_Halu001_036_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_036_HLNPC02\\VO_CharacterStory_Halu001_036_HLNPC02",
+              "@GUID": "{40E7D805-892B-4388-8223-8E92CF04C1CE}"
+            },
+            {
+              "@Id": "176274246",
+              "@Name": "VO_CharacterStory_Halu001_037_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_037_HLNPC02\\VO_CharacterStory_Halu001_037_HLNPC02",
+              "@GUID": "{F19A028B-8B17-46F3-8847-30AAB63EE3B9}"
+            },
+            {
+              "@Id": "1971953114",
+              "@Name": "VO_CharacterStory_Halu001_038_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_038_Halu\\VO_CharacterStory_Halu001_038_Halu",
+              "@GUID": "{AD1CCFA2-C784-4CDE-9669-303E3F594E4A}"
+            },
+            {
+              "@Id": "3229077469",
+              "@Name": "VO_CharacterStory_Halu001_039_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_039_Halu\\VO_CharacterStory_Halu001_039_Halu",
+              "@GUID": "{E2476773-993A-4123-B44F-DF2E595FF545}"
+            },
+            {
+              "@Id": "3749065220",
+              "@Name": "VO_CharacterStory_Halu001_040_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_040_HLNPC02\\VO_CharacterStory_Halu001_040_HLNPC02",
+              "@GUID": "{65684B5E-32A5-4C44-B4F2-6EAA5CF9EA0E}"
+            },
+            {
+              "@Id": "1538555101",
+              "@Name": "VO_CharacterStory_Halu001_041_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_041_HLNPC02\\VO_CharacterStory_Halu001_041_HLNPC02",
+              "@GUID": "{92BA94BB-E5E6-4F67-BD41-AA0139519238}"
+            },
+            {
+              "@Id": "3336011931",
+              "@Name": "VO_CharacterStory_Halu001_042_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_042_Halu\\VO_CharacterStory_Halu001_042_Halu",
+              "@GUID": "{826DAB6B-C1E5-41D7-A00A-E87121DA4C29}"
+            },
+            {
+              "@Id": "3318125856",
+              "@Name": "VO_CharacterStory_Halu001_043_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_043_Halu\\VO_CharacterStory_Halu001_043_Halu",
+              "@GUID": "{CA1B1780-318E-45E9-9BC3-D3B3A053EDCB}"
+            },
+            {
+              "@Id": "1713639544",
+              "@Name": "VO_CharacterStory_Halu001_044_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_044_HLNPC02\\VO_CharacterStory_Halu001_044_HLNPC02",
+              "@GUID": "{CBB14EFD-99FD-472F-828D-2A02F7009F0F}"
+            },
+            {
+              "@Id": "1814451313",
+              "@Name": "VO_CharacterStory_Halu001_045_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_045_HLNPC02\\VO_CharacterStory_Halu001_045_HLNPC02",
+              "@GUID": "{5E9DC440-7886-4E94-905D-472108F47EE4}"
+            },
+            {
+              "@Id": "1772829207",
+              "@Name": "VO_CharacterStory_Halu001_046_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_046_Halu\\VO_CharacterStory_Halu001_046_Halu",
+              "@GUID": "{276D4F35-03CE-4916-AB90-E9228360F30D}"
+            },
+            {
+              "@Id": "3218018463",
+              "@Name": "VO_CharacterStory_Halu001_047_HLNPC02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_047_HLNPC02\\VO_CharacterStory_Halu001_047_HLNPC02",
+              "@GUID": "{75D6720D-6CF7-44E5-AF87-67AA026E0358}"
+            },
+            {
+              "@Id": "1208099477",
+              "@Name": "VO_CharacterStory_Halu001_048_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_048_Halu\\VO_CharacterStory_Halu001_048_Halu",
+              "@GUID": "{9BCB13B5-2662-435E-A2B2-B5AF26E094BC}"
+            },
+            {
+              "@Id": "2193028306",
+              "@Name": "VO_CharacterStory_Halu001_049_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_049_Halu\\VO_CharacterStory_Halu001_049_Halu",
+              "@GUID": "{2B07F588-B31C-44E2-8FAA-487F07A67A2A}"
+            },
+            {
+              "@Id": "3915863636",
+              "@Name": "VO_CharacterStory_Halu001_050_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_050_Halu\\VO_CharacterStory_Halu001_050_Halu",
+              "@GUID": "{61BEC30B-E291-49DF-ADEF-B88A31A5F835}"
+            },
+            {
+              "@Id": "1814465647",
+              "@Name": "VO_CharacterStory_Halu001_051_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_051_Halu\\VO_CharacterStory_Halu001_051_Halu",
+              "@GUID": "{A18D5210-5E80-42EB-95E4-D09D7DF21CE0}"
+            },
+            {
+              "@Id": "3682968110",
+              "@Name": "VO_CharacterStory_Halu001_052_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_052_Halu\\VO_CharacterStory_Halu001_052_Halu",
+              "@GUID": "{CB6BB6CA-B1B3-4B86-B58C-D0784AF192D6}"
+            },
+            {
+              "@Id": "216234401",
+              "@Name": "VO_CharacterStory_Halu001_053_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_053_Halu\\VO_CharacterStory_Halu001_053_Halu",
+              "@GUID": "{47EC7672-2DDF-4ABA-9024-DFEBED5BADC5}"
+            },
+            {
+              "@Id": "1466284696",
+              "@Name": "VO_CharacterStory_Halu001_054_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_054_Halu\\VO_CharacterStory_Halu001_054_Halu",
+              "@GUID": "{A2935D36-66FF-43BF-B29F-5FF4CAB42181}"
+            },
+            {
+              "@Id": "3551964275",
+              "@Name": "VO_CharacterStory_Halu001_055_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_055_Halu\\VO_CharacterStory_Halu001_055_Halu",
+              "@GUID": "{85A3D323-39D1-4AA4-8B7E-FF74EA0EA125}"
+            },
+            {
+              "@Id": "3401145698",
+              "@Name": "VO_CharacterStory_Halu001_056_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_056_Halu\\VO_CharacterStory_Halu001_056_Halu",
+              "@GUID": "{777B9AFF-E948-4F0B-9387-42A1646EDA9D}"
+            },
+            {
+              "@Id": "3578944037",
+              "@Name": "VO_CharacterStory_Halu001_057_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_057_Halu\\VO_CharacterStory_Halu001_057_Halu",
+              "@GUID": "{6A79118C-13D5-4133-A6EC-E3F874529B6E}"
+            },
+            {
+              "@Id": "3884579852",
+              "@Name": "VO_CharacterStory_Halu001_058_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_058_Halu\\VO_CharacterStory_Halu001_058_Halu",
+              "@GUID": "{90DEC622-DAF6-41E0-84C8-F67F267DD55D}"
+            },
+            {
+              "@Id": "3059460391",
+              "@Name": "VO_CharacterStory_Halu001_059_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_059_Halu\\VO_CharacterStory_Halu001_059_Halu",
+              "@GUID": "{618C1AB0-8698-4A99-87F2-12573A2DE651}"
+            },
+            {
+              "@Id": "885782775",
+              "@Name": "VO_CharacterStory_Halu001_060_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_060_Halu\\VO_CharacterStory_Halu001_060_Halu",
+              "@GUID": "{3628E8FE-E046-40E6-A991-5C618418914F}"
+            },
+            {
+              "@Id": "1281908316",
+              "@Name": "VO_CharacterStory_Halu001_061_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_061_Halu\\VO_CharacterStory_Halu001_061_Halu",
+              "@GUID": "{3ADE3410-B5DB-4F06-A7D9-A82972C2C577}"
+            },
+            {
+              "@Id": "265573193",
+              "@Name": "VO_CharacterStory_Halu001_062_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_062_Halu\\VO_CharacterStory_Halu001_062_Halu",
+              "@GUID": "{733967CC-8F47-4E34-8E86-58742A68B76F}"
+            },
+            {
+              "@Id": "672041430",
+              "@Name": "VO_CharacterStory_Halu001_063_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_063_Halu\\VO_CharacterStory_Halu001_063_Halu",
+              "@GUID": "{C479C8BC-EFBF-4850-A9BB-089655A1840A}"
+            },
+            {
+              "@Id": "2725365115",
+              "@Name": "VO_CharacterStory_Halu001_064_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_064_Halu\\VO_CharacterStory_Halu001_064_Halu",
+              "@GUID": "{8A481235-33FC-471F-B32D-25FBB00F6C7D}"
+            },
+            {
+              "@Id": "3131833088",
+              "@Name": "VO_CharacterStory_Halu001_065_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_065_Halu\\VO_CharacterStory_Halu001_065_Halu",
+              "@GUID": "{010D1ECF-3B6F-4CBE-97A8-DADDBCFCED9F}"
+            },
+            {
+              "@Id": "408104845",
+              "@Name": "VO_CharacterStory_Halu001_066_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_066_Halu\\VO_CharacterStory_Halu001_066_Halu",
+              "@GUID": "{34791F10-F5E2-4CF9-B2D8-549EA93056F6}"
+            },
+            {
+              "@Id": "2462016970",
+              "@Name": "VO_CharacterStory_Halu001_067_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_067_Halu\\VO_CharacterStory_Halu001_067_Halu",
+              "@GUID": "{BC5FD9C7-D285-4282-A689-13DF57E46C35}"
+            },
+            {
+              "@Id": "2867896767",
+              "@Name": "VO_CharacterStory_Halu001_068_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_068_Halu\\VO_CharacterStory_Halu001_068_Halu",
+              "@GUID": "{2527FBC6-92F6-4AD9-93C2-12245479EDA7}"
+            },
+            {
+              "@Id": "1986370980",
+              "@Name": "VO_CharacterStory_Halu001_069_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_069_Halu\\VO_CharacterStory_Halu001_069_Halu",
+              "@GUID": "{5CBF2B7D-38CA-4135-928F-084110042DBC}"
+            },
+            {
+              "@Id": "3824986278",
+              "@Name": "VO_CharacterStory_Halu001_070_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_070_Halu\\VO_CharacterStory_Halu001_070_Halu",
+              "@GUID": "{073271DE-322C-4205-84BA-3BA39D12C815}"
+            },
+            {
+              "@Id": "3424324313",
+              "@Name": "VO_CharacterStory_Halu001_071_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_071_Halu\\VO_CharacterStory_Halu001_071_Halu",
+              "@GUID": "{A1261C09-7E48-4CC3-8212-B5FEE13F3676}"
+            },
+            {
+              "@Id": "1499415532",
+              "@Name": "VO_CharacterStory_Halu001_072_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_072_Halu\\VO_CharacterStory_Halu001_072_Halu",
+              "@GUID": "{910725C3-AE95-40CE-BFD2-A84AE4025DB7}"
+            },
+            {
+              "@Id": "1469918599",
+              "@Name": "VO_CharacterStory_Halu001_073_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_073_Halu\\VO_CharacterStory_Halu001_073_Halu",
+              "@GUID": "{35091ACC-E3C4-48BF-9C69-E4BFDA60EFDC}"
+            },
+            {
+              "@Id": "4161497242",
+              "@Name": "VO_CharacterStory_Halu001_074_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_074_Halu\\VO_CharacterStory_Halu001_074_Halu",
+              "@GUID": "{557A34EB-FA75-40F9-A560-3FF9D5985561}"
+            },
+            {
+              "@Id": "1082180765",
+              "@Name": "VO_CharacterStory_Halu001_075_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_075_Halu\\VO_CharacterStory_Halu001_075_Halu",
+              "@GUID": "{C650FEAA-592F-45C0-9431-E383DC495D79}"
+            },
+            {
+              "@Id": "3763455312",
+              "@Name": "VO_CharacterStory_Halu001_076_Halu",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterStory\\VO_CharacterStory\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001\\VO_CharacterStory_Halu001_076_Halu\\VO_CharacterStory_Halu001_076_Halu",
+              "@GUID": "{31B0662C-BF1A-4F2D-B045-5329777F669C}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

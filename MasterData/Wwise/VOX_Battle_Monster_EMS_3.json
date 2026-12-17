@@ -1,0 +1,98 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3877877416",
+        "@GUID": "{556F2F17-885F-4FD2-ADEA-269017EB7773}",
+        "@Language": "SFX",
+        "@Hash": "4231812416",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\VOX_Battle_Monster_EMS_3",
+        "ShortName": "VOX_Battle_Monster_EMS_3",
+        "Path": "VOX_Battle_Monster_EMS_3.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2444662005",
+              "@Name": "Play_SFX_Battle_ChrEnemy_EMS_3_Death_Vo",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\03Sea\\EMS_3\\Play_SFX_Battle_ChrEnemy_EMS_3_Death_Vo",
+              "@GUID": "{BC1C9204-A6C2-40E8-83A5-A4F0F5CA3603}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.543375",
+              "@DurationMax": "1.543375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "679709097",
+                  "@Language": "SFX",
+                  "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMS3\\SFX_Battle_ChrEnemy_EMS_3_Death_Vo.wav",
+                  "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMS3\\SFX_Battle_ChrEnemy_EMS_3_Death_Vo_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "91885846",
+              "@Name": "Play_SFX_Battle_ChrEnemy_EMS_3_Engage_Vo",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\03Sea\\EMS_3\\Play_SFX_Battle_ChrEnemy_EMS_3_Engage_Vo",
+              "@GUID": "{19EBFEB7-1796-445B-AE78-AD5661C378B2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.702083",
+              "@DurationMax": "2.702083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1042303275",
+                  "@Language": "SFX",
+                  "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMS3\\SFX_Battle_ChrEnemy_EMS_3_Engage_Vo.wav",
+                  "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMS3\\SFX_Battle_ChrEnemy_EMS_3_Engage_Vo_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3039155076",
+              "@Name": "Play_SFX_Battle_ChrEnemy_EMS_3_Hurt_Vo",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\03Sea\\EMS_3\\Play_SFX_Battle_ChrEnemy_EMS_3_Hurt_Vo",
+              "@GUID": "{D3775106-BDC8-411C-AF88-5C23B17F42C2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.127716",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "992168222",
+                  "@Language": "SFX",
+                  "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMS3\\SFX_Battle_ChrEnemy_EMS_3_Death_Vo.wav",
+                  "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMS3\\SFX_Battle_ChrEnemy_EMS_3_Death_Vo_44682690.wem"
+                }
+              }
+            },
+            {
+              "@Id": "280618646",
+              "@Name": "Play_SFX_Battle_ChrEnemy_EMS_3_Skill_Anticipation_Vo",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Monster\\VOX_Battle_Monster_Mob\\03Sea\\EMS_3\\Play_SFX_Battle_ChrEnemy_EMS_3_Skill_Anticipation_Vo",
+              "@GUID": "{8720B94A-C758-466C-97E1-742FEF595321}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.10575",
+              "@DurationMax": "1.10575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "216196849",
+                  "@Language": "SFX",
+                  "ShortName": "FormalUnit\\SFX_Character\\ChrEnemy\\EMS3\\SFX_Battle_ChrEnemy_EMS_3_Skill_Anticipation_Vo.wav",
+                  "Path": "SFX\\FormalUnit\\SFX_Character\\ChrEnemy\\EMS3\\SFX_Battle_ChrEnemy_EMS_3_Skill_Anticipation_Vo_E6FC0958.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

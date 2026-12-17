@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3938958911",
+        "@GUID": "{A559231E-16CE-4C25-AD8E-0E10C3BE064B}",
+        "@Language": "SFX",
+        "@Hash": "1152500489",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\BNK_VO_Character_Jormungia_Mood",
+        "ShortName": "BNK_VO_Character_Jormungia_Mood",
+        "Path": "BNK_VO_Character_Jormungia_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3086274644",
+              "@Name": "Play_VO_Character_Jormungia_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_But",
+              "@GUID": "{751BB14C-FAA8-4383-B6DE-A510F3BB3C8A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3287606113",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Bye",
+              "@GUID": "{8EDED094-61A4-4413-893D-31C9AB415C06}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1594901617",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Comfort",
+              "@GUID": "{172D02A7-0BFE-42EF-A53F-BCB1473CEA1B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3153237935",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Cuz",
+              "@GUID": "{5A41BA5E-23A2-4DD1-9726-108A9B6BCE76}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3864051676",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Echo",
+              "@GUID": "{561DCD88-74D4-42D0-9B2D-3033462EC32B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "909508694",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Guess",
+              "@GUID": "{67291AA1-A431-4D4E-AB4B-EBAF16048B4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1231481773",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Hello_A",
+              "@GUID": "{F4B0191F-1A9D-46E2-9B77-9E28F40E1C6E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1231481774",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Hello_B",
+              "@GUID": "{54ACE8AB-3054-4589-955E-CFCB01D1140F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3414098450",
+              "@Name": "Play_VO_Character_Jormungia_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_HowAbout",
+              "@GUID": "{F0E3A426-CDD8-4253-869F-38C0E5AF4CD9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2236899426",
+              "@Name": "Play_VO_Character_Jormungia_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_LookThis_A",
+              "@GUID": "{2D230897-8458-4507-85DD-147F13130785}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2236899425",
+              "@Name": "Play_VO_Character_Jormungia_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_LookThis_B",
+              "@GUID": "{68BAD4D0-6B48-49CC-B8FE-43E66B876B79}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1983943859",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Nani_A",
+              "@GUID": "{1DBBFC59-EB71-4B83-8681-62F4FCFDECBB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1983943856",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Nani_B",
+              "@GUID": "{E44DD3B3-73CE-4B03-81CA-E01B0FC0EBB6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3758262542",
+              "@Name": "Play_VO_Character_Jormungia_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_No",
+              "@GUID": "{0922E9F4-3182-4642-AD12-5F301D781775}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2986197373",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Now",
+              "@GUID": "{91F4B2B1-7058-4FA5-8915-AEE303AEB9D2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3741484965",
+              "@Name": "Play_VO_Character_Jormungia_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_OK",
+              "@GUID": "{658B2CC4-4D9C-4C33-A955-FE29377BB61F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1229823223",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Past_A",
+              "@GUID": "{706985FA-89B0-491D-B7DE-41672DBCE4C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1229823220",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Past_B",
+              "@GUID": "{8BC6EAFA-360B-4C5A-AD34-7FC30B3CF37E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3405932605",
+              "@Name": "Play_VO_Character_Jormungia_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_So",
+              "@GUID": "{BD7433FB-2160-4A71-BB35-46BE1DB9C57A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2703515457",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Soga",
+              "@GUID": "{E2E8D17D-2961-4409-8F07-85C96B7F4B65}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4240375653",
+              "@Name": "Play_VO_Character_Jormungia_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_What",
+              "@GUID": "{C19174C7-7728-43DA-B6CC-8A8C3BB9C4AB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2816008192",
+              "@Name": "Play_VO_Character_Jormungia_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\Play_VO_Character_Jormungia_Mood_Yes",
+              "@GUID": "{0CD7245E-2CF9-40E2-A3FE-EC7111A624F2}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "925688505",
+              "@Name": "VO_Character_Jormungia_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_But\\VO_Character_Jormungia_Mood_But",
+              "@GUID": "{42EE5438-FC92-40DF-93C6-28DC2E05DE1E}"
+            },
+            {
+              "@Id": "724357004",
+              "@Name": "VO_Character_Jormungia_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Bye\\VO_Character_Jormungia_Mood_Bye",
+              "@GUID": "{2A40E5F0-5DB5-4E6F-93DE-1EDF0A063861}"
+            },
+            {
+              "@Id": "598265776",
+              "@Name": "VO_Character_Jormungia_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Comfort\\VO_Character_Jormungia_Mood_Comfort",
+              "@GUID": "{C35D9EB9-4FA5-4467-BC5B-5FDEF98974FA}"
+            },
+            {
+              "@Id": "858725218",
+              "@Name": "VO_Character_Jormungia_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Cuz\\VO_Character_Jormungia_Mood_Cuz",
+              "@GUID": "{DCF7F677-2F82-48B4-94BB-F03D2ACC20EF}"
+            },
+            {
+              "@Id": "2009596575",
+              "@Name": "VO_Character_Jormungia_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Echo\\VO_Character_Jormungia_Mood_Echo",
+              "@GUID": "{B3BEF6C9-408B-46B5-8860-4B5D26AAD2B2}"
+            },
+            {
+              "@Id": "489695963",
+              "@Name": "VO_Character_Jormungia_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Guess\\VO_Character_Jormungia_Mood_Guess",
+              "@GUID": "{47D5B19F-8F53-40BC-9274-508254F67765}"
+            },
+            {
+              "@Id": "1461070568",
+              "@Name": "VO_Character_Jormungia_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Hello_A\\VO_Character_Jormungia_Mood_Hello_A",
+              "@GUID": "{321956D2-3873-4DB7-ABC8-DB455FB13CF8}"
+            },
+            {
+              "@Id": "1461070571",
+              "@Name": "VO_Character_Jormungia_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Hello_B\\VO_Character_Jormungia_Mood_Hello_B",
+              "@GUID": "{5571A4D0-210D-40B1-A4EE-F45A58267B90}"
+            },
+            {
+              "@Id": "2878536561",
+              "@Name": "VO_Character_Jormungia_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_HowAbout\\VO_Character_Jormungia_Mood_HowAbout",
+              "@GUID": "{9938F7F1-A5F3-4A1D-9705-AE940EAF7040}"
+            },
+            {
+              "@Id": "536610921",
+              "@Name": "VO_Character_Jormungia_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_LookThis_A\\VO_Character_Jormungia_Mood_LookThis_A",
+              "@GUID": "{8DA18FB2-151F-4FBE-B33D-C34ACCD3501B}"
+            },
+            {
+              "@Id": "536610922",
+              "@Name": "VO_Character_Jormungia_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_LookThis_B\\VO_Character_Jormungia_Mood_LookThis_B",
+              "@GUID": "{F0FADF34-BE13-4653-8573-731B6A10CCF2}"
+            },
+            {
+              "@Id": "4111096820",
+              "@Name": "VO_Character_Jormungia_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Nani_A\\VO_Character_Jormungia_Mood_Nani_A",
+              "@GUID": "{B59E9727-F731-40AF-B6BF-9882DDCA3300}"
+            },
+            {
+              "@Id": "4111096823",
+              "@Name": "VO_Character_Jormungia_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Nani_B\\VO_Character_Jormungia_Mood_Nani_B",
+              "@GUID": "{E0D997C8-6EE4-48EE-A885-548752B4AFC0}"
+            },
+            {
+              "@Id": "3998725097",
+              "@Name": "VO_Character_Jormungia_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_No\\VO_Character_Jormungia_Mood_No",
+              "@GUID": "{963192E8-3FA7-499F-A423-43E45CA58F14}"
+            },
+            {
+              "@Id": "487602108",
+              "@Name": "VO_Character_Jormungia_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Now\\VO_Character_Jormungia_Mood_Now",
+              "@GUID": "{25E68EF7-A0AA-47E4-B243-117BF32B477E}"
+            },
+            {
+              "@Id": "4015502706",
+              "@Name": "VO_Character_Jormungia_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_OK\\VO_Character_Jormungia_Mood_OK",
+              "@GUID": "{C1A33680-7484-459B-9B89-95D0922BCAED}"
+            },
+            {
+              "@Id": "4294092844",
+              "@Name": "VO_Character_Jormungia_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Past_A\\VO_Character_Jormungia_Mood_Past_A",
+              "@GUID": "{C28BF770-7796-48B3-AA1D-3FA5EC3AD1CF}"
+            },
+            {
+              "@Id": "4294092847",
+              "@Name": "VO_Character_Jormungia_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Past_B\\VO_Character_Jormungia_Mood_Past_B",
+              "@GUID": "{AC000CC8-76F3-417B-A041-4CB7408716AD}"
+            },
+            {
+              "@Id": "190308674",
+              "@Name": "VO_Character_Jormungia_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_So\\VO_Character_Jormungia_Mood_So",
+              "@GUID": "{5B51FC61-ACFE-4186-958E-60C400DA21FB}"
+            },
+            {
+              "@Id": "2984786290",
+              "@Name": "VO_Character_Jormungia_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Soga\\VO_Character_Jormungia_Mood_Soga",
+              "@GUID": "{CAEA673A-5D84-4E38-9E6A-A576736EB868}"
+            },
+            {
+              "@Id": "188750986",
+              "@Name": "VO_Character_Jormungia_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_What\\VO_Character_Jormungia_Mood_What",
+              "@GUID": "{8858433C-9A21-4EB7-B03F-8ABD056DC22D}"
+            },
+            {
+              "@Id": "658379469",
+              "@Name": "VO_Character_Jormungia_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood\\VO_Character_Jormungia_Mood_Yes\\VO_Character_Jormungia_Mood_Yes",
+              "@GUID": "{95BC6DB9-3359-457F-9801-2F7CF95D2BB0}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

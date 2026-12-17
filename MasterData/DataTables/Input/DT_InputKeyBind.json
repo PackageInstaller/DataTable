@@ -1,0 +1,439 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.InputConfigKeyBindMapRow",
+  "count": 72,
+  "rows": {
+    "101": {
+      "KeyID": 101,
+      "KeyBind": {
+        "KeyName": "Zero"
+      }
+    },
+    "102": {
+      "KeyID": 102,
+      "KeyBind": {
+        "KeyName": "One"
+      }
+    },
+    "103": {
+      "KeyID": 103,
+      "KeyBind": {
+        "KeyName": "Two"
+      }
+    },
+    "104": {
+      "KeyID": 104,
+      "KeyBind": {
+        "KeyName": "Three"
+      }
+    },
+    "105": {
+      "KeyID": 105,
+      "KeyBind": {
+        "KeyName": "Four"
+      }
+    },
+    "106": {
+      "KeyID": 106,
+      "KeyBind": {
+        "KeyName": "Five"
+      }
+    },
+    "107": {
+      "KeyID": 107,
+      "KeyBind": {
+        "KeyName": "Six"
+      }
+    },
+    "108": {
+      "KeyID": 108,
+      "KeyBind": {
+        "KeyName": "Seven"
+      }
+    },
+    "109": {
+      "KeyID": 109,
+      "KeyBind": {
+        "KeyName": "Eight"
+      }
+    },
+    "110": {
+      "KeyID": 110,
+      "KeyBind": {
+        "KeyName": "Nine"
+      }
+    },
+    "201": {
+      "KeyID": 201,
+      "KeyBind": {
+        "KeyName": "A"
+      }
+    },
+    "202": {
+      "KeyID": 202,
+      "KeyBind": {
+        "KeyName": "B"
+      }
+    },
+    "203": {
+      "KeyID": 203,
+      "KeyBind": {
+        "KeyName": "C"
+      }
+    },
+    "204": {
+      "KeyID": 204,
+      "KeyBind": {
+        "KeyName": "D"
+      }
+    },
+    "205": {
+      "KeyID": 205,
+      "KeyBind": {
+        "KeyName": "E"
+      }
+    },
+    "206": {
+      "KeyID": 206,
+      "KeyBind": {
+        "KeyName": "F"
+      }
+    },
+    "207": {
+      "KeyID": 207,
+      "KeyBind": {
+        "KeyName": "G"
+      }
+    },
+    "208": {
+      "KeyID": 208,
+      "KeyBind": {
+        "KeyName": "H"
+      }
+    },
+    "209": {
+      "KeyID": 209,
+      "KeyBind": {
+        "KeyName": "I"
+      }
+    },
+    "210": {
+      "KeyID": 210,
+      "KeyBind": {
+        "KeyName": "J"
+      }
+    },
+    "211": {
+      "KeyID": 211,
+      "KeyBind": {
+        "KeyName": "K"
+      }
+    },
+    "212": {
+      "KeyID": 212,
+      "KeyBind": {
+        "KeyName": "L"
+      }
+    },
+    "213": {
+      "KeyID": 213,
+      "KeyBind": {
+        "KeyName": "M"
+      }
+    },
+    "214": {
+      "KeyID": 214,
+      "KeyBind": {
+        "KeyName": "N"
+      }
+    },
+    "215": {
+      "KeyID": 215,
+      "KeyBind": {
+        "KeyName": "O"
+      }
+    },
+    "216": {
+      "KeyID": 216,
+      "KeyBind": {
+        "KeyName": "P"
+      }
+    },
+    "217": {
+      "KeyID": 217,
+      "KeyBind": {
+        "KeyName": "Q"
+      }
+    },
+    "218": {
+      "KeyID": 218,
+      "KeyBind": {
+        "KeyName": "R"
+      }
+    },
+    "219": {
+      "KeyID": 219,
+      "KeyBind": {
+        "KeyName": "S"
+      }
+    },
+    "220": {
+      "KeyID": 220,
+      "KeyBind": {
+        "KeyName": "T"
+      }
+    },
+    "221": {
+      "KeyID": 221,
+      "KeyBind": {
+        "KeyName": "U"
+      }
+    },
+    "222": {
+      "KeyID": 222,
+      "KeyBind": {
+        "KeyName": "V"
+      }
+    },
+    "223": {
+      "KeyID": 223,
+      "KeyBind": {
+        "KeyName": "W"
+      }
+    },
+    "224": {
+      "KeyID": 224,
+      "KeyBind": {
+        "KeyName": "X"
+      }
+    },
+    "225": {
+      "KeyID": 225,
+      "KeyBind": {
+        "KeyName": "Y"
+      }
+    },
+    "226": {
+      "KeyID": 226,
+      "KeyBind": {
+        "KeyName": "Z"
+      }
+    },
+    "301": {
+      "KeyID": 301,
+      "KeyBind": {
+        "KeyName": "NumPadZero"
+      }
+    },
+    "302": {
+      "KeyID": 302,
+      "KeyBind": {
+        "KeyName": "NumPadOne"
+      }
+    },
+    "303": {
+      "KeyID": 303,
+      "KeyBind": {
+        "KeyName": "NumPadTwo"
+      }
+    },
+    "304": {
+      "KeyID": 304,
+      "KeyBind": {
+        "KeyName": "NumPadThree"
+      }
+    },
+    "305": {
+      "KeyID": 305,
+      "KeyBind": {
+        "KeyName": "NumPadFour"
+      }
+    },
+    "306": {
+      "KeyID": 306,
+      "KeyBind": {
+        "KeyName": "NumPadFive"
+      }
+    },
+    "307": {
+      "KeyID": 307,
+      "KeyBind": {
+        "KeyName": "NumPadSix"
+      }
+    },
+    "308": {
+      "KeyID": 308,
+      "KeyBind": {
+        "KeyName": "NumPadSeven"
+      }
+    },
+    "309": {
+      "KeyID": 309,
+      "KeyBind": {
+        "KeyName": "NumPadEight"
+      }
+    },
+    "310": {
+      "KeyID": 310,
+      "KeyBind": {
+        "KeyName": "NumPadNine"
+      }
+    },
+    "401": {
+      "KeyID": 401,
+      "KeyBind": {
+        "KeyName": "F1"
+      }
+    },
+    "402": {
+      "KeyID": 402,
+      "KeyBind": {
+        "KeyName": "F2"
+      }
+    },
+    "403": {
+      "KeyID": 403,
+      "KeyBind": {
+        "KeyName": "F3"
+      }
+    },
+    "404": {
+      "KeyID": 404,
+      "KeyBind": {
+        "KeyName": "F4"
+      }
+    },
+    "405": {
+      "KeyID": 405,
+      "KeyBind": {
+        "KeyName": "F5"
+      }
+    },
+    "406": {
+      "KeyID": 406,
+      "KeyBind": {
+        "KeyName": "F6"
+      }
+    },
+    "407": {
+      "KeyID": 407,
+      "KeyBind": {
+        "KeyName": "F7"
+      }
+    },
+    "408": {
+      "KeyID": 408,
+      "KeyBind": {
+        "KeyName": "F8"
+      }
+    },
+    "409": {
+      "KeyID": 409,
+      "KeyBind": {
+        "KeyName": "F9"
+      }
+    },
+    "410": {
+      "KeyID": 410,
+      "KeyBind": {
+        "KeyName": "F10"
+      }
+    },
+    "411": {
+      "KeyID": 411,
+      "KeyBind": {
+        "KeyName": "F11"
+      }
+    },
+    "412": {
+      "KeyID": 412,
+      "KeyBind": {
+        "KeyName": "F12"
+      }
+    },
+    "501": {
+      "KeyID": 501,
+      "KeyBind": {
+        "KeyName": "Tab"
+      }
+    },
+    "502": {
+      "KeyID": 502,
+      "KeyBind": {
+        "KeyName": "Enter"
+      }
+    },
+    "503": {
+      "KeyID": 503,
+      "KeyBind": {
+        "KeyName": "Escape"
+      }
+    },
+    "504": {
+      "KeyID": 504,
+      "KeyBind": {
+        "KeyName": "SpaceBar"
+      }
+    },
+    "505": {
+      "KeyID": 505,
+      "KeyBind": {
+        "KeyName": "Left"
+      }
+    },
+    "506": {
+      "KeyID": 506,
+      "KeyBind": {
+        "KeyName": "Up"
+      }
+    },
+    "507": {
+      "KeyID": 507,
+      "KeyBind": {
+        "KeyName": "Right"
+      }
+    },
+    "508": {
+      "KeyID": 508,
+      "KeyBind": {
+        "KeyName": "Down"
+      }
+    },
+    "509": {
+      "KeyID": 509,
+      "KeyBind": {
+        "KeyName": "LeftShift"
+      }
+    },
+    "510": {
+      "KeyID": 510,
+      "KeyBind": {
+        "KeyName": "RightShift"
+      }
+    },
+    "511": {
+      "KeyID": 511,
+      "KeyBind": {
+        "KeyName": "LeftControl"
+      }
+    },
+    "512": {
+      "KeyID": 512,
+      "KeyBind": {
+        "KeyName": "RightControl"
+      }
+    },
+    "513": {
+      "KeyID": 513,
+      "KeyBind": {
+        "KeyName": "LeftAlt"
+      }
+    },
+    "514": {
+      "KeyID": 514,
+      "KeyBind": {
+        "KeyName": "RightAlt"
+      }
+    }
+  }
+}

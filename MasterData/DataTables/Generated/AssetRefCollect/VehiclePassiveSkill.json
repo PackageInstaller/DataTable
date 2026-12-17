@@ -1,0 +1,893 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGRefAssetConfig",
+  "count": 41,
+  "rows": {
+    "3106111": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1061111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "312711": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/Metis/BP_Ability_MetisVehiclePassive.BP_Ability_MetisVehiclePassive",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_97.T_Buff_Icon_97"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3127111
+      ],
+      "LinkBuffs": [
+        32127111
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12,
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "312511": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3125111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "312411": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/Riyuko/BP_Ability_RiyukoVehiclePassiveSkill.BP_Ability_RiyukoVehiclePassiveSkill"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3124111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        11
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "312311": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/Yang/BP_VehicleAbility_YangPassive.BP_VehicleAbility_YangPassive",
+        "/Game/SMG/Core/Ability/AI/Buff/BP_Buff_IncreaseDamage_Sustained.BP_Buff_IncreaseDamage_Sustained",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_002.T_Buff_Icon_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3123111
+      ],
+      "LinkBuffs": [
+        31231111
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "312211": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/Chifuyu/BP_Ability_ChifuyuVehiclePassive.BP_Ability_ChifuyuVehiclePassive"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3122111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "312111": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3121111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "312011": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_116.T_Buff_Icon_116"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1201102
+      ],
+      "LinkBuffs": [
+        21201103,
+        21201104
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "311911": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/Ruci/BP_Ruci_VehiclePassive.BP_Ruci_VehiclePassive",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_002.T_Buff_Icon_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        119060
+      ],
+      "LinkBuffs": [
+        23119112
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "311711": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_97.T_Buff_Icon_97"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1171102
+      ],
+      "LinkBuffs": [
+        21171102
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "311611": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3116111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "311511": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_73.T_Buff_Icon_73"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1151102
+      ],
+      "LinkBuffs": [
+        21151106
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "311211": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3112111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "311111": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/YMJ/BP_VehicleAbility_YMJPassive.BP_VehicleAbility_YMJPassive",
+        "/Game/SMG/Art/Effect/Character/Human/Common/Buff/NS_Common_Buff_dissolve_01.NS_Common_Buff_dissolve_01",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_014.T_Buff_Icon_014"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3111111
+      ],
+      "LinkBuffs": [
+        3111111,
+        23111111
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "311021": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3110211
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "311011": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1100106
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310921": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3109211
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310911": {
+      "RefAssets": [
+        "/Game/SMG/Core/Vehicle/Ability/Mista/BP_Ability_MistaVehiclePassive.BP_Ability_MistaVehiclePassive"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1090601
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310821": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3108211
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        900008
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310811": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1080820
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        10
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310721": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_118.T_Buff_Icon_118"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3107211
+      ],
+      "LinkBuffs": [
+        23107211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310711": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_116.T_Buff_Icon_116",
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_017.T_Buff_Icon_017"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1071102
+      ],
+      "LinkBuffs": [
+        21071102,
+        21071103
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        13
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310621": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_015.T_Buff_Icon_015"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3106211
+      ],
+      "LinkBuffs": [
+        23106211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310611": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        106111
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310521": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_002.T_Buff_Icon_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3105211
+      ],
+      "LinkBuffs": [
+        23105211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310511": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_015.T_Buff_Icon_015"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1051102
+      ],
+      "LinkBuffs": [
+        21051102,
+        21051103
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310421": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_003.T_Buff_Icon_003"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3104211
+      ],
+      "LinkBuffs": [
+        23104211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310411": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_98.T_Buff_Icon_98"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1041102
+      ],
+      "LinkBuffs": [
+        21041102
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310321": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_119.T_Buff_Icon_119"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3103211
+      ],
+      "LinkBuffs": [
+        23103211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310311": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_002.T_Buff_Icon_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1031102
+      ],
+      "LinkBuffs": [
+        21031102
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310221": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_97.T_Buff_Icon_97"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3102211
+      ],
+      "LinkBuffs": [
+        23102211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310211": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_002.T_Buff_Icon_002"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1021103
+      ],
+      "LinkBuffs": [
+        21021102
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310121": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_014.T_Buff_Icon_014"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3101211
+      ],
+      "LinkBuffs": [
+        23101211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310111": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_119.T_Buff_Icon_119"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1011101
+      ],
+      "LinkBuffs": [
+        114105,
+        21011102,
+        21011101
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310031": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        1030104
+      ],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "310021": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_016.T_Buff_Icon_016"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        3100211
+      ],
+      "LinkBuffs": [
+        23100211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "39921": {
+      "RefAssets": [],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [],
+      "LinkBuffs": [],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "39421": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_98.T_Buff_Icon_98"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        394211
+      ],
+      "LinkBuffs": [
+        2394211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "39321": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_98.T_Buff_Icon_98"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        393211
+      ],
+      "LinkBuffs": [
+        2393211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "39221": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_98.T_Buff_Icon_98"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        392211
+      ],
+      "LinkBuffs": [
+        2392211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    },
+    "39121": {
+      "RefAssets": [
+        "/Game/SMG/Art/UI/Texture/Dynamic/Buff/1230/T_Buff_Icon_98.T_Buff_Icon_98"
+      ],
+      "LinkSkills": [],
+      "LinkMonsterSkills": [],
+      "LinkAbilities": [
+        391211
+      ],
+      "LinkBuffs": [
+        2391211
+      ],
+      "LinkWeapons": [],
+      "LinkProjectiles": [],
+      "LinkBodyParts": [],
+      "LinkTargetPickers": [
+        12
+      ],
+      "LinkVehicleLeadSkill": [],
+      "LinkVehiclePassiveSkill": [],
+      "LinkMonsters": [],
+      "LinkMonstersArmorTypes": {},
+      "LinkMonstersGroupColorConfig": []
+    }
+  }
+}

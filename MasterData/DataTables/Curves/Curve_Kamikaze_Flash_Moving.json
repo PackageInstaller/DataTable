@@ -1,0 +1,71 @@
+{
+  "class": "/Script/Engine.CurveFloat",
+  "FloatCurve": {
+    "Keys": [
+      {
+        "interp": 0,
+        "time": 0.001144,
+        "value": 0.5,
+        "arrive_tangent": 0.0,
+        "leave_tangent": 0.0
+      },
+      {
+        "interp": 0,
+        "time": 0.222923,
+        "value": 0.5,
+        "arrive_tangent": 0.0,
+        "leave_tangent": 0.0
+      },
+      {
+        "interp": 0,
+        "time": 0.372127,
+        "value": 3.0,
+        "arrive_tangent": 0.0,
+        "leave_tangent": 0.0
+      },
+      {
+        "interp": 0,
+        "time": 0.594822,
+        "value": 3.0,
+        "arrive_tangent": 0.0,
+        "leave_tangent": 0.0
+      },
+      {
+        "interp": 0,
+        "time": 0.723781,
+        "value": 0.5,
+        "arrive_tangent": 0.0,
+        "leave_tangent": 0.0
+      },
+      {
+        "interp": 0,
+        "time": 1.023873,
+        "value": 0.5,
+        "arrive_tangent": 0.0,
+        "leave_tangent": 0.0
+      },
+      {
+        "interp": 0,
+        "time": 1.184306,
+        "value": 3.0,
+        "arrive_tangent": 2.336061,
+        "leave_tangent": 2.336061
+      },
+      {
+        "interp": 0,
+        "time": 1.471422,
+        "value": 3.0,
+        "arrive_tangent": 0.0,
+        "leave_tangent": 0.0
+      },
+      {
+        "interp": 0,
+        "time": 1.630615,
+        "value": 0.5,
+        "arrive_tangent": 0.0,
+        "leave_tangent": 0.0
+      }
+    ],
+    "PostInfinityExtrap": "RCCE_Cycle"
+  }
+}

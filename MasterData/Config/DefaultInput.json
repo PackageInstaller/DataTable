@@ -1,0 +1,28 @@
+{
+  "/Script/Engine.InputSettings": {
+    "-AxisConfig": "(AxisKeyName=\"Mouse2D\",AxisProperties=(DeadZone=0.f,Exponent=1.f,Sensitivity=0.07f))",
+    "+AxisConfig": "(AxisKeyName=\"OculusHand_Right_PinkPinchStrength\",AxisProperties=(DeadZone=0.000000,Sensitivity=1.000000,Exponent=1.000000,bInvert=False))",
+    "bAltEnterTogglesFullscreen": "True",
+    "bF11TogglesFullscreen": "True",
+    "bUseMouseForTouch": "True",
+    "bEnableMouseSmoothing": "True",
+    "bEnableFOVScaling": "True",
+    "bCaptureMouseOnLaunch": "True",
+    "bAlwaysShowTouchInterface": "True",
+    "bShowConsoleOnFourFingerTap": "True",
+    "bShowSMGDebugOverideConsole": "True",
+    "bEnableGestureRecognizer": "True",
+    "bUseAutocorrect": "False",
+    "DefaultViewportMouseCaptureMode": "NoCapture",
+    "DefaultViewportMouseLockMode": "DoNotLock",
+    "FOVScale": "0.011110",
+    "DoubleClickTime": "0.200000",
+    "+ActionMappings": "(ActionName=\"WeaponFire\",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Touch1)",
+    "+AxisMappings": "(AxisName=\"AimingY\",Scale=-1.000000,Key=Right)",
+    "DefaultPlayerInputClass": "/Script/SMG.SMGPlayerInput",
+    "DefaultInputComponentClass": "/Script/SMG.SMGInputComponent",
+    "DefaultTouchInterface": "None",
+    "-ConsoleKeys": "Tilde",
+    "+ConsoleKeys": "Tilde"
+  }
+}

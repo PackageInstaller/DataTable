@@ -1,0 +1,746 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Riyuko.BP_Vehicle_Riyuko_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Riyuko_Display.BP_Vehicle_Riyuko_Display_C",
+  "AdditionalMeshes": [
+    {
+      "Name": "Bear",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T17/Model/SK_T17_Bear.SK_T17_Bear",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Camera",
+      "Mesh": "/Game/SMG/Art/Vehicle/T0X/T17/Model/SK_T17_Camera.SK_T17_Camera",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "DerivedMesh",
+      "AttachParentSocketName": "root",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T17/Model/SK_T17_Ctrl.SK_T17_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T17/Model/SK_T17.SK_T17",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Show/Ns_Show_Low/NS_Riyuko_Vehicle_jingtou_Low_11.NS_Riyuko_Vehicle_jingtou_Low_11",
+          "SocketName": "R_AccessoryA_005_jnt",
+          "RelativeLoc": [
+            23.0,
+            0.303762,
+            0.345193
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Show/Ns_Show_Low/NS_Riyuko_Vehicle_jingtou_Low_11.NS_Riyuko_Vehicle_jingtou_Low_11",
+          "SocketName": "L_AccessoryA_005_jnt",
+          "RelativeLoc": [
+            23.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/Ns_Advanced_Low/NS_Riyuko_Vehicle_Lunzi_Low_01.NS_Riyuko_Vehicle_Lunzi_Low_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            137.791443,
+            137.791443
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/Ns_Advanced_Low/NS_Riyuko_Vehicle_Lunzi_Low_01.NS_Riyuko_Vehicle_Lunzi_Low_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/Ns_Advanced_Low/NS_Riyuko_Vehicle_Light_Low_12.NS_Riyuko_Vehicle_Light_Low_12",
+          "SocketName": "R_AccessoryA_001_jnt",
+          "RelativeLoc": [
+            21.872551,
+            0.827702,
+            -19.683775
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/Ns_Advanced_Low/NS_Riyuko_Vehicle_Light_Low_12.NS_Riyuko_Vehicle_Light_Low_12",
+          "SocketName": "L_AccessoryA_001_jnt",
+          "RelativeLoc": [
+            21.872551,
+            0.827702,
+            19.683775
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/Ns_Advanced_Low/NS_Riyuko_Vehicle_lightsmoke_burst_Low_02.NS_Riyuko_Vehicle_lightsmoke_burst_Low_02",
+          "SocketName": "L_AccessoryB_002_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/Ns_Advanced_Low/NS_Riyuko_Vehicle_lightsmoke_burst_Low_02.NS_Riyuko_Vehicle_lightsmoke_burst_Low_02",
+          "SocketName": "R_AccessoryB_002_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_Light_13.NS_Riyuko_Vehicle_Light_13",
+          "SocketName": "L_AccessoryB_001_jnt",
+          "RelativeLoc": [
+            5.0,
+            -10.5,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_Light_13.NS_Riyuko_Vehicle_Light_13",
+          "SocketName": "R_AccessoryB_001_jnt",
+          "RelativeLoc": [
+            5.0,
+            -10.5,
+            -4.9e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/Ns_Advanced_Low/NS_Riyuko_Vehicle_jingtou_Low_14.NS_Riyuko_Vehicle_jingtou_Low_14",
+          "SocketName": "L_AccessoryA_001_jnt",
+          "RelativeLoc": [
+            -18.390444,
+            0.390339,
+            2.99894
+          ],
+          "RelativeRot": [
+            -24.38308,
+            -0.000628,
+            0.000109
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/Ns_Advanced_Low/NS_Riyuko_Vehicle_jingtou_Low_14.NS_Riyuko_Vehicle_jingtou_Low_14",
+          "SocketName": "R_AccessoryA_001_jnt",
+          "RelativeLoc": [
+            -18.306122,
+            0.38917,
+            -3.051999
+          ],
+          "RelativeRot": [
+            24.215115,
+            0.003273,
+            0.000597
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T17/Model/SK_T17_Ctrl.SK_T17_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T17/Model/SK_T17.SK_T17",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T17/Model/MI_T17_Patch.MI_T17_Patch",
+        "/Game/SMG/Art/Vehicle/T0X/T17/Model/MI_T17_Tr.MI_T17_Tr",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_8.MI_T0X_Tyre_8",
+        "/Game/SMG/Art/Vehicle/T0X/T17/Model/MI_T17_Main.MI_T17_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T17/Model/MI_T17_Part.MI_T17_Part"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_jingtou_11.NS_Riyuko_Vehicle_jingtou_11",
+          "SocketName": "R_AccessoryA_005_jnt",
+          "RelativeLoc": [
+            23.0,
+            0.303762,
+            0.345193
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_jingtou_11.NS_Riyuko_Vehicle_jingtou_11",
+          "SocketName": "L_AccessoryA_005_jnt",
+          "RelativeLoc": [
+            23.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_Light_12.NS_Riyuko_Vehicle_Light_12",
+          "SocketName": "R_AccessoryA_001_jnt",
+          "RelativeLoc": [
+            21.872551,
+            0.827702,
+            -19.683775
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            -180.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_Light_12.NS_Riyuko_Vehicle_Light_12",
+          "SocketName": "L_AccessoryA_001_jnt",
+          "RelativeLoc": [
+            21.872551,
+            0.827702,
+            19.683775
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_Lunzi_01.NS_Riyuko_Vehicle_Lunzi_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            137.791443,
+            137.791443
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_Lunzi_01.NS_Riyuko_Vehicle_Lunzi_01",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            90.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_lightsmoke_burst_02.NS_Riyuko_Vehicle_lightsmoke_burst_02",
+          "SocketName": "L_AccessoryB_002_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_lightsmoke_burst_02.NS_Riyuko_Vehicle_lightsmoke_burst_02",
+          "SocketName": "R_AccessoryB_002_jnt",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/NS_Resident/NS_Riyuko_JN_MotorShow_Sparke_01.NS_Riyuko_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            2.3e-05,
+            -40.94062,
+            36.822598
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_jingtou_12.NS_Riyuko_Vehicle_jingtou_12",
+          "SocketName": "R_AccessoryA_003_jnt",
+          "RelativeLoc": [
+            5.11143,
+            1e-05,
+            -3e-06
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_jingtou_12.NS_Riyuko_Vehicle_jingtou_12",
+          "SocketName": "L_AccessoryA_003_jnt",
+          "RelativeLoc": [
+            5.11143,
+            1e-05,
+            -3e-06
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_jingtou_14.NS_Riyuko_Vehicle_jingtou_14",
+          "SocketName": "R_AccessoryA_001_jnt",
+          "RelativeLoc": [
+            -18.306122,
+            0.38917,
+            -3.051999
+          ],
+          "RelativeRot": [
+            24.215115,
+            0.003273,
+            0.000597
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_jingtou_14.NS_Riyuko_Vehicle_jingtou_14",
+          "SocketName": "L_AccessoryA_001_jnt",
+          "RelativeLoc": [
+            -18.390444,
+            0.390339,
+            2.99894
+          ],
+          "RelativeRot": [
+            -24.38308,
+            -0.000628,
+            0.000109
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_Light_13.NS_Riyuko_Vehicle_Light_13",
+          "SocketName": "L_AccessoryB_001_jnt",
+          "RelativeLoc": [
+            5.0,
+            -10.5,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Riyuko/Ns_Advanced/NS_Riyuko_Vehicle_Light_13.NS_Riyuko_Vehicle_Light_13",
+          "SocketName": "R_AccessoryB_001_jnt",
+          "RelativeLoc": [
+            5.0,
+            -10.5,
+            -4.9e-05
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "VehicleGeneralNiagaraConfigs": "/Game/SMG/Art/Effect/Vehicle/UpLevel/NS_Motor_UpLevel_001.NS_Motor_UpLevel_001",
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_1.AM_Riyuko_Lobby_Motorshow_1",
+      "AdditionalMeshAnim": {
+        "Bear": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Bear_1.AM_Riyuko_Lobby_Motorshow_Bear_1",
+        "Camera": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Camera.AM_Riyuko_Lobby_Motorshow_Camera"
+      }
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_2.AM_Riyuko_Lobby_Motorshow_2",
+      "AdditionalMeshAnim": {
+        "Bear": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Bear_2.AM_Riyuko_Lobby_Motorshow_Bear_2",
+        "Camera": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Camera.AM_Riyuko_Lobby_Motorshow_Camera"
+      }
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Specialidle.AM_Riyuko_Lobby_Motorshow_Specialidle",
+        "AdditionalMeshAnim": {
+          "Bear": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Specialidle_Bear.AM_Riyuko_Lobby_Motorshow_Specialidle_Bear",
+          "Camera": "/Game/SMG/Art/Character/Human/Riyuko/Animation/Lobby/AM_Riyuko_Lobby_Motorshow_Specialidle_Camera.AM_Riyuko_Lobby_Motorshow_Specialidle_Camera"
+        },
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Riyuko.SFX_System_Character_Riyuko"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -1.1e-05,
+      -1.613998,
+      -0.822109
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -0.013519,
+      1.272934,
+      5.05677
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -40.0,
+    50.0,
+    1.5
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Riyuko.T_Dynamic_Motor_Riyuko",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Riyuko.T_Dynamic_GachaMotor_S_Riyuko"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      -100.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      -10.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -30.0,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Riyuko_AllAttack_VFX.LS_Riyuko_AllAttack_VFX"
+}

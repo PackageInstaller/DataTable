@@ -1,0 +1,28 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.RtpcBindConfig",
+  "count": 3,
+  "rows": {
+    "SFX_Battle_Slowmotion": {
+      "Game_Min": 0.1,
+      "Game_Max": 5.0,
+      "Rtpc": "/Game/SMG/Audio/WwiseAssets/RTPCs/SFX_Battle_Slowmotion.SFX_Battle_Slowmotion",
+      "Wwise_Min": 1.0,
+      "Wwise_Max": 100.0
+    },
+    "SFX_System_WorldMap_Height": {
+      "Game_Min": 12000.0,
+      "Game_Max": 20000.0,
+      "Rtpc": "/Game/SMG/Audio/WwiseAssets/RTPCs/SFX_System_WorldMap_Height.SFX_System_WorldMap_Height",
+      "Wwise_Min": 0.0,
+      "Wwise_Max": 100.0
+    },
+    "Music_System_WorldMap_BusDistance": {
+      "Game_Min": 1000.0,
+      "Game_Max": 50000.0,
+      "Rtpc": "/Game/SMG/Audio/WwiseAssets/RTPCs/Music_System_WorldMap_BusDistance.Music_System_WorldMap_BusDistance",
+      "Wwise_Min": 1.0,
+      "Wwise_Max": 100.0
+    }
+  }
+}

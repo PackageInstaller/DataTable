@@ -1,0 +1,105 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "980821666",
+        "@GUID": "{C73508B4-872B-4B0D-8DD9-05AE212C72F5}",
+        "@Language": "SFX",
+        "@Hash": "1368933746",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Sei",
+        "ShortName": "SFX_System_Character_Sei",
+        "Path": "SFX_System_Character_Sei.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "4205847975",
+              "@Name": "Play_SFX_System_Sei_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Sei\\Play_SFX_System_Sei_Gacha_Click",
+              "@GUID": "{4A12C17F-BB19-4FAD-86E8-79131F075112}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.187417",
+              "@DurationMax": "2.187417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1058417555",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Sei_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System_Sei_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "824471767",
+              "@Name": "Play_SFX_System_Sei_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Sei\\Play_SFX_System_Sei_Gacha_Post",
+              "@GUID": "{B38A166C-F394-49A6-BD46-787BDC62658D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.060375",
+              "@DurationMax": "7.060375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1038370924",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Sei_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System_Sei_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3327094036",
+              "@Name": "Play_SFX_System_Sei_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Sei\\Play_SFX_System_Sei_Gacha_Pre",
+              "@GUID": "{AD33B516-5D66-41CE-AF2E-DDE8F033EE38}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.604771",
+              "@DurationMax": "10.604771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "824153515",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Sei_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System_Sei_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

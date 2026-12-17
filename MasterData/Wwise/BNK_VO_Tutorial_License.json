@@ -1,0 +1,138 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1826871391",
+        "@GUID": "{F3C2130D-6161-4C09-AE18-1CAE72DF6247}",
+        "@Language": "SFX",
+        "@Hash": "3444659589",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\BNK_VO_Tutorial_License",
+        "ShortName": "BNK_VO_Tutorial_License",
+        "Path": "BNK_VO_Tutorial_License.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3837911090",
+              "@Name": "Play_VO_Tutorial_License_001_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\Play_VO_Tutorial_License_001_Prome",
+              "@GUID": "{A87C6733-AC21-4EA5-95D5-5CC7218540CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3661498249",
+              "@Name": "Play_VO_Tutorial_License_002_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\Play_VO_Tutorial_License_002_Prome",
+              "@GUID": "{25321DE0-4491-4CE2-8F01-D30A1ECF5BBA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2036507992",
+              "@Name": "Play_VO_Tutorial_License_003_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\Play_VO_Tutorial_License_003_Prome",
+              "@GUID": "{D0A95957-E12C-46E5-A5CB-487CDF7A8879}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3252898551",
+              "@Name": "Play_VO_Tutorial_License_004_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\Play_VO_Tutorial_License_004_Prome",
+              "@GUID": "{84403ED3-D345-4B19-B47B-1E5A72E9E835}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2411575862",
+              "@Name": "Play_VO_Tutorial_License_005_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\Play_VO_Tutorial_License_005_Prome",
+              "@GUID": "{D9F25DC5-849D-4ACA-8457-B628BDF934CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1887742733",
+              "@Name": "Play_VO_Tutorial_License_006_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\Play_VO_Tutorial_License_006_Prome",
+              "@GUID": "{CFF61A8F-710F-48DA-B09D-9F746593A0A0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "610069596",
+              "@Name": "Play_VO_Tutorial_License_007_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\Play_VO_Tutorial_License_007_Prome",
+              "@GUID": "{5FC6705B-372C-4C33-9026-58B48F308D2D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "117470699",
+              "@Name": "Play_VO_Tutorial_License_008_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_License\\Play_VO_Tutorial_License_008_Prome",
+              "@GUID": "{6BF135BC-3A76-4922-8B3F-0BD60AF71A65}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1333249067",
+              "@Name": "VO_Tutorial_License_001_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_License\\VO_Tutorial_License\\VO_Tutorial_License_001_Prome\\VO_Tutorial_License_001_Prome",
+              "@GUID": "{AFA68EAE-D453-434A-B7F2-4468A2B7BC4F}"
+            },
+            {
+              "@Id": "2148672560",
+              "@Name": "VO_Tutorial_License_002_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_License\\VO_Tutorial_License\\VO_Tutorial_License_002_Prome\\VO_Tutorial_License_002_Prome",
+              "@GUID": "{FFA10CEC-8299-428E-BCB8-E26D8A79CA80}"
+            },
+            {
+              "@Id": "2670348193",
+              "@Name": "VO_Tutorial_License_003_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_License\\VO_Tutorial_License\\VO_Tutorial_License_003_Prome\\VO_Tutorial_License_003_Prome",
+              "@GUID": "{3AE87DCB-F61C-4CF0-B748-75540E9CC345}"
+            },
+            {
+              "@Id": "3120162574",
+              "@Name": "VO_Tutorial_License_004_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_License\\VO_Tutorial_License\\VO_Tutorial_License_004_Prome\\VO_Tutorial_License_004_Prome",
+              "@GUID": "{959C1A47-431B-44F2-91BA-5E220AC4ABE4}"
+            },
+            {
+              "@Id": "121391535",
+              "@Name": "VO_Tutorial_License_005_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_License\\VO_Tutorial_License\\VO_Tutorial_License_005_Prome\\VO_Tutorial_License_005_Prome",
+              "@GUID": "{5A34AF03-4211-42F5-9850-3082295EB605}"
+            },
+            {
+              "@Id": "3208013140",
+              "@Name": "VO_Tutorial_License_006_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_License\\VO_Tutorial_License\\VO_Tutorial_License_006_Prome\\VO_Tutorial_License_006_Prome",
+              "@GUID": "{85EEED02-6403-46D8-9E93-C8196B94665A}"
+            },
+            {
+              "@Id": "2154932229",
+              "@Name": "VO_Tutorial_License_007_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_License\\VO_Tutorial_License\\VO_Tutorial_License_007_Prome\\VO_Tutorial_License_007_Prome",
+              "@GUID": "{3473A2F6-C0AE-4CDC-98D3-C49E6E030CA4}"
+            },
+            {
+              "@Id": "1183283058",
+              "@Name": "VO_Tutorial_License_008_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_License\\VO_Tutorial_License\\VO_Tutorial_License_008_Prome\\VO_Tutorial_License_008_Prome",
+              "@GUID": "{7948E7B2-54A1-4721-AE03-D5CC850B6B85}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

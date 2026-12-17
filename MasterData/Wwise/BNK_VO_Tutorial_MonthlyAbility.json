@@ -1,0 +1,99 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "101977381",
+        "@GUID": "{B94EA317-7648-42B5-9112-FB35915443BC}",
+        "@Language": "SFX",
+        "@Hash": "26369519",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\BNK_VO_Tutorial_MonthlyAbility",
+        "ShortName": "BNK_VO_Tutorial_MonthlyAbility",
+        "Path": "BNK_VO_Tutorial_MonthlyAbility.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "59360588",
+              "@Name": "Play_VO_Tutorial_MonthlyAbility_001_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\Play_VO_Tutorial_MonthlyAbility_001_Kyre",
+              "@GUID": "{7A949CD9-13E2-45D8-857F-41C191A4960E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3154976841",
+              "@Name": "Play_VO_Tutorial_MonthlyAbility_002_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\Play_VO_Tutorial_MonthlyAbility_002_Kyre",
+              "@GUID": "{AB0784C7-2EE8-4B63-B282-61832CF49231}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3981321966",
+              "@Name": "Play_VO_Tutorial_MonthlyAbility_003_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\Play_VO_Tutorial_MonthlyAbility_003_Kyre",
+              "@GUID": "{AFA23068-631F-4A41-8234-29A31A47D753}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1106655339",
+              "@Name": "Play_VO_Tutorial_MonthlyAbility_004_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\Play_VO_Tutorial_MonthlyAbility_004_Kyre",
+              "@GUID": "{85F9B75B-770D-4FD9-84D5-4EDA8A695D37}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1564394808",
+              "@Name": "Play_VO_Tutorial_MonthlyAbility_005_Kyre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\Play_VO_Tutorial_MonthlyAbility_005_Kyre",
+              "@GUID": "{6A2751B7-27EE-4056-82CB-BC006C4560FD}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1897754037",
+              "@Name": "VO_Tutorial_MonthlyAbility_001_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility_001_Kyre\\VO_Tutorial_MonthlyAbility_001_Kyre",
+              "@GUID": "{9952E06A-69AC-411E-8674-5C4424ACA0FC}"
+            },
+            {
+              "@Id": "1798005112",
+              "@Name": "VO_Tutorial_MonthlyAbility_002_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility_002_Kyre\\VO_Tutorial_MonthlyAbility_002_Kyre",
+              "@GUID": "{C8AADC5E-1ED9-4D99-A5DB-89C679C9CBAC}"
+            },
+            {
+              "@Id": "1340265387",
+              "@Name": "VO_Tutorial_MonthlyAbility_003_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility_003_Kyre\\VO_Tutorial_MonthlyAbility_003_Kyre",
+              "@GUID": "{BB4DFFC4-7EAA-4CEE-AF5C-166789C7A9E3}"
+            },
+            {
+              "@Id": "3089823790",
+              "@Name": "VO_Tutorial_MonthlyAbility_004_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility_004_Kyre\\VO_Tutorial_MonthlyAbility_004_Kyre",
+              "@GUID": "{BD846C9A-23C5-46A5-BD00-B63371335D49}"
+            },
+            {
+              "@Id": "3430266761",
+              "@Name": "VO_Tutorial_MonthlyAbility_005_Kyre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility\\VO_Tutorial_MonthlyAbility_005_Kyre\\VO_Tutorial_MonthlyAbility_005_Kyre",
+              "@GUID": "{A6FF736B-A920-4D78-9C05-C5852F6FEE47}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

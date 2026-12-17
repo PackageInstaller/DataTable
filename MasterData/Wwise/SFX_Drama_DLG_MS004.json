@@ -1,0 +1,3622 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1696348485",
+        "@GUID": "{848434CB-8124-49A3-AA73-C03BA10D00CC}",
+        "@Language": "SFX",
+        "@Hash": "3925804750",
+        "ObjectPath": "\\SoundBanks\\SFX_Drama\\SFX_Drama_DLG_MS004",
+        "ShortName": "SFX_Drama_DLG_MS004",
+        "Path": "SFX_Drama_DLG_MS004.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3486688054",
+              "@Name": "Play_SFX_Drama_DLG_Foley_FS_Group_MS3_22_2_part2_Block24_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_FS_Group_MS3_22_2_part2_Block24_Wet",
+              "@GUID": "{9CB34324-FBE8-4A6B-A41E-85A4C8020B16}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.243667",
+              "@DurationMax": "7.243667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "388126561",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_FS_Group_MS3_22_2_part2_Block24_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_FS_Group_MS3_22_2_part2_Block24_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2556924636",
+              "@Name": "Play_SFX_Drama_DLG_Foley_FS_LR_MS3_22_2_part2_Block1_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_FS_LR_MS3_22_2_part2_Block1_Wet",
+              "@GUID": "{9670A5FB-6B7E-452D-8DB8-448C5BD95DC8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.061125",
+              "@DurationMax": "3.061125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "751302390",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_FS_LR_MS3_22_2_part2_Block1_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_FS_LR_MS3_22_2_part2_Block1_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3281554829",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block74",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block74",
+              "@GUID": "{0C15EC8B-6F55-4DB3-9085-2B5886B38C20}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.734583",
+              "@DurationMax": "0.734583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "601893550",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block74.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block74_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3281554831",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block76",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block76",
+              "@GUID": "{72309E75-5200-480F-A609-6C71613B4694}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.295438",
+              "@DurationMax": "2.295438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "683490036",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block76.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block76_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3432553428",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block80",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block80",
+              "@GUID": "{B071A443-5023-4FE2-AD44-24529968FDD7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.663062",
+              "@DurationMax": "1.663062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "726082506",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block80.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block80_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3432553425",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block85",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block85",
+              "@GUID": "{CD4D86AE-7C49-4B88-96CA-69573A2EBDC8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.961708",
+              "@DurationMax": "2.961708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "98148971",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block85.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block85_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3432553427",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block87",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block87",
+              "@GUID": "{B3EF85C6-5CB2-4846-9571-49C7AC5CAD1F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.028875",
+              "@DurationMax": "3.028875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "572173373",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block87.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block87_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3432553437",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block89",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block89",
+              "@GUID": "{6DC17BE1-6D4D-4DC2-B2F7-CCE33EA9ACD8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.503104",
+              "@DurationMax": "3.503104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "446001020",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block89.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block89_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3449331015",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block90",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_Foley_MS3_15_1_01_Block90",
+              "@GUID": "{42DE13C5-6367-4AFB-9FE6-0F59D147AB60}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.703396",
+              "@DurationMax": "0.703396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "345505271",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block90.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_15_1_01_Block90_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "391991578",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_18_2_02_Block5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_Foley_MS3_18_2_02_Block5",
+              "@GUID": "{B2404403-FEBE-4085-A64E-924008FEC3FB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.491646",
+              "@DurationMax": "8.491646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "567016592",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_Foley_MS3_18_2_02_Block5.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_Foley_MS3_18_2_02_Block5_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1773093702",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_19_1_Block149",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_19\\Play_SFX_Drama_DLG_Foley_MS3_19_1_Block149",
+              "@GUID": "{CCDD9628-2A92-4AA3-B80C-28A54183E5CF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.994542",
+              "@DurationMax": "2.994542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "238998500",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_Foley_MS3_19_1_Block149.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_Foley_MS3_19_1_Block149_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4256039686",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block10",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block10",
+              "@GUID": "{0B1C374C-DF4C-485A-BBFA-DE1EE14B9130}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.49225",
+              "@DurationMax": "4.49225",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "975491533",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block10.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block10_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2526903851",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block10_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block10_Wet",
+              "@GUID": "{D3247D5F-69AE-45DB-BEF7-EB90BE2E2CCF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.840146",
+              "@DurationMax": "5.840146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "24102295",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block10_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block10_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4256039695",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block19",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block19",
+              "@GUID": "{E18CB5C4-B6C6-46FE-8655-7F685E54C369}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.549208",
+              "@DurationMax": "0.549208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "712697968",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block19.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block19_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4239262099",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block20",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block20",
+              "@GUID": "{7241F0BB-A566-4F7F-9312-AD83F8D4085C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.694562",
+              "@DurationMax": "0.694562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "315545038",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block20.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block20_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4222484513",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block31",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block31",
+              "@GUID": "{7300690D-F3B2-4222-AFE2-2F29DA0253CA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.697896",
+              "@DurationMax": "2.697896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "199322078",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block31.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block31_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4222484514",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block32",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block32",
+              "@GUID": "{CA801FCE-2C27-4D43-B215-972392CFFA36}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.187063",
+              "@DurationMax": "1.187063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "645093702",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block32.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block32_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4222484515",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block33",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block33",
+              "@GUID": "{2C81B494-3A1A-47A9-A3B8-6B2E7CD07B3C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.322521",
+              "@DurationMax": "3.322521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "764414572",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block33.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block33_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4095625654",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block5",
+              "@GUID": "{5CE87C8C-4D77-4B4C-982E-D04678237FAA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.143771",
+              "@DurationMax": "3.143771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "904187664",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block5.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block5_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3415804731",
+              "@Name": "Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block5_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_Foley_MS3_22_2_part2_Block5_Wet",
+              "@GUID": "{A0319678-C76F-40AF-9C6C-BF146AF47D3A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.113",
+              "@DurationMax": "4.113",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "271982350",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block5_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_Foley_MS3_22_2_part2_Block5_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3991078557",
+              "@Name": "Play_SFX_Drama_DLG_MS3_13_1_03_Block16_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\Play_SFX_Drama_DLG_MS3_13_1_03_Block16_Foley",
+              "@GUID": "{4B191BEC-AC8C-4BCA-9DEF-14D732B76E47}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.1825",
+              "@DurationMax": "1.1825",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "254260667",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_13_1_03_Block16_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_13_1_03_Block16_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3625179571",
+              "@Name": "Play_SFX_Drama_DLG_MS3_14_1_01_01_Block36_Stinger",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_14\\Play_SFX_Drama_DLG_MS3_14_1_01_01_Block36_Stinger",
+              "@GUID": "{5B891577-F500-4F83-A689-5801DE7220D5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.763271",
+              "@DurationMax": "5.763271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "463003644",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_01_Block36_Stinger.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_01_Block36_Stinger_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4145351946",
+              "@Name": "Play_SFX_Drama_DLG_MS3_14_1_01_Block41",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_14\\Play_SFX_Drama_DLG_MS3_14_1_01_Block41",
+              "@GUID": "{923F3C50-806C-4A5E-815C-60D87429E670}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.9325",
+              "@DurationMax": "2.9325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "405727817",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_Block41.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_Block41_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4145351944",
+              "@Name": "Play_SFX_Drama_DLG_MS3_14_1_01_Block43",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_14\\Play_SFX_Drama_DLG_MS3_14_1_01_Block43",
+              "@GUID": "{B8324D0F-7255-4170-8B06-540D366C7D39}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.268458",
+              "@DurationMax": "5.268458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "349761835",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_Block43.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_Block43_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4145351951",
+              "@Name": "Play_SFX_Drama_DLG_MS3_14_1_01_Block44",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_14\\Play_SFX_Drama_DLG_MS3_14_1_01_Block44",
+              "@GUID": "{D73678D3-D8DC-440A-B4FB-5822E7849FFA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.240833",
+              "@DurationMax": "4.240833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "462932340",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_Block44.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_Block44_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3293493637",
+              "@Name": "Play_SFX_Drama_DLG_MS3_14_1_01_Block47_Disappear_Fire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_14\\Play_SFX_Drama_DLG_MS3_14_1_01_Block47_Disappear_Fire",
+              "@GUID": "{650AD921-4854-47BB-9746-A21D811E5422}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.093396",
+              "@DurationMax": "6.093396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "952438032",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_Block47_Disappear_Fire.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_14_1_01_Block47_Disappear_Fire_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3251492720",
+              "@Name": "Play_SFX_Drama_DLG_MS3_15_1_01_01_Block11",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_MS3_15_1_01_01_Block11",
+              "@GUID": "{B98E2F4A-0D64-441B-A310-621556B4D0FB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.929125",
+              "@DurationMax": "2.929125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "988876775",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_15_1_01_01_Block11.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_15_1_01_01_Block11_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4222833022",
+              "@Name": "Play_SFX_Drama_DLG_MS3_15_1_01_Block53_Cute",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_15\\Play_SFX_Drama_DLG_MS3_15_1_01_Block53_Cute",
+              "@GUID": "{E20808DB-CBE2-47F4-A04B-C2528676B644}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.619417",
+              "@DurationMax": "3.619417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "186308578",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_15_1_01_Block53_Cute.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_15_1_01_Block53_Cute_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3153964838",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block1",
+              "@GUID": "{AC7A3C09-25AB-43C9-9276-8CE37B4D9459}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.654979",
+              "@DurationMax": "3.654979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "498531475",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block1.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block1_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4103333177",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block13_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block13_Foley",
+              "@GUID": "{CD203B79-D425-400F-A3AC-B9E91733FEE5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.989542",
+              "@DurationMax": "3.989542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "849996017",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block13_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block13_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1972660585",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block19_Motorcycle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block19_Motorcycle",
+              "@GUID": "{FC96A292-0D16-4626-959F-B3C99EC31576}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.876333",
+              "@DurationMax": "2.876333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "350460251",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block19_Motorcycle.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block19_Motorcycle_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3288094272",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block19_Motorcycle_LP",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block19_Motorcycle_LP",
+              "@GUID": "{267EF0F8-2661-41A1-A2BE-69B010D43E36}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "318112137",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block19_Motorcycle_LP.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block19_Motorcycle_LP_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2791801996",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block22_Motorcycle_SpeedUp",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block22_Motorcycle_SpeedUp",
+              "@GUID": "{C76EEDAA-21EA-4129-9661-39A6C9DFCF69}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.156771",
+              "@DurationMax": "3.156771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "841823816",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block22_Motorcycle_SpeedUp.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block22_Motorcycle_SpeedUp_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "358266635",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block24",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block24",
+              "@GUID": "{5E23E8C0-E577-4D87-A3F1-ECD909773E63}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "20.826666",
+              "@DurationMax": "20.826666",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "59778440",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_ MS3_16_1_Block24.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_ MS3_16_1_Block24_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3070671146",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block24_Drum",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block24_Drum",
+              "@GUID": "{27B24F7D-4C7A-4018-AAAC-D7405640CFFF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.203437",
+              "@DurationMax": "4.203437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "907561993",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block24_Drum.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block24_Drum_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "661577609",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block24_Hit",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block24_Hit",
+              "@GUID": "{3CCD592B-C5E0-4439-BECD-FE4406DBA5C6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.2095",
+              "@DurationMax": "2.2095",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "173231883",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_16_1_Block24_Hit.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_16_1_Block24_Hit_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1959860157",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block25_Drum",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block25_Drum",
+              "@GUID": "{50541282-C245-48C6-89DF-1FAA8833657E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.359729",
+              "@DurationMax": "4.359729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "22564092",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block25_Drum.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block25_Drum_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3422490689",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block26_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block26_Foley",
+              "@GUID": "{903F98DD-AFE1-4F0A-B6DC-848F461CB32D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.720792",
+              "@DurationMax": "0.720792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "268997447",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block26_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block26_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2688856593",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block29_Drum",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block29_Drum",
+              "@GUID": "{F39EB998-DBD7-4852-9F31-9373934B4A02}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.912917",
+              "@DurationMax": "2.912917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "92236336",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block29_Drum.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block29_Drum_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2148553632",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block30_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block30_Foley",
+              "@GUID": "{27B06E0B-DE2D-4985-9391-27E1C7B221D2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.806896",
+              "@DurationMax": "0.806896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "862703008",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block30_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block30_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4273826790",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block32_Motorcycle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block32_Motorcycle",
+              "@GUID": "{05530438-3EEE-4DF4-B7E2-C134FC3D8430}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.982667",
+              "@DurationMax": "2.982667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "28252238",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block32_Motorcycle.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block32_Motorcycle_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "324711465",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block40",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block40",
+              "@GUID": "{431F8B24-E490-42A0-B9D4-367B9E9637D1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.241125",
+              "@DurationMax": "2.241125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "158169316",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block40.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block40_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "324711464",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block41",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block41",
+              "@GUID": "{2F7F0BB8-7914-4D40-8A2A-69CEDEB89A4F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.591563",
+              "@DurationMax": "2.591563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "188660769",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block41.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block41_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "324711467",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block42",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block42",
+              "@GUID": "{5C3FD54F-DCE5-4B53-9B14-E9A1909348C0}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "907943959",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block42.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block42_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "307933874",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block54",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block54",
+              "@GUID": "{F809569B-1C5C-477B-9B91-E72F352CD94F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.976229",
+              "@DurationMax": "3.976229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "154250552",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block54.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block54_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2884257618",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block8_CMGB_6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block8_CMGB_6",
+              "@GUID": "{D765599E-34E5-478C-A136-914357CC489D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.592542",
+              "@DurationMax": "2.592542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1053824443",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block8_CMGB_6.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block8_CMGB_6_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3153964846",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_Block9",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_Block9",
+              "@GUID": "{262B0750-2331-41F6-AAF3-04C9A901AD16}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.325292",
+              "@DurationMax": "4.325292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "782458865",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block9.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_Block9_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3432818062",
+              "@Name": "Play_SFX_Drama_DLG_MS3_16_1_MotoBroken",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_16\\Play_SFX_Drama_DLG_MS3_16_1_MotoBroken",
+              "@GUID": "{680A57C0-474C-463A-9581-4EEDA9C77D30}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.974813",
+              "@DurationMax": "4.974813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "998321162",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_MotoBroken.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_16_1_MotoBroken_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2901488711",
+              "@Name": "Play_SFX_Drama_DLG_MS3_17_1_01_Block1_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_17\\Play_SFX_Drama_DLG_MS3_17_1_01_Block1_Foley",
+              "@GUID": "{BAAD017E-3010-4D4C-9E5C-7E29F6E4CA0A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.028792",
+              "@DurationMax": "1.028792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "175064430",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_01_Block1_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_01_Block1_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1490214539",
+              "@Name": "Play_SFX_Drama_DLG_MS3_17_1_01_Block22_Motorcycle_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_17\\Play_SFX_Drama_DLG_MS3_17_1_01_Block22_Motorcycle_Start",
+              "@GUID": "{B5716AC3-668F-4A8D-B07D-57F3F2E5765D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.923167",
+              "@DurationMax": "1.923167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "514840237",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_01_Block22_Motorcycle_Start.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_01_Block22_Motorcycle_Start_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "155327753",
+              "@Name": "Play_SFX_Drama_DLG_MS3_17_1_01_Block3_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_17\\Play_SFX_Drama_DLG_MS3_17_1_01_Block3_Foley",
+              "@GUID": "{1854E437-E6D4-4543-9D87-CC9E579F48DE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.424771",
+              "@DurationMax": "2.424771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "847771789",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_01_Block3_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_01_Block3_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1646623132",
+              "@Name": "Play_SFX_Drama_DLG_MS3_17_1_02_Block3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_17\\Play_SFX_Drama_DLG_MS3_17_1_02_Block3",
+              "@GUID": "{06463411-E729-4C15-802C-90EA897258AD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.376667",
+              "@DurationMax": "12.376667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "71275839",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_02_Block3.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_02_Block3_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3221150111",
+              "@Name": "Play_SFX_Drama_DLG_MS3_17_1_03_Block18",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_17\\Play_SFX_Drama_DLG_MS3_17_1_03_Block18",
+              "@GUID": "{AE96200C-8801-4CFD-B0BB-1DD5E4681EE5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.874375",
+              "@DurationMax": "2.874375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "546927803",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_03_Block18.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_03_Block18_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3221150110",
+              "@Name": "Play_SFX_Drama_DLG_MS3_17_1_03_Block19",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_17\\Play_SFX_Drama_DLG_MS3_17_1_03_Block19",
+              "@GUID": "{ACA092C1-458B-4B64-AD68-DD39D6038C23}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.159479",
+              "@DurationMax": "8.159479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1046304125",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_03_Block19.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_17_1_03_Block19_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2139463954",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_03_Block15",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_03_Block15",
+              "@GUID": "{C81CC226-50E6-4E51-9C65-E47E74A293F6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.167146",
+              "@DurationMax": "0.167146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "201856693",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block15.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block15_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4280125376",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_03_Block15_Emotion",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_03_Block15_Emotion",
+              "@GUID": "{B9EA5A35-15BE-4B7B-BFC9-D67FEE4BEA46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.317312",
+              "@DurationMax": "1.317312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "215035004",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block15_Emotion.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block15_Emotion_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3793794463",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_03_Block21_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_03_Block21_Foley",
+              "@GUID": "{DDB007F4-209A-4344-A359-61155ED38936}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.410542",
+              "@DurationMax": "0.410542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "300792960",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block21_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block21_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2072353514",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_03_Block51",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_03_Block51",
+              "@GUID": "{4CDDCD57-B885-44AE-BDC5-6DB9ED60DDC7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.532979",
+              "@DurationMax": "0.532979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "341166254",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block51.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block51_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "211080463",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_03_Block58_FS",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_03_Block58_FS",
+              "@GUID": "{695E2652-5D66-499F-ABC1-5E287C066030}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.226229",
+              "@DurationMax": "2.226229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "45119135",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block58_FS.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block58_FS_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "696664799",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_03_Block87_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_03_Block87_Foley",
+              "@GUID": "{0E418E99-21E5-4335-A2EA-EF3FA4004D52}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.016667",
+              "@DurationMax": "2.016667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "259772358",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block87_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Block87_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "326826296",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_03_Emotion",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_03_Emotion",
+              "@GUID": "{B077FB08-296D-4763-A22F-C79E32B07CF0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.635979",
+              "@DurationMax": "2.635979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "246089304",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Emotion.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_18_2_03_Emotion_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1714005385",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_part3_Block84_Emotion",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_part3_Block84_Emotion",
+              "@GUID": "{1DF38063-A4D7-482B-A64A-8B670B6142B4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.646",
+              "@DurationMax": "2.646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "325453357",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_18_2_part3_Block84_Emotion.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_18_2_part3_Block84_Emotion_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2701063254",
+              "@Name": "Play_SFX_Drama_DLG_MS3_18_2_part3_Block84_Robot",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_18\\Play_SFX_Drama_DLG_MS3_18_2_part3_Block84_Robot",
+              "@GUID": "{AD99F141-E1D0-4E3B-84E6-7E89492DBD1E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.432313",
+              "@DurationMax": "8.432313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "365275891",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_18_2_part3_Block84_Robot.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_18_2_part3_Block84_Robot_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "862754020",
+              "@Name": "Play_SFX_Drama_DLG_MS3_19_1_Block15",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_19\\Play_SFX_Drama_DLG_MS3_19_1_Block15",
+              "@GUID": "{4900C369-1B4D-45F6-87B7-02382D88B92E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "24.26",
+              "@DurationMax": "24.26",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "451547085",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block15.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block15_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3706612466",
+              "@Name": "Play_SFX_Drama_DLG_MS3_19_1_Block189",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_19\\Play_SFX_Drama_DLG_MS3_19_1_Block189",
+              "@GUID": "{BB570716-4156-4601-928A-A4770D168E52}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.389083",
+              "@DurationMax": "1.389083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "759773003",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block189.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block189_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1659301577",
+              "@Name": "Play_SFX_Drama_DLG_MS3_19_1_Block201",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_19\\Play_SFX_Drama_DLG_MS3_19_1_Block201",
+              "@GUID": "{29F35CB7-AD66-4F6D-A76A-44C85B81B6CB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.959583",
+              "@DurationMax": "1.959583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "411073907",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block201.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block201_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4003569282",
+              "@Name": "Play_SFX_Drama_DLG_MS3_19_1_Block8",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_19\\Play_SFX_Drama_DLG_MS3_19_1_Block8",
+              "@GUID": "{2EA1CE43-E051-4240-8BDB-445E64EA2B21}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.25825",
+              "@DurationMax": "2.25825",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "869999912",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block8.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block8_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4003569283",
+              "@Name": "Play_SFX_Drama_DLG_MS3_19_1_Block9",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_19\\Play_SFX_Drama_DLG_MS3_19_1_Block9",
+              "@GUID": "{DFF5B793-7CF5-4834-9F36-E3877EAA54DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.830417",
+              "@DurationMax": "1.830417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "139848936",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block9.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Block9_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3719261434",
+              "@Name": "Play_SFX_Drama_DLG_MS3_19_1_Bomb_LP",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_19\\Play_SFX_Drama_DLG_MS3_19_1_Bomb_LP",
+              "@GUID": "{9BE11A05-134D-4E27-A19A-8008CF26A3CF}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "587848442",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Bomb_LP.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_19_1_Bomb_LP_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2582896700",
+              "@Name": "Play_SFX_Drama_DLG_MS3_20_1_c2_0_Block3_SlideDoor",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_20\\Play_SFX_Drama_DLG_MS3_20_1_c2_0_Block3_SlideDoor",
+              "@GUID": "{ECCC3C95-F1CE-4F40-A761-FDE457B8EA46}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.434271",
+              "@DurationMax": "3.434271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "217753596",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX\\SFX_Drama_DLG_MS3_20_1_c2_0_Block3_SlideDoor.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX\\SFX_Drama_DLG_MS3_20_1_c2_0_Block3_SlideDoor_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4130256804",
+              "@Name": "Play_SFX_Drama_DLG_MS3_20_1_test_Block41",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_20\\Play_SFX_Drama_DLG_MS3_20_1_test_Block41",
+              "@GUID": "{75BA4B2E-7E8E-42AC-BE40-B6992E99A846}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.270062",
+              "@DurationMax": "3.270062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "301043178",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_3_20_1_test_Block41.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_3_20_1_test_Block41_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "622686629",
+              "@Name": "Play_SFX_Drama_DLG_MS3_20_2_c3_Block28_KnockDoor",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_20\\Play_SFX_Drama_DLG_MS3_20_2_c3_Block28_KnockDoor",
+              "@GUID": "{851B15B9-9F0B-48FA-A867-8283C5204741}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.5",
+              "@DurationMax": "3.5",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "853943651",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_20_2_c3_Block28_KnockDoor.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_20_2_c3_Block28_KnockDoor_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1530426376",
+              "@Name": "Play_SFX_Drama_DLG_MS3_20_2_c3_Block29_KnockDoor",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_20\\Play_SFX_Drama_DLG_MS3_20_2_c3_Block29_KnockDoor",
+              "@GUID": "{BCF732BB-5A11-4B69-9C80-22702C4CFD98}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.7",
+              "@DurationMax": "3.7",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "834516565",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_20_2_c3_Block29_KnockDoor.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_20_2_c3_Block29_KnockDoor_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1162899188",
+              "@Name": "Play_SFX_Drama_DLG_MS3_21_1_Block21",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_21\\Play_SFX_Drama_DLG_MS3_21_1_Block21",
+              "@GUID": "{13B84CF4-E71E-42EA-90BD-333565FB7C17}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.900708",
+              "@DurationMax": "7.900708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "157765279",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_21_1_Block21.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_21_1_Block21_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3268026845",
+              "@Name": "Play_SFX_Drama_DLG_MS3_21_1_Block21_Amb",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_21\\Play_SFX_Drama_DLG_MS3_21_1_Block21_Amb",
+              "@GUID": "{A7310D98-592E-417A-9E04-0FF4B1A59D21}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "13.71",
+              "@DurationMax": "13.71",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "573071661",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_21_1_Block21_Amb.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_21_1_Block21_Amb_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3329398296",
+              "@Name": "Play_SFX_Drama_DLG_MS3_21_1_Block21_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_21\\Play_SFX_Drama_DLG_MS3_21_1_Block21_Foley",
+              "@GUID": "{268B91AC-C8D5-4277-AB72-97515D661A87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.904042",
+              "@DurationMax": "0.904042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "479408353",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_21_1_Block21_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_21_1_Block21_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1162899184",
+              "@Name": "Play_SFX_Drama_DLG_MS3_21_1_Block25",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_21\\Play_SFX_Drama_DLG_MS3_21_1_Block25",
+              "@GUID": "{4AE246CA-8D1B-42E4-A9B8-9EDE700394A8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.738229",
+              "@DurationMax": "5.738229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "660875559",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_21_1_Block25.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_21_1_Block25_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1358483495",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block1",
+              "@GUID": "{412D2FBB-0002-454B-8FEF-255A83972F61}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.063021",
+              "@DurationMax": "3.063021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "617885109",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block1.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block1_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2662313301",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block10",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block10",
+              "@GUID": "{9DE8FC77-EA62-4C2E-9130-AB48EE2563DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.190563",
+              "@DurationMax": "7.190563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "119274042",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block10.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block10_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3932230420",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block10_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block10_Wet",
+              "@GUID": "{B0494CAA-EA4C-4374-9A62-B2A860CD1C6A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.078979",
+              "@DurationMax": "9.078979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "905206722",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block10_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block10_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2662313296",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block15",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block15",
+              "@GUID": "{86827882-C32A-42A3-9AFC-C0C725A3B3CA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.132604",
+              "@DurationMax": "3.132604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "359273109",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block15.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block15_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2690702517",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block15_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block15_Wet",
+              "@GUID": "{684CF347-6FC5-41A9-922D-65CD50070440}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.660958",
+              "@DurationMax": "5.660958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250342105",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block15_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block15_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1775396592",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block17_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block17_01",
+              "@GUID": "{A6B9D2AE-FBF4-4F16-B0E8-F885C9D78C87}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.484437",
+              "@DurationMax": "4.484437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "253262280",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block17_01.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block17_01_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1775396595",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block17_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block17_02",
+              "@GUID": "{E5B33918-6165-408C-9400-8D05AB419189}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.41225",
+              "@DurationMax": "4.41225",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "753800033",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block17_02.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block17_02_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "109017614",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block1_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block1_Wet",
+              "@GUID": "{A584B85B-369C-468B-AAB7-730CCCB21BDE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.702417",
+              "@DurationMax": "5.702417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "641489287",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block1_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block1_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2611980444",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block20",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block20",
+              "@GUID": "{E2041884-6191-4B9D-9B84-47DB19910924}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.34",
+              "@DurationMax": "10.34",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "171195834",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block20.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block20_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3546046241",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block20_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block20_Wet",
+              "@GUID": "{A98A6750-4C54-4956-8597-EAF425BDE1BD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.687729",
+              "@DurationMax": "12.687729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "630602982",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block20_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block20_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2611980440",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block24",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block24",
+              "@GUID": "{7937714E-3075-4064-B098-EBD5541D2B1B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.093146",
+              "@DurationMax": "3.093146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "783409755",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block24.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block24_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2611980441",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block25",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block25",
+              "@GUID": "{351EB7A5-CFAA-4F8A-834A-3F61F379645A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.480792",
+              "@DurationMax": "4.480792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "908704125",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block25.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block25_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "400701240",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block25_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block25_Wet",
+              "@GUID": "{BFBA42AE-5122-4C44-9B7E-C9C6BDBF60E5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.708792",
+              "@DurationMax": "6.708792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "128389392",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block25_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block25_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2611980436",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block28",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block28",
+              "@GUID": "{F783DEDA-86B5-4191-9BFA-E9D2E49EB691}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.527375",
+              "@DurationMax": "4.527375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "378675303",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block28.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block28_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2628758029",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block32",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block32",
+              "@GUID": "{1C4832FA-7421-4E23-A892-FF4013F0E58B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.299771",
+              "@DurationMax": "2.299771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "6168663",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block32.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block32_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1134723808",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block32_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block32_AMB",
+              "@GUID": "{33FDEAEF-C7A7-45C8-863A-9936AE8900FF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "46.115852",
+              "@DurationMax": "46.115852",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "541633727",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block32_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block32_AMB_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2628758027",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block34",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block34",
+              "@GUID": "{F8A1AC2D-DF1C-4E65-9891-5FC7E57FE30D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.602167",
+              "@DurationMax": "3.602167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "554042861",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block34.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block34_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2628758026",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block35",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block35",
+              "@GUID": "{FAB9FD1E-C88E-420C-86C8-43C79040B939}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.545375",
+              "@DurationMax": "4.545375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "9163652",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block35.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block35_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2628758025",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block36",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block36",
+              "@GUID": "{7E408E96-6B6A-4D35-9A30-1984EC0D6DF4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.005687",
+              "@DurationMax": "3.005687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "200710749",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block36.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block36_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2628758024",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block37",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block37",
+              "@GUID": "{0D2477AD-B11F-490B-AD3E-ABFC76C0EFA3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.069417",
+              "@DurationMax": "5.069417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "252987771",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block37.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block37_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2628758023",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block38",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block38",
+              "@GUID": "{E7194FE4-4BD2-4A3B-BD6E-C06BBF5E7423}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.160896",
+              "@DurationMax": "3.160896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "550999599",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block38.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block38_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2628758022",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block39",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block39",
+              "@GUID": "{10A0612E-BD68-45F4-A679-D778388A6835}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.821625",
+              "@DurationMax": "6.821625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "712901693",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block39.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block39_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2578425271",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block41",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block41",
+              "@GUID": "{D543DF5F-72E4-411B-A0D4-F746A3F49B9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.943354",
+              "@DurationMax": "2.943354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "996391779",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block41.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block41_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2578425269",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block43",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block43",
+              "@GUID": "{5D6E8D2E-3CCF-4C61-9C12-F11E08C9FEDA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.207063",
+              "@DurationMax": "4.207063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "211988145",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block43.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block43_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2578425264",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block46",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block46",
+              "@GUID": "{2F02A481-E89D-465D-B536-DEF317148D72}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.804646",
+              "@DurationMax": "3.804646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "467845586",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block46.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block46_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2578425278",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block48",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block48",
+              "@GUID": "{F81923AA-D527-47D4-98A9-D60E23B109D8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.206771",
+              "@DurationMax": "9.206771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "598083403",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block48.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block48_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2595202861",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block54",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block54",
+              "@GUID": "{6E4A49BC-545B-4C02-A409-1837F1D91366}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.461479",
+              "@DurationMax": "2.461479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "665260879",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block54.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block54_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1358483488",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block6",
+              "@GUID": "{C9BA6718-1E40-4ED9-9BCB-138AC0D6A2D8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.453938",
+              "@DurationMax": "1.453938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "864103983",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block6.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block6_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2544869969",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block61",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block61",
+              "@GUID": "{5FBEB714-267C-4060-BE43-27777ABC48EC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.608438",
+              "@DurationMax": "3.608438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "302915481",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block61.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block61_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2084780352",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block61_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block61_Wet",
+              "@GUID": "{287BBBE2-2865-4E27-BA4E-815C8C3F305A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.456792",
+              "@DurationMax": "6.456792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "993268375",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block61_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block61_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2544869972",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block64",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block64",
+              "@GUID": "{9BA59576-AF6A-4578-92CA-00304E3147EA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.041667",
+              "@DurationMax": "3.041667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "415066546",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block64.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block64_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1237755241",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block64_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block64_Wet",
+              "@GUID": "{EB333BCB-6E7A-49CC-8955-013D3B852A2A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.917125",
+              "@DurationMax": "4.917125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "69721032",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block64_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_1_3_Block64_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2544869975",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block67",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block67",
+              "@GUID": "{86B940EE-AC24-40ED-805E-F611BF21EC78}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.90625",
+              "@DurationMax": "2.90625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "659623252",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block67.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block67_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2544869977",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_3_Block69",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_3_Block69",
+              "@GUID": "{36DA0C37-8AD2-41D7-8F4A-A66824F1E377}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.071146",
+              "@DurationMax": "7.071146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "997993988",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block69.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_3_Block69_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2391927383",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_AMB",
+              "@GUID": "{244BFFA4-E77D-484D-946A-34F635585BB5}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "849032383",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_AMB_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4022057939",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_Block21_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_Block21_Foley",
+              "@GUID": "{A712B76D-38B3-433E-B886-4927B68ACB5C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.828667",
+              "@DurationMax": "2.828667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1028322953",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block21_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block21_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2012676233",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_Block30",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_Block30",
+              "@GUID": "{F10BEAA4-F65A-48C5-B730-82EDFF6464D8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.6",
+              "@DurationMax": "5.6",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "453657498",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block30.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block30_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2012676237",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_Block34",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_Block34",
+              "@GUID": "{8A6F6ACD-C832-4D0A-992A-5CD15CA67575}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.459875",
+              "@DurationMax": "3.459875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "531764918",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block34.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block34_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1621711884",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_Block34_LP",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_Block34_LP",
+              "@GUID": "{6D79AEF1-78E2-402A-9CB9-7EF27678E768}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "298915855",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block34_LP.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block34_LP_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3107456321",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_1_Block9_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_1_Block9_Foley",
+              "@GUID": "{2AF97ACB-7FA7-405E-929D-F37F8892134E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.015687",
+              "@DurationMax": "4.015687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "827968451",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block9_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_1_Block9_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2933599752",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block10",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block10",
+              "@GUID": "{DDD7C0BA-463C-4302-AAB0-C1EE23C75F85}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.166667",
+              "@DurationMax": "2.166667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "70106220",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block10.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block10_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3446540637",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block10_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block10_Wet",
+              "@GUID": "{7CB901D8-9CBF-42D3-813A-50FEA07DA1F0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.720375",
+              "@DurationMax": "4.720375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "892567101",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block10_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block10_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2933599755",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block13",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block13",
+              "@GUID": "{7FC73DF0-5697-40BF-893F-55C43319A072}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.42",
+              "@DurationMax": "6.42",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "197802983",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block13.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block13_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2933599756",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block14",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block14",
+              "@GUID": "{AD984186-023E-4D0C-9229-04B4FF2B738A}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "294517309",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block14.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block14_9B11A8F3.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3642481643",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block2",
+              "@GUID": "{C9685452-7AB8-4CF5-A247-F289F5E98621}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.097125",
+              "@DurationMax": "1.097125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "932829304",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block2.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block2_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2983932611",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block22",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block22",
+              "@GUID": "{1F10B0E1-7120-416B-A462-8D06E572868C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.428729",
+              "@DurationMax": "1.428729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "377547010",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block22.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block22_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2983932612",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block25",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block25",
+              "@GUID": "{007B0447-63FA-4710-9F99-97A5609A2E24}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.244917",
+              "@DurationMax": "3.244917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "236773639",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block25.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block25_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2967155052",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block32",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block32",
+              "@GUID": "{CD95EB4C-BD73-4787-878E-4468A12A5B81}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.932646",
+              "@DurationMax": "1.932646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "438581083",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block32.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block32_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "294922065",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block32_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block32_Wet",
+              "@GUID": "{5F485F13-DD46-4669-AFC8-120F70546230}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.575813",
+              "@DurationMax": "3.575813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "864914310",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block32_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block32_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3642481645",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block4",
+              "@GUID": "{96DDA999-0CD4-4F5D-9999-0186E95CCE81}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.085708",
+              "@DurationMax": "2.085708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "688033547",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block4.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block4_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3017487906",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block45",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block45",
+              "@GUID": "{8B8AE30F-6DAB-4576-82FC-92C43BA549B5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.017646",
+              "@DurationMax": "1.017646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "576039320",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block45.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block45_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3017487905",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block46",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block46",
+              "@GUID": "{11A8BFD1-0AF6-4480-8BAD-5F4C7E18E316}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.548896",
+              "@DurationMax": "1.548896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1005541643",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block46.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block46_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2977367356",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block4_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block4_Wet",
+              "@GUID": "{31DC8191-1C70-449C-8723-B496D7060727}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.761063",
+              "@DurationMax": "4.761063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "694907491",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block4_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block4_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3642481644",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block5",
+              "@GUID": "{EEB205D4-E0EC-4496-BDF5-533862B2C0E1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.213667",
+              "@DurationMax": "2.213667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "794162135",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block5.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block5_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3000710321",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block55",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block55",
+              "@GUID": "{648B92CB-3FE5-4C4F-816E-17747B9CA80F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.575583",
+              "@DurationMax": "1.575583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1993264",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block55.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block55_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3000710322",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block56",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block56",
+              "@GUID": "{2C04D50A-FC8C-4067-B2BF-CBDBC02F5065}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.145833",
+              "@DurationMax": "2.145833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "411956276",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block56.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block56_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1810775479",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block56_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block56_Wet",
+              "@GUID": "{EAD616DA-FEFA-4F86-9085-969DA01D267E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.720729",
+              "@DurationMax": "3.720729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1070111667",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block56_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block56_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3000710332",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block58",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block58",
+              "@GUID": "{5DED894D-9E63-4F9C-8368-1A9989E0517E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.007542",
+              "@DurationMax": "2.007542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "565938150",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block58.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block58_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4124375505",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block5_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block5_Wet",
+              "@GUID": "{663A2FD1-7BF1-496E-86FD-C130FD924838}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.952188",
+              "@DurationMax": "4.952188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "748824689",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block5_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_Block5_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3642481633",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_Block8",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_Block8",
+              "@GUID": "{F87BC734-C7AA-44A5-AA6B-1FC9800AFC1F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.301188",
+              "@DurationMax": "6.301188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "68611603",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block8.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MS3\\SFX_Drama_DLG_MS3_22_2_Block8_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1898765123",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block101",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block101",
+              "@GUID": "{696E065C-EE88-4111-9306-08150182C3F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.212229",
+              "@DurationMax": "5.212229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "910238710",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block101.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block101_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3286967808",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block16",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block16",
+              "@GUID": "{7AFAB653-9DCF-4FAF-8F1F-3319DE8F855B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.1025",
+              "@DurationMax": "3.1025",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "509250152",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block16.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block16_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3716757606",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block21_Shimmering",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block21_Shimmering",
+              "@GUID": "{E2E532A7-2305-4AE8-9114-2F4CB32CA669}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.390771",
+              "@DurationMax": "5.390771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "184190082",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block21_Shimmering.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block21_Shimmering_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3270190235",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block28",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block28",
+              "@GUID": "{9071EC47-0247-41D3-A1D6-595525DA85FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.234",
+              "@DurationMax": "9.234",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "191879567",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block28.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block28_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3168706552",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block34_Buzz",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block34_Buzz",
+              "@GUID": "{E55146F0-C2E0-4685-AFB8-435742FC4D1F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.307167",
+              "@DurationMax": "6.307167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "886925852",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block34_Buzz.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block34_Buzz_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3220758184",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block55_Amb_Crowd",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block55_Amb_Crowd",
+              "@GUID": "{953F5A5E-800C-4E14-89B9-019D420BD384}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "55.949165",
+              "@DurationMax": "55.949165",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1050518850",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_MS3_22_2_part2_Block55_Amb_Crowd.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_MS3_22_2_part2_Block55_Amb_Crowd_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2529124892",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block55_Amb_Crowd_CN",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block55_Amb_Crowd_CN",
+              "@GUID": "{91C31E4A-7605-4029-B8B4-7CB987DA41C7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "45.157833",
+              "@DurationMax": "45.157833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "324415636",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama_DLG_MS3_22-2_part2_Block55_Amb_Crowd_CN.wav",
+                  "Path": "SFX\\SFX_Drama_DLG_MS3_22-2_part2_Block55_Amb_Crowd_CN_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3437966421",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block84",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block84",
+              "@GUID": "{329B160E-0C8C-419C-9CD7-0F50A4C7C0EB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.605771",
+              "@DurationMax": "11.605771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "127452960",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block84.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block84_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3421188855",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_2_part2_Block99",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_2_part2_Block99",
+              "@GUID": "{7CC45B3F-16B6-44C0-9EE2-AA3929D14F6E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.808917",
+              "@DurationMax": "5.808917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "721360704",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block99.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_2_part2_Block99_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3646641396",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block0_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block0_Wet",
+              "@GUID": "{B832A31D-464E-429A-9F80-86FE52D71A4E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.425354",
+              "@DurationMax": "5.425354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "940656767",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block0_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block0_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2166676980",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block1",
+              "@GUID": "{274EFA3C-71AE-4727-90FD-DE5251D02283}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.562917",
+              "@DurationMax": "7.562917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "271277053",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block1.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block1_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1919909552",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block10_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block10_Foley",
+              "@GUID": "{FB9D675A-0451-411C-BE8B-308D5B182263}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.572625",
+              "@DurationMax": "1.572625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "902921838",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block10_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block10_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1807245000",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block10_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block10_SFX",
+              "@GUID": "{5C3C3DE6-5151-4FE1-98F3-5996A0069E73}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.963292",
+              "@DurationMax": "6.963292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "989099644",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block10_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block10_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "155281965",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block11_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block11_Foley",
+              "@GUID": "{C888CC2B-40D6-4D18-B349-0EC2E82ED5CD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.527688",
+              "@DurationMax": "4.527688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1032983192",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block11_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block11_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3834678057",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block11_FS",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block11_FS",
+              "@GUID": "{1E2E0A2E-BB3F-42E9-BD40-A0AB55C040F3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.212417",
+              "@DurationMax": "3.212417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "226630294",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block11_FS.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block11_FS_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "252553446",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block12_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block12_Foley",
+              "@GUID": "{4E59D8D2-1732-4456-BA4D-4057345F5614}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.927063",
+              "@DurationMax": "3.927063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "375620825",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block12_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block12_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "867593304",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block12_FS",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block12_FS",
+              "@GUID": "{48E086EF-2E98-47B8-912D-97B8CD77A060}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.1095",
+              "@DurationMax": "1.1095",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "512216186",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block12_FS.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block12_FS_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3277582606",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block12_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block12_SFX",
+              "@GUID": "{E4FDA623-F1EB-4B60-B2EA-56E94DED4591}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.832458",
+              "@DurationMax": "7.832458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "672419346",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block12_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block12_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "341079883",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block13_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block13_Foley",
+              "@GUID": "{C2C37654-53DB-4074-9E48-D9BBC654E6FB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.901375",
+              "@DurationMax": "3.901375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "160655777",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block13_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block13_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1091135273",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block15",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block15",
+              "@GUID": "{7824927A-B909-4D7E-B050-CF9BD3EA3514}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.216166",
+              "@DurationMax": "9.216166",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "88643849",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block15.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block15_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1091135275",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block17",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block17",
+              "@GUID": "{EFE409C0-4E06-4FD6-B837-76380D8FC1C8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.605792",
+              "@DurationMax": "2.605792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "372424046",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block17.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block17_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3739486847",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block17_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block17_Foley",
+              "@GUID": "{265E9A3B-AD98-4574-9AC4-A824E8DCDC11}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.459437",
+              "@DurationMax": "4.459437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "654577169",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block17_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block17_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3374581459",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block17_StageUp",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block17_StageUp",
+              "@GUID": "{3E078DF9-B449-4D9D-AAEB-6BD3CF176B66}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.772812",
+              "@DurationMax": "5.772812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "430294164",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block17_StageUp.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block17_StageUp_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3438318757",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block19_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block19_Foley",
+              "@GUID": "{3DAA8B40-83F2-4581-9BF0-A25C634A58A6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.251521",
+              "@DurationMax": "1.251521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "115327761",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block19_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block19_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3459204164",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block19_Foley_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block19_Foley_Wet",
+              "@GUID": "{50289C7A-2928-4BF3-9BE5-CD7933805781}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.006708",
+              "@DurationMax": "3.006708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "274563591",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block19_Foley_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block19_Foley_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3639355585",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block19_StageUp",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block19_StageUp",
+              "@GUID": "{A58A90D9-27D8-4E28-955D-A68336573578}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.728625",
+              "@DurationMax": "4.728625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "309000782",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block19_StageUp.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block19_StageUp_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4179451747",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block22_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block22_Foley",
+              "@GUID": "{A858CAC4-B791-4F4F-844F-5CE2E7D44E8B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.343521",
+              "@DurationMax": "7.343521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "430934216",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block22_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block22_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4202963662",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block22_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block22_Wet",
+              "@GUID": "{A2587C07-10FA-4D82-AD2C-AB5ABEA20166}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.861584",
+              "@DurationMax": "8.861584",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "361251371",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block22_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block22_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3074843422",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block23_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block23_Foley",
+              "@GUID": "{57365F54-8357-4B00-B806-559B4947E6B4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.674438",
+              "@DurationMax": "9.674438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "605344328",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block23_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block23_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4227283403",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block23_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block23_Wet",
+              "@GUID": "{5BA22F0A-A8C7-4946-B7AD-DEF0088B3BA5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.282",
+              "@DurationMax": "11.282",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "738831279",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block23_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block23_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1141468130",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block27",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block27",
+              "@GUID": "{8D956EE3-5578-4345-9CC9-EFCB855C890F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.252208",
+              "@DurationMax": "2.252208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "209804505",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block27.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block27_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3809826043",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block2_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block2_SFX",
+              "@GUID": "{4CE32ECC-63A4-472A-8380-E5649DAFB64C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "16.335938",
+              "@DurationMax": "16.335938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "774317886",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block2_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block2_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2837342327",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block30_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block30_Wet",
+              "@GUID": "{99F66CB7-30FA-48F9-97D9-FDFF8D79DBC2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.526979",
+              "@DurationMax": "3.526979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "89574911",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block30_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block30_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1664923029",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block32_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block32_Wet",
+              "@GUID": "{B36BF1A6-69A3-4609-A1F9-DC42B0F0A2A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.244333",
+              "@DurationMax": "4.244333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "87040492",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block32_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block32_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "654360224",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block33_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block33_Wet",
+              "@GUID": "{C00E8C30-A131-482B-A5E2-737CAF68C94F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.285042",
+              "@DurationMax": "5.285042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "503352461",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block33_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block33_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "505162100",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block37_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block37_Wet",
+              "@GUID": "{B2DFDCBE-34C8-415D-B231-6B33B39A98AF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.554312",
+              "@DurationMax": "3.554312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "331815996",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block37_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block37_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2217331343",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block39_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block39_Foley",
+              "@GUID": "{E3542896-61E1-4496-9E2F-D7FB77E26F88}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.214333",
+              "@DurationMax": "1.214333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1002017554",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block39_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block39_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2372207278",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block3_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block3_Foley",
+              "@GUID": "{15DAFCCA-5DA7-40C2-A772-C8072D29323D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.615292",
+              "@DurationMax": "1.615292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "986388175",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block3_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block3_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "933789856",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block3_FS",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block3_FS",
+              "@GUID": "{957E842B-4AAA-403E-9DBD-1D5B0884B29D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.310396",
+              "@DurationMax": "2.310396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "154250272",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block3_FS.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block3_FS_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3856744994",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block3_Water",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block3_Water",
+              "@GUID": "{F7F80587-EA27-4C2C-B3EB-E327FAC93439}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "17.101688",
+              "@DurationMax": "17.101688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "8793076",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block3_Water.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block3_Water_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1040802384",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block43",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block43",
+              "@GUID": "{C23995B2-D26B-4E90-BF50-46844718C2BC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.040208",
+              "@DurationMax": "1.040208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "813503916",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block43.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block43_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3454548015",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block49_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block49_Wet",
+              "@GUID": "{FC433BAE-AD2E-4781-81EE-5314438360BD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.502167",
+              "@DurationMax": "8.502167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "767225167",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block49_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block49_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1253754953",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block4_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block4_Foley",
+              "@GUID": "{C844C297-61FD-4C42-9885-3248D7673E7C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.931813",
+              "@DurationMax": "2.931813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "742839420",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block4_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block4_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2128567068",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block50_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block50_Foley",
+              "@GUID": "{E429EC62-4FBB-4612-902E-3B3C0AFED522}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.986792",
+              "@DurationMax": "1.986792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "101316743",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block50_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block50_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2630772686",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block57_Wet",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block57_Wet",
+              "@GUID": "{78EC4D6E-C21B-4735-AD18-5734C85DC26D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.380687",
+              "@DurationMax": "3.380687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "463729580",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block57_Wet.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block57_Wet_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "984121708",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block5_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block5_Foley",
+              "@GUID": "{D391DC06-3A3A-4454-8CF7-A4A889E925FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.307958",
+              "@DurationMax": "4.307958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "587763118",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block5_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block5_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3657127122",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block5_FS",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block5_FS",
+              "@GUID": "{29ABB7E7-784B-4861-B9DC-512CDBE9C6DB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.514125",
+              "@DurationMax": "3.514125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "329065918",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block5_FS.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block5_FS_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "718600076",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block66_Stinger",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block66_Stinger",
+              "@GUID": "{6FE19D88-7E43-4007-83C8-6E01B7067162}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.235146",
+              "@DurationMax": "4.235146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "385555069",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block66_Stinger.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block66_Stinger_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2511549575",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block6_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block6_Foley",
+              "@GUID": "{0728E66F-2AB0-4972-BEED-1D415D97D544}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.524521",
+              "@DurationMax": "5.524521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1033138708",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block6_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block6_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2188414279",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block6_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block6_SFX",
+              "@GUID": "{F02DB5DE-44D2-4B70-89D5-D15A4859E585}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.714938",
+              "@DurationMax": "6.714938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "461608467",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block6_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block6_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1057579983",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block79",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block79",
+              "@GUID": "{C4ED2C94-A3AE-4DEE-91EB-522E850B706B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "15.8025",
+              "@DurationMax": "15.8025",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1072360360",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block79.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block79_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1651234034",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block7_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block7_Foley",
+              "@GUID": "{D912C7C8-011C-4FB5-9A80-CEA0C7A33291}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.063542",
+              "@DurationMax": "1.063542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "510758742",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block7_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block7_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2477458660",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block7_FS",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block7_FS",
+              "@GUID": "{C21D73B0-6E09-4D2A-BEC8-DC23860760CF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.348938",
+              "@DurationMax": "2.348938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "396651585",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block7_FS.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block7_FS_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1431498482",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block7_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block7_SFX",
+              "@GUID": "{6FAE46B6-DACA-4457-B0BC-B3659D85BC50}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.200104",
+              "@DurationMax": "6.200104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "170247551",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block7_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block7_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "35428670",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block7_Water",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block7_Water",
+              "@GUID": "{C80235AE-115F-4357-BA4E-89447C93EF4C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.553354",
+              "@DurationMax": "5.553354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "812819994",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block7_Water.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block7_Water_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "152326525",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block8_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block8_SFX",
+              "@GUID": "{85E9C4EC-2104-4BFD-838B-0067F4C6888C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.478562",
+              "@DurationMax": "8.478562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "863457462",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block8_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block8_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4045656829",
+              "@Name": "Play_SFX_Drama_DLG_MS3_22_3_part1_Block8_Water",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_22\\Play_SFX_Drama_DLG_MS3_22_3_part1_Block8_Water",
+              "@GUID": "{6CCDF7DD-3C00-497B-870D-1AEA74EF0524}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.506375",
+              "@DurationMax": "9.506375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "439514495",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block8_Water.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_22_3_part1_Block8_Water_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "540786588",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block11",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block11",
+              "@GUID": "{F813FFB6-29B2-453E-A136-2E0357B43F00}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.578354",
+              "@DurationMax": "4.578354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "885797329",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block11.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block11_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "540786586",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block17",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block17",
+              "@GUID": "{25B336EA-E622-4C53-83A7-604D2EAEC30A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.333333",
+              "@DurationMax": "4.333333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "690244667",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block17.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block17_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "493397944",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block18_Volo_Disappear",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block18_Volo_Disappear",
+              "@GUID": "{E46A29E5-4238-47EB-AE05-8E03146EFC1D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.436208",
+              "@DurationMax": "2.436208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "395017555",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block18_Volo_Disappear.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block18_Volo_Disappear_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "490453697",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block25",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block25",
+              "@GUID": "{FDBD601C-6E62-4CFE-9CE9-D4A72F422F90}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.686042",
+              "@DurationMax": "4.686042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "316037575",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block25.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block25_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "490453698",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block26",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block26",
+              "@GUID": "{86CE37AF-A8C6-4C31-858B-4A7149977459}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.929688",
+              "@DurationMax": "3.929688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "828977519",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block26.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block26_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "490453699",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block27",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block27",
+              "@GUID": "{950B7A31-19AD-479C-9023-AA4D62B93386}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.856875",
+              "@DurationMax": "8.856875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "115914141",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block27.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block27_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3621624446",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block3_Volo_Appear",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block3_Volo_Appear",
+              "@GUID": "{A231F33F-2D5F-4411-91EE-2661B506893B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.936479",
+              "@DurationMax": "2.936479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "492730989",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block3_Volo_Appear.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block3_Volo_Appear_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "634289099",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block7_Shimmering",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block7_Shimmering",
+              "@GUID": "{061B81C4-1657-4BA7-B4C4-F76D584963C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.181417",
+              "@DurationMax": "4.181417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "237545895",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block7_Shimmering.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block7_Shimmering_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "25362870",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent01_1_Block8",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent01_1_Block8",
+              "@GUID": "{6EBD1D34-F0E2-4B84-8705-F15348709447}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.773979",
+              "@DurationMax": "9.773979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "560475255",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block8.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent01_1_Block8_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1024908382",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block0_Fire",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block0_Fire",
+              "@GUID": "{CA9F9A3A-3DB3-4CAE-BE32-772D5C543A05}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "11.142271",
+              "@DurationMax": "11.142271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "884738590",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block0_Fire.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block0_Fire_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1974001592",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block12",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block12",
+              "@GUID": "{FD2862AA-54FB-42AB-80B5-3DF896D1DC8E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.442875",
+              "@DurationMax": "6.442875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "770671300",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block12.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block12_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3803709580",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block3",
+              "@GUID": "{F523FE7D-97F8-46C4-9EE5-44E9DB99F8CA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.930729",
+              "@DurationMax": "5.930729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "102095454",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block3.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block3_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3803709579",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block4",
+              "@GUID": "{032539C0-C26B-45A4-A23E-E4E364046087}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "20.328604",
+              "@DurationMax": "20.328604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1064372520",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block4.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block4_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "869278623",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block4_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block4_Foley",
+              "@GUID": "{5A527D9D-B0DA-4F70-86BE-C273FABCEED1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.959479",
+              "@DurationMax": "4.959479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1060544315",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block4_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block4_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "383530953",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block6_Camera",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block6_Camera",
+              "@GUID": "{0BE43CA0-895E-4763-8E3E-B486C57CCF27}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.860958",
+              "@DurationMax": "2.860958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "797476263",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block6_Camera.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block6_Camera_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3735108789",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block6_GlassBreak",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block6_GlassBreak",
+              "@GUID": "{B4832394-77CD-4D6F-B1F9-01DD0241E4B2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.763229",
+              "@DurationMax": "1.763229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "917084988",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block6_GlassBreak.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block6_GlassBreak_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3803709574",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block9",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block9",
+              "@GUID": "{6892D8FB-A2E3-4958-AC31-7C676F4C2A3B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "12.25225",
+              "@DurationMax": "12.25225",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "177764242",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block9.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block9_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1101728136",
+              "@Name": "Play_SFX_Drama_DLG_MS3_Ent02_1_Block9_Transition",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS004\\SFX_Drama_DLG_MS3_Ent\\Play_SFX_Drama_DLG_MS3_Ent02_1_Block9_Transition",
+              "@GUID": "{E63B6C07-99DE-4AFC-970B-779003B668CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.336292",
+              "@DurationMax": "4.336292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "626387891",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block9_Transition.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_DLG_MainStory\\SFX_Drama_DLG_MS3_Ent02_1_Block9_Transition_E9045315.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

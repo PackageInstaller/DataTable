@@ -1,0 +1,3551 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.AudioActionGroupConfig",
+  "count": 368,
+  "rows": {
+    "Play_VOX_Battle": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_FullAttack_CP_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Hurt_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_0": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_FullAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Nana_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Nana_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Nana_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Nana_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Nana_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Nana_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_UltraSkill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Nana_UltraSkill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_UC_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_UC_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_UC_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_UC"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_UC_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_UC_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "UC_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "UC_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_UC_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "UC_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "UC_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_UC_UltraSkill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_UC_UltraSkill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Battle_Zola_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Zola"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Zola_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Zola_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Zola_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Zola_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Zola_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_UltraSkill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_UltraSkill_Short_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Zola_UltraSkill_Short_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_NormalKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_ADD"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_ADD_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "ADD_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "ADD_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "ADD_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "ADD_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_ADD_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_FullAttack_002"
+        },
+        {
+          "Name": "None"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Prome"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Prome_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Prome_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Prome_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_Skill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Prome_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Prome_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_UltraSkill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Prome_UltraSkill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_NormalKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Akiko"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Akiko_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Akiko_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_UltraSkill_Long"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Akiko_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_UltraSkill_Short_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_UltraSkill_Short"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Akiko_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Akiko_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Akiko_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Hazuki"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hazuki_Wave": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Wave_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Wave_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Wave_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Hazuki_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Hazuki_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Skill_Short_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_Skill_Short_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Hazuki_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Hazuki_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_NormalKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_FullAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Shikibu"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Shikibu_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Shikibu_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Shikibu_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Shikibu_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Battle_Shikibu_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Shikibu_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Shikibu_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Mista"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Mista_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Mista_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Skill_Long_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Skill_Long_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Mista_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Mista_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Mista_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Mista_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_NormalKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_FullAttack_002"
+        },
+        {
+          "Name": "None"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Haru"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Haru_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Haru_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_SpecialAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Haru_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Haru_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Haru_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_UltraSkill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Haru_UltraSkill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Injury_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Injury_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Moliere"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moliere_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Mauriat_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Mauriat_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_Skill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Mauriat_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Mauriat_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moliere_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_FullAttack"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Siro"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Siro_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Siro_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Siro_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Skill_Short_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_Skill_Short_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Siro_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Siro_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Short_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Siro_UltraSkill_Short_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Rico"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Rico_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Rico_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Skill_Long_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Skill_Long_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Rico_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Rico_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Rico_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Rico_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_NormalKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Hakurei"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Hakurei_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Hakurei_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Hakurei_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Hakurei_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Hakurei_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_UltraSkill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Hakurei_UltraSkill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Ruci"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Ruci_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Ruci_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Ruci_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Ruci_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Ruci_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Ruci_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Switch_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_FullAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Birth_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Moyashi"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Moyashi_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_SpecialAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_SpecialAttack_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Moyashi_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Skill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Moyashi_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Moyashi_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Moyashi_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Moyashi_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_NormalKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Switch_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Switch_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Switch_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Injury_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_FinallyKill_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Switch_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Switch_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Switch_CP_002": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Switch_CP_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Injury_CP_001": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Injury_CP_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Riyuko"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Riyuko_Wave": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Wave_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Wave_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Wave_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Riyuko_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Skill_Long_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Skill_Long_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Riyuko_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Riyuko_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Riyuko_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Riyuko_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_NormalKill_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_NormalKill_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Switch_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Switch_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Switch_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Injury_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Injury_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_FinallyKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_FinallyKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_Wave": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Wave_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Wave_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Wave_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Jormungia_001"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Jormungia_002"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Jormungia_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Jormungia_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Jormungia_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Skill_Long_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Skill_Long_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Jormungia_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Jormungia_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Jormungia_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Jormungia_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_NormalKill_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_NormalKill_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Switch_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Switch_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Switch_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Injury_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Injury_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_FinallyKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_FinallyKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Giselle_001"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Giselle_002"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Giselle_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Giselle_Wave": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Wave_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Wave_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Wave_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Giselle_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Skill_Long_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Skill_Long_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Giselle_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Giselle_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Giselle_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Giselle_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_NormalKill_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_NormalKill_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Switch_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Switch_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Switch_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Injury_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Injury_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_FinallyKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_FinallyKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_Wave": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Wave_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Wave_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Wave_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Yang_001"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Yang_002"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Yang_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Yang_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Yang_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Skill_Long_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Skill_Long_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Yang_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Yang_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Yang_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Yang_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_NormalKill_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_NormalKill_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Switch_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Switch_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Switch_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Injury_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Injury_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_FinallyKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_FinallyKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_Wave": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Wave_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Wave_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Wave_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Lucinia_001"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Lucinia_002"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Lucinia_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Lucinia_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Lucinia_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Skill_Long_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Skill_Long_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Lucinia_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Lucinia_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Lucinia_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Lucinia_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_NormalKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_NormalKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_NormalKill_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_NormalKill_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_Switch": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Switch_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Switch_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Switch_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_FullAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_FullAttack_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_FullAttack_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_FullAttack_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_Injury": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Injury_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Injury_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_Death": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Death_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Death_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_FinallyKill": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_FinallyKill_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_FinallyKill_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_Birth": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Birth_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Birth_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_Hint": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Hint_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_Wave": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Wave_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Wave_002"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Wave_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_Win": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_System_Character_Win_Metis_001"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Metis_002"
+        },
+        {
+          "Name": "Play_VOX_System_Character_Win_Metis_003"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Play_VOX_Battle_Character_Metis_SpecialAttack": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_SpecialAttack_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Metis_Skill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Skill_Long_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Skill_Long_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Metis_Skill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Skill_Short_001"
+        },
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_Skill_Short_002"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Metis_UltraSkill_Long": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_UltraSkill_Long_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    },
+    "Metis_UltraSkill_Short": {
+      "AudioActionIds": [
+        {
+          "Name": "Play_VOX_Battle_Character_Metis_UltraSkill_Short_001"
+        }
+      ],
+      "bGenerateLipSync": true
+    }
+  }
+}

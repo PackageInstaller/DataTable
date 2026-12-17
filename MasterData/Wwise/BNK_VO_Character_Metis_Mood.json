@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3798423657",
+        "@GUID": "{4C104E8E-1D17-4337-9B21-290802F31CCF}",
+        "@Language": "SFX",
+        "@Hash": "3961971173",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\BNK_VO_Character_Metis_Mood",
+        "ShortName": "BNK_VO_Character_Metis_Mood",
+        "Path": "BNK_VO_Character_Metis_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1413717330",
+              "@Name": "Play_VO_Character_Metis_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_But",
+              "@GUID": "{63A28F44-5913-45CD-A816-9BD71880E71B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1615048815",
+              "@Name": "Play_VO_Character_Metis_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Bye",
+              "@GUID": "{D10831F1-EC40-4EFC-A08C-C686F36E385E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4100854687",
+              "@Name": "Play_VO_Character_Metis_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Comfort",
+              "@GUID": "{A3479DB9-820F-4F92-B382-9919AC95CD14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1346459705",
+              "@Name": "Play_VO_Character_Metis_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Cuz",
+              "@GUID": "{F1610254-CE00-4C9E-A402-6D5D6E272931}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2972353394",
+              "@Name": "Play_VO_Character_Metis_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Echo",
+              "@GUID": "{7F50B0A4-058A-4896-867B-62F7D8683E9D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3388514220",
+              "@Name": "Play_VO_Character_Metis_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Guess",
+              "@GUID": "{DD4EE812-0BF6-452E-B86B-C8F908A80C83}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2337464607",
+              "@Name": "Play_VO_Character_Metis_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Hello_A",
+              "@GUID": "{BD0D479B-FB3A-483D-9A5A-3AF7C7AC3DDC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2337464604",
+              "@Name": "Play_VO_Character_Metis_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Hello_B",
+              "@GUID": "{0C2DBEE0-48DE-44A0-B466-94103A5D7D57}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2153716968",
+              "@Name": "Play_VO_Character_Metis_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_HowAbout",
+              "@GUID": "{3F278E9E-483F-459F-850D-8DD53D5BCA3A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "185164956",
+              "@Name": "Play_VO_Character_Metis_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_LookThis_A",
+              "@GUID": "{DDAFA77D-7BE6-44C8-AEA1-2EBB1B3505AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "185164959",
+              "@Name": "Play_VO_Character_Metis_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_LookThis_B",
+              "@GUID": "{704105E0-374C-45FA-A568-53EBFDE62831}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1166708133",
+              "@Name": "Play_VO_Character_Metis_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Nani_A",
+              "@GUID": "{C9D2601B-CF4D-4C40-816B-6CFA5EDFBF5A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1166708134",
+              "@Name": "Play_VO_Character_Metis_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Nani_B",
+              "@GUID": "{55309739-CA05-49A0-9A3B-7BFB54CF521E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2413177852",
+              "@Name": "Play_VO_Character_Metis_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_No",
+              "@GUID": "{CD60F02F-43F4-4D32-B824-A9674BA713E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1780956611",
+              "@Name": "Play_VO_Character_Metis_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Now",
+              "@GUID": "{79F8520D-874F-4E9C-8AC1-3139648FCCD2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2396400235",
+              "@Name": "Play_VO_Character_Metis_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_OK",
+              "@GUID": "{070BA674-4A5A-4AA8-B0A2-62AC9B7CAD51}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4045533157",
+              "@Name": "Play_VO_Character_Metis_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Past_A",
+              "@GUID": "{5C91C873-E7AE-40FE-938D-3B08E0E4C715}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4045533158",
+              "@Name": "Play_VO_Character_Metis_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Past_B",
+              "@GUID": "{39CBE0B8-FB63-4539-96C4-6F7CFC99B4F1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2866173563",
+              "@Name": "Play_VO_Character_Metis_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_So",
+              "@GUID": "{CACA03D4-63DF-421D-B18D-E0EDC33E658D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1259753683",
+              "@Name": "Play_VO_Character_Metis_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Soga",
+              "@GUID": "{35DC0591-8BB9-4982-BBE0-46693A1E60FB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2417513319",
+              "@Name": "Play_VO_Character_Metis_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_What",
+              "@GUID": "{41C15EA1-E9B5-461F-9CDB-C73E5E9B5D61}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1146805558",
+              "@Name": "Play_VO_Character_Metis_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Metis_Mood\\Play_VO_Character_Metis_Mood_Yes",
+              "@GUID": "{BD0E6E21-889C-464B-8B9B-63806C87BC15}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2705419619",
+              "@Name": "VO_Character_Metis_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_But\\VO_Character_Metis_Mood_But",
+              "@GUID": "{9866AC06-60EB-4C1E-B505-6CC0277D3E73}"
+            },
+            {
+              "@Id": "2504088150",
+              "@Name": "VO_Character_Metis_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Bye\\VO_Character_Metis_Mood_Bye",
+              "@GUID": "{9A96AA30-7247-484F-AC08-CF01911F7DB2}"
+            },
+            {
+              "@Id": "3710245410",
+              "@Name": "VO_Character_Metis_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Comfort\\VO_Character_Metis_Mood_Comfort",
+              "@GUID": "{E94FB6E5-38E5-48F6-A3AD-6292457A8ACA}"
+            },
+            {
+              "@Id": "2772676992",
+              "@Name": "VO_Character_Metis_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Cuz\\VO_Character_Metis_Mood_Cuz",
+              "@GUID": "{CDBB2082-9760-4612-ABDD-ED9C6BECE2BE}"
+            },
+            {
+              "@Id": "1231757401",
+              "@Name": "VO_Character_Metis_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Echo\\VO_Character_Metis_Mood_Echo",
+              "@GUID": "{F576E347-44E0-443D-8806-987D007EE62D}"
+            },
+            {
+              "@Id": "1679533517",
+              "@Name": "VO_Character_Metis_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Guess\\VO_Character_Metis_Mood_Guess",
+              "@GUID": "{D0B9C3FE-5AE7-4404-AE78-25C8F083B67E}"
+            },
+            {
+              "@Id": "3684526470",
+              "@Name": "VO_Character_Metis_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Hello_A\\VO_Character_Metis_Mood_Hello_A",
+              "@GUID": "{91F80965-8D5A-4BAA-A665-12DB619D234F}"
+            },
+            {
+              "@Id": "3684526469",
+              "@Name": "VO_Character_Metis_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Hello_B\\VO_Character_Metis_Mood_Hello_B",
+              "@GUID": "{5D9E9F69-1511-482B-A3D4-91DD308EF70D}"
+            },
+            {
+              "@Id": "953032627",
+              "@Name": "VO_Character_Metis_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_HowAbout\\VO_Character_Metis_Mood_HowAbout",
+              "@GUID": "{FBA949F7-F158-4EA7-9E2E-E1153574009B}"
+            },
+            {
+              "@Id": "3831600455",
+              "@Name": "VO_Character_Metis_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_LookThis_A\\VO_Character_Metis_Mood_LookThis_A",
+              "@GUID": "{5D7C13A4-1E5C-4A66-A94A-AE8221365C6F}"
+            },
+            {
+              "@Id": "3831600452",
+              "@Name": "VO_Character_Metis_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_LookThis_B\\VO_Character_Metis_Mood_LookThis_B",
+              "@GUID": "{2E7AE133-D845-4FFD-8B79-8CBBBBD41E2F}"
+            },
+            {
+              "@Id": "1638048906",
+              "@Name": "VO_Character_Metis_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Nani_A\\VO_Character_Metis_Mood_Nani_A",
+              "@GUID": "{255C0B11-044C-4879-AAB8-DDE9BDAA4C5B}"
+            },
+            {
+              "@Id": "1638048905",
+              "@Name": "VO_Character_Metis_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Nani_B\\VO_Character_Metis_Mood_Nani_B",
+              "@GUID": "{0499BF77-0A54-40CD-A4F1-7E727A7F6247}"
+            },
+            {
+              "@Id": "1016799779",
+              "@Name": "VO_Character_Metis_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_No\\VO_Character_Metis_Mood_No",
+              "@GUID": "{685EAC72-425B-4454-9EDE-3E9BBB6BBB8B}"
+            },
+            {
+              "@Id": "2335620462",
+              "@Name": "VO_Character_Metis_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Now\\VO_Character_Metis_Mood_Now",
+              "@GUID": "{13D52954-F416-4CED-B9C7-F9DB679CD019}"
+            },
+            {
+              "@Id": "1033577396",
+              "@Name": "VO_Character_Metis_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_OK\\VO_Character_Metis_Mood_OK",
+              "@GUID": "{99FDE087-C0DD-4096-A056-3EEDA8BB555C}"
+            },
+            {
+              "@Id": "1967247582",
+              "@Name": "VO_Character_Metis_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Past_A\\VO_Character_Metis_Mood_Past_A",
+              "@GUID": "{73E96BE7-BEF9-403A-972E-99AEE3D2F472}"
+            },
+            {
+              "@Id": "1967247581",
+              "@Name": "VO_Character_Metis_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Past_B\\VO_Character_Metis_Mood_Past_B",
+              "@GUID": "{84230BB6-3387-4F9F-A870-1BC3D1A18B31}"
+            },
+            {
+              "@Id": "1369129780",
+              "@Name": "VO_Character_Metis_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_So\\VO_Character_Metis_Mood_So",
+              "@GUID": "{7B391B73-305E-4460-B754-B51697F61B82}"
+            },
+            {
+              "@Id": "2484937728",
+              "@Name": "VO_Character_Metis_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Soga\\VO_Character_Metis_Mood_Soga",
+              "@GUID": "{830D5205-D2B7-4512-ABFA-ADD3BD62E36A}"
+            },
+            {
+              "@Id": "1249621888",
+              "@Name": "VO_Character_Metis_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_What\\VO_Character_Metis_Mood_What",
+              "@GUID": "{50CCCF68-2B87-4536-8FC0-5B067967FF5A}"
+            },
+            {
+              "@Id": "2438698775",
+              "@Name": "VO_Character_Metis_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood\\VO_Character_Metis_Mood_Yes\\VO_Character_Metis_Mood_Yes",
+              "@GUID": "{3B0DA490-E100-4BE0-8DA8-1281448EFDE5}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

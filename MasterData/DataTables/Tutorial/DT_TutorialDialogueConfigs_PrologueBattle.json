@@ -1,0 +1,140 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 19,
+  "rows": {
+    "Prologue_001_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "我们RIDER有不同的能力。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0101_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_002_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "使用能力需要消耗<TutorialTextSP>能量</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0102_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_003_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "<TutorialTextSP>能量</>充沛的话，就可以释放技能。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0103_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_004_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "游希是擅长<TutorialTextSP>单体攻击</>的RIDER，利用她的特点来作战吧！",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0104_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_005_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "癔兽是由不同的<TutorialTextSP>负面意识能量</>形成的。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0201_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_006_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "RIDER各自拥有克制它们的<TutorialTextSP>意识能量属性</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0202_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_007_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "攻击<TutorialTextSP>弱点</>，就能削减它们的<TutorialTextSP>韧性</>。这就叫<TutorialTextSP>削韧</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0203_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_008_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "试试艾冻冻的技能吧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0204_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_009_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "当韧性被削减到<TutorialTextSP>零</>，癔兽就会进入<TutorialTextSP>破韧状态</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0205_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_010_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "癔兽正在蓄力，此时破韧可以<TutorialTextSP>打断</>它们的行动。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0206_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_011_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "游希的战斗定位是<TutorialTextSP>主攻</>，拥有<TutorialTextSP>较高的输出能力</>。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0301_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_012_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "而我作为<TutorialTextSP>援护</>，承担着保护同伴的职责，也有着<TutorialTextSP>不错</>的<TutorialTextSP>削韧能力</>。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0302_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_013_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "艾冻冻擅长<TutorialTextSP>协击</>，拥有<TutorialTextSP>极强的削韧能力</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0303_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_014_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "请使用艾冻冻的技能<TutorialTextSP>打断</>癔兽行动吧。",
+      "HintText": "双击或拖动高亮技能进行攻击",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0304_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_015_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "注意，古代种召唤的癔兽，往往有特殊之处。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0401_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_016_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "若在癔兽「启行」激活前将其击败，<TutorialTextSP>可以对万径之王造成中量伤害</>。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0402_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_017_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "若「启行」成功激活，<TutorialTextSP>会对己方全体造成大量伤害</>。抓紧机会击败它吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0403_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_018_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "机车引擎已过载，总攻准备就绪。火力全开吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0405_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_019_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "总攻时，我们会额外<TutorialTextSP>获得1张手牌</>，同时<TutorialTextSP>能量回复会变快</>，领航员，请下达指示！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0407_Nana",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

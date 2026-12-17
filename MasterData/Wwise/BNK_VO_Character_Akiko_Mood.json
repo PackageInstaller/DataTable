@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3102724406",
+        "@GUID": "{62420B92-914A-4F93-A796-C24B4C7E202C}",
+        "@Language": "SFX",
+        "@Hash": "1698776460",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\BNK_VO_Character_Akiko_Mood",
+        "ShortName": "BNK_VO_Character_Akiko_Mood",
+        "Path": "BNK_VO_Character_Akiko_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "587832689",
+              "@Name": "Play_VO_Character_Akiko_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_But",
+              "@GUID": "{42C9C143-DE29-4FF1-8635-B015939B6E80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "654943028",
+              "@Name": "Play_VO_Character_Akiko_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Bye",
+              "@GUID": "{99F0533A-03B2-4BE2-89F5-F7DAE4F76CC3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2994579672",
+              "@Name": "Play_VO_Character_Akiko_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Comfort",
+              "@GUID": "{08A9C0F9-AAA1-4E87-93AA-2D07D7812D50}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "520972330",
+              "@Name": "Play_VO_Character_Akiko_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Cuz",
+              "@GUID": "{E26601B2-049A-41F1-9F6C-0937269B671E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2358258375",
+              "@Name": "Play_VO_Character_Akiko_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Echo",
+              "@GUID": "{FA3117B0-61C7-4AF4-9446-ADCF066CEE07}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "203347987",
+              "@Name": "Play_VO_Character_Akiko_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Guess",
+              "@GUID": "{1777A412-23F0-4B27-AD4F-5023E2D7908B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1958557968",
+              "@Name": "Play_VO_Character_Akiko_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Hello_A",
+              "@GUID": "{9D4FE18B-CC07-437D-B5BF-6A05951D09EC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1958557971",
+              "@Name": "Play_VO_Character_Akiko_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Hello_B",
+              "@GUID": "{523A8887-4C00-43FE-9F5D-F439417AEA3C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1881064425",
+              "@Name": "Play_VO_Character_Akiko_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_HowAbout",
+              "@GUID": "{0A12191B-32F6-42AC-A4DF-1CFF3E54C140}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3890021569",
+              "@Name": "Play_VO_Character_Akiko_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_LookThis_A",
+              "@GUID": "{6D134ACA-F767-4568-85C1-AC7A187D4C8B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3890021570",
+              "@Name": "Play_VO_Character_Akiko_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_LookThis_B",
+              "@GUID": "{429EAEB2-F36E-414B-A053-28CABC30FC3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2181308220",
+              "@Name": "Play_VO_Character_Akiko_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Nani_A",
+              "@GUID": "{573F5F3C-D2EA-4835-A491-BF434445AE4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2181308223",
+              "@Name": "Play_VO_Character_Akiko_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Nani_B",
+              "@GUID": "{36364288-BD66-41BD-8620-140E0001EE1B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2157145297",
+              "@Name": "Play_VO_Character_Akiko_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_No",
+              "@GUID": "{2804D3B1-2E4D-48FC-9AA3-FBBCEEBD3B9C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "957631860",
+              "@Name": "Play_VO_Character_Akiko_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Now",
+              "@GUID": "{E29A9617-C49C-493D-8265-E5257AA1A93E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2173922874",
+              "@Name": "Play_VO_Character_Akiko_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_OK",
+              "@GUID": "{B2883912-6D6E-482B-95E4-31DF490A1FEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1778197220",
+              "@Name": "Play_VO_Character_Akiko_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Past_A",
+              "@GUID": "{30751B08-7463-41F9-98E9-9182AD6CC573}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1778197223",
+              "@Name": "Play_VO_Character_Akiko_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Past_B",
+              "@GUID": "{78FF3869-9192-498C-A4D5-8A077A97DA1E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2375254362",
+              "@Name": "Play_VO_Character_Akiko_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_So",
+              "@GUID": "{D0FC3F60-376F-4E30-A11B-9761FE859DC7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3604552714",
+              "@Name": "Play_VO_Character_Akiko_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Soga",
+              "@GUID": "{6207A450-2E39-49FB-B17C-C7929BBFC87F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "803294722",
+              "@Name": "Play_VO_Character_Akiko_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_What",
+              "@GUID": "{D9C9F07F-9F03-4E7A-984E-724FDA03BDED}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "323186453",
+              "@Name": "Play_VO_Character_Akiko_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Akiko_Mood\\Play_VO_Character_Akiko_Mood_Yes",
+              "@GUID": "{4727EB92-0E39-492C-A633-08CE02FBE456}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1437394020",
+              "@Name": "VO_Character_Akiko_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_But\\VO_Character_Akiko_Mood_But",
+              "@GUID": "{FAC725BC-74E3-4F87-9548-F3F3B17E3953}"
+            },
+            {
+              "@Id": "1638725265",
+              "@Name": "VO_Character_Akiko_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Bye\\VO_Character_Akiko_Mood_Bye",
+              "@GUID": "{64EF39C1-FFDA-41EF-A970-BD3BDC3391A3}"
+            },
+            {
+              "@Id": "2904429953",
+              "@Name": "VO_Character_Akiko_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Comfort\\VO_Character_Akiko_Mood_Comfort",
+              "@GUID": "{F72AC201-4311-4438-AF27-F9F7B3D1BC3B}"
+            },
+            {
+              "@Id": "1504357311",
+              "@Name": "VO_Character_Akiko_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Cuz\\VO_Character_Akiko_Mood_Cuz",
+              "@GUID": "{93620EDF-305C-4931-A20D-E3D95C2426C9}"
+            },
+            {
+              "@Id": "1590220044",
+              "@Name": "VO_Character_Akiko_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Echo\\VO_Character_Akiko_Mood_Echo",
+              "@GUID": "{54BECB5E-F8B9-45B7-B00C-8C030D4D8AF9}"
+            },
+            {
+              "@Id": "3356856774",
+              "@Name": "VO_Character_Akiko_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Guess\\VO_Character_Akiko_Mood_Guess",
+              "@GUID": "{748BF51B-E162-4DB7-AF7B-7BF045829B02}"
+            },
+            {
+              "@Id": "2289067485",
+              "@Name": "VO_Character_Akiko_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Hello_A\\VO_Character_Akiko_Mood_Hello_A",
+              "@GUID": "{79A0558C-C5A0-48AC-8F00-1B42BA1774AE}"
+            },
+            {
+              "@Id": "2289067486",
+              "@Name": "VO_Character_Akiko_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Hello_B\\VO_Character_Akiko_Mood_Hello_B",
+              "@GUID": "{9A2B9D71-9C21-49F4-9CF9-70F2D4AC69FE}"
+            },
+            {
+              "@Id": "3137004642",
+              "@Name": "VO_Character_Akiko_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_HowAbout\\VO_Character_Akiko_Mood_HowAbout",
+              "@GUID": "{EB51FC97-97F7-4E1A-806D-08A152073F6C}"
+            },
+            {
+              "@Id": "1696720242",
+              "@Name": "VO_Character_Akiko_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_LookThis_A\\VO_Character_Akiko_Mood_LookThis_A",
+              "@GUID": "{B1A341A7-B84D-4F2B-87B9-34FF93727B66}"
+            },
+            {
+              "@Id": "1696720241",
+              "@Name": "VO_Character_Akiko_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_LookThis_B\\VO_Character_Akiko_Mood_LookThis_B",
+              "@GUID": "{2E07A5AC-1E6A-47C0-91F7-F6F9171A4962}"
+            },
+            {
+              "@Id": "1238114179",
+              "@Name": "VO_Character_Akiko_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Nani_A\\VO_Character_Akiko_Mood_Nani_A",
+              "@GUID": "{4F0569F3-AE36-4770-974B-1C060412D52B}"
+            },
+            {
+              "@Id": "1238114176",
+              "@Name": "VO_Character_Akiko_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Nani_B\\VO_Character_Akiko_Mood_Nani_B",
+              "@GUID": "{9A541DC5-1B00-4E0F-8EF4-32C2390E742D}"
+            },
+            {
+              "@Id": "436362366",
+              "@Name": "VO_Character_Akiko_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_No\\VO_Character_Akiko_Mood_No",
+              "@GUID": "{7FD0CE09-6CB8-4EA9-BE3B-FE98E5818420}"
+            },
+            {
+              "@Id": "1874303533",
+              "@Name": "VO_Character_Akiko_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Now\\VO_Character_Akiko_Mood_Now",
+              "@GUID": "{04867F68-339D-4C82-A010-1AD44644A400}"
+            },
+            {
+              "@Id": "419584533",
+              "@Name": "VO_Character_Akiko_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_OK\\VO_Character_Akiko_Mood_OK",
+              "@GUID": "{43FB2C0F-5739-47E3-B361-067A8B63BE22}"
+            },
+            {
+              "@Id": "337945831",
+              "@Name": "VO_Character_Akiko_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Past_A\\VO_Character_Akiko_Mood_Past_A",
+              "@GUID": "{4811293A-B810-4773-8B18-584AE5A30364}"
+            },
+            {
+              "@Id": "337945828",
+              "@Name": "VO_Character_Akiko_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Past_B\\VO_Character_Akiko_Mood_Past_B",
+              "@GUID": "{2C0E331B-6B3D-4D1F-A295-2683637933AF}"
+            },
+            {
+              "@Id": "620915981",
+              "@Name": "VO_Character_Akiko_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_So\\VO_Character_Akiko_Mood_So",
+              "@GUID": "{D67DB394-6156-4D68-8DFC-F94C739628D1}"
+            },
+            {
+              "@Id": "3071298129",
+              "@Name": "VO_Character_Akiko_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Soga\\VO_Character_Akiko_Mood_Soga",
+              "@GUID": "{28F373D5-57E7-4375-89E1-DCB2AAA34A6F}"
+            },
+            {
+              "@Id": "323636629",
+              "@Name": "VO_Character_Akiko_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_What\\VO_Character_Akiko_Mood_What",
+              "@GUID": "{7168EC90-9121-45AD-AC1B-2DA945868650}"
+            },
+            {
+              "@Id": "1709234384",
+              "@Name": "VO_Character_Akiko_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood\\VO_Character_Akiko_Mood_Yes\\VO_Character_Akiko_Mood_Yes",
+              "@GUID": "{CD12D2C3-9E4E-43F8-BE34-AFB87CDABAD8}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

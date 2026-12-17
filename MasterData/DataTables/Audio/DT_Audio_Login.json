@@ -1,0 +1,102 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.AudioAction",
+  "count": 8,
+  "rows": {
+    "Music_Login": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_Login-None.Mus_Login-None",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        },
+        {
+          "StateValue": "/Game/SMG/Audio/WwiseAssets/States/Mus_DLG_CreateRole-None.Mus_DLG_CreateRole-None",
+          "StateGroup": "Unknown",
+          "StateName": "Unknown"
+        }
+      ],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_Login_All.Stop_Mus_Login_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Set_State_Mus_Login_Reset_All.Set_State_Mus_Login_Reset_All",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Login.Play_Mus_Login",
+        "/Game/SMG/Audio/WwiseAssets/Events/Music_Charashow_Resume.Music_Charashow_Resume"
+      ]
+    },
+    "Music_Login_Enter": {
+      "Group": "Default",
+      "bGlobalChannel": true,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_Mus_Login.Stop_Mus_Login",
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_Mus_Login_Enter.Play_Mus_Login_Enter"
+      ]
+    },
+    "Stop_SFX": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_SFX.Stop_SFX"
+      ]
+    },
+    "Stop_VO": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_VO.Stop_VO"
+      ]
+    },
+    "Play_SFX_System_Level_SQ_BattleStart": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_System_Level_SQ_BattleStart.Play_SFX_System_Level_SQ_BattleStart"
+      ]
+    },
+    "Play_SFX_Download": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Play_SFX_Download.Play_SFX_Download"
+      ]
+    },
+    "Stop_SFX_Download": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Stop_SFX_Download.Stop_SFX_Download"
+      ]
+    },
+    "Login_Refresh_All": {
+      "Group": "Default",
+      "bGlobalChannel": false,
+      "StatesValues": [],
+      "Rtpcs": [],
+      "SwitchValues": [],
+      "AudioEvents": [
+        "/Game/SMG/Audio/WwiseAssets/Events/Login_Refresh_All.Login_Refresh_All"
+      ]
+    }
+  }
+}

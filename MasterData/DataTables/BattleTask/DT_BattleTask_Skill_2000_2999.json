@@ -1,0 +1,1515 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": null,
+  "count": 40,
+  "rows": {
+    "2000": {
+      "Desc": "无",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2001": {
+      "Desc": "环境BUFF：进入总攻时，伤害提升20%。每进入一次总攻，全体攻击力永久提升10%，最大提升至40%。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "TeamBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 11
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 40561
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2003": {
+      "Desc": "菲语曝光时刻 buff 实现 给队友加Buff",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "AddBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 11
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 1240204
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        },
+        "RemoveBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 11
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [
+            {
+              "ID": 1240204
+            }
+          ],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2004": {
+      "Desc": "菲语-天赋一（机制补全倾向）-【曝光时刻】期间，每经过x秒再为我方对目标附加1层【BUFF-A】",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "AddBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 1240205
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2005": {
+      "Desc": "菲语-天赋一（机制补全倾向）-【曝光时刻】期间，每经过x秒再为我方对目标附加1层【BUFF-A】 :: Remvoe Buff",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "RemoveBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [
+            {
+              "ID": 1240205
+            }
+          ],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2006": {
+      "Desc": "菲语-【曝光时刻】阶段，不会获得小技能牌。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2007": {
+      "Desc": "菲语-【曝光时刻】阶段，不会获得小技能牌。-- Revert",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2008": {
+      "Desc": "菲语- 开启大招时，为我方添加3层【BUFF-A】。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "AddBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 11
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 1240204
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [
+            {
+              "bIncrease": true,
+              "BuffID": {
+                "ID": 1240204
+              },
+              "LevelNum": 2
+            }
+          ],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2009": {
+      "Desc": "菲语被动-AddBuff",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "AddBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 11
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 1240202
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2010": {
+      "Desc": "菲语被动-RemoveBuff",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "RemoveBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 11
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [
+            {
+              "ID": 1240202
+            }
+          ],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2011": {
+      "Desc": "进入总攻时，伤害提升30%。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "TeamBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 11
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 40563
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2012": {
+      "Desc": "梨柚子机车主动技能-给自己加Buff",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2013": {
+      "Desc": "梨柚子机车主动技能-放小技能的时候全队攻击力减弱",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2014": {
+      "Desc": "梨柚子机车被动技能-释放绝技增加自身回能buff",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2015": {
+      "Desc": "梨柚子机车被动技能-释放小技能 删除自身回能buff",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2016": {
+      "Desc": "Chifuyu   强化buff 目标每拥有1层减益，本次追击造成伤害提升x%，最大提升至x%。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2017": {
+      "Desc": "Chifuyu  被动 当敌方被添加减益时，千冬获得1层【日耀】",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2018": {
+      "Desc": "Chifuyu 星级2特技/绝技/被动释放时，x%概率为目标添加1层【星蚀】。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2019": {
+      "Desc": "Chifuyu 千冬对拥有【星蚀】的目标造成伤害时，无视目标x%防御力",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2020": {
+      "Desc": "Chiyufu 被施加【星蚀】的目标在状态结束后生成【星之烙印】，直到被击败。【星之烙印】：永久记录该目标曾被累计施加的【星蚀】层数",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "AddBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 1220401
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2021": {
+      "Desc": "Chiyufu 被施加【星蚀】的目标在状态结束后生成【星之烙印】，直到被击败。【星之烙印】：永久记录该目标曾被累计施加的【星蚀】层数",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {
+        "AddBuff": {
+          "SettleName": "None",
+          "SpecificTargetPicker": {
+            "ID": 0
+          },
+          "DamageExpression": "",
+          "ImmediateDamageExpression": "",
+          "ImmediateDamage": 0.0,
+          "DamageWithBase": 0.0,
+          "BreakPointDamage": 0.0,
+          "BreakPointDamageExpression": "",
+          "BreakPointImmediateDamage": 0.0,
+          "BreakPointImmediateDamageExpression": "",
+          "BreakPointHeal": 0.0,
+          "BreakPointHealExpression": "",
+          "HealExpression": "",
+          "ImmediateHeal": 0.0,
+          "Buffs": [
+            {
+              "ID": 1220401
+            }
+          ],
+          "BuffWithLevelAndLayer": [],
+          "RemoveBuffByType": "ESMGBuffType::None",
+          "RemoveBuffByTag": [],
+          "RemoveBuffById": [],
+          "ChangeBuffLv": [],
+          "ChangeBuffWithLayer": [],
+          "AddBuffWithLayer": {
+            "BuffID": {
+              "ID": 0
+            },
+            "Layer": 0
+          },
+          "BuffAdvanceData": [],
+          "Shield": {
+            "Value": 0.0,
+            "ValueExpression": "",
+            "LifeTime": 0.0,
+            "AllowPenetrate": true
+          },
+          "NAttributeModifiers": [],
+          "HP": {
+            "Base": 0.0,
+            "Percent": 0.0,
+            "Additional": 0.0,
+            "Ratio": 0.0
+          },
+          "Energy": 0.0,
+          "GAValue": 0.0,
+          "GAValueExpression": "",
+          "GATime": 0.0,
+          "GATimeExpression": "",
+          "ExileAdvance": {
+            "Type": "EExileType::Invalid",
+            "Time": 0.0
+          },
+          "UpdateTags": {},
+          "RemoveTags": [],
+          "PlayerUltraSkillCostReduce": 0.0,
+          "PlayerSmallSkillCostReduce": 0.0,
+          "bRelive": false,
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Delay": 0.0,
+          "Tags": [],
+          "PreviewDataMultiNum": 1
+        }
+      },
+      "Tags": []
+    },
+    "2022": {
+      "Desc": "Chifuyu【星之烙印】：永久记录该目标曾被累计施加的【星蚀】层数。每层受到千冬特技/绝技/被动追击的伤害提升x%，最大提升至x%。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2023": {
+      "Desc": "Chifuyu 机车大技能 ：总攻期间会给敌方debuff数量最多的单位施加40%的易伤",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2024": {
+      "Desc": "Chifuyu 机车大技能 ：总攻期间会给敌方debuff数量最多的单位施加40%的易伤",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2025": {
+      "Desc": "Chifuyu 机车大技能 ：总攻期间会给敌方debuff数量最多的单位施加40%的易伤",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2026": {
+      "Desc": "Chifuyu 机车大技能 ：总攻期间会给敌方debuff数量最多的单位施加40%的易伤",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2027": {
+      "Desc": "Chifuyu 机车大技能 ：被动技能增伤害",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2028": {
+      "Desc": "Chifuyu 机车被动技能 ：每当乘骑者被动技能造成伤害时，命中对象身上的每层debuff会让乘骑者自身攻击力提高5%",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2029": {
+      "Desc": "Chifuyu 机车被动技能 ：敌方单位在死亡后，会有x%几率将自身的【星蚀】传递给另一个敌方单位",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2030": {
+      "Desc": "Metis被动：拥有【x】的我方单位在生命值低于x%（可以为0）时，墨提斯会立刻将自身当前生命值x%转移给该队友，每x秒生效一次。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2031": {
+      "Desc": "Metis天赋 ：自身每次受到治疗时，会为当前生命值最低的我方单位回复墨提斯生命上限x%的生命值。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2032": {
+      "Desc": "Metis星级5 ：拥有【x】的单位造成绝技/特技伤害增加。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2034": {
+      "Desc": "Metis 机车大技能：每当队友受到来自敌方单伤的伤害时，该伤害的n%会由队长来分摊",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2036": {
+      "Desc": "Metis 机车被动技能：当自身获得治疗时，给予全队5%的伤害加成",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2037": {
+      "Desc": "Metis被动：免死锁血x，每x秒生效一次。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2038": {
+      "Desc": "Metis 大技能 buff：拥有者每次释放绝技/特技后，为自身和Metis回复的生命值",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2039": {
+      "Desc": "Metis天赋 ：收到伤害时 先扣额外的血量",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2040": {
+      "Desc": "Chifuyu 天赋二 ：每次触发追击，自身攻击力提升x%，最大提升至x%。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2041": {
+      "Desc": "Chifuyu 天赋三 ：第一波 对所有敌方默认添加x层【星蚀】。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    },
+    "2042": {
+      "Desc": "Chifuyu 天赋三 ：其他波，随机1个目标添加x层【星蚀】，目标选择优先精英以上目标。",
+      "Mode": "ESMGBattleTaskMode::Server",
+      "ClientTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "ServerTask": {
+        "DataClass": null,
+        "DataObject": null
+      },
+      "CD": 0.0,
+      "UnitCDTime": 0.0,
+      "DelayTrigger": 0.0,
+      "MaxTriggerTime": 0,
+      "DefineSettlements": {},
+      "Tags": []
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "615963848",
+        "@GUID": "{0053E830-B67B-4DA8-AF58-239EE37CA349}",
+        "@Language": "SFX",
+        "@Hash": "2955683195",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\BNK_VO_Character_Giselle_Mood",
+        "ShortName": "BNK_VO_Character_Giselle_Mood",
+        "Path": "BNK_VO_Character_Giselle_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3109478995",
+              "@Name": "Play_VO_Character_Giselle_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_But",
+              "@GUID": "{0839A651-385D-46AE-AB5B-B828E33BD7CE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2908147494",
+              "@Name": "Play_VO_Character_Giselle_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Bye",
+              "@GUID": "{A5C248EE-D5A9-4DFD-AD6C-52F386D0FEF5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "936169810",
+              "@Name": "Play_VO_Character_Giselle_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Comfort",
+              "@GUID": "{A8318C95-80A7-4D35-BCD3-B8849063A5B1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3176736624",
+              "@Name": "Play_VO_Character_Giselle_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Cuz",
+              "@GUID": "{09CBB0A5-15AE-4A1F-81F2-921162C5F8F4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "48489641",
+              "@Name": "Play_VO_Character_Giselle_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Echo",
+              "@GUID": "{5A34B935-C2DF-4620-8675-675E08F02439}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1334218845",
+              "@Name": "Play_VO_Character_Giselle_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Guess",
+              "@GUID": "{389E76F9-8525-4521-8D39-C14FB26FAC4A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2636609174",
+              "@Name": "Play_VO_Character_Giselle_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Hello_A",
+              "@GUID": "{B3C454D9-494A-4C2E-BED1-975EB39612FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2636609173",
+              "@Name": "Play_VO_Character_Giselle_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Hello_B",
+              "@GUID": "{9932F2E5-BFEE-4B2E-8BB9-B06E3A3E3B24}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1784202083",
+              "@Name": "Play_VO_Character_Giselle_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_HowAbout",
+              "@GUID": "{A8C1AA03-40A1-45E3-84C9-ED4D53E7B761}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "299915511",
+              "@Name": "Play_VO_Character_Giselle_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_LookThis_A",
+              "@GUID": "{379F344E-CCDF-411B-9F4F-1712E65D7636}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "299915508",
+              "@Name": "Play_VO_Character_Giselle_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_LookThis_B",
+              "@GUID": "{C45F215D-84A2-4B09-AD8E-5306FD54D8B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3481999034",
+              "@Name": "Play_VO_Character_Giselle_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Nani_A",
+              "@GUID": "{DFFB5522-8C1F-4B78-BB65-359835DF21E6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3481999033",
+              "@Name": "Play_VO_Character_Giselle_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Nani_B",
+              "@GUID": "{62B933FE-487B-4791-81C6-10C51ACDA7A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "712066035",
+              "@Name": "Play_VO_Character_Giselle_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_No",
+              "@GUID": "{3CB167FD-A52F-4146-9227-342265B24B2B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3276666878",
+              "@Name": "Play_VO_Character_Giselle_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Now",
+              "@GUID": "{B2392A1F-8077-476C-B3BB-8675FBFFF41E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "728843588",
+              "@Name": "Play_VO_Character_Giselle_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_OK",
+              "@GUID": "{881B12AD-A831-42ED-9288-316AF919857F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3828454318",
+              "@Name": "Play_VO_Character_Giselle_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Past_A",
+              "@GUID": "{DB3A47FC-7BD4-49CC-AFAC-B57D5C145C56}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3828454317",
+              "@Name": "Play_VO_Character_Giselle_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Past_B",
+              "@GUID": "{23455835-180F-427F-B10A-9388AF082E22}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "527512100",
+              "@Name": "Play_VO_Character_Giselle_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_So",
+              "@GUID": "{030154F6-4690-4049-B8E3-3C0EF2947D85}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2996496880",
+              "@Name": "Play_VO_Character_Giselle_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Soga",
+              "@GUID": "{74631004-5DB0-4FF4-9199-EEC4F194382D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1771523472",
+              "@Name": "Play_VO_Character_Giselle_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_What",
+              "@GUID": "{1FA9A7E4-C17C-4161-962C-27A48A5B5AEC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3374522247",
+              "@Name": "Play_VO_Character_Giselle_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Giselle_Mood\\Play_VO_Character_Giselle_Mood_Yes",
+              "@GUID": "{9BC6950B-1AA1-4416-8B41-E620831D1BE6}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3434042954",
+              "@Name": "VO_Character_Giselle_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_But\\VO_Character_Giselle_Mood_But",
+              "@GUID": "{93CC604E-C27B-43CC-929B-940AAA637588}"
+            },
+            {
+              "@Id": "3366932375",
+              "@Name": "VO_Character_Giselle_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Bye\\VO_Character_Giselle_Mood_Bye",
+              "@GUID": "{C2681BC8-DEB3-4A3A-9586-B9EB4B9071A8}"
+            },
+            {
+              "@Id": "3085554055",
+              "@Name": "VO_Character_Giselle_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Comfort\\VO_Character_Giselle_Mood_Comfort",
+              "@GUID": "{7463410F-F919-4F45-81D3-DF9CE565F5F6}"
+            },
+            {
+              "@Id": "3366785313",
+              "@Name": "VO_Character_Giselle_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Cuz\\VO_Character_Giselle_Mood_Cuz",
+              "@GUID": "{2CB1329D-3B63-4BF6-8A42-93D11AC82FCC}"
+            },
+            {
+              "@Id": "1243675034",
+              "@Name": "VO_Character_Giselle_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Echo\\VO_Character_Giselle_Mood_Echo",
+              "@GUID": "{FE7248E0-D1E9-445B-A618-92861543423D}"
+            },
+            {
+              "@Id": "1752861540",
+              "@Name": "VO_Character_Giselle_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Guess\\VO_Character_Giselle_Mood_Guess",
+              "@GUID": "{533BA268-C5BE-4348-98B9-DACCBC9083D8}"
+            },
+            {
+              "@Id": "1889557927",
+              "@Name": "VO_Character_Giselle_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Hello_A\\VO_Character_Giselle_Mood_Hello_A",
+              "@GUID": "{9D54C1A8-5C8D-4F88-8306-2F061F987081}"
+            },
+            {
+              "@Id": "1889557924",
+              "@Name": "VO_Character_Giselle_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Hello_B\\VO_Character_Giselle_Mood_Hello_B",
+              "@GUID": "{44CD8EB7-3598-4FDA-A4A2-B7962FE89584}"
+            },
+            {
+              "@Id": "2978283200",
+              "@Name": "VO_Character_Giselle_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_HowAbout\\VO_Character_Giselle_Mood_HowAbout",
+              "@GUID": "{B94BA0FC-7694-432A-98BC-A9ED33C285A4}"
+            },
+            {
+              "@Id": "2177622996",
+              "@Name": "VO_Character_Giselle_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_LookThis_A\\VO_Character_Giselle_Mood_LookThis_A",
+              "@GUID": "{FA2FC966-9875-426C-9EE2-059B872E674D}"
+            },
+            {
+              "@Id": "2177622999",
+              "@Name": "VO_Character_Giselle_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_LookThis_B\\VO_Character_Giselle_Mood_LookThis_B",
+              "@GUID": "{388998D6-66ED-47D4-8876-878E83223A86}"
+            },
+            {
+              "@Id": "1580080525",
+              "@Name": "VO_Character_Giselle_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Nani_A\\VO_Character_Giselle_Mood_Nani_A",
+              "@GUID": "{B8A99ED4-7634-4749-BD5A-EF5298B82BB0}"
+            },
+            {
+              "@Id": "1580080526",
+              "@Name": "VO_Character_Giselle_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Nani_B\\VO_Character_Giselle_Mood_Nani_B",
+              "@GUID": "{36FC4C15-E352-45B8-A144-EBAEF4CD48F0}"
+            },
+            {
+              "@Id": "3906582052",
+              "@Name": "VO_Character_Giselle_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_No\\VO_Character_Giselle_Mood_No",
+              "@GUID": "{B08026CE-4800-4FAD-897A-796E086E9261}"
+            },
+            {
+              "@Id": "2998516443",
+              "@Name": "VO_Character_Giselle_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Now\\VO_Character_Giselle_Mood_Now",
+              "@GUID": "{8F55D250-53FB-485B-AD7B-7584C27AE357}"
+            },
+            {
+              "@Id": "3889804499",
+              "@Name": "VO_Character_Giselle_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_OK\\VO_Character_Giselle_Mood_OK",
+              "@GUID": "{A8068752-AC39-441C-B866-5DD4AA6CB027}"
+            },
+            {
+              "@Id": "1476055805",
+              "@Name": "VO_Character_Giselle_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Past_A\\VO_Character_Giselle_Mood_Past_A",
+              "@GUID": "{9A9CDA0D-EB96-4444-A543-9B85AA7EEEBE}"
+            },
+            {
+              "@Id": "1476055806",
+              "@Name": "VO_Character_Giselle_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Past_B\\VO_Character_Giselle_Mood_Past_B",
+              "@GUID": "{B9E70BE6-387F-4DAF-85D7-109240277800}"
+            },
+            {
+              "@Id": "4091135987",
+              "@Name": "VO_Character_Giselle_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_So\\VO_Character_Giselle_Mood_So",
+              "@GUID": "{CC5F0D05-6D92-4EF9-A673-BA30F00A9495}"
+            },
+            {
+              "@Id": "3565383627",
+              "@Name": "VO_Character_Giselle_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Soga\\VO_Character_Giselle_Mood_Soga",
+              "@GUID": "{6F7F5D4A-28D7-40FD-ACBF-6CE0DCAAAFE7}"
+            },
+            {
+              "@Id": "433398687",
+              "@Name": "VO_Character_Giselle_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_What\\VO_Character_Giselle_Mood_What",
+              "@GUID": "{66737BE4-9DC3-40FD-B7B5-F845B1BD85CF}"
+            },
+            {
+              "@Id": "3706574942",
+              "@Name": "VO_Character_Giselle_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood\\VO_Character_Giselle_Mood_Yes\\VO_Character_Giselle_Mood_Yes",
+              "@GUID": "{89302096-36FD-4E63-9204-8F360A5B7BF5}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

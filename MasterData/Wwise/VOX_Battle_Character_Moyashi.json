@@ -1,0 +1,978 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1118944224",
+        "@GUID": "{2513B4D0-57CD-4922-A3F7-DE7B2982665E}",
+        "@Language": "Japanese",
+        "@Hash": "3180706320",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi",
+        "ShortName": "VOX_Battle_Character_Moyashi",
+        "Path": "Japanese\\VOX_Battle_Character_Moyashi.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1459391621",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Birth",
+              "@GUID": "{BD801FAF-A6D1-4EC1-9BA8-3DA4D4095870}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.300625",
+              "@DurationMax": "3.300625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "125548016",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2098238417",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Birth_001",
+              "@GUID": "{DEE1471B-F4C2-4A6F-A4D1-98BAAFCD36B9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.800625",
+              "@DurationMax": "1.800625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "125548016",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "504794509",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_Birth_CP_001",
+              "@GUID": "{13D9AB95-6B90-4D54-A1CC-1E2D9D58133E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.361083",
+              "@DurationMax": "3.361083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "372498168",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3005087192",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_Birth_Member_CP_001",
+              "@GUID": "{6BA43A07-2CFF-4FD1-8199-DB5122B722E6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.755979",
+              "@DurationMax": "3.755979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "922718522",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1230302294",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_Chat_CP_001",
+              "@GUID": "{D1BFF6EC-82E0-468E-9BA3-86E59FBEFC1A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.762167",
+              "@DurationMax": "1.762167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "83224522",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1230302293",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_Chat_CP_002",
+              "@GUID": "{B255DA11-62C5-4A42-A5A6-FB03756F091B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.947292",
+              "@DurationMax": "4.947292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1005296130",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4224799904",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Death",
+              "@GUID": "{022AAAFF-5C63-4CC3-A44D-AEC909185F8F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.893188",
+              "@DurationMax": "4.563729",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "340190056",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Death_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "478223402",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Death_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1012212228",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Death_001",
+              "@GUID": "{A5A4471A-2D5C-4719-A8BD-E60EE0DEED3D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.563729",
+              "@DurationMax": "4.563729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "478223402",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1012212231",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Death_002",
+              "@GUID": "{0A728A92-88BD-4E06-B771-8D4C0333A794}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.893188",
+              "@DurationMax": "2.893188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "340190056",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2480572795",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_FinallyKill",
+              "@GUID": "{9A51BADF-72CF-4AA4-BE1A-6AAF719B8624}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.111167",
+              "@DurationMax": "1.111167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "996196116",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4101195803",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_FinallyKill_001",
+              "@GUID": "{55FFE572-48B2-4AD8-AF75-4F02CF60A1BC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.111167",
+              "@DurationMax": "1.111167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "996196116",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4258689505",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_FullAttack",
+              "@GUID": "{21225C48-C848-4FCF-9380-729354750A91}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.786812",
+              "@DurationMax": "1.403687",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "476413626",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "592647492",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3049580469",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_FullAttack_001",
+              "@GUID": "{81A965BB-B60D-49B9-9746-6D6957455643}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.403687",
+              "@DurationMax": "1.403687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "476413626",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3049580470",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_FullAttack_002",
+              "@GUID": "{289E5A77-0DEE-4296-9910-A467C09B4D7E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.786812",
+              "@DurationMax": "0.786812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "592647492",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2496103969",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_FullAttack_CP_001",
+              "@GUID": "{DBE9E255-B1D0-4C20-B028-5B0651CDCEE2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.719667",
+              "@DurationMax": "1.719667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "573399778",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2496103970",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_FullAttack_CP_002",
+              "@GUID": "{4AC814F3-B650-465C-8BA5-9BB65C8F2A03}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.825917",
+              "@DurationMax": "1.825917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "752668048",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1639079057",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Hint_001",
+              "@GUID": "{C98F5B93-9766-44A1-B2D4-DDE84C83FF70}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.800771",
+              "@DurationMax": "1.800771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "869767699",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3826163389",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Hurt",
+              "@GUID": "{3ED94C50-C23B-4939-8343-61A15EB13B33}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.782375",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "474018985",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "716811395",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hurt_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "234529529",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Hurt_001",
+              "@GUID": "{65358556-F97D-4056-9C00-383C03EF80B1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.72",
+              "@DurationMax": "0.72",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "474018985",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "234529530",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Hurt_002",
+              "@GUID": "{B269DD20-9D76-4320-8313-82B0B6F6B1F4}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.782375",
+              "@DurationMax": "0.782375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "716811395",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "365836239",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Injury",
+              "@GUID": "{909C4C11-2585-4A40-9AAA-7C39C0B884A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.07275",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "564388417",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2916624999",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Injury_001",
+              "@GUID": "{F3931EB8-B3A5-42AB-BCB4-0AAE24966854}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.07275",
+              "@DurationMax": "1.07275",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "564388417",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1649378631",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_Injury_CP_001",
+              "@GUID": "{EEDC38B3-03E8-4676-8DAF-528756B49524}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.897083",
+              "@DurationMax": "3.897083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "778861318",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1066838455",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_NormalKill",
+              "@GUID": "{A70BC69B-F7E5-4751-8309-15FE785003DE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.111146",
+              "@DurationMax": "1.686146",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "160831453",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_NormalKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "896711348",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_NormalKill_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3179660479",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_NormalKill_001",
+              "@GUID": "{A095B0F5-0B5D-4F26-9E0D-098F0A1105BD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.111146",
+              "@DurationMax": "1.111146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "160831453",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3179660476",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_NormalKill_002",
+              "@GUID": "{13462D71-E870-42D1-B5CF-B6018950D13A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.686146",
+              "@DurationMax": "1.686146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "896711348",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2780415437",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Reload",
+              "@GUID": "{C74010AD-C1DC-4E4E-A55C-9DA1DECD8F3C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.483396",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "144544746",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Reload_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "341979747",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Reload_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3253800009",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Reload_001",
+              "@GUID": "{D9520AA7-A930-4BBA-8BED-CD35EC1078B1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.483396",
+              "@DurationMax": "1.483396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "341979747",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3253800010",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Reload_002",
+              "@GUID": "{A54105BF-8846-407D-8269-77BBBCEE2D4A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.37875",
+              "@DurationMax": "1.37875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "144544746",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4022633606",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Skill_Long",
+              "@GUID": "{EF6FCE67-CC8C-49BB-B265-40A719809D25}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.180063",
+              "@DurationMax": "2.180063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1026833347",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1269498174",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Skill_Long_001",
+              "@GUID": "{D3C94262-3E4B-4844-9DA9-E9698618A0D3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.180063",
+              "@DurationMax": "2.180063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1026833347",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2511986090",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Skill_Short",
+              "@GUID": "{6A2D801A-E2D5-412A-9FF4-C791AC70C80A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.686562",
+              "@DurationMax": "0.962937",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "47525050",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "556893481",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4056863098",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Skill_Short_001",
+              "@GUID": "{1DFD3C89-34CA-45EE-ACB8-84DCE8A6A469}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.962937",
+              "@DurationMax": "0.962937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "556893481",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4056863097",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Skill_Short_002",
+              "@GUID": "{13F80164-5B40-43D0-B893-F85BDA208E22}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.686562",
+              "@DurationMax": "0.686562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "47525050",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3162892315",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_SpecialAttack",
+              "@GUID": "{C24F2374-5EB0-4A37-A990-F03995E1138A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.701854",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "162368278",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_SpecialAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_SpecialAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "631912674",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_SpecialAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_SpecialAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1459548667",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_SpecialAttack_001",
+              "@GUID": "{786E04C6-5969-4CA0-9BB0-733C8FBB1B27}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.701854",
+              "@DurationMax": "1.701854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "162368278",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1459548664",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_SpecialAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_SpecialAttack_002",
+              "@GUID": "{3943AC36-1F85-4002-9240-9F7F92444F30}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.72",
+              "@DurationMax": "0.72",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "631912674",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_SpecialAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_SpecialAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1575047230",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Switch",
+              "@GUID": "{C6284E0C-29A9-473C-BF1B-9C119D855CF8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.86025",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "58551453",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2588216966",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Switch_001",
+              "@GUID": "{F19DCED5-F165-4B77-B940-198F0FDF0870}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.86025",
+              "@DurationMax": "1.86025",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "58551453",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1931725504",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_Switch_CP_001",
+              "@GUID": "{01C3FA4B-7BB3-4662-A6DB-4406B6423B15}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.070812",
+              "@DurationMax": "2.070812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "914452595",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1931725507",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\CP\\Play_VOX_Battle_Character_Moyashi_Switch_CP_002",
+              "@GUID": "{13ABCFC9-1505-4DBB-8DFD-2B93F09984FE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.629209",
+              "@DurationMax": "4.629209",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1012297061",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2154590788",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_UltraSkill_Long",
+              "@GUID": "{604EBEE8-DEFA-462F-B7F3-96369108EE8D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.783229",
+              "@DurationMax": "2.783229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1060077924",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1020690112",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_UltraSkill_Long_001",
+              "@GUID": "{1F562E47-C843-4A3A-A9BE-E41CDC139AA6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.783229",
+              "@DurationMax": "2.783229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1060077924",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3033331980",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_UltraSkill_Short",
+              "@GUID": "{DDC522EA-AD37-4338-8B46-B5F6E992179C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.289146",
+              "@DurationMax": "1.289146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "222444324",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3185339384",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_UltraSkill_Short_001",
+              "@GUID": "{7296591E-53F0-4F01-8759-501B642BC8F9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.289146",
+              "@DurationMax": "1.289146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "222444324",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "127770529",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_Battle_Character_Moyashi_Wave",
+              "@GUID": "{74FA04D5-63A7-4ED8-A822-022C55E583D9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.636854",
+              "@DurationMax": "4.760792",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "407287071",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "604050069",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "719763106",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3387395061",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Wave_001",
+              "@GUID": "{78EC649D-EDE5-402F-967E-79871A83F4DE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.760792",
+              "@DurationMax": "3.760792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "604050069",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3387395062",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Wave_002",
+              "@GUID": "{2953849A-CEBC-4389-9B32-DF1308BDAA90}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.760792",
+              "@DurationMax": "3.760792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "407287071",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3387395063",
+              "@Name": "Play_VOX_Battle_Character_Moyashi_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_Battle_Character_Moyashi_Wave_003",
+              "@GUID": "{FA631642-F2B5-4AFB-8876-83842D34577F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.636854",
+              "@DurationMax": "2.636854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "719763106",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_Battle_Character_Moyashi_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2858375781",
+              "@Name": "Play_VOX_System_Character_Win_Moyashi",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\Old\\Play_VOX_System_Character_Win_Moyashi",
+              "@GUID": "{0F123BD8-93F2-4313-98BF-A606FC79F971}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.175562",
+              "@DurationMax": "2.175562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "952629144",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_System_Character_Win_Moyashi_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_System_Character_Win_Moyashi_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4180369649",
+              "@Name": "Play_VOX_System_Character_Win_Moyashi_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moyashi\\Moyashi\\New\\Play_VOX_System_Character_Win_Moyashi_001",
+              "@GUID": "{58BCBFA5-6A40-49BE-B06F-A8BB27BC35EB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.175562",
+              "@DurationMax": "2.175562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "952629144",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moyashi\\VOX_System_Character_Win_Moyashi_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moyashi\\VOX_System_Character_Win_Moyashi_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

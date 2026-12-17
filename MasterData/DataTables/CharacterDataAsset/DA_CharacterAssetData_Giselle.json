@@ -1,0 +1,687 @@
+{
+  "class": "/Script/SMG.SMGCharacterAssetList",
+  "InternalIndex": 121,
+  "CharacterClass": "/Game/SMG/Characters/Human/BP_Giselle.BP_Giselle_C",
+  "DisplayCharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Giselle_Display.BP_Giselle_Display_C",
+  "DisplayCharacterAssets": [
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Giselle_Display.BP_Giselle_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        0.0,
+        0.165433,
+        6.665451
+      ],
+      "OffsetPelvisToZero": [
+        -0.0,
+        0.742819,
+        -98.647789
+      ],
+      "OffsetLevelUpCamera": [
+        15.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -150.0,
+        4.0,
+        -138.334549
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "CharacterClass": "/Game/SMG/Core/Characters/DisplayCharacter/BP_Giselle_Display.BP_Giselle_Display_C",
+      "bIsDefault": true,
+      "UseScenes": [],
+      "OffsetReferenceRootToZero": [
+        -0.0,
+        0.165433,
+        6.665451
+      ],
+      "OffsetPelvisToZero": [
+        0.0,
+        0.577386,
+        -105.31324
+      ],
+      "OffsetLevelUpCamera": [
+        15.0,
+        0.0,
+        10.0
+      ],
+      "CharaFavLocation": [
+        -150.0,
+        4.0,
+        -138.334549
+      ],
+      "GoldUpOffsetLoc": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "AdditionalMeshes": [
+    {
+      "Name": "Earphone",
+      "Mesh": "/Game/SMG/Art/Character/Human/Giselle/Prop/SK_Giselle_Earphone.SK_Giselle_Earphone",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Gun",
+      "Mesh": "/Game/SMG/Art/Character/Human/Giselle/Weapon/SK_Giselle_Gun_01.SK_Giselle_Gun_01",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::BattleAndLobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Bullet",
+      "Mesh": "/Game/SMG/Art/Character/Human/Giselle/Weapon/SK_Giselle_Gun_02.SK_Giselle_Gun_02",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Snake",
+      "Mesh": "/Game/SMG/Art/Character/Human/Giselle/Weapon/SK_Giselle_Snake.SK_Giselle_Snake",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Battle",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "WP_Gun_R",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "Name": "Snake02",
+      "Mesh": "/Game/SMG/Art/Character/Human/Giselle/Weapon/SK_Giselle_Snake.SK_Giselle_Snake",
+      "MeshVariants": [],
+      "AnimInstanceClass": "None",
+      "MeshUsage": "ESMGObjectUsageHint::Lobby",
+      "AttachParentComponentName": "None",
+      "AttachParentSocketName": "None",
+      "RelativeTransform": {
+        "Rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "Translation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Scale3D": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "BattleAnimSet": {
+    "BattleStartUp": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AS_Giselle_Lobby_GotoWar_Face.AS_Giselle_Lobby_GotoWar_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AS_Giselle_Lobby_GotoWar_Cloth.AS_Giselle_Lobby_GotoWar_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AS_Giselle_Lobby_GotoWar_Gun01.AS_Giselle_Lobby_GotoWar_Gun01"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "BattleUpVehicle": {
+      "MeshAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AS_Giselle_Lobby_GotoWar_Motor.AS_Giselle_Lobby_GotoWar_Motor",
+      "NonMontageLoopCount": 1
+    },
+    "Fire": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_02_Cloth.AS_Giselle_Fire_02_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_02_Gun_01.AS_Giselle_Fire_02_Gun_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_02_T0X.AS_Giselle_Fire_02_T0X"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_01_Cloth.AS_Giselle_Fire_01_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_01_Gun_01.AS_Giselle_Fire_01_Gun_01",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_01_T0X.AS_Giselle_Fire_01_T0X"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "None",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_02_Cloth.AS_Giselle_Fire_02_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_02_Gun_01.AS_Giselle_Fire_02_Gun_01",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Fire_02_T0X.AS_Giselle_Fire_02_T0X"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageAdditionalAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Equip": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Aiming_Cloth.AS_Giselle_Aiming_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Aiming_Gun_01.AS_Giselle_Aiming_Gun_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Aiming_T0X.AS_Giselle_Aiming_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Reload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/NEW/AS_NanaNew_Reload_1_Face.AS_NanaNew_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_Cloth.AS_Giselle_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_Gun_01.AS_Giselle_Reload_1_Gun_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_T0X.AS_Giselle_Reload_1_T0X"
+      },
+      "bRandomAnimation": true,
+      "RandomCharacterAnimationClips": [
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/NEW/AS_NanaNew_Reload_1_Face.AS_NanaNew_Reload_1_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_Cloth.AS_Giselle_Reload_1_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_Gun_01.AS_Giselle_Reload_1_Gun_01",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_T0X.AS_Giselle_Reload_1_T0X"
+          }
+        },
+        {
+          "BodyAnim": "None",
+          "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_3_Face.AS_Giselle_Reload_3_Face",
+          "HairAnim": "None",
+          "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_3_Cloth.AS_Giselle_Reload_3_Cloth",
+          "AdditionalMeshAnim": {
+            "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_3_Gun01.AS_Giselle_Reload_3_Gun01",
+            "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_3_Motor.AS_Giselle_Reload_3_Motor"
+          }
+        }
+      ],
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "KillingReload": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/NEW/AS_NanaNew_Reload_1_Face.AS_NanaNew_Reload_1_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_Cloth.AS_Giselle_Reload_1_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_Gun_01.AS_Giselle_Reload_1_Gun_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_1_T0X.AS_Giselle_Reload_1_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "PreSkill": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AM_Giselle_PreSkill_Loop_Face.AM_Giselle_PreSkill_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AM_Giselle_PreSkill_Loop_Cloth.AM_Giselle_PreSkill_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AM_Giselle_PreSkill_Loop_T0X.AM_Giselle_PreSkill_Loop_T0X",
+        "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AM_Giselle_PreSkill_Loop_Gun01.AM_Giselle_PreSkill_Loop_Gun01"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DropWeapon": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/NEW/AS_NanaNew_Reload_2_Face.AS_NanaNew_Reload_2_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_2_Cloth.AS_Giselle_Reload_2_Cloth",
+      "AdditionalMeshAnim": {
+        "Weapon": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_2_Gun_01.AS_Giselle_Reload_2_Gun_01",
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Reload_2_T0X.AS_Giselle_Reload_2_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "DriveShow": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/NEW/AM_NanaNew_DrivingShow_Start_Face.AM_NanaNew_DrivingShow_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/NEW/AM_NanaNew_DrivingShow_Start_Cloth.AM_NanaNew_DrivingShow_Start_Cloth",
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Death": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Nana/Animation/BattleWave/NEW/AM_NanaNew_Dead_Face.AM_NanaNew_Dead_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AM_Giselle_Dead_Cloth.AM_Giselle_Dead_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AM_Giselle_Dead_T0X.AM_Giselle_Dead_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitTwitch": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_Hit_Cloth.AS_Giselle_Hit_Cloth",
+      "NonMontageAnimSlot": "Additive",
+      "NonMontageAdditionalAnimSlot": "Additive",
+      "NonMontageLoopCount": 1,
+      "bStopAllMontageOnPlay": false
+    },
+    "Impact": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_HitBackBig_Cloth.AS_Giselle_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_HitBackBig_T0X.AS_Giselle_HitBackBig_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "HitBack": {
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_HitBackBig_Cloth.AS_Giselle_HitBackBig_Cloth",
+      "AdditionalMeshAnim": {
+        "Vehicle": "/Game/SMG/Art/Character/Human/Giselle/Animation/BattleWave/AS_Giselle_HitBackBig_T0X.AS_Giselle_HitBackBig_T0X"
+      },
+      "NonMontageAnimSlot": "UpperBody",
+      "NonMontageBlendInTime": 0.1,
+      "NonMontageBlendOutTime": 0.1,
+      "NonMontageLoopCount": 1
+    },
+    "WaveSwitchingSequence": [
+      {
+        "Sequence": "/Game/SMG/Art/Level/WaveEnd_Sequence/WaveSwitchSequence/LS_WaveEnd_HandKeyed_Sabbisu_Giselle.LS_WaveEnd_HandKeyed_Sabbisu_Giselle"
+      }
+    ]
+  },
+  "LobbyAnimSet": {
+    "FormationSlot_New": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AS_Giselle_Lobby_Formations_Face.AS_Giselle_Lobby_Formations_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AS_Giselle_Lobby_Formations_Cloth.AS_Giselle_Lobby_Formations_Cloth"
+    },
+    "ShowClip_0_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_CharacterSelect.LS_Giselle_Lobby_CharacterSelect"
+      },
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_CharacterSelect_Face_Montage.AM_Giselle_Lobby_CharacterSelect_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_CharacterSelect_Cloth_Montage.AM_Giselle_Lobby_CharacterSelect_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Bullet": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_CharacterSelect_Gun02_Montage.AM_Giselle_Lobby_CharacterSelect_Gun02_Montage"
+      }
+    },
+    "ShowClip_0_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_1_3.LS_Giselle_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Face_Montage.AM_Giselle_Lobby_Overview_1_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Cloth_Montage.AM_Giselle_Lobby_Overview_1_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Snake02": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Snake.AM_Giselle_Lobby_Overview_1_3_Snake"
+      }
+    },
+    "ShowClip_0_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_1_2.LS_Giselle_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_2_Face_Montage.AM_Giselle_Lobby_Overview_1_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_2_Cloth_Montage.AM_Giselle_Lobby_Overview_1_2_Cloth_Montage"
+    },
+    "ShowClip_1_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_1_3.LS_Giselle_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Face_Montage.AM_Giselle_Lobby_Overview_1_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Cloth_Montage.AM_Giselle_Lobby_Overview_1_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Snake02": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Snake.AM_Giselle_Lobby_Overview_1_3_Snake"
+      }
+    },
+    "ShowClip_1_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_1_2.LS_Giselle_Lobby_Overview_1_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_2_Face_Montage.AM_Giselle_Lobby_Overview_1_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_2_Cloth_Montage.AM_Giselle_Lobby_Overview_1_2_Cloth_Montage"
+    },
+    "ShowClip_1_5": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_1_4.LS_Giselle_Lobby_Overview_1_4"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_4_Face.AM_Giselle_Lobby_Overview_1_4_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_4_Cloth.AM_Giselle_Lobby_Overview_1_4_Cloth",
+      "AdditionalMeshAnim": {
+        "Gun": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_4_Gun01.AM_Giselle_Lobby_Overview_1_4_Gun01"
+      }
+    },
+    "ShowClip_2_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_3_1.LS_Giselle_Lobby_Overview_3_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_3_1_Face_Montage.AM_Giselle_Lobby_Overview_3_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_3_1_Cloth_Montage.AM_Giselle_Lobby_Overview_3_1_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Snake02": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_3_1_Snake.AM_Giselle_Lobby_Overview_3_1_Snake"
+      }
+    },
+    "ShowClip_2_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_3_2.LS_Giselle_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_3_2_Face_Montage.AM_Giselle_Lobby_Overview_3_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_3_2_Cloth_Montage.AM_Giselle_Lobby_Overview_3_2_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Snake02": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_3_2_Snake_Montage.AM_Giselle_Lobby_Overview_3_2_Snake_Montage"
+      }
+    },
+    "ShowClip_3_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_2_1.LS_Giselle_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_2_1_Face_Montage.AM_Giselle_Lobby_Overview_2_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_2_1_Cloth_Montage.AM_Giselle_Lobby_Overview_2_1_Cloth_Montage"
+    },
+    "ShowClip_3_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_2_3.LS_Giselle_Lobby_Overview_2_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_2_3_Face_Montage.AM_Giselle_Lobby_Overview_2_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_2_3_Cloth_Montage.AM_Giselle_Lobby_Overview_2_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Snake02": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_2_3_Snake.AM_Giselle_Lobby_Overview_2_3_Snake"
+      }
+    },
+    "ShowClip_5_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_1_Idle.LS_Giselle_Lobby_Overview_1_Idle"
+      },
+      "AkVoiceID": "Play_VO_Character_Giselle_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AS_Giselle_Lobby_Overview_1_Idle_Face.AS_Giselle_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AS_Giselle_Lobby_Overview_1_Idle_Cloth.AS_Giselle_Lobby_Overview_1_Idle_Cloth"
+    },
+    "ShowClip_6_1": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_2_1.LS_Giselle_Lobby_Overview_2_1"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_2_1_Face_Montage.AM_Giselle_Lobby_Overview_2_1_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_2_1_Cloth_Montage.AM_Giselle_Lobby_Overview_2_1_Cloth_Montage"
+    },
+    "ShowClip_6_2": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_1_3.LS_Giselle_Lobby_Overview_1_3"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Face_Montage.AM_Giselle_Lobby_Overview_1_3_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Cloth_Montage.AM_Giselle_Lobby_Overview_1_3_Cloth_Montage",
+      "AdditionalMeshAnim": {
+        "Snake": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_3_Snake.AM_Giselle_Lobby_Overview_1_3_Snake"
+      }
+    },
+    "ShowClip_6_3": {
+      "AuxiliarySequence": {
+        "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/LS_Giselle_Lobby_Overview_3_2.LS_Giselle_Lobby_Overview_3_2"
+      },
+      "AkVoiceID": "Play_VO_Character_Nana_System_Character_Change",
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_3_2_Face_Montage.AM_Giselle_Lobby_Overview_3_2_Face_Montage",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_3_2_Cloth_Montage.AM_Giselle_Lobby_Overview_3_2_Cloth_Montage"
+    },
+    "LobbyIdleClip": {
+      "FaceAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_Idle_Face.AM_Giselle_Lobby_Overview_1_Idle_Face",
+      "ClothAnim": "/Game/SMG/Art/Character/Human/Giselle/Animation/Lobby/AM_Giselle_Lobby_Overview_1_Idle_Cloth.AM_Giselle_Lobby_Overview_1_Idle_Cloth",
+      "AdditionalMeshAnim": {
+        "Card1": "/Game/SMG/Art/Character/Human/Nana/Animation/Accompany/AM_Nana_Lobby_Card_Card.AM_Nana_Lobby_Card_Card"
+      }
+    },
+    "FormationCameraTransform": {
+      "Rotation": [
+        0.043453,
+        -0.003802,
+        0.995247,
+        0.087073
+      ],
+      "Translation": [
+        177.999237,
+        -25.999954,
+        122.0
+      ]
+    }
+  },
+  "CharaFavIdleAnimSets": {
+    "DefaultClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Mini_Giselle2026_Idle_Cloth.AS_Mini_Giselle2026_Idle_Cloth",
+    "Start": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_Start_Face.AS_Giselle_Favor_Idle_Start_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_Start_Cloth.AS_Giselle_Favor_Idle_Start_Cloth",
+      "AdditionalMeshAnim": {
+        "Bullet": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_Start_Bullet_01.AS_Giselle_Favor_Idle_Start_Bullet_01"
+      },
+      "NonMontageLoopCount": 1
+    },
+    "Loop": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_Loop_Face.AS_Giselle_Favor_Idle_Loop_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_Loop_Cloth.AS_Giselle_Favor_Idle_Loop_Cloth",
+      "AdditionalMeshAnim": {
+        "Bullet": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_Loop_Bullet_01.AS_Giselle_Favor_Idle_Loop_Bullet_01"
+      },
+      "NonMontageBlendOutTime": 0.2
+    },
+    "End": {
+      "FaceAnim": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_End_Face.AS_Giselle_Favor_Idle_End_Face",
+      "ClothAnim": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_End_Cloth.AS_Giselle_Favor_Idle_End_Cloth",
+      "AdditionalMeshAnim": {
+        "Bullet": "/Game/SMG/Art/Mini/DLG/Dating/Giselle_Dating/optimize/Favor_Idle/AS_Giselle_Favor_Idle_End_Bullet_01.AS_Giselle_Favor_Idle_End_Bullet_01"
+      }
+    }
+  },
+  "VictorySequence": {
+    "Sequence": "/Game/SMG/Art/Character/Human/Nana/Animation/UltraSkill/LS_NanaNew_LevelCompleteAnim.LS_NanaNew_LevelCompleteAnim"
+  },
+  "GachaAsset": {
+    "AnimCharaCloth": "/Game/SMG/Art/Character/Human/Giselle/Animation/Gacha/AS_Giselle_Gacha_Start_Cloth.AS_Giselle_Gacha_Start_Cloth",
+    "AnimMotor": "/Game/SMG/Art/Character/Human/Giselle/Animation/Gacha/AS_Giselle_Gacha_Start_T21.AS_Giselle_Gacha_Start_T21",
+    "MotorMesh": "/Game/SMG/Art/Vehicle/T0X/T21/Model/SK_T21.SK_T21",
+    "SoloSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/Giselle/Animation/Gacha/LS_Giselle_Gacha.LS_Giselle_Gacha"
+    },
+    "PreviewSequence": {
+      "Sequence": "/Game/SMG/Art/Character/Human/GaCha/Gacha_01/Gacha_ssr/LS_Gacha_ssr_Giselle.LS_Gacha_ssr_Giselle"
+    }
+  },
+  "CharacterIcons": {
+    "Portrait": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_List_Giselle.T_Hud_Card_Chara_List_Giselle",
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Giselle.T_Dynamic_GachaChara_S_Giselle",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Chara_S/T_Dynamic_GachaChara_S_Giselle.T_Dynamic_GachaChara_S_Giselle"
+    },
+    "Status_Normal": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Giselle.T_Dynamic_CharaList_Giselle",
+    "Status_SOS_Bubble": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/T_Hud_Bubble_Head_Giselle.T_Hud_Bubble_Head_Giselle",
+    "Battle_Loading_Head": "/Game/SMG/Art/UI/Texture/Dynamic/Loading/T_Dynamic_Chara_Loading_Giselle.T_Dynamic_Chara_Loading_Giselle",
+    "Card_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Dynamic_CharaList_Giselle.T_Dynamic_CharaList_Giselle",
+    "Card_SmallSkillIcon": "/Game/SMG/Art/UI/Texture/Dynamic/HUD/NewCard/SmallSkillCard/T_HUD_Image_Cardsurface_03.T_HUD_Image_Cardsurface_03",
+    "Card_UltraSkill": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Big_Giselle_930.T_Hud_Card_Chara_Big_Giselle_930",
+    "Card_Attack_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Base_Giselle.T_Dynamic_Skill_Base_Giselle",
+    "Card_Passive_Skill": "/Game/SMG/Art/UI/Texture/Dynamic/Skill/Skill_930/T_Dynamic_Skill_Passive_Giselle.T_Dynamic_Skill_Passive_Giselle",
+    "Card_Selected": "/Game/SMG/Art/UI/Texture/Dynamic/Chara/930/T_Hud_Card_Chara_Giselle_930.T_Hud_Card_Chara_Giselle_930",
+    "Card_RoleLine_Skill": "/Game/SMG/Art/UI/Materials/Dynamic/HUD/NewCard/Role_Line/MI_HUD_RoleLine_Giselle.MI_HUD_RoleLine_Giselle",
+    "CharaFavStoryIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Zola.T_Dynamic_CharaFav_Anecdote_Zola",
+    "CharaFavStoryBackIcon": "/Game/SMG/Art/UI/Texture/Dynamic/CharaFav/Anecdote/T_Dynamic_CharaFav_Anecdote_Nana_01.T_Dynamic_CharaFav_Anecdote_Nana_01",
+    "CharaSignIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_NameNew/T_Dynamic_Chara_Name_Giselle.T_Dynamic_Chara_Name_Giselle",
+    "CharaDatingEntryImg": "/Game/SMG/Art/UI/Texture/Dynamic/Dating/Role/T_Dynamic_Dating_Role_Giselle.T_Dynamic_Dating_Role_Giselle",
+    "CharaDatingCityWalkImg": "/Game/SMG/Art/UI/Texture/Dynamic/Activity/CityWalk/Role/T_Dynamic_Activity_CityWalk_Role_Giselle.T_Dynamic_Activity_CityWalk_Role_Giselle",
+    "FullBodyDisplay": {
+      "DiffuseTexture": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Body/T_Illustration_Chara_Body_Giselle.T_Illustration_Chara_Body_Giselle",
+      "RecordColor": [
+        0.19,
+        -0.01,
+        -0.37,
+        1.0
+      ],
+      "AchieveColor": [
+        0.1,
+        0.22,
+        0.432698,
+        1.062
+      ]
+    }
+  },
+  "ArchiveIcons": {
+    "FullBody": "/Game/SMG/Art/UI/Texture/Dynamic/Illustration/Chara/Motor/T_Illustration_Chara_Motor_Giselle.T_Illustration_Chara_Motor_Giselle",
+    "Star": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Constellation/T_Dynamic_Chara_Constellation_Tianping.T_Dynamic_Chara_Constellation_Tianping"
+  },
+  "CharaSkinIcons": {
+    "ImgChara": "/Game/SMG/Art/UI/Texture/Dynamic/Chara_Skin/T_Chara_Skin_Role23.T_Chara_Skin_Role23"
+  },
+  "Colors": {
+    "BillboardColor_01": [
+      0.135301,
+      0.285172,
+      0.960069,
+      1.0
+    ],
+    "BillboardColor_02": [
+      0.172571,
+      0.602431,
+      0.557192,
+      1.0
+    ]
+  },
+  "OffsetReferenceRootToZero": [
+    0.0,
+    0.165433,
+    6.665451
+  ],
+  "OffsetPelvisToZero": [
+    -0.0,
+    0.742819,
+    -98.647789
+  ],
+  "OffsetLevelUpCamera": [
+    15.0,
+    0.0,
+    10.0
+  ],
+  "CharaFavLocation": [
+    -150.0,
+    4.0,
+    -138.334549
+  ],
+  "CharaDatingSetting": {
+    "DefaultBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_Idle.AS_Mini_Idle"
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Giselle.SFX_System_Character_Giselle"
+  ],
+  "AudioGachaClick": {
+    "Name": "Play_SFX_System_Giselle_Gacha_Click"
+  },
+  "AudioBattleSuccess": {
+    "Name": "Play_VOX_System_Character_Win_Nana"
+  },
+  "DefaultDisplayBodyAnim": "/Game/SMG/Art/Character/Human/Common/Animation/Mini/Body/AS_Mini_ceshentalk01_loop.AS_Mini_ceshentalk01_loop",
+  "SettleSequence": {
+    "Name": "LS_LevelFinish_Giselle"
+  }
+}

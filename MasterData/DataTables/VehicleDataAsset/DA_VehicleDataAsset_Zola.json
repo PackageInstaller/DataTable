@@ -1,0 +1,915 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Zola.BP_Vehicle_Zola_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehichle_Zola_Display.BP_Vehichle_Zola_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T09/Model/SK_T09_Ctrl.SK_T09_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T09/Model/SK_T09.SK_T09",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_02_2.MI_T0X_Tyre_02_2",
+        "/Game/SMG/Art/Vehicle/T0X/T09/Model/MI_T09_Main.MI_T09_Main"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_Elec_Low.NS_Zola_Vehicle_Show_Elec_Low",
+          "SocketName": "L_ft_fg_B_01_jnt",
+          "RelativeLoc": [
+            3.596161,
+            1.246181,
+            -4e-06
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_Elec_Low.NS_Zola_Vehicle_Show_Elec_Low",
+          "SocketName": "R_ft_fg_B_01_jnt",
+          "RelativeLoc": [
+            -8.721844,
+            -5.484143,
+            0.848474
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallElec_Low.NS_Zola_Vehicle_Show_SmallElec_Low",
+          "SocketName": "R_bk_fg_B_01_jnt",
+          "RelativeLoc": [
+            -9.381665,
+            -2.042204,
+            3.222833
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallElec_Low.NS_Zola_Vehicle_Show_SmallElec_Low",
+          "SocketName": "L_bk_fg_B_01_jnt",
+          "RelativeLoc": [
+            6.667771,
+            -6.066174,
+            -5.294009
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_Low_2.NS_Zola_Vehicle_Low_2",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            49.738495,
+            13.688313,
+            -5.151257
+          ],
+          "RelativeRot": [
+            -22.452969,
+            -138.789429,
+            15.676217
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_Low_2.NS_Zola_Vehicle_Low_2",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            48.412918,
+            13.791077,
+            4.669603
+          ],
+          "RelativeRot": [
+            28.424725,
+            -142.09642,
+            68.475761
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_Low_1.NS_Zola_Vehicle_Low_1",
+          "SocketName": "body",
+          "RelativeLoc": [
+            13.749695,
+            -2.414375,
+            -152.197281
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            200.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_Low_1.NS_Zola_Vehicle_Low_1",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -13.74,
+            -2.414375,
+            -153.60051
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -200.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_Low_1.NS_Zola_Vehicle_Low_1",
+          "SocketName": "body",
+          "RelativeLoc": [
+            13.751312,
+            14.995171,
+            -146.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            200.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_Low_1.NS_Zola_Vehicle_Low_1",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -13.751312,
+            14.995171,
+            -146.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -200.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_BigFoot_Low.NS_Zola_Vehicle_Show_BigFoot_Low",
+          "SocketName": "R_ft_fg_B_03_jnt",
+          "RelativeLoc": [
+            1.91405,
+            -1.433007,
+            -0.001316
+          ],
+          "RelativeRot": [
+            0.0,
+            -13.44943,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_BigFoot_Low.NS_Zola_Vehicle_Show_BigFoot_Low",
+          "SocketName": "R_ft_fg_A_03_jnt",
+          "RelativeLoc": [
+            0.589266,
+            -1.16473,
+            0.042745
+          ],
+          "RelativeRot": [
+            0.591535,
+            -8.428248,
+            -0.004145
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_BigFoot_Low.NS_Zola_Vehicle_Show_BigFoot_Low",
+          "SocketName": "L_ft_fg_B_03_jnt",
+          "RelativeLoc": [
+            -2.486556,
+            0.0715,
+            -0.001144
+          ],
+          "RelativeRot": [
+            -0.020928,
+            -159.755676,
+            0.004134
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_BigFoot_Low.NS_Zola_Vehicle_Show_BigFoot_Low",
+          "SocketName": "L_ft_fg_A_03_jnt",
+          "RelativeLoc": [
+            -1.767978,
+            0.437609,
+            -0.000231
+          ],
+          "RelativeRot": [
+            -0.369852,
+            200.382858,
+            0.004743
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallFoot_Low.NS_Zola_Vehicle_Show_SmallFoot_Low",
+          "SocketName": "R_bk_fg_B_03_jnt",
+          "RelativeLoc": [
+            2.725042,
+            -1.301076,
+            -0.061225
+          ],
+          "RelativeRot": [
+            0.0,
+            -12.336242,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallFoot_Low.NS_Zola_Vehicle_Show_SmallFoot_Low",
+          "SocketName": "R_bk_fg_A_03_jnt",
+          "RelativeLoc": [
+            2.429139,
+            -1.280612,
+            -0.001325
+          ],
+          "RelativeRot": [
+            0.000553,
+            -8.992146,
+            0.000435
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallFoot_Low.NS_Zola_Vehicle_Show_SmallFoot_Low",
+          "SocketName": "L_bk_fg_B_03_jnt",
+          "RelativeLoc": [
+            -2.867599,
+            -0.331039,
+            -0.015075
+          ],
+          "RelativeRot": [
+            -0.030241,
+            -161.115387,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallFoot_Low.NS_Zola_Vehicle_Show_SmallFoot_Low",
+          "SocketName": "L_bk_fg_A_03_jnt",
+          "RelativeLoc": [
+            -2.488917,
+            -0.458224,
+            -0.06402
+          ],
+          "RelativeRot": [
+            -0.371422,
+            200.094604,
+            0.000974
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_Low_3.NS_Zola_Vehicle_Low_3",
+          "SocketName": "L_ft_fg_B_03_jnt",
+          "RelativeLoc": [
+            -9.661739,
+            7.878461,
+            -7.937119
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_Low_4.NS_Zola_Vehicle_Low_4",
+          "SocketName": "R_ft_fg_B_03_jnt",
+          "RelativeLoc": [
+            0.497937,
+            -10.426945,
+            5.288878
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T09/Model/SK_T09_Ctrl.SK_T09_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T09/Model/SK_T09.SK_T09",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_10.MI_T0X_Tyre_10",
+        "/Game/SMG/Art/Vehicle/T0X/T09/Model/MI_T09_Main.MI_T09_Main",
+        "/Game/SMG/Art/Vehicle/T0X/T09/Model/MI_T09_Engine.MI_T09_Engine"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_Elec.NS_Zola_Vehicle_Show_Elec",
+          "SocketName": "L_ft_fg_B_01_jnt",
+          "RelativeLoc": [
+            3.596161,
+            1.246181,
+            -4e-06
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_Elec.NS_Zola_Vehicle_Show_Elec",
+          "SocketName": "R_ft_fg_B_01_jnt",
+          "RelativeLoc": [
+            -8.721844,
+            -5.484143,
+            0.848474
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallElec.NS_Zola_Vehicle_Show_SmallElec",
+          "SocketName": "R_bk_fg_B_01_jnt",
+          "RelativeLoc": [
+            -9.381665,
+            -2.042204,
+            3.222833
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallElec.NS_Zola_Vehicle_Show_SmallElec",
+          "SocketName": "L_bk_fg_B_01_jnt",
+          "RelativeLoc": [
+            6.667771,
+            -6.066174,
+            -5.294009
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_2.NS_Zola_Vehicle_2",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            49.738495,
+            13.688313,
+            -5.151257
+          ],
+          "RelativeRot": [
+            -22.452969,
+            -138.789429,
+            15.676217
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_2.NS_Zola_Vehicle_2",
+          "SocketName": "Front_Suspension",
+          "RelativeLoc": [
+            48.412918,
+            13.791077,
+            4.669603
+          ],
+          "RelativeRot": [
+            28.424725,
+            -142.09642,
+            68.475761
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_1.NS_Zola_Vehicle_1",
+          "SocketName": "body",
+          "RelativeLoc": [
+            13.749695,
+            -2.414375,
+            -152.197281
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            200.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_1.NS_Zola_Vehicle_1",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -13.74,
+            -2.414375,
+            -153.60051
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -200.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_1.NS_Zola_Vehicle_1",
+          "SocketName": "body",
+          "RelativeLoc": [
+            13.751312,
+            14.995171,
+            -146.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            200.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_1.NS_Zola_Vehicle_1",
+          "SocketName": "body",
+          "RelativeLoc": [
+            -13.751312,
+            14.995171,
+            -146.0
+          ],
+          "RelativeRot": [
+            0.0,
+            -180.0,
+            -200.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_BigFoot.NS_Zola_Vehicle_Show_BigFoot",
+          "SocketName": "R_ft_fg_B_03_jnt",
+          "RelativeLoc": [
+            1.91405,
+            -1.433007,
+            -0.001316
+          ],
+          "RelativeRot": [
+            0.0,
+            -13.44943,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_BigFoot.NS_Zola_Vehicle_Show_BigFoot",
+          "SocketName": "R_ft_fg_A_03_jnt",
+          "RelativeLoc": [
+            0.589266,
+            -1.16473,
+            0.042745
+          ],
+          "RelativeRot": [
+            0.591535,
+            -8.428248,
+            -0.004145
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_BigFoot.NS_Zola_Vehicle_Show_BigFoot",
+          "SocketName": "L_ft_fg_B_03_jnt",
+          "RelativeLoc": [
+            -2.486556,
+            0.0715,
+            -0.001144
+          ],
+          "RelativeRot": [
+            -0.020928,
+            -159.755676,
+            0.004134
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_BigFoot.NS_Zola_Vehicle_Show_BigFoot",
+          "SocketName": "L_ft_fg_A_03_jnt",
+          "RelativeLoc": [
+            -1.767978,
+            0.437609,
+            -0.000231
+          ],
+          "RelativeRot": [
+            -0.369852,
+            200.382858,
+            0.004743
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_3.NS_Zola_Vehicle_3",
+          "SocketName": "L_ft_fg_B_03_jnt",
+          "RelativeLoc": [
+            -10.058712,
+            5.355927,
+            -6.347996
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallFoot_Low.NS_Zola_Vehicle_Show_SmallFoot_Low",
+          "SocketName": "R_bk_fg_B_03_jnt",
+          "RelativeLoc": [
+            2.725042,
+            -1.301076,
+            -0.061225
+          ],
+          "RelativeRot": [
+            0.0,
+            -12.336242,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Advanced/NS_Zola_Vehicle_4.NS_Zola_Vehicle_4",
+          "SocketName": "R_ft_fg_B_03_jnt",
+          "RelativeLoc": [
+            0.497937,
+            -10.426945,
+            5.288878
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallFoot.NS_Zola_Vehicle_Show_SmallFoot",
+          "SocketName": "R_bk_fg_A_03_jnt",
+          "RelativeLoc": [
+            2.429139,
+            -1.280612,
+            -0.001325
+          ],
+          "RelativeRot": [
+            0.000553,
+            -8.992146,
+            0.000435
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallFoot.NS_Zola_Vehicle_Show_SmallFoot",
+          "SocketName": "L_bk_fg_B_03_jnt",
+          "RelativeLoc": [
+            -2.867599,
+            -0.331039,
+            -0.015075
+          ],
+          "RelativeRot": [
+            -0.030241,
+            -161.115387,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Show/NS_Zola_Vehicle_Show_SmallFoot.NS_Zola_Vehicle_Show_SmallFoot",
+          "SocketName": "L_bk_fg_A_03_jnt",
+          "RelativeLoc": [
+            -2.488917,
+            -0.458224,
+            -0.06402
+          ],
+          "RelativeRot": [
+            -0.371422,
+            200.094604,
+            0.000974
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Zola/NS_Resident/NS_Zola_JN_MotorShow_Sparke_01.NS_Zola_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.000511,
+            -103.509132,
+            28.071365
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AM_Zola_Lobby_Motorshow_1_Montage.AM_Zola_Lobby_Motorshow_1_Montage"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/AM_Zola_Lobby_Motorshow_2_Montage.AM_Zola_Lobby_Motorshow_2_Montage"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Zola/Animation/Lobby/New_2/AM_Zola_Lobby_Motorshow_SpecialIdle_Montage.AM_Zola_Lobby_Motorshow_SpecialIdle_Montage",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Zola.SFX_System_Character_Zola"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      1.033344,
+      9.048363
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -2.3e-05,
+      1.033352,
+      4.728867
+    ]
+  },
+  "OffsetGachaDisplayLocation": [
+    -60.0,
+    20.0,
+    3.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Zola.T_Dynamic_Motor_Zola",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Zola.T_Dynamic_GachaMotor_S_Zola"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        1,
+        2
+      ]
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        3
+      ]
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "CollectionType": [
+        2,
+        1
+      ]
+    }
+  },
+  "TargetRotation": {
+    "Socket_BackCollection": [
+      0.0,
+      45.0,
+      0.0
+    ],
+    "Socket_FrontCollection": [
+      0.0,
+      90.0,
+      0.0
+    ],
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.287399,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_BackCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_FrontCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ],
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Zola_AllAttack_VFX.LS_Zola_AllAttack_VFX"
+}

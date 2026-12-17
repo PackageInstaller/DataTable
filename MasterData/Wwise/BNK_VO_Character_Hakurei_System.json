@@ -1,0 +1,1009 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "575308288",
+        "@GUID": "{2CB79235-8350-4361-B30D-F8BDB9607093}",
+        "@Language": "SFX",
+        "@Hash": "2096521979",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\BNK_VO_Character_Hakurei_System",
+        "ShortName": "BNK_VO_Character_Hakurei_System",
+        "Path": "BNK_VO_Character_Hakurei_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3107099320",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_Change_01",
+              "@GUID": "{3A34E517-1ADA-4B57-8ECA-D206B9F4C507}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3107099323",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_Change_02",
+              "@GUID": "{4BB0F6A1-7A26-4BF5-AB0C-2A8B75E9DB4F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3107099322",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_Change_03",
+              "@GUID": "{5DE7261B-A20B-4DD7-BCF1-81E63FBF1466}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2199494217",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_CoreActive_001",
+              "@GUID": "{3FB16BEF-3673-414B-B41E-6F9E119548B9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "209295186",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_get_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_get_001",
+              "@GUID": "{B3582FA9-6753-4902-8945-B0FD28EF7EAD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3077272714",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_get_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_get_A",
+              "@GUID": "{FEF10D0F-EC28-433E-8CC1-A84ABC0E56C0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3077272713",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_get_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_get_B",
+              "@GUID": "{F22ECD2D-E3A3-4728-97DC-FD641BED3AAC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1614764114",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_get_B_Post",
+              "@GUID": "{802D0FDE-8612-48FB-8799-01B7711ECB59}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3119286439",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_get_B_Pre",
+              "@GUID": "{AC02B012-8FDC-439B-8619-38A2644C5692}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1932256156",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_RisingStar_001",
+              "@GUID": "{94D59C87-F8E1-4FB2-B0B2-8B5B0C81BDF1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2483488494",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_Select_001",
+              "@GUID": "{79F928EF-5780-4CEA-8360-8033EDEE6AA2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1065630073",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_Team",
+              "@GUID": "{A02C1C5A-3CFF-40BF-89A5-0AE406F094B3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2651329928",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_UltimateUp_001",
+              "@GUID": "{F0C82CDF-1B7A-4EE2-9CEB-A81ED286FCF3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2609011427",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_Upgrade1_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_Upgrade1_001",
+              "@GUID": "{3E14E7E6-84C0-4790-BD94-A87E88C5DFFC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2308824942",
+              "@Name": "Play_VO_Character_Hakurei_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Character_Upgrade_001",
+              "@GUID": "{6271CEE6-A877-485E-BF86-B0CCB636E0BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "634717823",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Gift_001",
+              "@GUID": "{71225765-678F-44F9-86CB-43838B263778}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "634717820",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Gift_002",
+              "@GUID": "{686C8E68-4D24-42EF-A49A-B89618D16D2F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "634717821",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Gift_003",
+              "@GUID": "{3AA2AE25-7A0C-409D-BA90-862286EB401A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "247730111",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_011",
+              "@GUID": "{2D052F4D-2A04-4B53-B520-85CA1F3151A9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "247730108",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_012",
+              "@GUID": "{AB052ACD-C6F3-4B29-9370-EB977A91E487}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "247730109",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_013",
+              "@GUID": "{0C7D6594-F8DE-4200-8CE7-B0BB7291676D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "230952394",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_021",
+              "@GUID": "{AF027A48-F682-446F-8E9D-9ACD697938C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "230952393",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_022",
+              "@GUID": "{6929F367-BC5F-49D8-B32B-4335FA86C313}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "230952392",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_023",
+              "@GUID": "{EF18726B-87EB-47AF-9ECF-3ECDBDB64127}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "214174809",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_031",
+              "@GUID": "{3B9CC9AD-3048-47A0-967F-B135D46B05CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "214174810",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_032",
+              "@GUID": "{9183AE23-5FD3-475D-9C09-C43674D91A3D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "214174811",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Greet_033",
+              "@GUID": "{68409AF3-590E-4F04-A513-DCD9FB4343E9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3072017612",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_011",
+              "@GUID": "{D3773AC9-A74C-4276-A1B0-3947C3F3F996}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3072017615",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_012",
+              "@GUID": "{702BD8FC-1B05-4D61-A885-D8012F7BC61A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3072017614",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_013",
+              "@GUID": "{65B7FEBB-4230-435B-A9E6-A7DF8CA785A6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3021684853",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_021",
+              "@GUID": "{1E814319-3D7E-4799-9D82-326E5870180A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3021684854",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_022",
+              "@GUID": "{64FC523E-5F85-4D10-86A5-9B23893D7E4D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3021684855",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_023",
+              "@GUID": "{FA1D35AF-7417-4C80-B1FD-B3663925F7B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3038462438",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_031",
+              "@GUID": "{15D11733-56A2-4606-B896-16724D430ABE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3038462437",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_032",
+              "@GUID": "{539939AD-DDED-4A32-885F-AF445E02ABD2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3038462436",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_033",
+              "@GUID": "{E2AC56F6-3173-425A-AF37-A1D4FD9223B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1045379232",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_033_001",
+              "@GUID": "{0F9BF443-DB2E-46F4-97BD-B00772D4148A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1045379235",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_Interact_033_002",
+              "@GUID": "{AED6BEE3-FD4D-4C4B-9C40-4583D61E5A77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3577581925",
+              "@Name": "Play_VO_Character_Hakurei_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Favor_RiderGift_001",
+              "@GUID": "{59809183-94FC-4447-8623-AB63A968D36F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1548029102",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_End_001",
+              "@GUID": "{6DF2EEA9-7C20-46E7-9649-7BA59353018E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1548029101",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_End_002",
+              "@GUID": "{D0F54564-EB73-4C1F-BEC5-9D7C95998000}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1548029100",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_End_003",
+              "@GUID": "{666C949A-7E61-475D-AA79-03FEB2A9D9E6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2759182700",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_001",
+              "@GUID": "{270AC727-47D4-42EE-BFA1-6209B2E6078E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2759182703",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_002",
+              "@GUID": "{F965B382-7CBB-4362-B0C5-B26222D65DAF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2759182702",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_003",
+              "@GUID": "{F98983AC-BFEE-4A88-8027-418D1CCCD267}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2296025939",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_001",
+              "@GUID": "{0A18D09E-A8E5-4C85-BC78-8500CF913CB5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2296025936",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_002",
+              "@GUID": "{4BF28F84-CC40-4DAF-B265-155F9615A917}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2296025937",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_003",
+              "@GUID": "{175EE06F-1118-4A24-8319-D75E3C3FA3BD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "342892659",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_001",
+              "@GUID": "{FFA2C621-52C8-48FB-BDC2-D82295F1C2FA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "342892656",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_002",
+              "@GUID": "{ED166B8C-9AD4-48BC-BCA0-88D22B07D20F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "342892657",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_003",
+              "@GUID": "{0B7781E5-F1DD-4F9F-AEF3-A37B37E28713}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "793792396",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_001",
+              "@GUID": "{6AF9AA55-B082-4D01-9764-BE2019B165F0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "793792399",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_002",
+              "@GUID": "{55002D48-8980-41A9-B11B-A90F752919E3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "793792398",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_003",
+              "@GUID": "{FD601285-6618-4982-8EB2-D1FC2EC07F6F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3797010014",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_001",
+              "@GUID": "{6C86F45B-55B2-4BB6-B089-F1BFC64C0CEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3797010013",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_002",
+              "@GUID": "{D23618FD-6747-403C-9FFB-DF0C5F43C1A2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3797010012",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_003",
+              "@GUID": "{91826922-38E1-4A68-8990-8B0A957E8FDF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2573920073",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_001",
+              "@GUID": "{D528CBAC-BF3E-48BA-A26F-4A92785A9073}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2573920074",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_002",
+              "@GUID": "{13DE7855-66AD-4A01-807B-771E58530EFD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2573920075",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_003",
+              "@GUID": "{6C14A3B6-55C2-4CD0-AD2F-C01B2A06B59E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2517935385",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Start_001",
+              "@GUID": "{D21F1C9F-FA54-4B5D-86C7-C30D7CEFF9C2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2517935386",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Start_002",
+              "@GUID": "{67B6A815-547C-4E27-88F7-5D014F641261}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2517935387",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Comp_Start_003",
+              "@GUID": "{6534FB18-1154-42BC-B937-1E6D19FF6A92}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4141639070",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter01_01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter01_01_001",
+              "@GUID": "{A2B6E27B-8432-4B43-A741-45323899C05A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4141639069",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter01_01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter01_01_002",
+              "@GUID": "{586C72F3-FEE6-4278-8E11-EABC4EA6D790}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4141639068",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter01_01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter01_01_003",
+              "@GUID": "{60593006-0D21-4539-8FDB-51B973DDF3F2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "384453809",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter01_02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter01_02_001",
+              "@GUID": "{5BED6CFC-7130-4B55-8C78-5178DE133202}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "384453810",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter01_02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter01_02_002",
+              "@GUID": "{3F713EF3-1B94-4BC6-B11F-9FAB2E3AABD5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "384453811",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter01_02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter01_02_003",
+              "@GUID": "{B7A71B19-BE6B-4A06-B8DC-08AFEA44B4D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "656577443",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter02_001",
+              "@GUID": "{3F924066-8470-4A88-8F4E-2779D7E8D281}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "656577440",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter02_002",
+              "@GUID": "{DFAB0E41-8703-4577-AB06-F9F45AAB7981}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "656577441",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Inter02_003",
+              "@GUID": "{A0C47B24-E994-47DC-AD3B-30822D3A6EF7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1470597952",
+              "@Name": "Play_VO_Character_Hakurei_System_Lobby_Login",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_Lobby_Login",
+              "@GUID": "{8DC617D2-2A5A-4CF1-98FB-2C0982E0DE29}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2225667544",
+              "@Name": "Play_VO_Character_Hakurei_System_PrePare_Stage",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_PrePare_Stage",
+              "@GUID": "{79F0749B-6F72-49CD-B73A-7F792F73FFE3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2157357965",
+              "@Name": "Play_VO_Character_Hakurei_System_PrePare_Team",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Hakurei_System\\Play_VO_Character_Hakurei_System_PrePare_Team",
+              "@GUID": "{D179CE8B-7A55-4D7F-A6C1-5BDCF601B752}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2774996393",
+              "@Name": "VO_Character_Hakurei_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_Change_01\\VO_Character_Hakurei_System_Character_Change_01",
+              "@GUID": "{6E25A15D-7EAC-43CE-8D59-5B604397A8E5}"
+            },
+            {
+              "@Id": "2774996394",
+              "@Name": "VO_Character_Hakurei_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_Change_02\\VO_Character_Hakurei_System_Character_Change_02",
+              "@GUID": "{9A39C06F-529E-4F6F-B6DB-27C6CE8A22F5}"
+            },
+            {
+              "@Id": "2774996395",
+              "@Name": "VO_Character_Hakurei_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_Change_03\\VO_Character_Hakurei_System_Character_Change_03",
+              "@GUID": "{B365370E-864B-47A3-BC23-E427BA9BD8B4}"
+            },
+            {
+              "@Id": "3524104958",
+              "@Name": "VO_Character_Hakurei_System_Character_CoreActive_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_CoreActive_001\\VO_Character_Hakurei_System_Character_CoreActive_001",
+              "@GUID": "{2DF79CA9-1792-4208-97B1-9BC82C3ECD2C}"
+            },
+            {
+              "@Id": "164337703",
+              "@Name": "VO_Character_Hakurei_System_Character_get_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_get_001\\VO_Character_Hakurei_System_Character_get_001",
+              "@GUID": "{0A9A499F-58C2-4946-A045-B17A37288115}"
+            },
+            {
+              "@Id": "2386280967",
+              "@Name": "VO_Character_Hakurei_System_Character_get_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_get_A\\VO_Character_Hakurei_System_Character_get_A",
+              "@GUID": "{92B9C546-B2BA-4A2E-9023-A296A9CC685A}"
+            },
+            {
+              "@Id": "2386280964",
+              "@Name": "VO_Character_Hakurei_System_Character_get_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_get_B\\VO_Character_Hakurei_System_Character_get_B",
+              "@GUID": "{78B90926-30A1-4DB7-9186-4DB27732D76C}"
+            },
+            {
+              "@Id": "429712777",
+              "@Name": "VO_Character_Hakurei_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_get_B_Post\\VO_Character_Hakurei_System_Character_get_B_Post",
+              "@GUID": "{CE63299D-2681-43FD-8B0C-410198F1023C}"
+            },
+            {
+              "@Id": "2873254766",
+              "@Name": "VO_Character_Hakurei_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_get_B_Pre\\VO_Character_Hakurei_System_Character_get_B_Pre",
+              "@GUID": "{0C60D58C-FBB8-4DFA-9319-D5004B49DE35}"
+            },
+            {
+              "@Id": "2143899855",
+              "@Name": "VO_Character_Hakurei_System_Character_RisingStar_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_RisingStar_001\\VO_Character_Hakurei_System_Character_RisingStar_001",
+              "@GUID": "{86A38854-2ECE-452D-9A5A-F5B3661A7BA0}"
+            },
+            {
+              "@Id": "1031585765",
+              "@Name": "VO_Character_Hakurei_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_Select_001\\VO_Character_Hakurei_System_Character_Select_001",
+              "@GUID": "{AD77A178-C409-426A-9B2A-F41D816356FD}"
+            },
+            {
+              "@Id": "3768556190",
+              "@Name": "VO_Character_Hakurei_System_Character_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_Team\\VO_Character_Hakurei_System_Character_Team",
+              "@GUID": "{FA898A02-9EEB-40D7-915D-9DFE16D30343}"
+            },
+            {
+              "@Id": "1026475043",
+              "@Name": "VO_Character_Hakurei_System_Character_UltimateUp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_UltimateUp_001\\VO_Character_Hakurei_System_Character_UltimateUp_001",
+              "@GUID": "{582C60B2-6B3D-4FB1-A834-6992852E5336}"
+            },
+            {
+              "@Id": "1272395436",
+              "@Name": "VO_Character_Hakurei_System_Character_Upgrade1_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_Upgrade1_001\\VO_Character_Hakurei_System_Character_Upgrade1_001",
+              "@GUID": "{C986D9F4-BEBC-4E46-B347-5042089E972C}"
+            },
+            {
+              "@Id": "2960976419",
+              "@Name": "VO_Character_Hakurei_System_Character_Upgrade_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Character_Upgrade_001\\VO_Character_Hakurei_System_Character_Upgrade_001",
+              "@GUID": "{B16BD38C-2D62-4B4B-A97D-6C731224D79D}"
+            },
+            {
+              "@Id": "3279880456",
+              "@Name": "VO_Character_Hakurei_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Gift_001\\VO_Character_Hakurei_System_Favor_Gift_001",
+              "@GUID": "{6C7BD4DB-1D98-4D3A-8F7A-52A983CD501D}"
+            },
+            {
+              "@Id": "3279880459",
+              "@Name": "VO_Character_Hakurei_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Gift_002\\VO_Character_Hakurei_System_Favor_Gift_002",
+              "@GUID": "{65A974FE-FE44-46AD-85DF-55D3FA0C0DD8}"
+            },
+            {
+              "@Id": "3279880458",
+              "@Name": "VO_Character_Hakurei_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Gift_003\\VO_Character_Hakurei_System_Favor_Gift_003",
+              "@GUID": "{22477AEC-F08F-4A01-8D4E-2687B6D72526}"
+            },
+            {
+              "@Id": "2314477638",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_011\\VO_Character_Hakurei_System_Favor_Greet_011",
+              "@GUID": "{B9A34783-D55C-402B-8B7C-F46912BC41A8}"
+            },
+            {
+              "@Id": "2314477637",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_012\\VO_Character_Hakurei_System_Favor_Greet_012",
+              "@GUID": "{3687C5F9-1E90-413D-8EB8-ED263D4EA91D}"
+            },
+            {
+              "@Id": "2314477636",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_013\\VO_Character_Hakurei_System_Favor_Greet_013",
+              "@GUID": "{99CE7B3F-FF37-446B-A7D1-D225F9B320F4}"
+            },
+            {
+              "@Id": "2331255355",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_021\\VO_Character_Hakurei_System_Favor_Greet_021",
+              "@GUID": "{5ACD9C31-1DC8-4DEC-9204-BF709867C56C}"
+            },
+            {
+              "@Id": "2331255352",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_022\\VO_Character_Hakurei_System_Favor_Greet_022",
+              "@GUID": "{E8E49228-77A7-455C-AB66-2A7C053498D5}"
+            },
+            {
+              "@Id": "2331255353",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_023\\VO_Character_Hakurei_System_Favor_Greet_023",
+              "@GUID": "{964346BD-FC7F-4DE2-9962-CDDA852B99E7}"
+            },
+            {
+              "@Id": "2348032940",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_031\\VO_Character_Hakurei_System_Favor_Greet_031",
+              "@GUID": "{05E83FDE-CDC7-4E52-A865-1E7EFB7C58DE}"
+            },
+            {
+              "@Id": "2348032943",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_032\\VO_Character_Hakurei_System_Favor_Greet_032",
+              "@GUID": "{C5280A34-742E-41FB-BA90-220DCF07C6AF}"
+            },
+            {
+              "@Id": "2348032942",
+              "@Name": "VO_Character_Hakurei_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Greet_033\\VO_Character_Hakurei_System_Favor_Greet_033",
+              "@GUID": "{9070FA67-93C2-46FD-936A-7399A3504D1C}"
+            },
+            {
+              "@Id": "1934749867",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_011\\VO_Character_Hakurei_System_Favor_Interact_011",
+              "@GUID": "{9ACB2FA9-8584-4B21-AAF8-930D254E4446}"
+            },
+            {
+              "@Id": "1934749864",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_012\\VO_Character_Hakurei_System_Favor_Interact_012",
+              "@GUID": "{D2009FA1-D4DE-4658-AB5C-806A5F2D2F4F}"
+            },
+            {
+              "@Id": "1934749865",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_013\\VO_Character_Hakurei_System_Favor_Interact_013",
+              "@GUID": "{1F8AE950-6ED0-4977-A964-08CA90D4133B}"
+            },
+            {
+              "@Id": "1917972278",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_021\\VO_Character_Hakurei_System_Favor_Interact_021",
+              "@GUID": "{373A4C70-905A-4C13-B255-FC9042587102}"
+            },
+            {
+              "@Id": "1917972277",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_022\\VO_Character_Hakurei_System_Favor_Interact_022",
+              "@GUID": "{FCA0987E-982F-4B93-BBBA-A150CB8E0E11}"
+            },
+            {
+              "@Id": "1917972276",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_023\\VO_Character_Hakurei_System_Favor_Interact_023",
+              "@GUID": "{A86FE399-A646-415C-9996-1D623D5034A5}"
+            },
+            {
+              "@Id": "1901194565",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_031\\VO_Character_Hakurei_System_Favor_Interact_031",
+              "@GUID": "{64DCC23C-4DFF-45C8-887D-839CD4B793AB}"
+            },
+            {
+              "@Id": "1901194566",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_032\\VO_Character_Hakurei_System_Favor_Interact_032",
+              "@GUID": "{45129B44-7F37-4A63-B603-8F32DBE871A5}"
+            },
+            {
+              "@Id": "1901194567",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_033\\VO_Character_Hakurei_System_Favor_Interact_033",
+              "@GUID": "{AC1E87B0-F0AF-492C-9BF0-1C7A53898125}"
+            },
+            {
+              "@Id": "2267097807",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_033_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_033_001\\VO_Character_Hakurei_System_Favor_Interact_033_001",
+              "@GUID": "{8C8A1465-DB02-4EE2-9F2D-F6AECB5C4B29}"
+            },
+            {
+              "@Id": "2267097804",
+              "@Name": "VO_Character_Hakurei_System_Favor_Interact_033_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_Interact_033_002\\VO_Character_Hakurei_System_Favor_Interact_033_002",
+              "@GUID": "{6C8F9167-497E-4FDC-951C-72476203FBFF}"
+            },
+            {
+              "@Id": "3504520340",
+              "@Name": "VO_Character_Hakurei_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Favor_RiderGift_001\\VO_Character_Hakurei_System_Favor_RiderGift_001",
+              "@GUID": "{F42FB3FF-E31D-41C2-B2C2-8E04163D7C0B}"
+            },
+            {
+              "@Id": "1073625077",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_End_001\\VO_Character_Hakurei_System_Lobby_Comp_End_001",
+              "@GUID": "{0557E964-30DA-4814-BC44-16E702603300}"
+            },
+            {
+              "@Id": "1073625078",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_End_002\\VO_Character_Hakurei_System_Lobby_Comp_End_002",
+              "@GUID": "{D98B4883-0505-420C-8514-E806F290A7EC}"
+            },
+            {
+              "@Id": "1073625079",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_End_003\\VO_Character_Hakurei_System_Lobby_Comp_End_003",
+              "@GUID": "{6CFD6467-AAEE-41EB-A824-41A844171466}"
+            },
+            {
+              "@Id": "3841899951",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_001\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_001",
+              "@GUID": "{77B2FFE8-5D7C-4372-AACA-3BB529FED049}"
+            },
+            {
+              "@Id": "3841899948",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_002\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_002",
+              "@GUID": "{4FE015E9-2A4F-4CBE-B173-72CC5123B3BA}"
+            },
+            {
+              "@Id": "3841899949",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_003\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_End_003",
+              "@GUID": "{32B4B9C9-CFB1-4E07-B6A8-0E4BBED5590A}"
+            },
+            {
+              "@Id": "3602488336",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_001\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_001",
+              "@GUID": "{6D44AE7F-9FE3-4582-9FCC-E24212DA6C2A}"
+            },
+            {
+              "@Id": "3602488339",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_002\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_002",
+              "@GUID": "{53F10DE2-22D7-4132-B78E-290E56BC5E37}"
+            },
+            {
+              "@Id": "3602488338",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_003\\VO_Character_Hakurei_System_Lobby_Comp_Inter01_Start_003",
+              "@GUID": "{295C09EE-3FA0-4C40-9EA9-4D1E8CF18EB5}"
+            },
+            {
+              "@Id": "3452992472",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_001\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_001",
+              "@GUID": "{5958689E-AF5E-442E-8F01-594003EFC680}"
+            },
+            {
+              "@Id": "3452992475",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_002\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_002",
+              "@GUID": "{91556B9C-E9F3-405E-9437-D7AF81D9E3E0}"
+            },
+            {
+              "@Id": "3452992474",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_003\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_End_003",
+              "@GUID": "{141638E5-97DD-4812-BEED-BE8CC5F736F1}"
+            },
+            {
+              "@Id": "3048384295",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_001\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_001",
+              "@GUID": "{AAC08E27-8978-46A0-AA05-893AA31C6BC9}"
+            },
+            {
+              "@Id": "3048384292",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_002\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_002",
+              "@GUID": "{63789041-181C-4F3A-84BA-CC618C36E377}"
+            },
+            {
+              "@Id": "3048384293",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_003\\VO_Character_Hakurei_System_Lobby_Comp_Inter02_Start_003",
+              "@GUID": "{41C7B206-4BA6-423A-9EB0-6E532EF94777}"
+            },
+            {
+              "@Id": "2613782381",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_001\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_001",
+              "@GUID": "{DF2A739C-5E23-4F1D-AC21-AB94750D427E}"
+            },
+            {
+              "@Id": "2613782382",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_002\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_002",
+              "@GUID": "{6F4599C2-D844-492E-A4D7-3C2E162DDF86}"
+            },
+            {
+              "@Id": "2613782383",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_003\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_End_003",
+              "@GUID": "{EB3945B0-0D45-4E58-9389-6E877EEEE012}"
+            },
+            {
+              "@Id": "4054542138",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_001\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_001",
+              "@GUID": "{48D4B404-0094-4290-AF9F-91362F328506}"
+            },
+            {
+              "@Id": "4054542137",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_002\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_002",
+              "@GUID": "{10CF5C08-4E48-4918-9BF4-2C103BE0E8DA}"
+            },
+            {
+              "@Id": "4054542136",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_003\\VO_Character_Hakurei_System_Lobby_Comp_Inter03_Start_003",
+              "@GUID": "{5337E280-135E-4A7A-9E7F-B9E217E29A7F}"
+            },
+            {
+              "@Id": "1212719890",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Start_001\\VO_Character_Hakurei_System_Lobby_Comp_Start_001",
+              "@GUID": "{3C616656-5A12-4514-B9E9-B82BADEF9994}"
+            },
+            {
+              "@Id": "1212719889",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Start_002\\VO_Character_Hakurei_System_Lobby_Comp_Start_002",
+              "@GUID": "{8C97AD04-43BD-4D80-8C13-7B5BFE42CC1E}"
+            },
+            {
+              "@Id": "1212719888",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Comp_Start_003\\VO_Character_Hakurei_System_Lobby_Comp_Start_003",
+              "@GUID": "{061373D3-0111-4AA1-BAE1-573DFEC6F184}"
+            },
+            {
+              "@Id": "2869070701",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter01_01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter01_01_001\\VO_Character_Hakurei_System_Lobby_Inter01_01_001",
+              "@GUID": "{C23A14B1-1FC6-4C42-8E4A-65EA83D95310}"
+            },
+            {
+              "@Id": "2869070702",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter01_01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter01_01_002\\VO_Character_Hakurei_System_Lobby_Inter01_01_002",
+              "@GUID": "{4F5FCCD2-7085-4113-965B-1EF9D80646ED}"
+            },
+            {
+              "@Id": "2869070703",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter01_01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter01_01_003\\VO_Character_Hakurei_System_Lobby_Inter01_01_003",
+              "@GUID": "{16C3EDA2-2344-4835-9C3F-88D2E848D13C}"
+            },
+            {
+              "@Id": "3293641690",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter01_02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter01_02_001\\VO_Character_Hakurei_System_Lobby_Inter01_02_001",
+              "@GUID": "{C0C546A1-EF16-4AE6-BB42-A5FCBE512EEF}"
+            },
+            {
+              "@Id": "3293641689",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter01_02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter01_02_002\\VO_Character_Hakurei_System_Lobby_Inter01_02_002",
+              "@GUID": "{55FD75C7-4DBA-4DE7-AAC3-11888490C8B2}"
+            },
+            {
+              "@Id": "3293641688",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter01_02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter01_02_003\\VO_Character_Hakurei_System_Lobby_Inter01_02_003",
+              "@GUID": "{0A766AC7-F354-4C0A-B042-C8D7E5269BA6}"
+            },
+            {
+              "@Id": "3652945846",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter02_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter02_001\\VO_Character_Hakurei_System_Lobby_Inter02_001",
+              "@GUID": "{E427C9C9-AAB2-49C4-8E14-1F0765FAB6F4}"
+            },
+            {
+              "@Id": "3652945845",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter02_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter02_002\\VO_Character_Hakurei_System_Lobby_Inter02_002",
+              "@GUID": "{5CBC862D-1357-4460-BBE4-990EFB83AB12}"
+            },
+            {
+              "@Id": "3652945844",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Inter02_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Inter02_003\\VO_Character_Hakurei_System_Lobby_Inter02_003",
+              "@GUID": "{F9FDA708-EFB6-4D76-9D5D-BFF59718CAE9}"
+            },
+            {
+              "@Id": "2944030537",
+              "@Name": "VO_Character_Hakurei_System_Lobby_Login",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_Lobby_Login\\VO_Character_Hakurei_System_Lobby_Login",
+              "@GUID": "{3FC699ED-BE92-4CCC-AE6D-9E764BFCA21C}"
+            },
+            {
+              "@Id": "915361905",
+              "@Name": "VO_Character_Hakurei_System_PrePare_Stage",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_PrePare_Stage\\VO_Character_Hakurei_System_PrePare_Stage",
+              "@GUID": "{10D31993-8368-410A-9C46-AC794E27782E}"
+            },
+            {
+              "@Id": "1972103730",
+              "@Name": "VO_Character_Hakurei_System_PrePare_Team",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System\\VO_Character_Hakurei_System_PrePare_Team\\VO_Character_Hakurei_System_PrePare_Team",
+              "@GUID": "{B96A32B4-4C86-45D5-821C-9254629063FB}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

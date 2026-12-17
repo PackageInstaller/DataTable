@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "364434682",
+        "@GUID": "{293F3D19-94DC-48A7-BB24-FA234971CB05}",
+        "@Language": "SFX",
+        "@Hash": "292182020",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\BNK_VO_Character_Lucinia_Mood",
+        "ShortName": "BNK_VO_Character_Lucinia_Mood",
+        "Path": "BNK_VO_Character_Lucinia_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2348483049",
+              "@Name": "Play_VO_Character_Lucinia_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_But",
+              "@GUID": "{84090AC4-DB7F-43F6-85EF-AC9ED9605B0F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2147151580",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Bye",
+              "@GUID": "{56A65A57-CC68-4189-BA65-DF1D217B622D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1854569184",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Comfort",
+              "@GUID": "{F7BFCC96-20F3-45EC-B7C0-BF0E83C3FAF4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2281622674",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Cuz",
+              "@GUID": "{A9CCA9C9-4190-4404-B5F6-4B7722E384D0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "143722607",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Echo",
+              "@GUID": "{772CD042-091C-4227-94F0-475807BD33B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1556933547",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Guess",
+              "@GUID": "{4EC0B8A0-1535-4DDA-8B0A-DB6857B0D5CF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3782766008",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Hello_A",
+              "@GUID": "{90328F24-2B3B-4A8C-BDEF-E6D91C15BFF0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3782766011",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Hello_B",
+              "@GUID": "{436C1AE3-D1EF-430C-834C-B852D51AE872}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2291344033",
+              "@Name": "Play_VO_Character_Lucinia_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_HowAbout",
+              "@GUID": "{9E834F33-0D40-44DA-8CA8-E21547D6E615}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "952468121",
+              "@Name": "Play_VO_Character_Lucinia_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_LookThis_A",
+              "@GUID": "{17873361-C2CE-4BCC-B461-E3A2AB73547C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "952468122",
+              "@Name": "Play_VO_Character_Lucinia_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_LookThis_B",
+              "@GUID": "{9577832B-9846-480F-9434-AD411846134A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "634956324",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Nani_A",
+              "@GUID": "{9079F88A-7691-4387-AA59-DDDF891EAD76}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "634956327",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Nani_B",
+              "@GUID": "{E7F1C0AE-DAD2-48CD-944F-D88BF97EC4AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3725827065",
+              "@Name": "Play_VO_Character_Lucinia_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_No",
+              "@GUID": "{1A945597-016B-451F-9EA4-1B6CC38F79BE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2447280268",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Now",
+              "@GUID": "{FF6D4645-D2BC-4BC3-A2DC-E19646C8B2CB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3742604610",
+              "@Name": "Play_VO_Character_Lucinia_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_OK",
+              "@GUID": "{F925DDDF-AD63-45A4-86C6-AD7695A80694}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2442583420",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Past_A",
+              "@GUID": "{E38A4E37-DCA2-4DCB-B428-C76FED4B5B42}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2442583423",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Past_B",
+              "@GUID": "{BA483BF7-3764-456D-B7C1-CD9CE6F27E9D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3675494066",
+              "@Name": "Play_VO_Character_Lucinia_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_So",
+              "@GUID": "{AAFE6C0A-2064-4B34-972C-5D1B56A1C213}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3846032866",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Soga",
+              "@GUID": "{CC18616C-9E58-452A-84DB-88F1A080F2C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1091471130",
+              "@Name": "Play_VO_Character_Lucinia_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_What",
+              "@GUID": "{5856153B-957C-4BA5-AAA2-F63DBBD5B693}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2612938109",
+              "@Name": "Play_VO_Character_Lucinia_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\Play_VO_Character_Lucinia_Mood_Yes",
+              "@GUID": "{071392FF-59D8-4C04-A16F-4CF19C4A83B1}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3319365476",
+              "@Name": "VO_Character_Lucinia_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_But\\VO_Character_Lucinia_Mood_But",
+              "@GUID": "{B351C6CF-9EF8-480C-8070-467F68D93F6A}"
+            },
+            {
+              "@Id": "3520696721",
+              "@Name": "VO_Character_Lucinia_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Bye\\VO_Character_Lucinia_Mood_Bye",
+              "@GUID": "{13238A87-0C37-4E0E-844B-D1BD439ACBC5}"
+            },
+            {
+              "@Id": "3191431297",
+              "@Name": "VO_Character_Lucinia_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Comfort\\VO_Character_Lucinia_Mood_Comfort",
+              "@GUID": "{A9EC1FA7-D205-4140-8F58-ED3E2B795805}"
+            },
+            {
+              "@Id": "3386328767",
+              "@Name": "VO_Character_Lucinia_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Cuz\\VO_Character_Lucinia_Mood_Cuz",
+              "@GUID": "{810424C6-9C6D-4E40-8516-5A4DF8D4014D}"
+            },
+            {
+              "@Id": "4110472716",
+              "@Name": "VO_Character_Lucinia_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Echo\\VO_Character_Lucinia_Mood_Echo",
+              "@GUID": "{1E708403-5914-48F7-9A92-AEA20223C6E3}"
+            },
+            {
+              "@Id": "1111434438",
+              "@Name": "VO_Character_Lucinia_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Guess\\VO_Character_Lucinia_Mood_Guess",
+              "@GUID": "{154EAFA8-9DFE-4E9F-A1E1-328B7D1CE96C}"
+            },
+            {
+              "@Id": "2576068829",
+              "@Name": "VO_Character_Lucinia_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Hello_A\\VO_Character_Lucinia_Mood_Hello_A",
+              "@GUID": "{C5379CEA-DCFB-4338-8D87-1D8FC14C8509}"
+            },
+            {
+              "@Id": "2576068830",
+              "@Name": "VO_Character_Lucinia_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Hello_B\\VO_Character_Lucinia_Mood_Hello_B",
+              "@GUID": "{1D637132-B936-43E5-B1CF-1013098F3B1E}"
+            },
+            {
+              "@Id": "2834429282",
+              "@Name": "VO_Character_Lucinia_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_HowAbout\\VO_Character_Lucinia_Mood_HowAbout",
+              "@GUID": "{5CF922A0-52E3-48CC-B07C-5C2EAE529E09}"
+            },
+            {
+              "@Id": "3750878834",
+              "@Name": "VO_Character_Lucinia_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_LookThis_A\\VO_Character_Lucinia_Mood_LookThis_A",
+              "@GUID": "{5F966740-77C6-45AE-BEA2-D7F01258F757}"
+            },
+            {
+              "@Id": "3750878833",
+              "@Name": "VO_Character_Lucinia_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_LookThis_B\\VO_Character_Lucinia_Mood_LookThis_B",
+              "@GUID": "{64F0B560-2CE2-4E55-9D77-08E82405D677}"
+            },
+            {
+              "@Id": "2571012227",
+              "@Name": "VO_Character_Lucinia_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Nani_A\\VO_Character_Lucinia_Mood_Nani_A",
+              "@GUID": "{6999547E-D6AB-403E-BD9C-E5F9D2FE9063}"
+            },
+            {
+              "@Id": "2571012224",
+              "@Name": "VO_Character_Lucinia_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Nani_B\\VO_Character_Lucinia_Mood_Nani_B",
+              "@GUID": "{311376CC-AED7-4C04-A235-1A1EB38CB057}"
+            },
+            {
+              "@Id": "1378891134",
+              "@Name": "VO_Character_Lucinia_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_No\\VO_Character_Lucinia_Mood_No",
+              "@GUID": "{15AB9CDA-5645-4223-9361-011908280C52}"
+            },
+            {
+              "@Id": "3756274989",
+              "@Name": "VO_Character_Lucinia_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Now\\VO_Character_Lucinia_Mood_Now",
+              "@GUID": "{162E1CA4-B879-461B-AF05-458F77DA79D4}"
+            },
+            {
+              "@Id": "1362113301",
+              "@Name": "VO_Character_Lucinia_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_OK\\VO_Character_Lucinia_Mood_OK",
+              "@GUID": "{81105D63-0995-4958-9108-72D6763A31BF}"
+            },
+            {
+              "@Id": "1670843879",
+              "@Name": "VO_Character_Lucinia_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Past_A\\VO_Character_Lucinia_Mood_Past_A",
+              "@GUID": "{712FDA36-97DB-4E58-9623-46E1F3D342A5}"
+            },
+            {
+              "@Id": "1670843876",
+              "@Name": "VO_Character_Lucinia_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Past_B\\VO_Character_Lucinia_Mood_Past_B",
+              "@GUID": "{4D425424-3B2C-41A8-A645-22030628136E}"
+            },
+            {
+              "@Id": "1563444749",
+              "@Name": "VO_Character_Lucinia_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_So\\VO_Character_Lucinia_Mood_So",
+              "@GUID": "{1D843166-351C-430D-913F-9ACB6342564E}"
+            },
+            {
+              "@Id": "1296583505",
+              "@Name": "VO_Character_Lucinia_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Soga\\VO_Character_Lucinia_Mood_Soga",
+              "@GUID": "{BE44C58F-BD92-4788-A0B7-7ED4BAA74A60}"
+            },
+            {
+              "@Id": "2843889301",
+              "@Name": "VO_Character_Lucinia_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_What\\VO_Character_Lucinia_Mood_What",
+              "@GUID": "{33DA716B-D4B0-45A0-8590-69A5500FFA3D}"
+            },
+            {
+              "@Id": "3591205840",
+              "@Name": "VO_Character_Lucinia_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood\\VO_Character_Lucinia_Mood_Yes\\VO_Character_Lucinia_Mood_Yes",
+              "@GUID": "{D2C822D8-A3A8-4AD1-B286-815EB27C2435}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1355168291",
+        "@GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
+        "@Language": "SFX",
+        "@Hash": "3540514085",
+        "ObjectPath": "Init",
+        "ShortName": "Init",
+        "Path": "Init.bnk",
+        "IncludedAuxBusses": {
+          "AuxBus": [
+            {
+              "@Id": "279889191",
+              "@Name": "VOX_Character_Battle_2nd_Reverb",
+              "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\VO\\Bus_VO\\Bus_VO_VOX\\VOX_Character\\VOX_Character_Battle\\VOX_Character_Battle_2nd_Reverb",
+              "@GUID": "{72A2B25B-DF65-493E-9107-E8E2501EF241}"
+            },
+            {
+              "@Id": "808513086",
+              "@Name": "SFX_Battle_Reverb",
+              "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\SFX_Battle_Reverb",
+              "@GUID": "{60744082-939E-4581-A271-09C6A25A11FF}"
+            },
+            {
+              "@Id": "1765038404",
+              "@Name": "AUX_EQ_Meter",
+              "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\VO\\Bus_VO\\Bus_VO_VOX\\VOX_Character\\AUX_EQ_Meter",
+              "@GUID": "{0F812CEE-43C3-41E7-BA76-8CA57DA190DC}"
+            },
+            {
+              "@Id": "2137427664",
+              "@Name": "Aux_Music_Reverb",
+              "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\Music\\Aux_Music_Reverb",
+              "@GUID": "{83DAED9E-D2B0-48E4-A5BF-75F039B3DD7B}"
+            },
+            {
+              "@Id": "2156622775",
+              "@Name": "VOX_Character_Battle_1st_Reverb",
+              "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\VO\\Bus_VO\\Bus_VO_VOX\\VOX_Character\\VOX_Character_Battle\\VOX_Character_Battle_1st_Reverb",
+              "@GUID": "{945B52CC-115A-478C-9FCE-5A3F91FE1AED}"
+            },
+            {
+              "@Id": "2517217545",
+              "@Name": "SFX_System_Reverb",
+              "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+              "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": [
+            {
+              "@Id": "94125971",
+              "@Name": "VOX_Character_Battle_1st_Parameters",
+              "@ObjectPath": "\\Game Parameters\\VO\\Battle\\VOX_Character_Battle_1st_Parameters",
+              "@GUID": "{23CDCB41-D4EE-4B71-A9E7-B63920815EB0}"
+            },
+            {
+              "@Id": "338118125",
+              "@Name": "VO_System_Dialogue_VoiceMeter",
+              "@ObjectPath": "\\Game Parameters\\VO\\System\\VO_System_Dialogue_VoiceMeter",
+              "@GUID": "{1E8C0F4F-EBC0-44E8-82AD-A0D978820014}"
+            },
+            {
+              "@Id": "362026397",
+              "@Name": "SFX_Battle_Hit",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Hit",
+              "@GUID": "{48B1886E-9399-4082-B224-24E6EC36CF16}"
+            },
+            {
+              "@Id": "438383367",
+              "@Name": "Music_Battle_SkillDrag",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_Battle_SkillDrag",
+              "@GUID": "{BD251F47-C3E8-4B9C-9D22-1AC9B0B3E0A8}"
+            },
+            {
+              "@Id": "624692462",
+              "@Name": "SFX_System_SideChainWithMus_VoiceMeter",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_System\\SFX_System_SideChainWithMus_VoiceMeter",
+              "@GUID": "{FE851A57-1881-4C61-A148-1E6C366F8DFF}"
+            },
+            {
+              "@Id": "787826128",
+              "@Name": "SFX_Battle_Enemy_Boss_UltraSkill",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Enemy_Boss_UltraSkill",
+              "@GUID": "{C79941F4-8E5D-4DC2-92CC-0C2198CF0401}"
+            },
+            {
+              "@Id": "1002426384",
+              "@Name": "Music_Battle_CutScene_Meter",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_Battle_CutScene_Meter",
+              "@GUID": "{EDE24E08-64F6-4331-AD7E-BBDBEBD2DCBB}"
+            },
+            {
+              "@Id": "1026888321",
+              "@Name": "SFX_Battle_Hit_Special",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Hit_Special",
+              "@GUID": "{89DADFEC-04AA-4F5C-8BC3-80571F5DC41C}"
+            },
+            {
+              "@Id": "1281805342",
+              "@Name": "SFX_Battle_Player_NormalSkill_Meter",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Player_NormalSkill_Meter",
+              "@GUID": "{8B1FD136-D81D-44BA-8F95-F548C3AE3066}"
+            },
+            {
+              "@Id": "1502562792",
+              "@Name": "SFX_Enemy_HeavyDucking",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Enemy_HeavyDucking",
+              "@GUID": "{FADB6A5E-F6EC-4C95-8CE4-C878E93F5948}"
+            },
+            {
+              "@Id": "1834519363",
+              "@Name": "VOX_Character_Battle_2nd_Parameters",
+              "@ObjectPath": "\\Game Parameters\\VO\\Battle\\VOX_Character_Battle_2nd_Parameters",
+              "@GUID": "{D7746AD0-A2AE-40F3-8F3E-DDBD274AD8D9}"
+            },
+            {
+              "@Id": "2125474087",
+              "@Name": "SFX_Battle_Player_UltraSkill_Meter",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Battle_Player_UltraSkill_Meter",
+              "@GUID": "{DE031C30-130F-4DAB-83FA-8382E2D931FE}"
+            },
+            {
+              "@Id": "2460741429",
+              "@Name": "Music_System_PlayList_Meter",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_System_PlayList_Meter",
+              "@GUID": "{D78DE1AA-76EA-47B2-91C9-05A029DA2461}"
+            },
+            {
+              "@Id": "2565740564",
+              "@Name": "Vol_All",
+              "@ObjectPath": "\\Game Parameters\\VolumeControl\\Vol_All",
+              "@GUID": "{F8017581-C280-4674-800B-553ACA1FD9FC}"
+            },
+            {
+              "@Id": "2714767868",
+              "@Name": "Vol_MUS",
+              "@ObjectPath": "\\Game Parameters\\VolumeControl\\Vol_MUS",
+              "@GUID": "{34F5B3F8-02F5-40AA-8962-4169D4DD5A4F}"
+            },
+            {
+              "@Id": "2798176270",
+              "@Name": "Vol_VO",
+              "@ObjectPath": "\\Game Parameters\\VolumeControl\\Vol_VO",
+              "@GUID": "{755498FD-291B-450A-ADA6-5AAF6B8D42AB}"
+            },
+            {
+              "@Id": "2849982940",
+              "@Name": "UI_OutputMeter",
+              "@ObjectPath": "\\Game Parameters\\UI\\UI_OutputMeter",
+              "@GUID": "{F75E9CDF-E588-475E-A3C6-8E578E82F94E}"
+            },
+            {
+              "@Id": "2920264916",
+              "@Name": "UI_Normal_OutputMeter",
+              "@ObjectPath": "\\Game Parameters\\UI\\UI_Normal_OutputMeter",
+              "@GUID": "{0EEBE2F5-9745-4618-A85F-5F1B94170DE6}"
+            },
+            {
+              "@Id": "2940881591",
+              "@Name": "Music_System_Sub_Meter_Ducking",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_System_Sub_Meter_Ducking",
+              "@GUID": "{BFE31C5C-33B4-41C4-B008-787923A1E532}"
+            },
+            {
+              "@Id": "3226223304",
+              "@Name": "Music_DLG_Dynamic_Loudness",
+              "@ObjectPath": "\\Game Parameters\\Music\\Music_DLG_Dynamic_Loudness",
+              "@GUID": "{5F63158D-6FB2-4882-BDDF-978F2C683715}"
+            },
+            {
+              "@Id": "3273357900",
+              "@Name": "Vol_SFX",
+              "@ObjectPath": "\\Game Parameters\\VolumeControl\\Vol_SFX",
+              "@GUID": "{73D2E052-A272-44B5-95FF-39B5D2CEBB22}"
+            },
+            {
+              "@Id": "3329167114",
+              "@Name": "VOX_Dynamic_EQ_Parameters",
+              "@ObjectPath": "\\Game Parameters\\VO\\Battle\\VOX_Dynamic_EQ_Parameters",
+              "@GUID": "{06354973-7AC2-454A-8A80-F14283485BC9}"
+            },
+            {
+              "@Id": "3516779525",
+              "@Name": "VO_Drama_Dilalogue",
+              "@ObjectPath": "\\Game Parameters\\Drama\\VO_Drama_Dilalogue",
+              "@GUID": "{90C817DE-B514-4D4C-9A11-9F28EAD671A3}"
+            },
+            {
+              "@Id": "3633192100",
+              "@Name": "VOX_Monster_Battle_1st_Parameters",
+              "@ObjectPath": "\\Game Parameters\\VO\\Battle\\VOX_Monster_Battle_1st_Parameters",
+              "@GUID": "{C17F9C55-340C-4533-8923-65CA464D6ADE}"
+            },
+            {
+              "@Id": "3740117846",
+              "@Name": "SFX_Enemy_ATK_Meter",
+              "@ObjectPath": "\\Game Parameters\\SFX\\SFX_Enemy_ATK_Meter",
+              "@GUID": "{B1CE3326-C99D-4D2D-B0A3-EDFDD4E6CD79}"
+            },
+            {
+              "@Id": "3870032944",
+              "@Name": "VOX_System_Lobby_Comp_Interact_VoiceMeter",
+              "@ObjectPath": "\\Game Parameters\\VO\\System\\VOX_System_Lobby_Comp_Interact_VoiceMeter",
+              "@GUID": "{F7DA307F-3A1F-4BBA-AA97-40063A18F2F5}"
+            }
+          ]
+        },
+        "StateGroups": {
+          "StateGroup": [
+            {
+              "@Id": "3650116449",
+              "@Name": "StateGroup_Battle_Level_Band",
+              "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band",
+              "@GUID": "{6B233AF6-99EF-41E1-B66B-503D168DB6B2}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\None",
+                    "@GUID": "{465AF4AC-0E9E-4FE4-9C2B-05A145188907}"
+                  },
+                  {
+                    "@Id": "3963662265",
+                    "@Name": "State_Battle_Level_Band_M1_1",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_1",
+                    "@GUID": "{08881656-DAF7-460F-B8C8-BCF7ADE88EC2}"
+                  },
+                  {
+                    "@Id": "3963662266",
+                    "@Name": "State_Battle_Level_Band_M1_2",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_2",
+                    "@GUID": "{29911B06-2BFB-409E-B3A8-49334B40880A}"
+                  },
+                  {
+                    "@Id": "3963662267",
+                    "@Name": "State_Battle_Level_Band_M1_3",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_3",
+                    "@GUID": "{A9504D39-44F6-4286-AF12-6022F4C6B6A4}"
+                  },
+                  {
+                    "@Id": "3963662268",
+                    "@Name": "State_Battle_Level_Band_M1_4",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_4",
+                    "@GUID": "{7A229484-3C93-4D8E-A772-80D221AFC038}"
+                  },
+                  {
+                    "@Id": "3963662269",
+                    "@Name": "State_Battle_Level_Band_M1_5",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_5",
+                    "@GUID": "{2D2E30EF-3E01-4B26-A223-D0E11BF02C7C}"
+                  },
+                  {
+                    "@Id": "3963662270",
+                    "@Name": "State_Battle_Level_Band_M1_6",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_6",
+                    "@GUID": "{27ED3772-919D-4A19-BBDC-80499B78D318}"
+                  },
+                  {
+                    "@Id": "3963662271",
+                    "@Name": "State_Battle_Level_Band_M1_7",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_7",
+                    "@GUID": "{88E9561C-02CA-4F8F-AE34-D2E5DFCF6AAE}"
+                  },
+                  {
+                    "@Id": "3963662256",
+                    "@Name": "State_Battle_Level_Band_M1_8",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_8",
+                    "@GUID": "{76C9577F-F8B1-4C1F-B577-7A9D0208DD11}"
+                  },
+                  {
+                    "@Id": "3963662257",
+                    "@Name": "State_Battle_Level_Band_M1_9",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_9",
+                    "@GUID": "{99E7BE9C-3CF7-4A4B-9C9D-BD932A4F955A}"
+                  },
+                  {
+                    "@Id": "2731843595",
+                    "@Name": "State_Battle_Level_Band_M1_10",
+                    "@ObjectPath": "\\States\\Battle\\State_Battle_Level\\StateGroup_Battle_Level_Band\\State_Battle_Level_Band_M1_10",
+                    "@GUID": "{D2A86D20-49EC-433F-94F5-472E3060A0A0}"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3785094575",
+              "@Name": "Mus_System_Lobby",
+              "@ObjectPath": "\\States\\Music\\Music_System\\Mus_System_Lobby",
+              "@GUID": "{7442D519-138F-4450-A565-B8C860910A07}",
+              "States": {
+                "State": [
+                  {
+                    "@Id": "748895195",
+                    "@Name": "None",
+                    "@ObjectPath": "\\States\\Music\\Music_System\\Mus_System_Lobby\\None",
+                    "@GUID": "{68617FAC-3C3A-408D-8AB4-CECE20AEF5F3}"
+                  },
+                  {
+                    "@Id": "2778717528",
+                    "@Name": "Mus_System_Lobby_Secondary",
+                    "@ObjectPath": "\\States\\Music\\Music_System\\Mus_System_Lobby\\Mus_System_Lobby_Secondary",
+                    "@GUID": "{7C766AF3-0BD2-40D3-852B-FA32FD3A5F7B}"
+                  },
+                  {
+                    "@Id": "3232579209",
+                    "@Name": "Mus_System_Lobby_Default",
+                    "@ObjectPath": "\\States\\Music\\Music_System\\Mus_System_Lobby\\Mus_System_Lobby_Default",
+                    "@GUID": "{F104134B-240F-45CC-A67C-882FF8F5C739}"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

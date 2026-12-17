@@ -1,0 +1,190 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "229889054",
+        "@GUID": "{E983451A-687C-426A-907C-595A58E1085D}",
+        "@Language": "SFX",
+        "@Hash": "3456785613",
+        "ObjectPath": "\\SoundBanks\\Music\\Mus_DLG\\Mus_DLG_Global",
+        "ShortName": "Mus_DLG_Global",
+        "Path": "Mus_DLG_Global.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3275007592",
+              "@Name": "Mute_Mus_DLG",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Mute_Mus_DLG",
+              "@GUID": "{CFCFC448-A2C2-4485-9276-A8EC1309D525}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1705698153",
+              "@Name": "Mute_Mus_DLG_Loop",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Mute_Mus_DLG_Loop",
+              "@GUID": "{ED4AEF67-C74F-40C2-95C3-D2495A143D68}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1018970514",
+              "@Name": "Set_GP_DLG_Dynamic_Louness_00",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Louness_00",
+              "@GUID": "{B4B95960-FF8B-43E2-AA43-BC4983329305}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "878543087",
+              "@Name": "Set_GP_DLG_Dynamic_Louness_100",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Louness_100",
+              "@GUID": "{133EF9C1-C5BA-4602-81DC-81CB26E5EB53}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "861765500",
+              "@Name": "Set_GP_DLG_Dynamic_Louness_110",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Louness_110",
+              "@GUID": "{F99BA44B-0D25-4203-B87C-6AAD7B66379A}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "912098352",
+              "@Name": "Set_GP_DLG_Dynamic_Louness_125",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Louness_125",
+              "@GUID": "{BE9B9C37-E97B-4514-9969-33CE5A075DF1}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "985415241",
+              "@Name": "Set_GP_DLG_Dynamic_Louness_25",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Louness_25",
+              "@GUID": "{386F036B-9F12-4D13-8A68-19C660461AE8}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "968637657",
+              "@Name": "Set_GP_DLG_Dynamic_Louness_50",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Louness_50",
+              "@GUID": "{F38D0ACC-472A-4211-BE4C-D615976A6324}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1153191434",
+              "@Name": "Set_GP_DLG_Dynamic_Louness_80",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Louness_80",
+              "@GUID": "{10B0C30F-08FD-4FD0-B25C-21E5E7C7DF09}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2183340251",
+              "@Name": "Set_GP_DLG_Dynamic_Rhythm_0",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Rhythm_0",
+              "@GUID": "{D410D987-B181-433B-8347-8284AC8BD2B1}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2183340250",
+              "@Name": "Set_GP_DLG_Dynamic_Rhythm_1",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Rhythm_1",
+              "@GUID": "{0D9D371F-47BC-4C3B-9088-336E70AF9259}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2183340249",
+              "@Name": "Set_GP_DLG_Dynamic_Rhythm_2",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Rhythm_2",
+              "@GUID": "{0E35856B-31BF-40AB-B651-335981998A0A}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "2183340248",
+              "@Name": "Set_GP_DLG_Dynamic_Rhythm_3",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Set_GP_DLG_Dynamic_Rhythm_3",
+              "@GUID": "{D737F6E9-7C64-4448-9506-4DF3AADC61AC}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "3548916207",
+              "@Name": "Stop_Mus_DLG",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Stop_Mus_DLG",
+              "@GUID": "{F51DEA71-89B4-49E4-8EE6-01B72B9ABF2C}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "4114292709",
+              "@Name": "Unmute_Mus_DLG",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Unmute_Mus_DLG",
+              "@GUID": "{FEBD7BDC-3B88-41DA-8005-22C5E9558495}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "4031374954",
+              "@Name": "Unmute_Mus_DLG_Loop",
+              "@ObjectPath": "\\Events\\Music\\Music_DLG\\Music_DLG_Global\\Unmute_Mus_DLG_Loop",
+              "@GUID": "{F71800CE-39BF-4867-A24E-F681ACAB62A9}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        }
+      }
+    }
+  }
+}

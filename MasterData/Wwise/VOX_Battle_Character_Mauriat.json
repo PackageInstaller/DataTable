@@ -1,0 +1,1054 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "2096715383",
+        "@GUID": "{CCA1E921-8860-4E7B-BFED-D2E5669DB787}",
+        "@Language": "Japanese",
+        "@Hash": "2787517876",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Mauriat",
+        "ShortName": "VOX_Battle_Character_Mauriat",
+        "Path": "Japanese\\VOX_Battle_Character_Mauriat.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2089693848",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Birth",
+              "@GUID": "{447F330A-012F-4F78-8538-BCE91F38B0F4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.2975",
+              "@DurationMax": "5.235104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "346620865",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "494971128",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1533384716",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Birth_001",
+              "@GUID": "{3AC4436D-D2FA-4B6A-A0D4-5A23D817A498}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.7975",
+              "@DurationMax": "2.7975",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "494971128",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1533384719",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Birth_002",
+              "@GUID": "{23DDE6F6-05B2-40A5-BC83-07478865E4DF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.735104",
+              "@DurationMax": "3.735104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "346620865",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2345600658",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\CP\\Play_VOX_Battle_Character_Moliere_Birth_CP_001",
+              "@GUID": "{6C023B37-6F68-4E90-8284-F608C8E2D6E0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.036708",
+              "@DurationMax": "5.036708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1034766839",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3012123649",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\CP\\Play_VOX_Battle_Character_Moliere_Birth_Member_CP_001",
+              "@GUID": "{777C5B8D-76BA-4441-8FBA-81E6D86E1D57}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.618",
+              "@DurationMax": "2.618",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "858010483",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2752849463",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\CP\\Play_VOX_Battle_Character_Moliere_Chat_CP_001",
+              "@GUID": "{409C9561-D94E-4798-B695-4023D894D299}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.715917",
+              "@DurationMax": "9.715917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "357177234",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4282452957",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Death",
+              "@GUID": "{F77B9E06-FAFC-4F7A-A5A5-C4E573104C97}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.699104",
+              "@DurationMax": "3.07475",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "99010727",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "994528137",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1387718361",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Death_001",
+              "@GUID": "{73E72112-94BA-4073-943D-83A9D469A25E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.07475",
+              "@DurationMax": "3.07475",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "99010727",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1387718362",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Death_002",
+              "@GUID": "{79F8D8E5-8268-48DD-BA0C-816EE031D280}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.699104",
+              "@DurationMax": "2.699104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "994528137",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1692328754",
+              "@Name": "Play_VOX_Battle_Character_Moliere_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_FinallyKill",
+              "@GUID": "{3FD125C8-A9BC-401E-B3F6-39556A2B9714}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.3725",
+              "@DurationMax": "1.3725",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "554895057",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3518691058",
+              "@Name": "Play_VOX_Battle_Character_Moliere_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_FinallyKill_001",
+              "@GUID": "{637A0536-78C1-4B7E-9B20-3A016BE0AB88}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.3725",
+              "@DurationMax": "1.3725",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "554895057",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2776677022",
+              "@Name": "Play_VOX_Battle_Character_Moliere_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_FullAttack",
+              "@GUID": "{35885576-FCB5-4633-8E31-7C74783BE3B3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.692688",
+              "@DurationMax": "4.010958",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "397982153",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "638777340",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "935263517",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2666170790",
+              "@Name": "Play_VOX_Battle_Character_Moliere_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_FullAttack_001",
+              "@GUID": "{F1E9D52F-E333-4BF6-9A74-4D2C4E4A2F0B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.010958",
+              "@DurationMax": "4.010958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "638777340",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2666170789",
+              "@Name": "Play_VOX_Battle_Character_Moliere_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_FullAttack_002",
+              "@GUID": "{03339E3D-9EDF-42EE-AFCF-51F8D1EA4177}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.692688",
+              "@DurationMax": "2.692688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "935263517",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2666170788",
+              "@Name": "Play_VOX_Battle_Character_Moliere_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_FullAttack_003",
+              "@GUID": "{0F26863B-252A-424F-8D0F-3E4327D89606}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.344",
+              "@DurationMax": "3.344",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "397982153",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2741639456",
+              "@Name": "Play_VOX_Battle_Character_Moliere_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\CP\\Play_VOX_Battle_Character_Moliere_FullAttack_CP_001",
+              "@GUID": "{734146FD-7DDF-4E82-B74F-75B7B603BA9E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.905896",
+              "@DurationMax": "2.905896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "42950997",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2741639459",
+              "@Name": "Play_VOX_Battle_Character_Moliere_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\CP\\Play_VOX_Battle_Character_Moliere_FullAttack_CP_002",
+              "@GUID": "{6E1241BF-3E20-4906-A69A-9F4833A66B4B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.958271",
+              "@DurationMax": "7.958271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "151458651",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2865546990",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Hint_001",
+              "@GUID": "{C85C67DE-0BF4-4B68-8C7B-578A337061B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.997813",
+              "@DurationMax": "3.997813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "16789625",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "742297534",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Hurt",
+              "@GUID": "{72D796FA-ED19-4BAA-8557-D5CC97612229}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.119896",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "135062459",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "289592859",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "803020939",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "722912774",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Hurt_001",
+              "@GUID": "{0AACB07E-2DB8-44F0-881D-9B49F3EC2113}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.811063",
+              "@DurationMax": "0.811063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "135062459",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "722912773",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Hurt_002",
+              "@GUID": "{08FBA414-2391-413A-84A0-274F8EDBB4F9}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.119896",
+              "@DurationMax": "1.119896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "803020939",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "722912772",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Hurt_003",
+              "@GUID": "{6CB1D6ED-0A78-48D8-82F2-C63E73F71EAD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.928958",
+              "@DurationMax": "0.928958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "289592859",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "620438240",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Injury",
+              "@GUID": "{50C79A5B-1518-4A7C-85B6-1E377829AA08}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "3.277937",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "278832017",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "403870938",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "674707908",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Injury_001",
+              "@GUID": "{C0BFCBD5-DF93-434A-895A-90D295DCFF99}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.026854",
+              "@DurationMax": "3.026854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "403870938",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "674707911",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Injury_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Injury_002",
+              "@GUID": "{10671086-C708-4D1E-98C9-51665AFB59AF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.277937",
+              "@DurationMax": "3.277937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "278832017",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3710572746",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\CP\\Play_VOX_Battle_Character_Moliere_Injury_CP_001",
+              "@GUID": "{638666BE-055A-4E9E-B7FF-1F6D9E84D02B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.288938",
+              "@DurationMax": "2.288938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "235609356",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2098726500",
+              "@Name": "Play_VOX_Battle_Character_Moliere_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_NormalKill",
+              "@GUID": "{497D752D-B450-4C5A-8580-733A54363E58}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.3725",
+              "@DurationMax": "2.709375",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "554895057",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "633007386",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "745393184",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2155070752",
+              "@Name": "Play_VOX_Battle_Character_Moliere_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_NormalKill_001",
+              "@GUID": "{396AC39F-FAC5-41BF-9AE1-78C92EF17C02}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.3725",
+              "@DurationMax": "1.3725",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "554895057",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2155070755",
+              "@Name": "Play_VOX_Battle_Character_Moliere_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_NormalKill_002",
+              "@GUID": "{33283C45-8FAC-4207-B3F6-9CA116E8B2B2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.709375",
+              "@DurationMax": "2.709375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "745393184",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2155070754",
+              "@Name": "Play_VOX_Battle_Character_Moliere_NormalKill_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_NormalKill_003",
+              "@GUID": "{D64B3266-0372-4A61-A26D-4B00A0EA4F97}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.825021",
+              "@DurationMax": "1.825021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "633007386",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_NormalKill_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4093083102",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Reload",
+              "@GUID": "{93A22DD8-AD83-4097-9308-37E19F0C7497}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "5.999938",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "565980746",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "723306761",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "713071462",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Reload_001",
+              "@GUID": "{97BBC152-33CF-4AEB-B75B-ADD51987A71C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.999938",
+              "@DurationMax": "5.999938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "565980746",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "713071461",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Reload_002",
+              "@GUID": "{64315F2B-857E-44BF-A90A-925937969AE8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.894542",
+              "@DurationMax": "5.894542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "723306761",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "134966921",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Skill_Long",
+              "@GUID": "{38A04316-4D38-444E-BCC4-010B64793DD4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.199979",
+              "@DurationMax": "3.199979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "864080874",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2826117293",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Skill_Long_001",
+              "@GUID": "{66085BD2-8263-472B-B1C1-A51C7C77AC11}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.199979",
+              "@DurationMax": "3.199979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "864080874",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3801828255",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Skill_Short",
+              "@GUID": "{1F3D1F7E-69B7-401D-AB5E-90EC648F3D9D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.020229",
+              "@DurationMax": "1.020229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "873588896",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3829175351",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Skill_Short_001",
+              "@GUID": "{E4814621-54A9-4652-8A49-701442DAA60E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.020229",
+              "@DurationMax": "1.020229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "873588896",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3132923682",
+              "@Name": "Play_VOX_Battle_Character_Moliere_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_SpecialAttack",
+              "@GUID": "{6F9197CD-5795-445F-8C14-0D9BDBE25272}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.434708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "933957704",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_SpecialAttack_001_1.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_SpecialAttack_001_1_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1618701218",
+              "@Name": "Play_VOX_Battle_Character_Moliere_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_SpecialAttack_001",
+              "@GUID": "{FA06466B-40CC-4267-8C58-924FB858216C}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.434708",
+              "@DurationMax": "2.434708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "933957704",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_SpecialAttack_001_1.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_SpecialAttack_001_1_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2049553",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Switch",
+              "@GUID": "{B51F3F6B-F925-45CC-97D0-C3E9ABC1F901}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.620729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1009811081",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3393196837",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Switch_001",
+              "@GUID": "{54C37204-28E2-436A-A400-1C4126FF499F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.620729",
+              "@DurationMax": "1.620729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1009811081",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2019434417",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\CP\\Play_VOX_Battle_Character_Moliere_Switch_CP_001",
+              "@GUID": "{9C575709-8A97-4EC3-9F3B-AC35281D613C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.787292",
+              "@DurationMax": "1.787292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1054611140",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2019434418",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\CP\\Play_VOX_Battle_Character_Moliere_Switch_CP_002",
+              "@GUID": "{3FE1274A-C8D8-45CC-BF75-5E102FBA3A09}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.223333",
+              "@DurationMax": "3.223333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "585783547",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3440019377",
+              "@Name": "Play_VOX_Battle_Character_Moliere_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_UltraSkill_Long",
+              "@GUID": "{A9CECBE3-CAC7-44F0-B417-F48D3FFE2CFC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.120292",
+              "@DurationMax": "6.120292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "376461553",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3309387397",
+              "@Name": "Play_VOX_Battle_Character_Moliere_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_UltraSkill_Long_001",
+              "@GUID": "{9AFED572-C129-4074-8201-F0751366F2E2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.120292",
+              "@DurationMax": "6.120292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "376461553",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2762643111",
+              "@Name": "Play_VOX_Battle_Character_Moliere_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_UltraSkill_Short",
+              "@GUID": "{8828E65E-9031-4D73-869F-90C6D525B679}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.151417",
+              "@DurationMax": "1.151417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "162761973",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2664565103",
+              "@Name": "Play_VOX_Battle_Character_Moliere_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_UltraSkill_Short_001",
+              "@GUID": "{7AD55EBB-2394-4890-9535-136A088B7F9E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.151417",
+              "@DurationMax": "1.151417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "162761973",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1343868534",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_Battle_Character_Moliere_Wave",
+              "@GUID": "{E3A53220-5ACD-48AB-BBC6-EF57A6A7C156}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.872",
+              "@DurationMax": "4.496917",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "660799684",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "703939003",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1038681153",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1615717358",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Wave_001",
+              "@GUID": "{70AE94B6-65DD-49FB-9F1E-2584751BAE4C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.496917",
+              "@DurationMax": "3.496917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1038681153",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1615717357",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Wave_002",
+              "@GUID": "{AEE9F2AC-9E81-42DE-B17E-79A9BB6EB0A7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.872",
+              "@DurationMax": "2.872",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "703939003",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1615717356",
+              "@Name": "Play_VOX_Battle_Character_Moliere_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_Battle_Character_Moliere_Wave_003",
+              "@GUID": "{A8A3F408-C8A5-43AF-AE79-8F16028D20D7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.116313",
+              "@DurationMax": "3.116313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "660799684",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_Battle_Character_Moliere_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2976630220",
+              "@Name": "Play_VOX_System_Character_Win_Moliere",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\Old\\Play_VOX_System_Character_Win_Moliere",
+              "@GUID": "{5C233527-DD9F-43FA-BF37-185404DD4056}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.2225",
+              "@DurationMax": "5.933042",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "117063801",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_System_Character_Win_Moliere_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_System_Character_Win_Moliere_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "626226826",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_System_Character_Win_Moliere_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_System_Character_Win_Moliere_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1025829432",
+              "@Name": "Play_VOX_System_Character_Win_Moliere_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_System_Character_Win_Moliere_001",
+              "@GUID": "{DC1EED5A-66A8-4A97-BC14-2AAB7A8E48AA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.2225",
+              "@DurationMax": "4.2225",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "117063801",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_System_Character_Win_Moliere_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_System_Character_Win_Moliere_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1025829435",
+              "@Name": "Play_VOX_System_Character_Win_Moliere_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Moliere\\Moliere\\New\\Play_VOX_System_Character_Win_Moliere_002",
+              "@GUID": "{4221AA17-0907-4D6F-8B5C-6B59815D515E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.933042",
+              "@DurationMax": "5.933042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "626226826",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Moliere\\VOX_System_Character_Win_Moliere_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Moliere\\VOX_System_Character_Win_Moliere_002_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

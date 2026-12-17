@@ -1,0 +1,1100 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3756486874",
+        "@GUID": "{62A05C66-5E42-4029-A6B7-F4EBA2B2FD06}",
+        "@Language": "SFX",
+        "@Hash": "4075790858",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\BNK_VO_Character_Giselle_System",
+        "ShortName": "BNK_VO_Character_Giselle_System",
+        "Path": "BNK_VO_Character_Giselle_System.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2245685108",
+              "@Name": "Play_VO_Character_Giselle_System_Character_Change_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_Change_001",
+              "@GUID": "{49BCCFD9-16BF-485E-ACAB-AFB92177449E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2245685111",
+              "@Name": "Play_VO_Character_Giselle_System_Character_Change_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_Change_002",
+              "@GUID": "{81993017-5FCD-4417-81FB-0B9678A0BF51}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2245685110",
+              "@Name": "Play_VO_Character_Giselle_System_Character_Change_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_Change_003",
+              "@GUID": "{646236B3-D9A0-4DA1-AA78-B715A5E7E44C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "668709574",
+              "@Name": "Play_VO_Character_Giselle_System_Character_Change_01",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_Change_01",
+              "@GUID": "{43633C32-C11F-4DC4-A8E0-2A34ABE69695}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "668709573",
+              "@Name": "Play_VO_Character_Giselle_System_Character_Change_02",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_Change_02",
+              "@GUID": "{545656E4-6D92-41DB-BB0A-28C1B2A962EB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "668709572",
+              "@Name": "Play_VO_Character_Giselle_System_Character_Change_03",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_Change_03",
+              "@GUID": "{341D888E-1BB2-4EFE-BFCD-625D9D8F4FE9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3349653820",
+              "@Name": "Play_VO_Character_Giselle_System_Character_get_B_Post",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_get_B_Post",
+              "@GUID": "{89572387-010D-4A57-80B4-8845BF22FF80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2254090329",
+              "@Name": "Play_VO_Character_Giselle_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_get_B_Pre",
+              "@GUID": "{D98DA8B3-794D-4D0B-8866-1960BFAA982F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1920694036",
+              "@Name": "Play_VO_Character_Giselle_System_Character_Select_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Character_Select_001",
+              "@GUID": "{C2803121-3ED7-4136-AA75-7D58176D63F1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4094826183",
+              "@Name": "Play_VO_Character_Giselle_System_Comp_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Comp_Inter01_001",
+              "@GUID": "{F1AA37D1-F569-498E-96B0-A7411D0B43D3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4094826180",
+              "@Name": "Play_VO_Character_Giselle_System_Comp_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Comp_Inter01_002",
+              "@GUID": "{EDD7B00E-DBB6-4E81-9258-A0CC040A5C32}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4094826181",
+              "@Name": "Play_VO_Character_Giselle_System_Comp_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Comp_Inter01_003",
+              "@GUID": "{838CA9B5-37A8-442B-8881-5D670EFF0D14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2113065303",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_CharacterBirthday",
+              "@GUID": "{1D0FA359-194D-4E8C-A815-F2D4C29CF633}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3863994997",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Gift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Gift_001",
+              "@GUID": "{E1E86CAA-280C-4473-9918-16D2AA468B49}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3863994998",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Gift_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Gift_002",
+              "@GUID": "{4FAF9E7C-4E39-4768-A1E5-77F8DF9418F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3863994999",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Gift_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Gift_003",
+              "@GUID": "{7B14DF49-C75C-42D2-8D8D-9E98B2B244F7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3835613193",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_011",
+              "@GUID": "{EBF65D5D-B58C-4989-A7E9-B263EBD6ECA1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3835613194",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_012",
+              "@GUID": "{6B23B32C-248E-4249-9366-37030B0EBE9D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3835613195",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_013",
+              "@GUID": "{F5076A9D-F4C1-4510-A7A6-5029A739DE80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3885946048",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_021",
+              "@GUID": "{94DB5951-D1AE-48E4-806B-10950347EF62}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3885946051",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_022",
+              "@GUID": "{73F2C2D7-9FBD-4FA9-B8C1-C69C21C3CF10}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3885946050",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_023",
+              "@GUID": "{D6BC5FC4-21D8-47B3-8B24-317B68B8C6FD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3869168495",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_031",
+              "@GUID": "{66BBF89F-7DF9-43D7-99F9-DC8CE6877D90}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3869168492",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_032",
+              "@GUID": "{83501A19-C5A3-43B8-A790-06F80D45FE40}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3869168493",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Greet_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Greet_033",
+              "@GUID": "{EC272ED6-73F6-48BD-9258-0CE5AD886DF6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1434703198",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_011",
+              "@GUID": "{21DF0949-A4A3-4DAC-936F-A2AA5F68056A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1434703197",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_012",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_012",
+              "@GUID": "{B0F455FF-2F02-42BD-8DF7-5E000097CD9B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1434703196",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_013",
+              "@GUID": "{21DBC77F-BC21-4017-8B05-2F88278B4586}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1451480883",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_021",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_021",
+              "@GUID": "{E00411C8-047E-4C8F-89CB-C3339BBF60F2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1451480880",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_022",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_022",
+              "@GUID": "{4EBBAFF0-E9A2-4661-B222-D82D3E3C872F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1451480881",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_023",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_023",
+              "@GUID": "{B2560DC0-8EE0-4DA9-8D4A-C210EE1C5457}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1468258468",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_031",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_031",
+              "@GUID": "{04EEA5DB-938D-4A6F-ABB7-C1C835F00FDB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1468258471",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_032",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_032",
+              "@GUID": "{818CD3D8-D950-4EFA-8FF4-95F9000116AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1468258470",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_Interact_033",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_Interact_033",
+              "@GUID": "{303084AC-186A-4926-9EF9-A5AE1016682C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3656082031",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_PlayerBirthday",
+              "@GUID": "{C3BDA181-FB3A-475A-B846-1806E273149F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1890390111",
+              "@Name": "Play_VO_Character_Giselle_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Favor_RiderGift_001",
+              "@GUID": "{5B36B6B3-7F72-41E1-8B5F-17C3966D2150}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "914118602",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR",
+              "@GUID": "{D7022BED-2EC0-47A3-B404-E17BE91DF05F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2674108628",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{3024E557-F40B-4F10-9FEC-3FDB66267056}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2674108631",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{461A2570-88AB-4C53-BD2F-8201C49FC4AF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2674108630",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{1DD77A5F-7C88-4C5F-9E80-9DBA19E6534B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3685413393",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{B29D3AD9-02F7-4D72-AB6A-B3A0A9788BC6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3685413394",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{C542D24C-A7DC-4A83-A144-DC8BD93CA481}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3685413395",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{632309A5-1957-43A0-B39E-35E854CA6DF3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1128836715",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Return_001",
+              "@GUID": "{AE84F050-F5A9-426E-A7AC-0F1A853DF2D7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1128836712",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Return_002",
+              "@GUID": "{38242B2A-AB64-4433-A54A-2DA71AFD6D00}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1128836713",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_ASMR_Return_003",
+              "@GUID": "{8EB4C62F-69FB-4811-B677-3F4901BC4C35}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1444746888",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_End_001",
+              "@GUID": "{7677D60C-593B-4D71-86C2-D4795095B279}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1444746891",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_End_002",
+              "@GUID": "{86059CF2-9EE6-47E0-B1AB-ACA49D39FE97}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1444746890",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_End_003",
+              "@GUID": "{2EE34E6F-3FA0-44B0-9C4E-B5DA9F5E01F9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "631053269",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_001",
+              "@GUID": "{87885426-007F-4764-8147-6523C64D034C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "631053270",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_002",
+              "@GUID": "{EEA7BC47-AA95-4267-9F2E-E5BD559893C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3255978914",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_End_001",
+              "@GUID": "{8F5B53DA-E054-4AAA-AF06-C912197B95D5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3255978913",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_End_002",
+              "@GUID": "{C4E12136-BCBA-4B3C-AFCC-92A73E8BAE40}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515829077",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_001",
+              "@GUID": "{06B447BD-9BEA-4095-BAB4-EC151EE9ED33}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515829078",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_002",
+              "@GUID": "{3A657DAB-FE64-4CCB-8CAF-71BF53B166C1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3515829079",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_003",
+              "@GUID": "{561979A2-4373-4660-8345-7F2685996B1B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1762953445",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter02_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter02_End_001",
+              "@GUID": "{1951252E-B04F-47B4-AA76-AC949B02A2D9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1762953446",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter02_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter02_End_002",
+              "@GUID": "{89BAF2E7-FD8B-45BE-A685-78B039DC8D5B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "166704880",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter03_End_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter03_End_001",
+              "@GUID": "{3DD60192-8BF3-4A5F-80B2-250DE2B8381A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "166704883",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter03_End_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter03_End_002",
+              "@GUID": "{6FD66CD7-EEAD-47B3-8B28-DB4B6A744F6A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "166704882",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Inter03_End_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Inter03_End_003",
+              "@GUID": "{F3732667-203D-48CE-A713-475101DA12A8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1056566871",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Start_001",
+              "@GUID": "{C3407DDE-0C62-452F-8B02-23342FF9F618}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1056566868",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Start_002",
+              "@GUID": "{044351AF-F583-4495-85F6-DCB7EA940768}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1056566869",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Comp_Start_003",
+              "@GUID": "{C0EE4403-61E1-41CD-940A-D2A0375F408E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1161682434",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Inter01_001",
+              "@GUID": "{9B0ED6FF-11E5-469B-A96B-8691FE5F63E6}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1161682433",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Inter01_002",
+              "@GUID": "{F5401A06-FDD0-4BFA-8246-1D44BAA1C7C8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1161682432",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Inter01_003",
+              "@GUID": "{1FCF17E1-2FD1-4D55-90EC-0FDE253A139B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "100694322",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_001",
+              "@GUID": "{5CEA0BE3-BF78-4550-92CB-95DE78061681}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "100694321",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_002",
+              "@GUID": "{4D4E46A5-D97D-4B89-990E-2DD847C82BF3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "100694320",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_003",
+              "@GUID": "{BD5604FD-14EB-4A8D-BEEB-57AB537F63C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3917122924",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{B6628FE4-51A5-4A0F-8073-308DFDF8A075}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3700259251",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{145691C7-3657-4AA3-9644-CBFD502A28BB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3930691484",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{F661A407-1EB6-44DB-8655-A78706B53CC3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1616503311",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{2F7D2E07-7EC9-4FE2-8182-4E58E7977410}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1797648721",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_Date_001",
+              "@GUID": "{63D70B0B-22E5-4BA9-9D12-707735788436}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "467494384",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{E55C662E-8473-4936-9207-6C4784B91CFB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "41246846",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Promotion_001",
+              "@GUID": "{96E3431C-0679-4565-8DFD-270096360F06}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "41246845",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Promotion_002",
+              "@GUID": "{B9F5EF6B-9CF8-4290-AF2D-A766645D4D98}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "41246844",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Promotion_003",
+              "@GUID": "{1A4C67B3-010C-4D27-8CAE-F5EBA2A52CDC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1956930811",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Rand01_001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Rand01_001",
+              "@GUID": "{C858C3AF-7639-417B-8E34-B374C5C9F005}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1956930808",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Rand01_002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Rand01_002",
+              "@GUID": "{E5BD4C92-7568-432A-A030-FBE4B5241752}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1956930809",
+              "@Name": "Play_VO_Character_Giselle_System_Lobby_Rand01_003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_System\\VO_Character_Giselle_System\\Play_VO_Character_Giselle_System_Lobby_Rand01_003",
+              "@GUID": "{F276F95C-8F4B-4C95-B3B7-8FB16AEAF7E7}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2940294783",
+              "@Name": "VO_Character_Giselle_System_Character_Change_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_Change_001\\VO_Character_Giselle_System_Character_Change_001",
+              "@GUID": "{22A55D74-1EF7-403F-8654-B0304242848E}"
+            },
+            {
+              "@Id": "2940294780",
+              "@Name": "VO_Character_Giselle_System_Character_Change_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_Change_002\\VO_Character_Giselle_System_Character_Change_002",
+              "@GUID": "{5FD3AF26-CA0C-464A-B392-77B7F71D2C75}"
+            },
+            {
+              "@Id": "2940294781",
+              "@Name": "VO_Character_Giselle_System_Character_Change_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_Change_003\\VO_Character_Giselle_System_Character_Change_003",
+              "@GUID": "{7ED33B7A-4F6E-480F-8C29-1018D745DA00}"
+            },
+            {
+              "@Id": "889452859",
+              "@Name": "VO_Character_Giselle_System_Character_Change_01",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_Change_01\\VO_Character_Giselle_System_Character_Change_01",
+              "@GUID": "{63616EEC-8829-4B94-A5CF-04755FBDB569}"
+            },
+            {
+              "@Id": "889452856",
+              "@Name": "VO_Character_Giselle_System_Character_Change_02",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_Change_02\\VO_Character_Giselle_System_Character_Change_02",
+              "@GUID": "{92643104-BFC4-4863-AF35-8A2DAEA1A608}"
+            },
+            {
+              "@Id": "889452857",
+              "@Name": "VO_Character_Giselle_System_Character_Change_03",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_Change_03\\VO_Character_Giselle_System_Character_Change_03",
+              "@GUID": "{04EC6DA4-CE9E-4971-AB78-0F0FB418695D}"
+            },
+            {
+              "@Id": "806045023",
+              "@Name": "VO_Character_Giselle_System_Character_get_B_Post",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_get_B_Post\\VO_Character_Giselle_System_Character_get_B_Post",
+              "@GUID": "{E158AFCC-F614-4457-A148-16628C4BF2A3}"
+            },
+            {
+              "@Id": "124134044",
+              "@Name": "VO_Character_Giselle_System_Character_get_B_Pre",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_get_B_Pre\\VO_Character_Giselle_System_Character_get_B_Pre",
+              "@GUID": "{DA18BA5E-796D-4D94-8804-B22091193709}"
+            },
+            {
+              "@Id": "2317751295",
+              "@Name": "VO_Character_Giselle_System_Character_Select_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Character_Select_001\\VO_Character_Giselle_System_Character_Select_001",
+              "@GUID": "{D19A7BEC-6B87-408B-B25A-D3C558433505}"
+            },
+            {
+              "@Id": "2854657232",
+              "@Name": "VO_Character_Giselle_System_Comp_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Comp_Inter01_001\\VO_Character_Giselle_System_Comp_Inter01_001",
+              "@GUID": "{EB7B57E9-7F23-46FD-8F1C-8846EECC540C}"
+            },
+            {
+              "@Id": "2854657235",
+              "@Name": "VO_Character_Giselle_System_Comp_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Comp_Inter01_002\\VO_Character_Giselle_System_Comp_Inter01_002",
+              "@GUID": "{CC6A7164-C096-426A-B2BA-A3234DC233B0}"
+            },
+            {
+              "@Id": "2854657234",
+              "@Name": "VO_Character_Giselle_System_Comp_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Comp_Inter01_003\\VO_Character_Giselle_System_Comp_Inter01_003",
+              "@GUID": "{F8B699FF-8AEA-44C1-A52D-73D3A34874A5}"
+            },
+            {
+              "@Id": "3821500514",
+              "@Name": "VO_Character_Giselle_System_Favor_CharacterBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_CharacterBirthday\\VO_Character_Giselle_System_Favor_CharacterBirthday",
+              "@GUID": "{28B3F4D5-5213-4D37-8E9A-4DFDBCE05757}"
+            },
+            {
+              "@Id": "4044816170",
+              "@Name": "VO_Character_Giselle_System_Favor_Gift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Gift_001\\VO_Character_Giselle_System_Favor_Gift_001",
+              "@GUID": "{80E2872F-2DD2-4E54-83B0-A7F812D6F69C}"
+            },
+            {
+              "@Id": "4044816169",
+              "@Name": "VO_Character_Giselle_System_Favor_Gift_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Gift_002\\VO_Character_Giselle_System_Favor_Gift_002",
+              "@GUID": "{EDBF25C1-322F-4009-AFE6-E0D46575F5D5}"
+            },
+            {
+              "@Id": "4044816168",
+              "@Name": "VO_Character_Giselle_System_Favor_Gift_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Gift_003\\VO_Character_Giselle_System_Favor_Gift_003",
+              "@GUID": "{C0E57367-F443-46B0-BBE8-63B43512B690}"
+            },
+            {
+              "@Id": "2922686884",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_011\\VO_Character_Giselle_System_Favor_Greet_011",
+              "@GUID": "{D48C37F4-392F-4447-B887-B6CD8009917B}"
+            },
+            {
+              "@Id": "2922686887",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_012\\VO_Character_Giselle_System_Favor_Greet_012",
+              "@GUID": "{65461302-EAD9-4C67-B1D3-97592208E111}"
+            },
+            {
+              "@Id": "2922686886",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_013\\VO_Character_Giselle_System_Favor_Greet_013",
+              "@GUID": "{0D39ABAB-69CD-4F67-9791-681DCFEBE7E3}"
+            },
+            {
+              "@Id": "2872354029",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_021\\VO_Character_Giselle_System_Favor_Greet_021",
+              "@GUID": "{520F78D4-CA6B-4D6D-AEE1-A5A015E699BB}"
+            },
+            {
+              "@Id": "2872354030",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_022\\VO_Character_Giselle_System_Favor_Greet_022",
+              "@GUID": "{CFF6E302-9D9A-4FA4-9638-E85247EEF03B}"
+            },
+            {
+              "@Id": "2872354031",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_023\\VO_Character_Giselle_System_Favor_Greet_023",
+              "@GUID": "{777D5DAF-6EE3-469B-B2FA-4CEB8D8ECFA5}"
+            },
+            {
+              "@Id": "2889131614",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_031\\VO_Character_Giselle_System_Favor_Greet_031",
+              "@GUID": "{DB13EDAA-1D26-4E15-8E1D-28E1DF25C608}"
+            },
+            {
+              "@Id": "2889131613",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_032\\VO_Character_Giselle_System_Favor_Greet_032",
+              "@GUID": "{36E5ABE7-70A6-4F77-AE15-E83AB3A504E6}"
+            },
+            {
+              "@Id": "2889131612",
+              "@Name": "VO_Character_Giselle_System_Favor_Greet_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Greet_033\\VO_Character_Giselle_System_Favor_Greet_033",
+              "@GUID": "{2B251403-D3D7-48E8-ADCE-077540986FD1}"
+            },
+            {
+              "@Id": "3964357497",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_011\\VO_Character_Giselle_System_Favor_Interact_011",
+              "@GUID": "{5CF629A5-F8B2-4D18-B9D1-B331F18B23E1}"
+            },
+            {
+              "@Id": "3964357498",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_012",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_012\\VO_Character_Giselle_System_Favor_Interact_012",
+              "@GUID": "{648C039E-1F4A-439C-A028-EE12EF1D7344}"
+            },
+            {
+              "@Id": "3964357499",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_013\\VO_Character_Giselle_System_Favor_Interact_013",
+              "@GUID": "{B3932775-2EE4-4D6C-B292-571C02ECC268}"
+            },
+            {
+              "@Id": "4014690352",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_021",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_021\\VO_Character_Giselle_System_Favor_Interact_021",
+              "@GUID": "{7DDAB1F5-3AEE-40CB-A3F6-FE2D28AA6039}"
+            },
+            {
+              "@Id": "4014690355",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_022",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_022\\VO_Character_Giselle_System_Favor_Interact_022",
+              "@GUID": "{80CFB750-9910-4545-9144-DD7F52703B42}"
+            },
+            {
+              "@Id": "4014690354",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_023",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_023\\VO_Character_Giselle_System_Favor_Interact_023",
+              "@GUID": "{4CAFFC60-71A8-4582-BA04-7C16FA1B919E}"
+            },
+            {
+              "@Id": "3997912671",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_031",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_031\\VO_Character_Giselle_System_Favor_Interact_031",
+              "@GUID": "{9DA6086D-F1C3-4F2B-AE7F-5ED9BA36E88E}"
+            },
+            {
+              "@Id": "3997912668",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_032",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_032\\VO_Character_Giselle_System_Favor_Interact_032",
+              "@GUID": "{6E556F9E-1007-466B-885D-F3A4AF292BF5}"
+            },
+            {
+              "@Id": "3997912669",
+              "@Name": "VO_Character_Giselle_System_Favor_Interact_033",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_Interact_033\\VO_Character_Giselle_System_Favor_Interact_033",
+              "@GUID": "{2210E3D8-47A5-47D4-9AAE-A855D7450E49}"
+            },
+            {
+              "@Id": "3174855004",
+              "@Name": "VO_Character_Giselle_System_Favor_PlayerBirthday",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_PlayerBirthday\\VO_Character_Giselle_System_Favor_PlayerBirthday",
+              "@GUID": "{B4A623A3-19E9-4FFE-9BA8-435C4DE58B48}"
+            },
+            {
+              "@Id": "3765178146",
+              "@Name": "VO_Character_Giselle_System_Favor_RiderGift_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Favor_RiderGift_001\\VO_Character_Giselle_System_Favor_RiderGift_001",
+              "@GUID": "{866A259C-16EC-4E77-B958-925763D40879}"
+            },
+            {
+              "@Id": "535317049",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR\\VO_Character_Giselle_System_Lobby_ASMR",
+              "@GUID": "{6148A08B-6FA0-4DA2-8BEA-5CC1A8E9CAB1}"
+            },
+            {
+              "@Id": "1974796035",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Inter01_001\\VO_Character_Giselle_System_Lobby_ASMR_Inter01_001",
+              "@GUID": "{2499557C-9D63-4285-A80E-8778DAC2151C}"
+            },
+            {
+              "@Id": "1974796032",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Inter01_002\\VO_Character_Giselle_System_Lobby_ASMR_Inter01_002",
+              "@GUID": "{1A4C511D-EBC4-41C5-BF63-B4759EC81EB1}"
+            },
+            {
+              "@Id": "1974796033",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Inter01_003\\VO_Character_Giselle_System_Lobby_ASMR_Inter01_003",
+              "@GUID": "{2D140485-CFAE-4968-9224-9C96C653F317}"
+            },
+            {
+              "@Id": "2935683642",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Intro_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Intro_001\\VO_Character_Giselle_System_Lobby_ASMR_Intro_001",
+              "@GUID": "{B92F92B4-B52C-43F0-AAF4-6A858022D22E}"
+            },
+            {
+              "@Id": "2935683641",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Intro_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Intro_002\\VO_Character_Giselle_System_Lobby_ASMR_Intro_002",
+              "@GUID": "{C9BB40D1-CC7B-4E6D-8779-A6BFC520FA5C}"
+            },
+            {
+              "@Id": "2935683640",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Intro_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Intro_003\\VO_Character_Giselle_System_Lobby_ASMR_Intro_003",
+              "@GUID": "{2C6B5223-05F5-4CB7-BE39-66D9674413A7}"
+            },
+            {
+              "@Id": "1848723262",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Return_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Return_001\\VO_Character_Giselle_System_Lobby_ASMR_Return_001",
+              "@GUID": "{9D0EFD22-3E0F-4374-B2FC-91EC94B797E9}"
+            },
+            {
+              "@Id": "1848723261",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Return_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Return_002\\VO_Character_Giselle_System_Lobby_ASMR_Return_002",
+              "@GUID": "{8B76E62C-A5A9-4518-A499-8E576E4A9C8B}"
+            },
+            {
+              "@Id": "1848723260",
+              "@Name": "VO_Character_Giselle_System_Lobby_ASMR_Return_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_ASMR_Return_003\\VO_Character_Giselle_System_Lobby_ASMR_Return_003",
+              "@GUID": "{8F066C6A-29A9-4015-B3B0-B1852608F12F}"
+            },
+            {
+              "@Id": "2293282779",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_End_001\\VO_Character_Giselle_System_Lobby_Comp_End_001",
+              "@GUID": "{C1F7FD4F-CD57-42A6-9B73-095677C9DDAD}"
+            },
+            {
+              "@Id": "2293282776",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_End_002\\VO_Character_Giselle_System_Lobby_Comp_End_002",
+              "@GUID": "{BCA0624A-71BB-4355-A668-9E241EDC794F}"
+            },
+            {
+              "@Id": "2293282777",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_End_003\\VO_Character_Giselle_System_Lobby_Comp_End_003",
+              "@GUID": "{91FE46EE-300D-40AC-BBC3-C3945F430CF0}"
+            },
+            {
+              "@Id": "1175423510",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_001\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_001",
+              "@GUID": "{C3D30032-84EA-422A-B932-D4AD14EC5942}"
+            },
+            {
+              "@Id": "1175423509",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_002\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Confirm_002",
+              "@GUID": "{D9A56DD7-A521-41A9-8F46-77EB3AEC9B0D}"
+            },
+            {
+              "@Id": "3988993793",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter01_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter01_End_001\\VO_Character_Giselle_System_Lobby_Comp_Inter01_End_001",
+              "@GUID": "{299AFD1C-8F4A-4A22-B177-9AEBBDA0A621}"
+            },
+            {
+              "@Id": "3988993794",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter01_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter01_End_002\\VO_Character_Giselle_System_Lobby_Comp_Inter01_End_002",
+              "@GUID": "{E8EA8C2E-373B-471A-8017-6D9BB08D9D14}"
+            },
+            {
+              "@Id": "1646433926",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_001\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_001",
+              "@GUID": "{68292B67-573D-474B-B03D-281E29F7EE6B}"
+            },
+            {
+              "@Id": "1646433925",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_002\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_002",
+              "@GUID": "{8A3F6BFC-F228-4BE1-8ECE-B1C1510B2520}"
+            },
+            {
+              "@Id": "1646433924",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_003\\VO_Character_Giselle_System_Lobby_Comp_Inter01_Start_003",
+              "@GUID": "{0AAF6EC9-88FC-49CC-B56A-9EC52EE44DD1}"
+            },
+            {
+              "@Id": "3072693998",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter02_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter02_End_001\\VO_Character_Giselle_System_Lobby_Comp_Inter02_End_001",
+              "@GUID": "{FB96A66F-DF54-461B-A3FB-DA4574BA2B17}"
+            },
+            {
+              "@Id": "3072693997",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter02_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter02_End_002\\VO_Character_Giselle_System_Lobby_Comp_Inter02_End_002",
+              "@GUID": "{735B5850-CD45-4670-9E48-976B196FF2CA}"
+            },
+            {
+              "@Id": "142535107",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter03_End_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter03_End_001\\VO_Character_Giselle_System_Lobby_Comp_Inter03_End_001",
+              "@GUID": "{7B707FB4-2FD4-4E47-A960-B1F0A573C332}"
+            },
+            {
+              "@Id": "142535104",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter03_End_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter03_End_002\\VO_Character_Giselle_System_Lobby_Comp_Inter03_End_002",
+              "@GUID": "{9B8647D5-CFC4-44EF-9BA0-A563DF0D3452}"
+            },
+            {
+              "@Id": "142535105",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Inter03_End_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Inter03_End_003\\VO_Character_Giselle_System_Lobby_Comp_Inter03_End_003",
+              "@GUID": "{1EDB780F-E21D-48FB-86C2-02E80827AB51}"
+            },
+            {
+              "@Id": "311393988",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Start_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Start_001\\VO_Character_Giselle_System_Lobby_Comp_Start_001",
+              "@GUID": "{B21BEA3E-851D-4072-B745-D8D3141D5ADB}"
+            },
+            {
+              "@Id": "311393991",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Start_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Start_002\\VO_Character_Giselle_System_Lobby_Comp_Start_002",
+              "@GUID": "{DD727011-33AB-486D-A960-27478AE24F22}"
+            },
+            {
+              "@Id": "311393990",
+              "@Name": "VO_Character_Giselle_System_Lobby_Comp_Start_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Comp_Start_003\\VO_Character_Giselle_System_Lobby_Comp_Start_003",
+              "@GUID": "{E0B33237-75D6-40EB-BE94-DF926EC72E13}"
+            },
+            {
+              "@Id": "2790317771",
+              "@Name": "VO_Character_Giselle_System_Lobby_Inter01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Inter01_001\\VO_Character_Giselle_System_Lobby_Inter01_001",
+              "@GUID": "{740C772A-77EE-44DB-9260-A412CF5D7E7E}"
+            },
+            {
+              "@Id": "2790317768",
+              "@Name": "VO_Character_Giselle_System_Lobby_Inter01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Inter01_002\\VO_Character_Giselle_System_Lobby_Inter01_002",
+              "@GUID": "{FB3E61ED-56E5-40EA-A90C-15042749A439}"
+            },
+            {
+              "@Id": "2790317769",
+              "@Name": "VO_Character_Giselle_System_Lobby_Inter01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Inter01_003\\VO_Character_Giselle_System_Lobby_Inter01_003",
+              "@GUID": "{A7F48431-EB36-448B-AA20-A02D1D2628A6}"
+            },
+            {
+              "@Id": "389663101",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_001\\VO_Character_Giselle_System_Lobby_Invitation_001",
+              "@GUID": "{15F5B6B1-DBB6-4B49-87A8-8173D080D611}"
+            },
+            {
+              "@Id": "389663102",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_002\\VO_Character_Giselle_System_Lobby_Invitation_002",
+              "@GUID": "{62B4B6D4-B159-498D-ADE7-8D7D4C52654D}"
+            },
+            {
+              "@Id": "389663103",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_003\\VO_Character_Giselle_System_Lobby_Invitation_003",
+              "@GUID": "{08B964F8-D067-4E8A-BAB7-621A1B7EE36E}"
+            },
+            {
+              "@Id": "611926309",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_Comp_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_Comp_001\\VO_Character_Giselle_System_Lobby_Invitation_Comp_001",
+              "@GUID": "{AD2334EC-5396-4CE6-AD0A-987DBF40BD97}"
+            },
+            {
+              "@Id": "4098773056",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_Comp_Accept_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_Comp_Accept_001\\VO_Character_Giselle_System_Lobby_Invitation_Comp_Accept_001",
+              "@GUID": "{BF508F21-FDFA-4CA2-904C-09E840806D7D}"
+            },
+            {
+              "@Id": "432646975",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_Comp_Keep_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_Comp_Keep_001\\VO_Character_Giselle_System_Lobby_Invitation_Comp_Keep_001",
+              "@GUID": "{2DF4F582-3BC5-4A02-95A7-D6ECAB7FF48C}"
+            },
+            {
+              "@Id": "3530419268",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_Comp_Refuse_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_Comp_Refuse_001\\VO_Character_Giselle_System_Lobby_Invitation_Comp_Refuse_001",
+              "@GUID": "{BBAE7687-81C5-4B39-8657-EA664E99DB97}"
+            },
+            {
+              "@Id": "1875704972",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_Date_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_Date_001\\VO_Character_Giselle_System_Lobby_Invitation_Date_001",
+              "@GUID": "{8654F81B-2A28-4EA3-A533-AE34BDE38B7B}"
+            },
+            {
+              "@Id": "2033053023",
+              "@Name": "VO_Character_Giselle_System_Lobby_Invitation_Greet_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Invitation_Greet_001\\VO_Character_Giselle_System_Lobby_Invitation_Greet_001",
+              "@GUID": "{29CE9832-C1C4-42C2-B841-52C5EDB7C21A}"
+            },
+            {
+              "@Id": "1526740911",
+              "@Name": "VO_Character_Giselle_System_Lobby_Promotion_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Promotion_001\\VO_Character_Giselle_System_Lobby_Promotion_001",
+              "@GUID": "{5B535B5F-E4D9-4D61-BFF2-2B9F88E0A94D}"
+            },
+            {
+              "@Id": "1526740908",
+              "@Name": "VO_Character_Giselle_System_Lobby_Promotion_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Promotion_002\\VO_Character_Giselle_System_Lobby_Promotion_002",
+              "@GUID": "{AAFD9FD9-D8E0-4401-8480-780D83CFCBDA}"
+            },
+            {
+              "@Id": "1526740909",
+              "@Name": "VO_Character_Giselle_System_Lobby_Promotion_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Promotion_003\\VO_Character_Giselle_System_Lobby_Promotion_003",
+              "@GUID": "{BD001841-DB1A-4F72-A4F9-59632BDFD133}"
+            },
+            {
+              "@Id": "2609026796",
+              "@Name": "VO_Character_Giselle_System_Lobby_Rand01_001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Rand01_001\\VO_Character_Giselle_System_Lobby_Rand01_001",
+              "@GUID": "{87E4A115-8415-4A82-94A4-915605FCA594}"
+            },
+            {
+              "@Id": "2609026799",
+              "@Name": "VO_Character_Giselle_System_Lobby_Rand01_002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Rand01_002\\VO_Character_Giselle_System_Lobby_Rand01_002",
+              "@GUID": "{2C312398-CD1F-4E75-8BF2-2B5A4ADBAF01}"
+            },
+            {
+              "@Id": "2609026798",
+              "@Name": "VO_Character_Giselle_System_Lobby_Rand01_003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_System\\VO_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System\\VO_Character_Giselle_System_Lobby_Rand01_003\\VO_Character_Giselle_System_Lobby_Rand01_003",
+              "@GUID": "{8592EDAE-BF10-44A6-9B99-5FEF159628CC}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

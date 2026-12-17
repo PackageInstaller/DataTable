@@ -1,0 +1,321 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "616686316",
+        "@GUID": "{7ECFCB91-D7F8-460F-90AB-31BE42DA5EF9}",
+        "@Language": "SFX",
+        "@Hash": "1223256682",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Chifuyu",
+        "ShortName": "SFX_System_Character_Chifuyu",
+        "Path": "SFX_System_Character_Chifuyu.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2190323941",
+              "@Name": "Play_SFX_System_Chifuyu_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Gacha_Click",
+              "@GUID": "{C48FB095-6F5F-48CD-9CC5-A328AD0C130D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.051771",
+              "@DurationMax": "2.051771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "532755513",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Chifuyu_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System_Chifuyu_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1963258413",
+              "@Name": "Play_SFX_System_Chifuyu_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Gacha_Post",
+              "@GUID": "{922322DB-5FF3-4ECB-B01A-6A8F24B3DDA7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.930542",
+              "@DurationMax": "5.930542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "607204364",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Chifuyu_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System_Chifuyu_Gacha_Post_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1117412018",
+              "@Name": "Play_SFX_System_Chifuyu_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Gacha_Pre",
+              "@GUID": "{EC40F865-0298-4038-BFE4-9A201390F281}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.800854",
+              "@DurationMax": "7.800854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "826352549",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Chifuyu_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System_Chifuyu_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3614888786",
+              "@Name": "Play_SFX_System_Chifuyu_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Lobby_CharacterSelect",
+              "@GUID": "{72CF6C7D-929D-459B-8FBC-A831D6038DEE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.753646",
+              "@DurationMax": "7.753646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1040460330",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Chifuyu_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\SFX_System_Chifuyu_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "137536611",
+              "@Name": "Play_SFX_System_Chifuyu_Lobby_Overview_1_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Lobby_Overview_1_2",
+              "@GUID": "{F79700E9-EB64-434A-B36C-FB9B567A2C77}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.934813",
+              "@DurationMax": "1.934813",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "317177720",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Chifuyu_Lobby_Overview_1_2.wav",
+                    "Path": "SFX\\SFX_System_Chifuyu_Lobby_Overview_1_2_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "861726073",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Chifuyu_Lobby_Overview_1_2_Comedy.wav",
+                    "Path": "SFX\\SFX_System_Chifuyu_Lobby_Overview_1_2_Comedy_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "137536610",
+              "@Name": "Play_SFX_System_Chifuyu_Lobby_Overview_1_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Lobby_Overview_1_3",
+              "@GUID": "{6025D82B-7DAF-4CFF-A9BA-F99F3CBE6D44}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.727937",
+              "@DurationMax": "3.727937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "467291815",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Chifuyu_Lobby_Overview_1_3.wav",
+                  "Path": "SFX\\SFX_System_Chifuyu_Lobby_Overview_1_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "137536613",
+              "@Name": "Play_SFX_System_Chifuyu_Lobby_Overview_1_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Lobby_Overview_1_4",
+              "@GUID": "{3FB2CFEF-098C-4822-8A25-66CF8E62CB26}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.2465",
+              "@DurationMax": "5.2465",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "325973903",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_1_4.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Shikibu_Lobby_Overview_1_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "138081063",
+              "@Name": "Play_SFX_System_Chifuyu_Lobby_Overview_2_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Lobby_Overview_2_1",
+              "@GUID": "{0694D658-C283-4E2C-A5FA-2643494C6745}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.541667",
+              "@DurationMax": "2.541667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "115816475",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Chifuyu_Lobby_Overview_2_1.wav",
+                  "Path": "SFX\\SFX_System_Chifuyu_Lobby_Overview_2_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "138081061",
+              "@Name": "Play_SFX_System_Chifuyu_Lobby_Overview_2_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Lobby_Overview_2_3",
+              "@GUID": "{0E1BC2F2-44F4-41F5-BAFC-5F1DCDECAA7D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.511396",
+              "@DurationMax": "4.511396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "894284130",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Chifuyu_Lobby_Overview_2_3.wav",
+                  "Path": "SFX\\SFX_System_Chifuyu_Lobby_Overview_2_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1211598350",
+              "@Name": "Play_SFX_System_Chifuyu_Lobby_Overview_3_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Lobby_Overview_3_1",
+              "@GUID": "{38C7B569-F663-4248-AC20-059EF3A9CF04}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.891792",
+              "@DurationMax": "4.891792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "733369012",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System_Chifuyu_Lobby_Overview_3_1.wav",
+                  "Path": "SFX\\SFX_System_Chifuyu_Lobby_Overview_3_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1211598349",
+              "@Name": "Play_SFX_System_Chifuyu_Lobby_Overview_3_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Chifuyu\\Play_SFX_System_Chifuyu_Lobby_Overview_3_2",
+              "@GUID": "{C89BF6B6-3D12-4EF5-B3B8-B07F7B208510}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.959312",
+              "@DurationMax": "2.959312",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "128369834",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Chifuyu_Lobby_Overview_3_2_Comedy.wav",
+                    "Path": "SFX\\SFX_System_Chifuyu_Lobby_Overview_3_2_Comedy_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "971873842",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_System_Chifuyu_Lobby_Overview_3_2.wav",
+                    "Path": "SFX\\SFX_System_Chifuyu_Lobby_Overview_3_2_CD8EDA95.wem"
+                  }
+                ]
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

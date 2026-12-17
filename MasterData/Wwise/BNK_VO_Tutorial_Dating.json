@@ -1,0 +1,86 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "706489451",
+        "@GUID": "{46677362-EB36-48BA-9132-C087B6115BA0}",
+        "@Language": "SFX",
+        "@Hash": "2046190154",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Dating\\BNK_VO_Tutorial_Dating",
+        "ShortName": "BNK_VO_Tutorial_Dating",
+        "Path": "BNK_VO_Tutorial_Dating.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2847073988",
+              "@Name": "Play_VO_Tutorial_Dating_001_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Dating\\Play_VO_Tutorial_Dating_001_Prome",
+              "@GUID": "{360A7FF3-26FE-4329-94B5-3356DA88659A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "311527391",
+              "@Name": "Play_VO_Tutorial_Dating_002_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Dating\\Play_VO_Tutorial_Dating_002_Prome",
+              "@GUID": "{ED5553A0-5800-433A-9698-D81C2CD8451D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "609732670",
+              "@Name": "Play_VO_Tutorial_Dating_003_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Dating\\Play_VO_Tutorial_Dating_003_Prome",
+              "@GUID": "{2F50ADF3-2F05-4EFF-BD3E-C2256BAAB143}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2118256593",
+              "@Name": "Play_VO_Tutorial_Dating_004_Prome",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_Dating\\Play_VO_Tutorial_Dating_004_Prome",
+              "@GUID": "{FBAF1F1C-2DC8-4594-AC1D-75641371F5AF}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2979219575",
+              "@Name": "VO_Tutorial_Dating_001_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Dating\\VO_Tutorial_Dating\\VO_Tutorial_Dating_001_Prome\\VO_Tutorial_Dating_001_Prome",
+              "@GUID": "{65BA6760-E249-4F3D-94F5-5379508E54CD}"
+            },
+            {
+              "@Id": "336390620",
+              "@Name": "VO_Tutorial_Dating_002_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Dating\\VO_Tutorial_Dating\\VO_Tutorial_Dating_002_Prome\\VO_Tutorial_Dating_002_Prome",
+              "@GUID": "{26C3F372-FEE4-4505-8FF3-10BB90E8F812}"
+            },
+            {
+              "@Id": "1614063757",
+              "@Name": "VO_Tutorial_Dating_003_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Dating\\VO_Tutorial_Dating\\VO_Tutorial_Dating_003_Prome\\VO_Tutorial_Dating_003_Prome",
+              "@GUID": "{C1F98596-C0EC-4297-BEA5-DDF794BAAD77}"
+            },
+            {
+              "@Id": "3564232114",
+              "@Name": "VO_Tutorial_Dating_004_Prome",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_Dating\\VO_Tutorial_Dating\\VO_Tutorial_Dating_004_Prome\\VO_Tutorial_Dating_004_Prome",
+              "@GUID": "{C7907DA0-71BA-40A8-B3A8-B8FA47A86EB2}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "151084831",
+        "@GUID": "{2C6E00A1-1687-4F4F-B73E-B09DAB6F8860}",
+        "@Language": "SFX",
+        "@Hash": "3803642908",
+        "ObjectPath": "\\SoundBanks\\SFX_Battle\\SFX_Battle_Motorcycle\\SFX_Battle_Motorcycle_Prome",
+        "ShortName": "SFX_Battle_Motorcycle_Prome",
+        "Path": "SFX_Battle_Motorcycle_Prome.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1115188499",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Drift_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Drift_Fast",
+              "@GUID": "{6E16CBF2-9805-43A2-B80F-6B4D6EAE6563}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.843813",
+              "@DurationMax": "1.97171",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "12218494",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Fast_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Fast_03_BB42088F.wem"
+                  },
+                  {
+                    "@Id": "196350215",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Fast_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Fast_01_32853578.wem"
+                  },
+                  {
+                    "@Id": "503941085",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Fast_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Fast_02_10F59A48.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3190700482",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Drift_Slow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Drift_Slow",
+              "@GUID": "{0A6DDABF-070D-44C9-9A89-27014C9D1C5C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.",
+              "@DurationMax": "5.",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "432927623",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Slow_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Slow_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "541674854",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Slow_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Slow_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "680262328",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Slow_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Drift_Slow_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3565245569",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Engine_Accelerate",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Engine_Accelerate",
+              "@GUID": "{A9D8C647-53CE-4505-84FE-C0AC8335B6B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.9835",
+              "@DurationMax": "10.",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "183687238",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Accelerate_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Accelerate_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "183753407",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Accelerate_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Accelerate_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "830167367",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Accelerate_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Accelerate_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1652892869",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Engine_Gearshift",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Engine_Gearshift",
+              "@GUID": "{BB7CF3D2-3C38-448F-8468-9DA197C3D9F3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.",
+              "@DurationMax": "3.",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "670257569",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Gearshift_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Gearshift_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "958261216",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Gearshift_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Gearshift_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3469848396",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Engine_Idle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Engine_Idle",
+              "@GUID": "{BC1DB0F8-FA1F-46AD-8E75-51B5CD9A8D09}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "147465722",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Idle_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Idle_03_75C7BB97.wem"
+                  },
+                  {
+                    "@Id": "317660301",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Idle_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Idle_01_1032FE69.wem"
+                  },
+                  {
+                    "@Id": "764305572",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Idle_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Idle_02_FCBC8414.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "607455817",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Engine_Rev",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Engine_Rev",
+              "@GUID": "{758CA1D0-43B4-4BAA-BF92-2C4FD2DBE745}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.",
+              "@DurationMax": "3.",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "170283254",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Rev_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Rev_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "212188181",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Rev_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Rev_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "398916125",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Rev_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Rev_03_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "374280506",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Engine_Speed_10000rpm",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Engine_Speed_10000rpm",
+              "@GUID": "{208CF760-E8AD-4799-B767-C4AD62AA99C8}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "201208933",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_01_ECC61E0C.wem"
+                  },
+                  {
+                    "@Id": "491248870",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_03_F14BC5A1.wem"
+                  },
+                  {
+                    "@Id": "867749927",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_02_D7CFC301.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1679971717",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Engine_Speed_4000rpm",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Engine_Speed_4000rpm",
+              "@GUID": "{A5B4B193-96AC-41D8-B9CD-935AD0D128CF}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "43681500",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_4000rpm_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_4000rpm_03_1CF850D9.wem"
+                  },
+                  {
+                    "@Id": "238456404",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_4000rpm_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_4000rpm_02_1452091D.wem"
+                  },
+                  {
+                    "@Id": "896786191",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_4000rpm_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_4000rpm_01_69F408E2.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "50229687",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm",
+              "@GUID": "{4ABE693F-1D4E-4E19-B75E-BD4CE966F891}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": [
+                  {
+                    "@Id": "443168858",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_03_1023AF89.wem"
+                  },
+                  {
+                    "@Id": "703975028",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_02_3403A32A.wem"
+                  },
+                  {
+                    "@Id": "706168985",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Speed_6000rpm_01_67A614AD.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1024137582",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Engine_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Engine_Start",
+              "@GUID": "{C0A7A651-EE86-41B3-816F-B87C972FFD72}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.",
+              "@DurationMax": "3.",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "859038335",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Start.wav",
+                  "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Engine_Start_CD8EDA95.wem"
+                }
+              }
+            },
+            {
+              "@Id": "44685858",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Horn",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Horn",
+              "@GUID": "{40FE234E-0E66-4739-BDAC-5BEF31830074}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.",
+              "@DurationMax": "3.",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "55629861",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Horn_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Horn_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "336600559",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Horn_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Horn_01_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "761983924",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Horn_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Horn_02_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3474263638",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Passby_Fast",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Passby_Fast",
+              "@GUID": "{B14AD133-ED12-4389-8161-987BE17F81FC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.13147",
+              "@DurationMax": "3.871048",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "210159112",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Fast_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Fast_03_FFB59F44.wem"
+                  },
+                  {
+                    "@Id": "470321587",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Fast_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Fast_01_70B9451E.wem"
+                  },
+                  {
+                    "@Id": "1051513084",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Fast_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Fast_02_8B4EDCFB.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3523860043",
+              "@Name": "Play_SFX_Battle_Motorcycle_Prome_Passby_Slow",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Battle\\SFX_Battle_Motorcycle\\Play_SFX_Battle_Motorcycle_Prome\\Play_SFX_Battle_Motorcycle_Prome_Passby_Slow",
+              "@GUID": "{BEB300E4-7464-47D1-BBA8-293E01413244}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.9835",
+              "@DurationMax": "9.9835",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "140682841",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Slow_03.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Slow_03_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "254076414",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Slow_02.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Slow_02_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "823053333",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Slow_01.wav",
+                    "Path": "SFX\\SFX_Battle\\Motorcyles\\SFX_Battle_Motorcycle_Prome_Passby_Slow_01_CD8EDA95.wem"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1290 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1501193180",
+        "@GUID": "{878A778A-3F85-48FD-A448-63942850C611}",
+        "@Language": "SFX",
+        "@Hash": "1575438544",
+        "ObjectPath": "\\SoundBanks\\UI\\UI_Battle",
+        "ShortName": "UI_Battle",
+        "Path": "UI_Battle.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2979835915",
+              "@Name": "Play_Ingame_HUD_Character_ChangeCharacter",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_Ingame_HUD_Character_ChangeCharacter",
+              "@GUID": "{9348004A-E905-4661-BC7B-77D7D8263C25}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.8765",
+              "@DurationMax": "1.8765",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "225348007",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\Ingame_HUD_Character_ChangeCharacter_Engine_Rev_03.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\Ingame_HUD_Character_ChangeCharacter_Engine_Rev_03_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3837997357",
+              "@Name": "Play_UI_Battle_Activity_Link_Explo",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Battle_Activity\\Play_UI_Battle_Activity_Link_Explo",
+              "@GUID": "{5723EBDA-9AC4-4431-9AFD-DCE2B5ABE31C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.287792",
+              "@DurationMax": "0.474875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "239154871",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_Activity_MonsterFrenzy_Point_02.wav",
+                    "Path": "SFX\\UI_Battle_Activity_MonsterFrenzy_Point_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "546842308",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_Activity_MonsterFrenzy_Point_03.wav",
+                    "Path": "SFX\\UI_Battle_Activity_MonsterFrenzy_Point_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "639421021",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_Activity_MonsterFrenzy_Point_01.wav",
+                    "Path": "SFX\\UI_Battle_Activity_MonsterFrenzy_Point_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3403968768",
+              "@Name": "Play_UI_Battle_Activity_MonsterFrenzy_End",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Battle_Activity\\Play_UI_Battle_Activity_MonsterFrenzy_End",
+              "@GUID": "{962FC218-FB40-49C3-B455-09FF6026EAFD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.769833",
+              "@DurationMax": "1.769833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "56461918",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Activity_MonsterFrenzy_End.wav",
+                  "Path": "SFX\\UI_Battle_Activity_MonsterFrenzy_End_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "803907737",
+              "@Name": "Play_UI_Battle_Activity_MonsterFrenzy_Point",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Battle_Activity\\Play_UI_Battle_Activity_MonsterFrenzy_Point",
+              "@GUID": "{09153067-93EF-4283-9655-C7C1D3ABE791}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.287792",
+              "@DurationMax": "0.474875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "239154871",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_Activity_MonsterFrenzy_Point_02.wav",
+                    "Path": "SFX\\UI_Battle_Activity_MonsterFrenzy_Point_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "546842308",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_Activity_MonsterFrenzy_Point_03.wav",
+                    "Path": "SFX\\UI_Battle_Activity_MonsterFrenzy_Point_03_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "639421021",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_Activity_MonsterFrenzy_Point_01.wav",
+                    "Path": "SFX\\UI_Battle_Activity_MonsterFrenzy_Point_01_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4011486427",
+              "@Name": "Play_UI_Battle_Activity_MonsterFrenzy_Start",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Battle_Activity\\Play_UI_Battle_Activity_MonsterFrenzy_Start",
+              "@GUID": "{545D0D1A-2DB3-45D7-9041-5BB9094E353D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.138958",
+              "@DurationMax": "1.138958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1072341204",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Activity_MonsterFrenzy_Start.wav",
+                  "Path": "SFX\\UI_Battle_Activity_MonsterFrenzy_Start_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3057317364",
+              "@Name": "Play_UI_Battle_Buff_Heal",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Buff_Heal",
+              "@GUID": "{165748A2-5D1B-42C9-8993-69F31C0A721B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.403583",
+              "@DurationMax": "2.403583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "178791164",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Buff_Heal.wav",
+                  "Path": "SFX\\UI_Battle_Buff_Heal_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1580304910",
+              "@Name": "Play_UI_Battle_Card_Available",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Card_Available",
+              "@GUID": "{CC26923E-DA19-433D-90E8-922A7A821A66}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.182116",
+              "@DurationMax": "1.182116",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "162840234",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Card_Available.wav",
+                  "Path": "SFX\\UI_Battle_Card_Available_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1198387964",
+              "@Name": "Play_UI_Battle_CardSkill_Start",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_CardSkill_Start",
+              "@GUID": "{4ABDDAC6-26E5-462C-AD09-3F62C82A077F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.403583",
+              "@DurationMax": "2.403583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "178791164",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Buff_Heal.wav",
+                  "Path": "SFX\\UI_Battle_Buff_Heal_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4086588438",
+              "@Name": "Play_UI_Battle_ChangeCharacter_Tips",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ChangeCharacter_Tips",
+              "@GUID": "{0854859D-E525-4CA2-8F29-5231EC5350F2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.501896",
+              "@DurationMax": "1.501896",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "7928901",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_Ingame\\UI_Ingame_Animation\\Ingame_HUD_Shiled_Break.wav",
+                    "Path": "SFX\\UI\\UI_Ingame\\UI_Ingame_Animation\\Ingame_HUD_Shiled_Break_565440FD.wem"
+                  },
+                  {
+                    "@Id": "880687796",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_Ingame\\UI_Ingame_Animation\\Melee_passive.wav",
+                    "Path": "SFX\\UI\\UI_Ingame\\UI_Ingame_Animation\\Melee_passive_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "939883554",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_Skill.wav",
+                    "Path": "SFX\\UI_Battle_Skill_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1062288057",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_Ingame\\UI_Ingame_Animation\\Dart_Disappear.wav",
+                    "Path": "SFX\\UI\\UI_Ingame\\UI_Ingame_Animation\\Dart_Disappear_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1341151542",
+              "@Name": "Play_UI_Battle_Character_Death",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Character_Death",
+              "@GUID": "{FA454ADF-884A-4E04-9351-5EE59C83361C}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1531088415",
+              "@Name": "Play_UI_Battle_End_SlowMotion",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_End_SlowMotion",
+              "@GUID": "{A17A6AE5-220F-4CF2-A9BA-B6C8A50C430D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.756875",
+              "@DurationMax": "2.756875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "262005188",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_End_SlowMotion.wav",
+                  "Path": "SFX\\UI_Battle_End_SlowMotion_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1746818637",
+              "@Name": "Play_UI_Battle_End_Win_Part01",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_End_Win_Part01",
+              "@GUID": "{3D62027F-E71B-4607-AAAB-A61728074D01}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.293771",
+              "@DurationMax": "2.293771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1040447641",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Battle_End_Win_Part01.wav",
+                  "Path": "SFX\\UI\\UI_Battle_End_Win_Part01_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1746818638",
+              "@Name": "Play_UI_Battle_End_Win_Part02",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_End_Win_Part02",
+              "@GUID": "{6D82EC31-73AA-49AA-8436-77C221BF9BA1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.238083",
+              "@DurationMax": "3.238083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "737426039",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Battle_End_Win_Part02.wav",
+                  "Path": "SFX\\UI\\UI_Battle_End_Win_Part02_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1746818639",
+              "@Name": "Play_UI_Battle_End_Win_Part03",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_End_Win_Part03",
+              "@GUID": "{6A278AB3-74C5-4FDD-B8B2-62A3A8732625}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.688708",
+              "@DurationMax": "1.736667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "90034763",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_Battle_End_Win_Part03_02.wav",
+                    "Path": "SFX\\UI\\UI_Battle_End_Win_Part03_02_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "323933817",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_Battle_End_Win_Part03_01.wav",
+                    "Path": "SFX\\UI\\UI_Battle_End_Win_Part03_01_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "335863559",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_Battle_End_Win_Part03_03.wav",
+                    "Path": "SFX\\UI\\UI_Battle_End_Win_Part03_03_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2451559004",
+              "@Name": "Play_UI_Battle_Enemy_Spawn",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Enemy_Spawn",
+              "@GUID": "{D57D979D-3905-4EF6-858E-E25BF9465683}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.652489",
+              "@DurationMax": "1.652489",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "10110737",
+                  "@Language": "SFX",
+                  "ShortName": "FormalUnit\\SFX_UI\\Prompt\\SFX_UI_LevelUP_ChrSkill.wav",
+                  "Path": "SFX\\FormalUnit\\SFX_UI\\Prompt\\SFX_UI_LevelUP_ChrSkill_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1780103436",
+              "@Name": "Play_UI_Battle_Fever_End",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Fever_End",
+              "@GUID": "{22D22418-2D34-470C-98DA-1B4AAC271F3D}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "211387759",
+              "@Name": "Play_UI_Battle_Fever_Start",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Fever_Start",
+              "@GUID": "{5270E6C3-B831-4F18-8C82-F07753E1FF0B}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "981175174",
+              "@Name": "Play_UI_Battle_Monster_Boss_Break",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Monster_Boss_Break",
+              "@GUID": "{53514D91-59C8-4FD2-9917-AFBE43ED90C3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.283333",
+              "@DurationMax": "1.283333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "713876674",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Monster_Break.wav",
+                  "Path": "SFX\\UI_Battle_Monster_Break_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "410940933",
+              "@Name": "Play_UI_Battle_Monster_Mob_Break",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Monster_Mob_Break",
+              "@GUID": "{AD90FC55-4C3B-4F1F-A8F7-BD4B9EBDDE39}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.283333",
+              "@DurationMax": "1.283333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "279073515",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Battle_Monster_Mob_Break.wav",
+                  "Path": "SFX\\UI\\UI_Battle_Monster_Mob_Break_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1624012129",
+              "@Name": "Play_UI_Battle_Monster_RoundStart",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Monster_RoundStart",
+              "@GUID": "{D1B827A7-C4F4-432A-853C-FFE0A596CED2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.116667",
+              "@DurationMax": "1.116667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "636633744",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Monster_RoundStart.wav",
+                  "Path": "SFX\\UI_Battle_Monster_RoundStart_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3765946054",
+              "@Name": "Play_UI_Battle_Monster_SpecialNotice",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Monster_SpecialNotice",
+              "@GUID": "{5F982A31-A6C9-4F6C-9C91-B32B9808F9E1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.088104",
+              "@DurationMax": "1.088104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "816244687",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Monster_SpecialNotice.wav",
+                  "Path": "SFX\\UI_Battle_Monster_SpecialNotice_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "694916722",
+              "@Name": "Play_UI_Battle_Monster_TargetSelect",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Monster_TargetSelect",
+              "@GUID": "{2C33BE23-A168-41D3-BADE-E118CD0CCD3B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.168867",
+              "@DurationMax": "0.168867",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "975698675",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Monster_TargetSelect.wav",
+                  "Path": "SFX\\UI_Battle_Monster_TargetSelect_D62020DB.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2814922058",
+              "@Name": "Play_UI_Battle_Monster_TargetWeak",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Monster_TargetWeak",
+              "@GUID": "{F8FA09ED-E97C-488B-8E2D-35D27FC73E6A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.265973",
+              "@DurationMax": "0.265973",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "525769762",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Monster_TargetWeak.wav",
+                  "Path": "SFX\\UI_Battle_Monster_TargetWeak_55546B2D.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1652798909",
+              "@Name": "Play_UI_Battle_QTE_Click",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_QTE_Click",
+              "@GUID": "{D94FEB19-7B35-4505-B65E-BDFBE7029E79}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.195601",
+              "@DurationMax": "2.195601",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "308355287",
+                  "@Language": "SFX",
+                  "ShortName": "QTE\\UI_Battle_QTE_Click.wav",
+                  "Path": "SFX\\QTE\\UI_Battle_QTE_Click_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3935333331",
+              "@Name": "Play_UI_Battle_Rogue_Click_Bless",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Play_UI_Battle_Rogue_Click_Bless",
+              "@GUID": "{C4931FDB-D3A9-4315-9AEB-BD5AE98EBC36}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.699292",
+              "@DurationMax": "0.699292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "742278285",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Rogue_Click_Confirm.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Rogue_Click_Confirm_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "282707342",
+              "@Name": "Play_UI_Battle_Rogue_Click_Confirm",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Play_UI_Battle_Rogue_Click_Confirm",
+              "@GUID": "{DD8D0462-5266-45BD-A6EE-2C5DCE4B1591}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.511979",
+              "@DurationMax": "2.511979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "194994681",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_UI_System_Confirm.wav",
+                    "Path": "SFX\\SFX_UI_System_Confirm_582AF595.wem"
+                  },
+                  {
+                    "@Id": "1062359267",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_System\\SFX_UI_System_CutScene.wav",
+                    "Path": "SFX\\UI\\UI_System\\SFX_UI_System_CutScene_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "688253930",
+              "@Name": "Play_UI_Battle_Rogue_Click_Highlight",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Play_UI_Battle_Rogue_Click_Highlight",
+              "@GUID": "{9EAB4FF8-BAF6-40E9-AD6E-429BBBDD0344}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.278721",
+              "@DurationMax": "0.278721",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "286175253",
+                    "@Language": "SFX",
+                    "ShortName": "UI\\UI_Menu\\SFX_UI_BagMenu_Button_Click_Use.wav",
+                    "Path": "SFX\\UI\\UI_Menu\\SFX_UI_BagMenu_Button_Click_Use_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "787724651",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Temp.wav",
+                    "Path": "SFX\\UI_Temp_7AC038B8.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4260941713",
+              "@Name": "Play_UI_Battle_Rogue_Hud_Action",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Play_UI_Battle_Rogue_Hud_Action",
+              "@GUID": "{11A43145-E531-4DEC-9353-EF243852236A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.401766",
+              "@DurationMax": "0.401766",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "975502975",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Rogue_Click_Bless.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Rogue_Click_Bless_2DE5B0D2.wem"
+                }
+              }
+            },
+            {
+              "@Id": "441376019",
+              "@Name": "Play_UI_Battle_Rogue_Hud_Bless_Glod",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Play_UI_Battle_Rogue_Hud_Bless_Glod",
+              "@GUID": "{562C6139-47B5-4FE4-BBE3-EC742CBEA097}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.033292",
+              "@DurationMax": "2.033292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "33963065",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Rogue_Hud_Bless_Glod.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Rogue_Hud_Bless_Glod_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4103590978",
+              "@Name": "Play_UI_Battle_Rogue_Hud_Bless_Normal",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Play_UI_Battle_Rogue_Hud_Bless_Normal",
+              "@GUID": "{50D39A7C-623F-4569-9ACD-967E89AFF59B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.438167",
+              "@DurationMax": "0.438167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "332216159",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Rogue_Hud_Bless_Normal.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Rogue_Hud_Bless_Normal_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2190183651",
+              "@Name": "Play_UI_Battle_Rogue_Hud_Score",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Play_UI_Battle_Rogue_Hud_Score",
+              "@GUID": "{51464222-0B87-4244-9D0F-4F18951DE350}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.968503",
+              "@DurationMax": "3.968503",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "40645053",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_System\\SFX_UI_System_Date_Progress.wav",
+                  "Path": "SFX\\UI\\UI_System\\SFX_UI_System_Date_Progress_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "903560490",
+              "@Name": "Play_UI_Battle_Rogue_Hud_Settlement",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Play_UI_Battle_Rogue_Hud_Settlement",
+              "@GUID": "{40D526B6-12D1-40C2-B453-E75C22EF6CA4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.220979",
+              "@DurationMax": "2.220979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1035976812",
+                  "@Language": "SFX",
+                  "ShortName": "UI_System_Motor_Banner_Break.wav",
+                  "Path": "SFX\\UI_System_Motor_Banner_Break_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1078291392",
+              "@Name": "Play_UI_Battle_Skill_Drag",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Skill_Drag",
+              "@GUID": "{207CCAA2-76FB-4CB3-9357-29E8C2168C6C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.720211",
+              "@DurationMax": "3.234894",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "143334287",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Skill_Drag.wav",
+                  "Path": "SFX\\UI_Battle_Skill_Drag_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1982063317",
+              "@Name": "Play_UI_Battle_Skill_Release",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Skill_Release",
+              "@GUID": "{BC6CBFFF-2D59-459D-A958-AB48F19ED808}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.022125",
+              "@DurationMax": "1.022125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "641367296",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Skill_Release.wav",
+                  "Path": "SFX\\UI_Battle_Skill_Release_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3380019274",
+              "@Name": "Play_UI_Battle_Skill_ShowUp",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Skill_ShowUp",
+              "@GUID": "{68C8B073-47B4-4F3B-B21B-854078FB9488}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.166667",
+              "@DurationMax": "2.166667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "292753907",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Skill_ShowUp.wav",
+                  "Path": "SFX\\UI_Battle_Skill_ShowUp_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1110694419",
+              "@Name": "Play_UI_Battle_SQ_Waterfall",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_SQ_Waterfall",
+              "@GUID": "{9BF57AFE-017F-4906-87BB-A1089440C131}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.468438",
+              "@DurationMax": "4.468438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "961606572",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_SQ_Waterfall.wav",
+                  "Path": "SFX\\UI_Battle_SQ_Waterfall_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2373857936",
+              "@Name": "Play_UI_Battle_UltraSkill_Start",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_UltraSkill_Start",
+              "@GUID": "{14B298A0-F0D7-4FAB-AC4F-BD5B61F1ED60}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "1856923322",
+              "@Name": "Play_UI_Battle_UltraSkill_Tips",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_UltraSkill_Tips",
+              "@GUID": "{B0D8E52F-043C-4E81-A76E-33D163578364}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.867083",
+              "@DurationMax": "2.867083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "713444636",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\UltraSkill_Tips\\UI_Battle_UltraSkill_Tips.wav",
+                  "Path": "SFX\\SFX_Battle\\UltraSkill_Tips\\UI_Battle_UltraSkill_Tips_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "429705929",
+              "@Name": "Play_UI_Battle_Warning_Start",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Warning_Start",
+              "@GUID": "{ADAA84D4-BCC7-48EB-8B38-63E35A8EAEAF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.133333",
+              "@DurationMax": "4.133333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "949735930",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Warning_Start.wav",
+                  "Path": "SFX\\UI_Battle_Warning_Start_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2676406442",
+              "@Name": "Play_UI_Battle_Wave_Notifiction",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Wave_Notifiction",
+              "@GUID": "{537E4857-02E7-4872-AFF2-9AEACED6697B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.168104",
+              "@DurationMax": "2.168104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "345723939",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_Wave_Notifiction_03.wav",
+                  "Path": "SFX\\UI_Battle_Wave_Notifiction_03_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1185533288",
+              "@Name": "Play_UI_Battle_Wave_Notifiction_01",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Wave_Notifiction_01",
+              "@GUID": "{37A69F70-D4B0-4A99-882F-1C3378BB8C14}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.713083",
+              "@DurationMax": "2.713083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250778593",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1185533291",
+              "@Name": "Play_UI_Battle_Wave_Notifiction_02",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Wave_Notifiction_02",
+              "@GUID": "{9DD30D21-162A-49DD-B68F-A9D7E2697671}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.713083",
+              "@DurationMax": "2.713083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250778593",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1185533290",
+              "@Name": "Play_UI_Battle_Wave_Notifiction_03",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Wave_Notifiction_03",
+              "@GUID": "{FA6B826F-E8C9-414F-8EF6-174F4F5978C0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.713083",
+              "@DurationMax": "2.713083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250778593",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1185533293",
+              "@Name": "Play_UI_Battle_Wave_Notifiction_04",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Wave_Notifiction_04",
+              "@GUID": "{D02332CD-CF64-49AE-B8F5-8E2CB26C4F49}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.713083",
+              "@DurationMax": "2.713083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250778593",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1185533292",
+              "@Name": "Play_UI_Battle_Wave_Notifiction_05",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Wave_Notifiction_05",
+              "@GUID": "{579AC507-50D3-46F7-80ED-D8EFC9ADC1DA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.713083",
+              "@DurationMax": "2.713083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250778593",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1185533295",
+              "@Name": "Play_UI_Battle_Wave_Notifiction_06",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_Wave_Notifiction_06",
+              "@GUID": "{5C352F84-C597-4106-8461-D3CD115080CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.713083",
+              "@DurationMax": "2.713083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "250778593",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Wave_Notifiction_New_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2958834477",
+              "@Name": "Play_UI_Battle_ZongGong_AddCard",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_AddCard",
+              "@GUID": "{A4BBC1FA-3E4F-4F52-B51C-45A9D97843D1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.847042",
+              "@DurationMax": "1.847042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "821001710",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Battle_Zonggong_AddCard.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Battle_Zonggong_AddCard_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3902635642",
+              "@Name": "Play_UI_Battle_ZongGong_Click",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_Click",
+              "@GUID": "{398F3F62-3B96-47DB-A65E-2985631D6EBA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.852667",
+              "@DurationMax": "2.852667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "752866939",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_ZongGong_Click.wav",
+                  "Path": "SFX\\UI_Battle_ZongGong_Click_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "347458149",
+              "@Name": "Play_UI_Battle_ZongGong_EnergyFull",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_EnergyFull",
+              "@GUID": "{F27E5DE0-51D6-4BD4-8889-87E6CC3083E4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.540862",
+              "@DurationMax": "1.540862",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354366236",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_ZongGong_EnergyFull.wav",
+                  "Path": "SFX\\UI_Battle_ZongGong_EnergyFull_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2638481225",
+              "@Name": "Play_UI_Battle_ZongGong_EnergyUp",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_EnergyUp",
+              "@GUID": "{981C1DB6-4960-4583-B072-3339A08E80B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.805941",
+              "@DurationMax": "0.805941",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "623969520",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Menu\\SFX_UI_BagMenu_Button_Click_Sort.wav",
+                  "Path": "SFX\\UI\\UI_Menu\\SFX_UI_BagMenu_Button_Click_Sort_05283865.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3613245418",
+              "@Name": "Play_UI_Battle_ZongGong_Open",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_Open",
+              "@GUID": "{573710C6-6DC0-47C3-B940-654FFD167265}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.228957",
+              "@DurationMax": "1.228957",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "752921012",
+                  "@Language": "SFX",
+                  "ShortName": "UI_Battle_ZongGong_Open.wav",
+                  "Path": "SFX\\UI_Battle_ZongGong_Open_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1225335144",
+              "@Name": "Play_UI_Battle_ZongGong_Score_A",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_Score_A",
+              "@GUID": "{37997F89-95C1-43B9-83EE-3C4C43F9C7F5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.525458",
+              "@DurationMax": "2.525458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "418438549",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down.wav",
+                  "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down_441589FD.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1225335147",
+              "@Name": "Play_UI_Battle_ZongGong_Score_B",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_Score_B",
+              "@GUID": "{CC3D17BC-7B8A-4FC9-8448-C5CA4B867146}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.525458",
+              "@DurationMax": "2.525458",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "418438549",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down_441589FD.wem"
+                  },
+                  {
+                    "@Id": "420137567",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_ZongGong_Score_B.wav",
+                    "Path": "SFX\\UI_Battle_ZongGong_Score_B_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1225335146",
+              "@Name": "Play_UI_Battle_ZongGong_Score_C",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_Score_C",
+              "@GUID": "{4E2E72A9-3777-40F1-A70C-6EFB24D0E9A0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.525458",
+              "@DurationMax": "2.525458",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "418438549",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down_441589FD.wem"
+                  },
+                  {
+                    "@Id": "865418704",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_ZongGong_Score_C.wav",
+                    "Path": "SFX\\UI_Battle_ZongGong_Score_C_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1225335148",
+              "@Name": "Play_UI_Battle_ZongGong_Score_E",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_Score_E",
+              "@GUID": "{04ADCD15-4151-4AB6-B233-1A7FA4F72F96}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.525458",
+              "@DurationMax": "2.525458",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "214489761",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_ZongGong_Score_E.wav",
+                    "Path": "SFX\\UI_Battle_ZongGong_Score_E_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "418438549",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down_441589FD.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1225335162",
+              "@Name": "Play_UI_Battle_ZongGong_Score_S",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_Score_S",
+              "@GUID": "{385A451C-784A-48E3-B953-13A67304391B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.687833",
+              "@DurationMax": "2.687833",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "418438549",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Down_441589FD.wem"
+                  },
+                  {
+                    "@Id": "629564687",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_ZongGong_Score_S.wav",
+                    "Path": "SFX\\UI_Battle_ZongGong_Score_S_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "789117035",
+              "@Name": "Play_UI_Battle_ZongGong_ScoreUp",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_ScoreUp",
+              "@GUID": "{995FE8FB-0AA7-4284-B89E-0CC671D73E18}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.026205",
+              "@DurationMax": "0.026205",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "584593699",
+                  "@Language": "SFX",
+                  "ShortName": "UI\\UI_Ingame\\UI_Ingame_Animation\\Ingame_HUD_Mission_Complete.wav",
+                  "Path": "SFX\\UI\\UI_Ingame\\UI_Ingame_Animation\\Ingame_HUD_Mission_Complete_0369BD26.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2447354042",
+              "@Name": "Play_UI_Battle_ZongGong_Start",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Play_UI_Battle_ZongGong_Start",
+              "@GUID": "{A2AA4FF4-1DB5-49CA-A38C-724AE1D118B1}",
+              "@DurationType": "Infinite",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "282297419",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Rise.wav",
+                  "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Engine_Rise_73643CFA.wem"
+                }
+              },
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "13124816",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_007.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_007_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "23193720",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_003.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_003_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "28713672",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_008.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_008_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "34240619",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_003.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_003_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "57252483",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_004.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_004_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "179065736",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_001_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "217935669",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "231329605",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_004.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_004_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "284902358",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Medium_003.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Medium_003_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "389415012",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "440349506",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_006.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_006_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "469040283",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_001_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "541972755",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_006.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_006_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "623151011",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_006.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_006_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "624536452",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_005.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Whoosh_005_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "678311186",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_001_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "749963846",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_005.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_005_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "780127900",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_007.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_007_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "823080664",
+                    "@Language": "SFX",
+                    "ShortName": "UI_Battle_ZongGong_Start.wav",
+                    "Path": "SFX\\UI_Battle_ZongGong_Start_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "890194446",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_005.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_005_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "918561974",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Medium_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Medium_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "964676970",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Medium_001.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Medium_001_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1005100596",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_004.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_004_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1036881360",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_002.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Fast_002_CD8EDA95.wem"
+                  },
+                  {
+                    "@Id": "1039030804",
+                    "@Language": "SFX",
+                    "ShortName": "SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_003.wav",
+                    "Path": "SFX\\SFX_Battle\\Amb\\ZongGong\\SFX_Battle_Amb_ZongGong_Passby_Car_003_CD8EDA95.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1413977491",
+              "@Name": "Set_Game_Parameter_Music_Battle_SkillDrag_Off",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Set_Game_Parameter_Music_Battle_SkillDrag_Off",
+              "@GUID": "{E85CF9D5-3A7C-4594-B473-4E5B404E5C77}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "628678495",
+              "@Name": "Set_Game_Parameter_Music_Battle_SkillDrag_On",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\Set_Game_Parameter_Music_Battle_SkillDrag_On",
+              "@GUID": "{AF7F57BF-2CD2-48AE-BC3F-9219B333823D}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            },
+            {
+              "@Id": "348579757",
+              "@Name": "Stop_UI_Battle_Rogue_Hud_Score",
+              "@ObjectPath": "\\Events\\UI\\UI_Battle\\UI_Rogue\\Stop_UI_Battle_Rogue_Hud_Score",
+              "@GUID": "{529EF4C2-2094-4B4A-9E30-D705DD896076}",
+              "@MaxAttenuation": "0.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0."
+            }
+          ]
+        },
+        "GameParameters": {
+          "GameParameter": {
+            "@Id": "2035457160",
+            "@Name": "ListenerCone",
+            "@ObjectPath": "\\Game Parameters\\SFX\\ListenerCone",
+            "@GUID": "{62025418-B620-4100-A7B8-59A00ED2D2B9}"
+          }
+        }
+      }
+    }
+  }
+}

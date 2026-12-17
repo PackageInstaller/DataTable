@@ -1,0 +1,112 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3663638884",
+        "@GUID": "{D4350132-57B8-468B-9CA2-CB3924449613}",
+        "@Language": "SFX",
+        "@Hash": "1252935255",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Nana003_Ending\\BNK_VO_Dating_Nana003_Ending",
+        "ShortName": "BNK_VO_Dating_Nana003_Ending",
+        "Path": "BNK_VO_Dating_Nana003_Ending.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3038246608",
+              "@Name": "Play_VO_Dating_Nana003_Ending_001_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Nana003_Ending\\Play_VO_Dating_Nana003_Ending_001_Nana",
+              "@GUID": "{BFD5B10F-4ACD-4A8A-8570-2FD3CB1C941F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1697526629",
+              "@Name": "Play_VO_Dating_Nana003_Ending_002_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Nana003_Ending\\Play_VO_Dating_Nana003_Ending_002_Nana",
+              "@GUID": "{2F9C997F-9B4F-41AE-9C7B-3B67B4BCEE12}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "444835562",
+              "@Name": "Play_VO_Dating_Nana003_Ending_003_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Nana003_Ending\\Play_VO_Dating_Nana003_Ending_003_Nana",
+              "@GUID": "{82B18658-F099-4715-B5D0-57F85E14BB72}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3807288255",
+              "@Name": "Play_VO_Dating_Nana003_Ending_004_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Nana003_Ending\\Play_VO_Dating_Nana003_Ending_004_Nana",
+              "@GUID": "{D2DC9D35-624A-4587-9937-83F350F76B8D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1937398340",
+              "@Name": "Play_VO_Dating_Nana003_Ending_005_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Nana003_Ending\\Play_VO_Dating_Nana003_Ending_005_Nana",
+              "@GUID": "{5EFA0C6C-AD51-4A03-9DD3-B60AA2018240}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3604921273",
+              "@Name": "Play_VO_Dating_Nana003_Ending_006_Nana",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Dating\\VO_Dating_Nana003_Ending\\Play_VO_Dating_Nana003_Ending_006_Nana",
+              "@GUID": "{58BF146E-B669-4BA3-B94C-94DD7656B2D9}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1785021977",
+              "@Name": "VO_Dating_Nana003_Ending_001_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending_001_Nana\\VO_Dating_Nana003_Ending_001_Nana",
+              "@GUID": "{5DB589F5-C0C7-4B09-AEDB-F5082E35D3AB}"
+            },
+            {
+              "@Id": "75922340",
+              "@Name": "VO_Dating_Nana003_Ending_002_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending_002_Nana\\VO_Dating_Nana003_Ending_002_Nana",
+              "@GUID": "{5FD64DAA-1E08-4DC8-8945-F90DFDD781F1}"
+            },
+            {
+              "@Id": "2316977567",
+              "@Name": "VO_Dating_Nana003_Ending_003_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending_003_Nana\\VO_Dating_Nana003_Ending_003_Nana",
+              "@GUID": "{40E101D3-76DA-44D2-93F4-46CF430F2A4F}"
+            },
+            {
+              "@Id": "3249492170",
+              "@Name": "VO_Dating_Nana003_Ending_004_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending_004_Nana\\VO_Dating_Nana003_Ending_004_Nana",
+              "@GUID": "{3B497101-B765-42D3-AD86-DD18ECA32275}"
+            },
+            {
+              "@Id": "578381253",
+              "@Name": "VO_Dating_Nana003_Ending_005_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending_005_Nana\\VO_Dating_Nana003_Ending_005_Nana",
+              "@GUID": "{760E7CAB-BE8B-4ED8-9EE3-18F3B726E27A}"
+            },
+            {
+              "@Id": "1123478448",
+              "@Name": "VO_Dating_Nana003_Ending_006_Nana",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Dating\\VO_Dating\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending\\VO_Dating_Nana003_Ending_006_Nana\\VO_Dating_Nana003_Ending_006_Nana",
+              "@GUID": "{EED71DBF-9D56-4A8E-93AD-97CE04213EB3}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

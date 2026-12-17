@@ -1,0 +1,320 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3210633311",
+        "@GUID": "{E57651DE-CDAB-40E8-BB28-318FD374DD92}",
+        "@Language": "SFX",
+        "@Hash": "888832021",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\BNK_VO_Character_Moyashi_Mood",
+        "ShortName": "BNK_VO_Character_Moyashi_Mood",
+        "Path": "BNK_VO_Character_Moyashi_Mood.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1353970124",
+              "@Name": "Play_VO_Character_Moyashi_Mood_But",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_But",
+              "@GUID": "{00E0751B-6130-411A-9B5D-2204014476A1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1286859529",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Bye",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Bye",
+              "@GUID": "{845DD516-4ACB-4EDB-80B7-E855DE438170}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3526032057",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Comfort",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Comfort",
+              "@GUID": "{45F7BEAC-551B-46F2-A736-8D8A331285F3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1420933399",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Cuz",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Cuz",
+              "@GUID": "{EC95EDB3-17B7-487F-AD87-083567D8A0BF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3274855940",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Echo",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Echo",
+              "@GUID": "{65CC6C29-E25B-4016-BA08-5DC2C31179B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1202259534",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Guess",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Guess",
+              "@GUID": "{E0C3743A-BCC4-4A0C-85BA-2A3501000E3A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1620605525",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Hello_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Hello_A",
+              "@GUID": "{F17D30BC-9F1B-4FDB-A4EA-10E743F52866}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1620605526",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Hello_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Hello_B",
+              "@GUID": "{CE7160C1-68A5-45B3-9FAC-955D09CE638B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "765354154",
+              "@Name": "Play_VO_Character_Moyashi_Mood_HowAbout",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_HowAbout",
+              "@GUID": "{76704328-A1B7-48E2-86BB-5920F513E243}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4050060954",
+              "@Name": "Play_VO_Character_Moyashi_Mood_LookThis_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_LookThis_A",
+              "@GUID": "{F83F0BD0-D1E8-4DFB-B82E-54616E0DE5A0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4050060953",
+              "@Name": "Play_VO_Character_Moyashi_Mood_LookThis_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_LookThis_B",
+              "@GUID": "{14AE28C0-271B-4D21-82D2-F56E09DB21AB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "659808699",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Nani_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Nani_A",
+              "@GUID": "{FE769A0E-9E60-4EBE-A925-B9F318B2DC33}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "659808696",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Nani_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Nani_B",
+              "@GUID": "{65B295E6-D488-4910-B36E-AA115CBEBB80}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "21505878",
+              "@Name": "Play_VO_Character_Moyashi_Mood_No",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_No",
+              "@GUID": "{F6BC73D4-E388-4219-A6AB-819EDB94DCDE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1519774741",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Now",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Now",
+              "@GUID": "{DC27F6EC-7225-46CB-A286-2DA2F0C8B480}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4728269",
+              "@Name": "Play_VO_Character_Moyashi_Mood_OK",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_OK",
+              "@GUID": "{4EAC17D7-63BE-42F4-9546-1A782FCF27DA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1135460911",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Past_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Past_A",
+              "@GUID": "{E67D1CB3-4154-47D6-8ED2-88EE7D32BD35}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1135460908",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Past_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Past_B",
+              "@GUID": "{06FCD311-5DFF-47D2-8CA6-3CAEDCFC3ACB}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "474501589",
+              "@Name": "Play_VO_Character_Moyashi_Mood_So",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_So",
+              "@GUID": "{73CBFEF7-B194-44A7-BB6A-4A2403603AEA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "726848665",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Soga",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Soga",
+              "@GUID": "{7CCDC443-3A67-4897-8C2E-C0C95B8E131F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2222132125",
+              "@Name": "Play_VO_Character_Moyashi_Mood_What",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_What",
+              "@GUID": "{BBFC320C-6BE5-42EA-B650-66DDA3071843}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1623147432",
+              "@Name": "Play_VO_Character_Moyashi_Mood_Yes",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\Play_VO_Character_Moyashi_Mood_Yes",
+              "@GUID": "{48F763B0-74CF-4DE7-93E9-4A9B7AC7F584}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "3738742053",
+              "@Name": "VO_Character_Moyashi_Mood_But",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_But\\VO_Character_Moyashi_Mood_But",
+              "@GUID": "{AE5E646F-DD6A-4EE8-BABF-5867C9AEC1DE}"
+            },
+            {
+              "@Id": "3671631712",
+              "@Name": "VO_Character_Moyashi_Mood_Bye",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Bye\\VO_Character_Moyashi_Mood_Bye",
+              "@GUID": "{F1ACE244-A471-4DF5-A931-7B75E1FCF923}"
+            },
+            {
+              "@Id": "1195072852",
+              "@Name": "VO_Character_Moyashi_Mood_Comfort",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Comfort\\VO_Character_Moyashi_Mood_Comfort",
+              "@GUID": "{5BD159D6-4028-429C-A549-944126AF8B6D}"
+            },
+            {
+              "@Id": "3403439894",
+              "@Name": "VO_Character_Moyashi_Mood_Cuz",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Cuz\\VO_Character_Moyashi_Mood_Cuz",
+              "@GUID": "{B0CB6AA9-296B-4F1D-BA6F-F681F9A99C50}"
+            },
+            {
+              "@Id": "1446113619",
+              "@Name": "VO_Character_Moyashi_Mood_Echo",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Echo\\VO_Character_Moyashi_Mood_Echo",
+              "@GUID": "{76457991-BEFD-4F18-A324-5ED6918E8413}"
+            },
+            {
+              "@Id": "2163546959",
+              "@Name": "VO_Character_Moyashi_Mood_Guess",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Guess\\VO_Character_Moyashi_Mood_Guess",
+              "@GUID": "{5C6FAB62-B8C7-4C95-91DA-3BC51D18E00E}"
+            },
+            {
+              "@Id": "2442414972",
+              "@Name": "VO_Character_Moyashi_Mood_Hello_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Hello_A\\VO_Character_Moyashi_Mood_Hello_A",
+              "@GUID": "{8FFC2B61-B618-4742-BEBD-05457F0E59F2}"
+            },
+            {
+              "@Id": "2442414975",
+              "@Name": "VO_Character_Moyashi_Mood_Hello_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Hello_B\\VO_Character_Moyashi_Mood_Hello_B",
+              "@GUID": "{54E885D7-F702-4D5A-8D17-1A5C0959A46B}"
+            },
+            {
+              "@Id": "2996556333",
+              "@Name": "VO_Character_Moyashi_Mood_HowAbout",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_HowAbout\\VO_Character_Moyashi_Mood_HowAbout",
+              "@GUID": "{E36091A1-1872-4DF6-AE25-4CC9950550EB}"
+            },
+            {
+              "@Id": "171411925",
+              "@Name": "VO_Character_Moyashi_Mood_LookThis_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_LookThis_A\\VO_Character_Moyashi_Mood_LookThis_A",
+              "@GUID": "{E7FF64C4-0F35-4E25-B275-B592BB53B6F0}"
+            },
+            {
+              "@Id": "171411926",
+              "@Name": "VO_Character_Moyashi_Mood_LookThis_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_LookThis_B\\VO_Character_Moyashi_Mood_LookThis_B",
+              "@GUID": "{D381D3AA-BE58-44C9-AB01-7001E3A12A17}"
+            },
+            {
+              "@Id": "3727855328",
+              "@Name": "VO_Character_Moyashi_Mood_Nani_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Nani_A\\VO_Character_Moyashi_Mood_Nani_A",
+              "@GUID": "{1AA28F49-DEEE-4187-BAC6-6B877FD2421E}"
+            },
+            {
+              "@Id": "3727855331",
+              "@Name": "VO_Character_Moyashi_Mood_Nani_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Nani_B\\VO_Character_Moyashi_Mood_Nani_B",
+              "@GUID": "{272B8707-ADF4-48E1-9910-262BCECAC8DD}"
+            },
+            {
+              "@Id": "3650514525",
+              "@Name": "VO_Character_Moyashi_Mood_No",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_No\\VO_Character_Moyashi_Mood_No",
+              "@GUID": "{9C88DCA1-584F-4CB2-A66D-2629B75FCEDB}"
+            },
+            {
+              "@Id": "3838819344",
+              "@Name": "VO_Character_Moyashi_Mood_Now",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Now\\VO_Character_Moyashi_Mood_Now",
+              "@GUID": "{987F9FA3-68C5-4D7F-A5DA-1ADC5135628E}"
+            },
+            {
+              "@Id": "3667292078",
+              "@Name": "VO_Character_Moyashi_Mood_OK",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_OK\\VO_Character_Moyashi_Mood_OK",
+              "@GUID": "{3E917586-29FB-4648-8596-3A608BABB76E}"
+            },
+            {
+              "@Id": "630959152",
+              "@Name": "VO_Character_Moyashi_Mood_Past_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Past_A\\VO_Character_Moyashi_Mood_Past_A",
+              "@GUID": "{567AF1AA-C387-4093-A68C-A09DB48947E0}"
+            },
+            {
+              "@Id": "630959155",
+              "@Name": "VO_Character_Moyashi_Mood_Past_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Past_B\\VO_Character_Moyashi_Mood_Past_B",
+              "@GUID": "{11C149E6-79FD-48FE-AAFF-539289C2E88A}"
+            },
+            {
+              "@Id": "4002844462",
+              "@Name": "VO_Character_Moyashi_Mood_So",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_So\\VO_Character_Moyashi_Mood_So",
+              "@GUID": "{E9508808-2E45-4892-BF49-A1E10F65A83A}"
+            },
+            {
+              "@Id": "827855638",
+              "@Name": "VO_Character_Moyashi_Mood_Soga",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Soga\\VO_Character_Moyashi_Mood_Soga",
+              "@GUID": "{876EAC14-A645-4CC3-8383-BF723565A507}"
+            },
+            {
+              "@Id": "201065550",
+              "@Name": "VO_Character_Moyashi_Mood_What",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_What\\VO_Character_Moyashi_Mood_What",
+              "@GUID": "{FDA41C14-9344-4098-9CCB-C83A0A703B7E}"
+            },
+            {
+              "@Id": "3203094369",
+              "@Name": "VO_Character_Moyashi_Mood_Yes",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterMood\\VO_CharacterMood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood\\VO_Character_Moyashi_Mood_Yes\\VO_Character_Moyashi_Mood_Yes",
+              "@GUID": "{C2788E08-BF47-4547-A0F0-07ABBCF8E342}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

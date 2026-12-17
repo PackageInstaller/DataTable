@@ -1,0 +1,224 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Game/SMG/Configs/DataTables/Tutorial/STutorialDialogueConfigRow.STutorialDialogueConfigRow",
+  "count": 31,
+  "rows": {
+    "Prologue_020_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "很好，<TutorialTextSP>破韧状态</>的癔兽会受到<TutorialTextSP>更多伤害</>，持续开火吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0207_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "Prologue_021_Nana": {
+      "CharacterID": 101,
+      "DialogueText": "当总攻值获取达到上限时，按钮将会亮起，点击即可开启总攻。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_PROLevel_0404_Nana",
+      "bAutoGenVoiceID": false
+    },
+    "PrologueMap_001": {
+      "CharacterID": 101,
+      "DialogueText": "领航员，我知道你心中还有很多疑问……但现在不是解释的时候。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Prologue_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "PrologueMap_002": {
+      "CharacterID": 101,
+      "DialogueText": "癔兽正在逼近，当务之急是摆脱它们，快抓紧我！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Prologue_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_001_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "为了对抗癔兽，我们需要更多的队友，领航员，来这边！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_002_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这是灵泊巴士建造者留下的特殊电话，用来在紧急情况下联络RIDER。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_003_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这个电话只有领航员才能使用。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_004_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "激活电话需要使用寻海古币。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_005_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "喵，来试试联络RIDER吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_006_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_006_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "此刻你心中的数字，或许就是联络心仪RIDER的号码。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_007_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_007_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "快来拨通电话，联络RIDER吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Gacha_008_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_008_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "想要精准地联络到心仪的RIDER，可以点击这里。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_CharaGacha_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_009_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "选择想见的RIDER，达成条件就能^C_100%^与她相遇。马上试试吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_CharaGacha_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_010_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "想要精准地找到中意的机车，可以点击这里。",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_VehiclGacha_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Gacha_011_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "选择想要的机车，就能大幅提升它的出现几率。快行动吧!",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_VehiclGacha_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Guka_IntroduceStickerArea_Mute": {
+      "CharacterID": -1,
+      "DialogueText": "这里是贴纸展示区域。将展示领航员所有收集的贴纸。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Guka_IntroduceBoardArea_Mute": {
+      "CharacterID": -1,
+      "DialogueText": "这里是底板区域。将已获得的贴纸拖拽到底板上进行装饰吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Guka_IntroduceSwitcther_Mute": {
+      "CharacterID": -1,
+      "DialogueText": "点击切换按钮，可切换至排行榜名片进行装饰~",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroTime_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "你终于来了！这儿可是和RIDER一起放松的好地方喵~",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Moment_001_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroRiderSelection_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "在这里可以选择你喜欢的RIDER。如果解锁了流转时光活动，就可以在流转的时光中邂逅不同的RIDER了喵！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Moment_002_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroSetFreeTime_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "当领航员想和RIDER一起度过闲暇时光的时候，就从这里【开启时光】吧。",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Moment_003_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroCollection_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里可以查看藏品的收集进度。在意的话就和她共度一次完整的时光试试吧！",
+      "HintText": "点击任意处",
+      "VoiceID": "Play_VO_Tutorial_Moment_004_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_SetAsLobby_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "点击这里把RIDER设置成大厅陪伴角色。等领航员回到大厅时，她就会在那里陪着你了……感觉还不错吧？",
+      "HintText": "点击高亮处",
+      "VoiceID": "Play_VO_Tutorial_Moment_005_Kyre",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroTimeProgress_Mute": {
+      "CharacterID": -1,
+      "DialogueText": "随着时间流逝，时光进度会向前推进。进度条满后会触发特殊互动，进入下一阶段。点击可展开查看与该角色累计度过的时间。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroTimeCollection_Mute": {
+      "CharacterID": -1,
+      "DialogueText": "与角色共度时光时，有概率会获得角色送出的藏品。点击可查看藏品收集情况。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroSaveLogic_Mute": {
+      "CharacterID": -1,
+      "DialogueText": "可随时退出时光。时光进度将被自动保存。",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_EnterDesktopAccompany_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "领航员，打开<TutorialTextSP>桌面陪伴</>时，RIDER们可以在电脑桌面上陪伴你了！<TutorialTextSP>休憩</>和<TutorialTextSP>时光</>都可以进行陪伴哦。",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroDesktopAccompanyVolume_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "这里可以设置桌面陪伴模式下的<TutorialTextSP>音频</>是否关闭，当领航员想要安静的陪伴时，可以勾选哦！",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_ActivateDesktopAccompanyModel_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "快来试试吧！",
+      "HintText": "点击高亮处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroHowToOperate_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "按住鼠标左键可以拖动RIDER位置，鼠标滚轮可以调整RIDER大小",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    },
+    "Accompany_IntroHowToExit_Kyre": {
+      "CharacterID": 0,
+      "DialogueText": "鼠标<TutorialTextSP>右键点击</>角色，可以选择<TutorialTextSP>退出桌面陪伴</>",
+      "HintText": "点击任意处",
+      "VoiceID": "",
+      "bAutoGenVoiceID": false
+    }
+  }
+}

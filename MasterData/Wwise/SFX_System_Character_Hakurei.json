@@ -1,0 +1,855 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4187939656",
+        "@GUID": "{FD0D92B3-01BB-4E7F-B037-1A79B8264148}",
+        "@Language": "SFX",
+        "@Hash": "523055407",
+        "ObjectPath": "\\SoundBanks\\SFX_System\\SFX_System_Character_Hakurei",
+        "ShortName": "SFX_System_Character_Hakurei",
+        "Path": "SFX_System_Character_Hakurei.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2600238285",
+              "@Name": "Play_SFX_System_Hakurei_Gacha_Click",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Gacha_Click",
+              "@GUID": "{2FC12F18-B58F-483C-9861-3E3CFCDBAD08}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.068604",
+              "@DurationMax": "2.068604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "777391704",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2450948741",
+              "@Name": "Play_SFX_System_Hakurei_Gacha_Post",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Gacha_Post",
+              "@GUID": "{442FFA85-D557-450B-938E-4468585808BB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.352966",
+              "@DurationMax": "3.352966",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1050265081",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Post.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Post_17B9DAE6.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "725966954",
+              "@Name": "Play_SFX_System_Hakurei_Gacha_Pre",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Gacha_Pre",
+              "@GUID": "{5881906B-9D8D-4FC8-80B3-96B1A92AC07D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.318208",
+              "@DurationMax": "6.318208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "840224473",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Pre.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Pre_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "751960982",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Begin_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Begin_01",
+              "@GUID": "{2E93F3ED-577B-4A98-AAE8-D9F653121D25}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.713521",
+              "@DurationMax": "6.713521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "614556425",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Begin_01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Begin_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "751960981",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Begin_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Begin_02",
+              "@GUID": "{33EC427B-1AE4-4ACB-9DA4-849ADE81309F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.783625",
+              "@DurationMax": "5.783625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "869067037",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Begin_02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Begin_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1180442890",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_CharacterSelect",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_CharacterSelect",
+              "@GUID": "{81FF3010-8645-4271-AEBA-099593ADF04A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.757688",
+              "@DurationMax": "6.757688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "142662612",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hakurei_Lobby_CharacterSelect.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hakurei_Lobby_CharacterSelect_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "222253092",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_End",
+              "@GUID": "{CDF46C0D-7681-4FB7-85FA-FB2F0D25292E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.208896",
+              "@DurationMax": "8.208896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "638299098",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3047219594",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter01_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter01_01",
+              "@GUID": "{F565F42B-E9A2-4D87-8887-33BE8B302AD3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.820979",
+              "@DurationMax": "4.820979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "352336202",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Inter01_01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Inter01_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3047219593",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter01_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter01_02",
+              "@GUID": "{6634E97A-E39F-4214-BC35-38AD3078F21C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "10.447145",
+              "@DurationMax": "10.447145",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "578441994",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Inter01_02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Inter01_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "827087160",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter01_End_01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter01_End_01",
+              "@GUID": "{3B9D1C2B-3894-4C81-98C7-6A78835FC69F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.501042",
+              "@DurationMax": "2.501042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "920763894",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter01_End_01.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter01_End_01_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "827087163",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter01_End_02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter01_End_02",
+              "@GUID": "{4AE4C07E-57A3-48A6-B19E-07C87BC89F76}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.869417",
+              "@DurationMax": "3.869417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1055467646",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter01_End_02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter01_End_02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "695863209",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter01_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter01_Start",
+              "@GUID": "{0AB62922-3A58-4947-AFA8-FFCD58E63FB9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.923584",
+              "@DurationMax": "6.923584",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1040849069",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter01_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter01_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3897423271",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter02",
+              "@GUID": "{D9F37E7E-89EB-430D-92BD-AE4403DD8251}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.068604",
+              "@DurationMax": "2.068604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "777391704",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "909769804",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter02_a1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter02_a1",
+              "@GUID": "{1D7D1392-F69D-4752-B5F6-1974F52509AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.162917",
+              "@DurationMax": "8.162917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "379099367",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Inter02_a1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Inter02_a1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "909769807",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter02_a2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter02_a2",
+              "@GUID": "{00AE19E3-C508-4A80-94CC-E317262B9690}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.488417",
+              "@DurationMax": "7.488417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "497685664",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Inter02_a2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Inter02_a2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1883166697",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter02_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter02_End",
+              "@GUID": "{D5D6D996-7DA1-40C1-B0C2-A6EC12DCBC45}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.725167",
+              "@DurationMax": "4.725167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "858025093",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter02_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter02_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2776694538",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter02_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter02_Start",
+              "@GUID": "{C9CF6F7A-A2B9-473B-BF0C-087BEB2D8C83}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.863354",
+              "@DurationMax": "6.863354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "3304098",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter02_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter02_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2751487052",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter03_End",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter03_End",
+              "@GUID": "{0DEBED6D-0F41-4A3F-99DC-F583D3AE1522}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "9.209084",
+              "@DurationMax": "9.209084",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "488416239",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter03_End.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter03_End_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3209277615",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Inter03_Start",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Inter03_Start",
+              "@GUID": "{840DA40B-714C-4810-AE7B-CA01DE9D095F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "8.546625",
+              "@DurationMax": "8.546625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "754796944",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter03_Start.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Inter03_Start_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3493044863",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Motorshow_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Motorshow_1",
+              "@GUID": "{0410AE98-B96F-490B-9EDC-F23D459A33EB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.482109",
+              "@DurationMax": "7.482109",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "385358938",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Motorshow_1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Motorshow_1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3493044860",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Motorshow_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Motorshow_2",
+              "@GUID": "{27DCD39B-C613-4069-A9D6-42743E171AEC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.482109",
+              "@DurationMax": "7.482109",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "19552733",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Motorshow_2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_Motorshow_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "2532021849",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_MotorShow_SpecialIdle",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_MotorShow_SpecialIdle",
+              "@GUID": "{6619D89E-075A-4857-865B-BDDCDEE7B018}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "7.715307",
+              "@DurationMax": "7.715307",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "353972567",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_MotorShow_SpecialIdle.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Lobby_MotorShow_SpecialIdle_F34B16F2.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1484310100",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Overview_1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Overview_1",
+              "@GUID": "{25245FD0-C061-4AD3-BCE1-43C30A39D5CB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.420223",
+              "@DurationMax": "3.420223",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1050720094",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hakurei_Lobby_Overview_1.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hakurei_Lobby_Overview_1_95ACE4C6.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1484310103",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Overview_2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Overview_2",
+              "@GUID": "{05D5DB32-CBFE-4047-8D4D-FA64A5779D64}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.782875",
+              "@DurationMax": "2.782875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "915220478",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hakurei_Lobby_Overview_2.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hakurei_Lobby_Overview_2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1484310102",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Overview_3",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Overview_3",
+              "@GUID": "{BD0B55E3-AF3A-48FA-8384-22986E00E7F9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.716",
+              "@DurationMax": "2.716",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "344818333",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hakurei_Lobby_Overview_3.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hakurei_Lobby_Overview_3_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1484310097",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Overview_4",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Overview_4",
+              "@GUID": "{518A64FE-0830-4408-A64F-D4F5CED77A48}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.906813",
+              "@DurationMax": "1.906813",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "917364534",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hakurei_Lobby_Overview_4.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hakurei_Lobby_Overview_4_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1484310096",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Overview_5",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Overview_5",
+              "@GUID": "{610670B9-4FB5-4237-BE2E-A7A1F6323E84}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.730958",
+              "@DurationMax": "2.730958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "611498508",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hakurei_Lobby_Overview_5.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hakurei_Lobby_Overview_5_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1484310099",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Overview_6",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Overview_6",
+              "@GUID": "{5D70BDE2-7B20-4744-BFB8-8EFD6DCD15AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.880812",
+              "@DurationMax": "2.880812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "655148982",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hakurei_Lobby_Overview_6.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hakurei_Lobby_Overview_6_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1484310098",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Overview_7",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Overview_7",
+              "@GUID": "{D37A414B-703D-479F-97EC-F9B11C485EDD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.1175",
+              "@DurationMax": "4.1175",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "230474823",
+                  "@Language": "SFX",
+                  "ShortName": "LobbyShow\\SFX_System_Hakurei_Lobby_Overview_7.wav",
+                  "Path": "SFX\\LobbyShow\\SFX_System_Hakurei_Lobby_Overview_7_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1903300897",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Rand01",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Rand01",
+              "@GUID": "{05439DAA-C723-4A61-8CCA-5B882EE9E8CF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.068604",
+              "@DurationMax": "2.068604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "777391704",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Click.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Hakurei_Gacha_Click_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3059413902",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Rand01_a1",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Rand01_a1",
+              "@GUID": "{B2B58D27-792B-4064-BF46-0B445FA4AFC7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.936542",
+              "@DurationMax": "6.936542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "470343955",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Rand01_a1.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Rand01_a1_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "3059413901",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Rand01_a2",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Rand01_a2",
+              "@GUID": "{E84738C7-BD19-4A41-BC5C-8B5BAF5D6583}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.775375",
+              "@DurationMax": "6.775375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "586012594",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Rand01_a2.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Rand01_a2_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            },
+            {
+              "@Id": "1903300898",
+              "@Name": "Play_SFX_System_Hakurei_Lobby_Rand02",
+              "@ObjectPath": "\\Events\\SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei\\Play_SFX_System_Hakurei_Lobby_Rand02",
+              "@GUID": "{F91476BC-BAD6-45E1-B0B2-0863150B1BEA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.484708",
+              "@DurationMax": "5.484708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "550325008",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Rand02.wav",
+                  "Path": "SFX\\SFX_System\\SFX_System_Character\\SFX_System_Character_Hakurei_Lobby_Rand02_CD8EDA95.wem"
+                }
+              },
+              "AuxBusSends": {
+                "AuxBus": {
+                  "@Id": "2517217545",
+                  "@Name": "SFX_System_Reverb",
+                  "@ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus\\SFX\\Bus_SFX\\SFX_System\\SFX_System_Reverb",
+                  "@GUID": "{B2B15A49-7B8F-43ED-BE5D-56D78657EE88}"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

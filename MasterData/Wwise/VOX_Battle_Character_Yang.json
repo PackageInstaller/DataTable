@@ -1,0 +1,1049 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1125066963",
+        "@GUID": "{3E2BE724-A9FD-4778-BF05-CB7D7DE30702}",
+        "@Language": "Japanese",
+        "@Hash": "686250999",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang",
+        "ShortName": "VOX_Battle_Character_Yang",
+        "Path": "Japanese\\VOX_Battle_Character_Yang.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2727262052",
+              "@Name": "Play_VOX_Battle_Character_Yang_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Birth",
+              "@GUID": "{C329E428-4FB5-4C04-8512-548E73AA18F7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.455812",
+              "@DurationMax": "4.342479",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "531118587",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Birth_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "847355886",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Birth_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2665776672",
+              "@Name": "Play_VOX_Battle_Character_Yang_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Birth_001",
+              "@GUID": "{A5FE63C4-C1F4-4FFB-91EF-AE8AC9EDE693}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.455812",
+              "@DurationMax": "2.455812",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "531118587",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2665776675",
+              "@Name": "Play_VOX_Battle_Character_Yang_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Birth_002",
+              "@GUID": "{D7D5A8F2-E098-4401-A78A-F26CF7938D56}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.342479",
+              "@DurationMax": "4.342479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "847355886",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2580558089",
+              "@Name": "Play_VOX_Battle_Character_Yang_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Death",
+              "@GUID": "{499C6084-D1F4-4437-88BB-2BCCE034C979}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.225563",
+              "@DurationMax": "3.510083",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "231027445",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Death_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "381856159",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Death_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "811698989",
+              "@Name": "Play_VOX_Battle_Character_Yang_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Death_001",
+              "@GUID": "{04700173-7CC2-4BF7-BC57-0180FA104963}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.225563",
+              "@DurationMax": "2.225563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "231027445",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "811698990",
+              "@Name": "Play_VOX_Battle_Character_Yang_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Death_002",
+              "@GUID": "{16426841-19BC-4267-B596-B61BBE9A05AB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.510083",
+              "@DurationMax": "3.510083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "381856159",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1196972342",
+              "@Name": "Play_VOX_Battle_Character_Yang_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_FinallyKill",
+              "@GUID": "{6D7C6D6D-5D82-4A9F-A0D3-13D5BFBDEBBE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.356458",
+              "@DurationMax": "3.488875",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "246557744",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FinallyKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FinallyKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1012001160",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FinallyKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FinallyKill_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2079588398",
+              "@Name": "Play_VOX_Battle_Character_Yang_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_FinallyKill_001",
+              "@GUID": "{7635F9ED-5907-4141-98F2-BBE99674280D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.488875",
+              "@DurationMax": "3.488875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "246557744",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2079588397",
+              "@Name": "Play_VOX_Battle_Character_Yang_FinallyKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_FinallyKill_002",
+              "@GUID": "{B558DB7F-1D34-42A3-A95C-5216C60F265F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.356458",
+              "@DurationMax": "3.356458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1012001160",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FinallyKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FinallyKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1631312730",
+              "@Name": "Play_VOX_Battle_Character_Yang_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_FullAttack",
+              "@GUID": "{1ACAC909-B448-4F2F-B08A-94E5DE8BDF3D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.619104",
+              "@DurationMax": "3.322313",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "89395034",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "430496342",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "979173889",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "161866730",
+              "@Name": "Play_VOX_Battle_Character_Yang_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_FullAttack_001",
+              "@GUID": "{4FB2D569-8483-4CB4-AF1A-6C305FF2FC2E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.322313",
+              "@DurationMax": "3.322313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "430496342",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "161866729",
+              "@Name": "Play_VOX_Battle_Character_Yang_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_FullAttack_002",
+              "@GUID": "{5E789C98-0A98-4EFC-882B-20F4A1A0E61D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.625146",
+              "@DurationMax": "2.625146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "89395034",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "161866728",
+              "@Name": "Play_VOX_Battle_Character_Yang_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_FullAttack_003",
+              "@GUID": "{D22DEE3E-1A17-45C6-8D6E-9F75F3052C28}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.619104",
+              "@DurationMax": "2.619104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "979173889",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "264351522",
+              "@Name": "Play_VOX_Battle_Character_Yang_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Hint_001",
+              "@GUID": "{4110A216-F212-4571-B675-86861FE440B4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.276417",
+              "@DurationMax": "2.276417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "482371009",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2606369923",
+              "@Name": "Play_VOX_Battle_Character_Yang_Hint_02",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Hint_02",
+              "@GUID": "{53CB7143-646F-4B10-B44B-EBE7BC40985F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.276417",
+              "@DurationMax": "2.276417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "482371009",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2885752234",
+              "@Name": "Play_VOX_Battle_Character_Yang_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Hurt",
+              "@GUID": "{390A8159-A9F0-4E61-BE39-A19E1C0AC833}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.691521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "98599652",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "384192017",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "789033436",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2471594362",
+              "@Name": "Play_VOX_Battle_Character_Yang_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Hurt_001",
+              "@GUID": "{90D8BB46-7913-4A61-A9F1-4AA9928F745E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.670062",
+              "@DurationMax": "0.670062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "384192017",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2471594361",
+              "@Name": "Play_VOX_Battle_Character_Yang_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Hurt_002",
+              "@GUID": "{09E70AE1-3931-4CBE-92CE-F097029B4DEF}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.668667",
+              "@DurationMax": "0.668667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "789033436",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2471594360",
+              "@Name": "Play_VOX_Battle_Character_Yang_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Hurt_003",
+              "@GUID": "{40E19CE7-E560-4605-A238-C5C950318D57}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.691521",
+              "@DurationMax": "0.691521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "98599652",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1878726860",
+              "@Name": "Play_VOX_Battle_Character_Yang_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Injury",
+              "@GUID": "{64B81962-598A-46D9-934D-B2E2D54C5AE4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "3.222208",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "168057050",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Injury_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Injury_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "646123321",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Injury_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Injury_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1846963512",
+              "@Name": "Play_VOX_Battle_Character_Yang_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Injury_001",
+              "@GUID": "{5BAFD205-4F03-4198-A358-A3DA7887DF5C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.222208",
+              "@DurationMax": "3.222208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "646123321",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1846963515",
+              "@Name": "Play_VOX_Battle_Character_Yang_Injury_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Injury_002",
+              "@GUID": "{E22DED4F-6C4A-456B-896A-3B10A0B1E13C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.793542",
+              "@DurationMax": "2.793542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "168057050",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Injury_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Injury_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1062942608",
+              "@Name": "Play_VOX_Battle_Character_Yang_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_NormalKill",
+              "@GUID": "{B81133C0-C044-4DE1-9F08-7707EDB41146}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.427771",
+              "@DurationMax": "1.867667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "90440757",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "219926861",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "705474452",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1590296820",
+              "@Name": "Play_VOX_Battle_Character_Yang_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_NormalKill_001",
+              "@GUID": "{D417E3C5-16A1-4166-9BA1-A8FB37CC6C81}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.520625",
+              "@DurationMax": "1.520625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "705474452",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1590296823",
+              "@Name": "Play_VOX_Battle_Character_Yang_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_NormalKill_002",
+              "@GUID": "{B01D5542-A956-443D-BEE9-7FCDADBE6F6C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.427771",
+              "@DurationMax": "1.427771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "219926861",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1590296822",
+              "@Name": "Play_VOX_Battle_Character_Yang_NormalKill_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_NormalKill_003",
+              "@GUID": "{1A2C2632-0722-4CC5-9D60-A494E75D3851}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.867667",
+              "@DurationMax": "1.867667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "90440757",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_NormalKill_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4049515786",
+              "@Name": "Play_VOX_Battle_Character_Yang_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Reload",
+              "@GUID": "{E5FC161D-8BE2-4DF5-AD2A-5991BFC443C4}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.988042",
+              "@DurationMax": "2.212917",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "587546681",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "870980324",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3701653402",
+              "@Name": "Play_VOX_Battle_Character_Yang_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Reload_001",
+              "@GUID": "{E16C7145-73DC-4F41-B2C6-43A681796A86}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.988042",
+              "@DurationMax": "1.988042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "587546681",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3701653401",
+              "@Name": "Play_VOX_Battle_Character_Yang_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Reload_002",
+              "@GUID": "{CF680391-64F9-43EE-8DBD-BCE58494F8FF}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.212917",
+              "@DurationMax": "2.212917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "870980324",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2781519453",
+              "@Name": "Play_VOX_Battle_Character_Yang_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Skill_Long",
+              "@GUID": "{DFACD6CF-C624-4CD1-B1A2-D43C5D01BA1B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.082604",
+              "@DurationMax": "2.850396",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "132753671",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Long_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Long_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "758484808",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Long_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Long_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1793532249",
+              "@Name": "Play_VOX_Battle_Character_Yang_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Skill_Long_001",
+              "@GUID": "{6DE9DB6D-9C99-4D77-8313-86458695F279}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.082604",
+              "@DurationMax": "2.082604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "132753671",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1793532250",
+              "@Name": "Play_VOX_Battle_Character_Yang_Skill_Long_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Skill_Long_002",
+              "@GUID": "{E0BF6A29-B8C8-4E51-B32A-BBB5184F5C08}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.850396",
+              "@DurationMax": "2.850396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "758484808",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Long_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Long_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1188179547",
+              "@Name": "Play_VOX_Battle_Character_Yang_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Skill_Short",
+              "@GUID": "{D54AC655-C690-4EAA-941F-96AE0B4BE36B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.521271",
+              "@DurationMax": "2.4255",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "516988081",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1032650638",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3942627003",
+              "@Name": "Play_VOX_Battle_Character_Yang_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Skill_Short_001",
+              "@GUID": "{5FBE23CD-4D5F-4654-A28D-E2A9CD063AE0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.4255",
+              "@DurationMax": "2.4255",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1032650638",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3942627000",
+              "@Name": "Play_VOX_Battle_Character_Yang_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Skill_Short_002",
+              "@GUID": "{8E8018F0-5165-4375-9B6D-44EB9C595656}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.521271",
+              "@DurationMax": "1.521271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "516988081",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2935045382",
+              "@Name": "Play_VOX_Battle_Character_Yang_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_SpecialAttack",
+              "@GUID": "{E1A64AED-7096-4585-8470-5BBF8CBA1B28}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.671958",
+              "@DurationMax": "2.671958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "429454431",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3037381054",
+              "@Name": "Play_VOX_Battle_Character_Yang_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_SpecialAttack_001",
+              "@GUID": "{B581778E-E5E4-4CD1-A0F5-4FF5809D1E15}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.671958",
+              "@DurationMax": "2.671958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "429454431",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2835250205",
+              "@Name": "Play_VOX_Battle_Character_Yang_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Switch",
+              "@GUID": "{3ACCD22B-66E0-4BE5-A42B-CB9468F786E5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.967542",
+              "@DurationMax": "3.960229",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "204372088",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "641191277",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1014762470",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4114923673",
+              "@Name": "Play_VOX_Battle_Character_Yang_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Switch_001",
+              "@GUID": "{BE2D1AAA-8F3A-4E29-9B67-337D516443B3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.022833",
+              "@DurationMax": "2.022833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "204372088",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4114923674",
+              "@Name": "Play_VOX_Battle_Character_Yang_Switch_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Switch_002",
+              "@GUID": "{C262B4F2-C1CA-435A-8AAB-437D054C19A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.967542",
+              "@DurationMax": "1.967542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1014762470",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4114923675",
+              "@Name": "Play_VOX_Battle_Character_Yang_Switch_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Switch_003",
+              "@GUID": "{F27E399B-48B0-4FDB-99C7-BC9F9F4097B1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.960229",
+              "@DurationMax": "3.960229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "641191277",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Switch_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2966988213",
+              "@Name": "Play_VOX_Battle_Character_Yang_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_UltraSkill_Long",
+              "@GUID": "{809F2E4C-A856-4438-A9E1-DAD3F2802B56}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.816",
+              "@DurationMax": "3.816",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "315514481",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4020763073",
+              "@Name": "Play_VOX_Battle_Character_Yang_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_UltraSkill_Long_001",
+              "@GUID": "{D018FE33-4F44-44F6-BABA-8B6BD7D44392}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.816",
+              "@DurationMax": "3.816",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "315514481",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4145810451",
+              "@Name": "Play_VOX_Battle_Character_Yang_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_UltraSkill_Short",
+              "@GUID": "{DA6A657A-6CDC-4010-87A9-10B2599ED4CB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.542938",
+              "@DurationMax": "1.542938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "702593623",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3147459139",
+              "@Name": "Play_VOX_Battle_Character_Yang_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_UltraSkill_Short_001",
+              "@GUID": "{02DB41CF-B24B-409D-A326-2AED4696555B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.542938",
+              "@DurationMax": "1.542938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "702593623",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "284762474",
+              "@Name": "Play_VOX_Battle_Character_Yang_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\Old\\Play_VOX_Battle_Character_Yang_Wave",
+              "@GUID": "{16DEBD63-F001-4655-8C7C-29007C2A7D1C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.926521",
+              "@DurationMax": "3.749771",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "567250883",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "607545114",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "929727815",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3830770618",
+              "@Name": "Play_VOX_Battle_Character_Yang_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Wave_001",
+              "@GUID": "{C50DA484-BB3D-4A1B-BDC6-FE263C7C1D06}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.123833",
+              "@DurationMax": "3.123833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "607545114",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3830770617",
+              "@Name": "Play_VOX_Battle_Character_Yang_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Wave_002",
+              "@GUID": "{B1E20212-0054-4A82-AAA3-CF53A200EB9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.749771",
+              "@DurationMax": "3.749771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "567250883",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3830770616",
+              "@Name": "Play_VOX_Battle_Character_Yang_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_Battle_Character_Yang_Wave_003",
+              "@GUID": "{3D427FE4-58DC-421B-BF69-DC7E4B95AD77}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.926521",
+              "@DurationMax": "2.926521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "929727815",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_Battle_Character_Yang_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1178507960",
+              "@Name": "Play_VOX_System_Character_Win_Yang_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_System_Character_Win_Yang_001",
+              "@GUID": "{3D74ED20-F884-4D7E-AA42-C0EEA864DD5D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.316521",
+              "@DurationMax": "3.316521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "600280653",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_System_Character_Win_Yang_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_System_Character_Win_Yang_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1178507963",
+              "@Name": "Play_VOX_System_Character_Win_Yang_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_System_Character_Win_Yang_002",
+              "@GUID": "{5FDE52FD-773E-454E-BF9A-309733CF5304}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.508417",
+              "@DurationMax": "3.508417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "877121442",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_System_Character_Win_Yang_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_System_Character_Win_Yang_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1178507962",
+              "@Name": "Play_VOX_System_Character_Win_Yang_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Yang\\Yang\\New\\Play_VOX_System_Character_Win_Yang_003",
+              "@GUID": "{58F28680-5AD0-4630-A58F-D3D4BEB86AED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.861979",
+              "@DurationMax": "3.861979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "547845838",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Yang\\VOX_System_Character_Win_Yang_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Yang\\VOX_System_Character_Win_Yang_003_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

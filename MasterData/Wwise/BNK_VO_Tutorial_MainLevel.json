@@ -1,0 +1,43 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "591837641",
+        "@GUID": "{64F92399-BDAD-43BE-8493-9414572E528C}",
+        "@Language": "SFX",
+        "@Hash": "3675542452",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MainLevel\\BNK_VO_Tutorial_MainLevel",
+        "ShortName": "BNK_VO_Tutorial_MainLevel",
+        "Path": "BNK_VO_Tutorial_MainLevel.bnk",
+        "IncludedEvents": {
+          "Event": {
+            "@Id": "3912742618",
+            "@Name": "Play_VO_Tutorial_MainLevel_005_Kyre",
+            "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_Tutorial\\VO_Tutorial_MainLevel\\Play_VO_Tutorial_MainLevel_005_Kyre",
+            "@GUID": "{AF83CEF4-EDAA-4D76-9560-B8121F8EA866}",
+            "@DurationType": "Unknown"
+          }
+        },
+        "ExternalSources": {
+          "Source": {
+            "@Id": "4155764013",
+            "@Name": "VO_Tutorial_MainLevel_005_Kyre",
+            "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_Tutorial\\VO_Tutorial\\VO_Tutorial_MainLevel\\VO_Tutorial_MainLevel\\VO_Tutorial_MainLevel_005_Kyre\\VO_Tutorial_MainLevel_005_Kyre",
+            "@GUID": "{2B1EE734-DD9D-49C2-8857-55AE43E609FA}"
+          }
+        }
+      }
+    }
+  }
+}

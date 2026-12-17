@@ -1,0 +1,1007 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1173745515",
+        "@GUID": "{18243A93-DEBC-4983-A43D-7199934D15CC}",
+        "@Language": "Japanese",
+        "@Hash": "444349889",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci",
+        "ShortName": "VOX_Battle_Character_Ruci",
+        "Path": "Japanese\\VOX_Battle_Character_Ruci.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3305509968",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Birth",
+              "@GUID": "{A334B705-218F-4D48-82B1-2D1014987F5D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.759583",
+              "@DurationMax": "4.235104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "670349474",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "884945103",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3374072884",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Birth_001",
+              "@GUID": "{8A738D8E-81E2-4F9A-A70C-5EB63A21E2FE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.735104",
+              "@DurationMax": "2.735104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "670349474",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3374072887",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Birth_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Birth_002",
+              "@GUID": "{7C61B3F2-4C35-4970-9A4C-A8490D7DF79E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.259583",
+              "@DurationMax": "2.259583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "884945103",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3915948634",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\CP\\Play_VOX_Battle_Character_Ruci_Birth_CP_001",
+              "@GUID": "{CF09330E-4D13-45BB-B7D3-2EBC9060B6CE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.091063",
+              "@DurationMax": "6.091063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "802399485",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3915948633",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Birth_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\CP\\Play_VOX_Battle_Character_Ruci_Birth_CP_002",
+              "@GUID": "{6CE5745D-DF6C-423D-9151-3652069BDE69}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.932708",
+              "@DurationMax": "6.932708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "948357825",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Birth_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "283823391",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\CP\\Play_VOX_Battle_Character_Ruci_Chat_CP_001",
+              "@GUID": "{D51095E6-D8B1-4821-AB2A-B1B9341415D1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.693187",
+              "@DurationMax": "3.693187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "606752761",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "283823388",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\CP\\Play_VOX_Battle_Character_Ruci_Chat_CP_002",
+              "@GUID": "{C9754221-D14A-4435-9450-388682B7D4DE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.950271",
+              "@DurationMax": "2.950271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "605196192",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "355888325",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Death",
+              "@GUID": "{D750028F-101D-4712-9AF4-2674B53026C1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.897833",
+              "@DurationMax": "3.751521",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "883702867",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Death_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1019693190",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Death_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1534188945",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Death_001",
+              "@GUID": "{BD21D731-CE83-492C-AC30-2AE431E7BE90}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.897833",
+              "@DurationMax": "0.897833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1019693190",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1534188946",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Death_002",
+              "@GUID": "{FD5A0564-E446-4FAF-90D6-0147B022A1FA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.751521",
+              "@DurationMax": "3.751521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "883702867",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "57425178",
+              "@Name": "Play_VOX_Battle_Character_Ruci_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_FinallyKill",
+              "@GUID": "{C66F7A4D-CA31-4BD1-A3A6-9F1872B7431E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.208896",
+              "@DurationMax": "1.208896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "583195164",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "277937194",
+              "@Name": "Play_VOX_Battle_Character_Ruci_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_FinallyKill_001",
+              "@GUID": "{D8BE4834-E4C4-4D64-8F92-B8F063407724}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.208896",
+              "@DurationMax": "1.208896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "583195164",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4229603478",
+              "@Name": "Play_VOX_Battle_Character_Ruci_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_FullAttack",
+              "@GUID": "{B651A256-C796-4F48-8415-0FC673E4314E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.552104",
+              "@DurationMax": "3.056229",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "261610006",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "482820752",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "703261236",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1368022094",
+              "@Name": "Play_VOX_Battle_Character_Ruci_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_FullAttack_001",
+              "@GUID": "{3658A2E9-32C5-47DE-B986-2BC3AB65C13D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.169688",
+              "@DurationMax": "2.169688",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "261610006",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1368022093",
+              "@Name": "Play_VOX_Battle_Character_Ruci_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_FullAttack_002",
+              "@GUID": "{EDD0F182-A1AC-4D88-A567-397DE9AFA688}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.056229",
+              "@DurationMax": "3.056229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "703261236",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1368022092",
+              "@Name": "Play_VOX_Battle_Character_Ruci_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_FullAttack_003",
+              "@GUID": "{EE17A924-3C9D-494C-93C6-83DF7450DC65}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.552104",
+              "@DurationMax": "1.552104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "482820752",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3690577544",
+              "@Name": "Play_VOX_Battle_Character_Ruci_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\CP\\Play_VOX_Battle_Character_Ruci_FullAttack_CP_001",
+              "@GUID": "{74EA59FF-F101-4821-98A4-95F5E638D677}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.710167",
+              "@DurationMax": "3.710167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "751464482",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2928860470",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Hint_001",
+              "@GUID": "{E5AF7DCA-725B-40F8-B44C-2CC985C3EFE2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.617875",
+              "@DurationMax": "3.617875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1051311836",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1153056118",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Hurt",
+              "@GUID": "{0576EBE8-E00D-4F8B-B4B9-033FA028D663}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.902104",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "108127188",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "381586767",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "668894859",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "776356590",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Hurt_001",
+              "@GUID": "{85BF2A23-7C14-40B3-8BFC-359A1C117F86}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.902104",
+              "@DurationMax": "0.902104",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "381586767",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "776356589",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Hurt_002",
+              "@GUID": "{375492C4-8340-438F-B151-3301269FF70B}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.597479",
+              "@DurationMax": "0.597479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "108127188",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "776356588",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Hurt_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Hurt_003",
+              "@GUID": "{C5F23531-CE71-468F-B221-63E9FDD1538E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.603479",
+              "@DurationMax": "0.603479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "668894859",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Hurt_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1134485512",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Injury",
+              "@GUID": "{271259FE-F828-4390-B2AC-98162F52B40E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.336063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "704666543",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "887135740",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Injury_001",
+              "@GUID": "{CEA594E7-30D0-474F-8D54-3AE2355C4466}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.336063",
+              "@DurationMax": "1.336063",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "704666543",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3122595618",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\CP\\Play_VOX_Battle_Character_Ruci_Injury_CP_001",
+              "@GUID": "{F092E83D-C397-4644-9178-69477D919B09}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.233562",
+              "@DurationMax": "3.233562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "40245855",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2448499436",
+              "@Name": "Play_VOX_Battle_Character_Ruci_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_NormalKill",
+              "@GUID": "{82BDB6D0-2480-48B9-B7D4-134F90C55F08}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.661979",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "453422728",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "583195164",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "973680280",
+              "@Name": "Play_VOX_Battle_Character_Ruci_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_NormalKill_001",
+              "@GUID": "{127EC25F-F0B6-4FD9-9273-79869F2810CD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.208896",
+              "@DurationMax": "1.208896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "583195164",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "973680283",
+              "@Name": "Play_VOX_Battle_Character_Ruci_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_NormalKill_002",
+              "@GUID": "{0CE77804-A44E-4835-929F-4CAADB26ECD5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.661979",
+              "@DurationMax": "1.661979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "453422728",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "328498758",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Reload",
+              "@GUID": "{5617B1FF-0214-4B4B-B691-16AF041A81C8}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.499708",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "699850698",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Reload_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "918077075",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Reload_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "994737278",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Reload_001",
+              "@GUID": "{1C6E72C2-D811-44B0-9955-251D4F1E7CCD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.256875",
+              "@DurationMax": "1.256875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "918077075",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "994737277",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Reload_002",
+              "@GUID": "{998DAFAA-11AB-453B-AF13-7C6A1FCCCEC6}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.499708",
+              "@DurationMax": "1.499708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "699850698",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4084626481",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Skill_Long",
+              "@GUID": "{18C0AA13-1454-4891-85AA-B85D8FE10565}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.739375",
+              "@DurationMax": "0.739375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1062112216",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2275373829",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Skill_Long_001",
+              "@GUID": "{113A45E5-B369-4F9F-A6FF-87AF323E87B4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.739375",
+              "@DurationMax": "0.739375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1062112216",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2693784615",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Skill_Short",
+              "@GUID": "{2F596F46-EDF6-49B6-96C7-DF06D3F4C9BD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.552917",
+              "@DurationMax": "0.995",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "285874526",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1060432451",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Short_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "421441263",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Skill_Short_001",
+              "@GUID": "{423694E8-F172-4A62-BA63-ABEA257D08BB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.552917",
+              "@DurationMax": "0.552917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "285874526",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "421441260",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Skill_Short_002",
+              "@GUID": "{5C562F77-23EC-4819-A33A-17D67292EE60}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.995",
+              "@DurationMax": "0.995",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1060432451",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2791592426",
+              "@Name": "Play_VOX_Battle_Character_Ruci_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_SpecialAttack",
+              "@GUID": "{C44A1DD9-2768-42E3-840C-CD7E8047D877}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.348917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "340103840",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2271388730",
+              "@Name": "Play_VOX_Battle_Character_Ruci_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_SpecialAttack_001",
+              "@GUID": "{C19061A9-80F7-4851-B077-7F76B15A23D0}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.348917",
+              "@DurationMax": "0.348917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "340103840",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "125088665",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Switch",
+              "@GUID": "{531B4F25-1BD2-4B91-9CD7-2BD3737ED05F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.649125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "55764357",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1968066045",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Switch_001",
+              "@GUID": "{D9F394A4-002E-4BBD-B9C9-375B1FB8C6E6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.649125",
+              "@DurationMax": "0.649125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "55764357",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2794841609",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\CP\\Play_VOX_Battle_Character_Ruci_Switch_CP_001",
+              "@GUID": "{899C807E-1165-489E-880C-D7FC75253B81}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.914958",
+              "@DurationMax": "2.914958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "879207865",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2794841610",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\CP\\Play_VOX_Battle_Character_Ruci_Switch_CP_002",
+              "@GUID": "{AFDD5266-1BBB-4DB4-AC05-230FB7398129}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.403833",
+              "@DurationMax": "1.403833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "782085082",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2275332665",
+              "@Name": "Play_VOX_Battle_Character_Ruci_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_UltraSkill_Long",
+              "@GUID": "{C3414532-B37C-4035-B386-A324EC58AECC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.386437",
+              "@DurationMax": "2.386437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "418906452",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3420399197",
+              "@Name": "Play_VOX_Battle_Character_Ruci_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_UltraSkill_Long_001",
+              "@GUID": "{33D6AD3F-2617-4042-96D9-2E3BF768B92B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.386437",
+              "@DurationMax": "2.386437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "418906452",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3352122319",
+              "@Name": "Play_VOX_Battle_Character_Ruci_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_UltraSkill_Short",
+              "@GUID": "{5E12238C-FD65-4B5A-89DF-08587814C04B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.238068",
+              "@DurationMax": "1.238068",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "154178583",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_UltraSkill_Short_001_C596B4A2.wem"
+                }
+              }
+            },
+            {
+              "@Id": "397215335",
+              "@Name": "Play_VOX_Battle_Character_Ruci_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_UltraSkill_Short_001",
+              "@GUID": "{68BAF671-E168-487B-AF5E-ADBBDFA4059D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.238068",
+              "@DurationMax": "1.238068",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "154178583",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_UltraSkill_Short_001_C596B4A2.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4127391454",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_Battle_Character_Ruci_Wave",
+              "@GUID": "{C226157F-AC27-479C-8AFC-20DCCC1AAEFD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.704083",
+              "@DurationMax": "5.312188",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "170687342",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "397675869",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "954903363",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1308830822",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Wave_001",
+              "@GUID": "{A4E11A59-3162-4AE0-8DD3-16C4E59A4295}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.812188",
+              "@DurationMax": "4.812188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "954903363",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1308830821",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Wave_002",
+              "@GUID": "{DE1AE181-306E-48F5-8D7E-50B1DEB0CEF4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.204083",
+              "@DurationMax": "2.204083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "170687342",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1308830820",
+              "@Name": "Play_VOX_Battle_Character_Ruci_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_Battle_Character_Ruci_Wave_003",
+              "@GUID": "{9D7DEA63-3946-41EB-A300-F33C870C34AF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.504833",
+              "@DurationMax": "4.504833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "397675869",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_Battle_Character_Ruci_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3509880376",
+              "@Name": "Play_VOX_System_Character_Win_Ruci",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\Old\\Play_VOX_System_Character_Win_Ruci",
+              "@GUID": "{1070231C-5F00-4906-9A34-6FCACF49604A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.625563",
+              "@DurationMax": "4.625563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "680481438",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_System_Character_Win_Ruci_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_System_Character_Win_Ruci_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4236075244",
+              "@Name": "Play_VOX_System_Character_Win_Ruci_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Ruci\\Ruci\\New\\Play_VOX_System_Character_Win_Ruci_001",
+              "@GUID": "{33B73120-E177-4C5B-B225-4646F591084D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.625563",
+              "@DurationMax": "4.625563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "680481438",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Ruci\\VOX_System_Character_Win_Ruci_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Ruci\\VOX_System_Character_Win_Ruci_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "class": "/Script/SMG.SMGVehicleAssetList",
+  "VehicleClass": "/Game/SMG/Core/Vehicle/BP_Vehicle_Ruci.BP_Vehicle_Ruci_C",
+  "DisplayVehicleClass": "/Game/SMG/Core/Characters/DisplayMotor/BP_Vehicle_Ruci_Display.BP_Vehicle_Ruci_Display_C",
+  "VehicleAssetMap": {
+    "1": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T16/Model/SK_T16_Ctrl.SK_T16_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T16/Model/SK_T16.SK_T16",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T16/Model/MI_T16_Main_01.MI_T16_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_6.MI_T0X_Tyre_6",
+        "/Game/SMG/Art/Vehicle/T0X/T16/Model/MI_T16_Main.MI_T16_Main"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_Fire_Low_01.NS_Ruci_JN_Fire_Low_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show_Low/NS_Ruci_JN_MotorShow_smoke_Low_08.NS_Ruci_JN_MotorShow_smoke_Low_08",
+          "SocketName": "L_pipB_02_jnt",
+          "RelativeLoc": [
+            2.470098,
+            9.435009,
+            -11.357877
+          ],
+          "RelativeRot": [
+            -89.139732,
+            -179.702148,
+            179.706924
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show_Low/NS_Ruci_JN_MotorShow_smoke_Low_08.NS_Ruci_JN_MotorShow_smoke_Low_08",
+          "SocketName": "R_pipB_02_jnt",
+          "RelativeLoc": [
+            -4.872644,
+            -2.80479,
+            13.933043
+          ],
+          "RelativeRot": [
+            89.137917,
+            179.992844,
+            -179.71524
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show_Low/NS_Ruci_JN_MotorShow_smoke_Low_07.NS_Ruci_JN_MotorShow_smoke_Low_07",
+          "SocketName": "L_pipB_02_jnt",
+          "RelativeLoc": [
+            -3.119132,
+            2.061991,
+            1.841745
+          ],
+          "RelativeRot": [
+            -90.0,
+            -74.20681,
+            74.206779
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show_Low/NS_Ruci_JN_MotorShow_smoke_Low_07.NS_Ruci_JN_MotorShow_smoke_Low_07",
+          "SocketName": "R_pipB_02_jnt",
+          "RelativeLoc": [
+            1.186915,
+            -0.468515,
+            0.189082
+          ],
+          "RelativeRot": [
+            -90.0,
+            -35.264397,
+            -144.735596
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show_Low/NS_NS_Ruci_Vehicle_Show_Light_02.NS_NS_Ruci_Vehicle_Show_Light_02",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            -8.132206,
+            -51.565231,
+            0.011108
+          ],
+          "RelativeRot": [
+            90.0,
+            14.036263,
+            -17.529602
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "None",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "5": {
+      "VehicleMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T16/Model/SK_T16_Ctrl.SK_T16_Ctrl",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "/Game/SMG/Art/Vehicle/T0X/T16/Model/SK_T16.SK_T16",
+      "DerivedMeshMaterials": [
+        "/Game/SMG/Art/Vehicle/T0X/T16/Model/MI_T16_Main_01.MI_T16_Main_01",
+        "/Game/SMG/Art/Vehicle/T0X/Common/MI_T0X_Tyre_6.MI_T0X_Tyre_6",
+        "/Game/SMG/Art/Vehicle/T0X/T16/Model/MI_T16_Main.MI_T16_Main"
+      ],
+      "VehicleNiagaraConfigs": [
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show/NS_Ruci_MotorShow_smoke_03.NS_Ruci_MotorShow_smoke_03",
+          "SocketName": "R_prop_jaw_jnt",
+          "RelativeLoc": [
+            -14.001221,
+            5.107825,
+            0.283685
+          ],
+          "RelativeRot": [
+            0.47,
+            179.940002,
+            -80.741066
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show/NS_Ruci_MotorShow_smoke_03.NS_Ruci_MotorShow_smoke_03",
+          "SocketName": "L_prop_jaw_jnt",
+          "RelativeLoc": [
+            14.000001,
+            -6.300035,
+            2.2e-05
+          ],
+          "RelativeRot": [
+            0.47,
+            0.056477,
+            104.131294
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_MotorShow_smoke_08.NS_Ruci_JN_MotorShow_smoke_08",
+          "SocketName": "L_pipB_02_jnt",
+          "RelativeLoc": [
+            2.470098,
+            9.435009,
+            -11.357877
+          ],
+          "RelativeRot": [
+            -89.139732,
+            -179.702148,
+            179.706924
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_MotorShow_smoke_08.NS_Ruci_JN_MotorShow_smoke_08",
+          "SocketName": "R_pipB_02_jnt",
+          "RelativeLoc": [
+            -4.872644,
+            -2.80479,
+            13.933043
+          ],
+          "RelativeRot": [
+            89.137917,
+            179.992844,
+            -179.71524
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": false,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_MotorShow_smoke_07.NS_Ruci_JN_MotorShow_smoke_07",
+          "SocketName": "L_pipB_02_jnt",
+          "RelativeLoc": [
+            -3.119132,
+            2.061991,
+            1.841745
+          ],
+          "RelativeRot": [
+            -90.0,
+            -74.20681,
+            74.206779
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_MotorShow_smoke_07.NS_Ruci_JN_MotorShow_smoke_07",
+          "SocketName": "R_pipB_02_jnt",
+          "RelativeLoc": [
+            1.186915,
+            -0.468515,
+            0.189082
+          ],
+          "RelativeRot": [
+            -90.0,
+            -35.264397,
+            -144.735596
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_NS_Ruci_Vehicle_Show_Light_01.NS_NS_Ruci_Vehicle_Show_Light_01",
+          "SocketName": "rear_wheel",
+          "RelativeLoc": [
+            -8.132206,
+            -51.565239,
+            0.011101
+          ],
+          "RelativeRot": [
+            90.0,
+            -90.0,
+            -121.565796
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_MotorShow_Sparke_01.NS_Ruci_JN_MotorShow_Sparke_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            -0.000206,
+            -107.358307,
+            46.329254
+          ],
+          "RelativeRot": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_Fire_01.NS_Ruci_JN_Fire_01",
+          "SocketName": "root",
+          "RelativeLoc": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show/NS_Ruci_MotorShow_smoke_05.NS_Ruci_MotorShow_smoke_05",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            27.285683,
+            3.817818,
+            22.028633
+          ],
+          "RelativeRot": [
+            65.674477,
+            -9.000076,
+            66.008858
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Show/NS_Ruci_MotorShow_smoke_05.NS_Ruci_MotorShow_smoke_05",
+          "SocketName": "front_wheel",
+          "RelativeLoc": [
+            30.583382,
+            4.360512,
+            -20.147961
+          ],
+          "RelativeRot": [
+            -65.011459,
+            9.004158,
+            -82.271904
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_MotorShow_wave_03.NS_Ruci_JN_MotorShow_wave_03",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            59.213539,
+            -4.141079,
+            12.039408
+          ],
+          "RelativeRot": [
+            0.000232,
+            90.0,
+            -0.025279
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        },
+        {
+          "VehicleNiagaraPtr": "/Game/SMG/Art/Effect/Vehicle/Ruci/NS_Resident/NS_Ruci_JN_MotorShow_wave_03.NS_Ruci_JN_MotorShow_wave_03",
+          "SocketName": "seat",
+          "RelativeLoc": [
+            59.209003,
+            -4.141079,
+            -12.039408
+          ],
+          "RelativeRot": [
+            0.0,
+            90.0,
+            0.0
+          ],
+          "bAttachOnCharacter": false,
+          "bPlayInSequence": false,
+          "bPlayInGA": true,
+          "Tags": []
+        }
+      ]
+    },
+    "0": {
+      "VehicleMeshPtr": "None",
+      "VehicleMeshMaterials": [],
+      "DerivedMeshPtr": "None",
+      "DerivedMeshMaterials": [],
+      "VehicleNiagaraConfigs": []
+    }
+  },
+  "VehicleDynamicNiagaras": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "LobbyAnimSet": {
+    "LobbyShow": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Motorshow_1_Montage.AM_Ruci_Lobby_Motorshow_1_Montage"
+    },
+    "LobbyShowHigh": {
+      "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci_Lobby_Motorshow_2_Montage.AM_Ruci_Lobby_Motorshow_2_Montage"
+    },
+    "LobbyIdle": {
+      "IdleAnimation": {
+        "DerivedMeshAnim": "/Game/SMG/Art/Character/Human/Ruci/Animation/Lobby/AM_Ruci__Lobby_MotorShow_SpecialIdle.AM_Ruci__Lobby_MotorShow_SpecialIdle",
+        "bStopAllMontageOnPlay": false
+      }
+    }
+  },
+  "RequiredAudioBanks": [
+    "/Game/SMG/Audio/WwiseAssets/Soundbanks/SFX_System_Character_Ruci.SFX_System_Character_Ruci"
+  ],
+  "AlignmentData": {
+    "FrontWheelOffset_BodyBoneSpace": [
+      -8e-06,
+      -5.621967,
+      -40.553162
+    ],
+    "RearWheelOffset_BodyBoneSpace": [
+      -1.5e-05,
+      -5.660404,
+      -2.708008
+    ]
+  },
+  "OffsetInitDisplayLocation": [
+    0.0,
+    8.0,
+    0.0
+  ],
+  "OffsetGachaDisplayLocation": [
+    -10.0,
+    15.0,
+    0.0
+  ],
+  "VehicleIcons": {
+    "GachaIcons": {
+      "GachaIcon": "/Game/SMG/Art/UI/Texture/Dynamic/MotorIcon/T_Dynamic_Motor_Ruci.T_Dynamic_Motor_Ruci",
+      "GachaSumIcon": "/Game/SMG/Art/UI/Texture/Dynamic/Gacha/Gacha_Motor_S/T_Dynamic_GachaMotor_S_Ruci.T_Dynamic_GachaMotor_S_Ruci"
+    }
+  },
+  "VehicleCollectionParams": {
+    "Socket_BackCollection": {
+      "RelativeLocation": [
+        -8.9,
+        9.3,
+        -17.969999
+      ],
+      "RelativeRotation": [
+        -0.23,
+        90.0,
+        -9.9
+      ],
+      "CollectionType": []
+    },
+    "Socket_FrontCollection": {
+      "RelativeLocation": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "RelativeRotation": [
+        3.81,
+        9.62,
+        20.15
+      ],
+      "CollectionType": []
+    },
+    "Socket_MiddleCollection": {
+      "RelativeLocation": [
+        -15.000389,
+        13.00001,
+        0.000191
+      ],
+      "RelativeRotation": [
+        -90.0,
+        -163.288116,
+        38.739098
+      ],
+      "CollectionType": []
+    }
+  },
+  "TargetRotation": {
+    "Socket_MiddleCollection": [
+      0.0,
+      -55.075928,
+      0.0
+    ]
+  },
+  "CameraTargetLocation": {
+    "Socket_MiddleCollection": [
+      -300.0,
+      0.0,
+      60.0
+    ]
+  },
+  "GASequence": "/Game/SMG/Art/Vehicle/LevelSequence/LS_Ruci_AllAttack_VFX.LS_Ruci_AllAttack_VFX"
+}

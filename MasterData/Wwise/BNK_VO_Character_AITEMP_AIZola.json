@@ -1,0 +1,372 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1255565862",
+        "@GUID": "{14EA0D2C-A16D-4B11-B3AA-AA857FA3E5D5}",
+        "@Language": "SFX",
+        "@Hash": "3478824268",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\BNK_VO_Character_AITEMP_AIZola",
+        "ShortName": "BNK_VO_Character_AITEMP_AIZola",
+        "Path": "BNK_VO_Character_AITEMP_AIZola.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "900535828",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061077",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061077",
+              "@GUID": "{B4882497-5F44-4A89-BBC8-FED6CDC36E96}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "900535834",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061079",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061079",
+              "@GUID": "{C449E06D-8A9A-4B4F-BD59-06CC315377CC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1118644906",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061080",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061080",
+              "@GUID": "{153D5FBD-0A2B-4B58-B215-19C4CC5CC0BA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1118644904",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061082",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061082",
+              "@GUID": "{B27B7FA5-9DF7-45DA-A1E8-E8CC5DFCA01B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1118644905",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061083",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061083",
+              "@GUID": "{7D6B922C-D3D8-4AB3-97ED-84C2BB808AF7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1135422493",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061090",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061090",
+              "@GUID": "{421D01F1-F9A5-4653-8A84-4BEA45E082E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1135422492",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061091",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061091",
+              "@GUID": "{B8A6E99A-FE7A-40EA-B6F7-515BD7B169E7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1135422495",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061092",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061092",
+              "@GUID": "{A7BDCC03-0E69-4623-AED5-E03798AE0489}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1135422494",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061093",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061093",
+              "@GUID": "{B38B4072-8528-4FD7-84C0-25E187ACADA5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1135422489",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2061094",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2061094",
+              "@GUID": "{37D2870D-8D33-4EEE-9FA1-6DBC2876FD07}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2228576758",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071001",
+              "@GUID": "{2909BE19-1AFE-49DE-99FD-97F260F2B69D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2228576757",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071002",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071002",
+              "@GUID": "{367C48D5-FECC-4F39-924A-BE811E31B7C0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2228576756",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071003",
+              "@GUID": "{DE38EBD9-E206-4DD0-AE65-10A8C0EBE19C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2228576755",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071004",
+              "@GUID": "{9E879C49-C904-455B-BFF5-694525BD2B56}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2228576754",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071005",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071005",
+              "@GUID": "{7C8AE379-1265-49A8-B389-9B420F814991}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2211799047",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071013",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071013",
+              "@GUID": "{57E244EB-3E37-413A-9CF7-E40F0AA0DB90}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2211799040",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071014",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071014",
+              "@GUID": "{727E3480-326B-4F14-9FFC-36E0968AADD4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2262131929",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071024",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071024",
+              "@GUID": "{B1900BD1-64E8-426A-B14E-494B7B5764E4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2262131928",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071025",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071025",
+              "@GUID": "{97943CA6-C748-4135-A736-38E2E236DE42}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2262131931",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071026",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071026",
+              "@GUID": "{B0560A59-3E72-43FD-A554-B7CA3DFC7B8B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2262131930",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071027",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071027",
+              "@GUID": "{8EFD2646-203B-44C1-8051-5884E92D01B2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2262131925",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071028",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071028",
+              "@GUID": "{0A9CB513-A23F-48F0-BCCC-4671ECDBCC5F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2262131924",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071029",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071029",
+              "@GUID": "{4B096478-4868-4789-9713-FA7A34E0ACD0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "4275195913",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2071107",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2071107",
+              "@GUID": "{6C83F5B0-D9D5-41E6-B76C-500BB6B6052E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2119574258",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2081103",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2081103",
+              "@GUID": "{822EDA1F-FADC-42E5-9246-F4CE8E0EA1AC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2086018987",
+              "@Name": "Play_VO_Character_AITEMP_AIZola_MainStory_2081120",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIZola\\Play_VO_Character_AITEMP_AIZola_MainStory_2081120",
+              "@GUID": "{7D5EECC4-A172-47F0-A74E-C2A5EA11707E}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "296676823",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061077",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061077\\VO_Character_AITEMP_AIZola_MainStory_2061077",
+              "@GUID": "{5D73241E-1FDC-4011-AE6D-D8810B6CA3E1}"
+            },
+            {
+              "@Id": "296676825",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061079",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061079\\VO_Character_AITEMP_AIZola_MainStory_2061079",
+              "@GUID": "{3DDFBFA4-DB59-45EA-9A6D-3599C39EDB9C}"
+            },
+            {
+              "@Id": "548341069",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061080",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061080\\VO_Character_AITEMP_AIZola_MainStory_2061080",
+              "@GUID": "{0E136C97-9736-4171-8D97-F0159355632A}"
+            },
+            {
+              "@Id": "548341071",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061082",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061082\\VO_Character_AITEMP_AIZola_MainStory_2061082",
+              "@GUID": "{FA5DC894-2645-4878-9B47-162A7FE10493}"
+            },
+            {
+              "@Id": "548341070",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061083",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061083\\VO_Character_AITEMP_AIZola_MainStory_2061083",
+              "@GUID": "{B5EDDBCB-2914-4186-8EC0-87DDD402BC5A}"
+            },
+            {
+              "@Id": "531563482",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061090",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061090\\VO_Character_AITEMP_AIZola_MainStory_2061090",
+              "@GUID": "{427F873A-DE8A-4A85-BE8F-60057030B7A8}"
+            },
+            {
+              "@Id": "531563483",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061091",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061091\\VO_Character_AITEMP_AIZola_MainStory_2061091",
+              "@GUID": "{9AF71343-E5D7-412B-BFF9-588593422BC5}"
+            },
+            {
+              "@Id": "531563480",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061092",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061092\\VO_Character_AITEMP_AIZola_MainStory_2061092",
+              "@GUID": "{869ADD91-524D-4788-9CFE-A4273612DCCE}"
+            },
+            {
+              "@Id": "531563481",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061093",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061093\\VO_Character_AITEMP_AIZola_MainStory_2061093",
+              "@GUID": "{DF296447-F5A1-434F-B0FB-1F03630710BB}"
+            },
+            {
+              "@Id": "531563486",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2061094",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2061094\\VO_Character_AITEMP_AIZola_MainStory_2061094",
+              "@GUID": "{58A54A73-A43E-46B6-97DF-AAE8CC5C726E}"
+            },
+            {
+              "@Id": "2758472305",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071001\\VO_Character_AITEMP_AIZola_MainStory_2071001",
+              "@GUID": "{9D72F48D-903A-43CB-984B-5BD302EDFABD}"
+            },
+            {
+              "@Id": "2758472306",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071002",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071002\\VO_Character_AITEMP_AIZola_MainStory_2071002",
+              "@GUID": "{E933BF02-D21A-4670-8233-9BA0036381E8}"
+            },
+            {
+              "@Id": "2758472307",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071003\\VO_Character_AITEMP_AIZola_MainStory_2071003",
+              "@GUID": "{0DF64F62-B206-4D5F-A058-85D8C6277564}"
+            },
+            {
+              "@Id": "2758472308",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071004\\VO_Character_AITEMP_AIZola_MainStory_2071004",
+              "@GUID": "{8A5FB168-30A2-4511-88EF-616370357F7F}"
+            },
+            {
+              "@Id": "2758472309",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071005",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071005\\VO_Character_AITEMP_AIZola_MainStory_2071005",
+              "@GUID": "{402B8C47-DE48-4346-93C6-BD2F4AB19A58}"
+            },
+            {
+              "@Id": "2775249888",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071013",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071013\\VO_Character_AITEMP_AIZola_MainStory_2071013",
+              "@GUID": "{2EE40DD8-EBDA-4F5C-890F-9D1F83DDA853}"
+            },
+            {
+              "@Id": "2775249895",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071014",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071014\\VO_Character_AITEMP_AIZola_MainStory_2071014",
+              "@GUID": "{353571BA-83EE-4EC4-BDAE-A200141FC378}"
+            },
+            {
+              "@Id": "2792027474",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071024",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071024\\VO_Character_AITEMP_AIZola_MainStory_2071024",
+              "@GUID": "{8DF0E021-4863-491C-B0DA-3BAE89F46003}"
+            },
+            {
+              "@Id": "2792027475",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071025",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071025\\VO_Character_AITEMP_AIZola_MainStory_2071025",
+              "@GUID": "{EF975AE9-1A53-4F24-9150-A1290F992B1C}"
+            },
+            {
+              "@Id": "2792027472",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071026",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071026\\VO_Character_AITEMP_AIZola_MainStory_2071026",
+              "@GUID": "{F7DF5C04-DE2A-4883-8867-C0D480EFC4BA}"
+            },
+            {
+              "@Id": "2792027473",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071027",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071027\\VO_Character_AITEMP_AIZola_MainStory_2071027",
+              "@GUID": "{B20B5F1E-6AE8-4155-829E-C72DA3FD520B}"
+            },
+            {
+              "@Id": "2792027486",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071028",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071028\\VO_Character_AITEMP_AIZola_MainStory_2071028",
+              "@GUID": "{E6E5BCBB-9087-4B58-A026-104C0EA2689B}"
+            },
+            {
+              "@Id": "2792027487",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071029",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071029\\VO_Character_AITEMP_AIZola_MainStory_2071029",
+              "@GUID": "{7324D573-6179-455D-BE63-3022DB4E9CE1}"
+            },
+            {
+              "@Id": "711853054",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2071107",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2071107\\VO_Character_AITEMP_AIZola_MainStory_2071107",
+              "@GUID": "{2BBB4FAB-45AA-44A9-9346-DE87D4AF1939}"
+            },
+            {
+              "@Id": "2289418117",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2081103",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2081103\\VO_Character_AITEMP_AIZola_MainStory_2081103",
+              "@GUID": "{1754942B-BDD4-48AC-8942-5BB5A7326930}"
+            },
+            {
+              "@Id": "2255862944",
+              "@Name": "VO_Character_AITEMP_AIZola_MainStory_2081120",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola\\VO_Character_AITEMP_AIZola_MainStory_2081120\\VO_Character_AITEMP_AIZola_MainStory_2081120",
+              "@GUID": "{E4474F48-4B4C-4DFE-AE02-2319910492FE}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

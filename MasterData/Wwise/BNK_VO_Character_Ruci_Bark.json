@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3782154975",
+        "@GUID": "{25DB6FCD-6165-422F-9492-4D3B3519BE94}",
+        "@Language": "SFX",
+        "@Hash": "1559498785",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\BNK_VO_Character_Ruci_Bark",
+        "ShortName": "BNK_VO_Character_Ruci_Bark",
+        "Path": "BNK_VO_Character_Ruci_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1770686422",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Afraid",
+              "@GUID": "{A35E0FB8-9D2E-4C7C-A713-ADB4ACE4D419}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "367570799",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Aggrieved_A",
+              "@GUID": "{C9FE7838-39C6-4159-8E7B-869981E9900C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "367570796",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Aggrieved_B",
+              "@GUID": "{56E487BE-A0BE-464A-9BF8-7248328DAEEF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "367570797",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Aggrieved_C",
+              "@GUID": "{FBFFFD73-7AA8-42D4-AFA8-7A1CC2B43E71}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2553274337",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Agree",
+              "@GUID": "{CDBC207E-37E3-4266-92EF-9D3388982CD8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1656795729",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Amaze",
+              "@GUID": "{6A0B9342-9A36-482B-B1DF-96D272915912}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3248294650",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Angry",
+              "@GUID": "{CEFDEC95-92F9-48C0-9837-165D92939226}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2343694331",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Cough",
+              "@GUID": "{155187EA-FE9F-4DA1-B670-DD8E00A6C69B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1485189107",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Disagree",
+              "@GUID": "{7869EAB6-1C37-4B10-B548-56C99A7F6440}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "46787181",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Disdain",
+              "@GUID": "{1B4A54B5-0596-4334-9786-D3F4F471DAC1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3524325543",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Doubt",
+              "@GUID": "{0413342F-FC3D-4F18-8385-823E76EE7017}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "694837390",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Embarrassed",
+              "@GUID": "{C6E2BCD9-DF5A-4A69-8A50-F1D0C7C7B81B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "156703356",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Exclaim",
+              "@GUID": "{D10992B7-DE71-40CE-8484-4DAA37835860}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "182096336",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Force_A",
+              "@GUID": "{4599B829-A41A-4382-80CB-FF2C5FE32FA2}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "182096339",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Force_B",
+              "@GUID": "{5D5328FA-8A1A-41D6-8A53-A722EF95BAF7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "182096338",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Force_C",
+              "@GUID": "{06B59FC5-72CB-494D-A7B0-C54DA10C861D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "978455280",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Happy1",
+              "@GUID": "{3595C357-CE04-4D16-91E0-03532767E87C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "978455283",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Happy2",
+              "@GUID": "{A010FC90-68CE-4E96-AE4A-7CBBB0C324C9}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "978455282",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Happy3",
+              "@GUID": "{5070DEDF-51C1-4100-B2CB-622D0B75DCD3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3551623074",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Hesitate",
+              "@GUID": "{F3BDB1A2-3DD8-473C-AA52-ABD6DE78082D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3876896638",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Hit_A",
+              "@GUID": "{0CB44CBC-89B4-480D-A828-CC945DAA0D9A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3876896637",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Hit_B",
+              "@GUID": "{397350B9-44BE-45A6-843C-FBD4FCAF200F}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3876896636",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Hit_C",
+              "@GUID": "{20B3FEF0-17D5-40D5-913A-626318C5119B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3062197446",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Perfunctory",
+              "@GUID": "{756A4D12-7240-4792-B4BD-FAC485F8F8E1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2278173807",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Relax_A",
+              "@GUID": "{1370C699-5AF9-4FED-B2AC-A2DF133E06B1}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2278173804",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Relax_B",
+              "@GUID": "{528F8D76-C8DE-4432-9C64-C72AA815088D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2278173805",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Relax_C",
+              "@GUID": "{9FF97C9F-0D3B-4E2F-986B-A31064AB4A77}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2620625805",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Sad",
+              "@GUID": "{C358BDAB-C50B-4A68-B0B9-D224AA27E7C7}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1834497017",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Scare",
+              "@GUID": "{F7E448AD-698C-4BB7-A094-B7060DAB4F5D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2738069143",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Shy",
+              "@GUID": "{5186EB15-C8BD-4690-A849-9F248F40E66E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1665550972",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Sign",
+              "@GUID": "{4D3282FF-2C7A-4E61-B1A7-8162094E6D49}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "181404270",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Surprise_A",
+              "@GUID": "{325ACEBA-2775-4BB0-8190-70ED69F3F275}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "181404269",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Surprise_B",
+              "@GUID": "{669A80EE-79AC-49F2-905E-19759F9A4962}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "181404268",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Surprise_C",
+              "@GUID": "{3D5B43EE-2BDF-4D34-86AD-337DD66D1890}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1615808873",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Think",
+              "@GUID": "{10596E81-3C82-4B67-B4EE-02AD7D282963}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1128090090",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Worry_A",
+              "@GUID": "{D36748B6-4841-4FEF-9356-927E9019DBF0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1128090089",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Worry_B",
+              "@GUID": "{BA860E44-D79E-4DAD-AD72-F9577704D8B8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1128090088",
+              "@Name": "Play_VO_Character_Ruci_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Ruci_Bark\\Play_VO_Character_Ruci_Bark_Mood_Worry_C",
+              "@GUID": "{9F72596E-9162-42C8-9E7A-70CA562A0526}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "906265449",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Afraid\\VO_Character_Ruci_Bark_Mood_Afraid",
+              "@GUID": "{BD1E5802-AE8C-4A02-8474-78272646614E}"
+            },
+            {
+              "@Id": "2930301634",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Aggrieved_A\\VO_Character_Ruci_Bark_Mood_Aggrieved_A",
+              "@GUID": "{09E1EB23-7E6F-417D-B3C4-973270A76EC2}"
+            },
+            {
+              "@Id": "2930301633",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Aggrieved_B\\VO_Character_Ruci_Bark_Mood_Aggrieved_B",
+              "@GUID": "{2A113F29-1410-419B-B4B9-F4A53831CA41}"
+            },
+            {
+              "@Id": "2930301632",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Aggrieved_C\\VO_Character_Ruci_Bark_Mood_Aggrieved_C",
+              "@GUID": "{5C23EC3E-2CCA-4A4E-85AC-6F0B54EE0AD5}"
+            },
+            {
+              "@Id": "199890668",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Agree\\VO_Character_Ruci_Bark_Mood_Agree",
+              "@GUID": "{8F4DC5FF-154D-4ED9-A27D-544C48D33887}"
+            },
+            {
+              "@Id": "1193544592",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Amaze\\VO_Character_Ruci_Bark_Mood_Amaze",
+              "@GUID": "{973F7905-8584-4B5E-85B8-49E55F04F13B}"
+            },
+            {
+              "@Id": "3493658875",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Angry\\VO_Character_Ruci_Bark_Mood_Angry",
+              "@GUID": "{9B5EE01F-6698-4DD6-BE67-A547020399EE}"
+            },
+            {
+              "@Id": "2142255842",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Cough\\VO_Character_Ruci_Bark_Mood_Cough",
+              "@GUID": "{AA06C584-FB67-4885-84E3-3A9948231ACC}"
+            },
+            {
+              "@Id": "3824899256",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Disagree\\VO_Character_Ruci_Bark_Mood_Disagree",
+              "@GUID": "{8110DC30-E5BB-4366-876C-22CE0BF45790}"
+            },
+            {
+              "@Id": "2480493300",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Disdain\\VO_Character_Ruci_Bark_Mood_Disdain",
+              "@GUID": "{BD7F5CC0-CFB9-4BF2-8DCC-C900594A7DC1}"
+            },
+            {
+              "@Id": "3038269570",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Doubt\\VO_Character_Ruci_Bark_Mood_Doubt",
+              "@GUID": "{01F3D798-DB1D-4A56-9AC8-663A0C52F249}"
+            },
+            {
+              "@Id": "3446903735",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Embarrassed\\VO_Character_Ruci_Bark_Mood_Embarrassed",
+              "@GUID": "{9E653C47-6C53-45AF-A767-2179C501466F}"
+            },
+            {
+              "@Id": "2846627113",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Exclaim\\VO_Character_Ruci_Bark_Mood_Exclaim",
+              "@GUID": "{EA1A28CC-5655-42AE-9DA2-78BB00ACF338}"
+            },
+            {
+              "@Id": "1722113393",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Force_A\\VO_Character_Ruci_Bark_Mood_Force_A",
+              "@GUID": "{EF521656-8074-4C7C-9124-EBA9EC338C53}"
+            },
+            {
+              "@Id": "1722113394",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Force_B\\VO_Character_Ruci_Bark_Mood_Force_B",
+              "@GUID": "{21AA5093-26D8-4374-B70A-0F6D926956DB}"
+            },
+            {
+              "@Id": "1722113395",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Force_C\\VO_Character_Ruci_Bark_Mood_Force_C",
+              "@GUID": "{13A29541-808C-4807-A2F4-30F4A99A5AF9}"
+            },
+            {
+              "@Id": "2372169475",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Happy1\\VO_Character_Ruci_Bark_Mood_Happy1",
+              "@GUID": "{52CD00F0-3665-4BC9-9EEC-AA99C1F100F7}"
+            },
+            {
+              "@Id": "2372169472",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Happy2\\VO_Character_Ruci_Bark_Mood_Happy2",
+              "@GUID": "{4F4CBDA9-4B5E-477D-A403-5221B2EC7B7B}"
+            },
+            {
+              "@Id": "2372169473",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Happy3\\VO_Character_Ruci_Bark_Mood_Happy3",
+              "@GUID": "{BB8373E7-758E-42D4-A185-C66C7D8D1989}"
+            },
+            {
+              "@Id": "3870651133",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Hesitate\\VO_Character_Ruci_Bark_Mood_Hesitate",
+              "@GUID": "{FE38F0E2-A554-437F-8B11-1BDC67D72837}"
+            },
+            {
+              "@Id": "3786810907",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Hit_A\\VO_Character_Ruci_Bark_Mood_Hit_A",
+              "@GUID": "{C47B438E-A8B6-4935-B2A0-3D1EE7E88647}"
+            },
+            {
+              "@Id": "3786810904",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Hit_B\\VO_Character_Ruci_Bark_Mood_Hit_B",
+              "@GUID": "{F852BBCF-223E-4759-A5B1-D768BECD0BBE}"
+            },
+            {
+              "@Id": "3786810905",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Hit_C\\VO_Character_Ruci_Bark_Mood_Hit_C",
+              "@GUID": "{D52B8D46-E5D9-41AD-8387-D015C067B45B}"
+            },
+            {
+              "@Id": "4274464279",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Perfunctory\\VO_Character_Ruci_Bark_Mood_Perfunctory",
+              "@GUID": "{644C5EEF-427D-4FBC-AACB-0FCA94F81AD6}"
+            },
+            {
+              "@Id": "1885084510",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Relax_A\\VO_Character_Ruci_Bark_Mood_Relax_A",
+              "@GUID": "{58AAE3A6-3D91-4F64-8985-A82FD07266F1}"
+            },
+            {
+              "@Id": "1885084509",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Relax_B\\VO_Character_Ruci_Bark_Mood_Relax_B",
+              "@GUID": "{C9DEB052-28EC-4AC9-93EC-332B58B0B586}"
+            },
+            {
+              "@Id": "1885084508",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Relax_C\\VO_Character_Ruci_Bark_Mood_Relax_C",
+              "@GUID": "{4C91566C-97CF-415E-9B06-4E5419E31D21}"
+            },
+            {
+              "@Id": "470627440",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Sad\\VO_Character_Ruci_Bark_Mood_Sad",
+              "@GUID": "{97F6D785-2296-482B-B80E-53F7E8D8B34E}"
+            },
+            {
+              "@Id": "2189622316",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Scare\\VO_Character_Ruci_Bark_Mood_Scare",
+              "@GUID": "{65163714-AC51-4019-9634-336424DD0508}"
+            },
+            {
+              "@Id": "353184118",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Shy\\VO_Character_Ruci_Bark_Mood_Shy",
+              "@GUID": "{51CDFFAF-B24E-4A9D-933F-19C69EF212EB}"
+            },
+            {
+              "@Id": "2880737263",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Sign\\VO_Character_Ruci_Bark_Mood_Sign",
+              "@GUID": "{97ADA3D1-AAE9-4A5F-BF05-87A46AC53C02}"
+            },
+            {
+              "@Id": "1206889857",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Surprise_A\\VO_Character_Ruci_Bark_Mood_Surprise_A",
+              "@GUID": "{ED342713-856F-4CF7-8657-0F1C3922AA88}"
+            },
+            {
+              "@Id": "1206889858",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Surprise_B\\VO_Character_Ruci_Bark_Mood_Surprise_B",
+              "@GUID": "{82D06007-AD2F-4680-8277-90C26A0985D8}"
+            },
+            {
+              "@Id": "1206889859",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Surprise_C\\VO_Character_Ruci_Bark_Mood_Surprise_C",
+              "@GUID": "{A375DC9D-06C4-4EF9-A494-2BC79CE1D1FC}"
+            },
+            {
+              "@Id": "3007671364",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Think\\VO_Character_Ruci_Bark_Mood_Think",
+              "@GUID": "{900A4D1D-7A16-4F44-9E1F-8B06B30C689D}"
+            },
+            {
+              "@Id": "2889619375",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Worry_A\\VO_Character_Ruci_Bark_Mood_Worry_A",
+              "@GUID": "{A0AEE50A-A59C-4FEC-AE67-4C91D1F3CFD0}"
+            },
+            {
+              "@Id": "2889619372",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Worry_B\\VO_Character_Ruci_Bark_Mood_Worry_B",
+              "@GUID": "{F449D75B-C86A-4F7F-870F-D090AEB57791}"
+            },
+            {
+              "@Id": "2889619373",
+              "@Name": "VO_Character_Ruci_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark\\VO_Character_Ruci_Bark_Mood_Worry_C\\VO_Character_Ruci_Bark_Mood_Worry_C",
+              "@GUID": "{D60BBE10-D462-4AB9-9951-158F6F0DA2D8}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

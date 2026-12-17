@@ -1,0 +1,268 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "4096301509",
+        "@GUID": "{8087AC39-9BB3-4F06-8683-5036FCC284DC}",
+        "@Language": "SFX",
+        "@Hash": "244410953",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\BNK_VO_Character_AITEMP_AIRiyuko",
+        "ShortName": "BNK_VO_Character_AITEMP_AIRiyuko",
+        "Path": "BNK_VO_Character_AITEMP_AIRiyuko.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2213380142",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2021061",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2021061",
+              "@GUID": "{FBFC7D08-7943-4B8C-A722-2DB3DD33DC0C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2213380138",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2021065",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2021065",
+              "@GUID": "{710EA0E1-C727-4264-A5C0-3B1EA42168B5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2213380136",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2021067",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2021067",
+              "@GUID": "{F0D76DE2-5C3E-41A2-ADE0-FF311AB5A220}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2196602554",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2021076",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2021076",
+              "@GUID": "{99AC37F9-7FA0-4078-A9C8-035789D6A8C3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "979552304",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061049",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061049",
+              "@GUID": "{9FA572DD-7A15-48DF-A1F3-A2C6644E1A2B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "962774598",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061050",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061050",
+              "@GUID": "{D0291BE6-A9A7-4D74-BE2A-799925254532}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "962774592",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061056",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061056",
+              "@GUID": "{1650DEFD-C2A7-4B90-B937-26549400C403}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "962774593",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061057",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061057",
+              "@GUID": "{CAE4D719-A059-4D1C-BC58-F52E297CD630}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "945997011",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061060",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061060",
+              "@GUID": "{B9A91DC3-BFA7-4924-ABE6-37F92AF87D14}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "945997010",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061061",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061061",
+              "@GUID": "{111807EE-9197-4763-B3F5-EAF66B586281}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1180883668",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061089",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2061089",
+              "@GUID": "{7608DEBF-445E-4C22-8977-3CC203005B6A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3407792507",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2071018",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2071018",
+              "@GUID": "{B04C5006-3954-4187-8B7B-29D5B22F3CD4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3407792506",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2071019",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2071019",
+              "@GUID": "{90839C2E-48CB-42F5-B880-39F8E444BA35}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "982842209",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2081051",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2081051",
+              "@GUID": "{0D4B8BF5-95C7-4D55-ABB7-5D0B1CE436AD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "982842211",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2081053",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2081053",
+              "@GUID": "{27F51BFA-2803-4B7E-B7C3-3FE694A4783C}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1275629977",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2112001",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2112001",
+              "@GUID": "{7F2E6051-B952-4F50-94F5-95F4C50C32A3}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1275629979",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2112003",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2112003",
+              "@GUID": "{23FF64C3-47B7-44A7-B893-BB869B8187FC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1275629980",
+              "@Name": "Play_VO_Character_AITEMP_AIRiyuko_MainStory_2112004",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\Play_VO_Character_AITEMP_AIRiyuko_MainStory_2112004",
+              "@GUID": "{0110788B-4F7D-459B-A111-D7C7A42C7C54}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1250056169",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2021061",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2021061\\VO_Character_AITEMP_AIRiyuko_MainStory_2021061",
+              "@GUID": "{DB2A953E-EE4D-4186-9FFE-A1FFA6D51EBB}"
+            },
+            {
+              "@Id": "1250056173",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2021065",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2021065\\VO_Character_AITEMP_AIRiyuko_MainStory_2021065",
+              "@GUID": "{FC9A87E5-BE72-4B46-AC83-BA458508CEBB}"
+            },
+            {
+              "@Id": "1250056175",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2021067",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2021067\\VO_Character_AITEMP_AIRiyuko_MainStory_2021067",
+              "@GUID": "{93D94327-37D3-45C5-844B-F70A27E5ED8B}"
+            },
+            {
+              "@Id": "1266833757",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2021076",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2021076\\VO_Character_AITEMP_AIRiyuko_MainStory_2021076",
+              "@GUID": "{A66D5BFE-5CC8-4530-AC07-10A66F1C78AD}"
+            },
+            {
+              "@Id": "3564137067",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2061049",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2061049\\VO_Character_AITEMP_AIRiyuko_MainStory_2061049",
+              "@GUID": "{4F762B22-2A67-4795-B5B6-7E7FD341DDBD}"
+            },
+            {
+              "@Id": "3580914645",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2061050",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2061050\\VO_Character_AITEMP_AIRiyuko_MainStory_2061050",
+              "@GUID": "{D6B96EC8-9847-486E-B3C0-194E8D17BDF4}"
+            },
+            {
+              "@Id": "3580914643",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2061056",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2061056\\VO_Character_AITEMP_AIRiyuko_MainStory_2061056",
+              "@GUID": "{24DCF2E2-A66B-4108-ADFB-943611A8DCE7}"
+            },
+            {
+              "@Id": "3580914642",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2061057",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2061057\\VO_Character_AITEMP_AIRiyuko_MainStory_2061057",
+              "@GUID": "{BF0BB817-9E65-481C-ADB7-986DABAFBCE6}"
+            },
+            {
+              "@Id": "3530581788",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2061060",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2061060\\VO_Character_AITEMP_AIRiyuko_MainStory_2061060",
+              "@GUID": "{908F18C0-E281-4CD5-98F1-88680D27891B}"
+            },
+            {
+              "@Id": "3530581789",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2061061",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2061061\\VO_Character_AITEMP_AIRiyuko_MainStory_2061061",
+              "@GUID": "{82709C95-B70B-490A-B25A-EAE01870B75F}"
+            },
+            {
+              "@Id": "3631247527",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2061089",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2061089\\VO_Character_AITEMP_AIRiyuko_MainStory_2061089",
+              "@GUID": "{889EE987-1FFF-49DD-9715-9E3FEEEC3DF6}"
+            },
+            {
+              "@Id": "424211552",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2071018",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2071018\\VO_Character_AITEMP_AIRiyuko_MainStory_2071018",
+              "@GUID": "{4D09518F-0670-4B0C-BE9F-BC83CF44D73C}"
+            },
+            {
+              "@Id": "424211553",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2071019",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2071019\\VO_Character_AITEMP_AIRiyuko_MainStory_2071019",
+              "@GUID": "{56A6395B-74F3-4732-B06D-2CB50F74C5F1}"
+            },
+            {
+              "@Id": "266051562",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2081051",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2081051\\VO_Character_AITEMP_AIRiyuko_MainStory_2081051",
+              "@GUID": "{19E6AC06-EA07-4050-83F5-DCFE2C6687F2}"
+            },
+            {
+              "@Id": "266051560",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2081053",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2081053\\VO_Character_AITEMP_AIRiyuko_MainStory_2081053",
+              "@GUID": "{E2C47475-489B-433A-BD3F-DA3EB3958530}"
+            },
+            {
+              "@Id": "676770622",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2112001",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2112001\\VO_Character_AITEMP_AIRiyuko_MainStory_2112001",
+              "@GUID": "{2A7D0D7F-617B-4AA2-AC3D-730090F93D3F}"
+            },
+            {
+              "@Id": "676770620",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2112003",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2112003\\VO_Character_AITEMP_AIRiyuko_MainStory_2112003",
+              "@GUID": "{501CA6AD-6C0D-4AD5-B3D6-FA559093053C}"
+            },
+            {
+              "@Id": "676770619",
+              "@Name": "VO_Character_AITEMP_AIRiyuko_MainStory_2112004",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko\\VO_Character_AITEMP_AIRiyuko_MainStory_2112004\\VO_Character_AITEMP_AIRiyuko_MainStory_2112004",
+              "@GUID": "{4875D0D8-378B-4FB7-AF94-64A52D48151B}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

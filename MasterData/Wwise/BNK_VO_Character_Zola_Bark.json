@@ -1,0 +1,528 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "815707122",
+        "@GUID": "{46418888-E22D-42BE-A9EC-A548808DE2B0}",
+        "@Language": "SFX",
+        "@Hash": "2842459674",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\BNK_VO_Character_Zola_Bark",
+        "ShortName": "BNK_VO_Character_Zola_Bark",
+        "Path": "BNK_VO_Character_Zola_Bark.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "1601508219",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Afraid",
+              "@GUID": "{2E7769F1-D3F3-4014-B564-7BE8FEDFFAC5}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1921577188",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Aggrieved_A",
+              "@GUID": "{FE8C9660-0850-49B1-A6D7-E1F1FB3981D4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1921577191",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Aggrieved_B",
+              "@GUID": "{84DA18A3-6291-40C5-8A53-7605BF9BD04B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1921577190",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Aggrieved_C",
+              "@GUID": "{DD43B7A4-E9E4-4A9C-8149-2C25EA8136EC}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2788762858",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Agree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Agree",
+              "@GUID": "{B8A3B188-FD88-4F02-992F-2B56EA366296}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "857769514",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Amaze",
+              "@GUID": "{32387C7D-F2AF-4795-A1DB-C6D26CA99C81}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2123219325",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Angry",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Angry",
+              "@GUID": "{CDB2BD17-6B15-43CA-880A-C18DFF232E0E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1656471388",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Cough",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Cough",
+              "@GUID": "{7573B311-912A-42F8-B9CB-E5AAAAB91460}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3773215382",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Disagree",
+              "@GUID": "{56721573-E5C2-49CF-B0E0-1FB4CA62EC86}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3023356466",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Disdain",
+              "@GUID": "{4BDFF719-9BB0-416D-87DD-94400A32FB68}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "475839872",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Doubt",
+              "@GUID": "{CCD3C3C6-BB4F-4CF3-92E1-816049B79A4A}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1014585913",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Embarrassed",
+              "@GUID": "{643F19BA-D2F3-4367-90E6-2C21A2385C41}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1518693611",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Exclaim",
+              "@GUID": "{E1E4EFC5-3E12-4217-A8FE-6E8D9C862A96}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2602903083",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Force_A",
+              "@GUID": "{6024B3A3-F667-49D6-8BC7-28E2269450B0}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2602903080",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Force_B",
+              "@GUID": "{50B7DC72-0545-40C2-B07F-C9E0C5E2E4DF}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "2602903081",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Force_C",
+              "@GUID": "{A6AF004B-0422-40B2-A830-DC52FBDE5587}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1591481677",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Happy1",
+              "@GUID": "{310BED45-E1B4-402E-BE2A-B034EED73CAE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1591481678",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Happy2",
+              "@GUID": "{F616FEFE-7D58-41EE-91B5-C4C95B258D5E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1591481679",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Happy3",
+              "@GUID": "{6133F612-215D-49A3-BECB-A7FC717DC1E8}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "37474339",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Hesitate",
+              "@GUID": "{A5F0BAAD-2462-433F-A688-B5C29818A473}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "543299837",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Hit_A",
+              "@GUID": "{5F1E1D03-DE70-4904-97B7-A3CDB1934141}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "543299838",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Hit_B",
+              "@GUID": "{D4CD775C-0420-44EB-BE78-38B5062303AE}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "543299839",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Hit_C",
+              "@GUID": "{E97C05C7-1F61-445C-B70E-65594389E586}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3498974029",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Perfunctory",
+              "@GUID": "{5DCA1C98-B7A9-4343-A551-3F955F2E0C00}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3618063508",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Relax_A",
+              "@GUID": "{615A13E4-CB5A-441E-9ED6-4BDB60DDD06B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3618063511",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Relax_B",
+              "@GUID": "{A674E0C0-018A-4ACB-8211-E714AF3D390E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3618063510",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Relax_C",
+              "@GUID": "{28EDE1C6-B08C-43C1-A3E4-FE81A49FB765}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1850614538",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Sad",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Sad",
+              "@GUID": "{B11DA0E8-5FB1-4D70-ACE3-BF112140FDBD}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1806788510",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Scare",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Scare",
+              "@GUID": "{8ACBF8F4-371D-40E6-8B08-514993C1947D}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1733171216",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Shy",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Shy",
+              "@GUID": "{EA9937AF-DFA8-4005-9C60-336FB718E789}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "3186473165",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Sign",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Sign",
+              "@GUID": "{3AE29724-7FC0-4AEF-A1EF-4C79C3F91FCA}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1852102159",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Surprise_A",
+              "@GUID": "{0793FF94-E9AD-4448-A657-E2AB66663445}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1852102156",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Surprise_B",
+              "@GUID": "{E8C6611B-50C0-4333-BFF0-64D6CC15B1D4}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1852102157",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Surprise_C",
+              "@GUID": "{4E34EFCF-6185-4E9C-AC34-E1DBCB2B5987}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "342637874",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Think",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Think",
+              "@GUID": "{884D6DD2-ABBD-488F-9A34-34FA05BF841B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1919973577",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Worry_A",
+              "@GUID": "{55C64116-1B82-4943-9CFF-0EA8F3AA1A76}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1919973578",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Worry_B",
+              "@GUID": "{72761160-8F11-4A4C-95DD-0F0E7AD3FF6E}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "1919973579",
+              "@Name": "Play_VO_Character_Zola_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_CharacterBark\\VO_Character_Zola_Bark\\Play_VO_Character_Zola_Bark_Mood_Worry_C",
+              "@GUID": "{BEA519BF-ACDF-4B8D-8125-595ED311838D}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "2705061688",
+              "@Name": "VO_Character_Zola_Bark_Mood_Afraid",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Afraid\\VO_Character_Zola_Bark_Mood_Afraid",
+              "@GUID": "{D6EFEF77-7E49-43DF-9116-95B7923F54CD}"
+            },
+            {
+              "@Id": "2931682385",
+              "@Name": "VO_Character_Zola_Bark_Mood_Aggrieved_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Aggrieved_A\\VO_Character_Zola_Bark_Mood_Aggrieved_A",
+              "@GUID": "{ADBAD664-90FA-4E51-940E-3C64CE35266E}"
+            },
+            {
+              "@Id": "2931682386",
+              "@Name": "VO_Character_Zola_Bark_Mood_Aggrieved_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Aggrieved_B\\VO_Character_Zola_Bark_Mood_Aggrieved_B",
+              "@GUID": "{249D45F1-9DB8-40A4-8D3C-32846C1DB1F3}"
+            },
+            {
+              "@Id": "2931682387",
+              "@Name": "VO_Character_Zola_Bark_Mood_Aggrieved_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Aggrieved_C\\VO_Character_Zola_Bark_Mood_Aggrieved_C",
+              "@GUID": "{A14797B4-8CE9-40E8-AE40-865355B9E013}"
+            },
+            {
+              "@Id": "3181374319",
+              "@Name": "VO_Character_Zola_Bark_Mood_Agree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Agree\\VO_Character_Zola_Bark_Mood_Agree",
+              "@GUID": "{A6FFF548-B80B-43D5-96FA-5A9D5FFFF55B}"
+            },
+            {
+              "@Id": "818091715",
+              "@Name": "VO_Character_Zola_Bark_Mood_Amaze",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Amaze\\VO_Character_Zola_Bark_Mood_Amaze",
+              "@GUID": "{0571DECA-946F-4EC8-A9DD-A8864681BF7B}"
+            },
+            {
+              "@Id": "3982521756",
+              "@Name": "VO_Character_Zola_Bark_Mood_Angry",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Angry\\VO_Character_Zola_Bark_Mood_Angry",
+              "@GUID": "{BE3883D4-86F1-4577-B28D-505BB8202CCD}"
+            },
+            {
+              "@Id": "592158157",
+              "@Name": "VO_Character_Zola_Bark_Mood_Cough",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Cough\\VO_Character_Zola_Bark_Mood_Cough",
+              "@GUID": "{3389DC21-074F-416B-808C-55FCABEAAD2D}"
+            },
+            {
+              "@Id": "1148672009",
+              "@Name": "VO_Character_Zola_Bark_Mood_Disagree",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Disagree\\VO_Character_Zola_Bark_Mood_Disagree",
+              "@GUID": "{8ED214CF-82D7-4682-8083-4A8BF8E72BB6}"
+            },
+            {
+              "@Id": "286848427",
+              "@Name": "VO_Character_Zola_Bark_Mood_Disdain",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Disdain\\VO_Character_Zola_Bark_Mood_Disdain",
+              "@GUID": "{D2907E24-95E3-488E-9AB5-168A7D2490B6}"
+            },
+            {
+              "@Id": "677267477",
+              "@Name": "VO_Character_Zola_Bark_Mood_Doubt",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Doubt\\VO_Character_Zola_Bark_Mood_Doubt",
+              "@GUID": "{51C35943-1AD7-4717-9824-EEBB7F36CDC8}"
+            },
+            {
+              "@Id": "3892264056",
+              "@Name": "VO_Character_Zola_Bark_Mood_Embarrassed",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Embarrassed\\VO_Character_Zola_Bark_Mood_Embarrassed",
+              "@GUID": "{F1FC38D5-4CB4-4B94-84E8-38E1243FF627}"
+            },
+            {
+              "@Id": "339417502",
+              "@Name": "VO_Character_Zola_Bark_Mood_Exclaim",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Exclaim\\VO_Character_Zola_Bark_Mood_Exclaim",
+              "@GUID": "{1355E362-E830-42C4-A4D7-132259DBF683}"
+            },
+            {
+              "@Id": "667117386",
+              "@Name": "VO_Character_Zola_Bark_Mood_Force_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Force_A\\VO_Character_Zola_Bark_Mood_Force_A",
+              "@GUID": "{DBDF0A1A-4942-4E2C-8AFA-A41EC157E084}"
+            },
+            {
+              "@Id": "667117385",
+              "@Name": "VO_Character_Zola_Bark_Mood_Force_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Force_B\\VO_Character_Zola_Bark_Mood_Force_B",
+              "@GUID": "{989971D3-8FA9-4AC2-8FC0-582A252A960E}"
+            },
+            {
+              "@Id": "667117384",
+              "@Name": "VO_Character_Zola_Bark_Mood_Force_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Force_C\\VO_Character_Zola_Bark_Mood_Force_C",
+              "@GUID": "{766CEA2C-08A6-4216-AAE2-80558D713720}"
+            },
+            {
+              "@Id": "1383879666",
+              "@Name": "VO_Character_Zola_Bark_Mood_Happy1",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Happy1\\VO_Character_Zola_Bark_Mood_Happy1",
+              "@GUID": "{C1922804-0492-4843-99AE-1895D173F563}"
+            },
+            {
+              "@Id": "1383879665",
+              "@Name": "VO_Character_Zola_Bark_Mood_Happy2",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Happy2\\VO_Character_Zola_Bark_Mood_Happy2",
+              "@GUID": "{2BF5AC5B-7414-44C0-8CB2-360EFB67FA5A}"
+            },
+            {
+              "@Id": "1383879664",
+              "@Name": "VO_Character_Zola_Bark_Mood_Happy3",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Happy3\\VO_Character_Zola_Bark_Mood_Happy3",
+              "@GUID": "{A0C3932E-35DE-436A-A816-FD44C0830375}"
+            },
+            {
+              "@Id": "4245684112",
+              "@Name": "VO_Character_Zola_Bark_Mood_Hesitate",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Hesitate\\VO_Character_Zola_Bark_Mood_Hesitate",
+              "@GUID": "{FDCDFCBA-D13E-458A-AB8B-70214F3825BC}"
+            },
+            {
+              "@Id": "427627944",
+              "@Name": "VO_Character_Zola_Bark_Mood_Hit_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Hit_A\\VO_Character_Zola_Bark_Mood_Hit_A",
+              "@GUID": "{62E26EEF-FB66-4881-A30E-B8DB195E2C3C}"
+            },
+            {
+              "@Id": "427627947",
+              "@Name": "VO_Character_Zola_Bark_Mood_Hit_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Hit_B\\VO_Character_Zola_Bark_Mood_Hit_B",
+              "@GUID": "{836368BB-5B04-41E2-9448-F057D3875F0B}"
+            },
+            {
+              "@Id": "427627946",
+              "@Name": "VO_Character_Zola_Bark_Mood_Hit_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Hit_C\\VO_Character_Zola_Bark_Mood_Hit_C",
+              "@GUID": "{DD60017B-6FDA-41C5-8F37-4149C5D05199}"
+            },
+            {
+              "@Id": "1146386316",
+              "@Name": "VO_Character_Zola_Bark_Mood_Perfunctory",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Perfunctory\\VO_Character_Zola_Bark_Mood_Perfunctory",
+              "@GUID": "{52B5D72C-ECDC-48D3-9222-52157018E11D}"
+            },
+            {
+              "@Id": "1892773765",
+              "@Name": "VO_Character_Zola_Bark_Mood_Relax_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Relax_A\\VO_Character_Zola_Bark_Mood_Relax_A",
+              "@GUID": "{26741FD9-3D64-4CA6-AFF9-C2C8EFC7350A}"
+            },
+            {
+              "@Id": "1892773766",
+              "@Name": "VO_Character_Zola_Bark_Mood_Relax_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Relax_B\\VO_Character_Zola_Bark_Mood_Relax_B",
+              "@GUID": "{E3E404E5-4D1F-40D1-9F11-37B4320D6A4F}"
+            },
+            {
+              "@Id": "1892773767",
+              "@Name": "VO_Character_Zola_Bark_Mood_Relax_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Relax_C\\VO_Character_Zola_Bark_Mood_Relax_C",
+              "@GUID": "{536BE051-1552-4973-9A00-A76A7F25451B}"
+            },
+            {
+              "@Id": "3028783183",
+              "@Name": "VO_Character_Zola_Bark_Mood_Sad",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Sad\\VO_Character_Zola_Bark_Mood_Sad",
+              "@GUID": "{8064921A-A501-4E76-B5E1-526D416C4ABC}"
+            },
+            {
+              "@Id": "304136099",
+              "@Name": "VO_Character_Zola_Bark_Mood_Scare",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Scare\\VO_Character_Zola_Bark_Mood_Scare",
+              "@GUID": "{537C2EEF-935E-4854-B41E-26AE8DE42ECC}"
+            },
+            {
+              "@Id": "2877784697",
+              "@Name": "VO_Character_Zola_Bark_Mood_Shy",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Shy\\VO_Character_Zola_Bark_Mood_Shy",
+              "@GUID": "{5DC3F316-7DEB-48AD-8CD3-C5621F197AD1}"
+            },
+            {
+              "@Id": "2371139954",
+              "@Name": "VO_Character_Zola_Bark_Mood_Sign",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Sign\\VO_Character_Zola_Bark_Mood_Sign",
+              "@GUID": "{A73C2895-405B-4404-AF08-FC492325DE5A}"
+            },
+            {
+              "@Id": "2441660036",
+              "@Name": "VO_Character_Zola_Bark_Mood_Surprise_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Surprise_A\\VO_Character_Zola_Bark_Mood_Surprise_A",
+              "@GUID": "{A756B698-7831-4D57-A591-FFBC3ABEFBC7}"
+            },
+            {
+              "@Id": "2441660039",
+              "@Name": "VO_Character_Zola_Bark_Mood_Surprise_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Surprise_B\\VO_Character_Zola_Bark_Mood_Surprise_B",
+              "@GUID": "{583F6225-3751-4213-9E9F-6018A600343C}"
+            },
+            {
+              "@Id": "2441660038",
+              "@Name": "VO_Character_Zola_Bark_Mood_Surprise_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Surprise_C\\VO_Character_Zola_Bark_Mood_Surprise_C",
+              "@GUID": "{553A12CB-F214-4906-8870-B40E0FCFA712}"
+            },
+            {
+              "@Id": "2002327535",
+              "@Name": "VO_Character_Zola_Bark_Mood_Think",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Think\\VO_Character_Zola_Bark_Mood_Think",
+              "@GUID": "{D95B3F06-0A2C-44E3-971D-D9856A36B5BF}"
+            },
+            {
+              "@Id": "2735219156",
+              "@Name": "VO_Character_Zola_Bark_Mood_Worry_A",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Worry_A\\VO_Character_Zola_Bark_Mood_Worry_A",
+              "@GUID": "{F55B886B-E3E2-4A3D-970E-658A2F727F4A}"
+            },
+            {
+              "@Id": "2735219159",
+              "@Name": "VO_Character_Zola_Bark_Mood_Worry_B",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Worry_B\\VO_Character_Zola_Bark_Mood_Worry_B",
+              "@GUID": "{76EAF7B0-45DB-41E0-8DB3-D4FC7FF1720D}"
+            },
+            {
+              "@Id": "2735219158",
+              "@Name": "VO_Character_Zola_Bark_Mood_Worry_C",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_CharacterBark\\VO_CharacterBark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark\\VO_Character_Zola_Bark_Mood_Worry_C\\VO_Character_Zola_Bark_Mood_Worry_C",
+              "@GUID": "{C2CFAA33-C3EF-4F0E-AE56-B8255DD159E5}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

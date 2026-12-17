@@ -1,0 +1,60 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "3914138273",
+        "@GUID": "{4C6DA686-5A13-48B3-AEEA-C1C634BD95F3}",
+        "@Language": "SFX",
+        "@Hash": "1879903254",
+        "ObjectPath": "\\SoundBanks\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRuci\\BNK_VO_Character_AITEMP_AIRuci",
+        "ShortName": "BNK_VO_Character_AITEMP_AIRuci",
+        "Path": "BNK_VO_Character_AITEMP_AIRuci.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "173387835",
+              "@Name": "Play_VO_Character_AITEMP_AIRuci_MainStory_4011010",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRuci\\Play_VO_Character_AITEMP_AIRuci_MainStory_4011010",
+              "@GUID": "{EB5911DC-DFCD-4669-8280-A4F3F19D055B}",
+              "@DurationType": "Unknown"
+            },
+            {
+              "@Id": "173387834",
+              "@Name": "Play_VO_Character_AITEMP_AIRuci_MainStory_4011011",
+              "@ObjectPath": "\\Events\\Vocal\\Vocal\\VO_AITemp\\VO_Character_AITEMP_AIRuci\\Play_VO_Character_AITEMP_AIRuci_MainStory_4011011",
+              "@GUID": "{ACF4377F-164A-444A-9BA8-59DA47F7D1C3}",
+              "@DurationType": "Unknown"
+            }
+          ]
+        },
+        "ExternalSources": {
+          "Source": [
+            {
+              "@Id": "1037348632",
+              "@Name": "VO_Character_AITEMP_AIRuci_MainStory_4011010",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRuci\\VO_Character_AITEMP_AIRuci\\VO_Character_AITEMP_AIRuci_MainStory_4011010\\VO_Character_AITEMP_AIRuci_MainStory_4011010",
+              "@GUID": "{653D21B3-49FF-4C8E-8E88-D9B873F1FC73}"
+            },
+            {
+              "@Id": "1037348633",
+              "@Name": "VO_Character_AITEMP_AIRuci_MainStory_4011011",
+              "@ObjectPath": "\\Actor-Mixer Hierarchy\\Vocal\\VO_AITemp\\VO_AITemp\\VO_Character_AITEMP_AIRuci\\VO_Character_AITEMP_AIRuci\\VO_Character_AITEMP_AIRuci_MainStory_4011011\\VO_Character_AITEMP_AIRuci_MainStory_4011011",
+              "@GUID": "{40754158-315C-4C3C-AAC4-63F41755C5E0}"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

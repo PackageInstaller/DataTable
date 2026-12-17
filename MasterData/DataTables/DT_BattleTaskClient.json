@@ -1,0 +1,420 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.BattleTaskClientCfg",
+  "count": 30,
+  "rows": {
+    "97": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Wither"
+          ]
+        }
+      }
+    },
+    "98": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": []
+        }
+      }
+    },
+    "119": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Wither"
+          ]
+        }
+      }
+    },
+    "147": {
+      "Tags": [],
+      "SettleImpact": {
+        "KillLowHPMonster": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Execution",
+            "Damage.HUD.DisableDMGNum"
+          ]
+        }
+      }
+    },
+    "158": {
+      "Tags": [],
+      "SettleImpact": {
+        "Adddebuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "State.Rogue.Burn"
+          ]
+        }
+      }
+    },
+    "167": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "168": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "169": {
+      "Tags": [],
+      "SettleImpact": {
+        "AddBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "171": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "173": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Wither"
+          ]
+        }
+      }
+    },
+    "176": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Vitality"
+          ]
+        }
+      }
+    },
+    "185": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeYYDL"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Ability.Rogue.MMCounterAttack"
+          ]
+        }
+      }
+    },
+    "200": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "1201": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": []
+        }
+      }
+    },
+    "1203": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": []
+        }
+      }
+    },
+    "1204": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": []
+        }
+      }
+    },
+    "111901": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Wither"
+          ]
+        }
+      }
+    },
+    "111902": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Wither"
+          ]
+        }
+      }
+    },
+    "116701": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "116702": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "116801": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "116802": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "117101": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "117102": {
+      "Tags": [],
+      "SettleImpact": {
+        "BreakBuff": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Buff.Rogue.Precision"
+          ]
+        }
+      }
+    },
+    "117301": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Wither"
+          ]
+        }
+      }
+    },
+    "117302": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeWither"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Wither"
+          ]
+        }
+      }
+    },
+    "117601": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Vitality"
+          ]
+        }
+      }
+    },
+    "117602": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "None"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Damage.Type.Rogue.Vitality"
+          ]
+        }
+      }
+    },
+    "118501": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeYYDL"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Ability.Rogue.MMCounterAttack"
+          ]
+        }
+      }
+    },
+    "118502": {
+      "Tags": [],
+      "SettleImpact": {
+        "Damage": {
+          "Impact": {
+            "Name": "RougeYYDL"
+          },
+          "ImpactDelay": 0.0,
+          "Tags": [
+            "Ability.Rogue.MMCounterAttack"
+          ]
+        }
+      }
+    }
+  }
+}

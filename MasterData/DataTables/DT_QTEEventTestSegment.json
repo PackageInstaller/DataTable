@@ -1,0 +1,15 @@
+{
+  "class": "/Script/Engine.DataTable",
+  "row_struct": "/Script/SMG.SMGQTEEventData",
+  "count": 1,
+  "rows": {
+    "1": {
+      "Segments": [
+        {
+          "DataClass": "/Script/SMG.SMGAvoidanceSegment",
+          "DataObject": "SMGAvoidanceSegment_0"
+        }
+      ]
+    }
+  }
+}

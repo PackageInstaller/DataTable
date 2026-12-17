@@ -1,0 +1,85 @@
+{
+  "PluginInfo": {
+    "@Project": "ProjectSMG",
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "Plugins": {
+      "Plugin": [
+        {
+          "@Name": "Wwise Silence",
+          "@ID": "6619138",
+          "@DLL": "AkSilenceGenerator",
+          "@StaticLib": "AkSilenceSource"
+        },
+        {
+          "@Name": "Wwise Parametric EQ",
+          "@ID": "6881283",
+          "@DLL": "AkParametricEQ",
+          "@StaticLib": "AkParametricEQFX"
+        },
+        {
+          "@Name": "Wwise Compressor",
+          "@ID": "7077891",
+          "@DLL": "AkCompressor",
+          "@StaticLib": "AkCompressorFX"
+        },
+        {
+          "@Name": "Wwise Peak Limiter",
+          "@ID": "7208963",
+          "@DLL": "AkPeakLimiter",
+          "@StaticLib": "AkPeakLimiterFX"
+        },
+        {
+          "@Name": "Wwise Matrix Reverb",
+          "@ID": "7536643",
+          "@DLL": "AkMatrixReverb",
+          "@StaticLib": "AkMatrixReverbFX"
+        },
+        {
+          "@Name": "Wwise RoomVerb",
+          "@ID": "7733251",
+          "@DLL": "AkRoomVerb",
+          "@StaticLib": "AkRoomVerbFX"
+        },
+        {
+          "@Name": "Wwise Guitar Distortion",
+          "@ID": "8257539",
+          "@DLL": "AkGuitarDistortion",
+          "@StaticLib": "AkGuitarDistortionFX"
+        },
+        {
+          "@Name": "Wwise Meter",
+          "@ID": "8454147",
+          "@DLL": "AkSoundEngineDLL",
+          "@StaticLib": "AkMeterFX"
+        },
+        {
+          "@Name": "Wwise Time Stretch",
+          "@ID": "8519683",
+          "@DLL": "AkTimeStretch",
+          "@StaticLib": "AkTimeStretchFX"
+        },
+        {
+          "@Name": "System",
+          "@ID": "11403271"
+        },
+        {
+          "@Name": "No Output",
+          "@ID": "11862023"
+        },
+        {
+          "@Name": "Wwise Audio Input",
+          "@ID": "13107202",
+          "@DLL": "AkAudioInput",
+          "@StaticLib": "AkAudioInputSource"
+        },
+        {
+          "@Name": "Wwise DelayWG",
+          "@ID": "65540003",
+          "@DLL": "AkDelayWG",
+          "@StaticLib": "AkDelayWGFX"
+        }
+      ]
+    }
+  }
+}

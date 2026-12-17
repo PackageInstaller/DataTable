@@ -1,0 +1,1169 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1786742069",
+        "@GUID": "{88CDA885-DF61-4739-8D48-548A4A61B7C4}",
+        "@Language": "SFX",
+        "@Hash": "253603566",
+        "ObjectPath": "\\SoundBanks\\SFX_Drama\\SFX_Drama_Akiko_HighLight",
+        "ShortName": "SFX_Drama_Akiko_HighLight",
+        "Path": "SFX_Drama_Akiko_HighLight.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "2180534118",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_0013_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_0013_Foley",
+              "@GUID": "{AC2DE280-FC09-46E7-AB9F-09AFBC4B29D1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.818458",
+              "@DurationMax": "2.818458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "105469023",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_0013_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_0013_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "720799217",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_0308_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_0308_Foley",
+              "@GUID": "{679EFB70-6128-49DB-A999-5059C937535F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.827896",
+              "@DurationMax": "2.827896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "170096357",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_0308_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_0308_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1282546183",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_0706_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_0706_Foley",
+              "@GUID": "{83DEFCF5-E8CB-4F73-AFC3-7454982899F1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.257562",
+              "@DurationMax": "2.257562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "971111774",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_0706_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_0706_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2691178101",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_1109_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_1109_Foley",
+              "@GUID": "{FFD40CB4-7FFC-4933-BEDE-5C6F1056D9B2}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.217875",
+              "@DurationMax": "4.217875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "267947357",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_1109_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_1109_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2421139984",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_1728_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_1728_Foley",
+              "@GUID": "{E5DE6ABF-D62F-4597-A3C6-433B6E32EF59}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.088521",
+              "@DurationMax": "1.088521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "113767103",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_1728_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_1728_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2043534825",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_2517_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_2517_Foley",
+              "@GUID": "{41A54F83-2662-495E-912A-5615CFCD4D7A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.515375",
+              "@DurationMax": "2.515375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "872380480",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_2517_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_2517_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4027366385",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_2702_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_2702_Foley",
+              "@GUID": "{4D1F909D-B1B0-4513-879B-D420971C837F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.498771",
+              "@DurationMax": "2.498771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "30634190",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_2702_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_2702_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3011982737",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_3204_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_3204_Foley",
+              "@GUID": "{7E405A54-C9A4-4318-9B52-A19F3B226277}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.273458",
+              "@DurationMax": "4.273458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "970187948",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_3204_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_3204_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1061758807",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_3615_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_3615_Foley",
+              "@GUID": "{AB7CD061-7820-42B0-8D32-B95836EDDB30}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.524833",
+              "@DurationMax": "3.524833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "512364743",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_3615_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_3615_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "768496141",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_4003_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_4003_Foley",
+              "@GUID": "{26F30989-2ED9-4221-8490-458C18F564BA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.953167",
+              "@DurationMax": "2.953167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "284927784",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_4003_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_4003_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "193242812",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_4305_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_4305_Foley",
+              "@GUID": "{2BE99C2E-4C6F-4B7C-8019-CB794791772C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.994562",
+              "@DurationMax": "2.994562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "138049038",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_4305_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_4305_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1010792733",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_4605_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_4605_Foley",
+              "@GUID": "{65E8FAB7-5461-4F37-B427-228A51043C4E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.843396",
+              "@DurationMax": "3.843396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "457052534",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_4605_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_4605_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1186251122",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_01_ending04_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_01_ending04_AMB",
+              "@GUID": "{A776B9EE-8718-4922-8426-74C099EF78A9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "49.987709",
+              "@DurationMax": "49.987709",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "992763329",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_01_ending04_AMB_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2421695096",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_0022_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_0022_SFX",
+              "@GUID": "{C06F3F13-69E8-4F99-B620-01F8ACDE989A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.992625",
+              "@DurationMax": "1.992625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "994517424",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0022_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0022_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4041738837",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_0034_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_0034_Foley",
+              "@GUID": "{F4102809-ED69-4B84-8B3B-4B2A460DA665}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.354208",
+              "@DurationMax": "1.354208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "418582685",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0034_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0034_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1496198695",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_0234_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_0234_Foley",
+              "@GUID": "{D156E3C8-CAE7-4FF5-837D-1AE625463126}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.372563",
+              "@DurationMax": "1.372563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1031928569",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0234_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0234_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "71469019",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_0249_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_0249_SFX",
+              "@GUID": "{93D685A2-2934-4DD0-9012-294930B8D906}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.252687",
+              "@DurationMax": "1.252687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "13930873",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0249_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0249_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1666523241",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_0405_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_0405_SFX",
+              "@GUID": "{CF7A3925-67B2-46F9-8206-057B0210FACE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.808125",
+              "@DurationMax": "2.808125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "242676055",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0405_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0405_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2932500746",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_0428_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_0428_Foley",
+              "@GUID": "{869C743D-580C-400A-9EF3-A93BE46416F6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.558917",
+              "@DurationMax": "1.558917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "284029462",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0428_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0428_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3652994646",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_0688_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_0688_Foley",
+              "@GUID": "{5B4658C0-5F8F-4231-B3DD-FBEDA01DC735}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.744062",
+              "@DurationMax": "0.744062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "725914691",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0688_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0688_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "990188510",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_0688_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_0688_SFX",
+              "@GUID": "{60268F11-288B-4F30-B713-D53A0F44D114}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.984083",
+              "@DurationMax": "2.984083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "999514755",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0688_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_0688_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1823006217",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_1082_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_1082_SFX",
+              "@GUID": "{8D39126D-F1EC-4828-A85F-D704DB764137}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.308875",
+              "@DurationMax": "1.308875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "700288398",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_1082_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_1082_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2194872426",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_1092_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_1092_Foley",
+              "@GUID": "{3EDB9905-8A5D-469C-BF9F-B1B6FF73CF55}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.249354",
+              "@DurationMax": "1.249354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1071203977",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_1092_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_1092_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1449304051",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_1509_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_1509_Foley",
+              "@GUID": "{0F810FB2-6DE9-41C4-894F-1F278ED84FFD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.266583",
+              "@DurationMax": "2.266583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "930957795",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_1509_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_1509_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1171035126",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_1711_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_1711_Foley",
+              "@GUID": "{E6133127-643F-4E23-A0A6-69A431E5B331}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.616833",
+              "@DurationMax": "1.616833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "295965140",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_1711_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_1711_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1332215024",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_2002_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_2002_Foley",
+              "@GUID": "{6F6320AC-0C09-41D2-B09A-DFD4F6AA3265}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.964896",
+              "@DurationMax": "1.964896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "819688102",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_2002_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_2002_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1301395251",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_2247_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_2247_Foley",
+              "@GUID": "{425371BB-C2FD-450B-91E6-2C71A64A87EA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.973854",
+              "@DurationMax": "4.973854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "769064441",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_2247_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_2247_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4263938010",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_2750_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_2750_Foley",
+              "@GUID": "{31F852E7-9254-4F2A-8EE5-539638E36581}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.290146",
+              "@DurationMax": "1.290146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "526847199",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_2750_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_2750_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3735561082",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_2839_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_2839_Foley",
+              "@GUID": "{31DD29AE-1F2F-4C96-A730-D06396D85845}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.906917",
+              "@DurationMax": "2.906917",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "946113819",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_2839_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_2839_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "215728650",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_3155_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_3155_SFX",
+              "@GUID": "{4353BDF6-73FA-4BC7-ABA1-0D69A07632BA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.304208",
+              "@DurationMax": "2.304208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "753203776",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_3155_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_3155_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3086052023",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106113_3437_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106113_3437_SFX",
+              "@GUID": "{17BA0F4F-C7F0-4368-BF8A-9649F0B0E106}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.408167",
+              "@DurationMax": "2.408167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "849895079",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_3437_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106113_3437_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1699068388",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_0204_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_0204_Foley",
+              "@GUID": "{609280CA-1368-4C10-8AF6-8DF2209F2410}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.895125",
+              "@DurationMax": "0.895125",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "429504082",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_0204_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_0204_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2906326643",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_0302_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_0302_Foley",
+              "@GUID": "{8918DB33-1742-45E5-9543-E673AD567978}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.191792",
+              "@DurationMax": "2.191792",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "877105080",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_0302_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_0302_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1083084902",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_0620_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_0620_Foley",
+              "@GUID": "{29EC8E55-D36C-4430-9E2E-26140F23DEA8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.772479",
+              "@DurationMax": "1.772479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1073658406",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_0620_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_0620_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "838538848",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_0903_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_0903_Foley",
+              "@GUID": "{AE93948E-60A6-4E1F-9960-4435A3EDB46C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.551542",
+              "@DurationMax": "1.551542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "45713757",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_0903_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_0903_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "902300171",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_1129_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_1129_Foley",
+              "@GUID": "{5CE7A487-00DD-417C-9939-C9CC37DFB0F9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.0885",
+              "@DurationMax": "1.0885",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1060781401",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_1129_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_1129_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2776305150",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_1623_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_1623_Foley",
+              "@GUID": "{8AE60F14-1F4F-4811-8D89-83FB92B8E595}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.088396",
+              "@DurationMax": "1.088396",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "335693097",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_1623_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_1623_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2787765720",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_2314_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_2314_Foley",
+              "@GUID": "{F3D54653-E0D1-4D8C-9F2A-43C64205E631}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.868375",
+              "@DurationMax": "0.868375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "845275384",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_2314_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_2314_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2809540765",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_2719_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_2719_Foley",
+              "@GUID": "{AFF60A52-A3F7-41E5-8DF0-831F66087490}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.121979",
+              "@DurationMax": "1.121979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "165465555",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_2719_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_2719_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4045866657",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_3019_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_3019_Foley",
+              "@GUID": "{52D03010-A4FF-45F6-A352-464B61510DA7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.021208",
+              "@DurationMax": "2.021208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "287421556",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_3019_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_3019_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1086827329",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_3507_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_3507_Foley",
+              "@GUID": "{00BFF36C-9D9E-4A0E-B78E-9ED858B52538}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.192083",
+              "@DurationMax": "4.192083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "139267206",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_3507_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_3507_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2019390630",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106133_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106133_AMB",
+              "@GUID": "{7E6E650A-CE88-4BAC-8951-40A472728C12}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "40.066063",
+              "@DurationMax": "40.066063",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "237099136",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106133_AMB_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3819313621",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106143_0000_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106143_0000_Foley",
+              "@GUID": "{E0FE1146-134A-40AC-9D28-61483ED4CB8A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.740583",
+              "@DurationMax": "2.740583",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "823701155",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_0000_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_0000_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2525719739",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106143_0301_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106143_0301_Foley",
+              "@GUID": "{585925BF-8C0B-4635-958B-906672D301A4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.822771",
+              "@DurationMax": "2.822771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "364691873",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_0301_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_0301_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2115768493",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106143_0523_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106143_0523_SFX",
+              "@GUID": "{55014FC1-F3A9-41AC-94DF-79D03C43F8BE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.195542",
+              "@DurationMax": "1.195542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "298385095",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_0523_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_0523_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1882403321",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106143_0602_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106143_0602_Foley",
+              "@GUID": "{427DD98C-47CF-4FE4-8565-B7C662D9218F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.776729",
+              "@DurationMax": "1.776729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "451748748",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_0602_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_0602_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "679471348",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106143_1015_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106143_1015_Foley",
+              "@GUID": "{2C21F862-ABCF-4122-926A-88087D156EBD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.428187",
+              "@DurationMax": "5.428187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "345189194",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_1015_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_1015_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2131404491",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106143_1610_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106143_1610_Foley",
+              "@GUID": "{79088F8E-B453-42A2-B244-280BD774DD3E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.483458",
+              "@DurationMax": "3.483458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "479231938",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_1610_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_1610_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3441016847",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106143_1913_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106143_1913_SFX",
+              "@GUID": "{237C648E-EB72-43DF-9A4C-4C4E3020581F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.793979",
+              "@DurationMax": "1.793979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "950739569",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_1913_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106143_1913_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3997720526",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_0079_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_0079_SFX",
+              "@GUID": "{DD179C6A-3B18-4A67-9624-872682FAADDB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.885437",
+              "@DurationMax": "1.885437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "268627443",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_0079_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_0079_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4171224933",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_0256_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_0256_SFX",
+              "@GUID": "{DA64CA2A-D7A9-4656-93AE-30190E863E2E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.138771",
+              "@DurationMax": "2.138771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "863861684",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_0256_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_0256_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2181206991",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_0522_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_0522_SFX",
+              "@GUID": "{086183EE-2959-4EBA-B7E1-0FA8242CBAA8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.501708",
+              "@DurationMax": "1.501708",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "662851060",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_0522_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_0522_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "358822833",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_0546_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_0546_Foley",
+              "@GUID": "{B49CD4BA-B8DC-485F-B651-E5341CB9D267}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.363521",
+              "@DurationMax": "1.363521",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "159169080",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_0546_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_0546_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "868291451",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_1055_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_1055_SFX",
+              "@GUID": "{C384BB0D-07EF-4D08-A1DB-8619F35D7297}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.6475",
+              "@DurationMax": "1.6475",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "176288860",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1055_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1055_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3389882042",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_1289_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_1289_SFX",
+              "@GUID": "{38F5C90E-D99D-4BBF-9AAA-44AA3D041F50}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.798312",
+              "@DurationMax": "0.798312",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "688253021",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1289_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1289_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4006572066",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_1300_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_1300_Foley",
+              "@GUID": "{834C0BD0-134B-4075-9378-EF100C554E10}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.283479",
+              "@DurationMax": "2.283479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "376067079",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1300_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1300_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1747820776",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_1636_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_1636_Foley",
+              "@GUID": "{3288781D-C756-41AA-9866-C9B7BB80D063}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.354479",
+              "@DurationMax": "1.354479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "409107970",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1636_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1636_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2146202014",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_1780_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_1780_SFX",
+              "@GUID": "{49B79825-145B-4E9F-90AF-24F8AE27A04D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.497771",
+              "@DurationMax": "4.497771",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "266850249",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1780_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_1780_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "989705547",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_2223_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_2223_SFX",
+              "@GUID": "{6B9781A9-609C-4568-98DD-2F849E3B4923}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.414604",
+              "@DurationMax": "4.414604",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "478487710",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_2223_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_2223_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "466946180",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_2273_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_2273_Foley",
+              "@GUID": "{AF3D9FE1-AF66-4403-B2D3-CB9D39DAB57C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.546",
+              "@DurationMax": "2.546",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1038691780",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_2273_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_2273_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "586441652",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_2750_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_2750_Foley",
+              "@GUID": "{41502E64-0462-4E73-9A5A-1AAB69D2FE56}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.887938",
+              "@DurationMax": "1.887938",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "120187570",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_2750_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_2750_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1331306100",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_3223_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_3223_SFX",
+              "@GUID": "{DB2AA7C5-D9C2-42FF-84C6-ED39045D4F73}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.677187",
+              "@DurationMax": "2.677187",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "317123808",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_3223_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_3223_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1682047652",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_3487_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_3487_Foley",
+              "@GUID": "{FF7DE0AD-8959-40E7-B618-3C729BC9A5A0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.796292",
+              "@DurationMax": "2.796292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "260181056",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_3487_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_3487_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2833865593",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_3947_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_3947_Foley",
+              "@GUID": "{3DAD2F37-26C0-41AD-A424-5EAF9F05CEE5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.949375",
+              "@DurationMax": "0.949375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "295873479",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_3947_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_3947_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "685706634",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_4109_Foley",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_4109_Foley",
+              "@GUID": "{7AD52282-CC2C-47B8-AA62-BD815A33484C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.510354",
+              "@DurationMax": "1.510354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "162980626",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_4109_Foley.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_4109_Foley_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1852686327",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_4760_SFX",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_4760_SFX",
+              "@GUID": "{F054F3F2-6BF6-403B-99F2-2B65A0F74B2F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.609021",
+              "@DurationMax": "3.609021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354468146",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_4760_SFX.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_4760_SFX_E9045315.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1405339574",
+              "@Name": "Play_SFX_Drama_DLG_Akiko_Mood_03106322_AMB",
+              "@ObjectPath": "\\Events\\SFX\\SFX_Drama\\SFX_Drama_DLG_Dating\\SFX_Drama_Akiko_HighLight\\Play_SFX_Drama_DLG_Akiko_Mood_03106322_AMB",
+              "@GUID": "{D4311164-C321-4111-BADD-1135466E185C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "51.682522",
+              "@DurationMax": "51.682522",
+              "ReferencedStreamedFiles": {
+                "File": {
+                  "@Id": "428731286",
+                  "@Language": "SFX",
+                  "ShortName": "SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_AMB.wav",
+                  "Path": "SFX\\SFX_Drama\\SFX_Drama_Akiko_HighLight\\SFX_Drama_DLG_Akiko_Mood_03106322_AMB_E9045315.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

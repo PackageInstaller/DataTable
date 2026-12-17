@@ -1,0 +1,1046 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "1614698307",
+        "@GUID": "{D07B2465-78CA-40F8-943A-130A0AFBE975}",
+        "@Language": "Japanese",
+        "@Hash": "2646097117",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko",
+        "ShortName": "VOX_Battle_Character_Akiko",
+        "Path": "Japanese\\VOX_Battle_Character_Akiko.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3444720870",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Birth",
+              "@GUID": "{92139698-C05C-4320-A3FF-8CD7C46FFB69}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.234313",
+              "@DurationMax": "5.234313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "727528357",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "665311070",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Birth_001",
+              "@GUID": "{2E2CFEFD-3998-494E-AB7F-6DA6F4C5A37F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.734313",
+              "@DurationMax": "3.734313",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "727528357",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3566272952",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_Birth_CP_001",
+              "@GUID": "{33EFE1BB-35E2-43C8-9065-F9B604202B0E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.967937",
+              "@DurationMax": "5.967937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "381975821",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2006710367",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_Birth_Member_CP_001",
+              "@GUID": "{DEB8B82C-1294-4B25-A337-B33772E49671}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.528208",
+              "@DurationMax": "3.528208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "223078951",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3543999525",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_Chat_CP_001",
+              "@GUID": "{3575CB72-1155-4A58-BFCF-79B988F585DD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.581854",
+              "@DurationMax": "2.581854",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "718692407",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3543999526",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_Chat_CP_002",
+              "@GUID": "{CB163F47-AF45-4D0D-BBE6-23148B163CE1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.015271",
+              "@DurationMax": "4.015271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "978003577",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3663949051",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Death",
+              "@GUID": "{98FBDBB1-D235-45C1-90EE-4B756FB80673}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.335479",
+              "@DurationMax": "3.739667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "10871508",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Death_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "608503928",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Death_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1837556635",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Death_001",
+              "@GUID": "{D192B7D9-8EF1-4C49-B226-B50887385D40}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.335479",
+              "@DurationMax": "3.335479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "608503928",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1837556632",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Death_002",
+              "@GUID": "{83A0B3E3-076D-4AA7-AD43-B54D2160E414}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.739667",
+              "@DurationMax": "3.739667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "10871508",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "436970108",
+              "@Name": "Play_VOX_Battle_Character_Akiko_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_FinallyKill",
+              "@GUID": "{E6F2566B-2200-40ED-BDCF-F5765DB5CBD0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.905062",
+              "@DurationMax": "0.905062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "392250759",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3089889512",
+              "@Name": "Play_VOX_Battle_Character_Akiko_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_FinallyKill_001",
+              "@GUID": "{6A0748D5-1F9A-462B-8E53-BBB2BFF9A571}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.905062",
+              "@DurationMax": "0.905062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "392250759",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "768876132",
+              "@Name": "Play_VOX_Battle_Character_Akiko_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_FullAttack",
+              "@GUID": "{0968D869-A67D-4828-8DBD-AC5132B36F00}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.895896",
+              "@DurationMax": "3.191021",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "112991056",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "354282153",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "597046558",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2799263008",
+              "@Name": "Play_VOX_Battle_Character_Akiko_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_FullAttack_001",
+              "@GUID": "{1E721A42-0315-4F3D-A804-B96602167D65}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.191021",
+              "@DurationMax": "3.191021",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "354282153",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2799263011",
+              "@Name": "Play_VOX_Battle_Character_Akiko_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_FullAttack_002",
+              "@GUID": "{50F70140-728F-4D52-8202-48EC21E520C0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.895896",
+              "@DurationMax": "2.895896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "112991056",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2799263010",
+              "@Name": "Play_VOX_Battle_Character_Akiko_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_FullAttack_003",
+              "@GUID": "{5667E0CC-FE78-4897-B4D1-EC25AAADD7A3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.112458",
+              "@DurationMax": "3.112458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "597046558",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "519485046",
+              "@Name": "Play_VOX_Battle_Character_Akiko_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_FullAttack_CP_001",
+              "@GUID": "{100FAA8E-9AA5-4F3F-9770-275C92A3E9A1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.105167",
+              "@DurationMax": "3.105167",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "906689521",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "519485045",
+              "@Name": "Play_VOX_Battle_Character_Akiko_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_FullAttack_CP_002",
+              "@GUID": "{AE684625-E8D4-4C75-88AC-3B6B21DCDA4D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.514292",
+              "@DurationMax": "2.514292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "159570088",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2247963376",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Hint_001",
+              "@GUID": "{8D588D51-C210-4CFB-A2DF-D01A64014663}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.085229",
+              "@DurationMax": "1.085229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "416572118",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hint_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "85593460",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Hurt",
+              "@GUID": "{1D0E8DB8-2FAA-4828-8D9C-B4E7789F9B9A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.924354",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "544106565",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_004.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_004_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "548111687",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_008.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_008_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "704155559",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "708069949",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "832707784",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_005.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_005_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1001200242",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_007.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_007_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3030955120",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Hurt_001",
+              "@GUID": "{DD40A5E9-20A7-4A3E-A14B-958D0D33A4E1}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.651958",
+              "@DurationMax": "0.651958",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "708069949",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3030955123",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Hurt_002",
+              "@GUID": "{3BE2864D-3076-497A-9F3F-BB685411F875}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.739979",
+              "@DurationMax": "0.739979",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "704155559",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3030955125",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Hurt_004",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Hurt_004",
+              "@GUID": "{B5CE326B-147F-482F-9A68-122B1EFFA151}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.924354",
+              "@DurationMax": "2.924354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "544106565",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_004.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_004_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3030955124",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Hurt_005",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Hurt_005",
+              "@GUID": "{49670378-DDD8-4681-AEDD-D4AF01B3A178}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.780146",
+              "@DurationMax": "0.780146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "832707784",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_005.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_005_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3030955126",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Hurt_007",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Hurt_007",
+              "@GUID": "{73EBF619-D675-4D66-85A1-7DBB3C2C0355}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.061292",
+              "@DurationMax": "1.061292",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1001200242",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_007.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_007_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3030955129",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Hurt_008",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Hurt_008",
+              "@GUID": "{F5F984A1-970D-4247-9CD8-68C43FC311AB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.935354",
+              "@DurationMax": "0.935354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "548111687",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_008.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Hurt_008_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3131310718",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Injury",
+              "@GUID": "{A18550A8-C8E9-4B6E-B40E-2CA2D2BEBF78}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "2.871479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "846307762",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3702980422",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Injury_001",
+              "@GUID": "{5350AAFF-0D1B-47E0-86B1-AD4D30D26543}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.871479",
+              "@DurationMax": "2.871479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "846307762",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2235466624",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_Injury_CP_001",
+              "@GUID": "{BCA79641-A828-485D-A0A7-362B4A382F57}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.282417",
+              "@DurationMax": "2.282417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "520271459",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "405830942",
+              "@Name": "Play_VOX_Battle_Character_Akiko_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_NormalKill",
+              "@GUID": "{23561736-7266-414B-A98C-7D6025BA51AF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.905062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "432366025",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3950244902",
+              "@Name": "Play_VOX_Battle_Character_Akiko_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_NormalKill_001",
+              "@GUID": "{5CDC2309-683D-45DF-8CBF-549FE2D84182}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.905062",
+              "@DurationMax": "0.905062",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "432366025",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1458532560",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Reload",
+              "@GUID": "{B1CCCA67-7244-476F-8BF6-FA008DAA1BBE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.605729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "606232567",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3445549236",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Reload_001",
+              "@GUID": "{BEBE867F-9447-44E3-A8A0-ADC5ABA26EBB}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.605729",
+              "@DurationMax": "1.605729",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "606232567",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "736426283",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Skill_Long",
+              "@GUID": "{2B229B89-7A47-4103-9AD3-0E58C2E73A99}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.945988",
+              "@DurationMax": "0.945988",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "592835817",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Long_001_0EB7DB1A.wem"
+                }
+              }
+            },
+            {
+              "@Id": "331028939",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Skill_Long_001",
+              "@GUID": "{0FA743C4-8E5F-47EE-BE75-409FC16285BA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.945988",
+              "@DurationMax": "0.945988",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "592835817",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Long_001_0EB7DB1A.wem"
+                }
+              }
+            },
+            {
+              "@Id": "467690981",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Skill_Short",
+              "@GUID": "{79FC9185-D010-4CEB-A9CE-870E5CCB2FDA}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.68425",
+              "@DurationMax": "0.833542",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "61718234",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "521127029",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1049732209",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Skill_Short_001",
+              "@GUID": "{2B182FC6-C8A0-457F-8988-8FD9A0D068C7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.833542",
+              "@DurationMax": "0.833542",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "521127029",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1049732210",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Skill_Short_002",
+              "@GUID": "{B1ECED2B-B547-468C-9F92-916275BE5CD9}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.68425",
+              "@DurationMax": "0.68425",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "61718234",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "222797400",
+              "@Name": "Play_VOX_Battle_Character_Akiko_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_SpecialAttack",
+              "@GUID": "{B112F9EE-674A-4376-BD27-6B77D361B79F}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.970458",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "272804979",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_SpecialAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_SpecialAttack_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "778896528",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_SpecialAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_SpecialAttack_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2442372428",
+              "@Name": "Play_VOX_Battle_Character_Akiko_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_SpecialAttack_001",
+              "@GUID": "{D930144D-DCDB-437A-85F9-A30E63E9295A}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.354437",
+              "@DurationMax": "1.354437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "272804979",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2442372431",
+              "@Name": "Play_VOX_Battle_Character_Akiko_SpecialAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_SpecialAttack_002",
+              "@GUID": "{F79C98CB-6642-40AF-B1B6-9746BB78CBB5}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.970458",
+              "@DurationMax": "1.970458",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "778896528",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_SpecialAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_SpecialAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3802078039",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Switch",
+              "@GUID": "{C3BAC8C9-E124-498F-93D4-C10F13DFDAA0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.806562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "930886654",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4191174687",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Switch_001",
+              "@GUID": "{905CA999-7E5C-4DF9-8A70-2907884587C8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.806562",
+              "@DurationMax": "0.806562",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "930886654",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2099417919",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_Switch_CP_001",
+              "@GUID": "{3014FF3C-7503-43A4-8CD5-A6DC916C880D}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.016896",
+              "@DurationMax": "1.016896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "834845616",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2099417916",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\CP\\Play_VOX_Battle_Character_Akiko_Switch_CP_002",
+              "@GUID": "{D0D6DD3E-A3F0-43ED-B2EC-D4AA85950E5E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.293146",
+              "@DurationMax": "2.293146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "285865466",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2046496715",
+              "@Name": "Play_VOX_Battle_Character_Akiko_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_UltraSkill_Long",
+              "@GUID": "{73779C17-6E7F-4598-9D54-4DBE5A0E3F30}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.219271",
+              "@DurationMax": "3.219271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "922380350",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1457715627",
+              "@Name": "Play_VOX_Battle_Character_Akiko_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_UltraSkill_Long_001",
+              "@GUID": "{AC66D89C-22D2-4629-BD0E-00C2356DB081}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.219271",
+              "@DurationMax": "3.219271",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "922380350",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3253909509",
+              "@Name": "Play_VOX_Battle_Character_Akiko_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_UltraSkill_Short",
+              "@GUID": "{F07C971A-4356-44B9-BDCA-0E110497F0D5}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.295267",
+              "@DurationMax": "1.295267",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "381225837",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_UltraSkill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_UltraSkill_Short_002_1F68B984.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2786981714",
+              "@Name": "Play_VOX_Battle_Character_Akiko_UltraSkill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_UltraSkill_Short_002",
+              "@GUID": "{856F1771-9015-446F-831A-5F8913837E4F}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.295267",
+              "@DurationMax": "1.295267",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "381225837",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_UltraSkill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_UltraSkill_Short_002_1F68B984.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1664869648",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_Battle_Character_Akiko_Wave",
+              "@GUID": "{AA1AC916-AFE8-4714-A3FE-369BB963E54E}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.655354",
+              "@DurationMax": "3.647667",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "418673918",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "675581150",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "966829095",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3714582132",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Wave_001",
+              "@GUID": "{08FE47FB-749B-4626-997C-DF676570C24C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.655354",
+              "@DurationMax": "1.655354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "966829095",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3714582135",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Wave_002",
+              "@GUID": "{86784387-9AE1-4C9E-93A6-990A98C70378}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.201229",
+              "@DurationMax": "2.201229",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "418673918",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3714582134",
+              "@Name": "Play_VOX_Battle_Character_Akiko_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_Battle_Character_Akiko_Wave_003",
+              "@GUID": "{13C852C2-772A-4866-A005-42C7158D8DCF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.647667",
+              "@DurationMax": "2.647667",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "675581150",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_Battle_Character_Akiko_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2369426426",
+              "@Name": "Play_VOX_System_Character_Win_Akiko",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\Old\\Play_VOX_System_Character_Win_Akiko",
+              "@GUID": "{2D98485F-64A0-4B2D-AEFE-17E96FACDF96}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.121188",
+              "@DurationMax": "4.121188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "15588169",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_System_Character_Win_Akiko_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_System_Character_Win_Akiko_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "555648330",
+              "@Name": "Play_VOX_System_Character_Win_Akiko_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Akiko\\Akiko\\New\\Play_VOX_System_Character_Win_Akiko_001",
+              "@GUID": "{953ECF38-35F6-4F0E-BBB4-C3712D35F2BE}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.121188",
+              "@DurationMax": "4.121188",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "15588169",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Akiko\\VOX_System_Character_Win_Akiko_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Akiko\\VOX_System_Character_Win_Akiko_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

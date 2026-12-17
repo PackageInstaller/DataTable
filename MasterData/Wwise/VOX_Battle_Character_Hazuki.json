@@ -1,0 +1,1145 @@
+{
+  "SoundBanksInfo": {
+    "@Platform": "Android",
+    "@BasePlatform": "Android",
+    "@SchemaVersion": "12",
+    "@SoundbankVersion": "140",
+    "RootPaths": {
+      "ProjectRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\",
+      "SourceFilesRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\.cache\\Android\\",
+      "SoundBanksRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android\\Japanese\\",
+      "ExternalSourcesInputFile": "D:\\P4\\Soundbank_Main_Win64\\SMG\\External\\SMGWwiseProject\\SMGWwise\\ExternalSources\\Vocal\\ExternalSourceList.wsources",
+      "ExternalSourcesOutputRoot": "D:\\P4\\Soundbank_Main_Win64\\SMG\\Content\\SMG\\Audio\\WwiseAudioData\\Android"
+    },
+    "SoundBanks": {
+      "SoundBank": {
+        "@Id": "79576582",
+        "@GUID": "{A21F32BB-181A-4B2F-9247-9CAD155AEC7A}",
+        "@Language": "Japanese",
+        "@Hash": "1788224191",
+        "ObjectPath": "\\SoundBanks\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki",
+        "ShortName": "VOX_Battle_Character_Hazuki",
+        "Path": "Japanese\\VOX_Battle_Character_Hazuki.bnk",
+        "IncludedEvents": {
+          "Event": [
+            {
+              "@Id": "3016315633",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Birth",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Birth",
+              "@GUID": "{22D5864B-8B7D-4B21-AD07-7B734EFF9244}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.969083",
+              "@DurationMax": "4.969083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "600906910",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2274875461",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Birth_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Birth_001",
+              "@GUID": "{CBD30BC9-F2DE-4D01-B0F0-24B348430958}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.469083",
+              "@DurationMax": "3.469083",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "600906910",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Birth_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Birth_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1364340753",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Birth_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_Birth_CP_001",
+              "@GUID": "{5277B449-46EF-4E0B-AAA2-CD35F4303C3B}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "6.648687",
+              "@DurationMax": "6.648687",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "115708174",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Birth_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Birth_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3146166924",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Birth_Member_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_Birth_Member_CP_001",
+              "@GUID": "{2D4529C6-F87E-44B2-995D-4386E2E300A1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.7245",
+              "@DurationMax": "3.7245",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "735372776",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Birth_Member_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Birth_Member_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "475108066",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Chat_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_Chat_CP_001",
+              "@GUID": "{F205499E-3CD6-41D6-83B5-436BBDF01102}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.853875",
+              "@DurationMax": "2.853875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "369193614",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Chat_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Chat_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "475108065",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Chat_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_Chat_CP_002",
+              "@GUID": "{2C3281F3-6B4C-41D9-8DCA-0B99D2408358}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.234646",
+              "@DurationMax": "3.234646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "351568860",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Chat_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Chat_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "941597820",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Death",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Death",
+              "@GUID": "{8D638E1C-760D-4095-86DE-F7D17046ADE4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.976646",
+              "@DurationMax": "3.345333",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "154310830",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Death_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Death_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "653120113",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Death_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Death_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "4227734248",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Death_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Death_001",
+              "@GUID": "{B4BA5561-2D28-4F85-B07A-1B58B61335C1}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.345333",
+              "@DurationMax": "3.345333",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "653120113",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Death_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Death_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "4227734251",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Death_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Death_002",
+              "@GUID": "{60A681BE-019D-4283-9BD9-526B2A03ECAD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.976646",
+              "@DurationMax": "1.976646",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "154310830",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Death_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Death_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3993591375",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_FinallyKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_FinallyKill",
+              "@GUID": "{8D39B616-ADE9-4896-BEF7-1D8B8384FE9A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.17375",
+              "@DurationMax": "1.17375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "440140573",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "910112999",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_FinallyKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_FinallyKill_001",
+              "@GUID": "{6C8F9034-539A-4311-B404-A1D10B11E608}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.17375",
+              "@DurationMax": "1.17375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "440140573",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FinallyKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FinallyKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3285444637",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_FullAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_FullAttack",
+              "@GUID": "{529938F1-EC8A-4207-934E-A43AC55B0705}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.581042",
+              "@DurationMax": "3.876625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "50381901",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "431991005",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "473663378",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "3540315289",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_FullAttack_001",
+              "@GUID": "{09122062-C80C-476A-B8FC-68A5F721ADDF}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.876625",
+              "@DurationMax": "3.876625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "473663378",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3540315290",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_FullAttack_002",
+              "@GUID": "{F782CC17-EC25-4718-9C12-C77E2925EDDB}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.581042",
+              "@DurationMax": "1.581042",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "431991005",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3540315291",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_FullAttack_003",
+              "@GUID": "{8C5E2D9B-67B5-403C-921D-8036BA0E2D02}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.653",
+              "@DurationMax": "2.653",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "50381901",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "7201909",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_FullAttack_CP_001",
+              "@GUID": "{2BEEE454-EB0E-4310-8003-B2C95E76D889}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.593",
+              "@DurationMax": "3.593",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "75579988",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "7201910",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_FullAttack_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_FullAttack_CP_002",
+              "@GUID": "{FFC3B46D-E6B1-44B0-AD21-A24A086FF5ED}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.902937",
+              "@DurationMax": "3.902937",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "711751951",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_FullAttack_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3021107157",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Hint_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Hint_001",
+              "@GUID": "{C953DBB7-283B-43ED-8B97-52B6119C9C59}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.11607",
+              "@DurationMax": "2.11607",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "231923728",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hint_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hint_001_63E64A8D.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2576892313",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Hurt",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Hurt",
+              "@GUID": "{847B5354-90B9-4567-ADAE-1D641BFBB81D}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "0.841208",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "154370721",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "155041352",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_008.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_008_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "328264652",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_007.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_007_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "398133728",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "495442733",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_005.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_005_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "738487789",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_004.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_004_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1369226237",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Hurt_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Hurt_001",
+              "@GUID": "{9B346ED7-F80A-4173-9659-25822179908E}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.761625",
+              "@DurationMax": "0.761625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "398133728",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1369226238",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Hurt_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Hurt_002",
+              "@GUID": "{62EF16D3-EFA2-4B7B-86F9-BA51DEC6C383}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.56575",
+              "@DurationMax": "0.56575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "154370721",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1369226232",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Hurt_004",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Hurt_004",
+              "@GUID": "{2D46A1D1-1BC5-409E-A22F-BB83B9AE8E11}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.642563",
+              "@DurationMax": "0.642563",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "738487789",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_004.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_004_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1369226233",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Hurt_005",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Hurt_005",
+              "@GUID": "{0AFA0961-CEE6-44C9-A7D5-CFD254587927}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.71675",
+              "@DurationMax": "0.71675",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "495442733",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_005.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_005_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1369226235",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Hurt_007",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Hurt_007",
+              "@GUID": "{7185450D-C1E7-4548-888B-78750ED079F2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.841208",
+              "@DurationMax": "0.841208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "328264652",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_007.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_007_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1369226228",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Hurt_008",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Hurt_008",
+              "@GUID": "{0BD70925-B00B-4343-926A-334DE86CC596}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.798208",
+              "@DurationMax": "0.798208",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "155041352",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_008.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Hurt_008_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3047646683",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Injury",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Injury",
+              "@GUID": "{AA080562-7169-4365-8B71-C4AE19AF061C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "3.689417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "923167393",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1238427195",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Injury_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Injury_001",
+              "@GUID": "{6747C4F6-CD60-4C8B-8B46-0CA112AE00E8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.689417",
+              "@DurationMax": "3.689417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "923167393",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Injury_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Injury_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3342754827",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Injury_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_Injury_CP_001",
+              "@GUID": "{20384E38-73E9-48C2-A4D4-457859BC1329}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "5.597417",
+              "@DurationMax": "5.597417",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "940226823",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Injury_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Injury_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1350143763",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_NormalKill",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_NormalKill",
+              "@GUID": "{55565CEE-D24B-4855-AC79-E99718FE53B8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.17375",
+              "@DurationMax": "1.2155",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "842142510",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_NormalKill_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_NormalKill_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "869156596",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_NormalKill_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_NormalKill_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "839720259",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_NormalKill_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_NormalKill_001",
+              "@GUID": "{70870F14-A0EC-4AC3-9D8B-6770814DD61A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.17375",
+              "@DurationMax": "1.17375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "842142510",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_NormalKill_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_NormalKill_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "839720256",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_NormalKill_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_NormalKill_002",
+              "@GUID": "{63EC074E-E9A7-4EBC-AD32-D669CA42A540}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.2155",
+              "@DurationMax": "1.2155",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "869156596",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_NormalKill_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_NormalKill_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2047838649",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Reload",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Reload",
+              "@GUID": "{448071CF-9A9D-44A9-B7C9-980931844FA2}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.4605",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "76371576",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Reload_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Reload_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "341725523",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Reload_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Reload_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "746837469",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Reload_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Reload_001",
+              "@GUID": "{87C0FC29-BC33-4266-B70A-A4B6AFE59D54}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.4605",
+              "@DurationMax": "1.4605",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "76371576",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Reload_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Reload_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "746837470",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Reload_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Reload_002",
+              "@GUID": "{71020D13-DD95-4DA3-80FF-4489C939B2BD}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.786354",
+              "@DurationMax": "0.786354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "341725523",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Reload_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Reload_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1361735338",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Skill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Skill_Long",
+              "@GUID": "{1E87C409-57DB-4A17-8961-AD6F3753976C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.172875",
+              "@DurationMax": "2.172875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "110591916",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "66548346",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Skill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Skill_Long_001",
+              "@GUID": "{D9D331EF-9264-47BF-8A2D-A58FFE59DDF7}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.172875",
+              "@DurationMax": "2.172875",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "110591916",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "699280550",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Skill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Skill_Short",
+              "@GUID": "{F578E52A-F159-411C-99D4-952A33EB47F0}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.524437",
+              "@DurationMax": "1.933625",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "62880054",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_003_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "129384498",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "931926465",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1232131486",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Skill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Skill_Short_001",
+              "@GUID": "{87563974-62B5-434B-8D73-3ED9F447C34A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.56775",
+              "@DurationMax": "1.56775",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "931926465",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1232131485",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Skill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Skill_Short_002",
+              "@GUID": "{11AB4F0C-33CE-4365-B095-85BF7D7CCCB8}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.933625",
+              "@DurationMax": "1.933625",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "129384498",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1232131484",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Skill_Short_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Skill_Short_003",
+              "@GUID": "{9840C091-F009-4FD5-8463-D81D1458AF30}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.524437",
+              "@DurationMax": "0.524437",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "62880054",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Skill_Short_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "554367967",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_SpecialAttack",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_SpecialAttack",
+              "@GUID": "{468845BE-C78D-4A5F-B778-0FC4F50C74FE}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "1.07325",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "435834205",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_SpecialAttack_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_SpecialAttack_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "782922856",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_SpecialAttack_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_SpecialAttack_001_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "1147186679",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_SpecialAttack_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_SpecialAttack_001",
+              "@GUID": "{E8895995-F6CB-4B6A-B815-79613E609210}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.07325",
+              "@DurationMax": "1.07325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "782922856",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_SpecialAttack_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_SpecialAttack_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "1147186676",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_SpecialAttack_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_SpecialAttack_002",
+              "@GUID": "{CEF4C9B5-C0E3-4D73-8A0E-DD4FEC30CAF3}",
+              "@MaxAttenuation": "5000.",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.07325",
+              "@DurationMax": "1.07325",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "435834205",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_SpecialAttack_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_SpecialAttack_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "568449722",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Switch",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Switch",
+              "@GUID": "{9E9F9E61-27FC-44CE-86BC-3A24332E3FD3}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.",
+              "@DurationMax": "3.685375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1012256824",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3762934410",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Switch_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Switch_001",
+              "@GUID": "{513564E9-24D8-4AC5-B3B2-1F58B8085755}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.685375",
+              "@DurationMax": "3.685375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1012256824",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Switch_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Switch_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "502174068",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Switch_CP_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_Switch_CP_001",
+              "@GUID": "{019C39E0-177E-4B64-B0C2-FA401E931ACD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.058375",
+              "@DurationMax": "2.058375",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "216246630",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Switch_CP_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Switch_CP_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "502174071",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Switch_CP_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\CP\\Play_VOX_Battle_Character_Hazuki_Switch_CP_002",
+              "@GUID": "{5F6541B2-A136-4372-9146-F82242FEB4E4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.588146",
+              "@DurationMax": "2.588146",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "799097480",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Switch_CP_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Switch_CP_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3282278216",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_UltraSkill_Long",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_UltraSkill_Long",
+              "@GUID": "{44130E61-489F-45A9-B6D0-D45B5DD45D37}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.549438",
+              "@DurationMax": "4.549438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "441765617",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3924812732",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_UltraSkill_Long_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_UltraSkill_Long_001",
+              "@GUID": "{8B1FF9E7-879A-47CB-AECA-5B4EE90CA44A}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "4.549438",
+              "@DurationMax": "4.549438",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "441765617",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Long_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Long_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2295525768",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_UltraSkill_Short",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_UltraSkill_Short",
+              "@GUID": "{CD79F714-031C-4D68-B3DF-10F0EDADE324}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.81575",
+              "@DurationMax": "1.616354",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "689427243",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Short_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Short_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1008667349",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Short_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Short_002_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2678343548",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_001",
+              "@GUID": "{92FECF90-3F26-47E4-8BE3-6BDA0A6E7403}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.616354",
+              "@DurationMax": "1.616354",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "689427243",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Short_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Short_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2678343551",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_UltraSkill_Short_002",
+              "@GUID": "{4DB58AE1-D8C3-4FDD-8DC0-1BE90EAE9758}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "0.81575",
+              "@DurationMax": "0.81575",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1008667349",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Short_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_UltraSkill_Short_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3369611413",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Wave",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_Battle_Character_Hazuki_Wave",
+              "@GUID": "{AAE7946E-B1B7-4BB4-9D4F-7AB108D2F0FD}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.953833",
+              "@DurationMax": "4.940479",
+              "IncludedMemoryFiles": {
+                "File": [
+                  {
+                    "@Id": "569431664",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_002.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_002_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "869045496",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_001.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_001_C1F52A07.wem"
+                  },
+                  {
+                    "@Id": "1026900704",
+                    "@Language": "Japanese",
+                    "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_003.wav",
+                    "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_003_C1F52A07.wem"
+                  }
+                ]
+              }
+            },
+            {
+              "@Id": "2080948961",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Wave_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Wave_001",
+              "@GUID": "{27C4F072-E51C-42A1-9719-A2C397A6D00C}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "3.940479",
+              "@DurationMax": "3.940479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "869045496",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2080948962",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Wave_002",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Wave_002",
+              "@GUID": "{CDFDDD2F-359A-476C-9138-827518716656}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "1.953833",
+              "@DurationMax": "1.953833",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "569431664",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_002.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_002_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "2080948963",
+              "@Name": "Play_VOX_Battle_Character_Hazuki_Wave_003",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_Battle_Character_Hazuki_Wave_003",
+              "@GUID": "{F0DBC411-6247-40FB-86F1-136B8E4DABA6}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.511479",
+              "@DurationMax": "2.511479",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "1026900704",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_003.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_Battle_Character_Hazuki_Wave_003_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "3320880773",
+              "@Name": "Play_VOX_System_Character_Win_Hazuki",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\Old\\Play_VOX_System_Character_Win_Hazuki",
+              "@GUID": "{F41C7C68-D566-49C7-8E1A-A63CF97D75A4}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.937896",
+              "@DurationMax": "2.937896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "153868079",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_System_Character_Win_Hazuki_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_System_Character_Win_Hazuki_001_C1F52A07.wem"
+                }
+              }
+            },
+            {
+              "@Id": "62113233",
+              "@Name": "Play_VOX_System_Character_Win_Hazuki_001",
+              "@ObjectPath": "\\Events\\VOX_Battle\\VOX_Battle_Character\\VOX_Battle_Character_Hazuki\\Hazuki\\New\\Play_VOX_System_Character_Win_Hazuki_001",
+              "@GUID": "{4CA0A7EF-125B-43D0-AEA1-FE546273D5FC}",
+              "@DurationType": "OneShot",
+              "@DurationMin": "2.937896",
+              "@DurationMax": "2.937896",
+              "IncludedMemoryFiles": {
+                "File": {
+                  "@Id": "153868079",
+                  "@Language": "Japanese",
+                  "ShortName": "VOX_Battle\\Character\\Hazuki\\VOX_System_Character_Win_Hazuki_001.wav",
+                  "Path": "Voices\\Japanese\\VOX_Battle\\Character\\Hazuki\\VOX_System_Character_Win_Hazuki_001_C1F52A07.wem"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}
