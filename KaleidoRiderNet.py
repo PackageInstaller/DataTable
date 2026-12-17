@@ -1,3 +1,7 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""《追逐卡蕾多》（KaleidoRIDER）Tencent GCloud TUAP + DMP (Dolphin / Puffer) 客户端。"""
+
 from __future__ import annotations
 
 import json

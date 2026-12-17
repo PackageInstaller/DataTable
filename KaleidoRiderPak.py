@@ -1,3 +1,7 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""UE4.26 Pak v11（AES-256-ECB + Zlib/Oodle）解包器与 Tencent NIFS (StormLib MPQ v4) 读取器。"""
+
 from __future__ import annotations
 
 import bisect

@@ -1,3 +1,7 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""《追逐卡蕾多》（KaleidoRIDER）公共常量、路径配置与工具函数。"""
+
 from __future__ import annotations
 
 import json
@@ -146,7 +150,7 @@ LIBOOZ_CANDIDATES: List[str] = [
     str(ROOT_DIR / "libooz.so"),
 ]
 
-DEFAULT_JOBS = 16
+DEFAULT_JOBS = 128
 DEFAULT_TIMEOUT = 30
 
 console = Console()

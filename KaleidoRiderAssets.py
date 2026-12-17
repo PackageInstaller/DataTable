@@ -1,3 +1,7 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""《追逐卡蕾多》（KaleidoRIDER）热更资产下载、增量校验与 UE4 Pak 解包流水线。"""
+
 from __future__ import annotations
 
 import json

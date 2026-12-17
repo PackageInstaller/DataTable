@@ -1,0 +1,28 @@
+{
+  "envs": {
+    "prod": {
+      "discovered": {
+        "checked_at": "2026-12-17 18:06:00",
+        "app_version": "1.21057.101.0",
+        "res_version": "1.21057.101.1",
+        "patch_puffer_version": "1.21057.111.5",
+        "patch_puffer_md5": "90020700e15969c5991f3fec28ab0783",
+        "patch_p4_version": "1546659",
+        "patch_last_paks": [
+          "pakchunk0-Android_ASTC_12_p.pak"
+        ],
+        "chunk_puffer_version": "1.21057.101.1",
+        "chunk_puffer_md5": "bafebea00453f27ea1c8fe773b264b8d",
+        "appdiff_puffer_version": "1.21057.101.1"
+      },
+      "assets": {
+        "updated_at": "2026-12-17 18:06:00",
+        "app_version": "1.21057.101.0",
+        "res_version": "1.21057.101.1",
+        "patch_puffer_version": "1.21057.111.5",
+        "patch_p4_version": "1546659",
+        "chunk_puffer_version": "1.21057.101.1"
+      }
+    }
+  }
+}

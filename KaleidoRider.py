@@ -1,3 +1,15 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""《追逐卡蕾多》（KaleidoRIDER）资产热更与 MasterData / 配置解析工具。
+
+模块划分：
+  KaleidoRiderCommon.py     - 公共常量、路径配置、版本转换与原子写入辅助
+  KaleidoRiderPak.py        - UE4.26 Pak v11 (AES-256-ECB + Zlib/Oodle)、NIFS 与 RepoSVC Chunkv2 读取器
+  KaleidoRiderNet.py        - Alidns DoH + TUAP RPC + Level Infinite PC RepoSVC & Manifestv2 客户端
+  KaleidoRiderAssets.py     - PC Repo / OBB / ChunkPuffer / PatchPuffer 增量校验、流式下载与双轨解包
+  KaleidoRiderMasterData.py - Locres / Lua 5.4 (.lua) / UE4 DataTable / .pb / CSV(.csv) / Wwise 导出
+"""
+
 from __future__ import annotations
 
 import argparse

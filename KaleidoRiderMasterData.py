@@ -1,3 +1,7 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""《追逐卡蕾多》（KaleidoRIDER）数据表解析与多格式转换模块（LuaConfigs(.lua) / UE4 DataTable / Locres / Protobuf / CSV(.csv) / Wwise -> MasterData/）。"""
+
 from __future__ import annotations
 
 import configparser
